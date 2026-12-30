@@ -246,8 +246,9 @@ function login(){
 
 // ---------- áreas com capa ----------
 let areas = [];
-function capas(abrirArea){
-  main.insertAdjacentHTML("beforeend", `<div class="capas">${areas.map((a,i) => `<button class="capa" data-area="${i}"><img src="${esc(BASE + a.capa)}" alt="" onerror="this.remove()"><b>${esc(a.nome)}<small>${a.concursos.length} concursos, ${a.concursos.reduce((t,id) => t + Object.keys(P.resp[id]||{}).length, 0)} respondidas</small></b></button>`).join("")}</div>`);
+function capas(abrirArea, aba){
+  const visiveis = areas.map((a,i) => [a,i]).filter(([a]) => !a.abas || a.abas.includes(aba));
+  main.insertAdjacentHTML("beforeend", `<div class="capas">${visiveis.map(([a,i]) => `<button class="capa" data-area="${i}"><img src="${esc(BASE + a.capa)}" alt="" onerror="this.remove()"><b>${esc(a.nome)}<small>${a.concursos.length} concursos, ${a.concursos.reduce((t,id) => t + Object.keys(P.resp[id]||{}).length, 0)} respondidas</small></b></button>`).join("")}</div>`);
   main.querySelectorAll("[data-area]").forEach(b => b.onclick = () => abrirArea(areas[b.dataset.area]));
 }
 const daArea = a => concursos.filter(c => a.concursos.includes(c.id));
@@ -283,8 +284,8 @@ async function materiais(area){
       ? itens.map(m => `<button class="alt" data-id="${esc(m.drive_id)}" data-t="${esc(m.titulo)}"><span>${P.vistos[m.drive_id]?"✓":"▶"}</span>${esc(m.titulo)}</button>`).join("") || "<p>Ainda sem materiais.</p>"
       : "<p>Libere o acesso com seu código para abrir os materiais.</p>";
     return `<section class="box"><h2>${esc(c.nome)}</h2><small>${feitos} de ${itens.length} concluídos</small>${corpo}</section>`;
-  }).join("");
-  if(!area) capas(materiais);
+  }).join("") + (area && !daArea(area).length ? `<section class="box"><p>Em breve.</p></section>` : "");
+  if(!area) capas(materiais, "materiais");
   const btnResgatar = $("#resgatar");
   if(btnResgatar) btnResgatar.onclick = async () => {
     const codigo = $("#codigo").value.trim();
@@ -347,7 +348,7 @@ async function painel(){
 
 function lista(area){
   topo("lista");
-  if(!area){ main.innerHTML = "<h1>Escolha a área</h1>"; return capas(lista); }
+  if(!area){ main.innerHTML = "<h1>Escolha a área</h1>"; return capas(lista, "lista"); }
   const cs = daArea(area);
   main.innerHTML = `<h1>${esc(area.nome)}</h1>` + cs.map((c,i) => `<section class="box"><h2>${esc(c.nome)}</h2><p><small>Banca: ${esc(c.banca)}. ${Object.keys(P.resp[c.id]||{}).length} respondidas${P.atual===c.id?". Último estudado":""}</small></p><button class="pri" data-i="${i}">Resolver questões</button></section>`).join("");
   main.querySelectorAll("[data-i]").forEach(b => b.onclick = () => abrir(cs[b.dataset.i]));

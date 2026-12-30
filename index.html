@@ -281,6 +281,7 @@ async function abrir(c){
   const ir = revisar => {
     const m = $("#m").value;
     const fila = qs.filter(q => (!m || q.materia===m) && (revisar ? resp[q.id]===0 : !(q.id in resp)));
+    for(let i = fila.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [fila[i], fila[j]] = [fila[j], fila[i]]; }
     if(!fila.length) return aviso(revisar ? "Nenhum erro para revisar." : "Você já respondeu todas deste filtro.");
     questao(c, fila, 0);
   };

@@ -156,8 +156,9 @@ function configuracoes(){
   <button class="${claro ? "pri" : ""}" id="tema-claro">☀️ Claro</button></p>
 
   <h2>Estudo</h2>
-  <p>Meta diária de questões: <b>${P.meta}</b></p>
-  <p>${[5,10,20,30,50].map(n => `<button data-meta="${n}" class="${P.meta === n ? "pri" : ""}">${n}</button>`).join(" ")}</p>
+  <p>Meta diária de questões: <b id="meta-valor">${P.meta}</b></p>
+  <input type="range" id="meta-barra" min="10" max="80" step="1" value="${Math.min(80, Math.max(10, P.meta))}" style="width:100%">
+  <p>${[10,20,30,50,80].map(n => `<button data-meta="${n}" class="${P.meta === n ? "pri" : ""}">${n}</button>`).join(" ")}</p>
   <p><button id="fonte">${document.body.classList.contains("fonte-grande") ? "Fonte normal" : "Fonte maior"}</button>
   <button id="anim">${document.body.classList.contains("sem-animacao") ? "Ativar animações" : "Reduzir animações"}</button></p>
   <h2>Meus dados</h2>
@@ -180,6 +181,9 @@ function configuracoes(){
     configuracoes();
   };
   main.querySelectorAll("[data-meta]").forEach(b => b.onclick = () => { P.meta = +b.dataset.meta; salvar(); configuracoes(); });
+  const barra = $("#meta-barra");
+  barra.oninput = () => { $("#meta-valor").textContent = barra.value; };
+  barra.onchange = () => { P.meta = +barra.value; salvar(); configuracoes(); };
   $("#fonte").onclick = () => {
     const grande = document.body.classList.toggle("fonte-grande");
     localStorage.setItem("fonte", grande ? "grande" : "normal"); configuracoes();

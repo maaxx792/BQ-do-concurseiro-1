@@ -186,49 +186,73 @@
     "id": "stf",
     "nome": "STF - Supremo Tribunal Federal",
     "banca": "STF",
-    "arquivo": "questoes/stf.json"
+    "arquivo": "questoes/stf.json",
+    "compartilhados": [
+      "questoes/comum-juridica.json"
+    ]
   },
   {
     "id": "stj",
     "nome": "STJ - Superior Tribunal de Justiça",
     "banca": "STJ",
-    "arquivo": "questoes/stj.json"
+    "arquivo": "questoes/stj.json",
+    "compartilhados": [
+      "questoes/comum-juridica.json"
+    ]
   },
   {
     "id": "trf",
     "nome": "TRF - Tribunal Regional Federal",
     "banca": "TRF",
-    "arquivo": "questoes/trf.json"
+    "arquivo": "questoes/trf.json",
+    "compartilhados": [
+      "questoes/comum-juridica.json"
+    ]
   },
   {
     "id": "trt",
     "nome": "TRT - Tribunal Regional do Trabalho",
     "banca": "TRT",
-    "arquivo": "questoes/trt.json"
+    "arquivo": "questoes/trt.json",
+    "compartilhados": [
+      "questoes/comum-juridica.json"
+    ]
   },
   {
     "id": "tre",
     "nome": "TRE - Tribunal Regional Eleitoral",
     "banca": "TRE",
-    "arquivo": "questoes/tre.json"
+    "arquivo": "questoes/tre.json",
+    "compartilhados": [
+      "questoes/comum-juridica.json"
+    ]
   },
   {
     "id": "mpu",
     "nome": "MPU - Ministério Público da União",
     "banca": "MPU",
-    "arquivo": "questoes/mpu.json"
+    "arquivo": "questoes/mpu.json",
+    "compartilhados": [
+      "questoes/comum-juridica.json"
+    ]
   },
   {
     "id": "dpu",
     "nome": "DPU - Defensoria Pública da União",
     "banca": "DPU",
-    "arquivo": "questoes/dpu.json"
+    "arquivo": "questoes/dpu.json",
+    "compartilhados": [
+      "questoes/comum-juridica.json"
+    ]
   },
   {
     "id": "agu",
     "nome": "AGU - Advocacia-Geral da União",
     "banca": "AGU",
-    "arquivo": "questoes/agu.json"
+    "arquivo": "questoes/agu.json",
+    "compartilhados": [
+      "questoes/comum-juridica.json"
+    ]
   },
   {
     "id": "cbc",

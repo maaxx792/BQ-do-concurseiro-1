@@ -1,1 +1,4769 @@
-[]
+[
+ {
+  "id": "q34201",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Competência originária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Segundo o art. 105, I, da CF, compete ao STJ processar e julgar originariamente, nos crimes comuns:",
+  "alternativas": [
+   "os Prefeitos municipais",
+   "os Deputados federais",
+   "os Governadores dos Estados e do Distrito Federal",
+   "os Senadores",
+   "o Presidente da República"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 105, I, a, da CF; parlamentares federais e Presidente são julgados pelo STF.",
+  "imagem": "imagens/JUR-q34201.png"
+ },
+ {
+  "id": "q34202",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Competência originária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Nos crimes comuns e de responsabilidade, o STJ julga originariamente:",
+  "alternativas": [
+   "desembargadores dos Tribunais de Justiça dos Estados e do DF",
+   "juízes de direito de primeira instância",
+   "promotores de justiça estaduais",
+   "delegados de polícia federal",
+   "vereadores"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 105, I, a, da CF."
+ },
+ {
+  "id": "q34203",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Competência originária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Compete ao STJ julgar originariamente mandados de segurança contra ato de:",
+  "alternativas": [
+   "juiz federal de primeira instância",
+   "Governador de Estado",
+   "Prefeito da capital",
+   "presidente de câmara municipal",
+   "Ministro de Estado"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 105, I, b, da CF (ressalvada a competência da Justiça Eleitoral)."
+ },
+ {
+  "id": "q34204",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Competência originária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O habeas corpus é de competência originária do STJ quando o coator ou paciente for, entre outros:",
+  "alternativas": [
+   "juiz de paz",
+   "desembargador de Tribunal de Justiça",
+   "delegado de polícia civil",
+   "promotor de justiça",
+   "defensor público estadual"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 105, I, c, da CF.",
+  "imagem": "imagens/JUR-q34204.png"
+ },
+ {
+  "id": "q34205",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Competência originária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A revisão criminal e a ação rescisória de seus próprios julgados competem:",
+  "alternativas": [
+   "ao STF em qualquer hipótese",
+   "ao tribunal de origem da causa",
+   "ao CNJ",
+   "ao STJ",
+   "ao Conselho da Justiça Federal"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 105, I, e, da CF."
+ },
+ {
+  "id": "q34206",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Reclamação",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A reclamação prevista no art. 105, I, f, da CF serve para:",
+  "alternativas": [
+   "rever qualquer sentença de primeira instância",
+   "substituir o recurso especial",
+   "preservar a competência do STJ e garantir a autoridade de suas decisões",
+   "anular lei federal em abstrato",
+   "julgar crime de responsabilidade do Presidente"
+  ],
+  "correta": 2,
+  "explicacao": "É a finalidade expressa do art. 105, I, f."
+ },
+ {
+  "id": "q34207",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Conflito de competência",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Compete ao STJ decidir conflitos de competência entre:",
+  "alternativas": [
+   "juízes vinculados a tribunais diversos",
+   "dois juízes da mesma comarca",
+   "juiz e serventuário",
+   "turmas do mesmo tribunal apenas",
+   "juiz estadual e sua secretaria"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 105, I, d, da CF.",
+  "imagem": "imagens/JUR-q34207.png"
+ },
+ {
+  "id": "q34208",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Conflito de competência",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "No conflito de competência entre quaisquer tribunais, a competência do STJ ressalva a hipótese do:",
+  "alternativas": [
+   "art. 114 da CF, da Justiça do Trabalho em qualquer caso",
+   "CNJ",
+   "Tribunal de Contas da União",
+   "Senado Federal",
+   "art. 102, I, o, da CF, de competência do STF"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 105, I, d, da CF."
+ },
+ {
+  "id": "q34209",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Competência originária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias competem:",
+  "alternativas": [
+   "ao STF",
+   "ao STJ",
+   "ao Ministério das Relações Exteriores",
+   "ao TRF da 1ª Região",
+   "ao CNJ"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 105, I, i, da CF, incluído pela EC 45/2004."
+ },
+ {
+  "id": "q34210",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Competência originária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O mandado de injunção de competência do STJ envolve norma regulamentadora cuja elaboração seja atribuição de:",
+  "alternativas": [
+   "câmara municipal",
+   "assembleia legislativa estadual apenas",
+   "prefeito",
+   "órgão, entidade ou autoridade federal da Administração direta ou indireta, nas hipóteses do art. 105, I, h",
+   "tribunal de contas municipal"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 105, I, h, da CF.",
+  "imagem": "imagens/JUR-q34210.png"
+ },
+ {
+  "id": "q34211",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Competência originária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O habeas data de competência originária do STJ pode ser impetrado contra ato de:",
+  "alternativas": [
+   "juiz estadual",
+   "prefeito",
+   "Ministro de Estado",
+   "vereador",
+   "delegado municipal"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 105, I, b, da CF."
+ },
+ {
+  "id": "q34212",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Competência originária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Nos crimes comuns e de responsabilidade, o STJ julga os membros:",
+  "alternativas": [
+   "dos Tribunais de Contas dos Estados e do DF",
+   "das câmaras municipais",
+   "dos conselhos tutelares",
+   "das juntas comerciais",
+   "dos tribunais do júri"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 105, I, a, da CF."
+ },
+ {
+  "id": "q34213",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Competência originária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Membros do Ministério Público da União que oficiem perante tribunais, nos crimes comuns e de responsabilidade, são julgados originariamente pelo:",
+  "alternativas": [
+   "STF em todos os casos",
+   "TRF local",
+   "CNMP",
+   "tribunal do júri",
+   "STJ"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 105, I, a, da CF.",
+  "imagem": "imagens/JUR-q34213.png"
+ },
+ {
+  "id": "q34214",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recurso especial",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O recurso especial cabe contra decisão de única ou última instância proferida por:",
+  "alternativas": [
+   "juiz de primeira instância",
+   "Tribunal Regional Federal ou Tribunal de Justiça estadual/DF",
+   "tribunal do júri",
+   "juizado especial cível",
+   "Turma Recursal apenas"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 105, III, da CF."
+ },
+ {
+  "id": "q34215",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recurso especial",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "É hipótese de recurso especial a decisão recorrida que:",
+  "alternativas": [
+   "contrariar apenas lei municipal",
+   "divergir de súmula de tribunal estadual sobre lei local",
+   "aplicar corretamente lei federal",
+   "contrariar tratado ou lei federal, ou negar-lhes vigência",
+   "versar só sobre fato e prova"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 105, III, a, da CF."
+ },
+ {
+  "id": "q34216",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recurso especial",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Cabe recurso especial quando a decisão recorrida:",
+  "alternativas": [
+   "julgar válido ato federal contestado em face da CF",
+   "anular ato municipal por lei estadual",
+   "julgar válido ato de governo local contestado em face de lei federal",
+   "reconhecer inconstitucionalidade de lei federal",
+   "aplicar lei local sem conflito federal"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 105, III, b, da CF.",
+  "imagem": "imagens/JUR-q34216.png"
+ },
+ {
+  "id": "q34217",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recurso especial",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A divergência que fundamenta recurso especial deve ser na interpretação de:",
+  "alternativas": [
+   "lei federal, dada por outro tribunal",
+   "lei municipal",
+   "regimento interno de câmara",
+   "norma de convenção condominial",
+   "lei estadual apenas"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 105, III, c, da CF."
+ },
+ {
+  "id": "q34218",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recurso especial",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Segundo a Súmula 7 do STJ, a pretensão de simples reexame de prova:",
+  "alternativas": [
+   "é a principal função do recurso especial",
+   "dispensa prequestionamento",
+   "cabe sempre em matéria penal",
+   "transforma o STJ em terceira instância ordinária",
+   "não enseja recurso especial"
+  ],
+  "correta": 4,
+  "explicacao": "Súmula 7/STJ."
+ },
+ {
+  "id": "q34219",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recurso especial",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O prequestionamento, como requisito do recurso especial, significa que a questão federal deve ter sido:",
+  "alternativas": [
+   "suscitada apenas na petição do recurso especial",
+   "debatida e decidida no acórdão recorrido",
+   "mencionada em nota de rodapé da inicial",
+   "discutida em outro processo",
+   "aprovada pelo Ministério Público"
+  ],
+  "correta": 1,
+  "explicacao": "A matéria deve constar da decisão recorrida; ver Súmula 211/STJ.",
+  "imagem": "imagens/JUR-q34219.png"
+ },
+ {
+  "id": "q34220",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recurso especial",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Se o tribunal de origem omite questão federal suscitada, o caminho para viabilizar o prequestionamento é, em regra:",
+  "alternativas": [
+   "impetrar habeas corpus",
+   "propor ação rescisória desde logo",
+   "pedir avocação ao STF",
+   "opor embargos de declaração",
+   "ajuizar reclamação contra o juiz"
+  ],
+  "correta": 3,
+  "explicacao": "Embargos de declaração integram o acórdão e provocam pronunciamento."
+ },
+ {
+  "id": "q34221",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recurso especial",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O prazo para interpor recurso especial, no CPC, é de:",
+  "alternativas": [
+   "5 dias corridos",
+   "10 dias úteis",
+   "15 dias úteis",
+   "30 dias corridos",
+   "48 horas"
+  ],
+  "correta": 2,
+  "explicacao": "Arts. 219 e 1.003, §5º, do CPC."
+ },
+ {
+  "id": "q34222",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recurso especial",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Da decisão que inadmite recurso especial no tribunal de origem cabe:",
+  "alternativas": [
+   "agravo em recurso especial ao STJ",
+   "apelação",
+   "embargos infringentes",
+   "recurso ordinário constitucional",
+   "mandado de segurança necessariamente"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 1.042 do CPC.",
+  "imagem": "imagens/JUR-q34222.png"
+ },
+ {
+  "id": "q34223",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recurso especial",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O prazo do agravo em recurso especial é de:",
+  "alternativas": [
+   "5 dias úteis",
+   "10 dias corridos",
+   "30 dias úteis",
+   "2 dias",
+   "15 dias úteis"
+  ],
+  "correta": 4,
+  "explicacao": "Arts. 219 e 1.003, §5º, do CPC."
+ },
+ {
+  "id": "q34224",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recurso ordinário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Cabe recurso ordinário ao STJ do habeas corpus decidido em única ou última instância por TJ ou TRF quando a decisão for:",
+  "alternativas": [
+   "concessiva da ordem",
+   "denegatória",
+   "de mero expediente",
+   "de homologação de acordo",
+   "sobre custas apenas"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 105, II, a, da CF."
+ },
+ {
+  "id": "q34225",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recurso ordinário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O recurso ordinário ao STJ em mandado de segurança de competência de TJ/TRF cabe quando a decisão for:",
+  "alternativas": [
+   "concessiva",
+   "interlocutória simples",
+   "de arquivamento por acordo",
+   "denegatória",
+   "sobre honorários apenas"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 105, II, b, da CF.",
+  "imagem": "imagens/JUR-q34225.png"
+ },
+ {
+  "id": "q34226",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Composição",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O STJ compõe-se de, no mínimo:",
+  "alternativas": [
+   "11 Ministros",
+   "15 Ministros",
+   "33 Ministros",
+   "27 Ministros",
+   "40 Ministros"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 104, caput, da CF."
+ },
+ {
+  "id": "q34227",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Composição",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Os Ministros do STJ são nomeados pelo Presidente da República após aprovação:",
+  "alternativas": [
+   "pela maioria absoluta do Senado Federal",
+   "pela maioria simples da Câmara",
+   "pelo CNJ",
+   "pelo STF",
+   "por eleição entre desembargadores"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 104, parágrafo único, da CF."
+ },
+ {
+  "id": "q34228",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Composição",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Para ser Ministro do STJ, exige a CF idade:",
+  "alternativas": [
+   "superior a 21 e inferior a 65 anos",
+   "superior a 30 e inferior a 75 anos",
+   "mínima de 40 anos, sem limite máximo",
+   "superior a 35 e inferior a 75 anos",
+   "superior a 35 e inferior a 70 anos"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 104, parágrafo único, da CF.",
+  "imagem": "imagens/JUR-q34228.png"
+ },
+ {
+  "id": "q34229",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Composição",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Além da idade, a CF exige do Ministro do STJ:",
+  "alternativas": [
+   "20 anos de magistratura",
+   "notável saber jurídico e reputação ilibada",
+   "doutorado em Direito",
+   "mandato eletivo prévio",
+   "ser brasileiro nato"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 104, parágrafo único, da CF."
+ },
+ {
+  "id": "q34230",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Composição",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Na composição do STJ, um terço dos Ministros é escolhido entre:",
+  "alternativas": [
+   "juízes do trabalho",
+   "juízes eleitorais",
+   "auditores do TCU",
+   "juízes dos Tribunais Regionais Federais",
+   "procuradores municipais"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 104, parágrafo único, I, da CF."
+ },
+ {
+  "id": "q34231",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Composição",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Outro terço dos Ministros do STJ é escolhido entre:",
+  "alternativas": [
+   "juízes de paz",
+   "membros de tribunais de contas",
+   "desembargadores dos Tribunais de Justiça",
+   "defensores públicos",
+   "delegados federais"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 104, parágrafo único, II, da CF.",
+  "imagem": "imagens/JUR-q34231.png"
+ },
+ {
+  "id": "q34232",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Composição",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Um terço dos Ministros do STJ é escolhido, em partes iguais, entre:",
+  "alternativas": [
+   "advogados e membros do Ministério Público",
+   "advogados e defensores públicos",
+   "membros do MP e juízes do trabalho",
+   "advogados e auditores fiscais",
+   "membros do MP e da Defensoria"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 104, parágrafo único, III, da CF."
+ },
+ {
+  "id": "q34233",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Regimento Interno",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A Corte Especial do STJ é composta pelos:",
+  "alternativas": [
+   "33 Ministros",
+   "presidentes das Turmas apenas",
+   "6 presidentes de Turma",
+   "Ministros mais novos",
+   "15 Ministros mais antigos"
+  ],
+  "correta": 4,
+  "explicacao": "Regimento Interno do STJ, art. 2º, §2º."
+ },
+ {
+  "id": "q34234",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Regimento Interno",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O STJ organiza-se, para julgamento especializado, em:",
+  "alternativas": [
+   "duas Seções e quatro Turmas",
+   "três Seções e seis Turmas",
+   "quatro Seções e oito Turmas",
+   "uma Seção e dez Turmas",
+   "cinco Seções e cinco Turmas"
+  ],
+  "correta": 1,
+  "explicacao": "Regimento Interno do STJ.",
+  "imagem": "imagens/JUR-q34234.png"
+ },
+ {
+  "id": "q34235",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Regimento Interno",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Cada Turma do STJ é composta por:",
+  "alternativas": [
+   "3 Ministros",
+   "7 Ministros",
+   "10 Ministros",
+   "5 Ministros",
+   "11 Ministros"
+  ],
+  "correta": 3,
+  "explicacao": "Regimento Interno do STJ."
+ },
+ {
+  "id": "q34236",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Regimento Interno",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A Primeira Seção do STJ é especializada, em regra, em:",
+  "alternativas": [
+   "Direito Penal",
+   "Direito Privado",
+   "Direito Público",
+   "Direito Eleitoral",
+   "Direito do Trabalho"
+  ],
+  "correta": 2,
+  "explicacao": "Regimento Interno do STJ."
+ },
+ {
+  "id": "q34237",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Regimento Interno",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A Segunda Seção do STJ é especializada, em regra, em:",
+  "alternativas": [
+   "Direito Privado",
+   "Direito Público",
+   "Direito Penal",
+   "Direito Militar",
+   "Direito Tributário exclusivamente"
+  ],
+  "correta": 0,
+  "explicacao": "Regimento Interno do STJ.",
+  "imagem": "imagens/JUR-q34237.png"
+ },
+ {
+  "id": "q34238",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Regimento Interno",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A Terceira Seção do STJ é especializada, em regra, em:",
+  "alternativas": [
+   "Direito Civil",
+   "Direito Administrativo",
+   "Direito Comercial",
+   "Direito Previdenciário exclusivamente",
+   "Direito Penal"
+  ],
+  "correta": 4,
+  "explicacao": "Regimento Interno do STJ."
+ },
+ {
+  "id": "q34239",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Regimento Interno",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "As Turmas de Direito Penal do STJ são, em regra:",
+  "alternativas": [
+   "a Primeira e a Segunda",
+   "a Quinta e a Sexta Turmas",
+   "a Terceira e a Quarta",
+   "a Primeira e a Sexta",
+   "a Segunda e a Terceira"
+  ],
+  "correta": 1,
+  "explicacao": "Regimento Interno do STJ."
+ },
+ {
+  "id": "q34240",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Regimento Interno",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O mandato do Presidente do STJ, pelo Regimento Interno, é de:",
+  "alternativas": [
+   "quatro anos, permitida uma reeleição",
+   "um ano, permitida a reeleição",
+   "cinco anos",
+   "dois anos, vedada a reeleição",
+   "tempo indeterminado"
+  ],
+  "correta": 3,
+  "explicacao": "Regimento Interno do STJ.",
+  "imagem": "imagens/JUR-q34240.png"
+ },
+ {
+  "id": "q34241",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Órgãos junto ao STJ",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O Conselho da Justiça Federal funciona junto ao:",
+  "alternativas": [
+   "STF",
+   "CNJ",
+   "STJ",
+   "Ministério da Justiça",
+   "TCU"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 105, parágrafo único, II, da CF."
+ },
+ {
+  "id": "q34242",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Órgãos junto ao STJ",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Ao Conselho da Justiça Federal cabe exercer, na forma da lei:",
+  "alternativas": [
+   "a supervisão administrativa e orçamentária da Justiça Federal de primeiro e segundo graus",
+   "o julgamento de recursos especiais",
+   "a nomeação de Ministros do STJ",
+   "o controle de constitucionalidade",
+   "a correição dos Tribunais de Justiça estaduais"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 105, parágrafo único, II, da CF."
+ },
+ {
+  "id": "q34243",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Órgãos junto ao STJ",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A Escola Nacional de Formação e Aperfeiçoamento de Magistrados (ENFAM) funciona junto ao:",
+  "alternativas": [
+   "STF",
+   "CNMP",
+   "Senado Federal",
+   "Ministério da Educação",
+   "STJ"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 105, parágrafo único, I, da CF.",
+  "imagem": "imagens/JUR-q34243.png"
+ },
+ {
+  "id": "q34244",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Órgãos junto ao STJ",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Cabe à ENFAM, entre outras funções:",
+  "alternativas": [
+   "julgar recursos repetitivos",
+   "regulamentar os cursos oficiais para ingresso e promoção na carreira da magistratura",
+   "nomear desembargadores",
+   "fiscalizar contas da União",
+   "editar súmulas vinculantes"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 105, parágrafo único, I, da CF."
+ },
+ {
+  "id": "q34245",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "CNJ",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O Corregedor Nacional de Justiça, integrante do CNJ, é:",
+  "alternativas": [
+   "um Ministro do STF",
+   "o Procurador-Geral da República",
+   "um desembargador eleito",
+   "um Ministro do STJ",
+   "o Advogado-Geral da União"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 103-B, §5º, da CF."
+ },
+ {
+  "id": "q34246",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Uniformização",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Os embargos de divergência no STJ visam uniformizar jurisprudência quando há divergência entre:",
+  "alternativas": [
+   "juízes de primeira instância",
+   "tribunais estaduais sobre lei local",
+   "Turmas, Seções ou Corte Especial do próprio STJ",
+   "órgãos do Poder Executivo",
+   "Turmas Recursais"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 1.043 do CPC.",
+  "imagem": "imagens/JUR-q34246.png"
+ },
+ {
+  "id": "q34247",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Uniformização",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O prazo dos embargos de divergência é de:",
+  "alternativas": [
+   "15 dias úteis",
+   "5 dias corridos",
+   "10 dias úteis",
+   "30 dias corridos",
+   "48 horas"
+  ],
+  "correta": 0,
+  "explicacao": "Arts. 219 e 1.003, §5º, do CPC."
+ },
+ {
+  "id": "q34248",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Uniformização",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "No incidente de assunção de competência (art. 947 do CPC), o julgamento colegiado pode ocorrer quando a questão de direito for relevante e:",
+  "alternativas": [
+   "houver apenas interesse de uma parte",
+   "a matéria for exclusivamente fática",
+   "já existir súmula vinculante idêntica",
+   "o processo tramitar em segredo",
+   "houver grande repercussão social, sem repetição em múltiplos processos"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 947, caput, do CPC."
+ },
+ {
+  "id": "q34249",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recursos repetitivos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "No julgamento de recursos especiais repetitivos, a afetação de recursos representativos da controvérsia é prevista no:",
+  "alternativas": [
+   "art. 5º da CF",
+   "art. 1.036 do CPC",
+   "Código Penal",
+   "Regimento do Senado",
+   "art. 37 da CF"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 1.036 do CPC.",
+  "imagem": "imagens/JUR-q34249.png"
+ },
+ {
+  "id": "q34250",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recursos repetitivos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A tese firmada em recurso especial repetitivo deve ser observada, em regra:",
+  "alternativas": [
+   "apenas pelas partes do recurso paradigma",
+   "somente pelo tribunal de origem",
+   "apenas se houver lei municipal",
+   "pelos juízes e tribunais, conforme o art. 927 do CPC",
+   "somente em processos futuros criminais"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 927, III, do CPC."
+ },
+ {
+  "id": "q34251",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Reclamação",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Pelo art. 988 do CPC, a reclamação pode ser proposta para garantir a autoridade de decisão do:",
+  "alternativas": [
+   "juiz de paz",
+   "tribunal de contas municipal",
+   "STJ",
+   "órgão administrativo local",
+   "juizado especial apenas"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 988, II, do CPC."
+ },
+ {
+  "id": "q34252",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Reclamação",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "É inadmissível reclamação, segundo o art. 988, §5º, do CPC:",
+  "alternativas": [
+   "após o trânsito em julgado da decisão reclamada",
+   "antes da citação",
+   "em matéria federal",
+   "contra acórdão de TJ",
+   "para preservar competência do STJ"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 988, §5º, I, do CPC.",
+  "imagem": "imagens/JUR-q34252.png"
+ },
+ {
+  "id": "q34253",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Competência",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O STJ tem sede na Capital Federal e jurisdição em:",
+  "alternativas": [
+   "apenas no DF",
+   "apenas na Região Centro-Oeste",
+   "capitais dos Estados",
+   "somente na Justiça Federal",
+   "todo o território nacional"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 92, §2º, da CF."
+ },
+ {
+  "id": "q34254",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Competência",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O STJ é órgão do Poder Judiciário previsto no art. 92 da CF, inciso:",
+  "alternativas": [
+   "I",
+   "II",
+   "III",
+   "IV",
+   "VII"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 92, II, da CF; o I é o STF."
+ },
+ {
+  "id": "q34255",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recurso especial",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Questão exclusivamente constitucional decidida por TJ deve ser impugnada, em regra, por:",
+  "alternativas": [
+   "recurso especial ao STJ",
+   "reclamação ao CNJ",
+   "agravo de instrumento",
+   "recurso extraordinário ao STF",
+   "embargos de divergência"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 102, III, da CF.",
+  "imagem": "imagens/JUR-q34255.png"
+ },
+ {
+  "id": "q34256",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Uniformização",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "As súmulas do STJ, diferentemente das súmulas vinculantes do STF:",
+  "alternativas": [
+   "obrigam a Administração como lei",
+   "podem revogar lei federal",
+   "não têm efeito vinculante geral previsto no art. 103-A da CF",
+   "são aprovadas pelo Senado",
+   "têm força de emenda constitucional"
+  ],
+  "correta": 2,
+  "explicacao": "O efeito vinculante do art. 103-A é das súmulas do STF."
+ },
+ {
+  "id": "q34257",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Deslocamento de competência",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "No incidente de deslocamento de competência para a Justiça Federal (grave violação de direitos humanos), a suscitação cabe ao Procurador-Geral da República perante o:",
+  "alternativas": [
+   "STJ",
+   "STF",
+   "CNJ",
+   "TRF local",
+   "Senado"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 109, §5º, da CF."
+ },
+ {
+  "id": "q34258",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Competência originária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Compete ao STJ julgar, nos crimes comuns, os membros dos:",
+  "alternativas": [
+   "tribunais do júri",
+   "conselhos tutelares",
+   "tribunais de contas municipais apenas",
+   "juizados especiais",
+   "Tribunais Regionais do Trabalho e dos Tribunais Regionais Eleitorais"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 105, I, a, da CF.",
+  "imagem": "imagens/JUR-q34258.png"
+ },
+ {
+  "id": "q34259",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Regimento Interno",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A Corte Especial do STJ é presidida pelo:",
+  "alternativas": [
+   "Ministro mais novo",
+   "Presidente do Tribunal",
+   "Corregedor Nacional de Justiça",
+   "Procurador-Geral da República",
+   "Vice-Presidente em todos os casos"
+  ],
+  "correta": 1,
+  "explicacao": "Regimento Interno do STJ."
+ },
+ {
+  "id": "q34260",
+  "materia": "STJ: Competência e Regimento Interno",
+  "assunto": "Recurso especial",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "No recurso especial fundado em divergência jurisprudencial, o recorrente deve demonstrar a divergência mediante:",
+  "alternativas": [
+   "mera transcrição de ementas sem comparação",
+   "declaração do advogado",
+   "pesquisa de opinião",
+   "cotejo analítico entre acórdão recorrido e paradigma",
+   "certidão de trânsito em julgado apenas"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 1.029, §1º, do CPC."
+ },
+ {
+  "id": "q34261",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Pessoas",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A personalidade civil da pessoa natural começa:",
+  "alternativas": [
+   "da concepção em todos os efeitos patrimoniais",
+   "aos 18 anos",
+   "do nascimento com vida",
+   "do registro de nascimento",
+   "da maioridade penal"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 2º do Código Civil.",
+  "imagem": "imagens/JUR-q34261.png"
+ },
+ {
+  "id": "q34262",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Pessoas",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São absolutamente incapazes, após o Estatuto da Pessoa com Deficiência, apenas:",
+  "alternativas": [
+   "os menores de 16 anos",
+   "as pessoas com deficiência em qualquer caso",
+   "os pródigos",
+   "os ébrios habituais",
+   "os maiores de 70 anos"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 3º do CC, com redação da Lei 13.146/2015."
+ },
+ {
+  "id": "q34263",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Pessoas",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A maioridade civil é atingida aos:",
+  "alternativas": [
+   "16 anos",
+   "21 anos",
+   "14 anos",
+   "25 anos",
+   "18 anos completos"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 5º do CC."
+ },
+ {
+  "id": "q34264",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Pessoas",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A emancipação voluntária dos pais exige que o menor tenha:",
+  "alternativas": [
+   "14 anos",
+   "16 anos completos",
+   "12 anos",
+   "18 anos",
+   "15 anos"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 5º, parágrafo único, I, do CC.",
+  "imagem": "imagens/JUR-q34264.png"
+ },
+ {
+  "id": "q34265",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Pessoas",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O domicílio da pessoa natural é o lugar onde ela estabelece:",
+  "alternativas": [
+   "apenas endereço para correspondência",
+   "local de trabalho temporário",
+   "cidade natal",
+   "residência com ânimo definitivo",
+   "local de votação"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 70 do CC."
+ },
+ {
+  "id": "q34266",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Bens",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São bens imóveis o solo e tudo quanto se lhe incorporar:",
+  "alternativas": [
+   "apenas por escritura pública",
+   "somente se houver registro de veículo",
+   "natural ou artificialmente",
+   "apenas construções comerciais",
+   "somente bens da União"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 79 do CC."
+ },
+ {
+  "id": "q34267",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Bens",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São bens públicos de uso comum do povo, por exemplo:",
+  "alternativas": [
+   "rios, mares, estradas, ruas e praças",
+   "prédios de repartições",
+   "terras devolutas em regra",
+   "bens de autarquia afetados ao serviço",
+   "dinheiro em caixa do Tesouro"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 99, I, do CC.",
+  "imagem": "imagens/JUR-q34267.png"
+ },
+ {
+  "id": "q34268",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Bens",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Os bens públicos dominicais podem ser alienados:",
+  "alternativas": [
+   "livremente por qualquer servidor",
+   "nunca, em hipótese alguma",
+   "apenas por doação a particulares",
+   "sem lei, por decreto verbal",
+   "observadas as exigências da lei"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 101 do CC."
+ },
+ {
+  "id": "q34269",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Negócio jurídico",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São requisitos de validade do negócio jurídico:",
+  "alternativas": [
+   "apenas vontade das partes",
+   "agente capaz, objeto lícito, possível, determinado ou determinável e forma prescrita ou não defesa em lei",
+   "registro em cartório sempre",
+   "presença de duas testemunhas sempre",
+   "homologação judicial sempre"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 104 do CC."
+ },
+ {
+  "id": "q34270",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Negócio jurídico",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O erro substancial pode ensejar:",
+  "alternativas": [
+   "nulidade absoluta sempre",
+   "inexistência do agente",
+   "prescrição imediata",
+   "anulação do negócio jurídico",
+   "rescisão penal"
+  ],
+  "correta": 3,
+  "explicacao": "Arts. 138 e 171, II, do CC.",
+  "imagem": "imagens/JUR-q34270.png"
+ },
+ {
+  "id": "q34271",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Prescrição",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "(Questão de revisão para o STJ) A prescrição extingue:",
+  "alternativas": [
+   "o direito em si em todos os casos",
+   "a personalidade",
+   "a pretensão, pelo decurso do prazo legal",
+   "o bem objeto do contrato",
+   "a capacidade civil"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 189 do CC."
+ },
+ {
+  "id": "q34272",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Prescrição",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "(Questão de revisão para o STJ) O prazo geral de prescrição no Código Civil é de:",
+  "alternativas": [
+   "10 anos",
+   "3 anos",
+   "5 anos",
+   "20 anos",
+   "1 ano"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 205 do CC."
+ },
+ {
+  "id": "q34273",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Prescrição",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Prescreve em 3 anos a pretensão de reparação civil, segundo o art. 206, §3º, V, do CC, ressalvadas hipóteses especiais como:",
+  "alternativas": [
+   "a de alimentos, de 30 anos",
+   "a tributária, de 10 anos",
+   "a penal, de 2 anos",
+   "a trabalhista, de 8 anos",
+   "a do Código de Defesa do Consumidor, de 5 anos"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 206, §3º, V, do CC; art. 27 do CDC.",
+  "imagem": "imagens/JUR-q34273.png"
+ },
+ {
+  "id": "q34274",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Obrigações",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Na obrigação de dar coisa certa, se a coisa se perde sem culpa do devedor antes da tradição:",
+  "alternativas": [
+   "o devedor paga o dobro",
+   "resolve-se a obrigação para ambas as partes",
+   "o credor perde o direito a restituição do que pagou",
+   "há prisão civil",
+   "o contrato vira doação"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 234 do CC."
+ },
+ {
+  "id": "q34275",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Obrigações",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A solidariedade nas obrigações:",
+  "alternativas": [
+   "presume-se sempre",
+   "existe só entre cônjuges",
+   "depende de registro imobiliário",
+   "não se presume; resulta da lei ou da vontade das partes",
+   "é proibida"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 265 do CC."
+ },
+ {
+  "id": "q34276",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Obrigações",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O pagamento feito de boa-fé ao credor putativo é:",
+  "alternativas": [
+   "nulo sempre",
+   "anulável pelo devedor apenas",
+   "válido, ainda que depois se prove não era credor",
+   "ineficaz perante todos",
+   "crime de apropriação"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 309 do CC.",
+  "imagem": "imagens/JUR-q34276.png"
+ },
+ {
+  "id": "q34277",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Obrigações",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A compensação legal exige dívidas:",
+  "alternativas": [
+   "líquidas, vencidas e de coisas fungíveis",
+   "ilíquidas e futuras",
+   "de fazer personalíssimo",
+   "penais",
+   "tributárias apenas"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 369 do CC."
+ },
+ {
+  "id": "q34278",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Obrigações",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A novação extingue a obrigação anterior mediante:",
+  "alternativas": [
+   "simples prorrogação de prazo",
+   "pagamento parcial",
+   "perdão verbal de juros",
+   "compensação automática",
+   "criação de nova obrigação que a substitui"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 360 do CC."
+ },
+ {
+  "id": "q34279",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Contratos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O contrato de compra e venda, em regra, aperfeiçoa-se quando as partes acordam sobre:",
+  "alternativas": [
+   "a entrega e o registro",
+   "o objeto e o preço",
+   "a escritura e a posse",
+   "o pagamento integral",
+   "a tradição da coisa"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 482 do CC.",
+  "imagem": "imagens/JUR-q34279.png"
+ },
+ {
+  "id": "q34280",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Contratos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Na compra e venda de imóvel, a transferência da propriedade entre vivos ocorre, em regra:",
+  "alternativas": [
+   "com a assinatura do contrato particular",
+   "com a entrega das chaves",
+   "com o pagamento da primeira parcela",
+   "com o registro do título no Registro de Imóveis",
+   "com a escritura sem registro"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 1.245 do CC."
+ },
+ {
+  "id": "q34281",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Contratos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Os vícios redibitórios dizem respeito a defeitos ocultos que tornam a coisa:",
+  "alternativas": [
+   "mais valiosa",
+   "pública",
+   "imprópria ao uso ou diminuem-lhe o valor",
+   "inalienável por lei",
+   "objeto de crime"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 441 do CC."
+ },
+ {
+  "id": "q34282",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Contratos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A evicção é a perda da coisa em razão de:",
+  "alternativas": [
+   "sentença judicial que a atribui a terceiro com direito anterior",
+   "desgaste natural",
+   "furto",
+   "incêndio sem culpa",
+   "desvalorização de mercado"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 447 do CC.",
+  "imagem": "imagens/JUR-q34282.png"
+ },
+ {
+  "id": "q34283",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Contratos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "(Questão de revisão para o STJ) O contrato de doação de bem imóvel de valor superior ao limite legal exige:",
+  "alternativas": [
+   "apenas acordo verbal",
+   "registro de veículo",
+   "homologação do CNJ",
+   "testemunhas do cartório eleitoral",
+   "escritura pública"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 541 do CC."
+ },
+ {
+  "id": "q34284",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Contratos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A fiança deve ser prestada por:",
+  "alternativas": [
+   "acordo verbal presumido",
+   "escrito, não admitindo interpretação extensiva",
+   "mensagem informal sempre válida sem assinatura",
+   "decisão judicial de ofício",
+   "ato do credor"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 819 do CC."
+ },
+ {
+  "id": "q34285",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Contratos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "No mútuo de coisa fungível, o mutuário deve restituir:",
+  "alternativas": [
+   "a mesma coisa individualizada",
+   "apenas metade",
+   "bem imóvel equivalente",
+   "coisa do mesmo gênero, qualidade e quantidade",
+   "nada, pois é gratuito sempre"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 586 do CC.",
+  "imagem": "imagens/JUR-q34285.png"
+ },
+ {
+  "id": "q34286",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Contratos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O comodato é empréstimo gratuito de coisa:",
+  "alternativas": [
+   "fungível consumível",
+   "pública de uso comum",
+   "não fungível",
+   "futura inexistente",
+   "penhorada"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 579 do CC."
+ },
+ {
+  "id": "q34287",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Responsabilidade civil",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Quem, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem comete:",
+  "alternativas": [
+   "ato ilícito",
+   "crime necessariamente",
+   "infração tributária",
+   "ato administrativo válido",
+   "negócio jurídico nulo"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 186 do CC."
+ },
+ {
+  "id": "q34288",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Responsabilidade civil",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A responsabilidade civil objetiva, no CC, ocorre nos casos especificados em lei ou quando a atividade normalmente desenvolvida implicar:",
+  "alternativas": [
+   "lucro elevado",
+   "interesse público",
+   "contrato escrito",
+   "culpa grave comprovada",
+   "risco para os direitos de outrem"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 927, parágrafo único, do CC.",
+  "imagem": "imagens/JUR-q34288.png"
+ },
+ {
+  "id": "q34289",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Responsabilidade civil",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O dano exclusivamente moral é indenizável porque a CF assegura indenização por dano:",
+  "alternativas": [
+   "apenas patrimonial",
+   "material, moral ou à imagem",
+   "somente estético",
+   "tributário",
+   "eleitoral"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 5º, V e X, da CF."
+ },
+ {
+  "id": "q34290",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Responsabilidade civil",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Os pais respondem pelos atos ilícitos dos filhos menores que estiverem sob sua autoridade e em sua companhia, tratando-se de responsabilidade:",
+  "alternativas": [
+   "sempre excluída",
+   "apenas penal",
+   "dependente de condenação criminal",
+   "objetiva, nos termos do art. 933 do CC",
+   "limitada a dano moral"
+  ],
+  "correta": 3,
+  "explicacao": "Arts. 932, I, e 933 do CC."
+ },
+ {
+  "id": "q34291",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Família",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O casamento civil pode ser dissolvido pelo:",
+  "alternativas": [
+   "desquite apenas",
+   "abandono por 30 dias",
+   "divórcio",
+   "acordo verbal",
+   "registro em cartório eleitoral"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 226, §6º, da CF.",
+  "imagem": "imagens/JUR-q34291.png"
+ },
+ {
+  "id": "q34292",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Família",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "No regime da comunhão parcial, comunicam-se os bens:",
+  "alternativas": [
+   "adquiridos na constância do casamento, com exceções legais",
+   "anteriores ao casamento em regra",
+   "recebidos por herança em regra",
+   "de uso pessoal sempre",
+   "doados com cláusula de incomunicabilidade"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 1.658 do CC."
+ },
+ {
+  "id": "q34293",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Família",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A guarda compartilhada, no CC, é a regra quando:",
+  "alternativas": [
+   "um genitor residir em outra cidade sempre impede",
+   "houver litígio, é proibida",
+   "a criança tiver menos de 12 anos, é vedada",
+   "apenas se houver pensão",
+   "não houver acordo e ambos os genitores estiverem aptos, ressalvadas exceções"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 1.584, §2º, do CC."
+ },
+ {
+  "id": "q34294",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Família",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Os alimentos devem ser fixados na proporção das:",
+  "alternativas": [
+   "rendas do juiz",
+   "necessidades do reclamante e dos recursos da pessoa obrigada",
+   "despesas do Estado",
+   "metade do salário mínimo sempre",
+   "necessidades apenas, sem olhar recursos"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 1.694, §1º, do CC.",
+  "imagem": "imagens/JUR-q34294.png"
+ },
+ {
+  "id": "q34295",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Sucessões",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Aberta a sucessão, a herança transmite-se, desde logo:",
+  "alternativas": [
+   "ao Estado",
+   "ao inventariante como proprietário",
+   "apenas após partilha registrada",
+   "aos herdeiros legítimos e testamentários",
+   "ao cônjuge sobrevivente exclusivamente"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 1.784 do CC (princípio da saisine)."
+ },
+ {
+  "id": "q34296",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Sucessões",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "(Questão de revisão para o STJ) São herdeiros necessários:",
+  "alternativas": [
+   "irmãos e sobrinhos",
+   "tios e primos",
+   "descendentes, ascendentes e cônjuge",
+   "apenas descendentes",
+   "apenas cônjuge"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 1.845 do CC."
+ },
+ {
+  "id": "q34297",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Sucessões",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A legítima corresponde, em regra, à:",
+  "alternativas": [
+   "metade dos bens da herança",
+   "totalidade da herança",
+   "terça parte",
+   "quarta parte",
+   "parte disponível apenas"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 1.846 do CC.",
+  "imagem": "imagens/JUR-q34297.png"
+ },
+ {
+  "id": "q34298",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Direitos reais",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A propriedade presume-se plena e exclusiva até prova em contrário, e o proprietário pode:",
+  "alternativas": [
+   "impedir qualquer função social",
+   "alienar bem público",
+   "excluir fiscalização legal",
+   "impedir desapropriação em qualquer caso",
+   "usar, gozar e dispor da coisa, e reavê-la de quem injustamente a possua"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 1.228 do CC."
+ },
+ {
+  "id": "q34299",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Direitos reais",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O usucapião extraordinário de imóvel exige posse mansa e pacífica, sem interrupção nem oposição, por:",
+  "alternativas": [
+   "5 anos sempre",
+   "15 anos, reduzíveis a 10 nas hipóteses legais",
+   "2 anos",
+   "30 anos",
+   "1 ano"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 1.238 do CC."
+ },
+ {
+  "id": "q34300",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Processo civil",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O processo civil começa por iniciativa da parte e se desenvolve por:",
+  "alternativas": [
+   "iniciativa exclusiva do juiz",
+   "ordem do Ministério Público sempre",
+   "decisão administrativa",
+   "impulso oficial, salvo exceções legais",
+   "sorteio"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 2º do CPC.",
+  "imagem": "imagens/JUR-q34300.png"
+ },
+ {
+  "id": "q34301",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Processo civil",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A jurisdição civil é exercida pelos juízes e tribunais em todo o território nacional, conforme o CPC e:",
+  "alternativas": [
+   "apenas regimentos internos",
+   "costumes locais",
+   "a CF e as leis de organização judiciária",
+   "decisões do CNJ exclusivamente",
+   "lei municipal"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 16 do CPC."
+ },
+ {
+  "id": "q34302",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Processo civil",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "É pressuposto processual de validade, entre outros:",
+  "alternativas": [
+   "capacidade processual das partes",
+   "existência de dano moral",
+   "valor da causa superior a 100 salários",
+   "presença de advogado da União",
+   "audiência prévia obrigatória em todos os casos"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 17 e seguintes do CPC tratam de condições e pressupostos."
+ },
+ {
+  "id": "q34303",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Processo civil",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O interesse processual e a legitimidade são, no CPC vigente, requisitos para:",
+  "alternativas": [
+   "ser juiz",
+   "exercer advocacia",
+   "registrar imóvel",
+   "votar",
+   "postular em juízo"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 17 do CPC.",
+  "imagem": "imagens/JUR-q34303.png"
+ },
+ {
+  "id": "q34304",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Processo civil",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A citação válida, ainda que ordenada por juízo incompetente:",
+  "alternativas": [
+   "anula o processo automaticamente",
+   "induz litispendência e torna prevento o juízo",
+   "extingue a pretensão",
+   "dispensa contestação",
+   "transfere a propriedade"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 240 do CPC."
+ },
+ {
+  "id": "q34305",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Processo civil",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O prazo para contestar, no procedimento comum, é de:",
+  "alternativas": [
+   "5 dias corridos",
+   "30 dias corridos",
+   "10 dias úteis",
+   "15 dias úteis, em regra",
+   "48 horas"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 335 do CPC."
+ },
+ {
+  "id": "q34306",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Tutela provisória",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "(Questão de revisão para o STJ) A tutela de urgência será concedida quando houver elementos que evidenciem:",
+  "alternativas": [
+   "certeza absoluta do direito",
+   "apenas pedido da parte",
+   "probabilidade do direito e perigo de dano ou risco ao resultado útil do processo",
+   "trânsito em julgado",
+   "confissão do réu"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 300 do CPC.",
+  "imagem": "imagens/JUR-q34306.png"
+ },
+ {
+  "id": "q34307",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Tutela provisória",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A tutela de evidência pode ser concedida independentemente de demonstração de perigo de dano, nas hipóteses do:",
+  "alternativas": [
+   "art. 311 do CPC",
+   "art. 5º do CP",
+   "art. 37 da CF",
+   "Código Tributário",
+   "Regimento do STJ apenas"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 311 do CPC."
+ },
+ {
+  "id": "q34308",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Tutela provisória",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A tutela antecipada antecedente, se não houver recurso contra a decisão que a concede e o réu não a impugnar adequadamente, pode tornar-se:",
+  "alternativas": [
+   "definitiva como coisa julgada material imediata",
+   "nula",
+   "penal",
+   "tributária",
+   "estável, nos termos do art. 304 do CPC"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 304 do CPC."
+ },
+ {
+  "id": "q34309",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Sentença",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Extingue o processo sem resolução de mérito a decisão que:",
+  "alternativas": [
+   "acolhe o pedido",
+   "reconhece a ausência de legitimidade ou de interesse processual",
+   "rejeita o pedido",
+   "homologa transação sobre o mérito",
+   "reconhece decadência"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 485, VI, do CPC; decadência resolve o mérito (art. 487, II).",
+  "imagem": "imagens/JUR-q34309.png"
+ },
+ {
+  "id": "q34310",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Sentença",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Há resolução de mérito quando o juiz:",
+  "alternativas": [
+   "indefere a inicial por inépcia",
+   "extingue por abandono",
+   "reconhece ausência de pressuposto",
+   "acolhe ou rejeita o pedido formulado na ação ou reconvenção",
+   "determina arquivamento provisório"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 487, I, do CPC."
+ },
+ {
+  "id": "q34311",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Coisa julgada",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "(Questão de revisão para o STJ) A coisa julgada material torna imutável e indiscutível a decisão de mérito:",
+  "alternativas": [
+   "ainda pendente de apelação",
+   "interlocutória simples",
+   "não mais sujeita a recurso",
+   "de mero expediente",
+   "administrativa"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 502 do CPC."
+ },
+ {
+  "id": "q34312",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Recursos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O prazo geral para interpor recursos no CPC, ressalvadas exceções, é de:",
+  "alternativas": [
+   "15 dias úteis",
+   "5 dias úteis",
+   "10 dias corridos",
+   "30 dias úteis",
+   "2 dias"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 1.003, §5º, do CPC.",
+  "imagem": "imagens/JUR-q34312.png"
+ },
+ {
+  "id": "q34313",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Recursos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Os embargos de declaração devem ser opostos no prazo de:",
+  "alternativas": [
+   "15 dias úteis",
+   "10 dias corridos",
+   "30 dias",
+   "48 horas",
+   "5 dias úteis"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 1.023 do CPC."
+ },
+ {
+  "id": "q34314",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Recursos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Os embargos de declaração servem para esclarecer obscuridade, eliminar contradição, suprir omissão ou:",
+  "alternativas": [
+   "reexaminar prova livremente",
+   "corrigir erro material",
+   "substituir apelação",
+   "criar novo pedido",
+   "anular lei"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 1.022 do CPC."
+ },
+ {
+  "id": "q34315",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Recursos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A apelação é o recurso cabível contra:",
+  "alternativas": [
+   "decisão interlocutória em regra",
+   "despacho de mero expediente",
+   "acórdão do STJ",
+   "sentença",
+   "ato do escrivão"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 1.009 do CPC.",
+  "imagem": "imagens/JUR-q34315.png"
+ },
+ {
+  "id": "q34316",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Recursos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O agravo de instrumento cabe contra decisões interlocutórias previstas:",
+  "alternativas": [
+   "em qualquer despacho",
+   "apenas contra sentença",
+   "no art. 1.015 do CPC",
+   "contra acórdão do STF",
+   "contra ato administrativo"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 1.015 do CPC."
+ },
+ {
+  "id": "q34317",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Recursos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Decisão interlocutória que versa sobre tutela provisória é impugnável por:",
+  "alternativas": [
+   "agravo de instrumento",
+   "apelação",
+   "embargos de divergência",
+   "recurso especial diretamente",
+   "reclamação necessariamente"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 1.015, I, do CPC."
+ },
+ {
+  "id": "q34318",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Recursos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O recurso adesivo é cabível, entre outros, em:",
+  "alternativas": [
+   "agravo de instrumento apenas",
+   "embargos de declaração",
+   "habeas corpus",
+   "mandado de segurança",
+   "apelação, recurso especial e recurso extraordinário"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 997, §2º, do CPC.",
+  "imagem": "imagens/JUR-q34318.png"
+ },
+ {
+  "id": "q34319",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Cumprimento de sentença",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "No cumprimento de sentença que reconhece obrigação de pagar quantia certa, o executado é intimado para pagar em:",
+  "alternativas": [
+   "5 dias corridos",
+   "15 dias úteis",
+   "30 dias corridos",
+   "10 dias úteis",
+   "48 horas"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 523 do CPC."
+ },
+ {
+  "id": "q34320",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Cumprimento de sentença",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Não pago o débito no prazo do art. 523 do CPC, o montante é acrescido de multa de:",
+  "alternativas": [
+   "20% e honorários de 20%",
+   "5% apenas",
+   "50%",
+   "10% e honorários advocatícios de 10%",
+   "juros de 12% ao mês"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 523, §1º, do CPC."
+ },
+ {
+  "id": "q34321",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Cumprimento de sentença",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A impugnação ao cumprimento de sentença pode ser apresentada no prazo de:",
+  "alternativas": [
+   "5 dias",
+   "30 dias corridos",
+   "15 dias úteis após o prazo de pagamento voluntário",
+   "10 dias",
+   "1 ano"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 525 do CPC.",
+  "imagem": "imagens/JUR-q34321.png"
+ },
+ {
+  "id": "q34322",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Execução",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "(Questão de revisão para o STJ) São títulos executivos extrajudiciais, entre outros:",
+  "alternativas": [
+   "cheque, nota promissória e escritura pública de confissão de dívida",
+   "sentença condenatória transitada",
+   "acórdão do STJ",
+   "decisão interlocutória",
+   "despacho inicial"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 784 do CPC."
+ },
+ {
+  "id": "q34323",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Execução",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Na execução por quantia certa, o executado é citado para pagar em:",
+  "alternativas": [
+   "15 dias úteis",
+   "5 dias corridos",
+   "30 dias",
+   "10 dias",
+   "3 dias úteis"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 829 do CPC."
+ },
+ {
+  "id": "q34324",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Execução",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São absolutamente impenhoráveis, em regra:",
+  "alternativas": [
+   "imóveis de luxo",
+   "os vencimentos e salários, ressalvadas exceções legais",
+   "veículos de coleção",
+   "ações de empresa",
+   "joias de alto valor"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 833, IV, do CPC.",
+  "imagem": "imagens/JUR-q34324.png"
+ },
+ {
+  "id": "q34325",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Execução",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O bem de família legal é, em regra:",
+  "alternativas": [
+   "sempre penhorável",
+   "penhorável apenas por dívida de cartão",
+   "alienável pelo credor sem processo",
+   "impenhorável, ressalvadas exceções da Lei 8.009/1990",
+   "propriedade do Estado"
+  ],
+  "correta": 3,
+  "explicacao": "Lei 8.009/1990."
+ },
+ {
+  "id": "q34326",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Processo civil",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A audiência de conciliação ou mediação, no procedimento comum, só não se realiza se:",
+  "alternativas": [
+   "o autor pedir",
+   "o réu faltar uma vez",
+   "ambas as partes manifestarem desinteresse ou não se admitir autocomposição",
+   "o valor for baixo",
+   "houver advogado"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 334, §4º, do CPC."
+ },
+ {
+  "id": "q34327",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Processo civil",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O juiz deve tentar, a qualquer tempo, conciliar as partes, conforme o princípio da:",
+  "alternativas": [
+   "promoção da solução consensual dos conflitos",
+   "oficialidade penal",
+   "publicidade absoluta sem exceções",
+   "imutabilidade da demanda",
+   "irrecorribilidade"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 3º, §3º, do CPC.",
+  "imagem": "imagens/JUR-q34327.png"
+ },
+ {
+  "id": "q34328",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Processo civil",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A gratuidade da justiça pode ser requerida pela pessoa natural ou jurídica com insuficiência de recursos, nos termos do:",
+  "alternativas": [
+   "art. 5º do CP",
+   "CTN",
+   "Regimento Interno do Senado",
+   "art. 37 da CF apenas",
+   "art. 98 do CPC"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 98 do CPC."
+ },
+ {
+  "id": "q34329",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Processo civil",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A incompetência absoluta pode ser alegada:",
+  "alternativas": [
+   "apenas na contestação, sob pena de preclusão",
+   "em qualquer tempo e grau de jurisdição, devendo ser declarada de ofício",
+   "somente em recurso especial",
+   "apenas pelo Ministério Público",
+   "nunca de ofício"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 64, §1º, do CPC."
+ },
+ {
+  "id": "q34330",
+  "materia": "Direito Civil e Processual Civil",
+  "assunto": "Processo civil",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A incompetência relativa deve ser alegada:",
+  "alternativas": [
+   "a qualquer tempo",
+   "de ofício sempre",
+   "em embargos de declaração apenas",
+   "como questão preliminar de contestação",
+   "após a sentença"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 64 do CPC.",
+  "imagem": "imagens/JUR-q34330.png"
+ },
+ {
+  "id": "q34331",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Princípios",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal: trata-se do princípio da:",
+  "alternativas": [
+   "retroatividade benéfica apenas",
+   "insignificância",
+   "legalidade (reserva legal)",
+   "territorialidade",
+   "individualização da pena"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 5º, XXXIX, da CF e art. 1º do CP."
+ },
+ {
+  "id": "q34332",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Lei penal",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A lei penal mais benéfica:",
+  "alternativas": [
+   "retroage para beneficiar o réu",
+   "nunca retroage",
+   "retroage apenas antes da denúncia",
+   "aplica-se só a crimes hediondos",
+   "depende de decreto presidencial"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 5º, XL, da CF e art. 2º do CP."
+ },
+ {
+  "id": "q34333",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Lei penal",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Considera-se praticado o crime no momento:",
+  "alternativas": [
+   "do resultado apenas",
+   "da descoberta pela polícia",
+   "da denúncia",
+   "da sentença",
+   "da ação ou omissão, ainda que outro seja o momento do resultado"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 4º do CP (teoria da atividade).",
+  "imagem": "imagens/JUR-q34333.png"
+ },
+ {
+  "id": "q34334",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Crime",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Crime doloso é aquele em que o agente:",
+  "alternativas": [
+   "agiu com imprudência apenas",
+   "quis o resultado ou assumiu o risco de produzi-lo",
+   "não previu resultado previsível",
+   "foi coagido irresistivelmente",
+   "agiu em legítima defesa"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 18, I, do CP."
+ },
+ {
+  "id": "q34335",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Crime",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Crime culposo exige, em regra, previsão legal expressa e decorre de:",
+  "alternativas": [
+   "dolo eventual sempre",
+   "intenção de matar",
+   "erro de proibição inevitável",
+   "imprudência, negligência ou imperícia",
+   "coação moral irresistível"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 18, II, e parágrafo único, do CP."
+ },
+ {
+  "id": "q34336",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Crime",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A tentativa ocorre quando, iniciada a execução, o crime não se consuma por:",
+  "alternativas": [
+   "desistência voluntária",
+   "arrependimento eficaz",
+   "circunstâncias alheias à vontade do agente",
+   "impossibilidade absoluta do objeto sempre",
+   "erro de tipo"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 14, II, do CP.",
+  "imagem": "imagens/JUR-q34336.png"
+ },
+ {
+  "id": "q34337",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Crime",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Na desistência voluntária e no arrependimento eficaz, o agente responde:",
+  "alternativas": [
+   "só pelos atos já praticados",
+   "pelo crime consumado",
+   "pela tentativa sempre",
+   "por crime impossível",
+   "por contravenção apenas"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 15 do CP."
+ },
+ {
+  "id": "q34338",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Excludentes",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São causas excludentes de ilicitude:",
+  "alternativas": [
+   "erro de proibição e coação",
+   "menoridade e doença mental",
+   "prescrição e anistia",
+   "perdão do ofendido em qualquer crime",
+   "legítima defesa, estado de necessidade, estrito cumprimento do dever legal e exercício regular de direito"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 23 do CP."
+ },
+ {
+  "id": "q34339",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Excludentes",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Age em legítima defesa quem, usando moderadamente dos meios necessários, repele:",
+  "alternativas": [
+   "agressão passada já encerrada",
+   "injusta agressão, atual ou iminente, a direito seu ou de outrem",
+   "ofensa verbal futura incerta",
+   "decisão judicial válida",
+   "ordem legal de prisão"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 25 do CP.",
+  "imagem": "imagens/JUR-q34339.png"
+ },
+ {
+  "id": "q34340",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Imputabilidade",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São penalmente inimputáveis os menores de:",
+  "alternativas": [
+   "16 anos",
+   "14 anos",
+   "21 anos",
+   "18 anos",
+   "12 anos"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 27 do CP e art. 228 da CF."
+ },
+ {
+  "id": "q34341",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Imputabilidade",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "É isento de pena o agente que, por doença mental, era ao tempo da ação:",
+  "alternativas": [
+   "parcialmente capaz apenas",
+   "embriagado voluntariamente",
+   "inteiramente incapaz de entender o caráter ilícito ou de determinar-se",
+   "em erro de tipo",
+   "menor de 21 anos"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 26 do CP."
+ },
+ {
+  "id": "q34342",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Erro",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O erro sobre elemento constitutivo do tipo legal exclui:",
+  "alternativas": [
+   "o dolo, podendo subsistir culpa se prevista",
+   "a ilicitude sempre",
+   "a punibilidade em qualquer caso",
+   "a prescrição",
+   "a competência"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 20 do CP.",
+  "imagem": "imagens/JUR-q34342.png"
+ },
+ {
+  "id": "q34343",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Penas",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São penas privativas de liberdade no CP:",
+  "alternativas": [
+   "prisão simples apenas para crimes",
+   "trabalhos forçados",
+   "banimento",
+   "pena de morte em regra",
+   "reclusão e detenção"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 33 do CP; art. 5º, XLVII, da CF veda várias penas."
+ },
+ {
+  "id": "q34344",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Penas",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A pena de reclusão deve ser cumprida inicialmente em regime:",
+  "alternativas": [
+   "sempre aberto",
+   "fechado, semiaberto ou aberto, conforme o caso",
+   "sempre semiaberto",
+   "domiciliar apenas",
+   "de livramento imediato"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 33 do CP."
+ },
+ {
+  "id": "q34345",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Penas",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São penas restritivas de direitos, entre outras:",
+  "alternativas": [
+   "reclusão",
+   "detenção",
+   "prisão simples",
+   "prestação de serviços à comunidade e limitação de fim de semana",
+   "multa apenas"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 43 do CP.",
+  "imagem": "imagens/JUR-q34345.png"
+ },
+ {
+  "id": "q34346",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Penas",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A multa, no CP, é calculada em:",
+  "alternativas": [
+   "salários mínimos fixos sempre",
+   "percentual do patrimônio apenas",
+   "dias-multa",
+   "horas de trabalho",
+   "cestas básicas obrigatórias"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 49 do CP."
+ },
+ {
+  "id": "q34347",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Dosimetria",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Na fixação da pena-base, o juiz atende às circunstâncias judiciais do:",
+  "alternativas": [
+   "art. 59 do CP",
+   "art. 121 do CP",
+   "art. 37 da CF",
+   "CTN",
+   "art. 5º do CPC"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 59 do CP."
+ },
+ {
+  "id": "q34348",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Dosimetria",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São circunstâncias agravantes genéricas, entre outras:",
+  "alternativas": [
+   "menoridade relativa",
+   "confissão espontânea",
+   "desconhecimento da lei",
+   "reparação do dano antes do julgamento",
+   "reincidência e motivo fútil ou torpe"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 61 do CP.",
+  "imagem": "imagens/JUR-q34348.png"
+ },
+ {
+  "id": "q34349",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Dosimetria",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "É circunstância atenuante:",
+  "alternativas": [
+   "ser reincidente",
+   "ter o agente confessado espontaneamente a autoria",
+   "agir por motivo torpe",
+   "cometer crime contra criança",
+   "usar veneno"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 65, III, d, do CP."
+ },
+ {
+  "id": "q34350",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Concurso de crimes",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "No concurso material, aplicam-se as penas privativas de liberdade:",
+  "alternativas": [
+   "apenas a mais grave",
+   "com aumento de um sexto sempre",
+   "substituídas por multa",
+   "cumulativamente",
+   "extintas"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 69 do CP."
+ },
+ {
+  "id": "q34351",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Concurso de crimes",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "No crime continuado, aplica-se a pena de um só crime, se idênticas, ou a mais grave, aumentada de:",
+  "alternativas": [
+   "metade sempre",
+   "um dia",
+   "um sexto a dois terços",
+   "três vezes",
+   "nada"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 71 do CP.",
+  "imagem": "imagens/JUR-q34351.png"
+ },
+ {
+  "id": "q34352",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prescrição",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A prescrição penal, antes do trânsito em julgado, regula-se pelo:",
+  "alternativas": [
+   "máximo da pena privativa de liberdade cominada ao crime",
+   "mínimo da pena",
+   "valor da multa apenas",
+   "prazo do inquérito",
+   "tempo de prisão preventiva apenas"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 109 do CP."
+ },
+ {
+  "id": "q34353",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prescrição",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Interrompem a prescrição, entre outros marcos:",
+  "alternativas": [
+   "a instauração do inquérito apenas",
+   "o interrogatório policial",
+   "a prisão em flagrante apenas",
+   "a audiência de custódia",
+   "o recebimento da denúncia ou queixa e a publicação da sentença condenatória recorrível"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 117 do CP."
+ },
+ {
+  "id": "q34354",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Extinção da punibilidade",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São causas de extinção da punibilidade:",
+  "alternativas": [
+   "legítima defesa e estado de necessidade",
+   "morte do agente, anistia, graça, indulto e prescrição",
+   "erro de tipo e coação",
+   "menoridade e doença mental",
+   "tentativa e desistência"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 107 do CP.",
+  "imagem": "imagens/JUR-q34354.png"
+ },
+ {
+  "id": "q34355",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Ação penal",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A ação penal pública é promovida pelo:",
+  "alternativas": [
+   "ofendido necessariamente",
+   "juiz de ofício",
+   "delegado de polícia",
+   "Ministério Público",
+   "defensor público"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 100 do CP e art. 129, I, da CF."
+ },
+ {
+  "id": "q34356",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Ação penal",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A ação penal privada é promovida mediante:",
+  "alternativas": [
+   "denúncia do MP",
+   "auto de prisão",
+   "queixa do ofendido ou de quem tenha qualidade para representá-lo",
+   "portaria policial",
+   "reclamação ao STJ"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 100, §2º, do CP."
+ },
+ {
+  "id": "q34357",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Ação penal",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Nos crimes de ação pública condicionada, a representação do ofendido é:",
+  "alternativas": [
+   "condição de procedibilidade",
+   "sentença condenatória",
+   "prova de autoria",
+   "causa de aumento de pena",
+   "dispensa de inquérito sempre"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 100, §1º, do CP.",
+  "imagem": "imagens/JUR-q34357.png"
+ },
+ {
+  "id": "q34358",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Inquérito policial",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O inquérito policial é procedimento:",
+  "alternativas": [
+   "judicial contraditório pleno",
+   "sentença absolutória",
+   "recurso",
+   "execução penal",
+   "administrativo, inquisitivo e preparatório da ação penal"
+  ],
+  "correta": 4,
+  "explicacao": "Arts. 4º a 23 do CPP."
+ },
+ {
+  "id": "q34359",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Inquérito policial",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A autoridade policial não pode mandar arquivar autos de inquérito; o arquivamento depende de:",
+  "alternativas": [
+   "ordem do delegado",
+   "requerimento do MP e decisão judicial, nos termos atuais do CPP",
+   "pedido do investigado apenas",
+   "decisão do escrivão",
+   "autorização do prefeito"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 17 e art. 28 do CPP."
+ },
+ {
+  "id": "q34360",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prisão",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, ressalvadas:",
+  "alternativas": [
+   "ordem verbal de delegado",
+   "suspeita genérica",
+   "dívida civil comum",
+   "transgressão militar ou crime propriamente militar definidos em lei",
+   "descumprimento de contrato"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 5º, LXI, da CF.",
+  "imagem": "imagens/JUR-q34360.png"
+ },
+ {
+  "id": "q34361",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prisão cautelar",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A prisão preventiva pode ser decretada para garantia da ordem pública ou econômica, conveniência da instrução criminal ou:",
+  "alternativas": [
+   "punir antecipadamente em qualquer caso",
+   "substituir a sentença",
+   "assegurar a aplicação da lei penal",
+   "cobrar dívida",
+   "forçar confissão"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 312 do CPP."
+ },
+ {
+  "id": "q34362",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prisão cautelar",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A prisão temporária, na Lei 7.960/1989, é cabível apenas nas hipóteses legais e por prazo, em regra, de:",
+  "alternativas": [
+   "5 dias, prorrogável por igual período em caso de extrema e comprovada necessidade",
+   "30 dias sempre",
+   "90 dias",
+   "24 horas improrrogáveis",
+   "tempo indeterminado"
+  ],
+  "correta": 0,
+  "explicacao": "Lei 7.960/1989, art. 2º."
+ },
+ {
+  "id": "q34363",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prisão cautelar",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A audiência de custódia deve ocorrer, em regra, no prazo de:",
+  "alternativas": [
+   "5 dias",
+   "15 dias",
+   "30 dias",
+   "48 horas úteis sempre",
+   "24 horas após a prisão em flagrante"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 310 do CPP.",
+  "imagem": "imagens/JUR-q34363.png"
+ },
+ {
+  "id": "q34364",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Medidas cautelares",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São medidas cautelares diversas da prisão:",
+  "alternativas": [
+   "reclusão",
+   "monitoração eletrônica e proibição de contato com pessoa determinada",
+   "multa penal definitiva",
+   "perda de cargo eletivo automática",
+   "banimento"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 319 do CPP."
+ },
+ {
+  "id": "q34365",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Habeas corpus",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Conceder-se-á habeas corpus sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua:",
+  "alternativas": [
+   "propriedade apenas",
+   "honra apenas",
+   "liberdade de expressão apenas",
+   "liberdade de locomoção, por ilegalidade ou abuso de poder",
+   "posse de bem imóvel"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 5º, LXVIII, da CF."
+ },
+ {
+  "id": "q34366",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Habeas corpus",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O habeas corpus pode ser impetrado por:",
+  "alternativas": [
+   "apenas advogado com OAB",
+   "apenas Ministério Público",
+   "qualquer pessoa, em seu favor ou de outrem",
+   "apenas defensor público",
+   "apenas o paciente maior de idade"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 654 do CPP.",
+  "imagem": "imagens/JUR-q34366.png"
+ },
+ {
+  "id": "q34367",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Mandado de segurança penal",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Para proteger direito líquido e certo não amparado por habeas corpus ou habeas data, cabe:",
+  "alternativas": [
+   "mandado de segurança",
+   "habeas corpus",
+   "revisão criminal",
+   "queixa-crime",
+   "agravo em execução"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 5º, LXIX, da CF."
+ },
+ {
+  "id": "q34368",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prova",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "(Questão de revisão para o STJ) São inadmissíveis, no processo, as provas:",
+  "alternativas": [
+   "documentais públicas",
+   "periciais",
+   "testemunhais",
+   "emprestadas lícitas",
+   "obtidas por meios ilícitos"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 5º, LVI, da CF."
+ },
+ {
+  "id": "q34369",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prova",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar decisão exclusivamente em:",
+  "alternativas": [
+   "prova pericial",
+   "elementos informativos colhidos na investigação, ressalvadas provas cautelares, não repetíveis e antecipadas",
+   "confissão judicial",
+   "testemunho em juízo",
+   "documento público"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 155 do CPP.",
+  "imagem": "imagens/JUR-q34369.png"
+ },
+ {
+  "id": "q34370",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Júri",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "É assegurada a instituição do júri para julgamento dos crimes:",
+  "alternativas": [
+   "contra o patrimônio",
+   "tributários",
+   "de trânsito culposos",
+   "dolosos contra a vida",
+   "contra a administração"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 5º, XXXVIII, d, da CF."
+ },
+ {
+  "id": "q34371",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Júri",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São princípios do Tribunal do Júri:",
+  "alternativas": [
+   "publicidade dos votos dos jurados",
+   "revisão ampla do mérito pelo tribunal",
+   "plenitude de defesa, sigilo das votações, soberania dos veredictos e competência para crimes dolosos contra a vida",
+   "juiz togado decide a culpa",
+   "ausência de defesa"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 5º, XXXVIII, da CF."
+ },
+ {
+  "id": "q34372",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Sentença penal",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A sentença condenatória deve conter, entre outros requisitos:",
+  "alternativas": [
+   "fundamentação, dispositivo e indicação dos artigos de lei aplicados",
+   "apenas o nome do réu",
+   "somente a pena",
+   "voto dos jurados nominal",
+   "parecer do delegado"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 381 do CPP.",
+  "imagem": "imagens/JUR-q34372.png"
+ },
+ {
+  "id": "q34373",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Absolvição",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O juiz absolverá o réu quando, por exemplo:",
+  "alternativas": [
+   "houver dúvida razoável e prova plena de culpa",
+   "o MP pedir condenação sempre",
+   "o réu confessar e houver prova",
+   "a vítima exigir pena",
+   "não houver prova suficiente para a condenação"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 386, VII, do CPP."
+ },
+ {
+  "id": "q34374",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Recursos penais",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O prazo geral para interpor apelação criminal é de:",
+  "alternativas": [
+   "15 dias úteis",
+   "5 dias",
+   "10 dias corridos",
+   "2 dias",
+   "30 dias"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 593 do CPP."
+ },
+ {
+  "id": "q34375",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Recursos penais",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O recurso em sentido estrito cabe, entre outras hipóteses, da decisão que:",
+  "alternativas": [
+   "condena por furto",
+   "absolve por falta de provas em regra",
+   "fixa pena de multa apenas",
+   "pronuncia o acusado",
+   "homologa acordo civil"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 581, IV, do CPP.",
+  "imagem": "imagens/JUR-q34375.png"
+ },
+ {
+  "id": "q34376",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Recursos penais",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Os embargos de declaração no processo penal devem ser opostos em:",
+  "alternativas": [
+   "5 dias úteis",
+   "15 dias",
+   "2 dias",
+   "10 dias",
+   "30 dias"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 382 do CPP."
+ },
+ {
+  "id": "q34377",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Revisão criminal",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A revisão criminal pode ser requerida a qualquer tempo, mesmo após:",
+  "alternativas": [
+   "extinta a pena",
+   "antes da denúncia",
+   "durante o inquérito apenas",
+   "sem sentença condenatória",
+   "por terceiro sem interesse"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 622 do CPP."
+ },
+ {
+  "id": "q34378",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Execução penal",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A Lei de Execução Penal tem por objetivo efetivar as disposições da sentença e proporcionar condições para:",
+  "alternativas": [
+   "aumento automático da pena",
+   "cobrança de tributos",
+   "nomeação de servidores",
+   "controle de constitucionalidade",
+   "harmônica integração social do condenado e do internado"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 1º da LEP.",
+  "imagem": "imagens/JUR-q34378.png"
+ },
+ {
+  "id": "q34379",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Execução penal",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A progressão de regime, após o Pacote Anticrime, exige cumprimento de percentual da pena variável conforme:",
+  "alternativas": [
+   "apenas boa conduta, sem tempo mínimo",
+   "primariedade/reincidência e natureza do crime, entre outros critérios",
+   "metade em todos os casos",
+   "1/6 em todos os casos atuais",
+   "pagamento de multa apenas"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 112 da LEP, com redação da Lei 13.964/2019."
+ },
+ {
+  "id": "q34380",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Execução penal",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O livramento condicional exige, entre outros requisitos:",
+  "alternativas": [
+   "cumprimento integral da pena",
+   "perdão da vítima sempre",
+   "pagamento de indenização civil integral em todos os casos",
+   "cumprimento de parte da pena e bom comportamento, nos termos do art. 83 do CP",
+   "autorização do Congresso"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 83 do CP."
+ },
+ {
+  "id": "q34381",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Crimes hediondos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São considerados hediondos, entre outros:",
+  "alternativas": [
+   "furto simples",
+   "lesão corporal leve",
+   "homicídio qualificado e latrocínio",
+   "ameaça",
+   "dano simples"
+  ],
+  "correta": 2,
+  "explicacao": "Lei 8.072/1990, art. 1º.",
+  "imagem": "imagens/JUR-q34381.png"
+ },
+ {
+  "id": "q34382",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Crimes hediondos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Os crimes hediondos são insuscetíveis de:",
+  "alternativas": [
+   "anistia, graça e indulto",
+   "progressão de regime em qualquer hipótese atual",
+   "livramento condicional em qualquer hipótese",
+   "defesa técnica",
+   "habeas corpus"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 5º, XLIII, da CF e Lei 8.072/1990."
+ },
+ {
+  "id": "q34383",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Lei de drogas",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Para fins da Lei 11.343/2006, a distinção entre usuário e traficante considera, entre outros:",
+  "alternativas": [
+   "apenas a quantidade, sem outros critérios legais",
+   "apenas antecedentes",
+   "opinião da imprensa",
+   "valor de mercado apenas",
+   "natureza e quantidade da substância, local e condições da ação, circunstâncias sociais e pessoais"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 28, §2º, da Lei 11.343/2006."
+ },
+ {
+  "id": "q34384",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Lei Maria da Penha",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "As medidas protetivas de urgência da Lei Maria da Penha podem ser concedidas pelo juiz no prazo de:",
+  "alternativas": [
+   "30 dias",
+   "48 horas do recebimento do expediente",
+   "5 dias úteis sempre",
+   "90 dias",
+   "24 horas úteis apenas"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 18 da Lei 11.340/2006.",
+  "imagem": "imagens/JUR-q34384.png"
+ },
+ {
+  "id": "q34385",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prescrição",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A prescrição da pretensão executória começa a correr, em regra:",
+  "alternativas": [
+   "da data do fato sempre",
+   "da denúncia",
+   "do inquérito",
+   "do dia em que transita em julgado a sentença condenatória para a acusação ou que revoga livramento/suspensão",
+   "da prisão em flagrante"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 112 do CP."
+ },
+ {
+  "id": "q34386",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Penas",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A suspensão condicional da pena (sursis) pode ser concedida quando a pena privativa de liberdade não for superior a:",
+  "alternativas": [
+   "4 anos em regra geral",
+   "6 anos",
+   "2 anos, preenchidos os demais requisitos",
+   "1 ano apenas",
+   "8 anos"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 77 do CP."
+ },
+ {
+  "id": "q34387",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Penas",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A substituição da pena privativa de liberdade por restritivas de direitos exige, em regra, pena não superior a:",
+  "alternativas": [
+   "4 anos e crime sem violência ou grave ameaça, entre outros requisitos",
+   "10 anos",
+   "2 anos apenas",
+   "6 anos com violência sempre",
+   "qualquer pena"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 44 do CP.",
+  "imagem": "imagens/JUR-q34387.png"
+ },
+ {
+  "id": "q34388",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Concurso de pessoas",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua:",
+  "alternativas": [
+   "idade",
+   "renda",
+   "função pública apenas",
+   "reincidência apenas",
+   "culpabilidade"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 29 do CP."
+ },
+ {
+  "id": "q34389",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Crimes contra a administração",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O funcionário público que solicita ou recebe vantagem indevida em razão da função comete, em tese:",
+  "alternativas": [
+   "peculato necessariamente",
+   "corrupção passiva",
+   "prevaricação sempre",
+   "concussão em qualquer caso",
+   "tráfico de influência apenas"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 317 do CP."
+ },
+ {
+  "id": "q34390",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Crimes contra a administração",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O funcionário público que se apropria de dinheiro ou bem móvel público de que tem posse em razão do cargo comete:",
+  "alternativas": [
+   "corrupção ativa",
+   "advocacia administrativa",
+   "falsidade ideológica apenas",
+   "peculato",
+   "desobediência"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 312 do CP.",
+  "imagem": "imagens/JUR-q34390.png"
+ },
+ {
+  "id": "q34391",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Tributos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Tributo é prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que:",
+  "alternativas": [
+   "seja multa penal",
+   "dependa de contrato",
+   "não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada",
+   "seja voluntária",
+   "possa ser criada por portaria sem lei"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 3º do CTN."
+ },
+ {
+  "id": "q34392",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Tributos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São espécies tributárias, segundo a CF e o CTN:",
+  "alternativas": [
+   "impostos, taxas e contribuições de melhoria, além de empréstimos compulsórios e contribuições especiais na CF",
+   "apenas impostos e taxas",
+   "multas e preços públicos",
+   "tarifas e pedágios apenas",
+   "doações e legados"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 5º do CTN e arts. 145, 148 e 149 da CF."
+ },
+ {
+  "id": "q34393",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Impostos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Imposto é tributo cuja obrigação tem por fato gerador situação:",
+  "alternativas": [
+   "de prestação de serviço público específico",
+   "de obra pública valorizadora",
+   "de exercício do poder de polícia",
+   "contratual",
+   "independente de qualquer atividade estatal específica relativa ao contribuinte"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 16 do CTN.",
+  "imagem": "imagens/JUR-q34393.png"
+ },
+ {
+  "id": "q34394",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Taxas",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "As taxas podem ser cobradas em razão do exercício regular do poder de polícia ou pela:",
+  "alternativas": [
+   "realização de obra que valorize imóvel",
+   "utilização efetiva ou potencial de serviço público específico e divisível",
+   "renda do contribuinte",
+   "propriedade de veículo apenas",
+   "circulação de mercadoria"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 145, II, da CF e art. 77 do CTN."
+ },
+ {
+  "id": "q34395",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Contribuição de melhoria",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A contribuição de melhoria decorre de:",
+  "alternativas": [
+   "serviço público divisível",
+   "poder de polícia",
+   "renda auferida",
+   "obras públicas que acarretem valorização imobiliária",
+   "importação de produtos"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 145, III, da CF."
+ },
+ {
+  "id": "q34396",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Competência tributária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Compete à União instituir impostos sobre:",
+  "alternativas": [
+   "propriedade predial urbana",
+   "transmissão causa mortis estadual",
+   "importação de produtos estrangeiros e renda e proventos de qualquer natureza",
+   "propriedade de veículos automotores",
+   "serviços de qualquer natureza municipal"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 153 da CF.",
+  "imagem": "imagens/JUR-q34396.png"
+ },
+ {
+  "id": "q34397",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Competência tributária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O ICMS é imposto de competência:",
+  "alternativas": [
+   "dos Estados e do Distrito Federal",
+   "da União",
+   "dos Municípios",
+   "do STJ",
+   "do Banco Central"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 155, II, da CF."
+ },
+ {
+  "id": "q34398",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Competência tributária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O IPTU é imposto de competência:",
+  "alternativas": [
+   "dos Estados",
+   "da União",
+   "do DF apenas",
+   "das autarquias",
+   "dos Municípios"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 156, I, da CF."
+ },
+ {
+  "id": "q34399",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Competência tributária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O ISS é imposto municipal sobre:",
+  "alternativas": [
+   "circulação de mercadorias",
+   "serviços de qualquer natureza definidos em lei complementar",
+   "renda",
+   "propriedade rural",
+   "importação"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 156, III, da CF.",
+  "imagem": "imagens/JUR-q34399.png"
+ },
+ {
+  "id": "q34400",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Princípios tributários",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "É vedado exigir ou aumentar tributo sem lei que o estabeleça: trata-se do princípio da:",
+  "alternativas": [
+   "anterioridade apenas",
+   "irretroatividade apenas",
+   "capacidade contributiva",
+   "legalidade tributária",
+   "não cumulatividade"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 150, I, da CF."
+ },
+ {
+  "id": "q34401",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Princípios tributários",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A anterioridade anual veda cobrar tributo:",
+  "alternativas": [
+   "antes de 90 dias em todos os casos",
+   "retroativamente",
+   "no mesmo exercício financeiro em que haja sido publicada a lei que o instituiu ou aumentou, ressalvadas exceções",
+   "de contribuinte pobre",
+   "sem lançamento"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 150, III, b, da CF."
+ },
+ {
+  "id": "q34402",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Princípios tributários",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A anterioridade nonagesimal veda cobrar tributo antes de decorridos:",
+  "alternativas": [
+   "90 dias da publicação da lei que o instituiu ou aumentou, ressalvadas exceções",
+   "30 dias",
+   "1 ano",
+   "5 anos",
+   "180 dias"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 150, III, c, da CF.",
+  "imagem": "imagens/JUR-q34402.png"
+ },
+ {
+  "id": "q34403",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Princípios tributários",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A imunidade tributária recíproca veda instituir impostos sobre:",
+  "alternativas": [
+   "qualquer taxa entre entes",
+   "contribuições de melhoria sempre",
+   "preços públicos",
+   "multas administrativas",
+   "patrimônio, renda ou serviços uns dos outros, entre União, Estados, DF e Municípios"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 150, VI, a, da CF."
+ },
+ {
+  "id": "q34404",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Crédito tributário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O crédito tributário é constituído pelo:",
+  "alternativas": [
+   "pagamento",
+   "lançamento",
+   "parcelamento apenas",
+   "auto de infração sem lançamento em qualquer caso",
+   "registro em cartório"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 142 do CTN."
+ },
+ {
+  "id": "q34405",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Crédito tributário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O lançamento por homologação ocorre quando o sujeito passivo antecipa o pagamento sem prévio exame da autoridade, cabendo a esta:",
+  "alternativas": [
+   "lançar de ofício sempre antes",
+   "anular o tributo",
+   "dispensar lei",
+   "homologar expressa ou tacitamente",
+   "converter em taxa"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 150 do CTN.",
+  "imagem": "imagens/JUR-q34405.png"
+ },
+ {
+  "id": "q34406",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Crédito tributário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Suspendem a exigibilidade do crédito tributário:",
+  "alternativas": [
+   "pagamento e compensação",
+   "prescrição e decadência",
+   "moratória, parcelamento e concessão de medida liminar em mandado de segurança",
+   "anistia e remissão",
+   "transação extintiva"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 151 do CTN."
+ },
+ {
+  "id": "q34407",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Crédito tributário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Extinguem o crédito tributário:",
+  "alternativas": [
+   "pagamento, compensação, prescrição e decadência",
+   "moratória e parcelamento",
+   "liminar em MS",
+   "depósito integral apenas suspensivo",
+   "reclamação administrativa"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 156 do CTN."
+ },
+ {
+  "id": "q34408",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Crédito tributário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O prazo decadencial geral para a Fazenda constituir o crédito tributário é de:",
+  "alternativas": [
+   "10 anos",
+   "3 anos",
+   "20 anos",
+   "1 ano",
+   "5 anos"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 173 do CTN.",
+  "imagem": "imagens/JUR-q34408.png"
+ },
+ {
+  "id": "q34409",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Crédito tributário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A ação para cobrança do crédito tributário prescreve em:",
+  "alternativas": [
+   "10 anos",
+   "5 anos contados da constituição definitiva",
+   "3 anos",
+   "20 anos",
+   "2 anos"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 174 do CTN."
+ },
+ {
+  "id": "q34410",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Crédito tributário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A inscrição em dívida ativa é requisito para:",
+  "alternativas": [
+   "lançamento",
+   "pagamento voluntário",
+   "parcelamento apenas",
+   "execução fiscal do crédito tributário não pago",
+   "imunidade"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 201 do CTN e Lei 6.830/1980."
+ },
+ {
+  "id": "q34411",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Responsabilidade tributária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A responsabilidade por infrações tributárias, em regra, independe da intenção do agente, salvo disposição de lei em contrário, conforme o:",
+  "alternativas": [
+   "art. 5º do CP",
+   "art. 37 da CF apenas",
+   "art. 136 do CTN",
+   "CPC",
+   "Código Civil"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 136 do CTN.",
+  "imagem": "imagens/JUR-q34411.png"
+ },
+ {
+  "id": "q34412",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Garantias",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O crédito tributário prefere a qualquer outro, ressalvados os créditos decorrentes da:",
+  "alternativas": [
+   "legislação do trabalho ou do acidente de trabalho",
+   "hipoteca comum sempre",
+   "penhor mercantil",
+   "dívida civil quirografária",
+   "locação"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 186 do CTN."
+ },
+ {
+  "id": "q34413",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Previdência",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A seguridade social compreende conjunto integrado de ações destinadas a assegurar direitos relativos a:",
+  "alternativas": [
+   "educação, cultura e esporte",
+   "segurança pública e defesa",
+   "transporte e moradia apenas",
+   "trabalho e lazer apenas",
+   "saúde, previdência e assistência social"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 194 da CF."
+ },
+ {
+  "id": "q34414",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Previdência",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São segurados obrigatórios do RGPS, entre outros:",
+  "alternativas": [
+   "apenas servidores estatutários federais",
+   "empregado, empregado doméstico, contribuinte individual e segurado especial",
+   "apenas aposentados",
+   "estrangeiros sem residência no Brasil em qualquer caso",
+   "pessoas jurídicas"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 11 da Lei 8.213/1991.",
+  "imagem": "imagens/JUR-q34414.png"
+ },
+ {
+  "id": "q34415",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Previdência",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O segurado facultativo é aquele que, não sendo segurado obrigatório, filia-se ao RGPS mediante:",
+  "alternativas": [
+   "nomeação pública",
+   "contrato de trabalho",
+   "decisão judicial apenas",
+   "contribuição, desde que maior de 16 anos e sem exercer atividade que o enquadre como obrigatório",
+   "inscrição eleitoral"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 13 da Lei 8.213/1991."
+ },
+ {
+  "id": "q34416",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Previdência",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O período de graça mantém a qualidade de segurado, em regra, por até:",
+  "alternativas": [
+   "30 dias",
+   "5 anos",
+   "12 meses após a cessação das contribuições, prorrogável nas hipóteses legais",
+   "24 meses sempre",
+   "tempo indeterminado"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 15 da Lei 8.213/1991."
+ },
+ {
+  "id": "q34417",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Benefícios",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A aposentadoria por idade urbana, após a EC 103/2019, exige em regra para novos segurados:",
+  "alternativas": [
+   "65 anos para homens e 62 para mulheres, com tempo mínimo de contribuição",
+   "60 anos para ambos",
+   "70 anos para homens e 65 para mulheres",
+   "apenas 15 anos de contribuição, sem idade",
+   "55 anos para mulheres"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 201, §7º, I, da CF, com EC 103/2019.",
+  "imagem": "imagens/JUR-q34417.png"
+ },
+ {
+  "id": "q34418",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Benefícios",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O auxílio por incapacidade temporária (antigo auxílio-doença) é devido ao segurado incapacitado para o trabalho por mais de:",
+  "alternativas": [
+   "3 dias",
+   "30 dias sempre",
+   "90 dias",
+   "1 ano",
+   "15 dias consecutivos, preenchidos os requisitos"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 59 da Lei 8.213/1991."
+ },
+ {
+  "id": "q34419",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Benefícios",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A carência geral para auxílio por incapacidade temporária e aposentadoria por incapacidade permanente é de:",
+  "alternativas": [
+   "3 contribuições",
+   "12 contribuições mensais, ressalvadas exceções legais",
+   "24 contribuições sempre",
+   "36 contribuições",
+   "nenhuma em qualquer caso"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 25, I, da Lei 8.213/1991."
+ },
+ {
+  "id": "q34420",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Benefícios",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O salário-maternidade é devido, em regra, por:",
+  "alternativas": [
+   "60 dias",
+   "90 dias",
+   "180 dias para todas as seguradas do RGPS",
+   "120 dias",
+   "30 dias"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 71 da Lei 8.213/1991.",
+  "imagem": "imagens/JUR-q34420.png"
+ },
+ {
+  "id": "q34421",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Benefícios",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A pensão por morte é devida aos dependentes do segurado que falecer, aposentado ou não, a contar, em regra:",
+  "alternativas": [
+   "da data do requerimento sempre",
+   "um ano após o óbito",
+   "da data do óbito, se requerida em até 90 dias pelos dependentes maiores, ressalvadas regras específicas",
+   "da decisão judicial apenas",
+   "do inventário"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 74 da Lei 8.213/1991."
+ },
+ {
+  "id": "q34422",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Benefícios",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São dependentes de primeira classe do segurado:",
+  "alternativas": [
+   "cônjuge, companheiro(a) e filho não emancipado menor de 21 anos ou inválido/deficiente nas hipóteses legais",
+   "pais apenas",
+   "irmãos maiores capazes",
+   "tios e sobrinhos",
+   "empregador"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 16, I, da Lei 8.213/1991."
+ },
+ {
+  "id": "q34423",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Benefícios",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O benefício de prestação continuada (BPC/LOAS) é assistencial e garante:",
+  "alternativas": [
+   "aposentadoria contributiva",
+   "pensão por morte",
+   "auxílio-acidente",
+   "salário-família",
+   "um salário mínimo mensal a idoso ou pessoa com deficiência que comprovem não possuir meios de prover a própria manutenção"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 203, V, da CF e Lei 8.742/1993.",
+  "imagem": "imagens/JUR-q34423.png"
+ },
+ {
+  "id": "q34424",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Benefícios",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O auxílio-acidente é devido como indenização ao segurado quando, após consolidação das lesões de acidente, resultarem:",
+  "alternativas": [
+   "incapacidade total permanente sempre",
+   "sequelas que impliquem redução da capacidade para o trabalho habitual",
+   "morte do segurado",
+   "gravidez",
+   "desemprego"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 86 da Lei 8.213/1991."
+ },
+ {
+  "id": "q34425",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Benefícios",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O salário-família é devido ao segurado empregado, inclusive doméstico, e ao trabalhador avulso, em razão de dependente:",
+  "alternativas": [
+   "cônjuge sem renda apenas",
+   "pai idoso",
+   "filho universitário até 24 anos sempre",
+   "filho ou equiparado até 14 anos ou inválido, observada a baixa renda",
+   "companheiro desempregado"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 65 da Lei 8.213/1991."
+ },
+ {
+  "id": "q34426",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Custeio",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A contribuição previdenciária do empregado incide sobre:",
+  "alternativas": [
+   "lucro da empresa apenas",
+   "patrimônio total",
+   "salário de contribuição, observados limites legais",
+   "herança recebida",
+   "benefício assistencial"
+  ],
+  "correta": 2,
+  "explicacao": "Lei 8.212/1991.",
+  "imagem": "imagens/JUR-q34426.png"
+ },
+ {
+  "id": "q34427",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Custeio",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A contribuição social do empregador sobre a folha de salários destina-se ao financiamento da:",
+  "alternativas": [
+   "seguridade social",
+   "educação básica apenas",
+   "segurança pública estadual",
+   "Justiça Eleitoral",
+   "dívida externa"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 195, I, a, da CF."
+ },
+ {
+  "id": "q34428",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Previdência",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O regime próprio de previdência social (RPPS) é o dos:",
+  "alternativas": [
+   "empregados celetistas em geral",
+   "contribuintes individuais",
+   "segurados especiais rurais",
+   "empregados domésticos",
+   "servidores públicos titulares de cargo efetivo"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 40 da CF."
+ },
+ {
+  "id": "q34429",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Previdência",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A previdência complementar, no Brasil, tem caráter:",
+  "alternativas": [
+   "obrigatório para todos os trabalhadores",
+   "facultativo, baseada na constituição de reservas que garantam o benefício contratado",
+   "substitutivo do RGPS",
+   "administrado pelo STJ",
+   "gratuito sem contribuição"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 202 da CF.",
+  "imagem": "imagens/JUR-q34429.png"
+ },
+ {
+  "id": "q34430",
+  "materia": "Direito Tributário e Previdenciário",
+  "assunto": "Benefícios",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A aposentadoria especial é devida ao segurado que trabalhou sujeito a condições especiais que prejudiquem a saúde ou a integridade física, exigindo, após a EC 103/2019:",
+  "alternativas": [
+   "apenas 15 anos de trabalho comum",
+   "dispensa de contribuição",
+   "idade de 50 anos para todos",
+   "idade mínima e tempo de efetiva exposição, conforme o grau de risco",
+   "somente laudo do empregador sem exposição"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 201, §1º, II, da CF e Lei 8.213/1991."
+ },
+ {
+  "id": "q34431",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Carreiras do Judiciário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A Lei 11.416/2006 dispõe sobre as carreiras dos servidores:",
+  "alternativas": [
+   "do Poder Executivo federal",
+   "dos Estados e Municípios",
+   "do Poder Judiciário da União",
+   "do Ministério Público apenas",
+   "das Forças Armadas"
+  ],
+  "correta": 2,
+  "explicacao": "Lei 11.416/2006, art. 1º."
+ },
+ {
+  "id": "q34432",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Carreiras do Judiciário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "São carreiras do Poder Judiciário da União, segundo a Lei 11.416/2006:",
+  "alternativas": [
+   "Analista Judiciário, Técnico Judiciário e Auxiliar Judiciário",
+   "Analista Legislativo e Técnico Legislativo",
+   "Auditor Fiscal e Analista Tributário",
+   "Delegado e Escrivão",
+   "Procurador e Promotor"
+  ],
+  "correta": 0,
+  "explicacao": "Lei 11.416/2006, art. 2º.",
+  "imagem": "imagens/JUR-q34432.png"
+ },
+ {
+  "id": "q34433",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Carreiras do Judiciário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O cargo de Analista Judiciário exige, em regra:",
+  "alternativas": [
+   "ensino médio apenas",
+   "ensino fundamental",
+   "doutorado",
+   "registro na OAB para todas as áreas",
+   "curso de ensino superior completo"
+  ],
+  "correta": 4,
+  "explicacao": "Lei 11.416/2006, art. 8º."
+ },
+ {
+  "id": "q34434",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Carreiras do Judiciário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O cargo de Técnico Judiciário exige, em regra:",
+  "alternativas": [
+   "ensino superior em Direito",
+   "curso de ensino médio completo ou curso técnico equivalente",
+   "ensino fundamental apenas",
+   "mestrado",
+   "experiência de 10 anos"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 11.416/2006, art. 8º."
+ },
+ {
+  "id": "q34435",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Carreiras do Judiciário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O desenvolvimento do servidor nas carreiras do Judiciário ocorre mediante:",
+  "alternativas": [
+   "eleição interna",
+   "nomeação política",
+   "sorteio",
+   "progressão funcional e promoção",
+   "tempo de serviço apenas sem avaliação"
+  ],
+  "correta": 3,
+  "explicacao": "Lei 11.416/2006.",
+  "imagem": "imagens/JUR-q34435.png"
+ },
+ {
+  "id": "q34436",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Carreiras do Judiciário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A progressão funcional é a movimentação do servidor:",
+  "alternativas": [
+   "de uma classe para outra",
+   "para cargo de outra carreira",
+   "de um padrão para o seguinte dentro da mesma classe",
+   "para função comissionada automaticamente",
+   "para outro Poder"
+  ],
+  "correta": 2,
+  "explicacao": "Lei 11.416/2006, art. 9º."
+ },
+ {
+  "id": "q34437",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Carreiras do Judiciário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A promoção é a movimentação do servidor:",
+  "alternativas": [
+   "do último padrão de uma classe para o primeiro padrão da classe seguinte",
+   "dentro do mesmo padrão",
+   "para cargo em comissão",
+   "para aposentadoria",
+   "entre tribunais por permuta automática"
+  ],
+  "correta": 0,
+  "explicacao": "Lei 11.416/2006, art. 9º."
+ },
+ {
+  "id": "q34438",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Carreiras do Judiciário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O Adicional de Qualificação (AQ) dos servidores do Judiciário decorre de:",
+  "alternativas": [
+   "tempo de serviço apenas",
+   "exercício de função comissionada apenas",
+   "assiduidade isolada",
+   "cargo eletivo",
+   "conhecimentos adicionais adquiridos em ações de treinamento, títulos e certificados, nos termos da lei"
+  ],
+  "correta": 4,
+  "explicacao": "Lei 11.416/2006, art. 14.",
+  "imagem": "imagens/JUR-q34438.png"
+ },
+ {
+  "id": "q34439",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Carreiras do Judiciário",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A Gratificação de Atividade Judiciária (GAJ) é devida aos servidores das carreiras do Judiciário e calculada sobre:",
+  "alternativas": [
+   "o total da remuneração sempre",
+   "o vencimento básico",
+   "o salário mínimo",
+   "a função comissionada apenas",
+   "o auxílio-alimentação"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 11.416/2006, art. 13."
+ },
+ {
+  "id": "q34440",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Servidores públicos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O regime jurídico dos servidores públicos civis da União é estabelecido pela:",
+  "alternativas": [
+   "Lei 11.416/2006 exclusivamente",
+   "CLT para cargos efetivos federais",
+   "Lei 8.666/1993",
+   "Lei 8.112/1990",
+   "Lei 14.133/2021"
+  ],
+  "correta": 3,
+  "explicacao": "Lei 8.112/1990."
+ },
+ {
+  "id": "q34441",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Servidores públicos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A estabilidade do servidor público nomeado para cargo efetivo é adquirida após:",
+  "alternativas": [
+   "1 ano",
+   "2 anos sem avaliação",
+   "3 anos de efetivo exercício e avaliação especial de desempenho",
+   "5 anos",
+   "nomeação"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 41 da CF.",
+  "imagem": "imagens/JUR-q34441.png"
+ },
+ {
+  "id": "q34442",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Servidores públicos",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O servidor estável só perderá o cargo, entre outras hipóteses:",
+  "alternativas": [
+   "em virtude de sentença judicial transitada em julgado ou processo administrativo com ampla defesa",
+   "por decisão verbal da chefia",
+   "por mudança de governo",
+   "por avaliação de usuários apenas",
+   "por falta justificada"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 41, §1º, da CF."
+ },
+ {
+  "id": "q34443",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Ética",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "(Questão de revisão para o STJ) São princípios expressos da Administração Pública no art. 37 da CF:",
+  "alternativas": [
+   "legalidade, hierarquia, disciplina e sigilo",
+   "eficiência, lucro, competitividade e sigilo",
+   "moralidade, pessoalidade e informalidade",
+   "publicidade, oralidade e economia apenas",
+   "legalidade, impessoalidade, moralidade, publicidade e eficiência"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 37, caput, da CF (LIMPE)."
+ },
+ {
+  "id": "q34444",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Ética",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O princípio da impessoalidade veda, entre outros:",
+  "alternativas": [
+   "publicidade de atos oficiais",
+   "promoção pessoal de autoridades em publicidade oficial",
+   "concurso público",
+   "motivação de atos",
+   "transparência"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 37, §1º, da CF.",
+  "imagem": "imagens/JUR-q34444.png"
+ },
+ {
+  "id": "q34445",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Ética",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A Lei de Improbidade Administrativa (Lei 8.429/1992), após a Lei 14.230/2021, exige para configuração dos atos ímprobos:",
+  "alternativas": [
+   "culpa grave apenas",
+   "responsabilidade objetiva sem elemento subjetivo",
+   "mera irregularidade formal sempre",
+   "dolo do agente",
+   "dano presumido em todos os casos"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 1º, §1º, da Lei 8.429/1992, com redação de 2021."
+ },
+ {
+  "id": "q34446",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Ética",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A Lei 12.527/2011 regula:",
+  "alternativas": [
+   "licitações",
+   "carreiras do Judiciário",
+   "o acesso a informações públicas (Lei de Acesso à Informação)",
+   "execução penal",
+   "tributos federais"
+  ],
+  "correta": 2,
+  "explicacao": "Lei 12.527/2011."
+ },
+ {
+  "id": "q34447",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Ética",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Pela Lei de Acesso à Informação, a publicidade é regra e o sigilo é:",
+  "alternativas": [
+   "exceção, nas hipóteses legais",
+   "regra geral",
+   "obrigatório para todos os atos",
+   "decisão discricionária sem fundamentação",
+   "vedado em qualquer caso"
+  ],
+  "correta": 0,
+  "explicacao": "Lei 12.527/2011, art. 3º, I.",
+  "imagem": "imagens/JUR-q34447.png"
+ },
+ {
+  "id": "q34448",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Gestão judiciária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O CNJ é órgão de controle:",
+  "alternativas": [
+   "jurisdicional recursal",
+   "legislativo",
+   "de execução penal",
+   "tributário",
+   "administrativo, financeiro e disciplinar do Poder Judiciário, sem função jurisdicional"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 103-B da CF."
+ },
+ {
+  "id": "q34449",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Gestão judiciária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Compete ao CNJ, entre outras atribuições:",
+  "alternativas": [
+   "julgar recursos especiais",
+   "zelar pela observância do art. 37 da CF e apreciar a legalidade de atos administrativos do Judiciário",
+   "nomear Ministros do STJ",
+   "editar leis processuais",
+   "homologar sentenças estrangeiras"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 103-B, §4º, da CF."
+ },
+ {
+  "id": "q34450",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Gestão judiciária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O planejamento estratégico do Poder Judiciário é coordenado nacionalmente pelo:",
+  "alternativas": [
+   "STF apenas como tribunal recursal",
+   "Ministério da Justiça",
+   "Senado Federal",
+   "CNJ",
+   "TCU"
+  ],
+  "correta": 3,
+  "explicacao": "Resoluções do CNJ sobre gestão estratégica.",
+  "imagem": "imagens/JUR-q34450.png"
+ },
+ {
+  "id": "q34451",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Sustentabilidade",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A Política de Sustentabilidade do Poder Judiciário, instituída pelo CNJ, busca integrar:",
+  "alternativas": [
+   "apenas plantio de árvores",
+   "redução de salários",
+   "gestão ambiental, responsabilidade social e uso racional de recursos nos órgãos judiciários",
+   "extinção do processo eletrônico",
+   "sigilo de dados ambientais"
+  ],
+  "correta": 2,
+  "explicacao": "Resolução CNJ 400/2021."
+ },
+ {
+  "id": "q34452",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Sustentabilidade",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O Plano de Logística Sustentável (PLS) nos órgãos do Judiciário serve para:",
+  "alternativas": [
+   "planejar e monitorar práticas de sustentabilidade e racionalização de gastos e processos",
+   "julgar causas ambientais",
+   "fixar custas processuais",
+   "nomear servidores",
+   "controlar constitucionalidade"
+  ],
+  "correta": 0,
+  "explicacao": "Resolução CNJ 400/2021."
+ },
+ {
+  "id": "q34453",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Gestão judiciária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O processo judicial eletrônico é regulado, em âmbito nacional, pela:",
+  "alternativas": [
+   "Lei 11.416/2006",
+   "Lei 8.112/1990",
+   "Lei 14.133/2021",
+   "Lei 9.784/1999 apenas",
+   "Lei 11.419/2006"
+  ],
+  "correta": 4,
+  "explicacao": "Lei 11.419/2006.",
+  "imagem": "imagens/JUR-q34453.png"
+ },
+ {
+  "id": "q34454",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Gestão judiciária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A Lei Geral de Proteção de Dados Pessoais (LGPD) é a:",
+  "alternativas": [
+   "Lei 12.527/2011",
+   "Lei 13.709/2018",
+   "Lei 11.419/2006",
+   "Lei 8.429/1992",
+   "Lei 14.133/2021"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 13.709/2018."
+ },
+ {
+  "id": "q34455",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Ética",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "No tratamento de dados pessoais pelo Poder Público, a LGPD exige observância de princípios como:",
+  "alternativas": [
+   "sigilo absoluto sem exceção",
+   "publicidade irrestrita de dados sensíveis",
+   "coleta ilimitada",
+   "finalidade, adequação, necessidade e segurança",
+   "venda de dados"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 6º da LGPD."
+ },
+ {
+  "id": "q34456",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Licitações",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "A atual Lei de Licitações e Contratos Administrativos é a:",
+  "alternativas": [
+   "Lei 8.666/1993, ainda como regra geral atual",
+   "Lei 10.520/2002 apenas",
+   "Lei 14.133/2021",
+   "Lei 11.416/2006",
+   "Lei 9.784/1999"
+  ],
+  "correta": 2,
+  "explicacao": "Lei 14.133/2021.",
+  "imagem": "imagens/JUR-q34456.png"
+ },
+ {
+  "id": "q34457",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Licitações",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "(Questão de revisão para o STJ) São modalidades de licitação na Lei 14.133/2021:",
+  "alternativas": [
+   "pregão, concorrência, concurso, leilão e diálogo competitivo",
+   "tomada de preços e convite como modalidades atuais",
+   "pregão e carta-convite apenas",
+   "concorrência e sorteio",
+   "leilão e tomada de preços apenas"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 28 da Lei 14.133/2021."
+ },
+ {
+  "id": "q34458",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Gestão judiciária",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "As metas nacionais do Poder Judiciário são definidas anualmente com participação dos tribunais e coordenadas pelo:",
+  "alternativas": [
+   "Congresso Nacional",
+   "Ministério Público",
+   "OAB",
+   "TCU",
+   "CNJ"
+  ],
+  "correta": 4,
+  "explicacao": "Gestão estratégica do CNJ."
+ },
+ {
+  "id": "q34459",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Código de conduta",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "O Código de Ética da Magistratura Nacional foi aprovado pelo:",
+  "alternativas": [
+   "STJ em recurso especial",
+   "CNJ",
+   "Senado Federal",
+   "STF em súmula vinculante",
+   "Ministério da Justiça"
+  ],
+  "correta": 1,
+  "explicacao": "Código de Ética da Magistratura, CNJ, 2008.",
+  "imagem": "imagens/JUR-q34459.png"
+ },
+ {
+  "id": "q34460",
+  "materia": "Administração Judiciária e Normativos",
+  "assunto": "Ética",
+  "concursos": [
+   "stj"
+  ],
+  "enunciado": "Entre os deveres do magistrado no Código de Ética da Magistratura estão:",
+  "alternativas": [
+   "partidarismo e promoção pessoal",
+   "sigilo absoluto das decisões",
+   "acumulação irrestrita de cargos",
+   "independência, imparcialidade, transparência e prudência",
+   "manifestação política partidária em juízo"
+  ],
+  "correta": 3,
+  "explicacao": "Código de Ética da Magistratura Nacional."
+ }
+]

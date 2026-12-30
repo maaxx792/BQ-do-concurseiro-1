@@ -1,0 +1,1 @@
+Imagens JUR-*.png: esquemas/diagramas autorais gerados por script (PIL) para o BQ do Concurseiro, fundo branco, lado máximo 900px. Sem material de terceiros.

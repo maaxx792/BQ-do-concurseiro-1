@@ -1,1 +1,4769 @@
-[]
+[
+ {
+  "id": "q33901",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Compete ao Supremo Tribunal Federal processar e julgar, originariamente:",
+  "alternativas": [
+   "a ação direta de inconstitucionalidade de lei estadual",
+   "o recurso especial por divergência jurisprudencial entre tribunais estaduais",
+   "o mandado de segurança contra ato de Ministro de Estado",
+   "a homologação de sentença estrangeira",
+   "o conflito de competência entre tribunais de diferentes Estados"
+  ],
+  "correta": 0,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal.",
+  "imagem": "imagens/JUR-q33901.png"
+ },
+ {
+  "id": "q33902",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: Compete ao Supremo Tribunal Federal processar e julgar, originariamente:",
+  "alternativas": [
+   "o conflito de competência entre tribunais de diferentes Estados",
+   "a ação declaratória de constitucionalidade de lei federal",
+   "o julgamento de prefeito por crime comum",
+   "a ação penal contra governador por crime comum",
+   "a homologação de sentença estrangeira"
+  ],
+  "correta": 1,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal."
+ },
+ {
+  "id": "q33903",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: Compete ao Supremo Tribunal Federal processar e julgar, originariamente:",
+  "alternativas": [
+   "o recurso ordinário em mandado de segurança denegado por Tribunal Regional Federal",
+   "a concessão de exequatur a carta rogatória",
+   "a arguição de descumprimento de preceito fundamental decorrente da Constituição",
+   "o julgamento de prefeito por crime comum",
+   "a ação penal contra governador por crime comum"
+  ],
+  "correta": 2,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal."
+ },
+ {
+  "id": "q33904",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, compete ao Supremo Tribunal Federal processar e julgar, originariamente:",
+  "alternativas": [
+   "a ação de improbidade administrativa contra prefeito municipal",
+   "o recurso ordinário em mandado de segurança denegado por Tribunal Regional Federal",
+   "a concessão de exequatur a carta rogatória",
+   "as infrações penais comuns do Presidente da República",
+   "o habeas corpus contra ato de juiz federal de primeira instância"
+  ],
+  "correta": 3,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal.",
+  "imagem": "imagens/JUR-q33904.png"
+ },
+ {
+  "id": "q33905",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considerando a matéria, compete ao Supremo Tribunal Federal processar e julgar, originariamente:",
+  "alternativas": [
+   "o habeas corpus contra ato de juiz federal de primeira instância",
+   "a ação de improbidade administrativa contra prefeito municipal",
+   "o recurso especial por divergência jurisprudencial entre tribunais estaduais",
+   "o mandado de segurança contra ato de Ministro de Estado",
+   "as infrações penais comuns de membro do Congresso Nacional"
+  ],
+  "correta": 4,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal."
+ },
+ {
+  "id": "q33906",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em relação ao tema, compete ao Supremo Tribunal Federal processar e julgar, originariamente:",
+  "alternativas": [
+   "as infrações penais comuns de Ministro do próprio Supremo Tribunal Federal",
+   "o mandado de segurança contra ato de Ministro de Estado",
+   "a homologação de sentença estrangeira",
+   "o conflito de competência entre tribunais de diferentes Estados",
+   "o recurso especial por divergência jurisprudencial entre tribunais estaduais"
+  ],
+  "correta": 0,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal."
+ },
+ {
+  "id": "q33907",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Quanto à disciplina aplicável, compete ao Supremo Tribunal Federal processar e julgar, originariamente:",
+  "alternativas": [
+   "o julgamento de prefeito por crime comum",
+   "os crimes de responsabilidade de Ministro do Supremo Tribunal Federal",
+   "a ação penal contra governador por crime comum",
+   "a homologação de sentença estrangeira",
+   "o conflito de competência entre tribunais de diferentes Estados"
+  ],
+  "correta": 1,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal.",
+  "imagem": "imagens/JUR-q33907.png"
+ },
+ {
+  "id": "q33908",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "No âmbito da matéria, compete ao Supremo Tribunal Federal processar e julgar, originariamente:",
+  "alternativas": [
+   "a concessão de exequatur a carta rogatória",
+   "o julgamento de prefeito por crime comum",
+   "as infrações penais comuns de Ministro de Estado",
+   "a ação penal contra governador por crime comum",
+   "o recurso ordinário em mandado de segurança denegado por Tribunal Regional Federal"
+  ],
+  "correta": 2,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal."
+ },
+ {
+  "id": "q33909",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Compete ao Supremo Tribunal Federal processar e julgar, originariamente, conforme a legislação aplicável:",
+  "alternativas": [
+   "o recurso ordinário em mandado de segurança denegado por Tribunal Regional Federal",
+   "a concessão de exequatur a carta rogatória",
+   "o habeas corpus contra ato de juiz federal de primeira instância",
+   "as infrações penais comuns de membro de Tribunal Superior",
+   "a ação de improbidade administrativa contra prefeito municipal"
+  ],
+  "correta": 3,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal."
+ },
+ {
+  "id": "q33910",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: Compete ao Supremo Tribunal Federal processar e julgar, originariamente, conforme a legislação aplicável:",
+  "alternativas": [
+   "a ação de improbidade administrativa contra prefeito municipal",
+   "o recurso especial por divergência jurisprudencial entre tribunais estaduais",
+   "o mandado de segurança contra ato de Ministro de Estado",
+   "o habeas corpus contra ato de juiz federal de primeira instância",
+   "o habeas corpus quando o coator for Tribunal Superior, ressalvada a competência da Justiça Eleitoral"
+  ],
+  "correta": 4,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal.",
+  "imagem": "imagens/JUR-q33910.png"
+ },
+ {
+  "id": "q33911",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: Compete ao Supremo Tribunal Federal processar e julgar, originariamente, conforme a legislação aplicável:",
+  "alternativas": [
+   "o mandado de segurança contra ato do Presidente da República",
+   "a homologação de sentença estrangeira",
+   "o conflito de competência entre tribunais de diferentes Estados",
+   "o recurso especial por divergência jurisprudencial entre tribunais estaduais",
+   "o mandado de segurança contra ato de Ministro de Estado"
+  ],
+  "correta": 0,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal."
+ },
+ {
+  "id": "q33912",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, compete ao Supremo Tribunal Federal processar e julgar, originariamente, conforme a legislação aplicável:",
+  "alternativas": [
+   "a ação penal contra governador por crime comum",
+   "o habeas data contra ato da Mesa do Senado Federal",
+   "a homologação de sentença estrangeira",
+   "o conflito de competência entre tribunais de diferentes Estados",
+   "o julgamento de prefeito por crime comum"
+  ],
+  "correta": 1,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal."
+ },
+ {
+  "id": "q33913",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considerando a matéria, compete ao Supremo Tribunal Federal processar e julgar, originariamente, conforme a legislação aplicável:",
+  "alternativas": [
+   "o julgamento de prefeito por crime comum",
+   "a ação penal contra governador por crime comum",
+   "o litígio entre Estado estrangeiro e a União",
+   "o recurso ordinário em mandado de segurança denegado por Tribunal Regional Federal",
+   "a concessão de exequatur a carta rogatória"
+  ],
+  "correta": 2,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal.",
+  "imagem": "imagens/JUR-q33913.png"
+ },
+ {
+  "id": "q33914",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em relação ao tema, compete ao Supremo Tribunal Federal processar e julgar, originariamente, conforme a legislação aplicável:",
+  "alternativas": [
+   "a concessão de exequatur a carta rogatória",
+   "o habeas corpus contra ato de juiz federal de primeira instância",
+   "a ação de improbidade administrativa contra prefeito municipal",
+   "a causa entre a União e um Estado-membro, inclusive entidade de sua administração indireta",
+   "o recurso ordinário em mandado de segurança denegado por Tribunal Regional Federal"
+  ],
+  "correta": 3,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal."
+ },
+ {
+  "id": "q33915",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Quanto à disciplina aplicável, compete ao Supremo Tribunal Federal processar e julgar, originariamente, conforme a legislação aplicável:",
+  "alternativas": [
+   "o recurso especial por divergência jurisprudencial entre tribunais estaduais",
+   "o mandado de segurança contra ato de Ministro de Estado",
+   "o habeas corpus contra ato de juiz federal de primeira instância",
+   "a ação de improbidade administrativa contra prefeito municipal",
+   "a extradição solicitada por Estado estrangeiro"
+  ],
+  "correta": 4,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal."
+ },
+ {
+  "id": "q33916",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "No âmbito da matéria, compete ao Supremo Tribunal Federal processar e julgar, originariamente, conforme a legislação aplicável:",
+  "alternativas": [
+   "a revisão criminal de julgado do próprio Supremo Tribunal Federal",
+   "o conflito de competência entre tribunais de diferentes Estados",
+   "o recurso especial por divergência jurisprudencial entre tribunais estaduais",
+   "o mandado de segurança contra ato de Ministro de Estado",
+   "a homologação de sentença estrangeira"
+  ],
+  "correta": 0,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal.",
+  "imagem": "imagens/JUR-q33916.png"
+ },
+ {
+  "id": "q33917",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Compete ao Supremo Tribunal Federal processar e julgar, originariamente, nos termos do ordenamento jurídico:",
+  "alternativas": [
+   "a homologação de sentença estrangeira",
+   "a ação rescisória de julgado do próprio Supremo Tribunal Federal",
+   "o conflito de competência entre tribunais de diferentes Estados",
+   "o julgamento de prefeito por crime comum",
+   "a ação penal contra governador por crime comum"
+  ],
+  "correta": 1,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal."
+ },
+ {
+  "id": "q33918",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: Compete ao Supremo Tribunal Federal processar e julgar, originariamente, nos termos do ordenamento jurídico:",
+  "alternativas": [
+   "a ação penal contra governador por crime comum",
+   "o recurso ordinário em mandado de segurança denegado por Tribunal Regional Federal",
+   "a reclamação para preservação da competência do Supremo Tribunal Federal",
+   "a concessão de exequatur a carta rogatória",
+   "o julgamento de prefeito por crime comum"
+  ],
+  "correta": 2,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal."
+ },
+ {
+  "id": "q33919",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: Compete ao Supremo Tribunal Federal processar e julgar, originariamente, nos termos do ordenamento jurídico:",
+  "alternativas": [
+   "o habeas corpus contra ato de juiz federal de primeira instância",
+   "a ação de improbidade administrativa contra prefeito municipal",
+   "o recurso ordinário em mandado de segurança denegado por Tribunal Regional Federal",
+   "a execução de sentença proferida em causa de sua competência originária",
+   "a concessão de exequatur a carta rogatória"
+  ],
+  "correta": 3,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal.",
+  "imagem": "imagens/JUR-q33919.png"
+ },
+ {
+  "id": "q33920",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, compete ao Supremo Tribunal Federal processar e julgar, originariamente, nos termos do ordenamento jurídico:",
+  "alternativas": [
+   "o mandado de segurança contra ato de Ministro de Estado",
+   "o habeas corpus contra ato de juiz federal de primeira instância",
+   "a ação de improbidade administrativa contra prefeito municipal",
+   "o recurso especial por divergência jurisprudencial entre tribunais estaduais",
+   "o mandado de injunção quando a norma regulamentadora couber ao Congresso Nacional"
+  ],
+  "correta": 4,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal."
+ },
+ {
+  "id": "q33921",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considerando a matéria, compete ao Supremo Tribunal Federal processar e julgar, originariamente, nos termos do ordenamento jurídico:",
+  "alternativas": [
+   "o conflito de competência entre o Superior Tribunal de Justiça e outro tribunal",
+   "o recurso especial por divergência jurisprudencial entre tribunais estaduais",
+   "o mandado de segurança contra ato de Ministro de Estado",
+   "a homologação de sentença estrangeira",
+   "o conflito de competência entre tribunais de diferentes Estados"
+  ],
+  "correta": 0,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal."
+ },
+ {
+  "id": "q33922",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Competência originária (art. 102, I, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em relação ao tema, compete ao Supremo Tribunal Federal processar e julgar, originariamente, nos termos do ordenamento jurídico:",
+  "alternativas": [
+   "o conflito de competência entre tribunais de diferentes Estados",
+   "o crime político",
+   "o julgamento de prefeito por crime comum",
+   "a ação penal contra governador por crime comum",
+   "a homologação de sentença estrangeira"
+  ],
+  "correta": 1,
+  "explicacao": "Hipótese prevista no art. 102, I, da Constituição Federal.",
+  "imagem": "imagens/JUR-q33922.png"
+ },
+ {
+  "id": "q33923",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Foro por prerrogativa de função no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "É julgado originariamente pelo Supremo Tribunal Federal:",
+  "alternativas": [
+   "o juiz federal, por crime comum",
+   "o desembargador de Tribunal de Justiça, por crime comum",
+   "o Presidente da República, por infração penal comum",
+   "o Governador de Estado, por crime comum",
+   "o prefeito municipal, por crime comum"
+  ],
+  "correta": 2,
+  "explicacao": "Foro originário previsto no art. 102, I, b e c, da CF (o crime de responsabilidade do Presidente é julgado pelo Senado)."
+ },
+ {
+  "id": "q33924",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Foro por prerrogativa de função no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: É julgado originariamente pelo Supremo Tribunal Federal:",
+  "alternativas": [
+   "o vereador, por crime comum",
+   "o juiz federal, por crime comum",
+   "o desembargador de Tribunal de Justiça, por crime comum",
+   "o Vice-Presidente da República, por infração penal comum",
+   "o membro do Ministério Público estadual, por crime comum"
+  ],
+  "correta": 3,
+  "explicacao": "Foro originário previsto no art. 102, I, b e c, da CF (o crime de responsabilidade do Presidente é julgado pelo Senado)."
+ },
+ {
+  "id": "q33925",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Foro por prerrogativa de função no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: É julgado originariamente pelo Supremo Tribunal Federal:",
+  "alternativas": [
+   "o membro do Ministério Público estadual, por crime comum",
+   "o vereador, por crime comum",
+   "o Ministro de Estado, por crime de responsabilidade conexo com o do Presidente da República",
+   "o Governador de Estado, por crime comum",
+   "o Deputado Federal, por infração penal comum"
+  ],
+  "correta": 4,
+  "explicacao": "Foro originário previsto no art. 102, I, b e c, da CF (o crime de responsabilidade do Presidente é julgado pelo Senado).",
+  "imagem": "imagens/JUR-q33925.png"
+ },
+ {
+  "id": "q33926",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Foro por prerrogativa de função no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, é julgado originariamente pelo Supremo Tribunal Federal:",
+  "alternativas": [
+   "o Senador da República, por infração penal comum",
+   "o Governador de Estado, por crime comum",
+   "o prefeito municipal, por crime comum",
+   "o juiz federal, por crime comum",
+   "o Ministro de Estado, por crime de responsabilidade conexo com o do Presidente da República"
+  ],
+  "correta": 0,
+  "explicacao": "Foro originário previsto no art. 102, I, b e c, da CF (o crime de responsabilidade do Presidente é julgado pelo Senado)."
+ },
+ {
+  "id": "q33927",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Foro por prerrogativa de função no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considerando a matéria, é julgado originariamente pelo Supremo Tribunal Federal:",
+  "alternativas": [
+   "o desembargador de Tribunal de Justiça, por crime comum",
+   "o Procurador-Geral da República, por infração penal comum",
+   "o membro do Ministério Público estadual, por crime comum",
+   "o prefeito municipal, por crime comum",
+   "o juiz federal, por crime comum"
+  ],
+  "correta": 1,
+  "explicacao": "Foro originário previsto no art. 102, I, b e c, da CF (o crime de responsabilidade do Presidente é julgado pelo Senado)."
+ },
+ {
+  "id": "q33928",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Foro por prerrogativa de função no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em relação ao tema, é julgado originariamente pelo Supremo Tribunal Federal:",
+  "alternativas": [
+   "o Ministro de Estado, por crime de responsabilidade conexo com o do Presidente da República",
+   "o desembargador de Tribunal de Justiça, por crime comum",
+   "o Comandante da Marinha, por infração penal comum",
+   "o membro do Ministério Público estadual, por crime comum",
+   "o vereador, por crime comum"
+  ],
+  "correta": 2,
+  "explicacao": "Foro originário previsto no art. 102, I, b e c, da CF (o crime de responsabilidade do Presidente é julgado pelo Senado).",
+  "imagem": "imagens/JUR-q33928.png"
+ },
+ {
+  "id": "q33929",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Foro por prerrogativa de função no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Quanto à disciplina aplicável, é julgado originariamente pelo Supremo Tribunal Federal:",
+  "alternativas": [
+   "o vereador, por crime comum",
+   "o Ministro de Estado, por crime de responsabilidade conexo com o do Presidente da República",
+   "o Governador de Estado, por crime comum",
+   "o Comandante do Exército, por crime de responsabilidade",
+   "o prefeito municipal, por crime comum"
+  ],
+  "correta": 3,
+  "explicacao": "Foro originário previsto no art. 102, I, b e c, da CF (o crime de responsabilidade do Presidente é julgado pelo Senado)."
+ },
+ {
+  "id": "q33930",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Foro por prerrogativa de função no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "No âmbito da matéria, é julgado originariamente pelo Supremo Tribunal Federal:",
+  "alternativas": [
+   "o prefeito municipal, por crime comum",
+   "o juiz federal, por crime comum",
+   "o desembargador de Tribunal de Justiça, por crime comum",
+   "o Governador de Estado, por crime comum",
+   "o Comandante da Aeronáutica, por infração penal comum"
+  ],
+  "correta": 4,
+  "explicacao": "Foro originário previsto no art. 102, I, b e c, da CF (o crime de responsabilidade do Presidente é julgado pelo Senado)."
+ },
+ {
+  "id": "q33931",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Foro por prerrogativa de função no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "É julgado originariamente pelo Supremo Tribunal Federal, conforme a legislação aplicável:",
+  "alternativas": [
+   "o membro do Tribunal de Contas da União, por infração penal comum",
+   "o membro do Ministério Público estadual, por crime comum",
+   "o vereador, por crime comum",
+   "o juiz federal, por crime comum",
+   "o desembargador de Tribunal de Justiça, por crime comum"
+  ],
+  "correta": 0,
+  "explicacao": "Foro originário previsto no art. 102, I, b e c, da CF (o crime de responsabilidade do Presidente é julgado pelo Senado).",
+  "imagem": "imagens/JUR-q33931.png"
+ },
+ {
+  "id": "q33932",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Foro por prerrogativa de função no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: É julgado originariamente pelo Supremo Tribunal Federal, conforme a legislação aplicável:",
+  "alternativas": [
+   "o Governador de Estado, por crime comum",
+   "o chefe de missão diplomática de caráter permanente, por infração penal comum",
+   "o membro do Ministério Público estadual, por crime comum",
+   "o vereador, por crime comum",
+   "o Ministro de Estado, por crime de responsabilidade conexo com o do Presidente da República"
+  ],
+  "correta": 1,
+  "explicacao": "Foro originário previsto no art. 102, I, b e c, da CF (o crime de responsabilidade do Presidente é julgado pelo Senado)."
+ },
+ {
+  "id": "q33933",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Foro por prerrogativa de função no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: É julgado originariamente pelo Supremo Tribunal Federal, conforme a legislação aplicável:",
+  "alternativas": [
+   "o Ministro de Estado, por crime de responsabilidade conexo com o do Presidente da República",
+   "o Governador de Estado, por crime comum",
+   "o Advogado-Geral da União, por crime de responsabilidade",
+   "o prefeito municipal, por crime comum",
+   "o juiz federal, por crime comum"
+  ],
+  "correta": 2,
+  "explicacao": "Foro originário previsto no art. 102, I, b e c, da CF (o crime de responsabilidade do Presidente é julgado pelo Senado)."
+ },
+ {
+  "id": "q33934",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de segurança e habeas data no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Cabe ao Supremo Tribunal Federal julgar, originariamente, mandado de segurança e habeas data contra ato de:",
+  "alternativas": [
+   "o Governador de Estado",
+   "o Presidente do Tribunal de Justiça estadual",
+   "o juiz federal",
+   "o Presidente da República",
+   "o Ministro de Estado"
+  ],
+  "correta": 3,
+  "explicacao": "Previsão do art. 102, I, d, da Constituição Federal.",
+  "imagem": "imagens/JUR-q33934.png"
+ },
+ {
+  "id": "q33935",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de segurança e habeas data no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: Cabe ao Supremo Tribunal Federal julgar, originariamente, mandado de segurança e habeas data contra ato de:",
+  "alternativas": [
+   "o prefeito municipal",
+   "o Conselho Nacional de Justiça, em ato administrativo comum",
+   "o Presidente do Tribunal de Justiça estadual",
+   "o juiz federal",
+   "a Mesa da Câmara dos Deputados"
+  ],
+  "correta": 4,
+  "explicacao": "Previsão do art. 102, I, d, da Constituição Federal."
+ },
+ {
+  "id": "q33936",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de segurança e habeas data no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: Cabe ao Supremo Tribunal Federal julgar, originariamente, mandado de segurança e habeas data contra ato de:",
+  "alternativas": [
+   "a Mesa do Senado Federal",
+   "o Governador de Estado",
+   "o prefeito municipal",
+   "o Conselho Nacional de Justiça, em ato administrativo comum",
+   "o Ministro de Estado"
+  ],
+  "correta": 0,
+  "explicacao": "Previsão do art. 102, I, d, da Constituição Federal."
+ },
+ {
+  "id": "q33937",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de segurança e habeas data no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, cabe ao Supremo Tribunal Federal julgar, originariamente, mandado de segurança e habeas data contra ato de:",
+  "alternativas": [
+   "o Ministro de Estado",
+   "o Tribunal de Contas da União",
+   "o Governador de Estado",
+   "o Presidente do Tribunal de Justiça estadual",
+   "o juiz federal"
+  ],
+  "correta": 1,
+  "explicacao": "Previsão do art. 102, I, d, da Constituição Federal.",
+  "imagem": "imagens/JUR-q33937.png"
+ },
+ {
+  "id": "q33938",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de segurança e habeas data no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considerando a matéria, cabe ao Supremo Tribunal Federal julgar, originariamente, mandado de segurança e habeas data contra ato de:",
+  "alternativas": [
+   "o juiz federal",
+   "o prefeito municipal",
+   "o Procurador-Geral da República",
+   "o Conselho Nacional de Justiça, em ato administrativo comum",
+   "o Presidente do Tribunal de Justiça estadual"
+  ],
+  "correta": 2,
+  "explicacao": "Previsão do art. 102, I, d, da Constituição Federal."
+ },
+ {
+  "id": "q33939",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de segurança e habeas data no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em relação ao tema, cabe ao Supremo Tribunal Federal julgar, originariamente, mandado de segurança e habeas data contra ato de:",
+  "alternativas": [
+   "o Ministro de Estado",
+   "o Governador de Estado",
+   "o prefeito municipal",
+   "o próprio Supremo Tribunal Federal",
+   "o Conselho Nacional de Justiça, em ato administrativo comum"
+  ],
+  "correta": 3,
+  "explicacao": "Previsão do art. 102, I, d, da Constituição Federal."
+ },
+ {
+  "id": "q33940",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de injunção no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O mandado de injunção é de competência originária do Supremo Tribunal Federal quando a elaboração da norma regulamentadora for atribuição de:",
+  "alternativas": [
+   "o Tribunal de Justiça estadual",
+   "o Governador de Estado",
+   "a Assembleia Legislativa estadual",
+   "o prefeito municipal",
+   "o Presidente da República"
+  ],
+  "correta": 4,
+  "explicacao": "Hipótese do art. 102, I, q, da Constituição Federal.",
+  "imagem": "imagens/JUR-q33940.png"
+ },
+ {
+  "id": "q33941",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de injunção no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: O mandado de injunção é de competência originária do Supremo Tribunal Federal quando a elaboração da norma regulamentadora for atribuição de:",
+  "alternativas": [
+   "o Congresso Nacional",
+   "o prefeito municipal",
+   "o Tribunal de Justiça estadual",
+   "o Ministro de Estado",
+   "a Câmara Municipal"
+  ],
+  "correta": 0,
+  "explicacao": "Hipótese do art. 102, I, q, da Constituição Federal."
+ },
+ {
+  "id": "q33942",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de injunção no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: O mandado de injunção é de competência originária do Supremo Tribunal Federal quando a elaboração da norma regulamentadora for atribuição de:",
+  "alternativas": [
+   "a Câmara Municipal",
+   "a Câmara dos Deputados",
+   "o Governador de Estado",
+   "a Assembleia Legislativa estadual",
+   "o Ministro de Estado"
+  ],
+  "correta": 1,
+  "explicacao": "Hipótese do art. 102, I, q, da Constituição Federal."
+ },
+ {
+  "id": "q33943",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de injunção no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, o mandado de injunção é de competência originária do Supremo Tribunal Federal quando a elaboração da norma regulamentadora for atribuição de:",
+  "alternativas": [
+   "o prefeito municipal",
+   "o Tribunal de Justiça estadual",
+   "o Senado Federal",
+   "o Governador de Estado",
+   "a Assembleia Legislativa estadual"
+  ],
+  "correta": 2,
+  "explicacao": "Hipótese do art. 102, I, q, da Constituição Federal.",
+  "imagem": "imagens/JUR-q33943.png"
+ },
+ {
+  "id": "q33944",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de injunção no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considerando a matéria, o mandado de injunção é de competência originária do Supremo Tribunal Federal quando a elaboração da norma regulamentadora for atribuição de:",
+  "alternativas": [
+   "a Câmara Municipal",
+   "o prefeito municipal",
+   "o Tribunal de Justiça estadual",
+   "o Tribunal de Contas da União",
+   "o Ministro de Estado"
+  ],
+  "correta": 3,
+  "explicacao": "Hipótese do art. 102, I, q, da Constituição Federal."
+ },
+ {
+  "id": "q33945",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de injunção no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em relação ao tema, o mandado de injunção é de competência originária do Supremo Tribunal Federal quando a elaboração da norma regulamentadora for atribuição de:",
+  "alternativas": [
+   "o Ministro de Estado",
+   "a Câmara Municipal",
+   "o Governador de Estado",
+   "a Assembleia Legislativa estadual",
+   "um Tribunal Superior"
+  ],
+  "correta": 4,
+  "explicacao": "Hipótese do art. 102, I, q, da Constituição Federal."
+ },
+ {
+  "id": "q33946",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de injunção no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Quanto à disciplina aplicável, o mandado de injunção é de competência originária do Supremo Tribunal Federal quando a elaboração da norma regulamentadora for atribuição de:",
+  "alternativas": [
+   "o próprio Supremo Tribunal Federal",
+   "a Assembleia Legislativa estadual",
+   "o prefeito municipal",
+   "o Tribunal de Justiça estadual",
+   "o Governador de Estado"
+  ],
+  "correta": 0,
+  "explicacao": "Hipótese do art. 102, I, q, da Constituição Federal.",
+  "imagem": "imagens/JUR-q33946.png"
+ },
+ {
+  "id": "q33947",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de injunção no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "No âmbito da matéria, o mandado de injunção é de competência originária do Supremo Tribunal Federal quando a elaboração da norma regulamentadora for atribuição de:",
+  "alternativas": [
+   "o Ministro de Estado",
+   "a Mesa da Câmara dos Deputados",
+   "a Câmara Municipal",
+   "o prefeito municipal",
+   "o Tribunal de Justiça estadual"
+  ],
+  "correta": 1,
+  "explicacao": "Hipótese do art. 102, I, q, da Constituição Federal."
+ },
+ {
+  "id": "q33948",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Recurso ordinário",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Cabe recurso ordinário ao Supremo Tribunal Federal da decisão denegatória, em única instância de Tribunal Superior, em:",
+  "alternativas": [
+   "embargos de declaração",
+   "recurso especial",
+   "habeas corpus",
+   "apelação cível",
+   "agravo de instrumento"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 102, II, a, da CF."
+ },
+ {
+  "id": "q33949",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Recurso ordinário",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: Cabe recurso ordinário ao Supremo Tribunal Federal da decisão denegatória, em única instância de Tribunal Superior, em:",
+  "alternativas": [
+   "ação rescisória",
+   "recurso especial",
+   "agravo interno",
+   "mandado de segurança",
+   "apelação criminal"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 102, II, a, da CF.",
+  "imagem": "imagens/JUR-q33949.png"
+ },
+ {
+  "id": "q33950",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Recurso ordinário",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: Cabe recurso ordinário ao Supremo Tribunal Federal da decisão denegatória, em única instância de Tribunal Superior, em:",
+  "alternativas": [
+   "agravo de instrumento",
+   "embargos infringentes",
+   "apelação",
+   "recurso extraordinário",
+   "habeas data"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 102, II, a, da CF."
+ },
+ {
+  "id": "q33951",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Recurso ordinário",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, cabe recurso ordinário ao Supremo Tribunal Federal da decisão denegatória, em única instância de Tribunal Superior, em:",
+  "alternativas": [
+   "mandado de injunção",
+   "agravo regimental",
+   "correição parcial",
+   "ação popular",
+   "recurso especial"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 102, II, a, da CF."
+ },
+ {
+  "id": "q33952",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Recurso ordinário",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considerando a matéria, além dos writs denegados em única instância pelos Tribunais Superiores, cabe recurso ordinário ao STF no caso de:",
+  "alternativas": [
+   "crime militar próprio",
+   "crime político",
+   "crime eleitoral comum",
+   "crime de responsabilidade de governador",
+   "infração penal comum de prefeito"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 102, II, b, da CF.",
+  "imagem": "imagens/JUR-q33952.png"
+ },
+ {
+  "id": "q33953",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Recurso extraordinário",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em relação ao tema, cabe recurso extraordinário ao STF contra decisão que:",
+  "alternativas": [
+   "contrariar lei federal infraconstitucional",
+   "divergir de jurisprudência de outro tribunal estadual",
+   "contrariar dispositivo da Constituição Federal",
+   "negar vigência a tratado internacional sem questão constitucional",
+   "interpretar cláusula contratual"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 102, III, a, da CF."
+ },
+ {
+  "id": "q33954",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Recurso extraordinário",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Quanto à disciplina aplicável, cabe recurso extraordinário ao STF contra decisão que:",
+  "alternativas": [
+   "aplicar súmula do STJ",
+   "homologar acordo extrajudicial",
+   "decretar prisão preventiva",
+   "declarar a inconstitucionalidade de tratado ou lei federal",
+   "declarar a ilegalidade de ato administrativo municipal"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 102, III, b, da CF."
+ },
+ {
+  "id": "q33955",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Recurso extraordinário",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "No âmbito da matéria, cabe recurso extraordinário ao STF contra decisão que:",
+  "alternativas": [
+   "condenar por dano moral",
+   "fixar alimentos provisórios",
+   "julgar válida lei municipal contestada apenas em face de lei estadual",
+   "anular licitação por vício formal",
+   "julgar válida lei ou ato de governo local contestado em face da Constituição Federal"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 102, III, c, da CF.",
+  "imagem": "imagens/JUR-q33955.png"
+ },
+ {
+  "id": "q33956",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Recurso extraordinário",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Cabe recurso extraordinário ao STF contra decisão que, conforme a legislação aplicável:",
+  "alternativas": [
+   "julgar válida lei local contestada em face de lei federal",
+   "homologar partilha consensual",
+   "julgar válida lei federal contestada em face de decreto",
+   "reconhecer prescrição civil",
+   "deferir tutela de urgência"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 102, III, d, da CF."
+ },
+ {
+  "id": "q33957",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Composição",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O Supremo Tribunal Federal é composto por:",
+  "alternativas": [
+   "nove Ministros",
+   "onze Ministros",
+   "quinze Ministros",
+   "trinta e três Ministros",
+   "sete Ministros"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 101 da CF: onze Ministros."
+ },
+ {
+  "id": "q33958",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Composição",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Os Ministros do STF são nomeados:",
+  "alternativas": [
+   "pelos próprios Ministros, em eleição interna",
+   "pelo Congresso Nacional, em sessão conjunta",
+   "pelo Presidente da República, após aprovação pela maioria absoluta do Senado Federal",
+   "pelo Procurador-Geral da República",
+   "pelo Presidente do Senado, após aprovação da Câmara"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 101, parágrafo único, da CF.",
+  "imagem": "imagens/JUR-q33958.png"
+ },
+ {
+  "id": "q33959",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Composição",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "É requisito constitucional para ser Ministro do STF:",
+  "alternativas": [
+   "ter exercido cargo eletivo",
+   "ser membro do Ministério Público",
+   "ter mais de quarenta e menos de setenta e cinco anos",
+   "ter mais de trinta e cinco e menos de setenta anos de idade",
+   "ser magistrado de carreira"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 101 da CF."
+ },
+ {
+  "id": "q33960",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Composição",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Além da idade, exige a Constituição do Ministro do STF:",
+  "alternativas": [
+   "filiação partidária",
+   "doutorado em Direito",
+   "dez anos de magistratura",
+   "aprovação em concurso público",
+   "notável saber jurídico e reputação ilibada"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 101 da CF."
+ },
+ {
+  "id": "q33961",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Composição",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O cargo de Ministro do STF é privativo de:",
+  "alternativas": [
+   "brasileiro nato",
+   "brasileiro naturalizado há mais de dez anos",
+   "estrangeiro residente no Brasil",
+   "jurista indicado pela OAB",
+   "magistrado aposentado"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 12, § 3º, IV, da CF.",
+  "imagem": "imagens/JUR-q33961.png"
+ },
+ {
+  "id": "q33962",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Presidente do STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O Presidente e o Vice-Presidente do STF são:",
+  "alternativas": [
+   "eleitos pelo Senado Federal",
+   "eleitos pelos Ministros, entre os seus pares",
+   "indicados pelo Procurador-Geral da República",
+   "escolhidos pelo Conselho Nacional de Justiça",
+   "nomeados pelo Presidente da República"
+  ],
+  "correta": 1,
+  "explicacao": "Regimento Interno do STF, art. 12."
+ },
+ {
+  "id": "q33963",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Presidente do STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O mandato do Presidente do STF é de:",
+  "alternativas": [
+   "três anos, permitida a reeleição",
+   "cinco anos, sem recondução",
+   "dois anos, vedada a reeleição imediata",
+   "quatro anos, permitida uma recondução",
+   "um ano, vedada qualquer recondução"
+  ],
+  "correta": 2,
+  "explicacao": "Regimento Interno do STF."
+ },
+ {
+  "id": "q33964",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Turmas",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O STF funciona em Plenário e em:",
+  "alternativas": [
+   "uma única Turma, de dez Ministros",
+   "três Turmas, de três Ministros cada",
+   "quatro Turmas, de dois Ministros cada",
+   "duas Turmas, de cinco Ministros cada",
+   "duas Turmas, de seis Ministros cada"
+  ],
+  "correta": 3,
+  "explicacao": "Regimento Interno do STF, art. 4º.",
+  "imagem": "imagens/JUR-q33964.png"
+ },
+ {
+  "id": "q33965",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Turmas",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em relação às Turmas do STF, o Presidente do Tribunal:",
+  "alternativas": [
+   "preside a Primeira Turma",
+   "preside ambas as Turmas",
+   "integra a Segunda Turma como relator nato",
+   "vota apenas em caso de empate nas Turmas",
+   "não integra nenhuma delas"
+  ],
+  "correta": 4,
+  "explicacao": "Regimento Interno do STF."
+ },
+ {
+  "id": "q33966",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Turmas",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Cada Turma do STF é presidida:",
+  "alternativas": [
+   "pelo Ministro mais antigo entre os seus membros",
+   "pelo Ministro mais novo",
+   "por eleição anual entre todos os Ministros",
+   "pelo Vice-Presidente do STF",
+   "pelo Presidente do STF"
+  ],
+  "correta": 0,
+  "explicacao": "Regimento Interno do STF."
+ },
+ {
+  "id": "q33967",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Regimento Interno",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O Regimento Interno do STF é elaborado:",
+  "alternativas": [
+   "pelo Conselho Nacional de Justiça",
+   "pelo próprio Tribunal, com observância das normas de processo e garantias das partes",
+   "pela Ordem dos Advogados do Brasil",
+   "pelo Congresso Nacional, por lei ordinária",
+   "pelo Presidente da República, por decreto"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 96, I, a, da CF.",
+  "imagem": "imagens/JUR-q33967.png"
+ },
+ {
+  "id": "q33968",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Regimento Interno",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Compete ao STF, quanto à sua organização interna:",
+  "alternativas": [
+   "suprimir Turmas por ato do Presidente",
+   "criar novos cargos de Ministro",
+   "eleger seu Presidente e demais órgãos diretivos",
+   "alterar a Constituição por resolução",
+   "fixar o número de seus Ministros"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 96, I, a, da CF."
+ },
+ {
+  "id": "q33969",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Plenário",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Para declarar a inconstitucionalidade de lei ou ato normativo, o STF exige o voto de:",
+  "alternativas": [
+   "pelo menos quatro Ministros",
+   "todos os onze Ministros",
+   "pelo menos oito Ministros em qualquer hipótese",
+   "pelo menos seis Ministros (maioria absoluta dos membros)",
+   "apenas do relator e do Presidente"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 97 da CF: maioria absoluta dos membros do tribunal."
+ },
+ {
+  "id": "q33970",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Plenário",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O quórum de presença para as sessões do Plenário do STF, em regra, é de:",
+  "alternativas": [
+   "três Ministros",
+   "onze Ministros, sem exceção",
+   "seis Ministros",
+   "cinco Ministros",
+   "oito Ministros"
+  ],
+  "correta": 4,
+  "explicacao": "Regimento Interno do STF, art. 143.",
+  "imagem": "imagens/JUR-q33970.png"
+ },
+ {
+  "id": "q33971",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Ministério Público no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Junto ao STF, a função de Ministério Público é exercida:",
+  "alternativas": [
+   "pelo Procurador-Geral da República",
+   "pelo Defensor Público-Geral Federal",
+   "pelo Presidente do Conselho Federal da OAB",
+   "pelo Advogado-Geral da União",
+   "pelo Ministro da Justiça"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 103, § 1º, da CF."
+ },
+ {
+  "id": "q33972",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Reclamação",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A reclamação ao STF tem por finalidade, entre outras:",
+  "alternativas": [
+   "criar precedente vinculante novo",
+   "preservar a competência do Tribunal e garantir a autoridade de suas decisões",
+   "revisar qualquer decisão judicial desfavorável",
+   "substituir o recurso extraordinário não interposto no prazo",
+   "anular ato administrativo sem relação com decisão do STF"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 102, I, l, da CF."
+ },
+ {
+  "id": "q33973",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Reclamação",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Cabe reclamação ao STF contra decisão judicial que:",
+  "alternativas": [
+   "aplicar corretamente súmula vinculante",
+   "divergir de doutrina majoritária",
+   "contrariar enunciado de súmula vinculante",
+   "negar tutela de urgência sem questão constitucional",
+   "fixar honorários advocatícios"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 103-A, § 3º, da CF, e art. 988 do CPC.",
+  "imagem": "imagens/JUR-q33973.png"
+ },
+ {
+  "id": "q33974",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Reclamação",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Na reclamação, o relator pode, liminarmente:",
+  "alternativas": [
+   "declarar inconstitucionalidade de lei com efeitos erga omnes",
+   "cassando definitivamente o ato sem ouvir a autoridade",
+   "impor prisão civil ao juiz reclamado",
+   "suspender o processo ou o ato impugnado para evitar dano irreparável",
+   "condenar o reclamado em perdas e danos sem contraditório"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 989, II, do CPC."
+ },
+ {
+  "id": "q33975",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de injunção",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O mandado de injunção protege o exercício de direito constitucional inviabilizado por:",
+  "alternativas": [
+   "prisão ilegal",
+   "negativa de acesso a dados pessoais",
+   "ato ilegal de autoridade pública",
+   "ilegalidade em licitação",
+   "falta de norma regulamentadora"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 5º, LXXI, da CF."
+ },
+ {
+  "id": "q33976",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Mandado de injunção",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Reconhecida a mora legislativa em mandado de injunção, o STF, conforme sua jurisprudência concretista, pode:",
+  "alternativas": [
+   "viabilizar o exercício do direito até a edição da norma regulamentadora",
+   "anular todas as leis do ente omisso",
+   "editar lei em substituição ao Congresso com vigência permanente",
+   "dissolver o Congresso Nacional",
+   "nomear interventor federal"
+  ],
+  "correta": 0,
+  "explicacao": "Orientação concretista adotada pelo STF (Lei nº 13.300/2016).",
+  "imagem": "imagens/JUR-q33976.png"
+ },
+ {
+  "id": "q33977",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Habeas corpus no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Não cabe habeas corpus originário no STF quando o coator for:",
+  "alternativas": [
+   "Tribunal Superior",
+   "juiz de direito de primeira instância",
+   "o próprio STF",
+   "autoridade sujeita diretamente à jurisdição do STF",
+   "Tribunal Superior, em crime sujeito ao STF em única instância"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 102, I, i, da CF."
+ },
+ {
+  "id": "q33978",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Habeas corpus no STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em matéria de habeas corpus, a competência originária do STF ressalva a competência da:",
+  "alternativas": [
+   "Justiça Militar estadual",
+   "Justiça comum estadual",
+   "Justiça Eleitoral",
+   "Justiça Federal de primeira instância",
+   "Justiça do Trabalho"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 102, I, i, da CF."
+ },
+ {
+  "id": "q33979",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Decisões do STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "As decisões definitivas de mérito do STF nas ações diretas de inconstitucionalidade produzem eficácia:",
+  "alternativas": [
+   "apenas prospectiva, em qualquer caso",
+   "meramente persuasiva",
+   "apenas entre as partes",
+   "contra todos e efeito vinculante",
+   "somente para a administração federal"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 102, § 2º, da CF.",
+  "imagem": "imagens/JUR-q33979.png"
+ },
+ {
+  "id": "q33980",
+  "materia": "STF: Competência e Regimento Interno",
+  "assunto": "Presidente do STF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Entre as atribuições do Presidente do STF está:",
+  "alternativas": [
+   "editar súmulas vinculantes monocraticamente",
+   "nomear os demais Ministros",
+   "alterar decisões do Plenário",
+   "julgar sozinho ações diretas de inconstitucionalidade",
+   "representar o Tribunal e dirigir seus trabalhos"
+  ],
+  "correta": 4,
+  "explicacao": "Regimento Interno do STF, art. 13."
+ },
+ {
+  "id": "q33981",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Pode propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "o Presidente da República",
+   "o prefeito municipal",
+   "o vereador",
+   "o Ministro de Estado",
+   "o juiz de direito"
+  ],
+  "correta": 0,
+  "explicacao": "Legitimado previsto no art. 103 da Constituição Federal."
+ },
+ {
+  "id": "q33982",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: Pode propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "o juiz de direito",
+   "a Mesa do Senado Federal",
+   "o cidadão, individualmente",
+   "a associação de bairro",
+   "o Ministro de Estado"
+  ],
+  "correta": 1,
+  "explicacao": "Legitimado previsto no art. 103 da Constituição Federal.",
+  "imagem": "imagens/JUR-q33982.png"
+ },
+ {
+  "id": "q33983",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: Pode propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "o sindicato de âmbito apenas municipal",
+   "o Procurador-Geral de Justiça estadual",
+   "a Mesa da Câmara dos Deputados",
+   "o cidadão, individualmente",
+   "a associação de bairro"
+  ],
+  "correta": 2,
+  "explicacao": "Legitimado previsto no art. 103 da Constituição Federal."
+ },
+ {
+  "id": "q33984",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, pode propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "o vereador",
+   "o sindicato de âmbito apenas municipal",
+   "o Procurador-Geral de Justiça estadual",
+   "a Mesa de Assembleia Legislativa estadual",
+   "o prefeito municipal"
+  ],
+  "correta": 3,
+  "explicacao": "Legitimado previsto no art. 103 da Constituição Federal."
+ },
+ {
+  "id": "q33985",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considerando a matéria, pode propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "o prefeito municipal",
+   "o vereador",
+   "o Ministro de Estado",
+   "o juiz de direito",
+   "a Mesa da Câmara Legislativa do Distrito Federal"
+  ],
+  "correta": 4,
+  "explicacao": "Legitimado previsto no art. 103 da Constituição Federal.",
+  "imagem": "imagens/JUR-q33985.png"
+ },
+ {
+  "id": "q33986",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em relação ao tema, pode propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "o Governador de Estado",
+   "o juiz de direito",
+   "o cidadão, individualmente",
+   "a associação de bairro",
+   "o Ministro de Estado"
+  ],
+  "correta": 0,
+  "explicacao": "Legitimado previsto no art. 103 da Constituição Federal."
+ },
+ {
+  "id": "q33987",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Quanto à disciplina aplicável, pode propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "o sindicato de âmbito apenas municipal",
+   "o Procurador-Geral da República",
+   "o Procurador-Geral de Justiça estadual",
+   "o cidadão, individualmente",
+   "a associação de bairro"
+  ],
+  "correta": 1,
+  "explicacao": "Legitimado previsto no art. 103 da Constituição Federal."
+ },
+ {
+  "id": "q33988",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "No âmbito da matéria, pode propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "o vereador",
+   "o sindicato de âmbito apenas municipal",
+   "o Conselho Federal da Ordem dos Advogados do Brasil",
+   "o Procurador-Geral de Justiça estadual",
+   "o prefeito municipal"
+  ],
+  "correta": 2,
+  "explicacao": "Legitimado previsto no art. 103 da Constituição Federal.",
+  "imagem": "imagens/JUR-q33988.png"
+ },
+ {
+  "id": "q33989",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Pode propor ação direta de inconstitucionalidade perante o STF, conforme a legislação aplicável:",
+  "alternativas": [
+   "o prefeito municipal",
+   "o vereador",
+   "o Ministro de Estado",
+   "partido político com representação no Congresso Nacional",
+   "o juiz de direito"
+  ],
+  "correta": 3,
+  "explicacao": "Legitimado previsto no art. 103 da Constituição Federal."
+ },
+ {
+  "id": "q33990",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "NÃO possui legitimidade para propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "a Mesa do Senado Federal",
+   "a Mesa da Câmara dos Deputados",
+   "a Mesa de Assembleia Legislativa estadual",
+   "o Presidente da República",
+   "o prefeito municipal"
+  ],
+  "correta": 4,
+  "explicacao": "O rol do art. 103 da CF é taxativo e não inclui essa pessoa ou órgão."
+ },
+ {
+  "id": "q33991",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: NÃO possui legitimidade para propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "o vereador",
+   "a Mesa de Assembleia Legislativa estadual",
+   "a Mesa da Câmara Legislativa do Distrito Federal",
+   "a Mesa do Senado Federal",
+   "a Mesa da Câmara dos Deputados"
+  ],
+  "correta": 0,
+  "explicacao": "O rol do art. 103 da CF é taxativo e não inclui essa pessoa ou órgão.",
+  "imagem": "imagens/JUR-q33991.png"
+ },
+ {
+  "id": "q33992",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: NÃO possui legitimidade para propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "o Governador de Estado",
+   "o Ministro de Estado",
+   "a Mesa da Câmara dos Deputados",
+   "a Mesa de Assembleia Legislativa estadual",
+   "a Mesa da Câmara Legislativa do Distrito Federal"
+  ],
+  "correta": 1,
+  "explicacao": "O rol do art. 103 da CF é taxativo e não inclui essa pessoa ou órgão."
+ },
+ {
+  "id": "q33993",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, não possui legitimidade para propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "a Mesa de Assembleia Legislativa estadual",
+   "a Mesa da Câmara Legislativa do Distrito Federal",
+   "o juiz de direito",
+   "o Governador de Estado",
+   "o Procurador-Geral da República"
+  ],
+  "correta": 2,
+  "explicacao": "O rol do art. 103 da CF é taxativo e não inclui essa pessoa ou órgão."
+ },
+ {
+  "id": "q33994",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considerando a matéria, não possui legitimidade para propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "o Governador de Estado",
+   "o Procurador-Geral da República",
+   "o Conselho Federal da Ordem dos Advogados do Brasil",
+   "o cidadão, individualmente",
+   "a Mesa da Câmara Legislativa do Distrito Federal"
+  ],
+  "correta": 3,
+  "explicacao": "O rol do art. 103 da CF é taxativo e não inclui essa pessoa ou órgão.",
+  "imagem": "imagens/JUR-q33994.png"
+ },
+ {
+  "id": "q33995",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em relação ao tema, não possui legitimidade para propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "o Conselho Federal da Ordem dos Advogados do Brasil",
+   "partido político com representação no Congresso Nacional",
+   "o Governador de Estado",
+   "o Procurador-Geral da República",
+   "a associação de bairro"
+  ],
+  "correta": 4,
+  "explicacao": "O rol do art. 103 da CF é taxativo e não inclui essa pessoa ou órgão."
+ },
+ {
+  "id": "q33996",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Quanto à disciplina aplicável, não possui legitimidade para propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "o sindicato de âmbito apenas municipal",
+   "o Presidente da República",
+   "o Procurador-Geral da República",
+   "o Conselho Federal da Ordem dos Advogados do Brasil",
+   "partido político com representação no Congresso Nacional"
+  ],
+  "correta": 0,
+  "explicacao": "O rol do art. 103 da CF é taxativo e não inclui essa pessoa ou órgão."
+ },
+ {
+  "id": "q33997",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Legitimados (art. 103, CF)",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "No âmbito da matéria, não possui legitimidade para propor ação direta de inconstitucionalidade perante o STF:",
+  "alternativas": [
+   "o Conselho Federal da Ordem dos Advogados do Brasil",
+   "o Procurador-Geral de Justiça estadual",
+   "partido político com representação no Congresso Nacional",
+   "o Presidente da República",
+   "a Mesa do Senado Federal"
+  ],
+  "correta": 1,
+  "explicacao": "O rol do art. 103 da CF é taxativo e não inclui essa pessoa ou órgão.",
+  "imagem": "imagens/JUR-q33997.png"
+ },
+ {
+  "id": "q33998",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Pertinência temática",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Segundo a jurisprudência do STF, deve demonstrar pertinência temática para propor ação direta de inconstitucionalidade:",
+  "alternativas": [
+   "o Procurador-Geral da República",
+   "o Conselho Federal da OAB",
+   "a Mesa de Assembleia Legislativa estadual",
+   "partido político com representação no Congresso Nacional",
+   "o Presidente da República"
+  ],
+  "correta": 2,
+  "explicacao": "Legitimado especial, sujeito à exigência de pertinência temática."
+ },
+ {
+  "id": "q33999",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Pertinência temática",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: Segundo a jurisprudência do STF, deve demonstrar pertinência temática para propor ação direta de inconstitucionalidade:",
+  "alternativas": [
+   "a Mesa do Senado Federal",
+   "a Mesa da Câmara dos Deputados",
+   "o Conselho Federal da OAB",
+   "o Governador de Estado",
+   "partido político com representação no Congresso Nacional"
+  ],
+  "correta": 3,
+  "explicacao": "Legitimado especial, sujeito à exigência de pertinência temática."
+ },
+ {
+  "id": "q34000",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Pertinência temática",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: Segundo a jurisprudência do STF, deve demonstrar pertinência temática para propor ação direta de inconstitucionalidade:",
+  "alternativas": [
+   "o Procurador-Geral da República",
+   "a Mesa do Senado Federal",
+   "a Mesa da Câmara dos Deputados",
+   "o Presidente da República",
+   "confederação sindical ou entidade de classe de âmbito nacional"
+  ],
+  "correta": 4,
+  "explicacao": "Legitimado especial, sujeito à exigência de pertinência temática.",
+  "imagem": "imagens/JUR-q34000.png"
+ },
+ {
+  "id": "q34001",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "ADI",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O objeto da ação direta de inconstitucionalidade pode ser:",
+  "alternativas": [
+   "lei ou ato normativo federal ou estadual",
+   "lei municipal em face da Constituição Federal",
+   "ato administrativo concreto sem conteúdo normativo",
+   "sentença judicial transitada em julgado",
+   "contrato privado"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 102, I, a, da CF."
+ },
+ {
+  "id": "q34002",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "ADI",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Não cabe ação direta de inconstitucionalidade perante o STF contra:",
+  "alternativas": [
+   "lei estadual",
+   "lei municipal, em face da Constituição Federal",
+   "medida provisória federal",
+   "emenda à Constituição estadual, em tese",
+   "lei federal"
+  ],
+  "correta": 1,
+  "explicacao": "Lei municipal é impugnável por ADPF ou perante o TJ em face da Constituição estadual."
+ },
+ {
+  "id": "q34003",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "ADC",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O objeto da ação declaratória de constitucionalidade é:",
+  "alternativas": [
+   "ato normativo distrital de natureza municipal",
+   "decreto regulamentar sem autonomia normativa",
+   "lei ou ato normativo federal",
+   "lei estadual",
+   "lei municipal"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 102, I, a, da CF.",
+  "imagem": "imagens/JUR-q34003.png"
+ },
+ {
+  "id": "q34004",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "ADC",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A ação declaratória de constitucionalidade pressupõe, segundo a lei e a jurisprudência:",
+  "alternativas": [
+   "omissão legislativa",
+   "ausência total de decisões judiciais sobre a norma",
+   "pedido de qualquer cidadão",
+   "controvérsia judicial relevante sobre a aplicação da norma",
+   "lei ainda não publicada"
+  ],
+  "correta": 3,
+  "explicacao": "Lei nº 9.868/1999, art. 14, III."
+ },
+ {
+  "id": "q34005",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "ADPF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A arguição de descumprimento de preceito fundamental tem como objeto:",
+  "alternativas": [
+   "apenas lei federal posterior à Constituição",
+   "contrato entre particulares",
+   "decisão de tribunal arbitral privado",
+   "ato de empresa privada sem delegação estatal",
+   "ato do Poder Público que descumpra preceito fundamental da Constituição"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 102, § 1º, da CF, e Lei nº 9.882/1999."
+ },
+ {
+  "id": "q34006",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "ADPF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Pela ADPF é possível impugnar, perante o STF:",
+  "alternativas": [
+   "lei municipal em face de preceito fundamental da Constituição Federal",
+   "ato privado de associação civil",
+   "sentença estrangeira",
+   "cláusula de contrato de locação",
+   "lei municipal apenas por vício de forma regimental"
+  ],
+  "correta": 0,
+  "explicacao": "Lei nº 9.882/1999, art. 1º.",
+  "imagem": "imagens/JUR-q34006.png"
+ },
+ {
+  "id": "q34007",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "ADPF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A ADPF é cabível também contra norma:",
+  "alternativas": [
+   "interna de partido político sem ato estatal",
+   "anterior à Constituição de 1988, quanto à sua recepção",
+   "revogada sem qualquer efeito remanescente e sem controvérsia",
+   "ainda em tramitação no Congresso Nacional",
+   "estrangeira sem eficácia no Brasil"
+  ],
+  "correta": 1,
+  "explicacao": "A ADPF alcança o direito pré-constitucional (Lei nº 9.882/1999)."
+ },
+ {
+  "id": "q34008",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "ADPF",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O princípio da subsidiariedade na ADPF significa que ela:",
+  "alternativas": [
+   "dispensa legitimidade ativa",
+   "pode substituir qualquer recurso ordinário",
+   "só é admitida quando não houver outro meio eficaz de sanar a lesividade",
+   "dispensa a indicação de preceito fundamental",
+   "é cabível mesmo havendo ADI plenamente eficaz para o mesmo objeto"
+  ],
+  "correta": 2,
+  "explicacao": "Lei nº 9.882/1999, art. 4º, § 1º."
+ },
+ {
+  "id": "q34009",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "ADO",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Declarada a inconstitucionalidade por omissão de medida para tornar efetiva norma constitucional, o STF:",
+  "alternativas": [
+   "editará a lei faltante com vigência permanente",
+   "decretará intervenção federal automática",
+   "dissolverá o órgão omisso",
+   "dará ciência ao Poder competente para adotar as providências necessárias",
+   "aplicará multa diária ao Presidente da República"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 103, § 2º, da CF.",
+  "imagem": "imagens/JUR-q34009.png"
+ },
+ {
+  "id": "q34010",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "ADO",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Se a omissão for de órgão administrativo, declarada a inconstitucionalidade por omissão, este deve adotar as providências em:",
+  "alternativas": [
+   "dez dias",
+   "noventa dias",
+   "cento e oitenta dias",
+   "cinco dias",
+   "trinta dias"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 103, § 2º, da CF."
+ },
+ {
+  "id": "q34011",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "ADI",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Na ADI, o Advogado-Geral da União, citado, deve:",
+  "alternativas": [
+   "defender o ato ou texto impugnado",
+   "julgar a ação em conjunto com o relator",
+   "representar o Congresso Nacional como réu",
+   "manifestar-se sempre pela inconstitucionalidade",
+   "atuar como autor da ação"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 103, § 3º, da CF."
+ },
+ {
+  "id": "q34012",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "ADI",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Nas ações de controle concentrado, o Procurador-Geral da República:",
+  "alternativas": [
+   "decide sobre a modulação de efeitos",
+   "deve ser previamente ouvido",
+   "atua apenas como parte autora",
+   "não pode se manifestar",
+   "substitui o relator"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 103, § 1º, da CF.",
+  "imagem": "imagens/JUR-q34012.png"
+ },
+ {
+  "id": "q34013",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Efeito vinculante",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "As decisões definitivas de mérito do STF em ADI e ADC têm efeito vinculante, entre outros, em relação a:",
+  "alternativas": [
+   "o Poder Legislativo, impedido de editar nova lei sobre o tema",
+   "os particulares, como se fossem órgãos estatais vinculados",
+   "o Poder Judiciário",
+   "os tribunais estrangeiros",
+   "as organizações internacionais"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 102, § 2º, da CF: vincula o Judiciário e a administração pública direta e indireta."
+ },
+ {
+  "id": "q34014",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Efeito vinculante",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: As decisões definitivas de mérito do STF em ADI e ADC têm efeito vinculante, entre outros, em relação a:",
+  "alternativas": [
+   "as organizações internacionais",
+   "o Congresso Nacional, proibido de legislar novamente",
+   "o Poder Legislativo, impedido de editar nova lei sobre o tema",
+   "a administração pública direta federal",
+   "os tribunais estrangeiros"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 102, § 2º, da CF: vincula o Judiciário e a administração pública direta e indireta."
+ },
+ {
+  "id": "q34015",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Efeito vinculante",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: As decisões definitivas de mérito do STF em ADI e ADC têm efeito vinculante, entre outros, em relação a:",
+  "alternativas": [
+   "os particulares, como se fossem órgãos estatais vinculados",
+   "os tribunais estrangeiros",
+   "o Congresso Nacional, proibido de legislar novamente",
+   "o Poder Legislativo, impedido de editar nova lei sobre o tema",
+   "a administração pública direta estadual"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 102, § 2º, da CF: vincula o Judiciário e a administração pública direta e indireta.",
+  "imagem": "imagens/JUR-q34015.png"
+ },
+ {
+  "id": "q34016",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Efeito vinculante",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, as decisões definitivas de mérito do STF em ADI e ADC têm efeito vinculante, entre outros, em relação a:",
+  "alternativas": [
+   "a administração pública direta municipal",
+   "o Congresso Nacional, proibido de legislar novamente",
+   "os particulares, como se fossem órgãos estatais vinculados",
+   "os tribunais estrangeiros",
+   "as organizações internacionais"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 102, § 2º, da CF: vincula o Judiciário e a administração pública direta e indireta."
+ },
+ {
+  "id": "q34017",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Efeito vinculante",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considerando a matéria, as decisões definitivas de mérito do STF em ADI e ADC têm efeito vinculante, entre outros, em relação a:",
+  "alternativas": [
+   "as organizações internacionais",
+   "a administração pública indireta federal",
+   "o Congresso Nacional, proibido de legislar novamente",
+   "o Poder Legislativo, impedido de editar nova lei sobre o tema",
+   "os particulares, como se fossem órgãos estatais vinculados"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 102, § 2º, da CF: vincula o Judiciário e a administração pública direta e indireta."
+ },
+ {
+  "id": "q34018",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Efeito vinculante",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em relação ao tema, as decisões definitivas de mérito do STF em ADI e ADC têm efeito vinculante, entre outros, em relação a:",
+  "alternativas": [
+   "os particulares, como se fossem órgãos estatais vinculados",
+   "os tribunais estrangeiros",
+   "a administração pública indireta estadual e municipal",
+   "as organizações internacionais",
+   "o Poder Legislativo, impedido de editar nova lei sobre o tema"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 102, § 2º, da CF: vincula o Judiciário e a administração pública direta e indireta.",
+  "imagem": "imagens/JUR-q34018.png"
+ },
+ {
+  "id": "q34019",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Controle difuso",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "No controle difuso de constitucionalidade, a inconstitucionalidade pode ser reconhecida:",
+  "alternativas": [
+   "apenas pelo Presidente da República",
+   "apenas em ação direta",
+   "apenas pelo STF",
+   "por qualquer juiz ou tribunal, no caso concreto",
+   "apenas pelo Senado Federal"
+  ],
+  "correta": 3,
+  "explicacao": "O controle difuso é exercido por todos os órgãos judiciais."
+ },
+ {
+  "id": "q34020",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Controle difuso",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em regra, a decisão que reconhece a inconstitucionalidade no controle difuso produz efeitos:",
+  "alternativas": [
+   "apenas para o Poder Legislativo",
+   "contra todos, automaticamente",
+   "vinculantes para toda a administração pública",
+   "erga omnes desde a publicação",
+   "entre as partes do processo"
+  ],
+  "correta": 4,
+  "explicacao": "Efeitos inter partes, ressalvadas hipóteses de transcendência reconhecidas."
+ },
+ {
+  "id": "q34021",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Controle difuso",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Declarada inconstitucional lei por decisão definitiva do STF no controle difuso, compete ao Senado Federal:",
+  "alternativas": [
+   "suspender a execução da lei, no todo ou em parte",
+   "declarar novamente a inconstitucionalidade",
+   "anular a decisão do STF",
+   "editar súmula vinculante",
+   "decretar intervenção no ente federado"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 52, X, da CF.",
+  "imagem": "imagens/JUR-q34021.png"
+ },
+ {
+  "id": "q34022",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Reserva de plenário",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Os tribunais só podem declarar a inconstitucionalidade de lei ou ato normativo pelo voto:",
+  "alternativas": [
+   "de um único desembargador relator",
+   "da maioria absoluta de seus membros ou do órgão especial",
+   "da maioria dos presentes em sessão administrativa",
+   "do Presidente do tribunal",
+   "da maioria simples de uma Turma"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 97 da CF (cláusula de reserva de plenário)."
+ },
+ {
+  "id": "q34023",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Reserva de plenário",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A cláusula de reserva de plenário não se aplica quando já houver pronunciamento sobre a questão:",
+  "alternativas": [
+   "do Ministério Público",
+   "de tribunal estrangeiro",
+   "do Plenário do STF ou do próprio tribunal",
+   "de qualquer juiz de primeira instância",
+   "da imprensa especializada"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 949, parágrafo único, do CPC."
+ },
+ {
+  "id": "q34024",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Controle concentrado",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O controle concentrado de constitucionalidade, no âmbito federal, é exercido:",
+  "alternativas": [
+   "pelo Tribunal de Contas da União",
+   "por qualquer Tribunal Regional Federal",
+   "pelo Superior Tribunal de Justiça",
+   "pelo Supremo Tribunal Federal",
+   "pelo Congresso Nacional"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 102, I, a, da CF.",
+  "imagem": "imagens/JUR-q34024.png"
+ },
+ {
+  "id": "q34025",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Controle concentrado",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Lei estadual contrária à Constituição estadual pode ser impugnada, em controle concentrado, perante:",
+  "alternativas": [
+   "o STF, sempre",
+   "o STJ",
+   "o Tribunal Regional Eleitoral",
+   "o Conselho Nacional de Justiça",
+   "o Tribunal de Justiça do Estado"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 125, § 2º, da CF."
+ },
+ {
+  "id": "q34026",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Efeitos",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em regra, a declaração de inconstitucionalidade em ADI produz efeitos:",
+  "alternativas": [
+   "retroativos (ex tunc), por nulidade da norma",
+   "apenas entre as partes",
+   "meramente recomendatórios",
+   "somente após lei do Congresso",
+   "apenas futuros (ex nunc), sempre"
+  ],
+  "correta": 0,
+  "explicacao": "Teoria da nulidade, ressalvada a modulação."
+ },
+ {
+  "id": "q34027",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Modulação",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A modulação dos efeitos da declaração de inconstitucionalidade exige, no STF:",
+  "alternativas": [
+   "aprovação do Senado Federal",
+   "voto de dois terços dos Ministros",
+   "anuência do Presidente da República",
+   "maioria simples de uma Turma",
+   "decisão monocrática do relator"
+  ],
+  "correta": 1,
+  "explicacao": "Lei nº 9.868/1999, art. 27.",
+  "imagem": "imagens/JUR-q34027.png"
+ },
+ {
+  "id": "q34028",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Modulação",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A modulação de efeitos em controle concentrado fundamenta-se em:",
+  "alternativas": [
+   "interesse meramente arrecadatório, sem ponderação",
+   "conveniência política do governo",
+   "razões de segurança jurídica ou de excepcional interesse social",
+   "pedido de qualquer cidadão",
+   "ausência de repercussão geral"
+  ],
+  "correta": 2,
+  "explicacao": "Lei nº 9.868/1999, art. 27."
+ },
+ {
+  "id": "q34029",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Modulação",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Ao modular, o STF pode restringir os efeitos da declaração ou decidir que ela só tenha eficácia a partir de:",
+  "alternativas": [
+   "dez anos depois, obrigatoriamente",
+   "da próxima legislatura",
+   "da edição de nova Constituição",
+   "seu trânsito em julgado ou de outro momento fixado",
+   "do referendo popular"
+  ],
+  "correta": 3,
+  "explicacao": "Lei nº 9.868/1999, art. 27."
+ },
+ {
+  "id": "q34030",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Repercussão geral",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "No recurso extraordinário, o recorrente deve demonstrar:",
+  "alternativas": [
+   "o valor econômico mínimo da causa",
+   "a concordância da parte contrária",
+   "a aprovação prévia do tribunal de origem quanto ao mérito",
+   "a divergência com súmula do STJ",
+   "a repercussão geral das questões constitucionais discutidas"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 102, § 3º, da CF.",
+  "imagem": "imagens/JUR-q34030.png"
+ },
+ {
+  "id": "q34031",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Repercussão geral",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Para recusar recurso extraordinário por ausência de repercussão geral, o STF necessita do voto de:",
+  "alternativas": [
+   "dois terços de seus membros",
+   "todos os Ministros",
+   "quatro Ministros",
+   "maioria simples de uma Turma",
+   "apenas do relator"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 102, § 3º, da CF."
+ },
+ {
+  "id": "q34032",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Repercussão geral",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Há repercussão geral quando a questão constitucional ultrapassa os interesses subjetivos da causa por sua relevância:",
+  "alternativas": [
+   "exclusivamente regimental",
+   "econômica, política, social ou jurídica",
+   "apenas econômica",
+   "apenas partidária",
+   "meramente pessoal das partes"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 1.035, § 1º, do CPC."
+ },
+ {
+  "id": "q34033",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Repercussão geral",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Presume-se a repercussão geral quando o acórdão recorrido:",
+  "alternativas": [
+   "aplicar corretamente a Constituição",
+   "for unânime",
+   "contrariar súmula ou jurisprudência dominante do STF",
+   "tratar de matéria de fato",
+   "fixar indenização por dano moral"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 1.035, § 3º, do CPC.",
+  "imagem": "imagens/JUR-q34033.png"
+ },
+ {
+  "id": "q34034",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Repercussão geral",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Reconhecida a repercussão geral, os demais processos sobre idêntica controvérsia podem ser:",
+  "alternativas": [
+   "arquivados sem decisão",
+   "remetidos ao Congresso Nacional",
+   "convertidos em ação direta",
+   "suspensos até o julgamento definitivo do STF",
+   "julgados imediatamente em sentido contrário"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 1.035, § 5º, do CPC."
+ },
+ {
+  "id": "q34035",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Súmula vinculante",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A súmula vinculante é aprovada pelo STF mediante decisão de:",
+  "alternativas": [
+   "maioria absoluta do Congresso Nacional",
+   "unanimidade dos Tribunais Superiores",
+   "maioria simples de uma Turma",
+   "decisão do Presidente",
+   "dois terços de seus membros"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 103-A da CF."
+ },
+ {
+  "id": "q34036",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Súmula vinculante",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A súmula vinculante pressupõe:",
+  "alternativas": [
+   "reiteradas decisões sobre matéria constitucional",
+   "consulta popular prévia",
+   "uma única decisão monocrática",
+   "pedido do Presidente da República",
+   "lei ordinária autorizadora específica"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 103-A da CF.",
+  "imagem": "imagens/JUR-q34036.png"
+ },
+ {
+  "id": "q34037",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Súmula vinculante",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O objetivo da súmula vinculante é dirimir controvérsia que acarrete grave insegurança jurídica e relevante multiplicação de processos sobre questão:",
+  "alternativas": [
+   "meramente factual",
+   "idêntica",
+   "de direito estrangeiro",
+   "sem qualquer decisão anterior",
+   "exclusivamente administrativa interna"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 103-A, § 1º, da CF."
+ },
+ {
+  "id": "q34038",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Súmula vinculante",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Contra ato administrativo ou decisão judicial que contrariar súmula vinculante cabe:",
+  "alternativas": [
+   "mandado de injunção",
+   "ação popular",
+   "reclamação ao STF",
+   "habeas data",
+   "recurso especial ao STJ"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 103-A, § 3º, da CF."
+ },
+ {
+  "id": "q34039",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Súmula vinculante",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A revisão ou o cancelamento de súmula vinculante pode ser provocado:",
+  "alternativas": [
+   "por prefeito municipal",
+   "por associação de bairro",
+   "por qualquer cidadão, diretamente",
+   "pelos legitimados à propositura da ADI",
+   "por juiz de primeira instância"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 103-A, § 2º, da CF.",
+  "imagem": "imagens/JUR-q34039.png"
+ },
+ {
+  "id": "q34040",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "ADI",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A medida cautelar em ação direta de inconstitucionalidade é concedida, em regra:",
+  "alternativas": [
+   "pelo Procurador-Geral da República",
+   "monocraticamente, sempre, sem referendo",
+   "por uma Turma, por maioria simples",
+   "pelo Presidente do Senado Federal",
+   "pelo Plenário do STF, por maioria absoluta de seus membros"
+  ],
+  "correta": 4,
+  "explicacao": "Lei nº 9.868/1999, art. 10."
+ },
+ {
+  "id": "q34041",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "ADI",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Concedida medida cautelar em ADI, a eficácia da norma impugnada fica, em regra:",
+  "alternativas": [
+   "suspensa, com efeitos ex nunc, salvo decisão em contrário",
+   "mantida integralmente",
+   "anulada retroativamente em qualquer caso",
+   "vinculada apenas às partes",
+   "dependente de lei do Congresso"
+  ],
+  "correta": 0,
+  "explicacao": "Lei nº 9.868/1999, art. 11."
+ },
+ {
+  "id": "q34042",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "ADI",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Na ADI, não se admite, em regra:",
+  "alternativas": [
+   "audiência pública",
+   "desistência da ação pelo autor",
+   "intervenção de amicus curiae",
+   "pedido de medida cautelar",
+   "manifestação do Advogado-Geral da União"
+  ],
+  "correta": 1,
+  "explicacao": "Lei nº 9.868/1999, art. 5º.",
+  "imagem": "imagens/JUR-q34042.png"
+ },
+ {
+  "id": "q34043",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Controle preventivo",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O controle preventivo de constitucionalidade no processo legislativo brasileiro é exercido, tipicamente:",
+  "alternativas": [
+   "por qualquer cidadão, em ação popular",
+   "apenas pelo Procurador-Geral da República",
+   "pelas comissões de constituição e justiça e pelo veto jurídico do Presidente da República",
+   "apenas pelo STF, em ADI contra projeto de lei",
+   "apenas pelo Tribunal de Contas da União"
+  ],
+  "correta": 2,
+  "explicacao": "Controle político preventivo (arts. 58 e 66, § 1º, da CF)."
+ },
+ {
+  "id": "q34044",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Veto",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O veto presidencial fundado em inconstitucionalidade do projeto é chamado de veto:",
+  "alternativas": [
+   "judicial",
+   "político",
+   "parcial obrigatório",
+   "jurídico",
+   "de gaveta"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 66, § 1º, da CF."
+ },
+ {
+  "id": "q34045",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Interpretação conforme",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A interpretação conforme à Constituição consiste em:",
+  "alternativas": [
+   "declarar a norma totalmente nula",
+   "reescrever a lei pelo Judiciário sem limite textual",
+   "aplicar lei estrangeira",
+   "afastar a Constituição em nome da lei",
+   "escolher, entre interpretações possíveis da norma, a compatível com a Constituição"
+  ],
+  "correta": 4,
+  "explicacao": "Técnica de decisão em controle de constitucionalidade.",
+  "imagem": "imagens/JUR-q34045.png"
+ },
+ {
+  "id": "q34046",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Inconstitucionalidade parcial sem redução de texto",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A declaração de inconstitucionalidade parcial sem redução de texto:",
+  "alternativas": [
+   "afasta determinada interpretação da norma, mantendo seu texto",
+   "revoga a lei inteira",
+   "cria nova lei",
+   "transfere a competência legislativa ao STF",
+   "suprime palavras do texto legal"
+  ],
+  "correta": 0,
+  "explicacao": "Técnica reconhecida na jurisprudência do STF."
+ },
+ {
+  "id": "q34047",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Bloco de constitucionalidade",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Integram o bloco de constitucionalidade, como parâmetro de controle, além do texto constitucional:",
+  "alternativas": [
+   "regimentos internos de tribunais",
+   "os tratados internacionais de direitos humanos aprovados pelo rito do art. 5º, § 3º, da CF",
+   "contratos administrativos",
+   "qualquer decreto regulamentar",
+   "leis ordinárias federais"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 5º, § 3º, da CF (equivalência a emenda constitucional)."
+ },
+ {
+  "id": "q34048",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Tratados de direitos humanos",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Tratado internacional de direitos humanos aprovado sem o rito qualificado do art. 5º, § 3º, tem, segundo o STF, status:",
+  "alternativas": [
+   "constitucional originário",
+   "de emenda constitucional",
+   "supralegal",
+   "de lei complementar",
+   "de decreto legislativo comum sem eficácia"
+  ],
+  "correta": 2,
+  "explicacao": "RE 466.343/SP: supralegalidade.",
+  "imagem": "imagens/JUR-q34048.png"
+ },
+ {
+  "id": "q34049",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Cláusulas pétreas",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Não pode ser objeto de deliberação proposta de emenda tendente a abolir:",
+  "alternativas": [
+   "o sistema de governo parlamentarista",
+   "a duração dos mandatos eletivos em qualquer hipótese",
+   "o número de Ministros do STF por lei ordinária",
+   "a forma federativa de Estado",
+   "a organização dos partidos políticos em detalhes"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 60, § 4º, I, da CF."
+ },
+ {
+  "id": "q34050",
+  "materia": "Controle de Constitucionalidade",
+  "assunto": "Cláusulas pétreas",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "É cláusula pétrea, insuscetível de abolição por emenda constitucional:",
+  "alternativas": [
+   "o número de deputados estaduais",
+   "a sede dos tribunais regionais",
+   "a denominação dos ministérios",
+   "a forma de eleição dos governadores em detalhe procedimental",
+   "a separação dos Poderes"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 60, § 4º, III, da CF."
+ },
+ {
+  "id": "q34051",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Excludentes de ilicitude",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "É causa excludente de ilicitude prevista no Código Penal:",
+  "alternativas": [
+   "o estado de necessidade",
+   "a inimputabilidade por doença mental",
+   "a prescrição da pretensão punitiva",
+   "a coação moral irresistível",
+   "o erro de proibição inevitável"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 23 do Código Penal.",
+  "imagem": "imagens/JUR-q34051.png"
+ },
+ {
+  "id": "q34052",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Excludentes de ilicitude",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: É causa excludente de ilicitude prevista no Código Penal:",
+  "alternativas": [
+   "o arrependimento eficaz",
+   "a legítima defesa",
+   "a inimputabilidade por doença mental",
+   "a prescrição da pretensão punitiva",
+   "a desistência voluntária"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 23 do Código Penal."
+ },
+ {
+  "id": "q34053",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Excludentes de ilicitude",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: É causa excludente de ilicitude prevista no Código Penal:",
+  "alternativas": [
+   "a desistência voluntária",
+   "o arrependimento eficaz",
+   "o estrito cumprimento de dever legal",
+   "a coação moral irresistível",
+   "o erro de proibição inevitável"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 23 do Código Penal."
+ },
+ {
+  "id": "q34054",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Excludentes de ilicitude",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, é causa excludente de ilicitude prevista no Código Penal:",
+  "alternativas": [
+   "o erro de proibição inevitável",
+   "a inimputabilidade por doença mental",
+   "a prescrição da pretensão punitiva",
+   "o exercício regular de direito",
+   "a coação moral irresistível"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 23 do Código Penal.",
+  "imagem": "imagens/JUR-q34054.png"
+ },
+ {
+  "id": "q34055",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Extinção da punibilidade",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "É causa de extinção da punibilidade prevista no Código Penal:",
+  "alternativas": [
+   "a reparação do dano, em qualquer crime",
+   "o cumprimento de medida cautelar diversa da prisão",
+   "a confissão espontânea",
+   "a primariedade do agente",
+   "a morte do agente"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 107 do Código Penal."
+ },
+ {
+  "id": "q34056",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Extinção da punibilidade",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: É causa de extinção da punibilidade prevista no Código Penal:",
+  "alternativas": [
+   "a anistia",
+   "a suspensão condicional da pena",
+   "a reparação do dano, em qualquer crime",
+   "o cumprimento de medida cautelar diversa da prisão",
+   "a colaboração premiada, por si só"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 107 do Código Penal."
+ },
+ {
+  "id": "q34057",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Extinção da punibilidade",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: É causa de extinção da punibilidade prevista no Código Penal:",
+  "alternativas": [
+   "a colaboração premiada, por si só",
+   "a graça",
+   "a suspensão condicional da pena",
+   "a confissão espontânea",
+   "a primariedade do agente"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 107 do Código Penal.",
+  "imagem": "imagens/JUR-q34057.png"
+ },
+ {
+  "id": "q34058",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Extinção da punibilidade",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, é causa de extinção da punibilidade prevista no Código Penal:",
+  "alternativas": [
+   "a primariedade do agente",
+   "a reparação do dano, em qualquer crime",
+   "o indulto",
+   "o cumprimento de medida cautelar diversa da prisão",
+   "a confissão espontânea"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 107 do Código Penal."
+ },
+ {
+  "id": "q34059",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Extinção da punibilidade",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considerando a matéria, é causa de extinção da punibilidade prevista no Código Penal:",
+  "alternativas": [
+   "a colaboração premiada, por si só",
+   "a suspensão condicional da pena",
+   "a reparação do dano, em qualquer crime",
+   "a prescrição",
+   "o cumprimento de medida cautelar diversa da prisão"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 107 do Código Penal."
+ },
+ {
+  "id": "q34060",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Extinção da punibilidade",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em relação ao tema, é causa de extinção da punibilidade prevista no Código Penal:",
+  "alternativas": [
+   "a primariedade do agente",
+   "a colaboração premiada, por si só",
+   "a suspensão condicional da pena",
+   "a confissão espontânea",
+   "a decadência"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 107 do Código Penal.",
+  "imagem": "imagens/JUR-q34060.png"
+ },
+ {
+  "id": "q34061",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Extinção da punibilidade",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Quanto à disciplina aplicável, é causa de extinção da punibilidade prevista no Código Penal:",
+  "alternativas": [
+   "a perempção",
+   "a confissão espontânea",
+   "a primariedade do agente",
+   "a reparação do dano, em qualquer crime",
+   "o cumprimento de medida cautelar diversa da prisão"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 107 do Código Penal."
+ },
+ {
+  "id": "q34062",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Extinção da punibilidade",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "No âmbito da matéria, é causa de extinção da punibilidade prevista no Código Penal:",
+  "alternativas": [
+   "o cumprimento de medida cautelar diversa da prisão",
+   "a renúncia do direito de queixa",
+   "a colaboração premiada, por si só",
+   "a suspensão condicional da pena",
+   "a reparação do dano, em qualquer crime"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 107 do Código Penal."
+ },
+ {
+  "id": "q34063",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Penas restritivas de direitos",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "É pena restritiva de direitos prevista no Código Penal:",
+  "alternativas": [
+   "a pena de morte em tempo de paz",
+   "os trabalhos forçados",
+   "a prestação pecuniária",
+   "a prisão domiciliar como pena autônoma geral",
+   "o banimento"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 43 do Código Penal.",
+  "imagem": "imagens/JUR-q34063.png"
+ },
+ {
+  "id": "q34064",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Penas restritivas de direitos",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: É pena restritiva de direitos prevista no Código Penal:",
+  "alternativas": [
+   "a prisão domiciliar como pena autônoma geral",
+   "a pena de morte em tempo de paz",
+   "os trabalhos forçados",
+   "a perda de bens e valores",
+   "a cassação de direitos políticos como pena principal"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 43 do Código Penal."
+ },
+ {
+  "id": "q34065",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Penas restritivas de direitos",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: É pena restritiva de direitos prevista no Código Penal:",
+  "alternativas": [
+   "a cassação de direitos políticos como pena principal",
+   "a prisão domiciliar como pena autônoma geral",
+   "o banimento",
+   "a pena de morte em tempo de paz",
+   "a prestação de serviços à comunidade"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 43 do Código Penal."
+ },
+ {
+  "id": "q34066",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Penas restritivas de direitos",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, é pena restritiva de direitos prevista no Código Penal:",
+  "alternativas": [
+   "a interdição temporária de direitos",
+   "a pena de morte em tempo de paz",
+   "os trabalhos forçados",
+   "a cassação de direitos políticos como pena principal",
+   "o banimento"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 43 do Código Penal.",
+  "imagem": "imagens/JUR-q34066.png"
+ },
+ {
+  "id": "q34067",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Penas restritivas de direitos",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considerando a matéria, é pena restritiva de direitos prevista no Código Penal:",
+  "alternativas": [
+   "a prisão domiciliar como pena autônoma geral",
+   "a limitação de fim de semana",
+   "o banimento",
+   "os trabalhos forçados",
+   "a cassação de direitos políticos como pena principal"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 43 do Código Penal."
+ },
+ {
+  "id": "q34068",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Medidas cautelares diversas da prisão",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "É medida cautelar diversa da prisão prevista no Código de Processo Penal:",
+  "alternativas": [
+   "a cassação definitiva de mandato por decisão cautelar penal",
+   "a prisão perpétua cautelar",
+   "o comparecimento periódico em juízo",
+   "o banimento cautelar",
+   "a perda automática de bens sem decisão"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 319 do Código de Processo Penal."
+ },
+ {
+  "id": "q34069",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Medidas cautelares diversas da prisão",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: É medida cautelar diversa da prisão prevista no Código de Processo Penal:",
+  "alternativas": [
+   "a perda automática de bens sem decisão",
+   "a cassação definitiva de mandato por decisão cautelar penal",
+   "a pena de morte cautelar",
+   "a proibição de acesso ou frequência a determinados lugares",
+   "a extradição cautelar de brasileiro nato"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 319 do Código de Processo Penal.",
+  "imagem": "imagens/JUR-q34069.png"
+ },
+ {
+  "id": "q34070",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Medidas cautelares diversas da prisão",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: É medida cautelar diversa da prisão prevista no Código de Processo Penal:",
+  "alternativas": [
+   "a extradição cautelar de brasileiro nato",
+   "a prisão perpétua cautelar",
+   "o banimento cautelar",
+   "a pena de morte cautelar",
+   "a proibição de manter contato com pessoa determinada"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 319 do Código de Processo Penal."
+ },
+ {
+  "id": "q34071",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Medidas cautelares diversas da prisão",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, é medida cautelar diversa da prisão prevista no Código de Processo Penal:",
+  "alternativas": [
+   "a proibição de ausentar-se da comarca",
+   "a perda automática de bens sem decisão",
+   "a cassação definitiva de mandato por decisão cautelar penal",
+   "a prisão perpétua cautelar",
+   "o banimento cautelar"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 319 do Código de Processo Penal."
+ },
+ {
+  "id": "q34072",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Medidas cautelares diversas da prisão",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considerando a matéria, é medida cautelar diversa da prisão prevista no Código de Processo Penal:",
+  "alternativas": [
+   "a extradição cautelar de brasileiro nato",
+   "o recolhimento domiciliar no período noturno e nos dias de folga",
+   "a perda automática de bens sem decisão",
+   "a cassação definitiva de mandato por decisão cautelar penal",
+   "a pena de morte cautelar"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 319 do Código de Processo Penal.",
+  "imagem": "imagens/JUR-q34072.png"
+ },
+ {
+  "id": "q34073",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Medidas cautelares diversas da prisão",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em relação ao tema, é medida cautelar diversa da prisão prevista no Código de Processo Penal:",
+  "alternativas": [
+   "a pena de morte cautelar",
+   "a extradição cautelar de brasileiro nato",
+   "a suspensão do exercício de função pública",
+   "a prisão perpétua cautelar",
+   "o banimento cautelar"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 319 do Código de Processo Penal."
+ },
+ {
+  "id": "q34074",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Medidas cautelares diversas da prisão",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Quanto à disciplina aplicável, é medida cautelar diversa da prisão prevista no Código de Processo Penal:",
+  "alternativas": [
+   "o banimento cautelar",
+   "a perda automática de bens sem decisão",
+   "a cassação definitiva de mandato por decisão cautelar penal",
+   "a internação provisória do acusado",
+   "a prisão perpétua cautelar"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 319 do Código de Processo Penal."
+ },
+ {
+  "id": "q34075",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Medidas cautelares diversas da prisão",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "No âmbito da matéria, é medida cautelar diversa da prisão prevista no Código de Processo Penal:",
+  "alternativas": [
+   "a pena de morte cautelar",
+   "a extradição cautelar de brasileiro nato",
+   "a perda automática de bens sem decisão",
+   "a cassação definitiva de mandato por decisão cautelar penal",
+   "a fiança"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 319 do Código de Processo Penal.",
+  "imagem": "imagens/JUR-q34075.png"
+ },
+ {
+  "id": "q34076",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Medidas cautelares diversas da prisão",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "É medida cautelar diversa da prisão prevista no Código de Processo Penal, conforme a legislação aplicável:",
+  "alternativas": [
+   "a monitoração eletrônica",
+   "o banimento cautelar",
+   "a pena de morte cautelar",
+   "a extradição cautelar de brasileiro nato",
+   "a prisão perpétua cautelar"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 319 do Código de Processo Penal."
+ },
+ {
+  "id": "q34077",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prisão preventiva",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A prisão preventiva pode ser decretada, entre outros fundamentos, para:",
+  "alternativas": [
+   "antecipar o cumprimento da pena como regra",
+   "garantia da ordem pública",
+   "punir o acusado antes da sentença",
+   "satisfazer a opinião pública, isoladamente",
+   "forçar a confissão do investigado"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 312 do Código de Processo Penal."
+ },
+ {
+  "id": "q34078",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prisão preventiva",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: A prisão preventiva pode ser decretada, entre outros fundamentos, para:",
+  "alternativas": [
+   "forçar a confissão do investigado",
+   "substituir a investigação policial",
+   "garantia da ordem econômica",
+   "antecipar o cumprimento da pena como regra",
+   "satisfazer a opinião pública, isoladamente"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 312 do Código de Processo Penal.",
+  "imagem": "imagens/JUR-q34078.png"
+ },
+ {
+  "id": "q34079",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prisão preventiva",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: A prisão preventiva pode ser decretada, entre outros fundamentos, para:",
+  "alternativas": [
+   "punir o acusado antes da sentença",
+   "satisfazer a opinião pública, isoladamente",
+   "substituir a investigação policial",
+   "conveniência da instrução criminal",
+   "antecipar o cumprimento da pena como regra"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 312 do Código de Processo Penal."
+ },
+ {
+  "id": "q34080",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prisão preventiva",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, a prisão preventiva pode ser decretada, entre outros fundamentos, para:",
+  "alternativas": [
+   "substituir a investigação policial",
+   "punir o acusado antes da sentença",
+   "satisfazer a opinião pública, isoladamente",
+   "forçar a confissão do investigado",
+   "assegurar a aplicação da lei penal"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 312 do Código de Processo Penal."
+ },
+ {
+  "id": "q34081",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Princípios",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O princípio da legalidade penal significa que:",
+  "alternativas": [
+   "não há crime nem pena sem lei anterior que os defina",
+   "qualquer conduta imoral pode ser punida por decreto",
+   "a pena pode ser criada por analogia",
+   "costumes podem criar tipos penais",
+   "medida provisória pode definir crimes livremente"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 5º, XXXIX, da CF, e art. 1º do CP.",
+  "imagem": "imagens/JUR-q34081.png"
+ },
+ {
+  "id": "q34082",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Princípios",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A lei penal não retroagirá, salvo para:",
+  "alternativas": [
+   "criar novo tipo penal para fato passado",
+   "beneficiar o réu",
+   "aumentar o prazo prescricional de crime já prescrito",
+   "prejudicar o condenado em execução",
+   "agravar a pena de crime já praticado"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 5º, XL, da CF."
+ },
+ {
+  "id": "q34083",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Princípios",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Pelo princípio da pessoalidade da pena:",
+  "alternativas": [
+   "o empregador responde penalmente pelo empregado sempre",
+   "sócios são presos por crime da sociedade",
+   "nenhuma pena passará da pessoa do condenado",
+   "a família responde pela multa do condenado",
+   "herdeiros cumprem a pena privativa de liberdade"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 5º, XLV, da CF."
+ },
+ {
+  "id": "q34084",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Princípios",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A Constituição veda, em tempo de paz, a pena:",
+  "alternativas": [
+   "de prestação de serviços à comunidade",
+   "privativa de liberdade",
+   "de multa",
+   "de morte",
+   "restritiva de direitos"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 5º, XLVII, a, da CF.",
+  "imagem": "imagens/JUR-q34084.png"
+ },
+ {
+  "id": "q34085",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Crime",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considera-se consumado o crime quando:",
+  "alternativas": [
+   "o agente apenas cogita praticá-lo",
+   "há mera preparação, em qualquer caso",
+   "o agente desiste voluntariamente",
+   "ocorre apenas perigo abstrato sem conduta",
+   "nele se reúnem todos os elementos de sua definição legal"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 14, I, do CP."
+ },
+ {
+  "id": "q34086",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Crime",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Há tentativa quando, iniciada a execução, o crime não se consuma por:",
+  "alternativas": [
+   "circunstâncias alheias à vontade do agente",
+   "arrependimento eficaz",
+   "ausência de dolo e culpa",
+   "erro de proibição",
+   "desistência voluntária do agente"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 14, II, do CP."
+ },
+ {
+  "id": "q34087",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Crime",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O crime é doloso quando o agente:",
+  "alternativas": [
+   "foi coagido irresistivelmente",
+   "quis o resultado ou assumiu o risco de produzi-lo",
+   "desconhecia a lei penal",
+   "deu causa ao resultado por imprudência apenas",
+   "agiu sem qualquer vontade e sem culpa"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 18, I, do CP.",
+  "imagem": "imagens/JUR-q34087.png"
+ },
+ {
+  "id": "q34088",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Crime",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O crime culposo caracteriza-se por conduta com:",
+  "alternativas": [
+   "coação física irresistível",
+   "intenção direta de produzir o resultado",
+   "imprudência, negligência ou imperícia",
+   "assunção consciente do risco como dolo eventual sempre",
+   "erro de tipo invencível"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 18, II, do CP."
+ },
+ {
+  "id": "q34089",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Culpabilidade",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "São penalmente inimputáveis, sujeitos à legislação especial, os menores de:",
+  "alternativas": [
+   "dezesseis anos",
+   "vinte e um anos",
+   "quatorze anos",
+   "dezoito anos",
+   "vinte e cinco anos"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 228 da CF e art. 27 do CP."
+ },
+ {
+  "id": "q34090",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Penas",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "As penas privativas de liberdade previstas no Código Penal são:",
+  "alternativas": [
+   "reclusão e trabalhos forçados",
+   "detenção e pena de morte",
+   "prisão perpétua e reclusão",
+   "prisão simples e banimento",
+   "reclusão e detenção"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 33 do CP.",
+  "imagem": "imagens/JUR-q34090.png"
+ },
+ {
+  "id": "q34091",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prescrição",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A prescrição, antes de transitar em julgado a sentença, regula-se:",
+  "alternativas": [
+   "pelo máximo da pena privativa de liberdade cominada ao crime",
+   "pelo tempo de inquérito policial",
+   "exclusivamente pela pena aplicada em sentença não transitada",
+   "pela pena de multa apenas",
+   "pela idade da vítima"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 109 do CP."
+ },
+ {
+  "id": "q34092",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Inquérito policial",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O inquérito policial é, em regra:",
+  "alternativas": [
+   "procedimento público sem qualquer sigilo possível",
+   "procedimento administrativo, inquisitivo e dispensável para a ação penal",
+   "processo judicial contraditório indispensável",
+   "condição absoluta para qualquer denúncia",
+   "ato jurisdicional com sentença"
+  ],
+  "correta": 1,
+  "explicacao": "Arts. 4º a 23 do CPP; a denúncia pode apoiar-se em outras peças."
+ },
+ {
+  "id": "q34093",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Ação penal",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A ação penal pública é promovida:",
+  "alternativas": [
+   "pela vítima, mediante queixa",
+   "pelo juiz, de ofício",
+   "pelo Ministério Público, mediante denúncia",
+   "pela autoridade policial, mediante portaria",
+   "pelo ofendido, mediante representação sempre"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 129, I, da CF, e art. 24 do CPP.",
+  "imagem": "imagens/JUR-q34093.png"
+ },
+ {
+  "id": "q34094",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Ação penal",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A ação penal privada é promovida:",
+  "alternativas": [
+   "pelo juiz, de ofício",
+   "pela polícia, mediante auto de prisão",
+   "por qualquer cidadão, em regra",
+   "pelo ofendido ou seu representante legal, mediante queixa",
+   "pelo Ministério Público, mediante denúncia"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 30 do CPP."
+ },
+ {
+  "id": "q34095",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prisão cautelar",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, ressalvados os casos de:",
+  "alternativas": [
+   "pedido da vítima",
+   "decisão de comissão parlamentar",
+   "ordem verbal de autoridade policial",
+   "determinação de órgão administrativo",
+   "transgressão militar ou crime propriamente militar definidos em lei"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 5º, LXI, da CF."
+ },
+ {
+  "id": "q34096",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prisão cautelar",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A prisão em flagrante deve ser comunicada imediatamente:",
+  "alternativas": [
+   "ao juiz competente e à família do preso ou pessoa por ele indicada",
+   "ao Tribunal de Contas",
+   "apenas ao Ministério Público",
+   "apenas à imprensa",
+   "ao Congresso Nacional"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 5º, LXII, da CF.",
+  "imagem": "imagens/JUR-q34096.png"
+ },
+ {
+  "id": "q34097",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Audiência de custódia",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Realizada a prisão em flagrante, o preso deve ser apresentado ao juiz, em regra, no prazo de:",
+  "alternativas": [
+   "setenta e duas horas",
+   "vinte e quatro horas",
+   "cinco dias",
+   "dez dias",
+   "trinta dias"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 310 do CPP."
+ },
+ {
+  "id": "q34098",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Habeas corpus",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O habeas corpus protege, diretamente, a liberdade de:",
+  "alternativas": [
+   "reunião",
+   "associação",
+   "locomoção, por ilegalidade ou abuso de poder",
+   "exercício profissional",
+   "expressão"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 5º, LXVIII, da CF."
+ },
+ {
+  "id": "q34099",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Provas",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "São inadmissíveis no processo as provas:",
+  "alternativas": [
+   "testemunhais prestadas sob compromisso",
+   "emprestadas licitamente produzidas",
+   "documentais públicas",
+   "obtidas por meios ilícitos",
+   "periciais oficiais"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 5º, LVI, da CF.",
+  "imagem": "imagens/JUR-q34099.png"
+ },
+ {
+  "id": "q34100",
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Foro por prerrogativa",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Governador de Estado, por crime comum, é julgado originariamente pelo:",
+  "alternativas": [
+   "Senado Federal",
+   "Supremo Tribunal Federal",
+   "Tribunal de Justiça estadual",
+   "Tribunal Regional Federal",
+   "Superior Tribunal de Justiça"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 105, I, a, da CF."
+ },
+ {
+  "id": "q34101",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Prazos processuais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O prazo para apelação é de:",
+  "alternativas": [
+   "15 dias",
+   "5 dias",
+   "10 dias",
+   "20 dias",
+   "30 dias"
+  ],
+  "correta": 0,
+  "explicacao": "Prazo previsto no Código de Processo Civil (contado em dias úteis, art. 219)."
+ },
+ {
+  "id": "q34102",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Prazos processuais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O prazo para agravo de instrumento é de:",
+  "alternativas": [
+   "10 dias",
+   "15 dias",
+   "20 dias",
+   "30 dias",
+   "5 dias"
+  ],
+  "correta": 1,
+  "explicacao": "Prazo previsto no Código de Processo Civil (contado em dias úteis, art. 219).",
+  "imagem": "imagens/JUR-q34102.png"
+ },
+ {
+  "id": "q34103",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Prazos processuais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O prazo para agravo interno é de:",
+  "alternativas": [
+   "20 dias",
+   "30 dias",
+   "15 dias",
+   "5 dias",
+   "10 dias"
+  ],
+  "correta": 2,
+  "explicacao": "Prazo previsto no Código de Processo Civil (contado em dias úteis, art. 219)."
+ },
+ {
+  "id": "q34104",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Prazos processuais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O prazo para embargos de declaração é de:",
+  "alternativas": [
+   "30 dias",
+   "10 dias",
+   "15 dias",
+   "5 dias",
+   "20 dias"
+  ],
+  "correta": 3,
+  "explicacao": "Prazo previsto no Código de Processo Civil (contado em dias úteis, art. 219)."
+ },
+ {
+  "id": "q34105",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Prazos processuais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O prazo para recurso especial é de:",
+  "alternativas": [
+   "5 dias",
+   "10 dias",
+   "20 dias",
+   "30 dias",
+   "15 dias"
+  ],
+  "correta": 4,
+  "explicacao": "Prazo previsto no Código de Processo Civil (contado em dias úteis, art. 219).",
+  "imagem": "imagens/JUR-q34105.png"
+ },
+ {
+  "id": "q34106",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Prazos processuais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O prazo para recurso extraordinário é de:",
+  "alternativas": [
+   "15 dias",
+   "10 dias",
+   "20 dias",
+   "30 dias",
+   "5 dias"
+  ],
+  "correta": 0,
+  "explicacao": "Prazo previsto no Código de Processo Civil (contado em dias úteis, art. 219)."
+ },
+ {
+  "id": "q34107",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Prazos processuais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O prazo para contestação, em regra é de:",
+  "alternativas": [
+   "20 dias",
+   "15 dias",
+   "30 dias",
+   "5 dias",
+   "10 dias"
+  ],
+  "correta": 1,
+  "explicacao": "Prazo previsto no Código de Processo Civil (contado em dias úteis, art. 219)."
+ },
+ {
+  "id": "q34108",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Prazos processuais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O prazo para pagamento voluntário no cumprimento de sentença de quantia certa é de:",
+  "alternativas": [
+   "30 dias",
+   "5 dias",
+   "15 dias",
+   "10 dias",
+   "20 dias"
+  ],
+  "correta": 2,
+  "explicacao": "Prazo previsto no Código de Processo Civil (contado em dias úteis, art. 219).",
+  "imagem": "imagens/JUR-q34108.png"
+ },
+ {
+  "id": "q34109",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Prazos processuais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O prazo para impugnação ao cumprimento de sentença é de:",
+  "alternativas": [
+   "5 dias",
+   "10 dias",
+   "20 dias",
+   "15 dias",
+   "30 dias"
+  ],
+  "correta": 3,
+  "explicacao": "Prazo previsto no Código de Processo Civil (contado em dias úteis, art. 219)."
+ },
+ {
+  "id": "q34110",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Prazos processuais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O prazo para embargos à execução é de:",
+  "alternativas": [
+   "10 dias",
+   "20 dias",
+   "30 dias",
+   "5 dias",
+   "15 dias"
+  ],
+  "correta": 4,
+  "explicacao": "Prazo previsto no Código de Processo Civil (contado em dias úteis, art. 219)."
+ },
+ {
+  "id": "q34111",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Ação rescisória",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O prazo para propor ação rescisória, em regra, contado do trânsito em julgado da última decisão, é de:",
+  "alternativas": [
+   "2 anos",
+   "4 anos",
+   "5 anos",
+   "1 ano",
+   "3 anos"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 975 do CPC.",
+  "imagem": "imagens/JUR-q34111.png"
+ },
+ {
+  "id": "q34112",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Tutela da evidência",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A tutela da evidência será concedida, independentemente de perigo de dano, quando:",
+  "alternativas": [
+   "o pedido for manifestamente improcedente",
+   "ficar caracterizado abuso do direito de defesa ou manifesto propósito protelatório da parte",
+   "houver apenas alegação genérica de urgência",
+   "o autor não apresentar qualquer documento",
+   "existir dúvida razoável e prova contrária robusta do réu"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 311 do CPC."
+ },
+ {
+  "id": "q34113",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Tutela da evidência",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: A tutela da evidência será concedida, independentemente de perigo de dano, quando:",
+  "alternativas": [
+   "existir dúvida razoável e prova contrária robusta do réu",
+   "o pedido for manifestamente improcedente",
+   "as alegações de fato puderem ser comprovadas apenas documentalmente e houver tese firmada em julgamento de casos repetitivos ou súmula vinculante",
+   "não houver direito provável demonstrado",
+   "houver apenas alegação genérica de urgência"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 311 do CPC."
+ },
+ {
+  "id": "q34114",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Tutela da evidência",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: A tutela da evidência será concedida, independentemente de perigo de dano, quando:",
+  "alternativas": [
+   "houver apenas alegação genérica de urgência",
+   "o autor não apresentar qualquer documento",
+   "existir dúvida razoável e prova contrária robusta do réu",
+   "se tratar de pedido reipersecutório fundado em prova documental adequada do contrato de depósito",
+   "não houver direito provável demonstrado"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 311 do CPC.",
+  "imagem": "imagens/JUR-q34114.png"
+ },
+ {
+  "id": "q34115",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Tutela da evidência",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, a tutela da evidência será concedida, independentemente de perigo de dano, quando:",
+  "alternativas": [
+   "o pedido for manifestamente improcedente",
+   "não houver direito provável demonstrado",
+   "o autor não apresentar qualquer documento",
+   "existir dúvida razoável e prova contrária robusta do réu",
+   "a petição inicial for instruída com prova documental suficiente dos fatos constitutivos do direito do autor, sem prova capaz de gerar dúvida razoável do réu"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 311 do CPC."
+ },
+ {
+  "id": "q34116",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Agravo de instrumento",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Cabe agravo de instrumento contra decisão interlocutória que versar sobre:",
+  "alternativas": [
+   "tutelas provisórias",
+   "ato ordinatório de secretaria sem prejuízo",
+   "despacho de mero expediente sem conteúdo decisório",
+   "sentença que extingue o processo com resolução de mérito",
+   "acórdão de tribunal superior"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 1.015 do CPC."
+ },
+ {
+  "id": "q34117",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Agravo de instrumento",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: Cabe agravo de instrumento contra decisão interlocutória que versar sobre:",
+  "alternativas": [
+   "acórdão de tribunal superior",
+   "mérito do processo",
+   "ato ordinatório de secretaria sem prejuízo",
+   "decisão já transitada em julgado",
+   "despacho de mero expediente sem conteúdo decisório"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 1.015 do CPC.",
+  "imagem": "imagens/JUR-q34117.png"
+ },
+ {
+  "id": "q34118",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Agravo de instrumento",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: Cabe agravo de instrumento contra decisão interlocutória que versar sobre:",
+  "alternativas": [
+   "despacho de mero expediente sem conteúdo decisório",
+   "sentença que extingue o processo com resolução de mérito",
+   "rejeição da alegação de convenção de arbitragem",
+   "acórdão de tribunal superior",
+   "decisão já transitada em julgado"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 1.015 do CPC."
+ },
+ {
+  "id": "q34119",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Agravo de instrumento",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, cabe agravo de instrumento contra decisão interlocutória que versar sobre:",
+  "alternativas": [
+   "ato ordinatório de secretaria sem prejuízo",
+   "decisão já transitada em julgado",
+   "sentença que extingue o processo com resolução de mérito",
+   "incidente de desconsideração da personalidade jurídica",
+   "acórdão de tribunal superior"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 1.015 do CPC."
+ },
+ {
+  "id": "q34120",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Agravo de instrumento",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considerando a matéria, cabe agravo de instrumento contra decisão interlocutória que versar sobre:",
+  "alternativas": [
+   "sentença que extingue o processo com resolução de mérito",
+   "ato ordinatório de secretaria sem prejuízo",
+   "decisão já transitada em julgado",
+   "despacho de mero expediente sem conteúdo decisório",
+   "gratuidade da justiça"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 1.015 do CPC.",
+  "imagem": "imagens/JUR-q34120.png"
+ },
+ {
+  "id": "q34121",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Agravo de instrumento",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em relação ao tema, cabe agravo de instrumento contra decisão interlocutória que versar sobre:",
+  "alternativas": [
+   "exibição ou posse de documento ou coisa",
+   "despacho de mero expediente sem conteúdo decisório",
+   "sentença que extingue o processo com resolução de mérito",
+   "acórdão de tribunal superior",
+   "ato ordinatório de secretaria sem prejuízo"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 1.015 do CPC."
+ },
+ {
+  "id": "q34122",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Agravo de instrumento",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Quanto à disciplina aplicável, cabe agravo de instrumento contra decisão interlocutória que versar sobre:",
+  "alternativas": [
+   "ato ordinatório de secretaria sem prejuízo",
+   "exclusão de litisconsorte",
+   "decisão já transitada em julgado",
+   "despacho de mero expediente sem conteúdo decisório",
+   "acórdão de tribunal superior"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 1.015 do CPC."
+ },
+ {
+  "id": "q34123",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Agravo de instrumento",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "No âmbito da matéria, cabe agravo de instrumento contra decisão interlocutória que versar sobre:",
+  "alternativas": [
+   "sentença que extingue o processo com resolução de mérito",
+   "acórdão de tribunal superior",
+   "limitação do litisconsórcio",
+   "decisão já transitada em julgado",
+   "despacho de mero expediente sem conteúdo decisório"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 1.015 do CPC.",
+  "imagem": "imagens/JUR-q34123.png"
+ },
+ {
+  "id": "q34124",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Títulos executivos extrajudiciais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "É título executivo extrajudicial:",
+  "alternativas": [
+   "a sentença ainda não transitada em julgado, como título extrajudicial",
+   "a petição inicial protocolada",
+   "a contestação do réu",
+   "a letra de câmbio",
+   "o parecer de advogado sem assinatura do devedor"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 784 do CPC."
+ },
+ {
+  "id": "q34125",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Títulos executivos extrajudiciais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a alternativa correta: É título executivo extrajudicial:",
+  "alternativas": [
+   "o parecer de advogado sem assinatura do devedor",
+   "a sentença ainda não transitada em julgado, como título extrajudicial",
+   "o boletim de ocorrência, por si só",
+   "a petição inicial protocolada",
+   "a nota promissória"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 784 do CPC."
+ },
+ {
+  "id": "q34126",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Títulos executivos extrajudiciais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Assinale a opção correta: É título executivo extrajudicial:",
+  "alternativas": [
+   "a duplicata",
+   "a petição inicial protocolada",
+   "a contestação do réu",
+   "o parecer de advogado sem assinatura do devedor",
+   "o boletim de ocorrência, por si só"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 784 do CPC.",
+  "imagem": "imagens/JUR-q34126.png"
+ },
+ {
+  "id": "q34127",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Títulos executivos extrajudiciais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Sobre o tema, é título executivo extrajudicial:",
+  "alternativas": [
+   "a sentença ainda não transitada em julgado, como título extrajudicial",
+   "a debênture",
+   "o boletim de ocorrência, por si só",
+   "a contestação do réu",
+   "o parecer de advogado sem assinatura do devedor"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 784 do CPC."
+ },
+ {
+  "id": "q34128",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Títulos executivos extrajudiciais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considerando a matéria, é título executivo extrajudicial:",
+  "alternativas": [
+   "a contestação do réu",
+   "a sentença ainda não transitada em julgado, como título extrajudicial",
+   "o cheque",
+   "o boletim de ocorrência, por si só",
+   "a petição inicial protocolada"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 784 do CPC."
+ },
+ {
+  "id": "q34129",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Títulos executivos extrajudiciais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Em relação ao tema, é título executivo extrajudicial:",
+  "alternativas": [
+   "a petição inicial protocolada",
+   "a contestação do réu",
+   "o parecer de advogado sem assinatura do devedor",
+   "a escritura pública assinada pelo devedor",
+   "a sentença ainda não transitada em julgado, como título extrajudicial"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 784 do CPC.",
+  "imagem": "imagens/JUR-q34129.png"
+ },
+ {
+  "id": "q34130",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Títulos executivos extrajudiciais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Quanto à disciplina aplicável, é título executivo extrajudicial:",
+  "alternativas": [
+   "a sentença ainda não transitada em julgado, como título extrajudicial",
+   "o boletim de ocorrência, por si só",
+   "a petição inicial protocolada",
+   "o parecer de advogado sem assinatura do devedor",
+   "o documento particular assinado pelo devedor e por duas testemunhas"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 784 do CPC."
+ },
+ {
+  "id": "q34131",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Títulos executivos extrajudiciais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "No âmbito da matéria, é título executivo extrajudicial:",
+  "alternativas": [
+   "o instrumento de transação referendado pelo Ministério Público",
+   "a contestação do réu",
+   "o parecer de advogado sem assinatura do devedor",
+   "o boletim de ocorrência, por si só",
+   "a petição inicial protocolada"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 784 do CPC."
+ },
+ {
+  "id": "q34132",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Obrigações",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Na obrigação solidária passiva, cada devedor responde:",
+  "alternativas": [
+   "solidariamente apenas perante o fiador",
+   "pela dívida toda, podendo o credor exigir de um ou de alguns o pagamento integral",
+   "apenas pela sua quota-parte, sempre",
+   "apenas se os demais forem insolventes e após excussão total",
+   "somente até o valor de seu patrimônio pessoal mínimo"
+  ],
+  "correta": 1,
+  "explicacao": "Arts. 264 e 275 do Código Civil.",
+  "imagem": "imagens/JUR-q34132.png"
+ },
+ {
+  "id": "q34133",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Obrigações",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A solidariedade, no Direito Civil brasileiro:",
+  "alternativas": [
+   "presume-se em toda obrigação com pluralidade de devedores",
+   "decorre apenas de decisão judicial",
+   "não se presume, resulta da lei ou da vontade das partes",
+   "existe somente entre cônjuges",
+   "é sempre presumida nos contratos empresariais"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 265 do Código Civil."
+ },
+ {
+  "id": "q34134",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Obrigações",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "(Questão de revisão para o STF) O pagamento feito de boa-fé ao credor aparente é:",
+  "alternativas": [
+   "válido apenas se houver sentença",
+   "ineficaz mesmo com boa-fé",
+   "dependente de ratificação do juiz",
+   "válido, ainda que depois se prove que não era credor",
+   "nulo em qualquer hipótese"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 309 do Código Civil."
+ },
+ {
+  "id": "q34135",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Obrigações",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Considera-se em mora o devedor que:",
+  "alternativas": [
+   "consignar judicialmente o valor devido",
+   "negociar prorrogação aceita pelo credor",
+   "pagar antecipadamente",
+   "oferecer pagamento integral no vencimento",
+   "não efetuar o pagamento no tempo, lugar e forma convencionados"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 394 do Código Civil.",
+  "imagem": "imagens/JUR-q34135.png"
+ },
+ {
+  "id": "q34136",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Obrigações",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Não cumprida a obrigação, responde o devedor por:",
+  "alternativas": [
+   "perdas e danos, mais juros, atualização monetária e honorários advocatícios",
+   "apenas perante o Estado",
+   "apenas pelo valor nominal, sem juros",
+   "somente por multa administrativa",
+   "somente se houver cláusula penal"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 389 do Código Civil."
+ },
+ {
+  "id": "q34137",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Obrigações",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A cláusula penal estipulada conjuntamente com a obrigação refere-se, em regra, à inexecução:",
+  "alternativas": [
+   "de cláusula acessória sem importância",
+   "completa da obrigação",
+   "apenas mora de um dia",
+   "de obrigação de terceiro estranho",
+   "de dever moral"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 409 do Código Civil."
+ },
+ {
+  "id": "q34138",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Contratos",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A liberdade de contratar será exercida em razão e nos limites:",
+  "alternativas": [
+   "da vontade do Estado em cada contrato",
+   "da ausência de qualquer limite legal",
+   "da função social do contrato",
+   "apenas dos costumes comerciais",
+   "do interesse exclusivo da parte mais forte"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 421 do Código Civil.",
+  "imagem": "imagens/JUR-q34138.png"
+ },
+ {
+  "id": "q34139",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Contratos",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Os contratantes são obrigados a guardar, na conclusão e execução do contrato, os princípios de:",
+  "alternativas": [
+   "gratuidade e liberalidade",
+   "arbitrariedade e autotutela",
+   "sigilo absoluto e unilateralidade",
+   "probidade e boa-fé",
+   "formalismo e solenidade sempre"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 422 do Código Civil."
+ },
+ {
+  "id": "q34140",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Contratos",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Nos contratos de adesão, são nulas as cláusulas que estipularem:",
+  "alternativas": [
+   "prazo de vigência determinado",
+   "a interpretação favorável ao aderente",
+   "a limitação razoável de responsabilidade prevista em lei",
+   "a eleição de foro com acesso facilitado",
+   "a renúncia antecipada do aderente a direito resultante da natureza do negócio"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 424 do Código Civil."
+ },
+ {
+  "id": "q34141",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Contratos",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O vício redibitório é o defeito oculto da coisa que a torna:",
+  "alternativas": [
+   "imprópria ao uso a que se destina ou lhe diminui o valor",
+   "mais valiosa que o preço pago",
+   "apenas esteticamente diferente, sem afetar uso ou valor",
+   "conhecido do adquirente no ato da compra",
+   "decorrente de mau uso posterior comprovado"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 441 do Código Civil.",
+  "imagem": "imagens/JUR-q34141.png"
+ },
+ {
+  "id": "q34142",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Responsabilidade civil",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Comete ato ilícito quem, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que:",
+  "alternativas": [
+   "somente a pessoa jurídica",
+   "exclusivamente moral",
+   "apenas em relação contratual",
+   "somente com intenção criminosa",
+   "apenas patrimonial de grande monta"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 186 do Código Civil."
+ },
+ {
+  "id": "q34143",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Responsabilidade civil",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Na responsabilidade civil subjetiva, são pressupostos, em regra:",
+  "alternativas": [
+   "culpa presumida absoluta sem dano",
+   "risco integral em qualquer atividade",
+   "conduta, culpa, dano e nexo causal",
+   "apenas dano, sem conduta",
+   "conduta e dano, dispensado nexo"
+  ],
+  "correta": 2,
+  "explicacao": "Arts. 186 e 927 do Código Civil."
+ },
+ {
+  "id": "q34144",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Responsabilidade civil",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Haverá obrigação de reparar o dano independentemente de culpa quando a atividade normalmente desenvolvida pelo autor implicar, por sua natureza:",
+  "alternativas": [
+   "contratação de empregados",
+   "lucro elevado",
+   "concorrência no mercado",
+   "risco para os direitos de outrem",
+   "uso de tecnologia comum"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 927, parágrafo único, do Código Civil.",
+  "imagem": "imagens/JUR-q34144.png"
+ },
+ {
+  "id": "q34145",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Responsabilidade civil",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "(Questão de revisão para o STF) A indenização mede-se, em regra:",
+  "alternativas": [
+   "pela capacidade econômica do ofensor apenas",
+   "pelo valor fixado livremente pelo juiz sem relação com o dano",
+   "sempre pelo dobro do prejuízo",
+   "somente pelo dano moral",
+   "pela extensão do dano"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 944 do Código Civil."
+ },
+ {
+  "id": "q34146",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Prescrição e decadência",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A prescrição extingue:",
+  "alternativas": [
+   "a pretensão",
+   "a obrigação natural em qualquer caso",
+   "o direito de propriedade automaticamente",
+   "a capacidade civil do credor",
+   "o direito potestativo em si, sempre"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 189 do Código Civil."
+ },
+ {
+  "id": "q34147",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Prescrição e decadência",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Os prazos de prescrição, em regra:",
+  "alternativas": [
+   "dependem de homologação judicial",
+   "não podem ser alterados por acordo das partes",
+   "são sempre de dez anos",
+   "podem ser livremente ampliados por contrato",
+   "podem ser renunciados antes de consumados"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 192 do Código Civil.",
+  "imagem": "imagens/JUR-q34147.png"
+ },
+ {
+  "id": "q34148",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Tutela provisória",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A tutela provisória pode fundamentar-se em:",
+  "alternativas": [
+   "pedido da parte sem demonstração alguma",
+   "apenas urgência",
+   "urgência ou evidência",
+   "apenas evidência",
+   "conveniência do juiz sem requisitos"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 294 do CPC."
+ },
+ {
+  "id": "q34149",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Tutela provisória",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "(Questão de revisão para o STF) A tutela de urgência será concedida quando houver elementos que evidenciem:",
+  "alternativas": [
+   "apenas perigo de dano, sem direito provável",
+   "apenas probabilidade do direito, sem qualquer risco",
+   "certeza absoluta do direito e dano já consumado irreversível",
+   "a probabilidade do direito e o perigo de dano ou risco ao resultado útil do processo",
+   "interesse público genérico"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 300 do CPC."
+ },
+ {
+  "id": "q34150",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Tutela provisória",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Não será concedida tutela de urgência de natureza antecipada quando houver:",
+  "alternativas": [
+   "perigo de dano comprovado",
+   "possibilidade de caução",
+   "fundamentação adequada",
+   "probabilidade do direito demonstrada",
+   "perigo de irreversibilidade dos efeitos da decisão"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 300, § 3º, do CPC.",
+  "imagem": "imagens/JUR-q34150.png"
+ },
+ {
+  "id": "q34151",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Tutela provisória",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A tutela antecipada antecedente pode estabilizar-se se, concedida, a decisão:",
+  "alternativas": [
+   "não for impugnada pelo réu por recurso cabível",
+   "for aceita pelo Ministério Público",
+   "decorrer prazo de dois anos",
+   "for confirmada por sentença de mérito",
+   "transitar em julgado como coisa julgada material"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 304 do CPC."
+ },
+ {
+  "id": "q34152",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Coisa julgada",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A coisa julgada material torna imutável e indiscutível a decisão de mérito:",
+  "alternativas": [
+   "administrativa interna",
+   "não mais sujeita a recurso",
+   "proferida em tutela provisória",
+   "que extingue o processo sem resolução de mérito",
+   "meramente interlocutória sobre prova"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 502 do CPC."
+ },
+ {
+  "id": "q34153",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Coisa julgada",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A sentença faz coisa julgada às partes entre as quais é dada, não prejudicando terceiros, ressalvadas as hipóteses de:",
+  "alternativas": [
+   "interesse econômico de terceiros",
+   "divulgação na imprensa",
+   "substituição processual e outras previstas em lei",
+   "participação de amicus curiae",
+   "audiência pública"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 506 do CPC.",
+  "imagem": "imagens/JUR-q34153.png"
+ },
+ {
+  "id": "q34154",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Coisa julgada",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Não fazem coisa julgada:",
+  "alternativas": [
+   "o dispositivo que resolve questão prejudicial decidida expressa e incidentalmente, nas hipóteses legais",
+   "a decisão de mérito transitada em julgado",
+   "o capítulo da sentença que julga o pedido principal",
+   "os motivos da decisão, ainda que importantes para determinar o alcance da parte dispositiva",
+   "a parte dispositiva da sentença de mérito"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 504, I, do CPC."
+ },
+ {
+  "id": "q34155",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Recursos",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O recurso extraordinário é dirigido ao:",
+  "alternativas": [
+   "Conselho Nacional de Justiça",
+   "Tribunal Superior Eleitoral, sempre",
+   "Superior Tribunal de Justiça",
+   "Tribunal Regional Federal",
+   "Supremo Tribunal Federal"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 102, III, da CF."
+ },
+ {
+  "id": "q34156",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Recursos",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "O recurso especial, fundado em contrariedade a lei federal ou divergência jurisprudencial, é dirigido ao:",
+  "alternativas": [
+   "Superior Tribunal de Justiça",
+   "Conselho da Justiça Federal",
+   "Supremo Tribunal Federal",
+   "Tribunal de Justiça estadual",
+   "Tribunal Regional Federal"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 105, III, da CF.",
+  "imagem": "imagens/JUR-q34156.png"
+ },
+ {
+  "id": "q34157",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Recursos",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Os embargos de declaração têm por finalidade, entre outras:",
+  "alternativas": [
+   "reexaminar livremente todo o mérito como nova apelação",
+   "esclarecer obscuridade ou eliminar contradição da decisão",
+   "produzir prova nova em qualquer caso",
+   "suspender automaticamente qualquer decisão",
+   "substituir o recurso extraordinário"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 1.022 do CPC."
+ },
+ {
+  "id": "q34158",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Recursos",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Contra decisão monocrática de relator em tribunal cabe, em regra:",
+  "alternativas": [
+   "recurso ordinário constitucional",
+   "embargos à execução",
+   "agravo interno",
+   "ação rescisória imediata",
+   "apelação"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 1.021 do CPC."
+ },
+ {
+  "id": "q34159",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Prazos processuais",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "Na contagem de prazo processual em dias estabelecido por lei ou pelo juiz, computam-se somente:",
+  "alternativas": [
+   "os dias úteis apenas para a Fazenda Pública",
+   "os dias corridos para recursos e úteis para contestação",
+   "os dias corridos, inclusive feriados",
+   "os dias úteis",
+   "os dias de expediente bancário"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 219 do CPC.",
+  "imagem": "imagens/JUR-q34159.png"
+ },
+ {
+  "id": "q34160",
+  "materia": "Direito Civil e Processual Civil Aplicados",
+  "assunto": "Processo civil",
+  "concursos": [
+   "stf"
+  ],
+  "enunciado": "A citação válida torna prevento o juízo e induz litispendência, além de, em regra:",
+  "alternativas": [
+   "condenar o réu em honorários",
+   "extinguir o processo",
+   "produzir coisa julgada",
+   "deferir automaticamente a tutela provisória",
+   "interromper a prescrição"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 240 do CPC."
+ }
+]

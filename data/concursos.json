@@ -22,5 +22,65 @@
     "nome": "EAM - Aprendizes-Marinheiros",
     "banca": "Marinha (SSPM)",
     "arquivo": "questoes/eam.json"
+  },
+  {
+    "id": "eear",
+    "nome": "EEAR - Sargento da Aeronáutica (CFS)",
+    "banca": "EEAR/FAB",
+    "arquivo": "questoes/eear.json"
+  },
+  {
+    "id": "ita",
+    "nome": "ITA - Instituto Tecnológico de Aeronáutica",
+    "banca": "ITA/FAB",
+    "arquivo": "questoes/ita.json"
+  },
+  {
+    "id": "ime",
+    "nome": "IME - Instituto Militar de Engenharia",
+    "banca": "IME/Exército",
+    "arquivo": "questoes/ime.json"
+  },
+  {
+    "id": "epcar",
+    "nome": "EPCAr - Escola Preparatória de Cadetes do Ar",
+    "banca": "FAB/EPCAr",
+    "arquivo": "questoes/epcar.json"
+  },
+  {
+    "id": "espcex",
+    "nome": "EsPCEx - Escola Preparatória de Cadetes do Exército",
+    "banca": "Exército/EsPCEx",
+    "arquivo": "questoes/espcex.json"
+  },
+  {
+    "id": "cfn",
+    "nome": "CFN - Soldado Fuzileiro Naval",
+    "banca": "Marinha/CPesFN",
+    "arquivo": "questoes/cfn.json"
+  },
+  {
+    "id": "cn",
+    "nome": "CN - Colégio Naval",
+    "banca": "Marinha/SSPM",
+    "arquivo": "questoes/cn.json"
+  },
+  {
+    "id": "en",
+    "nome": "EN - Escola Naval",
+    "banca": "Marinha/SSPM",
+    "arquivo": "questoes/en.json"
+  },
+  {
+    "id": "prf",
+    "nome": "PRF - Polícia Rodoviária Federal",
+    "banca": "Cebraspe",
+    "arquivo": "questoes/prf.json"
+  },
+  {
+    "id": "pf",
+    "nome": "PF - Polícia Federal (Agente)",
+    "banca": "Cebraspe",
+    "arquivo": "questoes/pf.json"
   }
 ]

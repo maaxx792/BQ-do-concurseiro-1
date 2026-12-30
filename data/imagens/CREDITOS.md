@@ -162,7 +162,7 @@ derivative work: Juniorpetjua — licença: Public domain — fonte: https://com
 - **q2748** (`imagens/ESA-q2748.jpg`): Alfredo Norfini - Assalto dos Cabanos ao Trem.jpg — autor: Alfredo Norfini — licença: Public domain — fonte: https://commons.wikimedia.org/wiki/File:Alfredo_Norfini_-_Assalto_dos_Cabanos_ao_Trem.jpg
 - **q2751** (`imagens/ESA-q2751.png`): Periodo Regencial rebeliões.svg — autor: André Koehne — licença: Public domain — fonte: https://commons.wikimedia.org/wiki/File:Periodo_Regencial_rebeli%C3%B5es.svg
 - **q2754** (`imagens/ESA-q2754.jpg`): Desconhecido - General Bento Gonçalves da Silva - Google Art Project.jpg — autor: Unknown authorUnknown author — licença: Public domain — fonte: https://commons.wikimedia.org/wiki/File:Desconhecido_-_General_Bento_Gon%C3%A7alves_da_Silva_-_Google_Art_Project.jpg
-- **q2757** (`imagens/ESA-q2757.png`): Marquis of Olinda 1860.png — autor: Unknown (18??-18??) — licença: Public domain — fonte: https://commons.wikimedia.org/wiki/File:Marquis_of_Olinda_1860.png
+- **q2757** (`imagens/ESA-q2757.jpg`): Marquis of Olinda 1860.png — autor: Unknown (18??-18??) — licença: Public domain — fonte: https://commons.wikimedia.org/wiki/File:Marquis_of_Olinda_1860.png
 - **q2760** (`imagens/ESA-q2760.jpg`): REPRODUÇÃO DE RETRATO D. PEDRO II CRIANÇA.jpg — autor: Unknown authorUnknown author — licença: CC BY-SA 4.0 — fonte: https://commons.wikimedia.org/wiki/File:REPRODU%C3%87%C3%83O_DE_RETRATO_D._PEDRO_II_CRIAN%C3%87A.jpg
 
 

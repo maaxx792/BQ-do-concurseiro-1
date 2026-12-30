@@ -1,1 +1,6602 @@
-[]
+[
+ {
+  "id": "q39901",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Calor e temperatura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Uma temperatura de 0 °C corresponde, na escala Fahrenheit, a:",
+  "alternativas": [
+   "32 °F",
+   "42 °F",
+   "14 °F",
+   "50 °F",
+   "64 °F"
+  ],
+  "correta": 0,
+  "explicacao": "F = C×9/5+32 = 0×9/5+32 = 32 °F.",
+  "imagem": "imagens/BOM-q39901.png"
+ },
+ {
+  "id": "q39902",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Calor e temperatura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Expressando 10 °C na escala Kelvin (usando 273 como aproximação), obtém-se:",
+  "alternativas": [
+   "10 K",
+   "283 K",
+   "383 K",
+   "293 K",
+   "183 K"
+  ],
+  "correta": 1,
+  "explicacao": "K = C+273 = 10+273 = 283 K."
+ },
+ {
+  "id": "q39903",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Calor e temperatura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Uma temperatura de 20 °C corresponde, na escala Fahrenheit, a:",
+  "alternativas": [
+   "78 °F",
+   "50 °F",
+   "68 °F",
+   "86 °F",
+   "100 °F"
+  ],
+  "correta": 2,
+  "explicacao": "F = C×9/5+32 = 20×9/5+32 = 68 °F."
+ },
+ {
+  "id": "q39904",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Calor e temperatura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Expressando 25 °C na escala Kelvin (usando 273 como aproximação), obtém-se:",
+  "alternativas": [
+   "25 K",
+   "398 K",
+   "308 K",
+   "298 K",
+   "198 K"
+  ],
+  "correta": 3,
+  "explicacao": "K = C+273 = 25+273 = 298 K.",
+  "imagem": "imagens/BOM-q39904.png"
+ },
+ {
+  "id": "q39905",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Calor e temperatura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Uma temperatura de 30 °C corresponde, na escala Fahrenheit, a:",
+  "alternativas": [
+   "96 °F",
+   "68 °F",
+   "104 °F",
+   "118 °F",
+   "86 °F"
+  ],
+  "correta": 4,
+  "explicacao": "F = C×9/5+32 = 30×9/5+32 = 86 °F."
+ },
+ {
+  "id": "q39906",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Calor e temperatura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Expressando 37 °C na escala Kelvin (usando 273 como aproximação), obtém-se:",
+  "alternativas": [
+   "310 K",
+   "37 K",
+   "410 K",
+   "320 K",
+   "210 K"
+  ],
+  "correta": 0,
+  "explicacao": "K = C+273 = 37+273 = 310 K."
+ },
+ {
+  "id": "q39907",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Calor e temperatura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Uma temperatura de 40 °C corresponde, na escala Fahrenheit, a:",
+  "alternativas": [
+   "114 °F",
+   "104 °F",
+   "86 °F",
+   "122 °F",
+   "136 °F"
+  ],
+  "correta": 1,
+  "explicacao": "F = C×9/5+32 = 40×9/5+32 = 104 °F.",
+  "imagem": "imagens/BOM-q39907.png"
+ },
+ {
+  "id": "q39908",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Calor e temperatura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Expressando 50 °C na escala Kelvin (usando 273 como aproximação), obtém-se:",
+  "alternativas": [
+   "50 K",
+   "423 K",
+   "323 K",
+   "333 K",
+   "223 K"
+  ],
+  "correta": 2,
+  "explicacao": "K = C+273 = 50+273 = 323 K."
+ },
+ {
+  "id": "q39909",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Calor e temperatura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Uma temperatura de 60 °C corresponde, na escala Fahrenheit, a:",
+  "alternativas": [
+   "150 °F",
+   "122 °F",
+   "158 °F",
+   "140 °F",
+   "172 °F"
+  ],
+  "correta": 3,
+  "explicacao": "F = C×9/5+32 = 60×9/5+32 = 140 °F."
+ },
+ {
+  "id": "q39910",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Calor e temperatura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Expressando 80 °C na escala Kelvin (usando 273 como aproximação), obtém-se:",
+  "alternativas": [
+   "80 K",
+   "453 K",
+   "363 K",
+   "253 K",
+   "353 K"
+  ],
+  "correta": 4,
+  "explicacao": "K = C+273 = 80+273 = 353 K.",
+  "imagem": "imagens/BOM-q39910.png"
+ },
+ {
+  "id": "q39911",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Calor e temperatura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Uma temperatura de 100 °C corresponde, na escala Fahrenheit, a:",
+  "alternativas": [
+   "212 °F",
+   "222 °F",
+   "194 °F",
+   "230 °F",
+   "244 °F"
+  ],
+  "correta": 0,
+  "explicacao": "F = C×9/5+32 = 100×9/5+32 = 212 °F."
+ },
+ {
+  "id": "q39912",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Calor e temperatura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Calor é corretamente definido como:",
+  "alternativas": [
+   "A temperatura de um corpo",
+   "Energia térmica em trânsito devido a diferença de temperatura",
+   "A massa de um corpo quente",
+   "Uma substância contida nos corpos",
+   "O grau de agitação medido em graus Celsius"
+  ],
+  "correta": 1,
+  "explicacao": "Calor é energia transferida por diferença de temperatura."
+ },
+ {
+  "id": "q39913",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Calor e temperatura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Dois corpos em contato atingem equilíbrio térmico quando:",
+  "alternativas": [
+   "Suas massas se igualam",
+   "Um deles perde toda a energia",
+   "Suas temperaturas se igualam",
+   "Atingem 0 °C",
+   "Param de trocar matéria"
+  ],
+  "correta": 2,
+  "explicacao": "No equilíbrio térmico não há fluxo líquido de calor e as temperaturas são iguais.",
+  "imagem": "imagens/BOM-q39913.png"
+ },
+ {
+  "id": "q39914",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Calor e temperatura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A unidade de calor no Sistema Internacional é o:",
+  "alternativas": [
+   "Grau Celsius",
+   "Kelvin",
+   "Watt por metro",
+   "Joule (J)",
+   "Pascal"
+  ],
+  "correta": 3,
+  "explicacao": "Energia, inclusive calor, é medida em joule no SI."
+ },
+ {
+  "id": "q39915",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Calor e temperatura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um termômetro mede diretamente:",
+  "alternativas": [
+   "A quantidade de calor",
+   "A energia interna total",
+   "A massa térmica",
+   "A pressão atmosférica",
+   "A temperatura"
+  ],
+  "correta": 4,
+  "explicacao": "Termômetros indicam temperatura, não quantidade de calor."
+ },
+ {
+  "id": "q39916",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Transferência de calor",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O aquecimento da ponta de uma barra metálica colocada no fogo, com a outra ponta esquentando aos poucos, ocorre principalmente por:",
+  "alternativas": [
+   "Condução térmica",
+   "Convecção",
+   "Radiação",
+   "Evaporação",
+   "Condensação"
+  ],
+  "correta": 0,
+  "explicacao": "Em sólidos, o calor se propaga por condução, de partícula a partícula.",
+  "imagem": "imagens/BOM-q39916.png"
+ },
+ {
+  "id": "q39917",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Transferência de calor",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O ar quente que sobe acima de uma fogueira e o ar frio que desce para ocupar seu lugar exemplificam:",
+  "alternativas": [
+   "Condução",
+   "Convecção",
+   "Radiação",
+   "Fusão",
+   "Sublimação"
+  ],
+  "correta": 1,
+  "explicacao": "Fluidos aquecidos sobem e os frios descem: correntes de convecção."
+ },
+ {
+  "id": "q39918",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Transferência de calor",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O calor do Sol chega à Terra, atravessando o vácuo, principalmente por:",
+  "alternativas": [
+   "Condução",
+   "Convecção",
+   "Radiação térmica",
+   "Atrito",
+   "Compressão"
+  ],
+  "correta": 2,
+  "explicacao": "Radiação eletromagnética não precisa de meio material."
+ },
+ {
+  "id": "q39919",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Transferência de calor",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Panelas costumam ter cabo de madeira ou plástico porque esses materiais são:",
+  "alternativas": [
+   "Bons condutores elétricos",
+   "Muito densos",
+   "Inflamáveis",
+   "Maus condutores de calor (isolantes térmicos)",
+   "Transparentes"
+  ],
+  "correta": 3,
+  "explicacao": "Isolantes térmicos dificultam a condução até a mão.",
+  "imagem": "imagens/BOM-q39919.png"
+ },
+ {
+  "id": "q39920",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Transferência de calor",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Roupas claras em dia ensolarado esquentam menos que roupas pretas porque:",
+  "alternativas": [
+   "Conduzem mais calor",
+   "Absorvem mais radiação",
+   "Produzem convecção",
+   "Evaporam mais rápido",
+   "Refletem mais a radiação solar"
+  ],
+  "correta": 4,
+  "explicacao": "Superfícies claras refletem maior parte da radiação incidente."
+ },
+ {
+  "id": "q39921",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Dilatação térmica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Ao ser aquecida, uma barra metálica geralmente:",
+  "alternativas": [
+   "Aumenta de comprimento",
+   "Diminui de comprimento",
+   "Mantém exatamente o tamanho",
+   "Perde massa",
+   "Vira líquido imediatamente"
+  ],
+  "correta": 0,
+  "explicacao": "O aquecimento provoca dilatação térmica na maioria dos materiais."
+ },
+ {
+  "id": "q39922",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Dilatação térmica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Juntas de dilatação em pontes e trilhos servem para:",
+  "alternativas": [
+   "Aumentar o atrito",
+   "Permitir a expansão e contração com a temperatura",
+   "Impedir a passagem de veículos",
+   "Reduzir a massa da estrutura",
+   "Evitar a radiação solar"
+  ],
+  "correta": 1,
+  "explicacao": "As folgas absorvem a dilatação e evitam deformações e trincas.",
+  "imagem": "imagens/BOM-q39922.png"
+ },
+ {
+  "id": "q39923",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Dilatação térmica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Uma tampa metálica de vidro presa pode afrouxar com água quente porque:",
+  "alternativas": [
+   "O vidro derrete",
+   "A água lubrifica a rosca sempre",
+   "O metal dilata mais que o vidro",
+   "O metal contrai",
+   "A pressão interna desaparece"
+  ],
+  "correta": 2,
+  "explicacao": "Metais dilatam mais que o vidro ao aquecer."
+ },
+ {
+  "id": "q39924",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Estados da matéria",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A passagem do gelo para água líquida, por aquecimento, chama-se:",
+  "alternativas": [
+   "Solidificação",
+   "Vaporização",
+   "Condensação",
+   "Fusão",
+   "Sublimação"
+  ],
+  "correta": 3,
+  "explicacao": "Fusão é a passagem do sólido para o líquido."
+ },
+ {
+  "id": "q39925",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Estados da matéria",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A formação de gotas de água na superfície externa de um copo gelado deve-se à:",
+  "alternativas": [
+   "Fusão do gelo interno atravessando o vidro",
+   "Sublimação",
+   "Evaporação do vidro",
+   "Solidificação do ar",
+   "Condensação do vapor de água do ar"
+  ],
+  "correta": 4,
+  "explicacao": "O vapor do ar condensa ao tocar a superfície fria.",
+  "imagem": "imagens/BOM-q39925.png"
+ },
+ {
+  "id": "q39926",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Estados da matéria",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Naftalina que diminui de tamanho sem virar líquido exemplifica:",
+  "alternativas": [
+   "Sublimação",
+   "Fusão",
+   "Condensação",
+   "Liquefação",
+   "Solidificação"
+  ],
+  "correta": 0,
+  "explicacao": "Sublimação é a passagem direta do sólido ao gás."
+ },
+ {
+  "id": "q39927",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Estados da matéria",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Durante a fusão do gelo puro a 0 °C, enquanto houver gelo e água, a temperatura:",
+  "alternativas": [
+   "Sobe rapidamente",
+   "Permanece constante",
+   "Cai abaixo de zero",
+   "Oscila sem padrão",
+   "Iguala-se à do ambiente"
+  ],
+  "correta": 1,
+  "explicacao": "Na mudança de fase de substância pura a temperatura fica constante."
+ },
+ {
+  "id": "q39928",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Estados da matéria",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A evaporação do suor ajuda a resfriar o corpo porque:",
+  "alternativas": [
+   "O suor é sempre gelado",
+   "Aumenta a condução para o ar",
+   "A mudança de líquido para vapor absorve calor da pele",
+   "Bloqueia a radiação do corpo",
+   "Produz calor"
+  ],
+  "correta": 2,
+  "explicacao": "Vaporização é processo endotérmico.",
+  "imagem": "imagens/BOM-q39928.png"
+ },
+ {
+  "id": "q39929",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Estados da matéria",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em panela de pressão, a água ferve a temperatura maior que 100 °C porque:",
+  "alternativas": [
+   "O metal gera calor",
+   "Há menos água",
+   "O vapor escapa livremente",
+   "A pressão interna maior eleva o ponto de ebulição",
+   "A altitude aumenta"
+  ],
+  "correta": 3,
+  "explicacao": "Maior pressão eleva a temperatura de ebulição."
+ },
+ {
+  "id": "q39930",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Dilatação térmica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um líquido aquecido em recipiente aberto tende a:",
+  "alternativas": [
+   "Contrair-se sempre",
+   "Perder toda a massa",
+   "Solidificar",
+   "Manter volume exato",
+   "Dilatar-se, aumentando de volume"
+  ],
+  "correta": 4,
+  "explicacao": "Líquidos também sofrem dilatação térmica."
+ },
+ {
+  "id": "q39931",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Combustão",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Para haver combustão são necessários, em geral:",
+  "alternativas": [
+   "Combustível, comburente (oxigênio) e fonte de calor/ignição",
+   "Apenas combustível",
+   "Apenas oxigênio",
+   "Água e combustível",
+   "Gelo e oxigênio"
+  ],
+  "correta": 0,
+  "explicacao": "É o triângulo do fogo: combustível, comburente e calor.",
+  "imagem": "imagens/BOM-q39931.png"
+ },
+ {
+  "id": "q39932",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Combustão",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Retirar o oxigênio de um incêndio, abafando-o, atua sobre qual elemento do fogo?",
+  "alternativas": [
+   "Combustível",
+   "Comburente",
+   "Calor apenas",
+   "Fumaça",
+   "Luz"
+  ],
+  "correta": 1,
+  "explicacao": "Abafamento reduz/impede o contato com o oxigênio."
+ },
+ {
+  "id": "q39933",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Combustão",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Resfriar um material em chamas com água atua principalmente sobre:",
+  "alternativas": [
+   "O combustível, removendo-o",
+   "O oxigênio do ar da cidade",
+   "O calor, reduzindo a temperatura",
+   "A gravidade",
+   "A pressão atmosférica"
+  ],
+  "correta": 2,
+  "explicacao": "Resfriamento retira calor até abaixo do ponto de ignição."
+ },
+ {
+  "id": "q39934",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Combustão",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A combustão completa de um hidrocarboneto produz principalmente:",
+  "alternativas": [
+   "Monóxido de carbono apenas",
+   "Oxigênio e hidrogênio",
+   "Cinzas e nitrogênio",
+   "Dióxido de carbono e água",
+   "Ácido sulfúrico"
+  ],
+  "correta": 3,
+  "explicacao": "Combustão completa gera CO2 e H2O.",
+  "imagem": "imagens/BOM-q39934.png"
+ },
+ {
+  "id": "q39935",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Combustão",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O monóxido de carbono (CO), produzido em combustão incompleta, é perigoso porque:",
+  "alternativas": [
+   "É explosivo em qualquer concentração",
+   "Congela os pulmões",
+   "É radioativo",
+   "Tem cheiro forte que impede respirar",
+   "É tóxico e incolor/inodoro, ligando-se à hemoglobina"
+  ],
+  "correta": 4,
+  "explicacao": "CO intoxica sem odor nem cor, reduzindo o transporte de oxigênio."
+ },
+ {
+  "id": "q39936",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Oxidação",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A ferrugem em objetos de ferro resulta principalmente da reação do ferro com:",
+  "alternativas": [
+   "Oxigênio e umidade do ar",
+   "Nitrogênio seco",
+   "Areia",
+   "Luz ultravioleta apenas",
+   "Gás carbônico seco"
+  ],
+  "correta": 0,
+  "explicacao": "Oxidação do ferro é favorecida por oxigênio e água."
+ },
+ {
+  "id": "q39937",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Oxidação",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Pintar ou galvanizar uma peça de aço protege contra corrosão porque:",
+  "alternativas": [
+   "Aumenta a temperatura da peça",
+   "Cria barreira entre o metal e o ar/umidade",
+   "Remove o ferro da peça",
+   "Torna o aço líquido",
+   "Impede a gravidade"
+  ],
+  "correta": 1,
+  "explicacao": "Revestimentos isolam o metal dos agentes oxidantes.",
+  "imagem": "imagens/BOM-q39937.png"
+ },
+ {
+  "id": "q39938",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Gases e pressão",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Ao comprimir um gás em recipiente fechado, mantendo a temperatura, sua pressão:",
+  "alternativas": [
+   "Diminui",
+   "Fica sempre zero",
+   "Aumenta",
+   "Não muda nunca",
+   "Vira negativa"
+  ],
+  "correta": 2,
+  "explicacao": "Menor volume, maior pressão (lei de Boyle, T constante)."
+ },
+ {
+  "id": "q39939",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Gases e pressão",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Aquecer um gás em recipiente rígido e fechado tende a:",
+  "alternativas": [
+   "Diminuir sua pressão",
+   "Liquefazê-lo sempre",
+   "Reduzir sua massa",
+   "Aumentar sua pressão",
+   "Anular a pressão"
+  ],
+  "correta": 3,
+  "explicacao": "Maior agitação molecular aumenta a pressão a volume constante."
+ },
+ {
+  "id": "q39940",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Gases e pressão",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A pressão atmosférica ao nível do mar é de aproximadamente:",
+  "alternativas": [
+   "10 atm",
+   "0,1 atm",
+   "100 atm",
+   "0 atm",
+   "1 atm (cerca de 101 kPa)"
+  ],
+  "correta": 4,
+  "explicacao": "Valor padrão aproximado: 1 atm = 101,3 kPa.",
+  "imagem": "imagens/BOM-q39940.png"
+ },
+ {
+  "id": "q39941",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Gases e pressão",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em grandes altitudes, a pressão atmosférica é:",
+  "alternativas": [
+   "Menor que ao nível do mar",
+   "Maior que ao nível do mar",
+   "Igual em qualquer altitude",
+   "Zero sempre",
+   "Infinita"
+  ],
+  "correta": 0,
+  "explicacao": "Há menos ar acima, logo menor pressão."
+ },
+ {
+  "id": "q39942",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Gases e pressão",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um cilindro de gás comprimido aquecido por incêndio pode:",
+  "alternativas": [
+   "Congelar",
+   "Aumentar de pressão e romper/explodir",
+   "Perder pressão sempre",
+   "Virar líquido inofensivo",
+   "Diminuir de massa"
+  ],
+  "correta": 1,
+  "explicacao": "Aquecimento eleva a pressão interna, com risco de ruptura."
+ },
+ {
+  "id": "q39943",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Combustão",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Gasolina, álcool e gás de cozinha são exemplos de:",
+  "alternativas": [
+   "Comburentes",
+   "Isolantes térmicos",
+   "Combustíveis inflamáveis",
+   "Agentes extintores",
+   "Metais nobres"
+  ],
+  "correta": 2,
+  "explicacao": "São substâncias que queimam liberando energia.",
+  "imagem": "imagens/BOM-q39943.png"
+ },
+ {
+  "id": "q39944",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Combustão",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O ponto de fulgor de um líquido inflamável é a temperatura em que ele:",
+  "alternativas": [
+   "Ferve completamente",
+   "Congela",
+   "Vira sólido",
+   "Libera vapores suficientes para inflamar com fonte de ignição",
+   "Perde toda a massa"
+  ],
+  "correta": 3,
+  "explicacao": "É a menor temperatura de liberação de vapores inflamáveis."
+ },
+ {
+  "id": "q39945",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Oxidação",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Antioxidantes em alimentos retardam:",
+  "alternativas": [
+   "A fusão do alimento",
+   "A gravidade sobre o alimento",
+   "A evaporação da água apenas",
+   "A condução elétrica",
+   "Reações de oxidação que deterioram o produto"
+  ],
+  "correta": 4,
+  "explicacao": "Eles inibem/diminuem processos oxidativos."
+ },
+ {
+  "id": "q39946",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Eletricidade básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um resistor de 4 Ω é ligado a uma fonte de 12 V. Pela lei de Ohm, a corrente é de:",
+  "alternativas": [
+   "3 A",
+   "5 A",
+   "48 A",
+   "2 A",
+   "6 A"
+  ],
+  "correta": 0,
+  "explicacao": "I = V/R = 12/4 = 3 A.",
+  "imagem": "imagens/BOM-q39946.png"
+ },
+ {
+  "id": "q39947",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Eletricidade básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um resistor de 6 Ω é ligado a uma fonte de 24 V. Pela lei de Ohm, a corrente é de:",
+  "alternativas": [
+   "6 A",
+   "4 A",
+   "144 A",
+   "3 A",
+   "8 A"
+  ],
+  "correta": 1,
+  "explicacao": "I = V/R = 24/6 = 4 A."
+ },
+ {
+  "id": "q39948",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Eletricidade básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um resistor de 22 Ω é ligado a uma fonte de 110 V. Pela lei de Ohm, a corrente é de:",
+  "alternativas": [
+   "7 A",
+   "2420 A",
+   "5 A",
+   "4 A",
+   "10 A"
+  ],
+  "correta": 2,
+  "explicacao": "I = V/R = 110/22 = 5 A."
+ },
+ {
+  "id": "q39949",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Eletricidade básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um resistor de 44 Ω é ligado a uma fonte de 220 V. Pela lei de Ohm, a corrente é de:",
+  "alternativas": [
+   "7 A",
+   "9680 A",
+   "4 A",
+   "5 A",
+   "10 A"
+  ],
+  "correta": 3,
+  "explicacao": "I = V/R = 220/44 = 5 A.",
+  "imagem": "imagens/BOM-q39949.png"
+ },
+ {
+  "id": "q39950",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Eletricidade básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um resistor de 3 Ω é ligado a uma fonte de 9 V. Pela lei de Ohm, a corrente é de:",
+  "alternativas": [
+   "5 A",
+   "27 A",
+   "2 A",
+   "6 A",
+   "3 A"
+  ],
+  "correta": 4,
+  "explicacao": "I = V/R = 9/3 = 3 A."
+ },
+ {
+  "id": "q39951",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Eletricidade básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um resistor de 5 Ω é ligado a uma fonte de 20 V. Pela lei de Ohm, a corrente é de:",
+  "alternativas": [
+   "4 A",
+   "6 A",
+   "100 A",
+   "3 A",
+   "8 A"
+  ],
+  "correta": 0,
+  "explicacao": "I = V/R = 20/5 = 4 A."
+ },
+ {
+  "id": "q39952",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Eletricidade básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um aparelho ligado a 220 V consome corrente de 5 A. Sua potência elétrica é de:",
+  "alternativas": [
+   "550 W",
+   "1100 W",
+   "1200 W",
+   "225 W",
+   "2200 W"
+  ],
+  "correta": 1,
+  "explicacao": "P = V×I = 220×5 = 1100 W.",
+  "imagem": "imagens/BOM-q39952.png"
+ },
+ {
+  "id": "q39953",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Eletricidade básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um aparelho ligado a 110 V consome corrente de 10 A. Sua potência elétrica é de:",
+  "alternativas": [
+   "550 W",
+   "1200 W",
+   "1100 W",
+   "120 W",
+   "2200 W"
+  ],
+  "correta": 2,
+  "explicacao": "P = V×I = 110×10 = 1100 W."
+ },
+ {
+  "id": "q39954",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Eletricidade básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um aparelho ligado a 12 V consome corrente de 2 A. Sua potência elétrica é de:",
+  "alternativas": [
+   "12 W",
+   "124 W",
+   "14 W",
+   "24 W",
+   "48 W"
+  ],
+  "correta": 3,
+  "explicacao": "P = V×I = 12×2 = 24 W."
+ },
+ {
+  "id": "q39955",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Eletricidade básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um aparelho ligado a 24 V consome corrente de 3 A. Sua potência elétrica é de:",
+  "alternativas": [
+   "36 W",
+   "172 W",
+   "27 W",
+   "144 W",
+   "72 W"
+  ],
+  "correta": 4,
+  "explicacao": "P = V×I = 24×3 = 72 W.",
+  "imagem": "imagens/BOM-q39955.png"
+ },
+ {
+  "id": "q39956",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Eletricidade básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Curto-circuito ocorre quando:",
+  "alternativas": [
+   "A corrente encontra caminho de resistência muito baixa, elevando-se perigosamente",
+   "A tensão fica zero para sempre",
+   "O fio esfria",
+   "A lâmpada apaga por falta de uso",
+   "Há isolamento perfeito"
+  ],
+  "correta": 0,
+  "explicacao": "Baixa resistência gera corrente alta, aquecimento e risco de incêndio."
+ },
+ {
+  "id": "q39957",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Eletricidade básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O disjuntor de uma instalação serve para:",
+  "alternativas": [
+   "Aumentar a tensão da rede",
+   "Interromper o circuito em caso de sobrecarga ou curto-circuito",
+   "Armazenar energia",
+   "Transformar corrente em água",
+   "Medir temperatura"
+  ],
+  "correta": 1,
+  "explicacao": "Disjuntor protege a instalação desligando em falha."
+ },
+ {
+  "id": "q39958",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Eletricidade básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Fios elétricos são revestidos de plástico/PVC porque esse material é:",
+  "alternativas": [
+   "Bom condutor",
+   "Combustível ideal",
+   "Isolante elétrico",
+   "Magnético forte",
+   "Transparente sempre"
+  ],
+  "correta": 2,
+  "explicacao": "Isolante impede contato e fuga de corrente.",
+  "imagem": "imagens/BOM-q39958.png"
+ },
+ {
+  "id": "q39959",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Eletricidade básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A unidade de tensão elétrica é o:",
+  "alternativas": [
+   "Ampère (A)",
+   "Ohm (Ω)",
+   "Watt (W)",
+   "Volt (V)",
+   "Joule (J)"
+  ],
+  "correta": 3,
+  "explicacao": "Tensão (ddp) é medida em volts."
+ },
+ {
+  "id": "q39960",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Eletricidade básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em incêndio envolvendo rede elétrica energizada, antes do combate deve-se, sempre que possível:",
+  "alternativas": [
+   "Jogar água em abundância de imediato",
+   "Tocar nos fios para verificar",
+   "Usar escada metálica encostada nos fios",
+   "Ignorar a rede",
+   "Desligar/desenergizar o circuito"
+  ],
+  "correta": 4,
+  "explicacao": "Desenergizar reduz risco de choque; água conduz eletricidade."
+ },
+ {
+  "id": "q39961",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Mecânica básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um corpo de massa 10 kg sofre aceleração de 2 m/s². Pela segunda lei de Newton, a força resultante é de:",
+  "alternativas": [
+   "20 N",
+   "30 N",
+   "12 N",
+   "10 N",
+   "40 N"
+  ],
+  "correta": 0,
+  "explicacao": "F = m×a = 10×2 = 20 N.",
+  "imagem": "imagens/BOM-q39961.png"
+ },
+ {
+  "id": "q39962",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Mecânica básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um corpo de massa 5 kg sofre aceleração de 4 m/s². Pela segunda lei de Newton, a força resultante é de:",
+  "alternativas": [
+   "30 N",
+   "20 N",
+   "9 N",
+   "10 N",
+   "40 N"
+  ],
+  "correta": 1,
+  "explicacao": "F = m×a = 5×4 = 20 N."
+ },
+ {
+  "id": "q39963",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Mecânica básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um corpo de massa 20 kg sofre aceleração de 3 m/s². Pela segunda lei de Newton, a força resultante é de:",
+  "alternativas": [
+   "70 N",
+   "23 N",
+   "60 N",
+   "30 N",
+   "120 N"
+  ],
+  "correta": 2,
+  "explicacao": "F = m×a = 20×3 = 60 N."
+ },
+ {
+  "id": "q39964",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Mecânica básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um corpo de massa 8 kg sofre aceleração de 5 m/s². Pela segunda lei de Newton, a força resultante é de:",
+  "alternativas": [
+   "50 N",
+   "13 N",
+   "20 N",
+   "40 N",
+   "80 N"
+  ],
+  "correta": 3,
+  "explicacao": "F = m×a = 8×5 = 40 N.",
+  "imagem": "imagens/BOM-q39964.png"
+ },
+ {
+  "id": "q39965",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Mecânica básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O atrito entre superfícies em contato tende a:",
+  "alternativas": [
+   "Acelerar sempre o corpo",
+   "Eliminar a massa",
+   "Aumentar a gravidade",
+   "Anular a inércia",
+   "Opor-se ao movimento relativo entre elas"
+  ],
+  "correta": 4,
+  "explicacao": "Atrito é força contrária ao deslizamento relativo."
+ },
+ {
+  "id": "q39966",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Mecânica básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Pneus com sulcos e piso antiderrapante aumentam a segurança porque:",
+  "alternativas": [
+   "Aumentam o atrito/aderência",
+   "Diminuem o atrito a zero",
+   "Reduzem a massa do veículo",
+   "Eliminam a gravidade",
+   "Resfriam o motor"
+  ],
+  "correta": 0,
+  "explicacao": "Maior aderência melhora tração e frenagem."
+ },
+ {
+  "id": "q39967",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Mecânica básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Uma alavanca permite levantar carga pesada com menor esforço quando:",
+  "alternativas": [
+   "O fulcro é removido",
+   "O braço de esforço é maior que o braço de resistência",
+   "A carga fica mais longe do fulcro que o esforço",
+   "Não há ponto de apoio",
+   "A barra é de borracha"
+  ],
+  "correta": 1,
+  "explicacao": "Vantagem mecânica cresce com o braço de esforço.",
+  "imagem": "imagens/BOM-q39967.png"
+ },
+ {
+  "id": "q39968",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Mecânica básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Polias móveis em um sistema de resgate servem principalmente para:",
+  "alternativas": [
+   "Aumentar o peso da carga",
+   "Eliminar a corda",
+   "Reduzir o esforço necessário para içar a carga",
+   "Aquecer o sistema",
+   "Impedir qualquer movimento"
+  ],
+  "correta": 2,
+  "explicacao": "Polia móvel distribui a carga e reduz a força aplicada."
+ },
+ {
+  "id": "q39969",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Mecânica básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Inércia é a tendência de um corpo de:",
+  "alternativas": [
+   "Parar sempre de imediato",
+   "Acelerar sem força",
+   "Perder massa",
+   "Manter seu estado de repouso ou movimento uniforme",
+   "Girar sem causa"
+  ],
+  "correta": 3,
+  "explicacao": "Primeira lei de Newton."
+ },
+ {
+  "id": "q39970",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Mecânica básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Cinto de segurança protege em colisão principalmente porque:",
+  "alternativas": [
+   "Aumenta a velocidade do carro",
+   "Elimina o atrito dos pneus",
+   "Resfria o interior",
+   "Reduz a massa do ocupante",
+   "Impede que o ocupante continue em movimento por inércia"
+  ],
+  "correta": 4,
+  "explicacao": "Sem cinto, o corpo segue em movimento quando o veículo para.",
+  "imagem": "imagens/BOM-q39970.png"
+ },
+ {
+  "id": "q39971",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Mecânica básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Quanto maior a massa de um corpo, para a mesma força aplicada, sua aceleração será:",
+  "alternativas": [
+   "Menor",
+   "Maior",
+   "Igual sempre",
+   "Infinita",
+   "Negativa sempre"
+  ],
+  "correta": 0,
+  "explicacao": "a = F/m: massa maior, aceleração menor."
+ },
+ {
+  "id": "q39972",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Mecânica básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um objeto solto de certa altura cai devido principalmente à:",
+  "alternativas": [
+   "Força de atrito do ar apenas",
+   "Força da gravidade",
+   "Pressão atmosférica",
+   "Magnetismo terrestre apenas",
+   "Inércia horizontal"
+  ],
+  "correta": 1,
+  "explicacao": "A gravidade atrai o objeto para a Terra."
+ },
+ {
+  "id": "q39973",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Mecânica básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Lubrificar engrenagens reduz desgaste porque:",
+  "alternativas": [
+   "Aumenta o atrito",
+   "Elimina a massa das peças",
+   "Diminui o atrito entre as peças",
+   "Congela as peças",
+   "Aumenta a gravidade"
+  ],
+  "correta": 2,
+  "explicacao": "Lubrificante reduz contato direto e atrito.",
+  "imagem": "imagens/BOM-q39973.png"
+ },
+ {
+  "id": "q39974",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Mecânica básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em uma rampa, empurrar uma caixa para cima exige força menor que levantá-la verticalmente porque:",
+  "alternativas": [
+   "A gravidade desaparece na rampa",
+   "A massa diminui",
+   "O atrito vira zero sempre",
+   "A rampa distribui o esforço ao longo de maior distância",
+   "A caixa flutua"
+  ],
+  "correta": 3,
+  "explicacao": "Plano inclinado é máquina simples que reduz a força necessária."
+ },
+ {
+  "id": "q39975",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Mecânica básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A unidade de força no Sistema Internacional é o:",
+  "alternativas": [
+   "Joule (J)",
+   "Watt (W)",
+   "Pascal (Pa)",
+   "Quilograma (kg)",
+   "Newton (N)"
+  ],
+  "correta": 4,
+  "explicacao": "Força é medida em newtons."
+ },
+ {
+  "id": "q39976",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Ecologia e biologia básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Fotossíntese é o processo pelo qual plantas verdes:",
+  "alternativas": [
+   "Produzem glicose e liberam oxigênio usando luz, água e CO2",
+   "Consomem oxigênio e liberam só CO2",
+   "Produzem energia sem luz",
+   "Transformam oxigênio em nitrogênio",
+   "Absorvem apenas sais do solo"
+  ],
+  "correta": 0,
+  "explicacao": "Fotossíntese: CO2 + água + luz → glicose + O2.",
+  "imagem": "imagens/BOM-q39976.png"
+ },
+ {
+  "id": "q39977",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Ecologia e biologia básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Na cadeia alimentar, plantas são classificadas como:",
+  "alternativas": [
+   "Consumidores primários",
+   "Produtores",
+   "Decompositores",
+   "Predadores",
+   "Parasitas"
+  ],
+  "correta": 1,
+  "explicacao": "Produtores fazem fotossíntese e baseiam a cadeia."
+ },
+ {
+  "id": "q39978",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Ecologia e biologia básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Fungos e bactérias que decompõem matéria orgânica morta são:",
+  "alternativas": [
+   "Produtores",
+   "Herbívoros",
+   "Decompositores",
+   "Carnívoros",
+   "Polinizadores"
+  ],
+  "correta": 2,
+  "explicacao": "Decompositores reciclam nutrientes."
+ },
+ {
+  "id": "q39979",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Ecologia e biologia básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O efeito estufa natural é importante porque:",
+  "alternativas": [
+   "Elimina todo o oxigênio",
+   "Impede a chuva",
+   "Congela os oceanos",
+   "Mantém a temperatura da Terra adequada à vida",
+   "Bloqueia toda a luz solar"
+  ],
+  "correta": 3,
+  "explicacao": "Gases de efeito estufa retêm parte do calor.",
+  "imagem": "imagens/BOM-q39979.png"
+ },
+ {
+  "id": "q39980",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Ecologia e biologia básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Queimadas em floresta prejudicam o ambiente, entre outros motivos, porque:",
+  "alternativas": [
+   "Aumentam sempre a fertilidade sem danos",
+   "Produzem oxigênio",
+   "Eliminam a erosão",
+   "Purificam rios",
+   "Destroem habitat, emitem CO2 e reduzem a biodiversidade"
+  ],
+  "correta": 4,
+  "explicacao": "Fogo descontrolado destrói ecossistemas e polui o ar."
+ },
+ {
+  "id": "q39981",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Ecologia e biologia básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A unidade básica estrutural e funcional dos seres vivos é:",
+  "alternativas": [
+   "A célula",
+   "O tecido",
+   "O órgão",
+   "A molécula de água",
+   "O osso"
+  ],
+  "correta": 0,
+  "explicacao": "Todos os seres vivos são formados por células."
+ },
+ {
+  "id": "q39982",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Ecologia e biologia básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O órgão responsável por bombear sangue pelo corpo humano é:",
+  "alternativas": [
+   "O fígado",
+   "O coração",
+   "O pulmão",
+   "O rim",
+   "O estômago"
+  ],
+  "correta": 1,
+  "explicacao": "O coração bombeia o sangue na circulação.",
+  "imagem": "imagens/BOM-q39982.png"
+ },
+ {
+  "id": "q39983",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Ecologia e biologia básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Nos pulmões, a troca gasosa (hematose) ocorre principalmente nos:",
+  "alternativas": [
+   "Brônquios principais apenas",
+   "Ossos da costela",
+   "Alvéolos pulmonares",
+   "Músculos do braço",
+   "Vasos do fígado"
+  ],
+  "correta": 2,
+  "explicacao": "Alvéolos têm paredes finas para troca de O2 e CO2."
+ },
+ {
+  "id": "q39984",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Ecologia e biologia básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Água potável é aquela:",
+  "alternativas": [
+   "Sempre destilada e sem sais",
+   "Apenas a água do mar",
+   "Água com cor forte",
+   "Adequada ao consumo humano, sem contaminantes em níveis prejudiciais",
+   "Água parada de vala"
+  ],
+  "correta": 3,
+  "explicacao": "Potabilidade exige qualidade microbiológica e química."
+ },
+ {
+  "id": "q39985",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Ecologia e biologia básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Desmatamento em encostas aumenta risco de:",
+  "alternativas": [
+   "Terremotos",
+   "Erupções vulcânicas",
+   "Marés",
+   "Congelamento do solo",
+   "Erosão e deslizamentos de terra"
+  ],
+  "correta": 4,
+  "explicacao": "Raízes seguram o solo; sem vegetação, ele desliza com chuva.",
+  "imagem": "imagens/BOM-q39985.png"
+ },
+ {
+  "id": "q39986",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Ecologia e biologia básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Uma espécie invasora pode prejudicar um ecossistema porque:",
+  "alternativas": [
+   "Compete com espécies nativas e pode não ter predadores locais",
+   "Sempre aumenta o equilíbrio",
+   "Não se reproduz",
+   "Produz apenas oxigênio",
+   "Elimina poluentes"
+  ],
+  "correta": 0,
+  "explicacao": "Invasoras desequilibram cadeias alimentares."
+ },
+ {
+  "id": "q39987",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Ecologia e biologia básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O DNA tem como função principal:",
+  "alternativas": [
+   "Produzir energia diretamente",
+   "Armazenar a informação genética",
+   "Bombear sangue",
+   "Digerir alimentos",
+   "Formar ossos"
+  ],
+  "correta": 1,
+  "explicacao": "DNA guarda instruções hereditárias."
+ },
+ {
+  "id": "q39988",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Ecologia e biologia básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Vírus diferem de bactérias porque vírus:",
+  "alternativas": [
+   "São sempre maiores",
+   "Têm núcleo organizado",
+   "Precisam de célula hospedeira para se reproduzir",
+   "Fazem fotossíntese",
+   "São formados por muitas células"
+  ],
+  "correta": 2,
+  "explicacao": "Vírus são parasitas intracelulares obrigatórios.",
+  "imagem": "imagens/BOM-q39988.png"
+ },
+ {
+  "id": "q39989",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Ecologia e biologia básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Reciclagem de materiais contribui para o ambiente porque:",
+  "alternativas": [
+   "Aumenta o lixo",
+   "Elimina a necessidade de água",
+   "Produz CO2 sem controle",
+   "Reduz extração de matéria-prima e volume de resíduos",
+   "Destrói habitats"
+  ],
+  "correta": 3,
+  "explicacao": "Reciclar economiza recursos e energia."
+ },
+ {
+  "id": "q39990",
+  "materia": "Física, Química e Ciências Naturais",
+  "assunto": "Ecologia e biologia básica",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em um ecossistema, predadores ajudam a:",
+  "alternativas": [
+   "Eliminar todos os produtores",
+   "Impedir a decomposição",
+   "Parar o ciclo da água",
+   "Remover o oxigênio",
+   "Controlar populações de presas, mantendo equilíbrio"
+  ],
+  "correta": 4,
+  "explicacao": "Predação regula populações."
+ },
+ {
+  "id": "q39991",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento em altura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Antes de um rapel operacional, a ancoragem deve ser:",
+  "alternativas": [
+   "Verificada, resistente e, sempre que possível, redundante",
+   "Apenas amarrada em qualquer objeto leve",
+   "Feita sem inspeção para ganhar tempo",
+   "Apoiando-se só no peso do operador",
+   "Sem backup em qualquer situação"
+  ],
+  "correta": 0,
+  "explicacao": "Ancoragem segura e redundância reduzem risco de falha.",
+  "imagem": "imagens/BOM-q39991.png"
+ },
+ {
+  "id": "q39992",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento em altura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O nó oito (oito simples/duplo) é muito usado em resgate porque:",
+  "alternativas": [
+   "Desfaz-se sozinho sob carga",
+   "É resistente, fácil de inspecionar e de desatar após carga, em comparação a outros nós",
+   "Não serve para cordas",
+   "É usado só em pesca",
+   "Dispensa conferência"
+  ],
+  "correta": 1,
+  "explicacao": "Nó oito é padrão em amarração e ancoragem."
+ },
+ {
+  "id": "q39993",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento em altura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A função do freio/descensor no rapel é:",
+  "alternativas": [
+   "Cortar a corda",
+   "Aumentar a queda livre",
+   "Controlar a velocidade de descida por atrito na corda",
+   "Substituir a ancoragem",
+   "Eliminar o capacete"
+  ],
+  "correta": 2,
+  "explicacao": "Descensor regula a descida com atrito controlado."
+ },
+ {
+  "id": "q39994",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento em altura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Capacete em operação em altura protege principalmente contra:",
+  "alternativas": [
+   "Choque elétrico de alta tensão sempre",
+   "Afogamento",
+   "Insolação apenas",
+   "Impactos e queda de objetos",
+   "Ruído"
+  ],
+  "correta": 3,
+  "explicacao": "Capacete reduz lesão craniana por impacto.",
+  "imagem": "imagens/BOM-q39994.png"
+ },
+ {
+  "id": "q39995",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento em altura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Cinto/arnês de segurança deve ser:",
+  "alternativas": [
+   "Usado folgado para conforto",
+   "Compartilhado sem ajuste",
+   "Usado sem fivelas fechadas",
+   "Guardado molhado e sujo sempre",
+   "Inspecionado antes do uso e ajustado ao corpo"
+  ],
+  "correta": 4,
+  "explicacao": "Inspeção e ajuste correto são essenciais."
+ },
+ {
+  "id": "q39996",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento em altura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Nó de segurança (backup) em sistema de resgate serve para:",
+  "alternativas": [
+   "Proteger caso o sistema principal falhe ou escape",
+   "Enfeitar a corda",
+   "Aumentar o peso",
+   "Substituir o treinamento",
+   "Dispensar ancoragem"
+  ],
+  "correta": 0,
+  "explicacao": "Backup é redundância de segurança."
+ },
+ {
+  "id": "q39997",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento em altura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em amarração de maca para içamento, deve-se garantir:",
+  "alternativas": [
+   "Maca inclinada ao máximo",
+   "Equilíbrio da maca e fixação da vítima para não deslizar",
+   "Vítima solta",
+   "Uma só corda fina sem conferência",
+   "Içamento rápido sem comunicação"
+  ],
+  "correta": 1,
+  "explicacao": "Maca equilibrada e vítima fixada evitam queda e agravamento.",
+  "imagem": "imagens/BOM-q39997.png"
+ },
+ {
+  "id": "q39998",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento em altura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Cordas de resgate danificadas, com alma exposta, devem ser:",
+  "alternativas": [
+   "Usadas só em vítimas leves",
+   "Remendadas com fita e reutilizadas em altura",
+   "Retiradas de uso e descartadas/identificadas conforme procedimento",
+   "Guardadas sem aviso",
+   "Usadas como ancoragem principal"
+  ],
+  "correta": 2,
+  "explicacao": "Dano estrutural compromete a resistência."
+ },
+ {
+  "id": "q39999",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento em altura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A comunicação entre equipe de topo e operador em descida deve ser:",
+  "alternativas": [
+   "Por gritos aleatórios sem padrão",
+   "Desnecessária",
+   "Apenas por gestos improvisados sem combinação",
+   "Clara, combinada previamente e confirmada",
+   "Feita só ao final"
+  ],
+  "correta": 3,
+  "explicacao": "Comunicação padronizada evita erros."
+ },
+ {
+  "id": "q40000",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento em altura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Mosquetões com trava devem ser usados:",
+  "alternativas": [
+   "Abertos para agilizar",
+   "Sem verificar a trava",
+   "Como martelo",
+   "Pendurados sem carga apenas",
+   "Com a trava fechada e verificada"
+  ],
+  "correta": 4,
+  "explicacao": "Trava fechada evita abertura acidental.",
+  "imagem": "imagens/BOM-q40000.png"
+ },
+ {
+  "id": "q40001",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento em altura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O ponto de ancoragem ideal deve suportar:",
+  "alternativas": [
+   "Cargas bem superiores ao peso do sistema e da vítima",
+   "Apenas o peso de uma pessoa em repouso, sem margem",
+   "Somente o peso da corda",
+   "Qualquer carga, mesmo móvel e leve",
+   "Apenas vento"
+  ],
+  "correta": 0,
+  "explicacao": "Ancoragem exige grande margem de segurança."
+ },
+ {
+  "id": "q40002",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento em altura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em trabalho em altura, área abaixo da operação deve ser:",
+  "alternativas": [
+   "Liberada ao público",
+   "Isolada para proteger pessoas de queda de objetos",
+   "Usada como estacionamento",
+   "Sem sinalização",
+   "Ocupada por curiosos"
+  ],
+  "correta": 1,
+  "explicacao": "Isolamento previne acidentes com terceiros."
+ },
+ {
+  "id": "q40003",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento em altura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Nós malfeitos ou não conferidos aumentam risco de:",
+  "alternativas": [
+   "Maior segurança",
+   "Menor atrito útil apenas",
+   "Deslizamento, desatamento e queda",
+   "Economia de corda sem risco",
+   "Descida mais lenta sempre"
+  ],
+  "correta": 2,
+  "explicacao": "Conferência do nó é etapa obrigatória.",
+  "imagem": "imagens/BOM-q40003.png"
+ },
+ {
+  "id": "q40004",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento em altura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A linha de vida / corda de segurança independente serve para:",
+  "alternativas": [
+   "Substituir o arnês",
+   "Puxar a vítima sozinha",
+   "Medir a altura",
+   "Reter o operador em caso de falha do sistema principal",
+   "Amarrar equipamentos leves apenas"
+  ],
+  "correta": 3,
+  "explicacao": "Sistema independente é backup de queda."
+ },
+ {
+  "id": "q40005",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento em altura",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Antes de içar vítima, a equipe deve testar o sistema:",
+  "alternativas": [
+   "Içando de uma vez na velocidade máxima",
+   "Sem olhar as ancoragens",
+   "Com a vítima já suspensa sem teste",
+   "Desligando a comunicação",
+   "Aplicando carga gradual e verificando ancoragens e nós"
+  ],
+  "correta": 4,
+  "explicacao": "Teste gradual revela falhas antes da carga total."
+ },
+ {
+  "id": "q40006",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento aquático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Ao avistar pessoa se afogando, a primeira conduta segura para quem não é guarda-vidas treinado é:",
+  "alternativas": [
+   "Acionar socorro e tentar alcançar/lançar objeto flutuante sem entrar na água",
+   "Pular imediatamente e agarrar a vítima pela frente",
+   "Entrar nadando sem flutuador",
+   "Esperar sem chamar ajuda",
+   "Mergulhar de cabeça em local desconhecido"
+  ],
+  "correta": 0,
+  "explicacao": "Alcançar/lançar evita segunda vítima; entrar é último recurso treinado.",
+  "imagem": "imagens/BOM-q40006.png"
+ },
+ {
+  "id": "q40007",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento aquático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Vítima de afogamento retirada da água, inconsciente e sem respirar normalmente, exige:",
+  "alternativas": [
+   "Apenas secar e aguardar",
+   "Início imediato de RCP e acionamento de emergência",
+   "Dar água para beber",
+   "Colocar de cabeça para baixo e sacudir",
+   "Esperar 10 minutos para ver se acorda"
+  ],
+  "correta": 1,
+  "explicacao": "Parada respiratória/cardíaca exige RCP precoce."
+ },
+ {
+  "id": "q40008",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento aquático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Colete salva-vidas deve ser usado:",
+  "alternativas": [
+   "Solto, apenas pendurado no pescoço",
+   "Como almofada no barco, sem vestir",
+   "Ajustado ao corpo e adequado ao peso/tamanho da pessoa",
+   "Apenas por quem não sabe nadar em terra",
+   "Sem fechar as fivelas"
+  ],
+  "correta": 2,
+  "explicacao": "Colete mal ajustado pode sair na água."
+ },
+ {
+  "id": "q40009",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento aquático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Corrente de retorno (vala) no mar é perigosa porque:",
+  "alternativas": [
+   "Empurra sempre para a areia",
+   "Congela a água",
+   "Atrai peixes apenas",
+   "Arrasta o banhista para longe da praia",
+   "Não oferece risco"
+  ],
+  "correta": 3,
+  "explicacao": "Correntes de retorno afastam da costa; nadar paralelo à praia ajuda a sair.",
+  "imagem": "imagens/BOM-q40009.png"
+ },
+ {
+  "id": "q40010",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento aquático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em rio com correnteza, atravessar a pé sem apoio é arriscado porque:",
+  "alternativas": [
+   "A água é sempre rasa",
+   "Não há pedras",
+   "A correnteza ajuda a ficar em pé",
+   "O fundo é sempre firme",
+   "A força da água pode derrubar e arrastar a pessoa"
+  ],
+  "correta": 4,
+  "explicacao": "Mesmo água na altura do joelho pode derrubar em correnteza."
+ },
+ {
+  "id": "q40011",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento aquático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Boia circular / flutuador de resgate serve para:",
+  "alternativas": [
+   "Dar flutuação à vítima e permitir reboque com segurança",
+   "Afundar a vítima",
+   "Servir de âncora",
+   "Substituir o colete em navegação longa sempre",
+   "Amarrar o barco apenas"
+  ],
+  "correta": 0,
+  "explicacao": "Flutuador mantém vítima na superfície."
+ },
+ {
+  "id": "q40012",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento aquático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Sinais de afogamento iminente incluem:",
+  "alternativas": [
+   "Nadar com tranquilidade e conversar",
+   "Dificuldade de manter a boca fora da água, braços debatendo e incapacidade de pedir ajuda",
+   "Boiar relaxado",
+   "Mergulhar por diversão e voltar",
+   "Acenar sorrindo"
+  ],
+  "correta": 1,
+  "explicacao": "Vítima em afogamento raramente consegue gritar.",
+  "imagem": "imagens/BOM-q40012.png"
+ },
+ {
+  "id": "q40013",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento aquático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Após resgate de afogamento, mesmo se a vítima parecer bem, recomenda-se:",
+  "alternativas": [
+   "Liberar sem avaliação sempre",
+   "Dar bebida alcoólica",
+   "Avaliação médica, pois pode haver complicações pulmonares tardias",
+   "Fazer exercício intenso",
+   "Voltar a nadar"
+  ],
+  "correta": 2,
+  "explicacao": "Aspiração de água pode causar piora posterior."
+ },
+ {
+  "id": "q40014",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento aquático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em embarcação, a lotação máxima deve ser respeitada porque excesso de peso:",
+  "alternativas": [
+   "Melhora a flutuação",
+   "Não afeta a segurança",
+   "Aumenta a velocidade com segurança",
+   "Reduz a estabilidade e aumenta risco de naufrágio",
+   "Elimina ondas"
+  ],
+  "correta": 3,
+  "explicacao": "Sobrecarga compromete estabilidade."
+ },
+ {
+  "id": "q40015",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento aquático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Mergulho de cabeça em local desconhecido pode causar:",
+  "alternativas": [
+   "Apenas molhar o cabelo",
+   "Melhora da visão",
+   "Nenhum risco",
+   "Aumento da flutuação",
+   "Lesão grave de coluna cervical ao bater no fundo"
+  ],
+  "correta": 4,
+  "explicacao": "Fundo raso/desconhecido pode fraturar a coluna.",
+  "imagem": "imagens/BOM-q40015.png"
+ },
+ {
+  "id": "q40016",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento aquático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Hipótermia em água fria ocorre porque:",
+  "alternativas": [
+   "A água retira calor do corpo mais rápido que o ar",
+   "O corpo produz calor infinito",
+   "A água aquece sempre",
+   "Não há perda de calor na água",
+   "O colete gera calor"
+  ],
+  "correta": 0,
+  "explicacao": "Água conduz calor e acelera resfriamento."
+ },
+ {
+  "id": "q40017",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento aquático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Guarda-vidas deve manter vigilância:",
+  "alternativas": [
+   "Apenas quando houver gritos",
+   "Contínua da área, sem distrações, identificando riscos",
+   "Somente olhando o celular",
+   "De costas para a água",
+   "Só no início do turno"
+  ],
+  "correta": 1,
+  "explicacao": "Prevenção e vigilância evitam afogamentos."
+ },
+ {
+  "id": "q40018",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento aquático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Crianças em piscina devem estar:",
+  "alternativas": [
+   "Sozinhas se usarem boia de braço",
+   "Sem cerca/barreira",
+   "Sob supervisão constante de adulto, mesmo com boias",
+   "Apenas com outras crianças",
+   "Livres para mergulhar sem olhar"
+  ],
+  "correta": 2,
+  "explicacao": "Boias não substituem supervisão.",
+  "imagem": "imagens/BOM-q40018.png"
+ },
+ {
+  "id": "q40019",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento aquático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em enchente, atravessar rua alagada a pé ou de carro é perigoso porque:",
+  "alternativas": [
+   "A água sempre é limpa e rasa",
+   "O carro flutua com segurança",
+   "Não há risco elétrico",
+   "Pode haver buracos, correnteza e risco de arrastamento/afogamento",
+   "A correnteza ajuda a atravessar"
+  ],
+  "correta": 3,
+  "explicacao": "Água de enchente esconde perigos e arrasta veículos."
+ },
+ {
+  "id": "q40020",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento aquático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O apito e sinalização em praia com guarda-vidas servem para:",
+  "alternativas": [
+   "Enfeitar o posto",
+   "Assustar peixes",
+   "Substituir o resgate",
+   "Marcar horário de almoço apenas",
+   "Alertar banhistas e indicar áreas de risco/condutas"
+  ],
+  "correta": 4,
+  "explicacao": "Sinalização é prevenção."
+ },
+ {
+  "id": "q40021",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento veicular",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Ao chegar a acidente veicular, a primeira prioridade da equipe é:",
+  "alternativas": [
+   "Segurança da cena: sinalizar, isolar e avaliar riscos",
+   "Retirar a vítima imediatamente sem avaliar",
+   "Ligar o motor do veículo",
+   "Remover todos os destroços",
+   "Liberar o trânsito antes do atendimento"
+  ],
+  "correta": 0,
+  "explicacao": "Cena segura protege vítimas e socorristas.",
+  "imagem": "imagens/BOM-q40021.png"
+ },
+ {
+  "id": "q40022",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento veicular",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Estabilizar o veículo acidentado antes do desencarceramento serve para:",
+  "alternativas": [
+   "Aumentar a velocidade do resgate sem controle",
+   "Evitar movimentação que agrave lesões ou fira a equipe",
+   "Economizar combustível",
+   "Facilitar a fuga",
+   "Dispensar EPI"
+  ],
+  "correta": 1,
+  "explicacao": "Veículo instável pode tombar/deslizar."
+ },
+ {
+  "id": "q40023",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento veicular",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Desencarceramento é o conjunto de técnicas para:",
+  "alternativas": [
+   "Consertar o veículo no local",
+   "Remover apenas a placa",
+   "Criar espaço e retirar vítima presa nas ferragens com segurança",
+   "Trocar o pneu",
+   "Rebocar sem avaliar vítima"
+  ],
+  "correta": 2,
+  "explicacao": "Objetivo é acesso e extração segura."
+ },
+ {
+  "id": "q40024",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento veicular",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Ferramentas hidráulicas de corte/expansão exigem:",
+  "alternativas": [
+   "Uso sem treinamento",
+   "Corte aleatório da estrutura",
+   "Dispensa de proteção ocular",
+   "Operador treinado, EPI e atenção a pontos de corte e airbags",
+   "Apoio das mãos na lâmina"
+  ],
+  "correta": 3,
+  "explicacao": "Ferramenta potente exige técnica e segurança.",
+  "imagem": "imagens/BOM-q40024.png"
+ },
+ {
+  "id": "q40025",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento veicular",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Airbag não acionado em veículo acidentado representa risco porque:",
+  "alternativas": [
+   "É inofensivo sempre",
+   "Serve como almofada de resgate",
+   "Elimina necessidade de cinto",
+   "Desliga a bateria sozinho",
+   "Pode disparar durante o resgate e ferir vítima/equipe"
+  ],
+  "correta": 4,
+  "explicacao": "Deve-se evitar zona de disparo e desconectar energia conforme protocolo."
+ },
+ {
+  "id": "q40026",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento veicular",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Desligar a bateria do veículo acidentado ajuda a:",
+  "alternativas": [
+   "Reduzir risco de incêndio e acionamento elétrico/airbag",
+   "Aumentar o vazamento",
+   "Piorar o resgate sempre",
+   "Ligar as luzes",
+   "Mover o veículo"
+  ],
+  "correta": 0,
+  "explicacao": "Corte de energia reduz riscos elétricos."
+ },
+ {
+  "id": "q40027",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento veicular",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Vazamento de combustível em acidente exige:",
+  "alternativas": [
+   "Acender cigarro para iluminar",
+   "Isolar área, eliminar fontes de ignição e controlar o vazamento",
+   "Usar ferramenta que gera faísca sem controle",
+   "Ignorar o vazamento",
+   "Jogar terra e liberar público"
+  ],
+  "correta": 1,
+  "explicacao": "Combustível inflamável pode incendiar.",
+  "imagem": "imagens/BOM-q40027.png"
+ },
+ {
+  "id": "q40028",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento veicular",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Colar cervical e imobilização são usados quando há suspeita de:",
+  "alternativas": [
+   "Apenas dor no pé",
+   "Febre",
+   "Lesão de coluna, para reduzir movimentação durante extração",
+   "Fome",
+   "Lesão leve de pele apenas"
+  ],
+  "correta": 2,
+  "explicacao": "Proteção da coluna em trauma significativo."
+ },
+ {
+  "id": "q40029",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento veicular",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Vidros do veículo são removidos/gerenciados no resgate para:",
+  "alternativas": [
+   "Melhorar a estética",
+   "Aumentar o ruído",
+   "Dispensar luvas",
+   "Criar acesso e evitar cortes por estilhaços",
+   "Facilitar furto"
+  ],
+  "correta": 3,
+  "explicacao": "Gerenciar vidros protege equipe e vítima."
+ },
+ {
+  "id": "q40030",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento veicular",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A extração da vítima deve ser, sempre que possível:",
+  "alternativas": [
+   "Rápida puxando pelos braços",
+   "Sem comunicação",
+   "Antes de estabilizar o veículo",
+   "Com público ajudando sem orientação",
+   "Planejada, coordenada e com mínimo movimento da coluna"
+  ],
+  "correta": 4,
+  "explicacao": "Extração coordenada reduz lesões secundárias.",
+  "imagem": "imagens/BOM-q40030.png"
+ },
+ {
+  "id": "q40031",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento veicular",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Sinalização da via em acidente deve ficar:",
+  "alternativas": [
+   "A distância suficiente para alertar motoristas antes do local",
+   "Apenas sobre o veículo acidentado",
+   "Depois do acidente",
+   "Sem cones/iluminação à noite",
+   "Escondida"
+  ],
+  "correta": 0,
+  "explicacao": "Alerta antecipado evita novos acidentes."
+ },
+ {
+  "id": "q40032",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Salvamento veicular",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "EPI básico no salvamento veicular inclui:",
+  "alternativas": [
+   "Apenas camiseta",
+   "Capacete, luvas, proteção ocular e roupa de proteção",
+   "Sandália",
+   "Sem luvas para sentir melhor",
+   "Óculos de sol comum apenas"
+  ],
+  "correta": 1,
+  "explicacao": "EPI protege de cortes, estilhaços e fluidos."
+ },
+ {
+  "id": "q40033",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Busca em estruturas colapsadas",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em desabamento, antes de entrar nos escombros deve-se:",
+  "alternativas": [
+   "Entrar correndo sem avaliar",
+   "Remover vigas principais",
+   "Avaliar risco de colapso secundário e isolar a área",
+   "Liberar curiosos para ajudar sem controle",
+   "Desligar a comunicação"
+  ],
+  "correta": 2,
+  "explicacao": "Colapso secundário é grande risco para socorristas.",
+  "imagem": "imagens/BOM-q40033.png"
+ },
+ {
+  "id": "q40034",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Busca em estruturas colapsadas",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Escoramento de estrutura danificada serve para:",
+  "alternativas": [
+   "Derrubar o restante",
+   "Decorar o local",
+   "Substituir a busca",
+   "Sustentar partes instáveis e criar área de trabalho mais segura",
+   "Aumentar o peso sobre a vítima"
+  ],
+  "correta": 3,
+  "explicacao": "Escoras reduzem risco de novo desabamento."
+ },
+ {
+  "id": "q40035",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Busca em estruturas colapsadas",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Chamar pela vítima e pedir silêncio periódico na busca serve para:",
+  "alternativas": [
+   "Assustar a vítima",
+   "Testar o megafone apenas",
+   "Afastar cães de busca",
+   "Encerrar a operação",
+   "Ouvir respostas, batidas ou sons da vítima"
+  ],
+  "correta": 4,
+  "explicacao": "Escuta ativa localiza sobreviventes."
+ },
+ {
+  "id": "q40036",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Busca em estruturas colapsadas",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Cães de busca em escombros ajudam principalmente a:",
+  "alternativas": [
+   "Localizar pessoas pelo odor em áreas de difícil acesso",
+   "Remover concreto pesado",
+   "Escorar a estrutura",
+   "Atender ferimentos",
+   "Desligar gás"
+  ],
+  "correta": 0,
+  "explicacao": "Faro canino indica presença humana.",
+  "imagem": "imagens/BOM-q40036.png"
+ },
+ {
+  "id": "q40037",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Busca em estruturas colapsadas",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Vazamento de gás em estrutura colapsada exige:",
+  "alternativas": [
+   "Acender fósforo para localizar",
+   "Isolar, ventilar com segurança e acionar concessionária/equipe especializada, evitando faíscas",
+   "Usar ferramenta geradora de faísca sem controle",
+   "Ignorar o cheiro",
+   "Entrar com cigarro"
+  ],
+  "correta": 1,
+  "explicacao": "Gás acumulado pode explodir."
+ },
+ {
+  "id": "q40038",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Busca em estruturas colapsadas",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Marcação/sinalização de áreas já buscadas serve para:",
+  "alternativas": [
+   "Enfeitar escombros",
+   "Confundir equipes",
+   "Evitar retrabalho e garantir cobertura sistemática",
+   "Indicar local de descanso apenas",
+   "Substituir relatório"
+  ],
+  "correta": 2,
+  "explicacao": "Busca sistemática exige registro."
+ },
+ {
+  "id": "q40039",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Busca em estruturas colapsadas",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Poeira de escombros exige uso de:",
+  "alternativas": [
+   "Nenhum EPI",
+   "Apenas boné",
+   "Respirar fundo sem proteção",
+   "Máscara/respirador e proteção ocular",
+   "Óculos de sol apenas"
+  ],
+  "correta": 3,
+  "explicacao": "Poeira irrita vias aéreas e olhos.",
+  "imagem": "imagens/BOM-q40039.png"
+ },
+ {
+  "id": "q40040",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Busca em estruturas colapsadas",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Espaços vazios sob lajes apoiadas em móveis/vigas podem:",
+  "alternativas": [
+   "Ser sempre preenchidos de água",
+   "Impedir qualquer sobrevivência",
+   "Eliminar necessidade de busca",
+   "Gerar oxigênio infinito",
+   "Formar bolsões de sobrevivência para vítimas"
+  ],
+  "correta": 4,
+  "explicacao": "Vazios protegem parcialmente vítimas."
+ },
+ {
+  "id": "q40041",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Busca em estruturas colapsadas",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Remoção de escombros deve ser feita:",
+  "alternativas": [
+   "De forma controlada, camada por camada, observando estabilidade",
+   "Puxando vigas principais aleatoriamente",
+   "Com máquinas sem orientação sobre vítimas",
+   "De baixo para cima sem escorar",
+   "Rapidamente sem avaliar"
+  ],
+  "correta": 0,
+  "explicacao": "Remoção descontrolada pode causar novo colapso."
+ },
+ {
+  "id": "q40042",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Busca em estruturas colapsadas",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Energia elétrica em prédio colapsado deve ser:",
+  "alternativas": [
+   "Religada para iluminar sem avaliação",
+   "Desligada na origem, se possível, antes da busca interna",
+   "Ignorada",
+   "Usada com fios expostos na água",
+   "Testada tocando nos fios"
+  ],
+  "correta": 1,
+  "explicacao": "Fios energizados causam choque e incêndio.",
+  "imagem": "imagens/BOM-q40042.png"
+ },
+ {
+  "id": "q40043",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Busca em estruturas colapsadas",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Informações de moradores sobre quem estava no prédio ajudam a:",
+  "alternativas": [
+   "Dispensar a busca",
+   "Encerrar a operação",
+   "Estimar número e possível localização de vítimas",
+   "Substituir escoramento",
+   "Evitar isolamento"
+  ],
+  "correta": 2,
+  "explicacao": "Dados de ocupantes orientam a busca."
+ },
+ {
+  "id": "q40044",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Busca em estruturas colapsadas",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em colapso, a comunicação entre equipes deve registrar:",
+  "alternativas": [
+   "Apenas conversas informais sem registro",
+   "Somente fotos para redes sociais",
+   "Nada, para economizar tempo",
+   "Áreas buscadas, vítimas encontradas e riscos identificados",
+   "Apenas o nome do comandante"
+  ],
+  "correta": 3,
+  "explicacao": "Registro coordena operação prolongada."
+ },
+ {
+  "id": "q40045",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Equipamentos de proteção e resgate",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "EPR (equipamento de proteção respiratória autônomo) permite ao bombeiro:",
+  "alternativas": [
+   "Mergulhar sem limite",
+   "Voar sobre o incêndio",
+   "Eliminar o calor do fogo",
+   "Substituir a roupa de aproximação",
+   "Respirar ar seguro em ambiente com fumaça/gases tóxicos"
+  ],
+  "correta": 4,
+  "explicacao": "EPR fornece ar respirável independente do ambiente.",
+  "imagem": "imagens/BOM-q40045.png"
+ },
+ {
+  "id": "q40046",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Equipamentos de proteção e resgate",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Roupa de aproximação protege principalmente contra:",
+  "alternativas": [
+   "Calor radiante e chamas por tempo limitado",
+   "Radiação nuclear indefinidamente",
+   "Afogamento",
+   "Queda de altura sozinha",
+   "Choque de alta tensão sempre"
+  ],
+  "correta": 0,
+  "explicacao": "É barreira térmica, não proteção absoluta."
+ },
+ {
+  "id": "q40047",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Equipamentos de proteção e resgate",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Antes de usar equipamento de resgate, deve-se:",
+  "alternativas": [
+   "Usar sem olhar",
+   "Inspecionar estado, funcionamento e validade",
+   "Remover etiquetas de inspeção",
+   "Guardar molhado e sujo",
+   "Emprestar sem registro"
+  ],
+  "correta": 1,
+  "explicacao": "Inspeção detecta falhas antes da emergência."
+ },
+ {
+  "id": "q40048",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Equipamentos de proteção e resgate",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Extintor de incêndio é adequado para:",
+  "alternativas": [
+   "Incêndio generalizado sem saída",
+   "Qualquer fogo sem treinamento",
+   "Princípio de incêndio, com rota de fuga garantida",
+   "Substituir evacuação",
+   "Apagar floresta inteira"
+  ],
+  "correta": 2,
+  "explicacao": "Extintor é para fogo inicial.",
+  "imagem": "imagens/BOM-q40048.png"
+ },
+ {
+  "id": "q40049",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Defesa civil operacional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em alerta de enchente, moradores de área de risco devem:",
+  "alternativas": [
+   "Aguardar a água entrar para sair",
+   "Atravessar correnteza para buscar objetos",
+   "Desligar rádios e ignorar alertas",
+   "Seguir orientação oficial e evacuar para local seguro se determinado",
+   "Ficar em porão alagável"
+  ],
+  "correta": 3,
+  "explicacao": "Evacuação preventiva salva vidas."
+ },
+ {
+  "id": "q40050",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Defesa civil operacional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Sinais de deslizamento iminente em encosta incluem:",
+  "alternativas": [
+   "Céu limpo sempre",
+   "Solo seco e firme",
+   "Ausência de chuva por meses",
+   "Pássaros cantando",
+   "Trincas no solo/paredes, árvores inclinando e água barrenta surgindo"
+  ],
+  "correta": 4,
+  "explicacao": "Deformações indicam movimento do solo."
+ },
+ {
+  "id": "q40051",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Defesa civil operacional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Não construir em margem de rio/área de inundação reduz risco porque:",
+  "alternativas": [
+   "Evita exposição direta a cheias",
+   "Aumenta a cheia",
+   "Elimina a chuva",
+   "Impede erosão em toda bacia",
+   "Garante água potável"
+  ],
+  "correta": 0,
+  "explicacao": "Ocupação de várzea coloca pessoas na rota da água.",
+  "imagem": "imagens/BOM-q40051.png"
+ },
+ {
+  "id": "q40052",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Defesa civil operacional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Kit de emergência familiar deve conter, entre outros:",
+  "alternativas": [
+   "Apenas eletrônicos",
+   "Água, alimentos não perecíveis, lanterna, documentos e medicamentos",
+   "Combustível em garrafa aberta",
+   "Fogos de artifício",
+   "Móveis pesados"
+  ],
+  "correta": 1,
+  "explicacao": "Kit facilita sobrevivência e evacuação."
+ },
+ {
+  "id": "q40053",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Defesa civil operacional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Após enchente, água de poço/caixa atingida deve ser:",
+  "alternativas": [
+   "Bebida normalmente sem tratar",
+   "Usada para mamadeira",
+   "Considerada imprópria até limpeza e avaliação",
+   "Misturada com água limpa e liberada",
+   "Ignorada"
+  ],
+  "correta": 2,
+  "explicacao": "Água de enchente contamina reservatórios."
+ },
+ {
+  "id": "q40054",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Defesa civil operacional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Plano de contingência municipal serve para:",
+  "alternativas": [
+   "Substituir equipes de resgate",
+   "Evitar qualquer chuva",
+   "Dispensar treinamento",
+   "Organizar prevenção, alerta, resposta e recuperação a desastres",
+   "Eliminar áreas de risco automaticamente"
+  ],
+  "correta": 3,
+  "explicacao": "Planejamento coordena ações antes e durante desastre.",
+  "imagem": "imagens/BOM-q40054.png"
+ },
+ {
+  "id": "q40055",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Equipamentos de proteção e resgate",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Luvas de resgate protegem contra:",
+  "alternativas": [
+   "Todos os riscos químicos sempre",
+   "Queda de altura",
+   "Afogamento",
+   "Ruído",
+   "Cortes, abrasão e contato com fluidos, conforme o tipo"
+  ],
+  "correta": 4,
+  "explicacao": "Tipo de luva deve casar com o risco."
+ },
+ {
+  "id": "q40056",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Equipamentos de proteção e resgate",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Lanterna e sinalização luminosa em operação noturna servem para:",
+  "alternativas": [
+   "Iluminar, sinalizar equipe e aumentar segurança",
+   "Atrair curiosos",
+   "Substituir EPI",
+   "Aquecer a vítima",
+   "Dispensar isolamento"
+  ],
+  "correta": 0,
+  "explicacao": "Visibilidade reduz acidentes."
+ },
+ {
+  "id": "q40057",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Defesa civil operacional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em temporal com raios, local mais seguro é:",
+  "alternativas": [
+   "Sob árvore isolada",
+   "Interior de edificação sólida, longe de janelas e estruturas metálicas",
+   "Em campo aberto segurando objeto metálico",
+   "Dentro de rio/piscina",
+   "No topo de morro"
+  ],
+  "correta": 1,
+  "explicacao": "Raios buscam pontos altos e condutores.",
+  "imagem": "imagens/BOM-q40057.png"
+ },
+ {
+  "id": "q40058",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Combate a incêndio florestal",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Incêndio florestal se propaga mais rápido, em geral:",
+  "alternativas": [
+   "Contra o vento e morro abaixo sempre",
+   "Sem influência do vento",
+   "A favor do vento e morro acima",
+   "Apenas à noite",
+   "Somente em solo molhado"
+  ],
+  "correta": 2,
+  "explicacao": "Vento e inclinação aceleram propagação."
+ },
+ {
+  "id": "q40059",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Combate a incêndio florestal",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "No combate a incêndio florestal, a técnica do aceiro consiste em:",
+  "alternativas": [
+   "Tipo de mangueira",
+   "Equipamento de mergulho",
+   "Nó de resgate",
+   "Faixa sem vegetação/combustível para barrar ou retardar o fogo",
+   "Produto químico de piscina"
+  ],
+  "correta": 3,
+  "explicacao": "Aceiro interrompe continuidade do combustível."
+ },
+ {
+  "id": "q40060",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Combate a incêndio florestal",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Combate direto ao fogo florestal significa atuar:",
+  "alternativas": [
+   "Apenas observando de longe",
+   "Somente por avião sem equipe em terra sempre",
+   "Após o fogo apagar sozinho",
+   "Sem EPI",
+   "Na borda das chamas, com água, abafamento ou retirada de combustível"
+  ],
+  "correta": 4,
+  "explicacao": "Ataque direto é na frente/borda do incêndio.",
+  "imagem": "imagens/BOM-q40060.png"
+ },
+ {
+  "id": "q40061",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Combate a incêndio florestal",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Contrafogo (queima controlada) só deve ser usado:",
+  "alternativas": [
+   "Por equipe treinada e autorizada, com planejamento e condições seguras",
+   "Por qualquer morador sem aviso",
+   "Em vento forte e imprevisível",
+   "Sem aceiro ou apoio",
+   "Perto de casas sem proteção"
+  ],
+  "correta": 0,
+  "explicacao": "Técnica avançada e arriscada se mal executada."
+ },
+ {
+  "id": "q40062",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Combate a incêndio florestal",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "EPI em incêndio florestal inclui:",
+  "alternativas": [
+   "Sandália e camiseta",
+   "Capacete, luvas, botas, roupa adequada e proteção ocular/respiratória conforme risco",
+   "Roupa de mergulho",
+   "Apenas boné",
+   "Sem luvas"
+  ],
+  "correta": 1,
+  "explicacao": "Calor, fumaça e terreno exigem proteção."
+ },
+ {
+  "id": "q40063",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Combate a incêndio florestal",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Fumaça de incêndio florestal prejudica principalmente:",
+  "alternativas": [
+   "Apenas o olfato, sem risco",
+   "Ossos diretamente",
+   "Vias respiratórias e visibilidade",
+   "A audição apenas",
+   "Nada, é inofensiva"
+  ],
+  "correta": 2,
+  "explicacao": "Partículas e gases irritam e intoxicam.",
+  "imagem": "imagens/BOM-q40063.png"
+ },
+ {
+  "id": "q40064",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Combate a incêndio florestal",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Queima controlada autorizada exige, entre outros cuidados:",
+  "alternativas": [
+   "Vento forte",
+   "Ausência de vigilância",
+   "Fazer à noite sem aviso",
+   "Aceiro, vigilância, condições climáticas adequadas e autorização",
+   "Deixar o fogo sozinho"
+  ],
+  "correta": 3,
+  "explicacao": "Controle evita que vire incêndio."
+ },
+ {
+  "id": "q40065",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Combate a incêndio florestal",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Material combustível fino e seco, como capim e folhas, tende a:",
+  "alternativas": [
+   "Impedir fogo",
+   "Produzir água",
+   "Resfriar o solo",
+   "Não queimar",
+   "Igniciar e propagar fogo rapidamente"
+  ],
+  "correta": 4,
+  "explicacao": "Combustível fino seco é altamente inflamável."
+ },
+ {
+  "id": "q40066",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Combate a incêndio florestal",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Após apagar chamas visíveis, o rescaldo serve para:",
+  "alternativas": [
+   "Eliminar brasas e pontos quentes que podem reigniciar",
+   "Decorar a área",
+   "Aumentar o fogo",
+   "Dispensar vigilância",
+   "Espalhar brasas"
+  ],
+  "correta": 0,
+  "explicacao": "Rescaldo evita reignição.",
+  "imagem": "imagens/BOM-q40066.png"
+ },
+ {
+  "id": "q40067",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Combate a incêndio florestal",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Rota de fuga e zona de segurança em combate florestal devem ser:",
+  "alternativas": [
+   "Improvisadas só quando cercado pelo fogo",
+   "Definidas e conhecidas por toda a equipe antes/durante o combate",
+   "Desnecessárias",
+   "Conhecidas só pelo comandante sem repassar",
+   "Na direção da frente do fogo"
+  ],
+  "correta": 1,
+  "explicacao": "Fuga planejada salva a equipe se o vento mudar."
+ },
+ {
+  "id": "q40068",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Combate a incêndio florestal",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Jogar bituca de cigarro em vegetação seca pode:",
+  "alternativas": [
+   "Fertilizar o solo com segurança",
+   "Apagar focos",
+   "Iniciar incêndio florestal",
+   "Não oferecer risco",
+   "Produzir aceiro"
+  ],
+  "correta": 2,
+  "explicacao": "Pequena fonte de ignição basta em material seco."
+ },
+ {
+  "id": "q40069",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Combate a incêndio florestal",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Umidade alta e chuva recente tendem a:",
+  "alternativas": [
+   "Aumentar propagação sempre",
+   "Secar o combustível",
+   "Gerar vento",
+   "Reduzir a inflamabilidade da vegetação",
+   "Eliminar oxigênio"
+  ],
+  "correta": 3,
+  "explicacao": "Combustível úmido queima com mais dificuldade.",
+  "imagem": "imagens/BOM-q40069.png"
+ },
+ {
+  "id": "q40070",
+  "materia": "Salvamento e Resgate",
+  "assunto": "Combate a incêndio florestal",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Avisar rapidamente o Corpo de Bombeiros sobre foco inicial ajuda porque:",
+  "alternativas": [
+   "Dispensa combate",
+   "Garante chuva",
+   "Elimina vento",
+   "Substitui aceiro sempre",
+   "Fogo pequeno é mais fácil e seguro de controlar"
+  ],
+  "correta": 4,
+  "explicacao": "Resposta precoce limita área queimada."
+ },
+ {
+  "id": "q40071",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Segundo a Constituição Federal, a dignidade da pessoa humana é classificada como:",
+  "alternativas": [
+   "fundamento da República Federativa do Brasil",
+   "objetivo exclusivo dos municípios",
+   "princípio apenas do Direito Penal",
+   "regra de organização dos tribunais",
+   "direito restrito a servidores públicos"
+  ],
+  "correta": 0,
+  "explicacao": "A dignidade da pessoa humana está entre os fundamentos da República, no art. 1º da Constituição.",
+  "imagem": "imagens/BOM-q40071.png"
+ },
+ {
+  "id": "q40072",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Qual alternativa reúne apenas fundamentos da República previstos na Constituição?",
+  "alternativas": [
+   "cidadania, censura e pluralismo político",
+   "soberania, cidadania e pluralismo político",
+   "valores sociais do trabalho, tortura e soberania",
+   "pluralismo político, ditadura e cidadania",
+   "soberania, monarquia e voto censitário"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 1º cita soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político."
+ },
+ {
+  "id": "q40073",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Constitui objetivo fundamental da República Federativa do Brasil:",
+  "alternativas": [
+   "proibir partidos políticos",
+   "abolir os estados e municípios",
+   "erradicar a pobreza e reduzir as desigualdades sociais e regionais",
+   "instituir censura prévia à imprensa",
+   "concentrar todo o poder na União"
+  ],
+  "correta": 2,
+  "explicacao": "Esse objetivo está expresso no art. 3º da Constituição."
+ },
+ {
+  "id": "q40074",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A separação dos Poderes no Brasil compreende:",
+  "alternativas": [
+   "União, estados e municípios como Poderes",
+   "Legislativo, Executivo e Ministério Público, sem independência",
+   "Executivo, Judiciário e Forças Armadas",
+   "Legislativo, Executivo e Judiciário, independentes e harmônicos entre si",
+   "Legislativo, Tribunal de Contas e Judiciário"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 2º prevê Legislativo, Executivo e Judiciário independentes e harmônicos.",
+  "imagem": "imagens/BOM-q40074.png"
+ },
+ {
+  "id": "q40075",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O caput do art. 5º da Constituição assegura, entre outros, os direitos à:",
+  "alternativas": [
+   "vida, censura, igualdade e propriedade",
+   "liberdade, tortura, segurança e propriedade",
+   "igualdade, voto censitário e segurança",
+   "propriedade, prisão sem processo e liberdade",
+   "vida, liberdade, igualdade, segurança e propriedade"
+  ],
+  "correta": 4,
+  "explicacao": "São os direitos expressamente mencionados no caput do art. 5º."
+ },
+ {
+  "id": "q40076",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O habeas corpus é cabível quando alguém sofre ou se acha ameaçado de sofrer violência ou coação em sua:",
+  "alternativas": [
+   "liberdade de locomoção, por ilegalidade ou abuso de poder",
+   "imagem, por publicação jornalística",
+   "liberdade de associação, por decisão administrativa",
+   "profissão, por exigência de diploma",
+   "propriedade, por cobrança de tributo"
+  ],
+  "correta": 0,
+  "explicacao": "O habeas corpus protege a liberdade de locomoção contra ilegalidade ou abuso de poder."
+ },
+ {
+  "id": "q40077",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O mandado de segurança protege direito líquido e certo:",
+  "alternativas": [
+   "de candidato reprovado em qualquer prova",
+   "não amparado por habeas corpus ou habeas data",
+   "contra decisão judicial transitada em julgado em qualquer caso",
+   "amparado por habeas corpus",
+   "relativo apenas a matéria tributária"
+  ],
+  "correta": 1,
+  "explicacao": "É a hipótese constitucional do mandado de segurança.",
+  "imagem": "imagens/BOM-q40077.png"
+ },
+ {
+  "id": "q40078",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O devido processo legal significa que ninguém será privado da liberdade ou de seus bens:",
+  "alternativas": [
+   "sem decisão de autoridade policial",
+   "sem autorização do Poder Legislativo em cada caso",
+   "sem o devido processo legal",
+   "antes de completar dezoito anos",
+   "sem prévia indenização em dinheiro em qualquer hipótese"
+  ],
+  "correta": 2,
+  "explicacao": "A garantia está no art. 5º, LIV, da Constituição."
+ },
+ {
+  "id": "q40079",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Pelo princípio da presunção de inocência, ninguém será considerado culpado:",
+  "alternativas": [
+   "até a lavratura do auto de prisão",
+   "até a denúncia do Ministério Público",
+   "até a primeira audiência judicial",
+   "até o trânsito em julgado de sentença penal condenatória",
+   "até a publicação da notícia do fato"
+  ],
+  "correta": 3,
+  "explicacao": "A presunção de inocência vale até o trânsito em julgado da condenação."
+ },
+ {
+  "id": "q40080",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A liberdade de manifestação do pensamento é assegurada pela Constituição, sendo:",
+  "alternativas": [
+   "vedada a crítica a autoridades",
+   "permitido o anonimato em qualquer caso",
+   "vedada a manifestação por escrito",
+   "permitida a censura prévia",
+   "vedado o anonimato"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 5º, IV, garante a livre manifestação do pensamento e veda o anonimato.",
+  "imagem": "imagens/BOM-q40080.png"
+ },
+ {
+  "id": "q40081",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A casa é asilo inviolável do indivíduo. Sem consentimento do morador, nela só se pode penetrar, entre outras hipóteses, para:",
+  "alternativas": [
+   "prestar socorro ou em caso de desastre",
+   "entregar correspondência comercial",
+   "realizar pesquisa de opinião",
+   "cumprir ordem verbal de qualquer autoridade a qualquer hora",
+   "fiscalizar a limpeza do imóvel sem mandado"
+  ],
+  "correta": 0,
+  "explicacao": "A Constituição admite o ingresso sem consentimento em flagrante delito, desastre, para prestar socorro ou, durante o dia, por determinação judicial."
+ },
+ {
+  "id": "q40082",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "É inviolável, em regra, o sigilo da correspondência e das comunicações:",
+  "alternativas": [
+   "apenas durante estado de sítio",
+   "telegráficas, de dados e telefônicas, salvo hipóteses constitucionais",
+   "apenas das cartas comerciais",
+   "somente quando o remetente for servidor público",
+   "exceto quando houver interesse de qualquer particular"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 5º, XII, protege esses sigilos, com exceção judicial para interceptação telefônica nas hipóteses legais."
+ },
+ {
+  "id": "q40083",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O direito de reunião pacífica, sem armas, em locais abertos ao público, independe de autorização, desde que:",
+  "alternativas": [
+   "haja autorização prévia da polícia",
+   "seja realizado apenas em dias úteis",
+   "não frustre outra reunião anteriormente convocada para o mesmo local",
+   "tenha no máximo cem pessoas",
+   "seja comunicado com um ano de antecedência"
+  ],
+  "correta": 2,
+  "explicacao": "A Constituição exige apenas aviso prévio à autoridade competente e que não frustre reunião anterior no mesmo local.",
+  "imagem": "imagens/BOM-q40083.png"
+ },
+ {
+  "id": "q40084",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Quanto às associações, a Constituição estabelece que:",
+  "alternativas": [
+   "é proibida a associação para fins lícitos",
+   "associações só podem ser dissolvidas por ato do Executivo",
+   "a filiação a sindicato é obrigatória para todos",
+   "ninguém poderá ser compelido a associar-se ou a permanecer associado",
+   "toda associação depende de autorização do Estado para funcionar"
+  ],
+  "correta": 3,
+  "explicacao": "A liberdade de associação inclui não ser obrigado a se associar ou permanecer associado."
+ },
+ {
+  "id": "q40085",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O direito de propriedade garantido pela Constituição deve atender à sua:",
+  "alternativas": [
+   "função de impedir desapropriação em qualquer caso",
+   "finalidade apenas hereditária",
+   "função exclusivamente especulativa",
+   "finalidade de excluir qualquer fiscalização",
+   "função social"
+  ],
+  "correta": 4,
+  "explicacao": "A propriedade deve cumprir sua função social, conforme o art. 5º, XXIII."
+ },
+ {
+  "id": "q40086",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A organização político-administrativa da República Federativa do Brasil compreende:",
+  "alternativas": [
+   "União, estados, Distrito Federal e municípios, todos autônomos",
+   "estados, municípios e bairros autônomos",
+   "União, estados e territórios, sem municípios",
+   "apenas União e estados",
+   "União, Distrito Federal e regiões metropolitanas"
+  ],
+  "correta": 0,
+  "explicacao": "É a composição prevista no art. 18 da Constituição.",
+  "imagem": "imagens/BOM-q40086.png"
+ },
+ {
+  "id": "q40087",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Compete privativamente à União, entre outras matérias:",
+  "alternativas": [
+   "criar municípios",
+   "declarar a guerra e celebrar a paz",
+   "organizar a polícia civil estadual",
+   "fixar o horário de funcionamento do comércio local",
+   "instituir o corpo de bombeiros de cada estado"
+  ],
+  "correta": 1,
+  "explicacao": "Declarar guerra e celebrar paz é competência privativa da União."
+ },
+ {
+  "id": "q40088",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Os estados federados possuem autonomia para:",
+  "alternativas": [
+   "emitir moeda própria",
+   "criar tribunais internacionais",
+   "organizar-se por Constituição estadual, observados os princípios da Constituição Federal",
+   "abolir os municípios de seu território",
+   "declarar guerra a outro país"
+  ],
+  "correta": 2,
+  "explicacao": "Os estados se auto-organizam por suas Constituições, respeitada a Constituição Federal."
+ },
+ {
+  "id": "q40089",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Os municípios são entes federativos e sua Lei Orgânica deve observar:",
+  "alternativas": [
+   "exclusivamente normas de direito privado",
+   "nenhum limite constitucional",
+   "apenas a vontade do prefeito",
+   "os princípios da Constituição Federal e da Constituição do respectivo estado",
+   "somente leis de outros municípios"
+  ],
+  "correta": 3,
+  "explicacao": "A Lei Orgânica municipal deve respeitar as Constituições federal e estadual.",
+  "imagem": "imagens/BOM-q40089.png"
+ },
+ {
+  "id": "q40090",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Sobre o Distrito Federal, é correto afirmar que ele:",
+  "alternativas": [
+   "não pode ter Câmara Legislativa",
+   "é dividido em vários municípios",
+   "não possui autonomia",
+   "é um estado da federação",
+   "não pode ser dividido em municípios"
+  ],
+  "correta": 4,
+  "explicacao": "A Constituição veda a divisão do Distrito Federal em municípios."
+ },
+ {
+  "id": "q40091",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "De acordo com o art. 144 da Constituição, a segurança pública é dever do Estado e:",
+  "alternativas": [
+   "direito e responsabilidade de todos",
+   "responsabilidade exclusiva das polícias militares",
+   "dever apenas dos municípios",
+   "atribuição exclusiva do Poder Judiciário",
+   "responsabilidade somente das Forças Armadas"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 144 define a segurança pública como dever do Estado, direito e responsabilidade de todos."
+ },
+ {
+  "id": "q40092",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "À polícia federal compete, entre outras atribuições:",
+  "alternativas": [
+   "combater incêndios urbanos",
+   "apurar infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da União",
+   "julgar crimes federais",
+   "organizar o trânsito municipal",
+   "fazer o policiamento ostensivo das cidades"
+  ],
+  "correta": 1,
+  "explicacao": "Essa é uma das atribuições constitucionais da polícia federal.",
+  "imagem": "imagens/BOM-q40092.png"
+ },
+ {
+  "id": "q40093",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "À polícia rodoviária federal cabe, conforme a Constituição, o patrulhamento ostensivo:",
+  "alternativas": [
+   "das ferrovias estaduais",
+   "das fronteiras marítimas apenas",
+   "das rodovias federais",
+   "das ruas dos bairros",
+   "dos portos municipais"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 144 atribui à polícia rodoviária federal o patrulhamento ostensivo das rodovias federais."
+ },
+ {
+  "id": "q40094",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União:",
+  "alternativas": [
+   "a guarda dos presídios federais exclusivamente",
+   "o policiamento ostensivo e a preservação da ordem pública",
+   "a defesa civil e o combate a incêndios",
+   "as funções de polícia judiciária e a apuração de infrações penais, exceto as militares",
+   "o patrulhamento das rodovias federais"
+  ],
+  "correta": 3,
+  "explicacao": "É a atribuição constitucional das polícias civis."
+ },
+ {
+  "id": "q40095",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Constitucional",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Aos corpos de bombeiros militares, além de outras atribuições definidas em lei, incumbe:",
+  "alternativas": [
+   "o julgamento de infrações penais militares",
+   "a apuração de crimes contra a União",
+   "o patrulhamento ostensivo das rodovias federais",
+   "a elaboração das leis estaduais",
+   "a execução de atividades de defesa civil"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 144, § 5º, atribui aos corpos de bombeiros militares a execução de atividades de defesa civil.",
+  "imagem": "imagens/BOM-q40095.png"
+ },
+ {
+  "id": "q40096",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Os princípios expressos da Administração Pública no art. 37 da Constituição são:",
+  "alternativas": [
+   "legalidade, impessoalidade, moralidade, publicidade e eficiência",
+   "impessoalidade, publicidade, lucro, legalidade e moralidade",
+   "eficiência, hierarquia, disciplina, publicidade e sigilo",
+   "legalidade, moralidade, censura, impessoalidade e eficiência",
+   "legalidade, sigilo, moralidade, pessoalidade e eficiência"
+  ],
+  "correta": 0,
+  "explicacao": "São os cinco princípios do caput do art. 37, conhecidos pela sigla LIMPE."
+ },
+ {
+  "id": "q40097",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Pelo princípio da legalidade administrativa, a Administração Pública só pode agir:",
+  "alternativas": [
+   "sem necessidade de fundamento legal",
+   "conforme autorizado ou permitido pela lei",
+   "apenas mediante ordem judicial",
+   "de acordo com a vontade pessoal do agente",
+   "sempre que não houver proibição expressa, como o particular"
+  ],
+  "correta": 1,
+  "explicacao": "Diferentemente do particular, o administrador público depende de autorização legal para agir."
+ },
+ {
+  "id": "q40098",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O princípio da impessoalidade veda, entre outras condutas:",
+  "alternativas": [
+   "a identificação do órgão responsável por uma obra",
+   "a divulgação de atos administrativos",
+   "a promoção pessoal de autoridades ou servidores em publicidade de atos oficiais",
+   "o atendimento ao público por ordem de chegada",
+   "a realização de concurso público"
+  ],
+  "correta": 2,
+  "explicacao": "A publicidade oficial deve ter caráter educativo, informativo ou de orientação social, sem promoção pessoal.",
+  "imagem": "imagens/BOM-q40098.png"
+ },
+ {
+  "id": "q40099",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O princípio da moralidade administrativa exige do agente público:",
+  "alternativas": [
+   "apenas o cumprimento formal da lei, ainda que com má-fé",
+   "obediência a interesses particulares",
+   "sigilo absoluto sobre seus atos",
+   "conduta ética, honesta e compatível com a boa administração",
+   "lealdade pessoal ao governante"
+  ],
+  "correta": 3,
+  "explicacao": "A moralidade exige probidade e boa-fé na atuação administrativa."
+ },
+ {
+  "id": "q40100",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O princípio da publicidade determina, em regra:",
+  "alternativas": [
+   "a publicação apenas de atos favoráveis à Administração",
+   "a divulgação de dados pessoais sem qualquer limite",
+   "que nenhum ato produza efeitos antes de um ano",
+   "o sigilo de todos os atos do governo",
+   "a divulgação oficial dos atos administrativos, ressalvadas as hipóteses legais de sigilo"
+  ],
+  "correta": 4,
+  "explicacao": "A regra é a transparência, com sigilo apenas nas hipóteses previstas em lei."
+ },
+ {
+  "id": "q40101",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O princípio da eficiência, incluído expressamente na Constituição, busca:",
+  "alternativas": [
+   "melhor desempenho da Administração, com qualidade e racionalidade no uso dos recursos",
+   "eliminação de concursos públicos",
+   "centralização de todas as decisões",
+   "aumento de gastos sem controle",
+   "redução de direitos dos administrados"
+  ],
+  "correta": 0,
+  "explicacao": "Eficiência envolve qualidade, presteza e bom uso dos recursos públicos.",
+  "imagem": "imagens/BOM-q40101.png"
+ },
+ {
+  "id": "q40102",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A presunção de legitimidade do ato administrativo significa que ele:",
+  "alternativas": [
+   "não pode ser questionado pelo cidadão",
+   "é presumido conforme a lei até prova em contrário",
+   "nunca pode ser anulado",
+   "dispensa qualquer fundamentação em todos os casos",
+   "só vale se aprovado pelo Judiciário"
+  ],
+  "correta": 1,
+  "explicacao": "Trata-se de presunção relativa de conformidade com a lei."
+ },
+ {
+  "id": "q40103",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A autoexecutoriedade do ato administrativo permite à Administração:",
+  "alternativas": [
+   "aplicar penas criminais",
+   "prender qualquer cidadão sem ordem judicial",
+   "executar diretamente certos atos, sem prévia autorização judicial, quando a lei autoriza ou há urgência",
+   "cobrar tributos sem lei",
+   "desapropriar bens sem indenização"
+  ],
+  "correta": 2,
+  "explicacao": "A Administração pode executar diretamente o ato nas hipóteses admitidas, como na remoção de veículo irregular."
+ },
+ {
+  "id": "q40104",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "São elementos ou requisitos do ato administrativo:",
+  "alternativas": [
+   "finalidade, objeto, prazo, preço e forma",
+   "motivo, objeto, publicidade, sigilo e forma",
+   "competência, finalidade, forma, voto e objeto",
+   "competência, finalidade, forma, motivo e objeto",
+   "competência, preço, forma, motivo e lucro"
+  ],
+  "correta": 3,
+  "explicacao": "São os cinco elementos clássicos do ato administrativo.",
+  "imagem": "imagens/BOM-q40104.png"
+ },
+ {
+  "id": "q40105",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A anulação de um ato administrativo ocorre quando ele é:",
+  "alternativas": [
+   "apenas impopular",
+   "válido, mas antigo",
+   "inconveniente, mas legal",
+   "legal e oportuno",
+   "ilegal, podendo ser anulado pela Administração ou pelo Judiciário"
+  ],
+  "correta": 4,
+  "explicacao": "Ato ilegal é anulado; ato legal inconveniente pode ser revogado pela Administração."
+ },
+ {
+  "id": "q40106",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O poder hierárquico permite à Administração:",
+  "alternativas": [
+   "organizar seus órgãos e agentes, com relações de subordinação, comando e fiscalização",
+   "aplicar sanções a particulares sem lei",
+   "criar crimes e penas",
+   "julgar processos criminais",
+   "legislar em substituição ao Congresso"
+  ],
+  "correta": 0,
+  "explicacao": "O poder hierárquico estrutura internamente a Administração."
+ },
+ {
+  "id": "q40107",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O poder disciplinar é o que permite à Administração:",
+  "alternativas": [
+   "punir crimes com prisão",
+   "apurar infrações e aplicar sanções a servidores e a particulares sujeitos à disciplina administrativa",
+   "criar tributos",
+   "revogar leis",
+   "nomear juízes"
+  ],
+  "correta": 1,
+  "explicacao": "Ele fundamenta, por exemplo, a aplicação de penalidades a servidores após processo administrativo.",
+  "imagem": "imagens/BOM-q40107.png"
+ },
+ {
+  "id": "q40108",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O poder regulamentar é exercido, em regra, pelo Chefe do Executivo para:",
+  "alternativas": [
+   "alterar a Constituição",
+   "julgar recursos judiciais",
+   "expedir decretos e regulamentos para fiel execução das leis",
+   "instituir impostos sem lei",
+   "criar leis penais"
+  ],
+  "correta": 2,
+  "explicacao": "Regulamentos detalham a execução da lei, sem poder inovar contra ela."
+ },
+ {
+  "id": "q40109",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O poder de polícia administrativa consiste na atividade do Estado de:",
+  "alternativas": [
+   "julgar infrações penais",
+   "legislar sobre direito penal",
+   "investigar crimes e prender suspeitos apenas",
+   "limitar direitos individuais em favor do interesse público, nos termos da lei",
+   "comandar exércitos em guerra"
+  ],
+  "correta": 3,
+  "explicacao": "Exemplos são a fiscalização sanitária, de trânsito e de edificações."
+ },
+ {
+  "id": "q40110",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O abuso de poder pode ocorrer por excesso de poder ou por:",
+  "alternativas": [
+   "respeito ao interesse público",
+   "cumprimento rigoroso da lei",
+   "atuação dentro da competência",
+   "motivação adequada do ato",
+   "desvio de finalidade, quando o agente busca fim diverso do previsto em lei"
+  ],
+  "correta": 4,
+  "explicacao": "Excesso de poder é atuar além da competência; desvio de finalidade é buscar fim diverso do legal.",
+  "imagem": "imagens/BOM-q40110.png"
+ },
+ {
+  "id": "q40111",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Agentes públicos são, em sentido amplo:",
+  "alternativas": [
+   "todas as pessoas que exercem, ainda que transitoriamente, função pública",
+   "apenas os servidores concursados",
+   "somente os ocupantes de cargos eletivos",
+   "apenas os militares",
+   "somente os juízes e promotores"
+  ],
+  "correta": 0,
+  "explicacao": "O conceito abrange agentes políticos, servidores, empregados públicos e particulares em colaboração com o Estado."
+ },
+ {
+  "id": "q40112",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O servidor público nomeado para cargo de provimento efetivo adquire estabilidade após:",
+  "alternativas": [
+   "cinco anos, sem avaliação",
+   "três anos de efetivo exercício, mediante avaliação especial de desempenho",
+   "a posse, imediatamente",
+   "dez anos de exercício",
+   "um ano de exercício, automaticamente"
+  ],
+  "correta": 1,
+  "explicacao": "A Constituição exige três anos de efetivo exercício e avaliação especial de desempenho."
+ },
+ {
+  "id": "q40113",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A responsabilidade civil do Estado por danos causados por seus agentes a terceiros é, em regra:",
+  "alternativas": [
+   "subjetiva em todos os casos, exigindo prova de culpa do Estado",
+   "limitada a danos materiais de servidores",
+   "objetiva, assegurado o direito de regresso contra o agente em caso de dolo ou culpa",
+   "inexistente",
+   "apenas do agente, nunca do Estado"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 37, § 6º, prevê responsabilidade objetiva das pessoas jurídicas de direito público e das prestadoras de serviço público.",
+  "imagem": "imagens/BOM-q40113.png"
+ },
+ {
+  "id": "q40114",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A licitação tem por finalidade, entre outras:",
+  "alternativas": [
+   "escolher sempre a proposta mais cara",
+   "favorecer empresas de conhecidos do gestor",
+   "evitar qualquer competição entre fornecedores",
+   "assegurar igualdade de condições aos concorrentes e selecionar a proposta mais vantajosa para a Administração",
+   "dispensar a observância da lei nas compras públicas"
+  ],
+  "correta": 3,
+  "explicacao": "A licitação busca isonomia e a proposta mais vantajosa, promovendo o desenvolvimento nacional sustentável."
+ },
+ {
+  "id": "q40115",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Administrativo",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Sobre a improbidade administrativa, após a reforma da Lei nº 8.429/1992, os atos de improbidade exigem, para sua configuração:",
+  "alternativas": [
+   "apenas culpa leve",
+   "mero erro de interpretação sem má-fé",
+   "resultado danoso, independentemente da conduta",
+   "autorização do superior hierárquico",
+   "dolo do agente"
+  ],
+  "correta": 4,
+  "explicacao": "A Lei nº 14.230/2021 passou a exigir dolo para a configuração da improbidade administrativa."
+ },
+ {
+  "id": "q40116",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Ambiental",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O art. 225 da Constituição assegura a todos o direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo, impondo ao Poder Público e à coletividade o dever de:",
+  "alternativas": [
+   "defendê-lo e preservá-lo para as presentes e futuras gerações",
+   "preservá-lo apenas nas áreas urbanas",
+   "transferir sua defesa somente às empresas",
+   "impedir qualquer atividade econômica",
+   "explorá-lo sem limites"
+  ],
+  "correta": 0,
+  "explicacao": "É o dever intergeracional previsto no art. 225.",
+  "imagem": "imagens/BOM-q40116.png"
+ },
+ {
+  "id": "q40117",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Ambiental",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A Política Nacional do Meio Ambiente (PNMA), instituída pela Lei nº 6.938/1981, tem por objetivo:",
+  "alternativas": [
+   "o aumento da poluição controlada",
+   "a preservação, melhoria e recuperação da qualidade ambiental propícia à vida",
+   "a substituição das leis estaduais por normas municipais",
+   "a eliminação de toda atividade industrial",
+   "a privatização das florestas públicas"
+  ],
+  "correta": 1,
+  "explicacao": "É o objetivo geral declarado na Lei nº 6.938/1981."
+ },
+ {
+  "id": "q40118",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Ambiental",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O Sistema Nacional do Meio Ambiente (SISNAMA) é formado por:",
+  "alternativas": [
+   "apenas o órgão ambiental federal",
+   "apenas empresas privadas de consultoria",
+   "órgãos e entidades da União, estados, Distrito Federal e municípios responsáveis pela proteção ambiental",
+   "somente organizações internacionais",
+   "exclusivamente o Poder Judiciário"
+  ],
+  "correta": 2,
+  "explicacao": "O SISNAMA articula os entes federativos na gestão ambiental."
+ },
+ {
+  "id": "q40119",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Ambiental",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O licenciamento ambiental é o procedimento pelo qual o órgão competente:",
+  "alternativas": [
+   "dispensa qualquer estudo de impacto em grandes obras",
+   "concede propriedade de áreas públicas",
+   "autoriza caça de animais silvestres",
+   "autoriza e acompanha atividades potencialmente poluidoras ou utilizadoras de recursos naturais",
+   "substitui a fiscalização ambiental"
+  ],
+  "correta": 3,
+  "explicacao": "Atividades efetiva ou potencialmente poluidoras dependem de licenciamento prévio.",
+  "imagem": "imagens/BOM-q40119.png"
+ },
+ {
+  "id": "q40120",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Ambiental",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O Estudo de Impacto Ambiental (EIA) é exigido, conforme a Constituição, para:",
+  "alternativas": [
+   "toda atividade comercial de pequeno porte",
+   "plantio de hortaliças domésticas",
+   "construção de calçadas",
+   "qualquer reforma em residência",
+   "instalação de obra ou atividade potencialmente causadora de significativa degradação do meio ambiente"
+  ],
+  "correta": 4,
+  "explicacao": "A exigência constitucional recai sobre atividades de significativo impacto ambiental."
+ },
+ {
+  "id": "q40121",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Ambiental",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O princípio do poluidor-pagador significa que:",
+  "alternativas": [
+   "quem polui deve arcar com os custos da prevenção, controle e reparação dos danos",
+   "a vítima paga pela recuperação ambiental",
+   "empresas poluidoras são isentas de fiscalização",
+   "o poluidor pode pagar para poluir sem limites",
+   "o Estado paga sempre pelos danos privados"
+  ],
+  "correta": 0,
+  "explicacao": "O princípio internaliza os custos ambientais na atividade poluidora."
+ },
+ {
+  "id": "q40122",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Ambiental",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O princípio da precaução recomenda que, diante de risco de dano grave ou irreversível:",
+  "alternativas": [
+   "se transfira o risco à população",
+   "a falta de certeza científica absoluta não seja usada para adiar medidas de proteção",
+   "se aguarde o dano ocorrer para agir",
+   "se proíba qualquer pesquisa científica",
+   "se dispense o licenciamento"
+  ],
+  "correta": 1,
+  "explicacao": "Precaução trata de riscos incertos; prevenção, de riscos conhecidos.",
+  "imagem": "imagens/BOM-q40122.png"
+ },
+ {
+  "id": "q40123",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Ambiental",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A responsabilidade civil por dano ambiental no Brasil é, em regra:",
+  "alternativas": [
+   "inexistente para empresas",
+   "apenas moral, sem reparação",
+   "objetiva, obrigando o poluidor a reparar o dano independentemente de culpa",
+   "dependente de condenação criminal prévia",
+   "exclusiva do Poder Público"
+  ],
+  "correta": 2,
+  "explicacao": "A PNMA prevê responsabilidade objetiva pela reparação dos danos ambientais."
+ },
+ {
+  "id": "q40124",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Ambiental",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Nos crimes ambientais, a Lei nº 9.605/1998 prevê que as pessoas jurídicas:",
+  "alternativas": [
+   "respondem apenas com advertência verbal",
+   "só respondem se o dirigente for preso",
+   "são isentas quando possuem licença",
+   "podem ser responsabilizadas administrativa, civil e penalmente, nos termos da lei",
+   "nunca respondem por dano ambiental"
+  ],
+  "correta": 3,
+  "explicacao": "A Constituição e a Lei nº 9.605/1998 admitem a responsabilização da pessoa jurídica."
+ },
+ {
+  "id": "q40125",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Ambiental",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A proteção da fauna silvestre brasileira implica, em regra:",
+  "alternativas": [
+   "a destruição de ninhos em áreas urbanas",
+   "o uso de animais silvestres como alvo de tiro",
+   "a livre caça em qualquer época",
+   "a venda livre de animais silvestres capturados",
+   "a proibição da caça e da captura de animais silvestres sem autorização legal"
+  ],
+  "correta": 4,
+  "explicacao": "A fauna silvestre é protegida por lei, com exceções autorizadas pelo órgão competente.",
+  "imagem": "imagens/BOM-q40125.png"
+ },
+ {
+  "id": "q40126",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Ambiental",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Área de Preservação Permanente (APP) é área protegida, coberta ou não por vegetação nativa, com a função de:",
+  "alternativas": [
+   "preservar recursos hídricos, paisagem, estabilidade geológica e biodiversidade, entre outras",
+   "substituir parques urbanos",
+   "servir apenas para construção de moradias",
+   "permitir desmatamento livre",
+   "funcionar como depósito de resíduos"
+  ],
+  "correta": 0,
+  "explicacao": "APPs, como margens de rios e encostas íngremes, têm funções ambientais essenciais."
+ },
+ {
+  "id": "q40127",
+  "materia": "Legislação e Direito",
+  "assunto": "Direito Ambiental",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "No Sistema Nacional de Unidades de Conservação, as unidades de proteção integral têm como objetivo básico:",
+  "alternativas": [
+   "permitir mineração em larga escala",
+   "preservar a natureza, admitido apenas o uso indireto dos recursos naturais",
+   "autorizar loteamentos urbanos",
+   "explorar madeira comercialmente sem limites",
+   "servir de área industrial"
+  ],
+  "correta": 1,
+  "explicacao": "Proteção integral admite uso indireto; uso sustentável compatibiliza conservação e uso de parcela dos recursos."
+ },
+ {
+  "id": "q40128",
+  "materia": "Legislação e Direito",
+  "assunto": "Direitos Humanos",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A Declaração Universal dos Direitos Humanos foi adotada pela ONU em:",
+  "alternativas": [
+   "1822, com a independência do Brasil",
+   "1988, com a Constituição brasileira",
+   "1948, após a Segunda Guerra Mundial",
+   "2000, na virada do milênio",
+   "1789, durante a Revolução Francesa"
+  ],
+  "correta": 2,
+  "explicacao": "A DUDH foi proclamada em 10 de dezembro de 1948.",
+  "imagem": "imagens/BOM-q40128.png"
+ },
+ {
+  "id": "q40129",
+  "materia": "Legislação e Direito",
+  "assunto": "Direitos Humanos",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A universalidade dos direitos humanos significa que eles:",
+  "alternativas": [
+   "são privilégio de autoridades",
+   "valem somente em tempo de paz",
+   "valem apenas para cidadãos de países desenvolvidos",
+   "pertencem a todas as pessoas, independentemente de nacionalidade, raça, sexo ou religião",
+   "dependem da profissão da pessoa"
+  ],
+  "correta": 3,
+  "explicacao": "Direitos humanos são universais, indivisíveis e interdependentes."
+ },
+ {
+  "id": "q40130",
+  "materia": "Legislação e Direito",
+  "assunto": "Direitos Humanos",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A dignidade da pessoa humana, nos direitos humanos, significa que:",
+  "alternativas": [
+   "a dignidade pode ser retirada como punição",
+   "apenas pessoas ricas têm valor",
+   "o valor da pessoa depende de sua utilidade ao Estado",
+   "autoridades têm dignidade maior que cidadãos comuns",
+   "toda pessoa tem valor intrínseco e deve ser tratada com respeito, não como objeto"
+  ],
+  "correta": 4,
+  "explicacao": "A dignidade é fundamento dos direitos humanos e da República brasileira."
+ },
+ {
+  "id": "q40131",
+  "materia": "Legislação e Direito",
+  "assunto": "Direitos Humanos",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Sobre a tortura, a Constituição brasileira estabelece que:",
+  "alternativas": [
+   "ninguém será submetido a tortura nem a tratamento desumano ou degradante",
+   "a tortura é permitida para obter confissão",
+   "a tortura é admitida em crimes graves",
+   "apenas estrangeiros são protegidos",
+   "o tratamento degradante é permitido em presídios"
+  ],
+  "correta": 0,
+  "explicacao": "A proibição da tortura é absoluta no ordenamento brasileiro.",
+  "imagem": "imagens/BOM-q40131.png"
+ },
+ {
+  "id": "q40132",
+  "materia": "Legislação e Direito",
+  "assunto": "Direitos Humanos",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O princípio da igualdade nos direitos humanos veda:",
+  "alternativas": [
+   "o tratamento igual de pessoas em situações iguais",
+   "discriminação por raça, cor, sexo, idioma, religião, opinião ou origem",
+   "a proteção especial de crianças e idosos",
+   "ações afirmativas previstas em lei",
+   "qualquer política pública voltada a grupos vulneráveis"
+  ],
+  "correta": 1,
+  "explicacao": "A não discriminação é pilar dos direitos humanos."
+ },
+ {
+  "id": "q40133",
+  "materia": "Legislação e Direito",
+  "assunto": "Direitos Humanos",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Os direitos civis e políticos, como liberdade de expressão e voto, são tradicionalmente associados à:",
+  "alternativas": [
+   "categoria de direitos apenas coletivos",
+   "geração dos direitos de solidariedade",
+   "primeira dimensão dos direitos humanos",
+   "terceira dimensão, de direitos difusos",
+   "dimensão exclusivamente ambiental"
+  ],
+  "correta": 2,
+  "explicacao": "A primeira dimensão reúne liberdades civis e direitos políticos."
+ },
+ {
+  "id": "q40134",
+  "materia": "Legislação e Direito",
+  "assunto": "Direitos Humanos",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A Convenção Americana sobre Direitos Humanos, da qual o Brasil é signatário, é conhecida como:",
+  "alternativas": [
+   "Convenção de Genebra sobre refugiados apenas",
+   "Tratado de Tordesilhas",
+   "Protocolo de Kyoto",
+   "Pacto de São José da Costa Rica",
+   "Acordo de Paris"
+  ],
+  "correta": 3,
+  "explicacao": "O Pacto de São José da Costa Rica foi assinado em 1969 e promulgado no Brasil em 1992.",
+  "imagem": "imagens/BOM-q40134.png"
+ },
+ {
+  "id": "q40135",
+  "materia": "Legislação e Direito",
+  "assunto": "Direitos Humanos",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "No Brasil, a pena de morte é admitida constitucionalmente apenas:",
+  "alternativas": [
+   "para crimes hediondos",
+   "para reincidentes",
+   "por decisão de autoridade policial",
+   "em qualquer crime contra a vida",
+   "em caso de guerra declarada, nos termos da lei"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 5º, XLVII, veda a pena de morte, salvo em caso de guerra declarada."
+ },
+ {
+  "id": "q40136",
+  "materia": "Legislação e Direito",
+  "assunto": "Legislação Militar",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Na organização militar, hierarquia é:",
+  "alternativas": [
+   "a ordenação da autoridade em níveis diferentes, dentro da estrutura das instituições militares",
+   "a escolha livre de chefes pelos subordinados",
+   "a ausência de cadeia de comando",
+   "a subordinação apenas em tempo de guerra",
+   "a igualdade absoluta entre todos os postos"
+  ],
+  "correta": 0,
+  "explicacao": "Hierarquia e disciplina são bases da organização das instituições militares."
+ },
+ {
+  "id": "q40137",
+  "materia": "Legislação e Direito",
+  "assunto": "Legislação Militar",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Disciplina militar pode ser entendida como:",
+  "alternativas": [
+   "o cumprimento apenas de ordens escritas de civis",
+   "a rigorosa observância e o acatamento integral das leis, regulamentos e ordens superiores legítimas",
+   "a punição sem processo ou defesa",
+   "a obediência cega a qualquer ordem, mesmo criminosa",
+   "a liberdade de descumprir normas internas"
+  ],
+  "correta": 1,
+  "explicacao": "Disciplina pressupõe cumprimento das normas e das ordens legítimas.",
+  "imagem": "imagens/BOM-q40137.png"
+ },
+ {
+  "id": "q40138",
+  "materia": "Legislação e Direito",
+  "assunto": "Legislação Militar",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Diante de ordem manifestamente ilegal, como praticar um crime, o militar:",
+  "alternativas": [
+   "deve repassá-la a um subordinado",
+   "deve cumpri-la sempre, sem questionar",
+   "não deve cumpri-la, pois a obediência hierárquica não ampara ordem criminosa",
+   "deve cumpri-la apenas se for verbal",
+   "deve cumprir e depois pedir desculpas"
+  ],
+  "correta": 2,
+  "explicacao": "A obediência devida não protege o cumprimento de ordem manifestamente ilegal."
+ },
+ {
+  "id": "q40139",
+  "materia": "Legislação e Direito",
+  "assunto": "Legislação Militar",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Entre os deveres éticos do militar está:",
+  "alternativas": [
+   "usar a função para obter vantagens pessoais",
+   "divulgar informações sigilosas por interesse próprio",
+   "tratar o público com desprezo",
+   "agir com probidade, lealdade e respeito à dignidade das pessoas no exercício da função",
+   "priorizar interesses particulares sobre o serviço"
+  ],
+  "correta": 3,
+  "explicacao": "A ética militar exige probidade, lealdade e respeito ao cidadão."
+ },
+ {
+  "id": "q40140",
+  "materia": "Legislação e Direito",
+  "assunto": "Legislação Militar",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A continência, no meio militar, é:",
+  "alternativas": [
+   "um tipo de exercício físico",
+   "uma ordem de prisão",
+   "um documento de identidade militar",
+   "uma punição disciplinar",
+   "uma saudação regulamentar que expressa respeito e disciplina"
+  ],
+  "correta": 4,
+  "explicacao": "A continência é forma regulamentar de saudação e respeito hierárquico.",
+  "imagem": "imagens/BOM-q40140.png"
+ },
+ {
+  "id": "q40141",
+  "materia": "Legislação e Direito",
+  "assunto": "Legislação Militar",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "De modo geral, na estrutura militar, oficiais e praças diferem porque:",
+  "alternativas": [
+   "oficiais exercem funções de comando, chefia e direção, e praças executam atividades de apoio e execução, conforme a graduação",
+   "oficiais não cumprem ordens de ninguém",
+   "praças não estão sujeitas à disciplina",
+   "praças comandam oficiais em qualquer situação",
+   "não há diferença de atribuições"
+  ],
+  "correta": 0,
+  "explicacao": "Postos são dos oficiais; graduações, das praças, com atribuições próprias."
+ },
+ {
+  "id": "q40142",
+  "materia": "Legislação e Direito",
+  "assunto": "Legislação Militar",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A cadeia de comando tem por finalidade:",
+  "alternativas": [
+   "impedir a comunicação entre unidades",
+   "assegurar que ordens e responsabilidades fluam de forma organizada entre superiores e subordinados",
+   "permitir que cada militar aja sem coordenação",
+   "eliminar a responsabilidade dos chefes",
+   "substituir os regulamentos internos"
+  ],
+  "correta": 1,
+  "explicacao": "A cadeia de comando organiza autoridade, comunicação e responsabilidade."
+ },
+ {
+  "id": "q40143",
+  "materia": "Legislação e Direito",
+  "assunto": "Legislação Militar",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "No emprego da força por agentes de segurança, o princípio da proporcionalidade exige que a força seja:",
+  "alternativas": [
+   "máxima em qualquer ocorrência",
+   "usada como punição imediata",
+   "adequada, necessária e proporcional à ameaça e ao objetivo legítimo",
+   "aplicada sem avaliar riscos a terceiros",
+   "empregada apenas contra pessoas desarmadas"
+  ],
+  "correta": 2,
+  "explicacao": "O uso da força deve ser legal, necessário, proporcional e moderado.",
+  "imagem": "imagens/BOM-q40143.png"
+ },
+ {
+  "id": "q40144",
+  "materia": "Legislação e Direito",
+  "assunto": "Legislação Militar",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O sigilo profissional do militar implica:",
+  "alternativas": [
+   "não prestar contas aos superiores",
+   "recusar atendimento ao público",
+   "omitir relatórios de serviço",
+   "não divulgar informações reservadas a que teve acesso em razão da função",
+   "esconder crimes praticados por colegas"
+  ],
+  "correta": 3,
+  "explicacao": "Informações sigilosas do serviço devem ser protegidas, sem acobertar ilícitos."
+ },
+ {
+  "id": "q40145",
+  "materia": "Legislação e Direito",
+  "assunto": "Legislação Militar",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O espírito de corpo, valor cultivado nas instituições militares, refere-se a:",
+  "alternativas": [
+   "isolamento de cada militar",
+   "rivalidade entre unidades como regra",
+   "competição individual sem cooperação",
+   "obediência apenas aos colegas de turma",
+   "coesão, camaradagem e compromisso coletivo com a missão e com os companheiros"
+  ],
+  "correta": 4,
+  "explicacao": "Espírito de corpo fortalece a coesão e o cumprimento da missão."
+ },
+ {
+  "id": "q40146",
+  "materia": "Legislação e Direito",
+  "assunto": "ECA",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Segundo o Estatuto da Criança e do Adolescente, considera-se criança a pessoa:",
+  "alternativas": [
+   "até doze anos de idade incompletos",
+   "de dezoito a vinte e um anos",
+   "até dez anos completos",
+   "de doze a dezoito anos",
+   "até quatorze anos incompletos"
+  ],
+  "correta": 0,
+  "explicacao": "O ECA define criança como pessoa até 12 anos incompletos e adolescente entre 12 e 18 anos.",
+  "imagem": "imagens/BOM-q40146.png"
+ },
+ {
+  "id": "q40147",
+  "materia": "Legislação e Direito",
+  "assunto": "ECA",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A doutrina da proteção integral, adotada pelo ECA, reconhece crianças e adolescentes como:",
+  "alternativas": [
+   "objetos de tutela sem direitos próprios",
+   "sujeitos de direitos, com prioridade absoluta na efetivação de seus direitos",
+   "adultos em miniatura, sem proteção especial",
+   "responsáveis exclusivos por seu sustento",
+   "pessoas sem direito à opinião"
+  ],
+  "correta": 1,
+  "explicacao": "A Constituição e o ECA garantem prioridade absoluta a crianças e adolescentes."
+ },
+ {
+  "id": "q40148",
+  "materia": "Legislação e Direito",
+  "assunto": "ECA",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "É direito assegurado à criança e ao adolescente pelo ECA:",
+  "alternativas": [
+   "trabalho noturno a partir dos dez anos",
+   "ausência de convívio familiar",
+   "educação, saúde, cultura, esporte e lazer, entre outros",
+   "dispensa de vacinação e de escola",
+   "apenas alimentação, sem educação"
+  ],
+  "correta": 2,
+  "explicacao": "O ECA assegura amplo conjunto de direitos fundamentais."
+ },
+ {
+  "id": "q40149",
+  "materia": "Legislação e Direito",
+  "assunto": "ECA",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Sobre o trabalho de crianças e adolescentes, a Constituição proíbe:",
+  "alternativas": [
+   "o trabalho diurno de maiores de dezoito anos",
+   "estágios supervisionados para adolescentes",
+   "o trabalho de aprendiz a partir dos quatorze anos",
+   "qualquer trabalho a menores de dezesseis anos, salvo na condição de aprendiz a partir dos quatorze anos",
+   "qualquer trabalho a menores de vinte e um anos"
+  ],
+  "correta": 3,
+  "explicacao": "Trabalho noturno, perigoso ou insalubre é proibido a menores de 18 anos.",
+  "imagem": "imagens/BOM-q40149.png"
+ },
+ {
+  "id": "q40150",
+  "materia": "Legislação e Direito",
+  "assunto": "ECA",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O Conselho Tutelar é órgão:",
+  "alternativas": [
+   "de fiscalização tributária",
+   "judicial, que julga adolescentes infratores",
+   "policial, responsável por prisões",
+   "legislativo municipal",
+   "permanente e autônomo, não jurisdicional, encarregado de zelar pelo cumprimento dos direitos da criança e do adolescente"
+  ],
+  "correta": 4,
+  "explicacao": "O Conselho Tutelar zela pelos direitos previstos no ECA, sem função jurisdicional."
+ },
+ {
+  "id": "q40151",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A chegada dos portugueses ao território que viria a ser o Brasil ocorreu em:",
+  "alternativas": [
+   "1500, com a expedição de Pedro Álvares Cabral",
+   "1492, com Cristóvão Colombo",
+   "1530, com Martim Afonso de Sousa apenas",
+   "1822, com a independência",
+   "1889, com a Proclamação da República"
+  ],
+  "correta": 0,
+  "explicacao": "A frota de Cabral chegou em abril de 1500."
+ },
+ {
+  "id": "q40152",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Nos primeiros anos da colonização, a principal atividade econômica portuguesa no Brasil foi a exploração do:",
+  "alternativas": [
+   "café do Vale do Paraíba",
+   "pau-brasil, obtido por escambo com os indígenas",
+   "petróleo do litoral",
+   "açúcar em larga escala imediata",
+   "ouro de Minas Gerais"
+  ],
+  "correta": 1,
+  "explicacao": "O pau-brasil, usado como corante, foi o primeiro produto explorado.",
+  "imagem": "imagens/BOM-q40152.png"
+ },
+ {
+  "id": "q40153",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O sistema de capitanias hereditárias, criado na década de 1530, consistia em:",
+  "alternativas": [
+   "organizar fazendas estatais de café",
+   "fundar cidades industriais no litoral",
+   "dividir o território em faixas entregues a donatários para colonizar",
+   "criar estados com governadores eleitos",
+   "entregar terras apenas a indígenas"
+  ],
+  "correta": 2,
+  "explicacao": "Os donatários recebiam amplos poderes para colonizar suas capitanias."
+ },
+ {
+  "id": "q40154",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O Governo-Geral, instalado em 1549 com Tomé de Sousa, teve como primeira capital:",
+  "alternativas": [
+   "Brasília",
+   "Rio de Janeiro",
+   "São Paulo",
+   "Salvador, na Bahia",
+   "Recife"
+  ],
+  "correta": 3,
+  "explicacao": "Salvador foi a primeira capital do Brasil colonial."
+ },
+ {
+  "id": "q40155",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A economia açucareira do período colonial baseou-se principalmente:",
+  "alternativas": [
+   "na pequena propriedade familiar e no trabalho assalariado",
+   "na indústria mecanizada",
+   "no extrativismo de borracha",
+   "na pecuária extensiva apenas",
+   "no engenho, no latifúndio e no trabalho escravizado"
+  ],
+  "correta": 4,
+  "explicacao": "O açúcar era produzido em engenhos com mão de obra escravizada, sobretudo africana.",
+  "imagem": "imagens/BOM-q40155.png"
+ },
+ {
+  "id": "q40156",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "As bandeiras, expedições partidas principalmente de São Paulo, contribuíram para:",
+  "alternativas": [
+   "a expansão territorial para o interior, além dos limites do Tratado de Tordesilhas",
+   "a fundação de Brasília",
+   "a abolição da escravidão",
+   "a industrialização do Sudeste",
+   "a redução do território brasileiro"
+  ],
+  "correta": 0,
+  "explicacao": "Bandeirantes buscaram indígenas, ouro e pedras preciosas, expandindo as fronteiras."
+ },
+ {
+  "id": "q40157",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A Inconfidência Mineira (1789) foi um movimento que defendia, entre outras ideias:",
+  "alternativas": [
+   "a proibição da mineração",
+   "a independência em relação a Portugal e a instalação de uma república",
+   "a entrega de Minas Gerais à Espanha",
+   "a manutenção do monopólio português",
+   "a volta do Brasil à condição de colônia"
+  ],
+  "correta": 1,
+  "explicacao": "Tiradentes foi o inconfidente executado em 1792."
+ },
+ {
+  "id": "q40158",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A vinda da família real portuguesa ao Brasil, em 1808, teve como consequência imediata:",
+  "alternativas": [
+   "a transferência da capital para Brasília",
+   "a independência imediata do Brasil",
+   "a abertura dos portos brasileiros às nações amigas",
+   "a abolição da escravidão",
+   "a Proclamação da República"
+  ],
+  "correta": 2,
+  "explicacao": "D. João abriu os portos em 1808, rompendo o monopólio comercial português.",
+  "imagem": "imagens/BOM-q40158.png"
+ },
+ {
+  "id": "q40159",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A independência do Brasil foi proclamada em 1822 por:",
+  "alternativas": [
+   "D. João VI, em Lisboa",
+   "Deodoro da Fonseca, no Rio de Janeiro",
+   "Tiradentes, em Minas Gerais",
+   "D. Pedro I, às margens do riacho do Ipiranga",
+   "Getúlio Vargas, em Porto Alegre"
+  ],
+  "correta": 3,
+  "explicacao": "O episódio ficou conhecido como Grito do Ipiranga, em 7 de setembro de 1822."
+ },
+ {
+  "id": "q40160",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O Primeiro Reinado terminou em 1831 com:",
+  "alternativas": [
+   "a abolição da escravidão",
+   "a Guerra do Paraguai",
+   "a promulgação da Constituição de 1988",
+   "a Proclamação da República",
+   "a abdicação de D. Pedro I em favor de seu filho"
+  ],
+  "correta": 4,
+  "explicacao": "D. Pedro I abdicou em 7 de abril de 1831."
+ },
+ {
+  "id": "q40161",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O Período Regencial (1831-1840) foi marcado por:",
+  "alternativas": [
+   "revoltas provinciais, como a Cabanagem, a Sabinada e a Balaiada",
+   "transferência da capital para Brasília",
+   "fim do trabalho escravizado",
+   "estabilidade absoluta e ausência de conflitos",
+   "industrialização acelerada"
+  ],
+  "correta": 0,
+  "explicacao": "Enquanto D. Pedro II era menor, regentes governaram em meio a muitas revoltas.",
+  "imagem": "imagens/BOM-q40161.png"
+ },
+ {
+  "id": "q40162",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A abolição da escravidão no Brasil ocorreu em:",
+  "alternativas": [
+   "1930, com a Revolução de 1930",
+   "1888, com a assinatura da Lei Áurea pela Princesa Isabel",
+   "1822, com a independência",
+   "1850, com a Lei de Terras",
+   "1889, com a República"
+  ],
+  "correta": 1,
+  "explicacao": "A Lei Áurea, de 13 de maio de 1888, extinguiu a escravidão."
+ },
+ {
+  "id": "q40163",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A Proclamação da República, em 15 de novembro de 1889, foi liderada por:",
+  "alternativas": [
+   "D. Pedro II",
+   "Getúlio Vargas",
+   "Marechal Deodoro da Fonseca",
+   "Floriano Peixoto como proclamador",
+   "Prudente de Morais"
+  ],
+  "correta": 2,
+  "explicacao": "Deodoro proclamou a República e tornou-se seu primeiro presidente."
+ },
+ {
+  "id": "q40164",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Na República Velha, a política do café com leite representava:",
+  "alternativas": [
+   "um programa de merenda escolar",
+   "a proibição do café e do leite",
+   "a união de todos os estados contra a União",
+   "o revezamento de São Paulo e Minas Gerais no poder federal",
+   "a aliança entre cafeicultores e pecuaristas do Sul apenas"
+  ],
+  "correta": 3,
+  "explicacao": "São Paulo (café) e Minas Gerais (leite) dominavam a política nacional.",
+  "imagem": "imagens/BOM-q40164.png"
+ },
+ {
+  "id": "q40165",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A Era Vargas (1930-1945) foi marcada, entre outras medidas, pela:",
+  "alternativas": [
+   "promulgação da Constituição de 1988",
+   "abertura dos portos",
+   "abolição da escravidão",
+   "construção de Brasília",
+   "criação da Consolidação das Leis do Trabalho (CLT), em 1943"
+  ],
+  "correta": 4,
+  "explicacao": "A CLT sistematizou direitos trabalhistas no governo Vargas."
+ },
+ {
+  "id": "q40166",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O Estado Novo (1937-1945) caracterizou-se por ser um regime:",
+  "alternativas": [
+   "ditatorial, com fechamento do Congresso e censura",
+   "federalista com ampla autonomia estadual",
+   "democrático, com eleições livres anuais",
+   "monárquico parlamentarista",
+   "socialista de economia planificada"
+  ],
+  "correta": 0,
+  "explicacao": "Getúlio Vargas governou de forma autoritária durante o Estado Novo."
+ },
+ {
+  "id": "q40167",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Após o fim do Estado Novo, em 1945, o Brasil viveu um período de:",
+  "alternativas": [
+   "retorno da monarquia",
+   "redemocratização, com nova Constituição em 1946",
+   "ditadura militar imediata",
+   "fechamento permanente dos partidos",
+   "guerra civil generalizada"
+  ],
+  "correta": 1,
+  "explicacao": "A Constituição de 1946 restabeleceu instituições democráticas.",
+  "imagem": "imagens/BOM-q40167.png"
+ },
+ {
+  "id": "q40168",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A transferência da capital federal para Brasília, inaugurada em 1960, ocorreu no governo de:",
+  "alternativas": [
+   "João Goulart",
+   "Eurico Gaspar Dutra",
+   "Juscelino Kubitschek",
+   "Deodoro da Fonseca",
+   "Getúlio Vargas"
+  ],
+  "correta": 2,
+  "explicacao": "JK construiu Brasília como parte de seu plano de metas."
+ },
+ {
+  "id": "q40169",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O regime militar brasileiro (1964-1985) teve como um de seus marcos mais repressivos:",
+  "alternativas": [
+   "a abertura dos portos",
+   "o Plano Real",
+   "a Lei Áurea",
+   "o Ato Institucional nº 5 (AI-5), de 1968",
+   "a Constituição de 1946"
+  ],
+  "correta": 3,
+  "explicacao": "O AI-5 ampliou poderes do Executivo e restringiu direitos e garantias."
+ },
+ {
+  "id": "q40170",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A Constituição Federal de 1988 é conhecida como Constituição Cidadã porque:",
+  "alternativas": [
+   "centralizou todo o poder no Executivo",
+   "restaurou a monarquia",
+   "extinguiu o voto direto",
+   "proibiu partidos políticos",
+   "ampliou direitos e garantias fundamentais e consolidou a democracia após o regime militar"
+  ],
+  "correta": 4,
+  "explicacao": "Ela resultou da Assembleia Nacional Constituinte e fortaleceu direitos sociais e individuais.",
+  "imagem": "imagens/BOM-q40170.png"
+ },
+ {
+  "id": "q40171",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História Geral",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A civilização do Egito antigo desenvolveu-se às margens do rio:",
+  "alternativas": [
+   "Nilo, cujas cheias fertilizavam as terras agrícolas",
+   "Amazonas",
+   "Tâmisa",
+   "Danúbio",
+   "Mississipi"
+  ],
+  "correta": 0,
+  "explicacao": "O Nilo foi essencial para a agricultura e o transporte no Egito antigo."
+ },
+ {
+  "id": "q40172",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História Geral",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A democracia ateniense, na Grécia antiga, permitia a participação política direta:",
+  "alternativas": [
+   "apenas dos reis",
+   "dos cidadãos livres do sexo masculino, excluindo mulheres, escravizados e estrangeiros",
+   "somente dos sacerdotes",
+   "apenas dos militares estrangeiros",
+   "de toda a população, sem exclusões"
+  ],
+  "correta": 1,
+  "explicacao": "Era uma democracia direta, mas restrita aos cidadãos atenienses."
+ },
+ {
+  "id": "q40173",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História Geral",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A passagem da República para o Império Romano ocorreu com a ascensão de:",
+  "alternativas": [
+   "Carlos Magno",
+   "Napoleão Bonaparte",
+   "Otávio Augusto, primeiro imperador romano",
+   "Júlio César como imperador coroado vitalício oficial",
+   "Alexandre, o Grande"
+  ],
+  "correta": 2,
+  "explicacao": "Augusto concentrou o poder e inaugurou o Império Romano.",
+  "imagem": "imagens/BOM-q40173.png"
+ },
+ {
+  "id": "q40174",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História Geral",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "No feudalismo europeu, a relação de vassalagem envolvia:",
+  "alternativas": [
+   "ausência de hierarquia social",
+   "salário mensal pago em dinheiro",
+   "eleições periódicas para senhor feudal",
+   "fidelidade e serviços militares do vassalo em troca de proteção e de um feudo do senhor",
+   "livre comércio entre cidades industriais"
+  ],
+  "correta": 3,
+  "explicacao": "O feudo era concedido em troca de fidelidade e ajuda militar."
+ },
+ {
+  "id": "q40175",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História Geral",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O Renascimento cultural europeu valorizou:",
+  "alternativas": [
+   "o teocentrismo absoluto medieval",
+   "a proibição das artes",
+   "o isolamento das cidades",
+   "a rejeição completa da ciência",
+   "o humanismo, a razão e a retomada de referências da Antiguidade clássica"
+  ],
+  "correta": 4,
+  "explicacao": "Artistas e pensadores renascentistas colocaram o ser humano no centro das reflexões."
+ },
+ {
+  "id": "q40176",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História Geral",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A Reforma Protestante, iniciada no século XVI, teve como figura central:",
+  "alternativas": [
+   "Martinho Lutero, que criticou práticas da Igreja Católica",
+   "o papa como líder protestante",
+   "Henrique VIII como monge franciscano",
+   "Erasmo de Roterdã como autor das 95 teses",
+   "João Calvino como fundador do catolicismo"
+  ],
+  "correta": 0,
+  "explicacao": "Lutero divulgou suas 95 teses em 1517.",
+  "imagem": "imagens/BOM-q40176.png"
+ },
+ {
+  "id": "q40177",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História Geral",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O Iluminismo defendia, entre outras ideias:",
+  "alternativas": [
+   "a manutenção dos privilégios da nobreza",
+   "a razão, a liberdade, a igualdade jurídica e a limitação do poder absoluto",
+   "a rejeição da ciência experimental",
+   "o direito divino dos reis sem limites",
+   "a censura como forma de progresso"
+  ],
+  "correta": 1,
+  "explicacao": "Pensadores iluministas influenciaram revoluções e constituições modernas."
+ },
+ {
+  "id": "q40178",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História Geral",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A Revolução Francesa, iniciada em 1789, teve como lema:",
+  "alternativas": [
+   "independência ou morte",
+   "ordem e progresso",
+   "liberdade, igualdade e fraternidade",
+   "pão, terra e paz apenas",
+   "Deus, pátria e família como lema oficial inicial"
+  ],
+  "correta": 2,
+  "explicacao": "O lema expressa os ideais revolucionários franceses."
+ },
+ {
+  "id": "q40179",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História Geral",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A Revolução Industrial começou na Inglaterra no século XVIII impulsionada, entre outros fatores, por:",
+  "alternativas": [
+   "eletricidade e internet",
+   "petróleo e automóveis desde o início",
+   "agricultura de subsistência apenas",
+   "uso da máquina a vapor, carvão e produção fabril em larga escala",
+   "comércio de especiarias medievais"
+  ],
+  "correta": 3,
+  "explicacao": "A mecanização transformou a produção e as cidades.",
+  "imagem": "imagens/BOM-q40179.png"
+ },
+ {
+  "id": "q40180",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "História Geral",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A Guerra Fria foi o período de tensão, após a Segunda Guerra Mundial, entre:",
+  "alternativas": [
+   "Inglaterra e França por colônias africanas apenas",
+   "China e Japão na Idade Média",
+   "Roma e Cartago",
+   "Brasil e Argentina",
+   "Estados Unidos e União Soviética, sem confronto direto generalizado entre eles"
+  ],
+  "correta": 4,
+  "explicacao": "O mundo dividiu-se entre blocos capitalista e socialista até o fim da URSS, em 1991."
+ },
+ {
+  "id": "q40181",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A maior parte do território brasileiro está localizada:",
+  "alternativas": [
+   "no hemisfério sul e a oeste do meridiano de Greenwich",
+   "sobre o Círculo Polar Ártico",
+   "no hemisfério oriental",
+   "no hemisfério norte e a leste de Greenwich",
+   "totalmente no hemisfério norte"
+  ],
+  "correta": 0,
+  "explicacao": "O Brasil está predominantemente ao sul do Equador e a oeste de Greenwich."
+ },
+ {
+  "id": "q40182",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "As principais formas do relevo brasileiro são:",
+  "alternativas": [
+   "montanhas acima de oito mil metros",
+   "planaltos, depressões e planícies",
+   "cordilheiras jovens e vulcões ativos predominantes",
+   "apenas planícies costeiras",
+   "desertos e geleiras"
+  ],
+  "correta": 1,
+  "explicacao": "O relevo brasileiro é antigo e desgastado, sem grandes cordilheiras.",
+  "imagem": "imagens/BOM-q40182.png"
+ },
+ {
+  "id": "q40183",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O clima equatorial, predominante na Amazônia, caracteriza-se por:",
+  "alternativas": [
+   "invernos rigorosos com neve",
+   "seca prolongada de oito meses",
+   "temperaturas elevadas e chuvas abundantes ao longo do ano",
+   "amplitude térmica anual muito alta",
+   "chuvas apenas no inverno"
+  ],
+  "correta": 2,
+  "explicacao": "É clima quente e úmido, com pequena variação de temperatura."
+ },
+ {
+  "id": "q40184",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O clima semiárido do sertão nordestino apresenta:",
+  "alternativas": [
+   "temperaturas abaixo de zero no inverno",
+   "neve frequente",
+   "umidade constante acima de noventa por cento",
+   "chuvas escassas e irregulares, com longos períodos de seca",
+   "chuvas diárias abundantes"
+  ],
+  "correta": 3,
+  "explicacao": "A irregularidade das chuvas marca o semiárido brasileiro."
+ },
+ {
+  "id": "q40185",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A maior bacia hidrográfica do Brasil e do mundo em volume de água é a:",
+  "alternativas": [
+   "bacia do Tocantins-Araguaia",
+   "bacia do Uruguai",
+   "bacia do São Francisco",
+   "bacia do Paraná",
+   "bacia Amazônica"
+  ],
+  "correta": 4,
+  "explicacao": "O rio Amazonas é o mais extenso e caudaloso do planeta.",
+  "imagem": "imagens/BOM-q40185.png"
+ },
+ {
+  "id": "q40186",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O rio São Francisco é conhecido como rio da integração nacional porque:",
+  "alternativas": [
+   "atravessa estados do Sudeste e do Nordeste, ligando regiões diferentes",
+   "liga o Brasil à Europa",
+   "nasce e deságua no mesmo município",
+   "corre apenas pelo litoral sul",
+   "é totalmente subterrâneo"
+  ],
+  "correta": 0,
+  "explicacao": "Ele percorre Minas Gerais, Bahia, Pernambuco, Alagoas e Sergipe."
+ },
+ {
+  "id": "q40187",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "São biomas brasileiros:",
+  "alternativas": [
+   "tundra, taiga e deserto do Saara",
+   "Amazônia, Cerrado, Caatinga, Mata Atlântica, Pantanal e Pampa",
+   "savana africana e estepe siberiana",
+   "floresta boreal e tundra ártica",
+   "mangue europeu e pradaria norte-americana apenas"
+  ],
+  "correta": 1,
+  "explicacao": "São os seis grandes biomas continentais do Brasil."
+ },
+ {
+  "id": "q40188",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O Cerrado brasileiro é caracterizado por:",
+  "alternativas": [
+   "vegetação apenas de cactos sem árvores",
+   "campos de gelo permanentes",
+   "vegetação de savana, com árvores de troncos retorcidos e raízes profundas",
+   "manguezais costeiros exclusivos",
+   "floresta densa e sempre inundada"
+  ],
+  "correta": 2,
+  "explicacao": "O Cerrado é a savana mais biodiversa do mundo.",
+  "imagem": "imagens/BOM-q40188.png"
+ },
+ {
+  "id": "q40189",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A Caatinga é um bioma:",
+  "alternativas": [
+   "formado por pinheiros de clima frio",
+   "costeiro, de águas salgadas",
+   "presente em todos os continentes",
+   "exclusivamente brasileiro, adaptado ao clima semiárido",
+   "de floresta tropical úmida"
+  ],
+  "correta": 3,
+  "explicacao": "Sua vegetação perde folhas na seca para economizar água."
+ },
+ {
+  "id": "q40190",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A urbanização brasileira intensificou-se a partir da segunda metade do século XX devido, principalmente:",
+  "alternativas": [
+   "à redução da população total",
+   "ao retorno em massa ao campo",
+   "à proibição de morar em cidades",
+   "ao fim das indústrias",
+   "à industrialização e ao êxodo rural"
+  ],
+  "correta": 4,
+  "explicacao": "A busca por empregos e serviços atraiu população para as cidades."
+ },
+ {
+  "id": "q40191",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Conurbação é o fenômeno em que:",
+  "alternativas": [
+   "duas ou mais cidades crescem e se unem fisicamente, formando uma mancha urbana contínua",
+   "uma cidade desaparece por completo",
+   "o campo se transforma em floresta",
+   "rios mudam de curso naturalmente",
+   "municípios são extintos por lei"
+  ],
+  "correta": 0,
+  "explicacao": "É comum em regiões metropolitanas, como a de São Paulo.",
+  "imagem": "imagens/BOM-q40191.png"
+ },
+ {
+  "id": "q40192",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O IBGE divide o Brasil em cinco grandes regiões:",
+  "alternativas": [
+   "Amazônia, Sertão, Cerrado, Litoral e Pampa",
+   "Norte, Nordeste, Centro-Oeste, Sudeste e Sul",
+   "Norte, Nordeste, Sudeste, Sul e Amazônia Legal",
+   "Centro, Litoral, Interior, Fronteira e Capital",
+   "Norte, Sul, Leste, Oeste e Central"
+  ],
+  "correta": 1,
+  "explicacao": "É a divisão regional oficial do IBGE."
+ },
+ {
+  "id": "q40193",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A população brasileira concentra-se historicamente:",
+  "alternativas": [
+   "nas áreas de fronteira norte",
+   "igualmente por todo o território",
+   "na faixa litorânea e nas regiões Sudeste e Nordeste",
+   "no interior da Amazônia de forma uniforme",
+   "apenas no Centro-Oeste"
+  ],
+  "correta": 2,
+  "explicacao": "A ocupação colonial e a industrialização concentraram população no litoral e no Sudeste."
+ },
+ {
+  "id": "q40194",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O Centro-Oeste brasileiro destaca-se na agropecuária pela produção de:",
+  "alternativas": [
+   "pesca oceânica",
+   "cacau e borracha apenas",
+   "trigo e uva exclusivamente",
+   "soja, milho e carne bovina",
+   "café e cana apenas"
+  ],
+  "correta": 3,
+  "explicacao": "A região é grande produtora de grãos e proteína animal.",
+  "imagem": "imagens/BOM-q40194.png"
+ },
+ {
+  "id": "q40195",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A maior concentração industrial do Brasil localiza-se:",
+  "alternativas": [
+   "na Amazônia Ocidental",
+   "no sertão nordestino",
+   "no Pantanal",
+   "na fronteira com a Guiana",
+   "no Sudeste, especialmente no estado de São Paulo"
+  ],
+  "correta": 4,
+  "explicacao": "O Sudeste reúne grande parte das indústrias e do mercado consumidor."
+ },
+ {
+  "id": "q40196",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A principal fonte de geração de eletricidade no Brasil é:",
+  "alternativas": [
+   "a hidrelétrica, aproveitando o potencial dos rios",
+   "a geotérmica",
+   "a maremotriz",
+   "a queima de carvão mineral apenas",
+   "a nuclear"
+  ],
+  "correta": 0,
+  "explicacao": "Usinas hidrelétricas respondem pela maior parcela da matriz elétrica brasileira."
+ },
+ {
+  "id": "q40197",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O desmatamento na Amazônia contribui para:",
+  "alternativas": [
+   "redução das temperaturas globais",
+   "perda de biodiversidade, alterações no regime de chuvas e emissão de gases de efeito estufa",
+   "formação de novas florestas primárias",
+   "aumento da umidade florestal",
+   "expansão de espécies nativas"
+  ],
+  "correta": 1,
+  "explicacao": "A retirada da floresta afeta o clima regional e global.",
+  "imagem": "imagens/BOM-q40197.png"
+ },
+ {
+  "id": "q40198",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Enchentes urbanas são agravadas por:",
+  "alternativas": [
+   "preservação de matas ciliares",
+   "excesso de áreas verdes",
+   "impermeabilização do solo, ocupação de várzeas e entupimento de drenagem",
+   "rios canalizados com margens livres",
+   "coleta regular de lixo"
+  ],
+  "correta": 2,
+  "explicacao": "Asfalto e concreto impedem a infiltração da água da chuva."
+ },
+ {
+  "id": "q40199",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Deslizamentos de encostas ocorrem com maior risco quando há:",
+  "alternativas": [
+   "seca prolongada sem chuva",
+   "vegetação densa e solo estável",
+   "terreno plano e drenado",
+   "chuvas intensas em áreas íngremes, muitas vezes ocupadas de forma irregular",
+   "ausência de construções na encosta"
+  ],
+  "correta": 3,
+  "explicacao": "A água encharca o solo e reduz sua estabilidade."
+ },
+ {
+  "id": "q40200",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O fenômeno El Niño caracteriza-se pelo:",
+  "alternativas": [
+   "aumento de neve no Nordeste brasileiro",
+   "fim permanente das estações do ano",
+   "desaparecimento das marés",
+   "resfriamento do Atlântico Sul apenas",
+   "aquecimento anormal das águas superficiais do oceano Pacífico equatorial, alterando chuvas em várias regiões"
+  ],
+  "correta": 4,
+  "explicacao": "O El Niño influencia secas e chuvas intensas em diferentes partes do Brasil.",
+  "imagem": "imagens/BOM-q40200.png"
+ },
+ {
+  "id": "q40201",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Atualidades",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Os gases de efeito estufa, como o dióxido de carbono, contribuem para:",
+  "alternativas": [
+   "o aquecimento global ao reterem calor na atmosfera",
+   "a formação de chuvas ácidas exclusivamente",
+   "a redução do nível dos oceanos",
+   "o resfriamento permanente do planeta",
+   "o aumento da camada de ozônio apenas"
+  ],
+  "correta": 0,
+  "explicacao": "A queima de combustíveis fósseis é a principal fonte dessas emissões."
+ },
+ {
+  "id": "q40202",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Atualidades",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "São fontes de energia renovável:",
+  "alternativas": [
+   "diesel e gasolina",
+   "solar, eólica, hidrelétrica e biomassa",
+   "carvão mineral e petróleo",
+   "gás natural e carvão",
+   "energia nuclear de urânio apenas"
+  ],
+  "correta": 1,
+  "explicacao": "Fontes renováveis se regeneram naturalmente em escala humana."
+ },
+ {
+  "id": "q40203",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Atualidades",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um risco associado ao uso da inteligência artificial sem controle é:",
+  "alternativas": [
+   "a eliminação de todos os empregos de forma imediata e total",
+   "a impossibilidade de qualquer uso benéfico",
+   "a reprodução de vieses e a disseminação de informações falsas",
+   "o fim da internet",
+   "a proibição automática de computadores"
+  ],
+  "correta": 2,
+  "explicacao": "O uso responsável exige transparência, supervisão humana e proteção de dados.",
+  "imagem": "imagens/BOM-q40203.png"
+ },
+ {
+  "id": "q40204",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Atualidades",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Diante de uma notícia duvidosa nas redes sociais, a atitude mais adequada é:",
+  "alternativas": [
+   "acreditar se tiver muitas curtidas",
+   "repassar apenas para familiares",
+   "apagar o celular",
+   "verificar a fonte e checar a informação em veículos confiáveis antes de compartilhar",
+   "compartilhar imediatamente para alertar todos"
+  ],
+  "correta": 3,
+  "explicacao": "A checagem de fatos combate a desinformação."
+ },
+ {
+  "id": "q40205",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Atualidades",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O saneamento básico, com água tratada e esgotamento sanitário, é essencial para:",
+  "alternativas": [
+   "eliminar a necessidade de hospitais",
+   "reduzir a oferta de água potável",
+   "aumentar a poluição dos rios",
+   "substituir a vacinação",
+   "prevenir doenças de veiculação hídrica e melhorar a saúde pública"
+  ],
+  "correta": 4,
+  "explicacao": "Saneamento reduz diarreias, verminoses e outras doenças."
+ },
+ {
+  "id": "q40206",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Atualidades",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Uma medida que melhora a mobilidade urbana nas grandes cidades é:",
+  "alternativas": [
+   "investir em transporte público de qualidade e integração entre modais",
+   "aumentar vagas de estacionamento nas vias",
+   "incentivar apenas o uso de automóveis particulares",
+   "eliminar calçadas e ciclovias",
+   "proibir ônibus em áreas centrais sem alternativa"
+  ],
+  "correta": 0,
+  "explicacao": "Transporte coletivo eficiente reduz congestionamentos e emissões.",
+  "imagem": "imagens/BOM-q40206.png"
+ },
+ {
+  "id": "q40207",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Atualidades",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Segurança hídrica significa:",
+  "alternativas": [
+   "estocar água apenas para indústrias",
+   "garantir água em quantidade e qualidade suficientes para a população e os ecossistemas",
+   "impedir o uso doméstico da água",
+   "privatizar todos os rios",
+   "usar água sem tratar"
+  ],
+  "correta": 1,
+  "explicacao": "Envolve gestão, proteção de mananciais e uso racional."
+ },
+ {
+  "id": "q40208",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Atualidades",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A coleta seletiva de resíduos contribui para:",
+  "alternativas": [
+   "a contaminação do solo",
+   "o desperdício de materiais reaproveitáveis",
+   "a reciclagem, a economia de recursos naturais e a redução de aterros",
+   "a queima de resíduos a céu aberto",
+   "o aumento do lixo nas ruas"
+  ],
+  "correta": 2,
+  "explicacao": "Separar papel, plástico, vidro, metal e orgânicos facilita a reciclagem."
+ },
+ {
+  "id": "q40209",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Atualidades",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O envelhecimento da população brasileira traz como desafio:",
+  "alternativas": [
+   "impedir o trabalho de idosos em qualquer função",
+   "diminuir a expectativa de vida",
+   "reduzir serviços de saúde",
+   "adaptar saúde, previdência e cuidados de longa duração ao maior número de idosos",
+   "eliminar aposentadorias"
+  ],
+  "correta": 3,
+  "explicacao": "Com menos nascimentos e maior longevidade, cresce a proporção de idosos.",
+  "imagem": "imagens/BOM-q40209.png"
+ },
+ {
+  "id": "q40210",
+  "materia": "História, Geografia e Atualidades",
+  "assunto": "Atualidades",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O trabalho remoto, expandido com as tecnologias digitais, exige atenção especial a:",
+  "alternativas": [
+   "dispensa de qualquer contrato",
+   "ausência total de comunicação com a equipe",
+   "uso de senhas compartilhadas",
+   "trabalho sem pausas por tempo indeterminado",
+   "segurança da informação, ergonomia e limites de jornada"
+  ],
+  "correta": 4,
+  "explicacao": "Tecnologia permite trabalhar à distância, mas requer organização e proteção de dados."
+ },
+ {
+  "id": "q40211",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Leia: «A equipe chegou cedo, revisou os equipamentos e só então iniciou o treinamento.» A ideia principal do período é que a equipe:",
+  "alternativas": [
+   "preparou-se antes de começar o treinamento",
+   "cancelou o treinamento por falta de equipamentos",
+   "chegou atrasada ao treinamento",
+   "treinou sem revisar os equipamentos",
+   "encerrou o treinamento mais cedo"
+  ],
+  "correta": 0,
+  "explicacao": "A sequência de ações mostra preparação prévia ao treinamento."
+ },
+ {
+  "id": "q40212",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Leia: «Embora estivesse cansado, o soldado concluiu a marcha.» A palavra «embora» expressa ideia de:",
+  "alternativas": [
+   "finalidade",
+   "concessão",
+   "condição apenas",
+   "consequência",
+   "causa"
+  ],
+  "correta": 1,
+  "explicacao": "«Embora» introduz uma concessão: apesar do cansaço, ele concluiu a marcha.",
+  "imagem": "imagens/BOM-q40212.png"
+ },
+ {
+  "id": "q40213",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Na frase «Os bombeiros resgataram a vítima com rapidez», o sujeito é:",
+  "alternativas": [
+   "resgataram",
+   "a vítima com rapidez",
+   "os bombeiros",
+   "a vítima",
+   "com rapidez"
+  ],
+  "correta": 2,
+  "explicacao": "Quem pratica a ação de resgatar são os bombeiros."
+ },
+ {
+  "id": "q40214",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Na frase «A sirene tocou durante a madrugada», o verbo «tocou» está no:",
+  "alternativas": [
+   "gerúndio",
+   "presente do indicativo",
+   "futuro do presente",
+   "pretérito perfeito do indicativo",
+   "imperativo afirmativo"
+  ],
+  "correta": 3,
+  "explicacao": "«Tocou» indica ação concluída no passado."
+ },
+ {
+  "id": "q40215",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Assinale a alternativa em que a palavra destacada é um adjetivo:",
+  "alternativas": [
+   "o carro chegou cedo",
+   "ele dirige bem",
+   "a chegada foi rápida demais para ele sair",
+   "o motorista chegou",
+   "o carro vermelho chegou"
+  ],
+  "correta": 4,
+  "explicacao": "«Vermelho» caracteriza o substantivo carro, sendo adjetivo.",
+  "imagem": "imagens/BOM-q40215.png"
+ },
+ {
+  "id": "q40216",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Na frase «Ele entregou o relatório ao comandante», o pronome «ele» refere-se a:",
+  "alternativas": [
+   "uma pessoa já mencionada ou identificável no contexto, na terceira pessoa",
+   "quem ouve, na segunda pessoa",
+   "um objeto inanimado apenas",
+   "um lugar distante",
+   "quem fala, na primeira pessoa"
+  ],
+  "correta": 0,
+  "explicacao": "«Ele» é pronome pessoal da terceira pessoa do singular."
+ },
+ {
+  "id": "q40217",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Na frase «A equipe agiu rapidamente», a palavra «rapidamente» é:",
+  "alternativas": [
+   "preposição",
+   "advérbio de modo",
+   "artigo",
+   "adjetivo",
+   "substantivo"
+  ],
+  "correta": 1,
+  "explicacao": "«Rapidamente» modifica o verbo agiu, indicando o modo da ação."
+ },
+ {
+  "id": "q40218",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Assinale a frase com concordância verbal correta:",
+  "alternativas": [
+   "Chegou os relatórios ontem.",
+   "Faz parte da equipe dez profissionais.",
+   "Fazem parte da equipe dez profissionais.",
+   "Haviam muitos candidatos na sala.",
+   "Existem um problema grave aqui."
+  ],
+  "correta": 2,
+  "explicacao": "O sujeito «dez profissionais» exige o verbo no plural: fazem.",
+  "imagem": "imagens/BOM-q40218.png"
+ },
+ {
+  "id": "q40219",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Assinale a frase em que o uso da crase está correto:",
+  "alternativas": [
+   "Ele foi a escola pela manhã, sem artigo definido possível.",
+   "Entregou o documento à ele.",
+   "Chegou à pé ao quartel.",
+   "Ele foi à escola pela manhã.",
+   "Referiu-se à todos os presentes."
+  ],
+  "correta": 3,
+  "explicacao": "Há preposição «a» mais artigo «a» diante de escola determinada."
+ },
+ {
+  "id": "q40220",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Assinale a palavra acentuada corretamente:",
+  "alternativas": [
+   "idéia no padrão atual sem acento é a forma vigente, mas a palavra pedida é outra",
+   "voo com acento circunflexo",
+   "assembleia com acento agudo",
+   "saude",
+   "saúde"
+  ],
+  "correta": 4,
+  "explicacao": "A palavra «saúde» recebe acento por conter hiato com u tônico."
+ },
+ {
+  "id": "q40221",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Assinale a alternativa com ortografia correta:",
+  "alternativas": [
+   "exceção",
+   "eceção",
+   "excepção como grafia atual brasileira",
+   "excessão",
+   "exseção"
+  ],
+  "correta": 0,
+  "explicacao": "«Exceção» escreve-se com x, c e ç.",
+  "imagem": "imagens/BOM-q40221.png"
+ },
+ {
+  "id": "q40222",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um sinônimo de «ágil» é:",
+  "alternativas": [
+   "frágil",
+   "rápido",
+   "lento",
+   "pesado",
+   "distraído"
+  ],
+  "correta": 1,
+  "explicacao": "Ágil e rápido têm sentido semelhante."
+ },
+ {
+  "id": "q40223",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um antônimo de «corajoso» é:",
+  "alternativas": [
+   "valente",
+   "ousado",
+   "medroso",
+   "firme",
+   "decidido"
+  ],
+  "correta": 2,
+  "explicacao": "Medroso é o oposto de corajoso."
+ },
+ {
+  "id": "q40224",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Na frase «O tempo é um rio que não para», ocorre a figura de linguagem:",
+  "alternativas": [
+   "hipérbole numérica",
+   "eufemismo",
+   "antítese de cores",
+   "metáfora",
+   "ironia apenas"
+  ],
+  "correta": 3,
+  "explicacao": "Compara-se o tempo a um rio sem usar «como», caracterizando metáfora.",
+  "imagem": "imagens/BOM-q40224.png"
+ },
+ {
+  "id": "q40225",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Na frase «Estudou muito, portanto foi aprovado», a conjunção «portanto» indica:",
+  "alternativas": [
+   "tempo",
+   "comparação",
+   "oposição",
+   "condição",
+   "conclusão"
+  ],
+  "correta": 4,
+  "explicacao": "«Portanto» é conjunção conclusiva."
+ },
+ {
+  "id": "q40226",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Assinale a frase pontuada corretamente:",
+  "alternativas": [
+   "O comandante, após a reunião, divulgou as novas orientações.",
+   "O comandante após a reunião, divulgou, as novas orientações.",
+   "O comandante após, a reunião divulgou, as novas orientações.",
+   "O comandante, após a reunião divulgou as, novas orientações.",
+   "O, comandante após a reunião, divulgou as novas, orientações."
+  ],
+  "correta": 0,
+  "explicacao": "A expressão «após a reunião» está corretamente isolada por vírgulas."
+ },
+ {
+  "id": "q40227",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O plural de «cidadão» é:",
+  "alternativas": [
+   "cidadões",
+   "cidadãos",
+   "cidadães",
+   "cidadãos apenas no feminino",
+   "cidadãoses"
+  ],
+  "correta": 1,
+  "explicacao": "Cidadão faz plural em cidadãos.",
+  "imagem": "imagens/BOM-q40227.png"
+ },
+ {
+  "id": "q40228",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Na frase «A leitura diária amplia o vocabulário», a palavra «leitura» é:",
+  "alternativas": [
+   "advérbio",
+   "preposição",
+   "substantivo",
+   "interjeição",
+   "verbo"
+  ],
+  "correta": 2,
+  "explicacao": "«Leitura» nomeia uma atividade, sendo substantivo."
+ },
+ {
+  "id": "q40229",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Leia: «Quem não se prepara, improvisa; quem improvisa, arrisca.» O texto defende principalmente:",
+  "alternativas": [
+   "que arriscar não tem consequências",
+   "que preparar-se é perda de tempo",
+   "a inutilidade do estudo",
+   "a importância da preparação",
+   "que improvisar é sempre melhor"
+  ],
+  "correta": 3,
+  "explicacao": "O provérbio valoriza o preparo prévio."
+ },
+ {
+  "id": "q40230",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Português",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Assinale a alternativa em que há regência verbal correta:",
+  "alternativas": [
+   "Ele prefere café do que chá.",
+   "Ele assistiu a aula com atenção, no sentido de presenciar, sem preposição.",
+   "Ele obedeceu o comandante sem preposição.",
+   "Ele chegou no quartel às sete, em linguagem formal padrão.",
+   "Ele assistiu à aula com atenção."
+  ],
+  "correta": 4,
+  "explicacao": "Assistir no sentido de presenciar é transitivo indireto: assistiu à aula.",
+  "imagem": "imagens/BOM-q40230.png"
+ },
+ {
+  "id": "q40231",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Raciocínio Lógico-Matemático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um equipamento custa R$ 800,00 e recebe desconto de 15%. O preço final é:",
+  "alternativas": [
+   "R$ 680,00",
+   "R$ 720,00",
+   "R$ 785,00",
+   "R$ 660,00",
+   "R$ 700,00"
+  ],
+  "correta": 0,
+  "explicacao": "15% de 800 é 120; 800 − 120 = 680."
+ },
+ {
+  "id": "q40232",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Raciocínio Lógico-Matemático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em uma turma de 40 alunos, 25% foram aprovados com nota máxima. Quantos alunos são esses?",
+  "alternativas": [
+   "15 alunos",
+   "10 alunos",
+   "20 alunos",
+   "5 alunos",
+   "8 alunos"
+  ],
+  "correta": 1,
+  "explicacao": "25% de 40 = 0,25 × 40 = 10."
+ },
+ {
+  "id": "q40233",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Raciocínio Lógico-Matemático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Se 5 operários constroem um muro em 12 dias, trabalhando no mesmo ritmo, 10 operários construirão o mesmo muro em:",
+  "alternativas": [
+   "8 dias",
+   "4 dias",
+   "6 dias",
+   "24 dias",
+   "10 dias"
+  ],
+  "correta": 2,
+  "explicacao": "É regra de três inversa: dobrando os operários, o tempo cai pela metade.",
+  "imagem": "imagens/BOM-q40233.png"
+ },
+ {
+  "id": "q40234",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Raciocínio Lógico-Matemático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um veículo percorre 180 km em 3 horas, com velocidade constante. Sua velocidade média é:",
+  "alternativas": [
+   "75 km/h",
+   "45 km/h",
+   "90 km/h",
+   "60 km/h",
+   "54 km/h"
+  ],
+  "correta": 3,
+  "explicacao": "180 ÷ 3 = 60 km/h."
+ },
+ {
+  "id": "q40235",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Raciocínio Lógico-Matemático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A razão entre 12 e 18, simplificada, é:",
+  "alternativas": [
+   "3/2",
+   "4/6 apenas sem simplificar",
+   "1/3",
+   "5/6",
+   "2/3"
+  ],
+  "correta": 4,
+  "explicacao": "Dividindo numerador e denominador por 6, obtém-se 2/3."
+ },
+ {
+  "id": "q40236",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Raciocínio Lógico-Matemático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Na sequência 3, 7, 11, 15, ..., o próximo termo é:",
+  "alternativas": [
+   "19",
+   "18",
+   "21",
+   "20",
+   "17"
+  ],
+  "correta": 0,
+  "explicacao": "A sequência aumenta de 4 em 4; 15 + 4 = 19.",
+  "imagem": "imagens/BOM-q40236.png"
+ },
+ {
+  "id": "q40237",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Raciocínio Lógico-Matemático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A negação da proposição «Todos os candidatos foram aprovados» é:",
+  "alternativas": [
+   "Alguns candidatos foram aprovados.",
+   "Pelo menos um candidato não foi aprovado.",
+   "Nenhum candidato fez a prova.",
+   "Nenhum candidato foi aprovado, necessariamente.",
+   "Todos os candidatos foram reprovados."
+  ],
+  "correta": 1,
+  "explicacao": "Negar «todos» é afirmar que existe pelo menos um que não satisfaz a condição."
+ },
+ {
+  "id": "q40238",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Raciocínio Lógico-Matemático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em uma caixa há 3 bolas vermelhas e 7 azuis. Retirando uma bola ao acaso, a probabilidade de ser vermelha é:",
+  "alternativas": [
+   "50%",
+   "70%",
+   "30%",
+   "3%",
+   "10%"
+  ],
+  "correta": 2,
+  "explicacao": "São 3 casos favoráveis em 10 possíveis: 3/10 = 30%."
+ },
+ {
+  "id": "q40239",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Raciocínio Lógico-Matemático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "As notas de um aluno foram 6, 8 e 10. A média aritmética dessas notas é:",
+  "alternativas": [
+   "7",
+   "9",
+   "7,5",
+   "8",
+   "8,5"
+  ],
+  "correta": 3,
+  "explicacao": "(6 + 8 + 10) ÷ 3 = 24 ÷ 3 = 8.",
+  "imagem": "imagens/BOM-q40239.png"
+ },
+ {
+  "id": "q40240",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Raciocínio Lógico-Matemático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um capital de R$ 1.000,00 aplicado a juros simples de 2% ao mês rende, em 5 meses:",
+  "alternativas": [
+   "R$ 200,00 de juros",
+   "R$ 20,00 de juros",
+   "R$ 1.100,00 de juros",
+   "R$ 50,00 de juros",
+   "R$ 100,00 de juros"
+  ],
+  "correta": 4,
+  "explicacao": "Juros = 1000 × 0,02 × 5 = 100."
+ },
+ {
+  "id": "q40241",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Raciocínio Lógico-Matemático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Resolvendo a equação 2x + 6 = 20, o valor de x é:",
+  "alternativas": [
+   "7",
+   "13",
+   "6",
+   "5",
+   "10"
+  ],
+  "correta": 0,
+  "explicacao": "2x = 14, logo x = 7."
+ },
+ {
+  "id": "q40242",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Raciocínio Lógico-Matemático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O resultado de 3/4 + 1/2 é:",
+  "alternativas": [
+   "2/4",
+   "5/4",
+   "4/6",
+   "1/4",
+   "5/6"
+  ],
+  "correta": 1,
+  "explicacao": "1/2 = 2/4; 3/4 + 2/4 = 5/4.",
+  "imagem": "imagens/BOM-q40242.png"
+ },
+ {
+  "id": "q40243",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Raciocínio Lógico-Matemático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um produto passou de R$ 50,00 para R$ 60,00. O aumento percentual foi de:",
+  "alternativas": [
+   "10%",
+   "15%",
+   "20%",
+   "25%",
+   "30%"
+  ],
+  "correta": 2,
+  "explicacao": "Aumento de 10 sobre 50: 10/50 = 20%."
+ },
+ {
+  "id": "q40244",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Raciocínio Lógico-Matemático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Se hoje é quarta-feira, daqui a 10 dias será:",
+  "alternativas": [
+   "domingo",
+   "quinta-feira",
+   "segunda-feira",
+   "sábado",
+   "sexta-feira"
+  ],
+  "correta": 3,
+  "explicacao": "10 dias equivalem a uma semana mais 3 dias; quarta mais 3 dias é sábado."
+ },
+ {
+  "id": "q40245",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Raciocínio Lógico-Matemático",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em um mapa com escala 1:100.000, uma distância de 5 cm no mapa corresponde, na realidade, a:",
+  "alternativas": [
+   "5 m",
+   "500 km",
+   "500 m",
+   "50 km",
+   "5 km"
+  ],
+  "correta": 4,
+  "explicacao": "5 cm × 100.000 = 500.000 cm = 5 km.",
+  "imagem": "imagens/BOM-q40245.png"
+ },
+ {
+  "id": "q40246",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Informática",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "O componente responsável por processar as instruções e cálculos do computador é:",
+  "alternativas": [
+   "a CPU (processador)",
+   "o mouse",
+   "o monitor",
+   "o teclado",
+   "a impressora"
+  ],
+  "correta": 0,
+  "explicacao": "A CPU executa instruções e coordena o funcionamento do sistema."
+ },
+ {
+  "id": "q40247",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Informática",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A memória RAM caracteriza-se por:",
+  "alternativas": [
+   "guardar dados permanentemente sem energia",
+   "ser volátil, perdendo os dados quando o computador é desligado",
+   "ser um tipo de impressora",
+   "armazenar apenas imagens",
+   "substituir o sistema operacional"
+  ],
+  "correta": 1,
+  "explicacao": "A RAM guarda dados temporários dos programas em execução."
+ },
+ {
+  "id": "q40248",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Informática",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Sistema operacional é o software que:",
+  "alternativas": [
+   "é um tipo de vírus",
+   "conecta fisicamente o computador à tomada",
+   "gerencia os recursos do computador e permite a execução de outros programas",
+   "substitui o processador",
+   "serve apenas para editar textos"
+  ],
+  "correta": 2,
+  "explicacao": "Exemplos são Windows, Linux e macOS.",
+  "imagem": "imagens/BOM-q40248.png"
+ },
+ {
+  "id": "q40249",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Informática",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "A extensão .pdf indica, em regra, um arquivo:",
+  "alternativas": [
+   "de planilha com fórmulas",
+   "de áudio compactado",
+   "de imagem editável em camadas apenas",
+   "de documento em formato portátil, que preserva a formatação",
+   "executável de instalação"
+  ],
+  "correta": 3,
+  "explicacao": "PDF é usado para documentos com layout fixo."
+ },
+ {
+  "id": "q40250",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Informática",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em um navegador de internet, a URL é:",
+  "alternativas": [
+   "um programa antivírus",
+   "um tipo de vírus",
+   "o nome do usuário do computador",
+   "a senha da rede Wi-Fi",
+   "o endereço de um recurso na web, como uma página"
+  ],
+  "correta": 4,
+  "explicacao": "A URL identifica o endereço acessado no navegador."
+ },
+ {
+  "id": "q40251",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Informática",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Phishing é uma fraude que consiste em:",
+  "alternativas": [
+   "enganar o usuário, geralmente por mensagem falsa, para roubar dados como senhas",
+   "acelerar a conexão de internet",
+   "fazer backup automático de arquivos",
+   "atualizar o sistema operacional",
+   "limpar vírus do computador"
+  ],
+  "correta": 0,
+  "explicacao": "Mensagens de phishing imitam empresas e instituições confiáveis.",
+  "imagem": "imagens/BOM-q40251.png"
+ },
+ {
+  "id": "q40252",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Informática",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Uma senha segura deve, preferencialmente:",
+  "alternativas": [
+   "ser igual em todos os sites",
+   "ser longa, única para cada serviço e combinar letras, números e símbolos",
+   "ser compartilhada com colegas",
+   "conter apenas o nome do usuário",
+   "ser a data de nascimento do usuário"
+  ],
+  "correta": 1,
+  "explicacao": "Senhas únicas e a verificação em duas etapas aumentam a segurança."
+ },
+ {
+  "id": "q40253",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Informática",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Backup é:",
+  "alternativas": [
+   "a formatação do disco rígido",
+   "o aumento da memória RAM",
+   "uma cópia de segurança dos dados, para recuperação em caso de perda ou falha",
+   "a exclusão definitiva de arquivos",
+   "um programa de edição de imagens"
+  ],
+  "correta": 2,
+  "explicacao": "Backups regulares protegem contra falhas, vírus e exclusões acidentais."
+ },
+ {
+  "id": "q40254",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Informática",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Computação em nuvem permite:",
+  "alternativas": [
+   "navegar sem conexão em qualquer serviço",
+   "usar o computador sem energia elétrica",
+   "eliminar a necessidade de senhas",
+   "armazenar dados e usar serviços pela internet, sem depender apenas do disco local",
+   "imprimir sem impressora"
+  ],
+  "correta": 3,
+  "explicacao": "Serviços em nuvem são acessados pela internet a partir de servidores remotos.",
+  "imagem": "imagens/BOM-q40254.png"
+ },
+ {
+  "id": "q40255",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Informática",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Em uma planilha eletrônica, a fórmula =SOMA(A1:A5) serve para:",
+  "alternativas": [
+   "multiplicar todas as células da planilha",
+   "apagar o intervalo A1:A5",
+   "ordenar os valores em ordem alfabética",
+   "contar apenas células vazias",
+   "somar os valores das células de A1 até A5"
+  ],
+  "correta": 4,
+  "explicacao": "A função SOMA adiciona os valores do intervalo indicado."
+ },
+ {
+  "id": "q40256",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Informática",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "No editor de textos, o atalho Ctrl+C, em regra, serve para:",
+  "alternativas": [
+   "copiar o conteúdo selecionado",
+   "recortar o conteúdo selecionado",
+   "salvar o documento",
+   "imprimir o documento",
+   "colar o conteúdo da área de transferência"
+  ],
+  "correta": 0,
+  "explicacao": "Ctrl+C copia, Ctrl+X recorta e Ctrl+V cola."
+ },
+ {
+  "id": "q40257",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Informática",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Uma rede Wi-Fi é:",
+  "alternativas": [
+   "um programa de correio eletrônico",
+   "uma rede local sem fio que conecta dispositivos por ondas de rádio",
+   "uma memória de armazenamento",
+   "um cabo de fibra óptica submarino",
+   "um tipo de monitor"
+  ],
+  "correta": 1,
+  "explicacao": "Wi-Fi permite acesso sem fio a redes locais e à internet.",
+  "imagem": "imagens/BOM-q40257.png"
+ },
+ {
+  "id": "q40258",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Informática",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Um antivírus tem como função principal:",
+  "alternativas": [
+   "imprimir documentos com qualidade",
+   "aumentar a velocidade da internet contratada",
+   "detectar, bloquear e remover softwares maliciosos",
+   "substituir o sistema operacional",
+   "criar senhas automaticamente para todos os sites"
+  ],
+  "correta": 2,
+  "explicacao": "Ele protege contra vírus, trojans e outras ameaças, devendo estar atualizado."
+ },
+ {
+  "id": "q40259",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Informática",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Hardware é:",
+  "alternativas": [
+   "apenas os programas instalados",
+   "o sistema operacional",
+   "um documento de texto",
+   "a parte física do computador, como processador, memória e disco",
+   "a senha de acesso"
+  ],
+  "correta": 3,
+  "explicacao": "Software é a parte lógica; hardware, a parte física."
+ },
+ {
+  "id": "q40260",
+  "materia": "Português, RLM e Informática",
+  "assunto": "Informática",
+  "concursos": [
+   "cbm"
+  ],
+  "enunciado": "Ao receber um e-mail com anexo inesperado de remetente desconhecido, a atitude mais segura é:",
+  "alternativas": [
+   "encaminhar a todos os contatos",
+   "desativar o antivírus e abrir o arquivo",
+   "responder informando sua senha",
+   "abrir imediatamente para ver o conteúdo",
+   "não abrir o anexo e verificar a procedência da mensagem"
+  ],
+  "correta": 4,
+  "explicacao": "Anexos desconhecidos podem conter malware."
+ }
+]

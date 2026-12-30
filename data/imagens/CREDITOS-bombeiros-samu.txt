@@ -1,0 +1,1 @@
+Imagens BOM-q*.png: diagramas e tabelas autorais gerados por script (PIL) para o banco Bombeiros e SAMU do BQ do Concurseiro. Sem material de terceiros.

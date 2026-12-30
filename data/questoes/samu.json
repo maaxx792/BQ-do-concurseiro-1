@@ -1,1 +1,4769 @@
-[]
+[
+ {
+  "id": "q40301",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Princípios do SUS",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O princípio que assegura acesso às ações e serviços de saúde a todas as pessoas, sem discriminação, é a",
+  "alternativas": [
+   "universalidade",
+   "equidade",
+   "descentralização",
+   "hierarquização",
+   "organização e funcionamento dos serviços de saúde no SUS"
+  ],
+  "correta": 0,
+  "explicacao": "Universalidade significa acesso para todos.",
+  "imagem": "imagens/BOM-q40301.png"
+ },
+ {
+  "id": "q40302",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Princípios do SUS",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Tratar desigualmente os desiguais, priorizando quem mais necessita, expressa o princípio da",
+  "alternativas": [
+   "participação da comunidade",
+   "equidade",
+   "regionalização",
+   "participação da comunidade e transferências de recursos do SUS",
+   "integralidade"
+  ],
+  "correta": 1,
+  "explicacao": "Equidade busca reduzir desigualdades no acesso e no cuidado."
+ },
+ {
+  "id": "q40303",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Princípios do SUS",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Considerar a pessoa como um todo e articular promoção, prevenção, tratamento e reabilitação expressa a",
+  "alternativas": [
+   "organização e funcionamento dos serviços de saúde no SUS",
+   "quatro anos",
+   "integralidade",
+   "descentralização",
+   "hierarquização"
+  ],
+  "correta": 2,
+  "explicacao": "A integralidade articula os níveis e ações de cuidado."
+ },
+ {
+  "id": "q40304",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Diretrizes do SUS",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A distribuição de responsabilidades de gestão entre União, estados e municípios, com comando único em cada esfera, é a",
+  "alternativas": [
+   "universalidade",
+   "participação da comunidade",
+   "regionalização",
+   "descentralização",
+   "participação da comunidade e transferências de recursos do SUS"
+  ],
+  "correta": 3,
+  "explicacao": "A descentralização aproxima a gestão da realidade local.",
+  "imagem": "imagens/BOM-q40304.png"
+ },
+ {
+  "id": "q40305",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Diretrizes do SUS",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Conselhos e conferências de saúde são instâncias de",
+  "alternativas": [
+   "hierarquização",
+   "organização e funcionamento dos serviços de saúde no SUS",
+   "quatro anos",
+   "equidade",
+   "participação da comunidade"
+  ],
+  "correta": 4,
+  "explicacao": "O controle social ocorre por conselhos e conferências."
+ },
+ {
+  "id": "q40306",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Organização do SUS",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Organizar serviços por níveis crescentes de complexidade tecnológica corresponde à",
+  "alternativas": [
+   "hierarquização",
+   "participação da comunidade e transferências de recursos do SUS",
+   "universalidade",
+   "integralidade",
+   "regionalização"
+  ],
+  "correta": 0,
+  "explicacao": "A hierarquização ordena a rede por complexidade."
+ },
+ {
+  "id": "q40307",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Organização do SUS",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Planejar serviços considerando território, população e fluxos assistenciais corresponde à",
+  "alternativas": [
+   "equidade",
+   "regionalização",
+   "descentralização",
+   "organização e funcionamento dos serviços de saúde no SUS",
+   "quatro anos"
+  ],
+  "correta": 1,
+  "explicacao": "A regionalização organiza a rede no território.",
+  "imagem": "imagens/BOM-q40307.png"
+ },
+ {
+  "id": "q40308",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Lei 8.080/1990",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A Lei nº 8.080/1990 dispõe principalmente sobre",
+  "alternativas": [
+   "participação da comunidade",
+   "participação da comunidade e transferências de recursos do SUS",
+   "organização e funcionamento dos serviços de saúde no SUS",
+   "universalidade",
+   "integralidade"
+  ],
+  "correta": 2,
+  "explicacao": "É a Lei Orgânica da Saúde."
+ },
+ {
+  "id": "q40309",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Lei 8.142/1990",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A Lei nº 8.142/1990 trata, entre outros temas, de",
+  "alternativas": [
+   "quatro anos",
+   "equidade",
+   "descentralização",
+   "participação da comunidade e transferências de recursos do SUS",
+   "hierarquização"
+  ],
+  "correta": 3,
+  "explicacao": "Ela regula conselhos, conferências e repasses."
+ },
+ {
+  "id": "q40310",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Controle social",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "As conferências de saúde, em regra, reúnem-se a cada",
+  "alternativas": [
+   "integralidade",
+   "participação da comunidade",
+   "regionalização",
+   "universalidade",
+   "quatro anos"
+  ],
+  "correta": 4,
+  "explicacao": "As conferências avaliam e propõem diretrizes periodicamente.",
+  "imagem": "imagens/BOM-q40310.png"
+ },
+ {
+  "id": "q40311",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Controle social",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Nos conselhos de saúde, os usuários devem representar",
+  "alternativas": [
+   "metade dos membros",
+   "organizar o atendimento às urgências em rede integrada",
+   "pré-hospitalar móvel da rede de urgências",
+   "compartilhada entre União, estados e municípios",
+   "procedimentos especializados ambulatoriais e hospitalares de complexidade intermediária"
+  ],
+  "correta": 0,
+  "explicacao": "Usuários compõem 50% do conselho."
+ },
+ {
+  "id": "q40312",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Financiamento do SUS",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O financiamento do SUS é responsabilidade",
+  "alternativas": [
+   "urgência pré-hospitalar fixo",
+   "compartilhada entre União, estados e municípios",
+   "porta de entrada e coordenadora do cuidado",
+   "alta complexidade",
+   "atenção primária em saúde"
+  ],
+  "correta": 1,
+  "explicacao": "O custeio é tripartite."
+ },
+ {
+  "id": "q40313",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Níveis de atenção",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A Atenção Primária à Saúde caracteriza-se por ser, preferencialmente,",
+  "alternativas": [
+   "procedimentos especializados ambulatoriais e hospitalares de complexidade intermediária",
+   "organizar o atendimento às urgências em rede integrada",
+   "porta de entrada e coordenadora do cuidado",
+   "pré-hospitalar móvel da rede de urgências",
+   "estabilizar pacientes graves até transferência ou resolução local"
+  ],
+  "correta": 2,
+  "explicacao": "Ela ordena fluxos e coordena a rede.",
+  "imagem": "imagens/BOM-q40313.png"
+ },
+ {
+  "id": "q40314",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Níveis de atenção",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Serviços de média complexidade são aqueles que envolvem",
+  "alternativas": [
+   "atenção primária em saúde",
+   "urgência pré-hospitalar fixo",
+   "metade dos membros",
+   "procedimentos especializados ambulatoriais e hospitalares de complexidade intermediária",
+   "alta complexidade"
+  ],
+  "correta": 3,
+  "explicacao": "A média complexidade fica entre atenção primária e alta complexidade."
+ },
+ {
+  "id": "q40315",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Níveis de atenção",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "UTI, transplantes e procedimentos de alta tecnologia exemplificam",
+  "alternativas": [
+   "estabilizar pacientes graves até transferência ou resolução local",
+   "compartilhada entre União, estados e municípios",
+   "organizar o atendimento às urgências em rede integrada",
+   "pré-hospitalar móvel da rede de urgências",
+   "alta complexidade"
+  ],
+  "correta": 4,
+  "explicacao": "São serviços de maior densidade tecnológica."
+ },
+ {
+  "id": "q40316",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Política de Urgências",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A Política Nacional de Atenção às Urgências busca, sobretudo,",
+  "alternativas": [
+   "organizar o atendimento às urgências em rede integrada",
+   "porta de entrada e coordenadora do cuidado",
+   "atenção primária em saúde",
+   "urgência pré-hospitalar fixo",
+   "metade dos membros"
+  ],
+  "correta": 0,
+  "explicacao": "Ela estrutura a Rede de Atenção às Urgências.",
+  "imagem": "imagens/BOM-q40316.png"
+ },
+ {
+  "id": "q40317",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Rede de Urgências",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Na Rede de Atenção às Urgências, ações de promoção, prevenção e vigilância vinculam-se principalmente à",
+  "alternativas": [
+   "pré-hospitalar móvel da rede de urgências",
+   "atenção primária em saúde",
+   "estabilizar pacientes graves até transferência ou resolução local",
+   "compartilhada entre União, estados e municípios",
+   "procedimentos especializados ambulatoriais e hospitalares de complexidade intermediária"
+  ],
+  "correta": 1,
+  "explicacao": "A atenção primária também previne agravos."
+ },
+ {
+  "id": "q40318",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Rede de Urgências",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O SAMU 192 corresponde ao componente",
+  "alternativas": [
+   "metade dos membros",
+   "porta de entrada e coordenadora do cuidado",
+   "pré-hospitalar móvel da rede de urgências",
+   "alta complexidade",
+   "urgência pré-hospitalar fixo"
+  ],
+  "correta": 2,
+  "explicacao": "O SAMU atende antes da chegada ao hospital."
+ },
+ {
+  "id": "q40319",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Rede de Urgências",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "As Unidades de Pronto Atendimento (UPA) são serviços de",
+  "alternativas": [
+   "procedimentos especializados ambulatoriais e hospitalares de complexidade intermediária",
+   "organizar o atendimento às urgências em rede integrada",
+   "estabilizar pacientes graves até transferência ou resolução local",
+   "urgência pré-hospitalar fixo",
+   "compartilhada entre União, estados e municípios"
+  ],
+  "correta": 3,
+  "explicacao": "UPA acolhe urgências e estabiliza pacientes.",
+  "imagem": "imagens/BOM-q40319.png"
+ },
+ {
+  "id": "q40320",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Rede de Urgências",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A sala de estabilização destina-se a",
+  "alternativas": [
+   "atenção primária em saúde",
+   "metade dos membros",
+   "porta de entrada e coordenadora do cuidado",
+   "alta complexidade",
+   "estabilizar pacientes graves até transferência ou resolução local"
+  ],
+  "correta": 4,
+  "explicacao": "Ela apoia locais sem hospital de referência imediato."
+ },
+ {
+  "id": "q40321",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Rede de Urgências",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O componente hospitalar da Rede de Atenção às Urgências deve garantir",
+  "alternativas": [
+   "retaguarda para pacientes graves e continuidade do cuidado",
+   "continuidade do cuidado após a fase aguda",
+   "condutor socorrista e técnico ou auxiliar de enfermagem",
+   "chegar rapidamente e iniciar o atendimento até a ambulância",
+   "acolhimento, escuta qualificada e protagonismo dos sujeitos"
+  ],
+  "correta": 0,
+  "explicacao": "Hospitais recebem casos regulados e graves."
+ },
+ {
+  "id": "q40322",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Rede de Urgências",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A atenção domiciliar na rede de urgências contribui para",
+  "alternativas": [
+   "médico, enfermeiro e condutor socorrista",
+   "continuidade do cuidado após a fase aguda",
+   "distância, gravidade ou acesso tornam o meio aéreo mais adequado",
+   "priorizar o atendimento conforme gravidade, e não apenas ordem de chegada",
+   "avaliar gravidade, orientar e definir o recurso e destino adequados"
+  ],
+  "correta": 1,
+  "explicacao": "Ela apoia desospitalização segura.",
+  "imagem": "imagens/BOM-q40322.png"
+ },
+ {
+  "id": "q40323",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Regulação médica",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A regulação médica das urgências tem como função central",
+  "alternativas": [
+   "acolhimento, escuta qualificada e protagonismo dos sujeitos",
+   "organizar espaços de forma acolhedora, segura e funcional",
+   "avaliar gravidade, orientar e definir o recurso e destino adequados",
+   "condutor socorrista e técnico ou auxiliar de enfermagem",
+   "chegar rapidamente e iniciar o atendimento até a ambulância"
+  ],
+  "correta": 2,
+  "explicacao": "O médico regulador ordena a resposta."
+ },
+ {
+  "id": "q40324",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "SAMU",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Uma Unidade de Suporte Básico (USB) é tripulada, em regra, por",
+  "alternativas": [
+   "retaguarda para pacientes graves e continuidade do cuidado",
+   "médico, enfermeiro e condutor socorrista",
+   "distância, gravidade ou acesso tornam o meio aéreo mais adequado",
+   "condutor socorrista e técnico ou auxiliar de enfermagem",
+   "priorizar o atendimento conforme gravidade, e não apenas ordem de chegada"
+  ],
+  "correta": 3,
+  "explicacao": "A USB presta suporte básico de vida."
+ },
+ {
+  "id": "q40325",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "SAMU",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Uma Unidade de Suporte Avançado (USA) conta, em regra, com",
+  "alternativas": [
+   "chegar rapidamente e iniciar o atendimento até a ambulância",
+   "acolhimento, escuta qualificada e protagonismo dos sujeitos",
+   "organizar espaços de forma acolhedora, segura e funcional",
+   "continuidade do cuidado após a fase aguda",
+   "médico, enfermeiro e condutor socorrista"
+  ],
+  "correta": 4,
+  "explicacao": "A USA presta suporte avançado de vida.",
+  "imagem": "imagens/BOM-q40325.png"
+ },
+ {
+  "id": "q40326",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "SAMU",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A motolância no SAMU é útil principalmente para",
+  "alternativas": [
+   "chegar rapidamente e iniciar o atendimento até a ambulância",
+   "priorizar o atendimento conforme gravidade, e não apenas ordem de chegada",
+   "retaguarda para pacientes graves e continuidade do cuidado",
+   "avaliar gravidade, orientar e definir o recurso e destino adequados",
+   "distância, gravidade ou acesso tornam o meio aéreo mais adequado"
+  ],
+  "correta": 0,
+  "explicacao": "Ela reduz tempo de primeira resposta."
+ },
+ {
+  "id": "q40327",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "SAMU",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O transporte aeromédico é indicado quando",
+  "alternativas": [
+   "continuidade do cuidado após a fase aguda",
+   "distância, gravidade ou acesso tornam o meio aéreo mais adequado",
+   "condutor socorrista e técnico ou auxiliar de enfermagem",
+   "acolhimento, escuta qualificada e protagonismo dos sujeitos",
+   "organizar espaços de forma acolhedora, segura e funcional"
+  ],
+  "correta": 1,
+  "explicacao": "Deve ser regulado e seguro."
+ },
+ {
+  "id": "q40328",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Humanização",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A Política Nacional de Humanização valoriza, entre outros aspectos",
+  "alternativas": [
+   "médico, enfermeiro e condutor socorrista",
+   "priorizar o atendimento conforme gravidade, e não apenas ordem de chegada",
+   "acolhimento, escuta qualificada e protagonismo dos sujeitos",
+   "retaguarda para pacientes graves e continuidade do cuidado",
+   "avaliar gravidade, orientar e definir o recurso e destino adequados"
+  ],
+  "correta": 2,
+  "explicacao": "Humanização qualifica relações e gestão.",
+  "imagem": "imagens/BOM-q40328.png"
+ },
+ {
+  "id": "q40329",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Humanização",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O acolhimento com classificação de risco serve para",
+  "alternativas": [
+   "organizar espaços de forma acolhedora, segura e funcional",
+   "continuidade do cuidado após a fase aguda",
+   "condutor socorrista e técnico ou auxiliar de enfermagem",
+   "priorizar o atendimento conforme gravidade, e não apenas ordem de chegada",
+   "chegar rapidamente e iniciar o atendimento até a ambulância"
+  ],
+  "correta": 3,
+  "explicacao": "A prioridade é clínica."
+ },
+ {
+  "id": "q40330",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Humanização",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Na humanização, ambiência significa",
+  "alternativas": [
+   "avaliar gravidade, orientar e definir o recurso e destino adequados",
+   "médico, enfermeiro e condutor socorrista",
+   "distância, gravidade ou acesso tornam o meio aéreo mais adequado",
+   "retaguarda para pacientes graves e continuidade do cuidado",
+   "organizar espaços de forma acolhedora, segura e funcional"
+  ],
+  "correta": 4,
+  "explicacao": "Ambiência considera conforto e privacidade."
+ },
+ {
+  "id": "q40331",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Redes de atenção",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Redes de Atenção à Saúde são arranjos que buscam",
+  "alternativas": [
+   "integrar serviços para cuidado contínuo e coordenado",
+   "vigilância sanitária",
+   "saúde do trabalhador",
+   "fluxos assistenciais para condições ou populações prioritárias",
+   "prevenir, controlar riscos e promover saúde da população"
+  ],
+  "correta": 0,
+  "explicacao": "RAS superam fragmentação assistencial.",
+  "imagem": "imagens/BOM-q40331.png"
+ },
+ {
+  "id": "q40332",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Redes de atenção",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Linhas de cuidado organizam",
+  "alternativas": [
+   "serviços privados contratados ou conveniados",
+   "fluxos assistenciais para condições ou populações prioritárias",
+   "alimentação, moradia, saneamento, trabalho e renda",
+   "vigilância epidemiológica",
+   "assistência farmacêutica"
+  ],
+  "correta": 1,
+  "explicacao": "Elas definem percursos na rede."
+ },
+ {
+  "id": "q40333",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Lei 8.080/1990",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Entre os determinantes e condicionantes da saúde estão",
+  "alternativas": [
+   "prevenir, controlar riscos e promover saúde da população",
+   "vigilância sanitária",
+   "alimentação, moradia, saneamento, trabalho e renda",
+   "saúde do trabalhador",
+   "secretaria municipal de saúde"
+  ],
+  "correta": 2,
+  "explicacao": "Saúde depende de condições de vida."
+ },
+ {
+  "id": "q40334",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Vigilância em saúde",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A vigilância em saúde atua para",
+  "alternativas": [
+   "assistência farmacêutica",
+   "serviços privados contratados ou conveniados",
+   "integrar serviços para cuidado contínuo e coordenado",
+   "prevenir, controlar riscos e promover saúde da população",
+   "vigilância epidemiológica"
+  ],
+  "correta": 3,
+  "explicacao": "Ela integra vigilâncias e promoção.",
+  "imagem": "imagens/BOM-q40334.png"
+ },
+ {
+  "id": "q40335",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Vigilância epidemiológica",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Notificar doenças de notificação compulsória é ação típica da",
+  "alternativas": [
+   "secretaria municipal de saúde",
+   "fluxos assistenciais para condições ou populações prioritárias",
+   "vigilância sanitária",
+   "saúde do trabalhador",
+   "vigilância epidemiológica"
+  ],
+  "correta": 4,
+  "explicacao": "Ela monitora ocorrência de doenças e agravos."
+ },
+ {
+  "id": "q40336",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Vigilância sanitária",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Fiscalizar alimentos, medicamentos e serviços de interesse à saúde é papel da",
+  "alternativas": [
+   "vigilância sanitária",
+   "alimentação, moradia, saneamento, trabalho e renda",
+   "assistência farmacêutica",
+   "serviços privados contratados ou conveniados",
+   "integrar serviços para cuidado contínuo e coordenado"
+  ],
+  "correta": 0,
+  "explicacao": "Ela controla riscos sanitários."
+ },
+ {
+  "id": "q40337",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Assistência farmacêutica",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Garantir acesso a medicamentos essenciais no SUS relaciona-se à",
+  "alternativas": [
+   "saúde do trabalhador",
+   "assistência farmacêutica",
+   "secretaria municipal de saúde",
+   "fluxos assistenciais para condições ou populações prioritárias",
+   "prevenir, controlar riscos e promover saúde da população"
+  ],
+  "correta": 1,
+  "explicacao": "Ela envolve seleção, aquisição e dispensação.",
+  "imagem": "imagens/BOM-q40337.png"
+ },
+ {
+  "id": "q40338",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Saúde do trabalhador",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Prevenir agravos relacionados ao trabalho e assistir trabalhadores é campo da",
+  "alternativas": [
+   "integrar serviços para cuidado contínuo e coordenado",
+   "alimentação, moradia, saneamento, trabalho e renda",
+   "saúde do trabalhador",
+   "vigilância epidemiológica",
+   "serviços privados contratados ou conveniados"
+  ],
+  "correta": 2,
+  "explicacao": "É área prevista no SUS."
+ },
+ {
+  "id": "q40339",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Organização do SUS",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Quando serviços públicos são insuficientes, o SUS pode recorrer, de forma complementar, a",
+  "alternativas": [
+   "prevenir, controlar riscos e promover saúde da população",
+   "vigilância sanitária",
+   "secretaria municipal de saúde",
+   "serviços privados contratados ou conveniados",
+   "fluxos assistenciais para condições ou populações prioritárias"
+  ],
+  "correta": 3,
+  "explicacao": "A participação privada é complementar."
+ },
+ {
+  "id": "q40340",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Gestão do SUS",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "No âmbito municipal, a gestão do SUS cabe, em regra, à",
+  "alternativas": [
+   "assistência farmacêutica",
+   "integrar serviços para cuidado contínuo e coordenado",
+   "alimentação, moradia, saneamento, trabalho e renda",
+   "vigilância epidemiológica",
+   "secretaria municipal de saúde"
+  ],
+  "correta": 4,
+  "explicacao": "O município executa grande parte das ações locais.",
+  "imagem": "imagens/BOM-q40340.png"
+ },
+ {
+  "id": "q40341",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Gestão do SUS",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "No âmbito estadual, a coordenação do SUS cabe, em regra, à",
+  "alternativas": [
+   "secretaria estadual de saúde",
+   "Ministério da Saúde",
+   "estadual, entre estado e municípios",
+   "atendimento rápido para evitar agravamento ou risco",
+   "acolher, estabilizar e encaminhar de forma regulada quando necessário"
+  ],
+  "correta": 0,
+  "explicacao": "Estados coordenam redes regionais."
+ },
+ {
+  "id": "q40342",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Gestão do SUS",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "No âmbito federal, a gestão nacional do SUS cabe ao",
+  "alternativas": [
+   "uma única autoridade gestora do SUS",
+   "Ministério da Saúde",
+   "risco iminente à vida ou sofrimento intenso",
+   "comunicação prévia, regulação e condições clínicas e de transporte adequadas",
+   "União, estados e municípios"
+  ],
+  "correta": 1,
+  "explicacao": "A União formula políticas e coordena nacionalmente."
+ },
+ {
+  "id": "q40343",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Pactuação interfederativa",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A Comissão Intergestores Tripartite reúne representantes de",
+  "alternativas": [
+   "acolher, estabilizar e encaminhar de forma regulada quando necessário",
+   "intervenção precoce melhora desfechos em condições tempo-dependentes",
+   "União, estados e municípios",
+   "estadual, entre estado e municípios",
+   "atendimento rápido para evitar agravamento ou risco"
+  ],
+  "correta": 2,
+  "explicacao": "A CIT pactua nacionalmente.",
+  "imagem": "imagens/BOM-q40343.png"
+ },
+ {
+  "id": "q40344",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Pactuação interfederativa",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A Comissão Intergestores Bipartite atua no âmbito",
+  "alternativas": [
+   "secretaria estadual de saúde",
+   "uma única autoridade gestora do SUS",
+   "risco iminente à vida ou sofrimento intenso",
+   "estadual, entre estado e municípios",
+   "comunicação prévia, regulação e condições clínicas e de transporte adequadas"
+  ],
+  "correta": 3,
+  "explicacao": "A CIB pactua no estado."
+ },
+ {
+  "id": "q40345",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Organização do SUS",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O comando único significa que, em cada esfera de governo, deve haver",
+  "alternativas": [
+   "atendimento rápido para evitar agravamento ou risco",
+   "acolher, estabilizar e encaminhar de forma regulada quando necessário",
+   "intervenção precoce melhora desfechos em condições tempo-dependentes",
+   "Ministério da Saúde",
+   "uma única autoridade gestora do SUS"
+  ],
+  "correta": 4,
+  "explicacao": "Evita comandos paralelos."
+ },
+ {
+  "id": "q40346",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Urgências",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Urgência pode ser entendida como situação que exige",
+  "alternativas": [
+   "atendimento rápido para evitar agravamento ou risco",
+   "comunicação prévia, regulação e condições clínicas e de transporte adequadas",
+   "secretaria estadual de saúde",
+   "União, estados e municípios",
+   "risco iminente à vida ou sofrimento intenso"
+  ],
+  "correta": 0,
+  "explicacao": "Há necessidade de resposta ágil.",
+  "imagem": "imagens/BOM-q40346.png"
+ },
+ {
+  "id": "q40347",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Urgências",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Emergência envolve, tipicamente,",
+  "alternativas": [
+   "Ministério da Saúde",
+   "risco iminente à vida ou sofrimento intenso",
+   "estadual, entre estado e municípios",
+   "acolher, estabilizar e encaminhar de forma regulada quando necessário",
+   "intervenção precoce melhora desfechos em condições tempo-dependentes"
+  ],
+  "correta": 1,
+  "explicacao": "Exige intervenção imediata."
+ },
+ {
+  "id": "q40348",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Urgências",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em situação de urgência, a conduta dos serviços deve ser",
+  "alternativas": [
+   "uma única autoridade gestora do SUS",
+   "comunicação prévia, regulação e condições clínicas e de transporte adequadas",
+   "acolher, estabilizar e encaminhar de forma regulada quando necessário",
+   "secretaria estadual de saúde",
+   "União, estados e municípios"
+  ],
+  "correta": 2,
+  "explicacao": "Não se deve negar acolhimento inicial."
+ },
+ {
+  "id": "q40349",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Regulação",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Transferência inter-hospitalar segura pressupõe",
+  "alternativas": [
+   "intervenção precoce melhora desfechos em condições tempo-dependentes",
+   "Ministério da Saúde",
+   "estadual, entre estado e municípios",
+   "comunicação prévia, regulação e condições clínicas e de transporte adequadas",
+   "atendimento rápido para evitar agravamento ou risco"
+  ],
+  "correta": 3,
+  "explicacao": "Destino deve estar ciente e preparado.",
+  "imagem": "imagens/BOM-q40349.png"
+ },
+ {
+  "id": "q40350",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Urgências",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Reduzir o tempo-resposta no SAMU é importante porque",
+  "alternativas": [
+   "União, estados e municípios",
+   "uma única autoridade gestora do SUS",
+   "risco iminente à vida ou sofrimento intenso",
+   "secretaria estadual de saúde",
+   "intervenção precoce melhora desfechos em condições tempo-dependentes"
+  ],
+  "correta": 4,
+  "explicacao": "Tempo é crítico em PCR, AVC e trauma."
+ },
+ {
+  "id": "q40351",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Educação permanente",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Educação permanente das equipes de urgência serve para",
+  "alternativas": [
+   "atualizar práticas a partir dos problemas reais do trabalho",
+   "ampliar responsabilidade dos municípios na gestão e execução local",
+   "192",
+   "padronizar condutas seguras e baseadas em evidências",
+   "equidade na priorização por necessidade"
+  ],
+  "correta": 0,
+  "explicacao": "Aprendizagem é contínua e contextualizada."
+ },
+ {
+  "id": "q40352",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Protocolos",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Protocolos assistenciais em urgência têm a finalidade de",
+  "alternativas": [
+   "humanização",
+   "padronizar condutas seguras e baseadas em evidências",
+   "continuidade do cuidado",
+   "contribuição previdenciária ou vínculo empregatício",
+   "deliberativo e permanente"
+  ],
+  "correta": 1,
+  "explicacao": "Protocolos reduzem variação insegura.",
+  "imagem": "imagens/BOM-q40352.png"
+ },
+ {
+  "id": "q40353",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Integralidade",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Após estabilizar uma urgência, garantir seguimento na rede expressa",
+  "alternativas": [
+   "equidade na priorização por necessidade",
+   "ampliar responsabilidade dos municípios na gestão e execução local",
+   "continuidade do cuidado",
+   "192",
+   "apoiar resposta a desastres e emergências em saúde pública"
+  ],
+  "correta": 2,
+  "explicacao": "O cuidado não termina na emergência."
+ },
+ {
+  "id": "q40354",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Equidade",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Priorizar ambulância para paciente com maior gravidade, mesmo que chamado depois, expressa",
+  "alternativas": [
+   "deliberativo e permanente",
+   "humanização",
+   "atualizar práticas a partir dos problemas reais do trabalho",
+   "equidade na priorização por necessidade",
+   "contribuição previdenciária ou vínculo empregatício"
+  ],
+  "correta": 3,
+  "explicacao": "A gravidade orienta prioridade."
+ },
+ {
+  "id": "q40355",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Universalidade",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O acesso ao SUS não depende de",
+  "alternativas": [
+   "apoiar resposta a desastres e emergências em saúde pública",
+   "padronizar condutas seguras e baseadas em evidências",
+   "ampliar responsabilidade dos municípios na gestão e execução local",
+   "192",
+   "contribuição previdenciária ou vínculo empregatício"
+  ],
+  "correta": 4,
+  "explicacao": "O SUS é universal e gratuito no acesso.",
+  "imagem": "imagens/BOM-q40355.png"
+ },
+ {
+  "id": "q40356",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Descentralização",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Municipalização da saúde significa",
+  "alternativas": [
+   "ampliar responsabilidade dos municípios na gestão e execução local",
+   "continuidade do cuidado",
+   "deliberativo e permanente",
+   "humanização",
+   "atualizar práticas a partir dos problemas reais do trabalho"
+  ],
+  "correta": 0,
+  "explicacao": "É expressão da descentralização."
+ },
+ {
+  "id": "q40357",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Controle social",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Conselhos de saúde têm caráter",
+  "alternativas": [
+   "192",
+   "deliberativo e permanente",
+   "apoiar resposta a desastres e emergências em saúde pública",
+   "padronizar condutas seguras e baseadas em evidências",
+   "equidade na priorização por necessidade"
+  ],
+  "correta": 1,
+  "explicacao": "Eles participam da formulação e fiscalização."
+ },
+ {
+  "id": "q40358",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Política de Urgências",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O número nacional de acionamento do SAMU é",
+  "alternativas": [
+   "atualizar práticas a partir dos problemas reais do trabalho",
+   "continuidade do cuidado",
+   "192",
+   "contribuição previdenciária ou vínculo empregatício",
+   "humanização"
+  ],
+  "correta": 2,
+  "explicacao": "SAMU é acionado pelo 192.",
+  "imagem": "imagens/BOM-q40358.png"
+ },
+ {
+  "id": "q40359",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Humanização",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Valorizar trabalhadores da saúde, com gestão participativa, é diretriz da",
+  "alternativas": [
+   "equidade na priorização por necessidade",
+   "ampliar responsabilidade dos municípios na gestão e execução local",
+   "apoiar resposta a desastres e emergências em saúde pública",
+   "humanização",
+   "padronizar condutas seguras e baseadas em evidências"
+  ],
+  "correta": 3,
+  "explicacao": "Humanização inclui quem cuida."
+ },
+ {
+  "id": "q40360",
+  "materia": "SUS e Políticas de Saúde",
+  "assunto": "Rede de Urgências",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Força Nacional do SUS pode ser acionada para",
+  "alternativas": [
+   "deliberativo e permanente",
+   "atualizar práticas a partir dos problemas reais do trabalho",
+   "continuidade do cuidado",
+   "contribuição previdenciária ou vínculo empregatício",
+   "apoiar resposta a desastres e emergências em saúde pública"
+  ],
+  "correta": 4,
+  "explicacao": "Ela reforça capacidade de resposta."
+ },
+ {
+  "id": "q40361",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Segurança de cena",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Antes de abordar a vítima, a primeira providência da equipe é",
+  "alternativas": [
+   "avaliar a segurança da cena",
+   "manter distância segura e acionar apoio especializado",
+   "via aérea com proteção da coluna cervical",
+   "circulação com controle de hemorragias",
+   "exposição e controle do ambiente"
+  ],
+  "correta": 0,
+  "explicacao": "Sem segurança, a equipe vira vítima.",
+  "imagem": "imagens/BOM-q40361.png"
+ },
+ {
+  "id": "q40362",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Segurança de cena",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em cena com risco de incêndio ou explosão, a equipe deve",
+  "alternativas": [
+   "respiração e ventilação",
+   "manter distância segura e acionar apoio especializado",
+   "avaliação neurológica rápida",
+   "após tratar ameaças imediatas à vida na avaliação primária",
+   "controlada imediatamente"
+  ],
+  "correta": 1,
+  "explicacao": "Não entrar em área insegura."
+ },
+ {
+  "id": "q40363",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Avaliação primária",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Na avaliação primária do trauma, hemorragia externa exsanguinante deve ser",
+  "alternativas": [
+   "exposição e controle do ambiente",
+   "suspeitar lesões ocultas e gravidade",
+   "controlada imediatamente",
+   "via aérea com proteção da coluna cervical",
+   "circulação com controle de hemorragias"
+  ],
+  "correta": 2,
+  "explicacao": "Hemorragia maciça mata rapidamente."
+ },
+ {
+  "id": "q40364",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Avaliação primária",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Na sequência XABCDE, a letra A corresponde a",
+  "alternativas": [
+   "avaliar a segurança da cena",
+   "respiração e ventilação",
+   "avaliação neurológica rápida",
+   "via aérea com proteção da coluna cervical",
+   "após tratar ameaças imediatas à vida na avaliação primária"
+  ],
+  "correta": 3,
+  "explicacao": "A é airway com cuidado cervical.",
+  "imagem": "imagens/BOM-q40364.png"
+ },
+ {
+  "id": "q40365",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Avaliação primária",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Na sequência XABCDE, a letra B corresponde a",
+  "alternativas": [
+   "circulação com controle de hemorragias",
+   "exposição e controle do ambiente",
+   "suspeitar lesões ocultas e gravidade",
+   "manter distância segura e acionar apoio especializado",
+   "respiração e ventilação"
+  ],
+  "correta": 4,
+  "explicacao": "B avalia breathing."
+ },
+ {
+  "id": "q40366",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Avaliação primária",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Na sequência XABCDE, a letra C corresponde a",
+  "alternativas": [
+   "circulação com controle de hemorragias",
+   "após tratar ameaças imediatas à vida na avaliação primária",
+   "avaliar a segurança da cena",
+   "controlada imediatamente",
+   "avaliação neurológica rápida"
+  ],
+  "correta": 0,
+  "explicacao": "C avalia perfusão e sangramento."
+ },
+ {
+  "id": "q40367",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Avaliação primária",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Na sequência XABCDE, a letra D corresponde a",
+  "alternativas": [
+   "manter distância segura e acionar apoio especializado",
+   "avaliação neurológica rápida",
+   "via aérea com proteção da coluna cervical",
+   "exposição e controle do ambiente",
+   "suspeitar lesões ocultas e gravidade"
+  ],
+  "correta": 1,
+  "explicacao": "D avalia déficit neurológico.",
+  "imagem": "imagens/BOM-q40367.png"
+ },
+ {
+  "id": "q40368",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Avaliação primária",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Na sequência XABCDE, a letra E corresponde a",
+  "alternativas": [
+   "respiração e ventilação",
+   "após tratar ameaças imediatas à vida na avaliação primária",
+   "exposição e controle do ambiente",
+   "avaliar a segurança da cena",
+   "controlada imediatamente"
+  ],
+  "correta": 2,
+  "explicacao": "E expõe e previne hipotermia."
+ },
+ {
+  "id": "q40369",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Avaliação secundária",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A avaliação secundária é realizada",
+  "alternativas": [
+   "suspeitar lesões ocultas e gravidade",
+   "manter distância segura e acionar apoio especializado",
+   "via aérea com proteção da coluna cervical",
+   "após tratar ameaças imediatas à vida na avaliação primária",
+   "circulação com controle de hemorragias"
+  ],
+  "correta": 3,
+  "explicacao": "Secundária detalha história e exame."
+ },
+ {
+  "id": "q40370",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Avaliação secundária",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Na história do trauma, mecanismo da lesão ajuda a",
+  "alternativas": [
+   "controlada imediatamente",
+   "respiração e ventilação",
+   "avaliação neurológica rápida",
+   "avaliar a segurança da cena",
+   "suspeitar lesões ocultas e gravidade"
+  ],
+  "correta": 4,
+  "explicacao": "Energia do trauma orienta busca de lesões.",
+  "imagem": "imagens/BOM-q40370.png"
+ },
+ {
+  "id": "q40371",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "RCP",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A parada cardiorrespiratória no adulto é reconhecida, em conceito, por",
+  "alternativas": [
+   "inconsciência e ausência de respiração normal",
+   "minimizadas ao máximo",
+   "centro do tórax, metade inferior do esterno",
+   "acionar ajuda e providenciar DEA sem atrasar compressões",
+   "5 a 6 centímetros"
+  ],
+  "correta": 0,
+  "explicacao": "Respiração agônica não é normal."
+ },
+ {
+  "id": "q40372",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "RCP",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Ao reconhecer possível PCR, deve-se",
+  "alternativas": [
+   "monitorar, manter via aérea e aguardar/transporte regulado",
+   "acionar ajuda e providenciar DEA sem atrasar compressões",
+   "100 a 120 por minuto",
+   "retorno completo do tórax",
+   "30 compressões para 2 ventilações"
+  ],
+  "correta": 1,
+  "explicacao": "Ajuda e DEA são precoces."
+ },
+ {
+  "id": "q40373",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "RCP",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A frequência das compressões torácicas em adultos deve ser de",
+  "alternativas": [
+   "5 a 6 centímetros",
+   "minimizadas ao máximo",
+   "100 a 120 por minuto",
+   "centro do tórax, metade inferior do esterno",
+   "superfície firme sob a vítima"
+  ],
+  "correta": 2,
+  "explicacao": "Frequência adequada mantém perfusão.",
+  "imagem": "imagens/BOM-q40373.png"
+ },
+ {
+  "id": "q40374",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "RCP",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A profundidade das compressões em adultos deve ser de",
+  "alternativas": [
+   "30 compressões para 2 ventilações",
+   "monitorar, manter via aérea e aguardar/transporte regulado",
+   "inconsciência e ausência de respiração normal",
+   "5 a 6 centímetros",
+   "retorno completo do tórax"
+  ],
+  "correta": 3,
+  "explicacao": "Compressão eficaz comprime o coração."
+ },
+ {
+  "id": "q40375",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "RCP",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Entre compressões, é importante permitir",
+  "alternativas": [
+   "superfície firme sob a vítima",
+   "acionar ajuda e providenciar DEA sem atrasar compressões",
+   "minimizadas ao máximo",
+   "centro do tórax, metade inferior do esterno",
+   "retorno completo do tórax"
+  ],
+  "correta": 4,
+  "explicacao": "Retorno completo favorece enchimento cardíaco."
+ },
+ {
+  "id": "q40376",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "RCP",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Durante a RCP, interrupções das compressões devem ser",
+  "alternativas": [
+   "minimizadas ao máximo",
+   "100 a 120 por minuto",
+   "30 compressões para 2 ventilações",
+   "monitorar, manter via aérea e aguardar/transporte regulado",
+   "inconsciência e ausência de respiração normal"
+  ],
+  "correta": 0,
+  "explicacao": "Pausas reduzem perfusão coronária.",
+  "imagem": "imagens/BOM-q40376.png"
+ },
+ {
+  "id": "q40377",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "RCP",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Sem via aérea avançada, a relação compressão-ventilação no adulto é",
+  "alternativas": [
+   "centro do tórax, metade inferior do esterno",
+   "30 compressões para 2 ventilações",
+   "superfície firme sob a vítima",
+   "acionar ajuda e providenciar DEA sem atrasar compressões",
+   "5 a 6 centímetros"
+  ],
+  "correta": 1,
+  "explicacao": "Relação clássica do SBV adulto."
+ },
+ {
+  "id": "q40378",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "RCP",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O local das compressões no adulto é",
+  "alternativas": [
+   "inconsciência e ausência de respiração normal",
+   "100 a 120 por minuto",
+   "centro do tórax, metade inferior do esterno",
+   "retorno completo do tórax",
+   "monitorar, manter via aérea e aguardar/transporte regulado"
+  ],
+  "correta": 2,
+  "explicacao": "Posição correta evita lesões e é eficaz."
+ },
+ {
+  "id": "q40379",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "RCP",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Se a vítima retoma respiração normal e pulso, a conduta é",
+  "alternativas": [
+   "5 a 6 centímetros",
+   "minimizadas ao máximo",
+   "superfície firme sob a vítima",
+   "monitorar, manter via aérea e aguardar/transporte regulado",
+   "acionar ajuda e providenciar DEA sem atrasar compressões"
+  ],
+  "correta": 3,
+  "explicacao": "Reavaliar continuamente após ROSC.",
+  "imagem": "imagens/BOM-q40379.png"
+ },
+ {
+  "id": "q40380",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "RCP",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Compressões de qualidade exigem, além de frequência e profundidade",
+  "alternativas": [
+   "30 compressões para 2 ventilações",
+   "inconsciência e ausência de respiração normal",
+   "100 a 120 por minuto",
+   "retorno completo do tórax",
+   "superfície firme sob a vítima"
+  ],
+  "correta": 4,
+  "explicacao": "Superfície mole reduz eficácia."
+ },
+ {
+  "id": "q40381",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "DEA",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Ao chegar o DEA, a primeira ação é",
+  "alternativas": [
+   "ligar o aparelho e seguir suas instruções",
+   "afastar-se e não tocar a vítima",
+   "retomar compressões torácicas",
+   "iniciar RCP e verificar boca antes de ventilar",
+   "dois dedos ou técnica dos dois polegares, conforme contexto"
+  ],
+  "correta": 0,
+  "explicacao": "DEA orienta análise e choque."
+ },
+ {
+  "id": "q40382",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "DEA",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Durante análise do ritmo pelo DEA, todos devem",
+  "alternativas": [
+   "compressões abdominais (manobra de Heimlich)",
+   "afastar-se e não tocar a vítima",
+   "um terço do diâmetro anteroposterior do tórax",
+   "tapas nas costas e compressões torácicas alternados",
+   "confirmar que ninguém toca a vítima"
+  ],
+  "correta": 1,
+  "explicacao": "Contato interfere na análise.",
+  "imagem": "imagens/BOM-q40382.png"
+ },
+ {
+  "id": "q40383",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "DEA",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Antes de aplicar choque do DEA, deve-se",
+  "alternativas": [
+   "dois dedos ou técnica dos dois polegares, conforme contexto",
+   "garantir oxigenação e ventilação eficazes",
+   "confirmar que ninguém toca a vítima",
+   "retomar compressões torácicas",
+   "iniciar RCP e verificar boca antes de ventilar"
+  ],
+  "correta": 2,
+  "explicacao": "Segurança de todos é obrigatória."
+ },
+ {
+  "id": "q40384",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "DEA",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Imediatamente após o choque do DEA, deve-se",
+  "alternativas": [
+   "ligar o aparelho e seguir suas instruções",
+   "compressões abdominais (manobra de Heimlich)",
+   "um terço do diâmetro anteroposterior do tórax",
+   "retomar compressões torácicas",
+   "tapas nas costas e compressões torácicas alternados"
+  ],
+  "correta": 3,
+  "explicacao": "Não perder tempo checando pulso."
+ },
+ {
+  "id": "q40385",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Engasgo",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Adulto consciente com obstrução grave de via aérea deve receber",
+  "alternativas": [
+   "iniciar RCP e verificar boca antes de ventilar",
+   "dois dedos ou técnica dos dois polegares, conforme contexto",
+   "garantir oxigenação e ventilação eficazes",
+   "afastar-se e não tocar a vítima",
+   "compressões abdominais (manobra de Heimlich)"
+  ],
+  "correta": 4,
+  "explicacao": "Heimlich expulsa corpo estranho.",
+  "imagem": "imagens/BOM-q40385.png"
+ },
+ {
+  "id": "q40386",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Engasgo",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Se a vítima de engasgo fica inconsciente, deve-se",
+  "alternativas": [
+   "iniciar RCP e verificar boca antes de ventilar",
+   "tapas nas costas e compressões torácicas alternados",
+   "ligar o aparelho e seguir suas instruções",
+   "confirmar que ninguém toca a vítima",
+   "um terço do diâmetro anteroposterior do tórax"
+  ],
+  "correta": 0,
+  "explicacao": "Inconsciência muda conduta."
+ },
+ {
+  "id": "q40387",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "RCP pediátrica",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em crianças, a profundidade das compressões deve ser de cerca de",
+  "alternativas": [
+   "afastar-se e não tocar a vítima",
+   "um terço do diâmetro anteroposterior do tórax",
+   "retomar compressões torácicas",
+   "dois dedos ou técnica dos dois polegares, conforme contexto",
+   "garantir oxigenação e ventilação eficazes"
+  ],
+  "correta": 1,
+  "explicacao": "Profundidade proporcional ao tamanho."
+ },
+ {
+  "id": "q40388",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "RCP pediátrica",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em lactentes, compressões podem ser feitas com",
+  "alternativas": [
+   "compressões abdominais (manobra de Heimlich)",
+   "tapas nas costas e compressões torácicas alternados",
+   "dois dedos ou técnica dos dois polegares, conforme contexto",
+   "ligar o aparelho e seguir suas instruções",
+   "confirmar que ninguém toca a vítima"
+  ],
+  "correta": 2,
+  "explicacao": "Técnica adaptada ao lactente.",
+  "imagem": "imagens/BOM-q40388.png"
+ },
+ {
+  "id": "q40389",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Engasgo pediátrico",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Lactente consciente com obstrução grave deve receber",
+  "alternativas": [
+   "garantir oxigenação e ventilação eficazes",
+   "afastar-se e não tocar a vítima",
+   "retomar compressões torácicas",
+   "tapas nas costas e compressões torácicas alternados",
+   "iniciar RCP e verificar boca antes de ventilar"
+  ],
+  "correta": 3,
+  "explicacao": "Não usar Heimlich abdominal em lactente."
+ },
+ {
+  "id": "q40390",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "RCP pediátrica",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em PCR pediátrica por causa respiratória, é especialmente importante",
+  "alternativas": [
+   "confirmar que ninguém toca a vítima",
+   "compressões abdominais (manobra de Heimlich)",
+   "um terço do diâmetro anteroposterior do tórax",
+   "ligar o aparelho e seguir suas instruções",
+   "garantir oxigenação e ventilação eficazes"
+  ],
+  "correta": 4,
+  "explicacao": "Hipóxia é causa comum em crianças."
+ },
+ {
+  "id": "q40391",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Via aérea",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Manobra de elevação do queixo é usada para",
+  "alternativas": [
+   "abrir via aérea em vítima sem suspeita de trauma cervical",
+   "ofertar altas concentrações de oxigênio",
+   "saturação periférica de oxigênio",
+   "anteriorização da mandíbula sem hiperextender o pescoço",
+   "fratura de base de crânio"
+  ],
+  "correta": 0,
+  "explicacao": "Ela desloca língua da faringe.",
+  "imagem": "imagens/BOM-q40391.png"
+ },
+ {
+  "id": "q40392",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Via aérea",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Com suspeita de lesão cervical, a abertura da via aérea deve priorizar",
+  "alternativas": [
+   "cianose, agitação, dispneia e alteração de consciência",
+   "anteriorização da mandíbula sem hiperextender o pescoço",
+   "inconsciente e sem reflexo de vômito",
+   "secreção, sangue ou vômito obstruindo a passagem de ar",
+   "oxigênio em baixo fluxo a paciente que respira espontaneamente"
+  ],
+  "correta": 1,
+  "explicacao": "Protege coluna cervical."
+ },
+ {
+  "id": "q40393",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Via aérea",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A cânula orofaríngea é indicada em paciente",
+  "alternativas": [
+   "fratura de base de crânio",
+   "ofertar altas concentrações de oxigênio",
+   "inconsciente e sem reflexo de vômito",
+   "saturação periférica de oxigênio",
+   "vedação adequada da máscara e elevação visível do tórax"
+  ],
+  "correta": 2,
+  "explicacao": "Com reflexo, pode provocar vômito."
+ },
+ {
+  "id": "q40394",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Via aérea",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A cânula nasofaríngea exige cautela em suspeita de",
+  "alternativas": [
+   "oxigênio em baixo fluxo a paciente que respira espontaneamente",
+   "cianose, agitação, dispneia e alteração de consciência",
+   "abrir via aérea em vítima sem suspeita de trauma cervical",
+   "fratura de base de crânio",
+   "secreção, sangue ou vômito obstruindo a passagem de ar"
+  ],
+  "correta": 3,
+  "explicacao": "Pode agravar lesão.",
+  "imagem": "imagens/BOM-q40394.png"
+ },
+ {
+  "id": "q40395",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Via aérea",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Aspiração de via aérea deve ser feita quando há",
+  "alternativas": [
+   "vedação adequada da máscara e elevação visível do tórax",
+   "anteriorização da mandíbula sem hiperextender o pescoço",
+   "ofertar altas concentrações de oxigênio",
+   "saturação periférica de oxigênio",
+   "secreção, sangue ou vômito obstruindo a passagem de ar"
+  ],
+  "correta": 4,
+  "explicacao": "Via aérea limpa permite ventilar."
+ },
+ {
+  "id": "q40396",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Oxigenoterapia",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Máscara com reservatório é usada para",
+  "alternativas": [
+   "ofertar altas concentrações de oxigênio",
+   "inconsciente e sem reflexo de vômito",
+   "oxigênio em baixo fluxo a paciente que respira espontaneamente",
+   "cianose, agitação, dispneia e alteração de consciência",
+   "abrir via aérea em vítima sem suspeita de trauma cervical"
+  ],
+  "correta": 0,
+  "explicacao": "Reservatório eleva FiO2."
+ },
+ {
+  "id": "q40397",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Oxigenoterapia",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Cânula nasal é adequada para",
+  "alternativas": [
+   "saturação periférica de oxigênio",
+   "oxigênio em baixo fluxo a paciente que respira espontaneamente",
+   "vedação adequada da máscara e elevação visível do tórax",
+   "anteriorização da mandíbula sem hiperextender o pescoço",
+   "fratura de base de crânio"
+  ],
+  "correta": 1,
+  "explicacao": "É dispositivo de baixo fluxo.",
+  "imagem": "imagens/BOM-q40397.png"
+ },
+ {
+  "id": "q40398",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Oxigenoterapia",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O oxímetro de pulso mede, de forma não invasiva",
+  "alternativas": [
+   "abrir via aérea em vítima sem suspeita de trauma cervical",
+   "inconsciente e sem reflexo de vômito",
+   "saturação periférica de oxigênio",
+   "secreção, sangue ou vômito obstruindo a passagem de ar",
+   "cianose, agitação, dispneia e alteração de consciência"
+  ],
+  "correta": 2,
+  "explicacao": "SpO2 orienta oxigenoterapia."
+ },
+ {
+  "id": "q40399",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Oxigenoterapia",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Sinais de hipóxia podem incluir",
+  "alternativas": [
+   "fratura de base de crânio",
+   "ofertar altas concentrações de oxigênio",
+   "vedação adequada da máscara e elevação visível do tórax",
+   "cianose, agitação, dispneia e alteração de consciência",
+   "anteriorização da mandíbula sem hiperextender o pescoço"
+  ],
+  "correta": 3,
+  "explicacao": "Hipóxia afeta cérebro e tecidos."
+ },
+ {
+  "id": "q40400",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Ventilação",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Ventilação com bolsa-válvula-máscara exige",
+  "alternativas": [
+   "oxigênio em baixo fluxo a paciente que respira espontaneamente",
+   "abrir via aérea em vítima sem suspeita de trauma cervical",
+   "inconsciente e sem reflexo de vômito",
+   "secreção, sangue ou vômito obstruindo a passagem de ar",
+   "vedação adequada da máscara e elevação visível do tórax"
+  ],
+  "correta": 4,
+  "explicacao": "Elevação torácica indica ventilação eficaz.",
+  "imagem": "imagens/BOM-q40400.png"
+ },
+ {
+  "id": "q40401",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O controle inicial de hemorragia externa comum é",
+  "alternativas": [
+   "pressão direta sobre o ferimento",
+   "hemorragia grave em membro não controlada por pressão direta",
+   "articulações acima e abaixo da lesão",
+   "manter alinhamento e minimizar movimentos da coluna",
+   "mover vítima mantendo alinhamento da coluna"
+  ],
+  "correta": 0,
+  "explicacao": "Compressão direta é primeira medida."
+ },
+ {
+  "id": "q40402",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Torniquete é indicado, em conceito, para",
+  "alternativas": [
+   "realinhada ou empurrada para dentro no pré-hospitalar",
+   "hemorragia grave em membro não controlada por pressão direta",
+   "do tamanho adequado e sem comprometer via aérea",
+   "de forma seletiva, principalmente para extricação e transporte curto",
+   "registrar o horário de aplicação"
+  ],
+  "correta": 1,
+  "explicacao": "Salva vida em sangramento exsanguinante."
+ },
+ {
+  "id": "q40403",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Ao aplicar torniquete, deve-se",
+  "alternativas": [
+   "mover vítima mantendo alinhamento da coluna",
+   "mantido no local e estabilizado",
+   "registrar o horário de aplicação",
+   "articulações acima e abaixo da lesão",
+   "manter alinhamento e minimizar movimentos da coluna"
+  ],
+  "correta": 2,
+  "explicacao": "Tempo de isquemia importa.",
+  "imagem": "imagens/BOM-q40403.png"
+ },
+ {
+  "id": "q40404",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Fratura deve ser imobilizada incluindo",
+  "alternativas": [
+   "pressão direta sobre o ferimento",
+   "realinhada ou empurrada para dentro no pré-hospitalar",
+   "do tamanho adequado e sem comprometer via aérea",
+   "articulações acima e abaixo da lesão",
+   "de forma seletiva, principalmente para extricação e transporte curto"
+  ],
+  "correta": 3,
+  "explicacao": "Imobilização reduz dor e dano."
+ },
+ {
+  "id": "q40405",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Fratura exposta não deve ser",
+  "alternativas": [
+   "manter alinhamento e minimizar movimentos da coluna",
+   "mover vítima mantendo alinhamento da coluna",
+   "mantido no local e estabilizado",
+   "hemorragia grave em membro não controlada por pressão direta",
+   "realinhada ou empurrada para dentro no pré-hospitalar"
+  ],
+  "correta": 4,
+  "explicacao": "Cobrir com curativo estéril e imobilizar."
+ },
+ {
+  "id": "q40406",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Suspeita de lesão de coluna exige",
+  "alternativas": [
+   "manter alinhamento e minimizar movimentos da coluna",
+   "de forma seletiva, principalmente para extricação e transporte curto",
+   "pressão direta sobre o ferimento",
+   "registrar o horário de aplicação",
+   "do tamanho adequado e sem comprometer via aérea"
+  ],
+  "correta": 0,
+  "explicacao": "Movimento pode agravar lesão medular.",
+  "imagem": "imagens/BOM-q40406.png"
+ },
+ {
+  "id": "q40407",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O colar cervical deve ser",
+  "alternativas": [
+   "hemorragia grave em membro não controlada por pressão direta",
+   "do tamanho adequado e sem comprometer via aérea",
+   "articulações acima e abaixo da lesão",
+   "mover vítima mantendo alinhamento da coluna",
+   "mantido no local e estabilizado"
+  ],
+  "correta": 1,
+  "explicacao": "Colar mal ajustado prejudica."
+ },
+ {
+  "id": "q40408",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Rolamento em bloco é técnica para",
+  "alternativas": [
+   "realinhada ou empurrada para dentro no pré-hospitalar",
+   "de forma seletiva, principalmente para extricação e transporte curto",
+   "mover vítima mantendo alinhamento da coluna",
+   "pressão direta sobre o ferimento",
+   "registrar o horário de aplicação"
+  ],
+  "correta": 2,
+  "explicacao": "Exige equipe coordenada."
+ },
+ {
+  "id": "q40409",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A prancha rígida, em conceito atual, deve ser usada",
+  "alternativas": [
+   "mantido no local e estabilizado",
+   "hemorragia grave em membro não controlada por pressão direta",
+   "articulações acima e abaixo da lesão",
+   "de forma seletiva, principalmente para extricação e transporte curto",
+   "manter alinhamento e minimizar movimentos da coluna"
+  ],
+  "correta": 3,
+  "explicacao": "Uso prolongado causa dor e lesão por pressão.",
+  "imagem": "imagens/BOM-q40409.png"
+ },
+ {
+  "id": "q40410",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Objeto empalado no corpo deve ser",
+  "alternativas": [
+   "registrar o horário de aplicação",
+   "realinhada ou empurrada para dentro no pré-hospitalar",
+   "do tamanho adequado e sem comprometer via aérea",
+   "pressão direta sobre o ferimento",
+   "mantido no local e estabilizado"
+  ],
+  "correta": 4,
+  "explicacao": "Remover pode aumentar hemorragia."
+ },
+ {
+  "id": "q40411",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Queimadura térmica recente deve ser resfriada com",
+  "alternativas": [
+   "água corrente em temperatura ambiente",
+   "lesão torácica com comprometimento respiratório",
+   "palidez, sudorese fria, taquicardia e pulso fraco",
+   "mantida, sem arrancá-la",
+   "abertura ocular, resposta verbal e resposta motora"
+  ],
+  "correta": 0,
+  "explicacao": "Resfriar interrompe dano térmico."
+ },
+ {
+  "id": "q40412",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em queimadura, roupa aderida à pele deve ser",
+  "alternativas": [
+   "hipotermia, com cobertura e ambiente aquecido",
+   "mantida, sem arrancá-la",
+   "nível de consciência, pupilas e vômitos",
+   "lesão neurológica grave",
+   "lesão intra-abdominal com irritação peritoneal"
+  ],
+  "correta": 1,
+  "explicacao": "Arrancar agrava lesão.",
+  "imagem": "imagens/BOM-q40412.png"
+ },
+ {
+  "id": "q40413",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Suspeita de traumatismo cranioencefálico exige atenção a",
+  "alternativas": [
+   "abertura ocular, resposta verbal e resposta motora",
+   "lesão torácica com comprometimento respiratório",
+   "nível de consciência, pupilas e vômitos",
+   "palidez, sudorese fria, taquicardia e pulso fraco",
+   "protegida, resfriada indiretamente e transportada com o paciente"
+  ],
+  "correta": 2,
+  "explicacao": "Sinais neurológicos orientam gravidade."
+ },
+ {
+  "id": "q40414",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A escala de coma de Glasgow avalia",
+  "alternativas": [
+   "lesão intra-abdominal com irritação peritoneal",
+   "hipotermia, com cobertura e ambiente aquecido",
+   "água corrente em temperatura ambiente",
+   "abertura ocular, resposta verbal e resposta motora",
+   "lesão neurológica grave"
+  ],
+  "correta": 3,
+  "explicacao": "Glasgow quantifica consciência."
+ },
+ {
+  "id": "q40415",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Pupilas desiguais após TCE podem indicar",
+  "alternativas": [
+   "protegida, resfriada indiretamente e transportada com o paciente",
+   "mantida, sem arrancá-la",
+   "lesão torácica com comprometimento respiratório",
+   "palidez, sudorese fria, taquicardia e pulso fraco",
+   "lesão neurológica grave"
+  ],
+  "correta": 4,
+  "explicacao": "Anisocoria é sinal de alerta.",
+  "imagem": "imagens/BOM-q40415.png"
+ },
+ {
+  "id": "q40416",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Dor torácica após trauma com dispneia pode sugerir",
+  "alternativas": [
+   "lesão torácica com comprometimento respiratório",
+   "nível de consciência, pupilas e vômitos",
+   "lesão intra-abdominal com irritação peritoneal",
+   "hipotermia, com cobertura e ambiente aquecido",
+   "água corrente em temperatura ambiente"
+  ],
+  "correta": 0,
+  "explicacao": "Exige avaliação rápida e transporte."
+ },
+ {
+  "id": "q40417",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Abdome rígido e doloroso após trauma pode indicar",
+  "alternativas": [
+   "palidez, sudorese fria, taquicardia e pulso fraco",
+   "lesão intra-abdominal com irritação peritoneal",
+   "protegida, resfriada indiretamente e transportada com o paciente",
+   "mantida, sem arrancá-la",
+   "abertura ocular, resposta verbal e resposta motora"
+  ],
+  "correta": 1,
+  "explicacao": "Pode haver hemorragia interna."
+ },
+ {
+  "id": "q40418",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Sinais de choque hemorrágico incluem",
+  "alternativas": [
+   "água corrente em temperatura ambiente",
+   "nível de consciência, pupilas e vômitos",
+   "palidez, sudorese fria, taquicardia e pulso fraco",
+   "lesão neurológica grave",
+   "hipotermia, com cobertura e ambiente aquecido"
+  ],
+  "correta": 2,
+  "explicacao": "Choque é hipoperfusão tecidual.",
+  "imagem": "imagens/BOM-q40418.png"
+ },
+ {
+  "id": "q40419",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Paciente traumatizado deve ser protegido de",
+  "alternativas": [
+   "abertura ocular, resposta verbal e resposta motora",
+   "lesão torácica com comprometimento respiratório",
+   "protegida, resfriada indiretamente e transportada com o paciente",
+   "hipotermia, com cobertura e ambiente aquecido",
+   "mantida, sem arrancá-la"
+  ],
+  "correta": 3,
+  "explicacao": "Hipotermia piora coagulação."
+ },
+ {
+  "id": "q40420",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Trauma",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em amputação traumática, a parte amputada deve ser",
+  "alternativas": [
+   "lesão intra-abdominal com irritação peritoneal",
+   "água corrente em temperatura ambiente",
+   "nível de consciência, pupilas e vômitos",
+   "lesão neurológica grave",
+   "protegida, resfriada indiretamente e transportada com o paciente"
+  ],
+  "correta": 4,
+  "explicacao": "Preserva possibilidade de reimplante."
+ },
+ {
+  "id": "q40421",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Dor torácica sugestiva de síndrome coronariana exige",
+  "alternativas": [
+   "repouso, monitorização e transporte rápido regulado",
+   "protocolo e orientação da regulação médica",
+   "define possibilidades terapêuticas tempo-dependentes",
+   "colocar objeto na boca da vítima",
+   "sudorese, tremores, confusão e comportamento alterado"
+  ],
+  "correta": 0,
+  "explicacao": "Esforço aumenta demanda miocárdica.",
+  "imagem": "imagens/BOM-q40421.png"
+ },
+ {
+  "id": "q40422",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Medicamentos na dor torácica pré-hospitalar devem seguir",
+  "alternativas": [
+   "proteger de traumas e afastar objetos perigosos",
+   "protocolo e orientação da regulação médica",
+   "decúbito lateral para proteger via aérea",
+   "estiver consciente e capaz de deglutir com segurança",
+   "fraqueza de um lado, desvio de rima e alteração da fala"
+  ],
+  "correta": 1,
+  "explicacao": "Evita uso inadequado."
+ },
+ {
+  "id": "q40423",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Sinais clássicos de AVC incluem",
+  "alternativas": [
+   "sudorese, tremores, confusão e comportamento alterado",
+   "ter via aérea protegida e atendimento avançado/regulação acionados",
+   "fraqueza de um lado, desvio de rima e alteração da fala",
+   "define possibilidades terapêuticas tempo-dependentes",
+   "colocar objeto na boca da vítima"
+  ],
+  "correta": 2,
+  "explicacao": "FAST/Cincinnati ajudam reconhecimento."
+ },
+ {
+  "id": "q40424",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "No AVC, registrar horário de início dos sintomas é crucial porque",
+  "alternativas": [
+   "repouso, monitorização e transporte rápido regulado",
+   "proteger de traumas e afastar objetos perigosos",
+   "decúbito lateral para proteger via aérea",
+   "define possibilidades terapêuticas tempo-dependentes",
+   "estiver consciente e capaz de deglutir com segurança"
+  ],
+  "correta": 3,
+  "explicacao": "Tempo é cérebro.",
+  "imagem": "imagens/BOM-q40424.png"
+ },
+ {
+  "id": "q40425",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Durante convulsão, a conduta correta é",
+  "alternativas": [
+   "colocar objeto na boca da vítima",
+   "sudorese, tremores, confusão e comportamento alterado",
+   "ter via aérea protegida e atendimento avançado/regulação acionados",
+   "protocolo e orientação da regulação médica",
+   "proteger de traumas e afastar objetos perigosos"
+  ],
+  "correta": 4,
+  "explicacao": "Não conter à força."
+ },
+ {
+  "id": "q40426",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Durante convulsão, nunca se deve",
+  "alternativas": [
+   "colocar objeto na boca da vítima",
+   "estiver consciente e capaz de deglutir com segurança",
+   "repouso, monitorização e transporte rápido regulado",
+   "fraqueza de um lado, desvio de rima e alteração da fala",
+   "decúbito lateral para proteger via aérea"
+  ],
+  "correta": 0,
+  "explicacao": "Risco de lesão e obstrução."
+ },
+ {
+  "id": "q40427",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Após convulsão, se respirando, posicionar em",
+  "alternativas": [
+   "protocolo e orientação da regulação médica",
+   "decúbito lateral para proteger via aérea",
+   "define possibilidades terapêuticas tempo-dependentes",
+   "sudorese, tremores, confusão e comportamento alterado",
+   "ter via aérea protegida e atendimento avançado/regulação acionados"
+  ],
+  "correta": 1,
+  "explicacao": "Posição lateral drena secreções.",
+  "imagem": "imagens/BOM-q40427.png"
+ },
+ {
+  "id": "q40428",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Hipoglicemia pode manifestar-se com",
+  "alternativas": [
+   "proteger de traumas e afastar objetos perigosos",
+   "estiver consciente e capaz de deglutir com segurança",
+   "sudorese, tremores, confusão e comportamento alterado",
+   "repouso, monitorização e transporte rápido regulado",
+   "fraqueza de um lado, desvio de rima e alteração da fala"
+  ],
+  "correta": 2,
+  "explicacao": "Cérebro sofre sem glicose."
+ },
+ {
+  "id": "q40429",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Glicose oral só deve ser oferecida se o paciente",
+  "alternativas": [
+   "ter via aérea protegida e atendimento avançado/regulação acionados",
+   "protocolo e orientação da regulação médica",
+   "define possibilidades terapêuticas tempo-dependentes",
+   "estiver consciente e capaz de deglutir com segurança",
+   "colocar objeto na boca da vítima"
+  ],
+  "correta": 3,
+  "explicacao": "Evita broncoaspiração."
+ },
+ {
+  "id": "q40430",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Paciente inconsciente com suspeita de hipoglicemia deve",
+  "alternativas": [
+   "fraqueza de um lado, desvio de rima e alteração da fala",
+   "proteger de traumas e afastar objetos perigosos",
+   "decúbito lateral para proteger via aérea",
+   "repouso, monitorização e transporte rápido regulado",
+   "ter via aérea protegida e atendimento avançado/regulação acionados"
+  ],
+  "correta": 4,
+  "explicacao": "Não dar líquido a inconsciente.",
+  "imagem": "imagens/BOM-q40430.png"
+ },
+ {
+  "id": "q40431",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Crise asmática grave pode apresentar",
+  "alternativas": [
+   "dispneia intensa, sibilos e dificuldade para falar",
+   "alteração de consciência, dispneia ou sinais de má perfusão",
+   "hipóxia ser mecanismo central da PCR",
+   "sentado, salvo contraindicação",
+   "adrenalina intramuscular"
+  ],
+  "correta": 0,
+  "explicacao": "Fala entrecortada indica gravidade."
+ },
+ {
+  "id": "q40432",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Paciente com dispneia geralmente se sente melhor",
+  "alternativas": [
+   "torniquete, corte ou sucção do local",
+   "sentado, salvo contraindicação",
+   "reação alérgica grave com risco de via aérea e choque",
+   "perfusão tecidual inadequada às necessidades do organismo",
+   "induzir vômito sem orientação especializada"
+  ],
+  "correta": 1,
+  "explicacao": "Posição sentada facilita respiração."
+ },
+ {
+  "id": "q40433",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Anafilaxia é emergência caracterizada por",
+  "alternativas": [
+   "adrenalina intramuscular",
+   "alteração de consciência, dispneia ou sinais de má perfusão",
+   "reação alérgica grave com risco de via aérea e choque",
+   "hipóxia ser mecanismo central da PCR",
+   "aquecimento cuidadoso e manuseio delicado"
+  ],
+  "correta": 2,
+  "explicacao": "Exige tratamento imediato protocolado.",
+  "imagem": "imagens/BOM-q40433.png"
+ },
+ {
+  "id": "q40434",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Na anafilaxia, o medicamento de primeira linha, conforme protocolo, é",
+  "alternativas": [
+   "induzir vômito sem orientação especializada",
+   "torniquete, corte ou sucção do local",
+   "dispneia intensa, sibilos e dificuldade para falar",
+   "adrenalina intramuscular",
+   "perfusão tecidual inadequada às necessidades do organismo"
+  ],
+  "correta": 3,
+  "explicacao": "Adrenalina trata broncoespasmo e choque."
+ },
+ {
+  "id": "q40435",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Choque pode ser definido como",
+  "alternativas": [
+   "aquecimento cuidadoso e manuseio delicado",
+   "sentado, salvo contraindicação",
+   "alteração de consciência, dispneia ou sinais de má perfusão",
+   "hipóxia ser mecanismo central da PCR",
+   "perfusão tecidual inadequada às necessidades do organismo"
+  ],
+  "correta": 4,
+  "explicacao": "Não é apenas pressão baixa."
+ },
+ {
+  "id": "q40436",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Sepse deve ser suspeitada em infecção com",
+  "alternativas": [
+   "alteração de consciência, dispneia ou sinais de má perfusão",
+   "reação alérgica grave com risco de via aérea e choque",
+   "induzir vômito sem orientação especializada",
+   "torniquete, corte ou sucção do local",
+   "dispneia intensa, sibilos e dificuldade para falar"
+  ],
+  "correta": 0,
+  "explicacao": "Sepse é disfunção orgânica por infecção.",
+  "imagem": "imagens/BOM-q40436.png"
+ },
+ {
+  "id": "q40437",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em intoxicação, não se deve",
+  "alternativas": [
+   "hipóxia ser mecanismo central da PCR",
+   "induzir vômito sem orientação especializada",
+   "aquecimento cuidadoso e manuseio delicado",
+   "sentado, salvo contraindicação",
+   "adrenalina intramuscular"
+  ],
+  "correta": 1,
+  "explicacao": "Vômito pode causar aspiração."
+ },
+ {
+  "id": "q40438",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em afogamento, a prioridade ventilatória decorre de",
+  "alternativas": [
+   "dispneia intensa, sibilos e dificuldade para falar",
+   "reação alérgica grave com risco de via aérea e choque",
+   "hipóxia ser mecanismo central da PCR",
+   "perfusão tecidual inadequada às necessidades do organismo",
+   "torniquete, corte ou sucção do local"
+  ],
+  "correta": 2,
+  "explicacao": "Oxigenação é essencial."
+ },
+ {
+  "id": "q40439",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Picada de animal peçonhento não deve ser tratada com",
+  "alternativas": [
+   "adrenalina intramuscular",
+   "alteração de consciência, dispneia ou sinais de má perfusão",
+   "aquecimento cuidadoso e manuseio delicado",
+   "torniquete, corte ou sucção do local",
+   "sentado, salvo contraindicação"
+  ],
+  "correta": 3,
+  "explicacao": "Essas medidas agravam lesão.",
+  "imagem": "imagens/BOM-q40439.png"
+ },
+ {
+  "id": "q40440",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Emergências clínicas",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Hipotermia grave exige",
+  "alternativas": [
+   "induzir vômito sem orientação especializada",
+   "dispneia intensa, sibilos e dificuldade para falar",
+   "reação alérgica grave com risco de via aérea e choque",
+   "perfusão tecidual inadequada às necessidades do organismo",
+   "aquecimento cuidadoso e manuseio delicado"
+  ],
+  "correta": 4,
+  "explicacao": "Manuseio brusco pode precipitar arritmia."
+ },
+ {
+  "id": "q40441",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Obstetrícia",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Parto iminente pode ser reconhecido por",
+  "alternativas": [
+   "contrações frequentes, vontade de evacuar e coroamento",
+   "secado, aquecido e avaliado quanto à respiração",
+   "pressão alta, cefaleia intensa e alterações visuais",
+   "avaliação cuidadosa e comunicação com regulação",
+   "via aérea, respiração, lesões e conforto seguro"
+  ],
+  "correta": 0,
+  "explicacao": "Coroamento indica nascimento próximo."
+ },
+ {
+  "id": "q40442",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Obstetrícia",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Após nascimento, o recém-nascido deve ser",
+  "alternativas": [
+   "mucosas secas, olhos fundos e pouca urina",
+   "secado, aquecido e avaliado quanto à respiração",
+   "reavaliar sinais vitais e nível de consciência periodicamente",
+   "idade, queixa, sinais vitais, intervenções e evolução",
+   "massagem uterina, monitorização e transporte rápido conforme protocolo"
+  ],
+  "correta": 1,
+  "explicacao": "Calor previne hipotermia neonatal.",
+  "imagem": "imagens/BOM-q40442.png"
+ },
+ {
+  "id": "q40443",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Obstetrícia",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Hemorragia pós-parto exige",
+  "alternativas": [
+   "via aérea, respiração, lesões e conforto seguro",
+   "priorizar atendimento conforme gravidade e recursos disponíveis",
+   "massagem uterina, monitorização e transporte rápido conforme protocolo",
+   "pressão alta, cefaleia intensa e alterações visuais",
+   "avaliação cuidadosa e comunicação com regulação"
+  ],
+  "correta": 2,
+  "explicacao": "Útero contraído reduz sangramento."
+ },
+ {
+  "id": "q40444",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Obstetrícia",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Pré-eclâmpsia grave pode apresentar",
+  "alternativas": [
+   "contrações frequentes, vontade de evacuar e coroamento",
+   "mucosas secas, olhos fundos e pouca urina",
+   "reavaliar sinais vitais e nível de consciência periodicamente",
+   "pressão alta, cefaleia intensa e alterações visuais",
+   "idade, queixa, sinais vitais, intervenções e evolução"
+  ],
+  "correta": 3,
+  "explicacao": "Risco de convulsão eclâmptica."
+ },
+ {
+  "id": "q40445",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Pediatria",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Criança com desidratação pode apresentar",
+  "alternativas": [
+   "avaliação cuidadosa e comunicação com regulação",
+   "via aérea, respiração, lesões e conforto seguro",
+   "priorizar atendimento conforme gravidade e recursos disponíveis",
+   "secado, aquecido e avaliado quanto à respiração",
+   "mucosas secas, olhos fundos e pouca urina"
+  ],
+  "correta": 4,
+  "explicacao": "Sinais orientam gravidade.",
+  "imagem": "imagens/BOM-q40445.png"
+ },
+ {
+  "id": "q40446",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Pediatria",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Febre em lactente pequeno exige",
+  "alternativas": [
+   "avaliação cuidadosa e comunicação com regulação",
+   "idade, queixa, sinais vitais, intervenções e evolução",
+   "contrações frequentes, vontade de evacuar e coroamento",
+   "massagem uterina, monitorização e transporte rápido conforme protocolo",
+   "reavaliar sinais vitais e nível de consciência periodicamente"
+  ],
+  "correta": 0,
+  "explicacao": "Idade baixa aumenta risco."
+ },
+ {
+  "id": "q40447",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Transporte",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Durante transporte, a equipe deve",
+  "alternativas": [
+   "secado, aquecido e avaliado quanto à respiração",
+   "reavaliar sinais vitais e nível de consciência periodicamente",
+   "pressão alta, cefaleia intensa e alterações visuais",
+   "via aérea, respiração, lesões e conforto seguro",
+   "priorizar atendimento conforme gravidade e recursos disponíveis"
+  ],
+  "correta": 1,
+  "explicacao": "Paciente pode deteriorar."
+ },
+ {
+  "id": "q40448",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Transporte",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Posição de transporte deve considerar",
+  "alternativas": [
+   "mucosas secas, olhos fundos e pouca urina",
+   "idade, queixa, sinais vitais, intervenções e evolução",
+   "via aérea, respiração, lesões e conforto seguro",
+   "contrações frequentes, vontade de evacuar e coroamento",
+   "massagem uterina, monitorização e transporte rápido conforme protocolo"
+  ],
+  "correta": 2,
+  "explicacao": "Posição inadequada agrava quadro.",
+  "imagem": "imagens/BOM-q40448.png"
+ },
+ {
+  "id": "q40449",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Comunicação",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Ao comunicar caso à regulação, é essencial informar",
+  "alternativas": [
+   "priorizar atendimento conforme gravidade e recursos disponíveis",
+   "secado, aquecido e avaliado quanto à respiração",
+   "pressão alta, cefaleia intensa e alterações visuais",
+   "idade, queixa, sinais vitais, intervenções e evolução",
+   "avaliação cuidadosa e comunicação com regulação"
+  ],
+  "correta": 3,
+  "explicacao": "Informação completa apoia decisão."
+ },
+ {
+  "id": "q40450",
+  "materia": "Protocolos de APH e SBV",
+  "assunto": "Triagem",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em incidente com múltiplas vítimas, triagem serve para",
+  "alternativas": [
+   "massagem uterina, monitorização e transporte rápido conforme protocolo",
+   "mucosas secas, olhos fundos e pouca urina",
+   "reavaliar sinais vitais e nível de consciência periodicamente",
+   "contrações frequentes, vontade de evacuar e coroamento",
+   "priorizar atendimento conforme gravidade e recursos disponíveis"
+  ],
+  "correta": 4,
+  "explicacao": "Salvar o maior número possível."
+ },
+ {
+  "id": "q40451",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Precauções padrão",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Precauções padrão devem ser aplicadas",
+  "alternativas": [
+   "a todos os pacientes, independentemente do diagnóstico",
+   "risco de exposição a sangue, fluidos e aerossóis",
+   "respingo de sangue ou fluidos na face",
+   "reduzir transmissão de microrganismos entre pacientes e profissionais",
+   "gotículas respiratórias maiores em curta distância"
+  ],
+  "correta": 0,
+  "explicacao": "Todo fluido corporal é potencialmente infectante.",
+  "imagem": "imagens/BOM-q40451.png"
+ },
+ {
+  "id": "q40452",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Precauções padrão",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O objetivo das precauções padrão é",
+  "alternativas": [
+   "gotículas e respingos",
+   "reduzir transmissão de microrganismos entre pacientes e profissionais",
+   "infecções transmitidas por contato direto ou superfícies contaminadas",
+   "máscara de proteção respiratória adequada e ambiente controlado",
+   "entre pacientes e quando rasgadas ou contaminadas"
+  ],
+  "correta": 1,
+  "explicacao": "Protege paciente e equipe."
+ },
+ {
+  "id": "q40453",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Precauções por transmissão",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Precauções de contato são indicadas, por exemplo, em",
+  "alternativas": [
+   "gotículas respiratórias maiores em curta distância",
+   "risco de exposição a sangue, fluidos e aerossóis",
+   "infecções transmitidas por contato direto ou superfícies contaminadas",
+   "respingo de sangue ou fluidos na face",
+   "higienizar as mãos"
+  ],
+  "correta": 2,
+  "explicacao": "Exigem luvas e avental conforme risco."
+ },
+ {
+  "id": "q40454",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Precauções por transmissão",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Precauções por gotículas aplicam-se a agentes transmitidos por",
+  "alternativas": [
+   "entre pacientes e quando rasgadas ou contaminadas",
+   "gotículas e respingos",
+   "a todos os pacientes, independentemente do diagnóstico",
+   "gotículas respiratórias maiores em curta distância",
+   "máscara de proteção respiratória adequada e ambiente controlado"
+  ],
+  "correta": 3,
+  "explicacao": "Máscara cirúrgica é central.",
+  "imagem": "imagens/BOM-q40454.png"
+ },
+ {
+  "id": "q40455",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Precauções por transmissão",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Precauções por aerossóis exigem, em conceito",
+  "alternativas": [
+   "higienizar as mãos",
+   "reduzir transmissão de microrganismos entre pacientes e profissionais",
+   "risco de exposição a sangue, fluidos e aerossóis",
+   "respingo de sangue ou fluidos na face",
+   "máscara de proteção respiratória adequada e ambiente controlado"
+  ],
+  "correta": 4,
+  "explicacao": "Aerossóis permanecem suspensos no ar."
+ },
+ {
+  "id": "q40456",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "EPI",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O EPI deve ser escolhido conforme",
+  "alternativas": [
+   "risco de exposição a sangue, fluidos e aerossóis",
+   "infecções transmitidas por contato direto ou superfícies contaminadas",
+   "entre pacientes e quando rasgadas ou contaminadas",
+   "gotículas e respingos",
+   "a todos os pacientes, independentemente do diagnóstico"
+  ],
+  "correta": 0,
+  "explicacao": "EPI é proporcional ao risco."
+ },
+ {
+  "id": "q40457",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "EPI",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Luvas devem ser trocadas",
+  "alternativas": [
+   "respingo de sangue ou fluidos na face",
+   "entre pacientes e quando rasgadas ou contaminadas",
+   "higienizar as mãos",
+   "reduzir transmissão de microrganismos entre pacientes e profissionais",
+   "gotículas respiratórias maiores em curta distância"
+  ],
+  "correta": 1,
+  "explicacao": "Luvas não substituem higiene das mãos.",
+  "imagem": "imagens/BOM-q40457.png"
+ },
+ {
+  "id": "q40458",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "EPI",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Óculos de proteção ou protetor facial são indicados quando há risco de",
+  "alternativas": [
+   "a todos os pacientes, independentemente do diagnóstico",
+   "infecções transmitidas por contato direto ou superfícies contaminadas",
+   "respingo de sangue ou fluidos na face",
+   "máscara de proteção respiratória adequada e ambiente controlado",
+   "gotículas e respingos"
+  ],
+  "correta": 2,
+  "explicacao": "Protegem mucosas ocular e facial."
+ },
+ {
+  "id": "q40459",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "EPI",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Máscara cirúrgica protege principalmente contra",
+  "alternativas": [
+   "gotículas respiratórias maiores em curta distância",
+   "risco de exposição a sangue, fluidos e aerossóis",
+   "higienizar as mãos",
+   "gotículas e respingos",
+   "reduzir transmissão de microrganismos entre pacientes e profissionais"
+  ],
+  "correta": 3,
+  "explicacao": "Não veda como respirador."
+ },
+ {
+  "id": "q40460",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "EPI",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Após retirar EPI contaminado, deve-se",
+  "alternativas": [
+   "entre pacientes e quando rasgadas ou contaminadas",
+   "a todos os pacientes, independentemente do diagnóstico",
+   "infecções transmitidas por contato direto ou superfícies contaminadas",
+   "máscara de proteção respiratória adequada e ambiente controlado",
+   "higienizar as mãos"
+  ],
+  "correta": 4,
+  "explicacao": "Retirada pode contaminar mãos.",
+  "imagem": "imagens/BOM-q40460.png"
+ },
+ {
+  "id": "q40461",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Higienização das mãos",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A higienização das mãos é considerada",
+  "alternativas": [
+   "medida mais importante para prevenir infecções relacionadas à assistência",
+   "não estão visivelmente sujas",
+   "antes e após contato com paciente",
+   "60 e 100 batimentos por minuto",
+   "36 a 37,5 °C"
+  ],
+  "correta": 0,
+  "explicacao": "Mãos transmitem microrganismos."
+ },
+ {
+  "id": "q40462",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Higienização das mãos",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Preparação alcoólica é adequada quando as mãos",
+  "alternativas": [
+   "curtas e sem adornos que dificultem higienização",
+   "não estão visivelmente sujas",
+   "12 e 20 incursões por minuto",
+   "valores, sintomas, idade e contexto clínico",
+   "visivelmente sujas ou após contato com matéria orgânica"
+  ],
+  "correta": 1,
+  "explicacao": "Álcool é rápido e eficaz."
+ },
+ {
+  "id": "q40463",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Higienização das mãos",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Água e sabão são preferíveis quando as mãos estão",
+  "alternativas": [
+   "36 a 37,5 °C",
+   "95% ou mais",
+   "visivelmente sujas ou após contato com matéria orgânica",
+   "antes e após contato com paciente",
+   "60 e 100 batimentos por minuto"
+  ],
+  "correta": 2,
+  "explicacao": "Sujeira reduz ação do álcool.",
+  "imagem": "imagens/BOM-q40463.png"
+ },
+ {
+  "id": "q40464",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Higienização das mãos",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Deve-se higienizar as mãos",
+  "alternativas": [
+   "medida mais importante para prevenir infecções relacionadas à assistência",
+   "curtas e sem adornos que dificultem higienização",
+   "12 e 20 incursões por minuto",
+   "antes e após contato com paciente",
+   "valores, sintomas, idade e contexto clínico"
+  ],
+  "correta": 3,
+  "explicacao": "São momentos essenciais."
+ },
+ {
+  "id": "q40465",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Higienização das mãos",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Unhas devem ser mantidas",
+  "alternativas": [
+   "60 e 100 batimentos por minuto",
+   "36 a 37,5 °C",
+   "95% ou mais",
+   "não estão visivelmente sujas",
+   "curtas e sem adornos que dificultem higienização"
+  ],
+  "correta": 4,
+  "explicacao": "Adornos abrigam microrganismos."
+ },
+ {
+  "id": "q40466",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Sinais vitais",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Frequência cardíaca normal em adulto em repouso situa-se, em geral, entre",
+  "alternativas": [
+   "60 e 100 batimentos por minuto",
+   "valores, sintomas, idade e contexto clínico",
+   "medida mais importante para prevenir infecções relacionadas à assistência",
+   "visivelmente sujas ou após contato com matéria orgânica",
+   "12 e 20 incursões por minuto"
+  ],
+  "correta": 0,
+  "explicacao": "Valores usuais de referência.",
+  "imagem": "imagens/BOM-q40466.png"
+ },
+ {
+  "id": "q40467",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Sinais vitais",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Frequência respiratória normal em adulto situa-se, em geral, entre",
+  "alternativas": [
+   "não estão visivelmente sujas",
+   "12 e 20 incursões por minuto",
+   "antes e após contato com paciente",
+   "36 a 37,5 °C",
+   "95% ou mais"
+  ],
+  "correta": 1,
+  "explicacao": "Taquipneia é acima do esperado."
+ },
+ {
+  "id": "q40468",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Sinais vitais",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Temperatura corporal axilar usual situa-se em torno de",
+  "alternativas": [
+   "curtas e sem adornos que dificultem higienização",
+   "valores, sintomas, idade e contexto clínico",
+   "36 a 37,5 °C",
+   "medida mais importante para prevenir infecções relacionadas à assistência",
+   "visivelmente sujas ou após contato com matéria orgânica"
+  ],
+  "correta": 2,
+  "explicacao": "Varia com método e pessoa."
+ },
+ {
+  "id": "q40469",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Sinais vitais",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Pressão arterial deve ser interpretada considerando",
+  "alternativas": [
+   "95% ou mais",
+   "não estão visivelmente sujas",
+   "antes e após contato com paciente",
+   "valores, sintomas, idade e contexto clínico",
+   "60 e 100 batimentos por minuto"
+  ],
+  "correta": 3,
+  "explicacao": "Número isolado não basta.",
+  "imagem": "imagens/BOM-q40469.png"
+ },
+ {
+  "id": "q40470",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Sinais vitais",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Saturação periférica de oxigênio usual em ar ambiente é, em geral",
+  "alternativas": [
+   "visivelmente sujas ou após contato com matéria orgânica",
+   "curtas e sem adornos que dificultem higienização",
+   "12 e 20 incursões por minuto",
+   "medida mais importante para prevenir infecções relacionadas à assistência",
+   "95% ou mais"
+  ],
+  "correta": 4,
+  "explicacao": "Valores baixos sugerem hipoxemia."
+ },
+ {
+  "id": "q40471",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Sinais vitais",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Taquicardia significa frequência cardíaca",
+  "alternativas": [
+   "acima do valor esperado para idade e contexto",
+   "pequena amostra de sangue da ponta do dedo",
+   "abaixo do valor seguro, com risco de sintomas neurológicos",
+   "abaixo de 60 batimentos por minuto",
+   "frequência, ritmo e amplitude"
+  ],
+  "correta": 0,
+  "explicacao": "Em adulto, acima de 100 bpm em repouso."
+ },
+ {
+  "id": "q40472",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Sinais vitais",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Bradicardia em adulto é frequência cardíaca",
+  "alternativas": [
+   "registrado e comunicado à equipe/regulação",
+   "abaixo de 60 batimentos por minuto",
+   "sensação de falta de ar ou respiração difícil",
+   "má perfusão periférica",
+   "higienizar as mãos e limpar o local conforme técnica"
+  ],
+  "correta": 1,
+  "explicacao": "Pode ser fisiológica em atletas.",
+  "imagem": "imagens/BOM-q40472.png"
+ },
+ {
+  "id": "q40473",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Sinais vitais",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Dispneia é",
+  "alternativas": [
+   "frequência, ritmo e amplitude",
+   "pequena amostra de sangue da ponta do dedo",
+   "sensação de falta de ar ou respiração difícil",
+   "abaixo do valor seguro, com risco de sintomas neurológicos",
+   "recipiente rígido para perfurocortantes"
+  ],
+  "correta": 2,
+  "explicacao": "É sintoma respiratório importante."
+ },
+ {
+  "id": "q40474",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Sinais vitais",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O pulso deve ser avaliado quanto a",
+  "alternativas": [
+   "higienizar as mãos e limpar o local conforme técnica",
+   "registrado e comunicado à equipe/regulação",
+   "acima do valor esperado para idade e contexto",
+   "frequência, ritmo e amplitude",
+   "má perfusão periférica"
+  ],
+  "correta": 3,
+  "explicacao": "Características orientam perfusão."
+ },
+ {
+  "id": "q40475",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Sinais vitais",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Tempo de enchimento capilar prolongado pode sugerir",
+  "alternativas": [
+   "recipiente rígido para perfurocortantes",
+   "abaixo de 60 batimentos por minuto",
+   "pequena amostra de sangue da ponta do dedo",
+   "abaixo do valor seguro, com risco de sintomas neurológicos",
+   "má perfusão periférica"
+  ],
+  "correta": 4,
+  "explicacao": "Avaliar com outros sinais.",
+  "imagem": "imagens/BOM-q40475.png"
+ },
+ {
+  "id": "q40476",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Glicemia capilar",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Glicemia capilar é medida a partir de",
+  "alternativas": [
+   "pequena amostra de sangue da ponta do dedo",
+   "sensação de falta de ar ou respiração difícil",
+   "higienizar as mãos e limpar o local conforme técnica",
+   "registrado e comunicado à equipe/regulação",
+   "acima do valor esperado para idade e contexto"
+  ],
+  "correta": 0,
+  "explicacao": "Usa glicosímetro e tira reagente."
+ },
+ {
+  "id": "q40477",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Glicemia capilar",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Antes da punção para glicemia, deve-se",
+  "alternativas": [
+   "abaixo do valor seguro, com risco de sintomas neurológicos",
+   "higienizar as mãos e limpar o local conforme técnica",
+   "recipiente rígido para perfurocortantes",
+   "abaixo de 60 batimentos por minuto",
+   "frequência, ritmo e amplitude"
+  ],
+  "correta": 1,
+  "explicacao": "Reduz contaminação e erro."
+ },
+ {
+  "id": "q40478",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Glicemia capilar",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Hipoglicemia é, em conceito, glicemia",
+  "alternativas": [
+   "acima do valor esperado para idade e contexto",
+   "sensação de falta de ar ou respiração difícil",
+   "abaixo do valor seguro, com risco de sintomas neurológicos",
+   "má perfusão periférica",
+   "registrado e comunicado à equipe/regulação"
+  ],
+  "correta": 2,
+  "explicacao": "Exige correção conforme protocolo.",
+  "imagem": "imagens/BOM-q40478.png"
+ },
+ {
+  "id": "q40479",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Glicemia capilar",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Resultado de glicemia deve ser",
+  "alternativas": [
+   "frequência, ritmo e amplitude",
+   "pequena amostra de sangue da ponta do dedo",
+   "recipiente rígido para perfurocortantes",
+   "registrado e comunicado à equipe/regulação",
+   "abaixo de 60 batimentos por minuto"
+  ],
+  "correta": 3,
+  "explicacao": "Registro apoia conduta."
+ },
+ {
+  "id": "q40480",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Glicemia capilar",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Lancetas usadas devem ser descartadas em",
+  "alternativas": [
+   "higienizar as mãos e limpar o local conforme técnica",
+   "acima do valor esperado para idade e contexto",
+   "sensação de falta de ar ou respiração difícil",
+   "má perfusão periférica",
+   "recipiente rígido para perfurocortantes"
+  ],
+  "correta": 4,
+  "explicacao": "Previne acidente com perfurocortante."
+ },
+ {
+  "id": "q40481",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Limpeza da ambulância",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Após atendimento com matéria orgânica, superfícies da ambulância devem passar por",
+  "alternativas": [
+   "limpeza e desinfecção conforme protocolo",
+   "matéria orgânica reduz eficácia do desinfetante",
+   "descartado ou reprocessado, não usado como estéril",
+   "no compartimento assistencial após o atendimento",
+   "lavar o local e procurar avaliação conforme protocolo ocupacional"
+  ],
+  "correta": 0,
+  "explicacao": "Remove contaminação.",
+  "imagem": "imagens/BOM-q40481.png"
+ },
+ {
+  "id": "q40482",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Limpeza da ambulância",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Limpeza precede desinfecção porque",
+  "alternativas": [
+   "entre pacientes e sempre que suja",
+   "matéria orgânica reduz eficácia do desinfetante",
+   "reencapada com as duas mãos",
+   "EPI, remoção da matéria orgânica e desinfecção",
+   "limpos e desinfetados entre pacientes conforme material"
+  ],
+  "correta": 1,
+  "explicacao": "Limpar antes de desinfetar."
+ },
+ {
+  "id": "q40483",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Equipamentos",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Equipamentos reutilizáveis devem ser",
+  "alternativas": [
+   "lavar o local e procurar avaliação conforme protocolo ocupacional",
+   "rótulo, diluição e tempo de contato indicados",
+   "limpos e desinfetados entre pacientes conforme material",
+   "descartado ou reprocessado, não usado como estéril",
+   "no compartimento assistencial após o atendimento"
+  ],
+  "correta": 2,
+  "explicacao": "Evita infecção cruzada."
+ },
+ {
+  "id": "q40484",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Equipamentos",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Material estéril com embalagem violada deve ser",
+  "alternativas": [
+   "limpeza e desinfecção conforme protocolo",
+   "entre pacientes e sempre que suja",
+   "reencapada com as duas mãos",
+   "descartado ou reprocessado, não usado como estéril",
+   "EPI, remoção da matéria orgânica e desinfecção"
+  ],
+  "correta": 3,
+  "explicacao": "Esterilidade não é garantida.",
+  "imagem": "imagens/BOM-q40484.png"
+ },
+ {
+  "id": "q40485",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Ambulância",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Roupa de cama da maca deve ser trocada",
+  "alternativas": [
+   "no compartimento assistencial após o atendimento",
+   "lavar o local e procurar avaliação conforme protocolo ocupacional",
+   "rótulo, diluição e tempo de contato indicados",
+   "matéria orgânica reduz eficácia do desinfetante",
+   "entre pacientes e sempre que suja"
+  ],
+  "correta": 4,
+  "explicacao": "Higiene do ambiente assistencial."
+ },
+ {
+  "id": "q40486",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Ambulância",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Resíduos e materiais usados não devem permanecer",
+  "alternativas": [
+   "no compartimento assistencial após o atendimento",
+   "EPI, remoção da matéria orgânica e desinfecção",
+   "limpeza e desinfecção conforme protocolo",
+   "limpos e desinfetados entre pacientes conforme material",
+   "reencapada com as duas mãos"
+  ],
+  "correta": 0,
+  "explicacao": "Ambiente deve estar pronto e seguro."
+ },
+ {
+  "id": "q40487",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Biossegurança",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Agulha usada nunca deve ser",
+  "alternativas": [
+   "matéria orgânica reduz eficácia do desinfetante",
+   "reencapada com as duas mãos",
+   "descartado ou reprocessado, não usado como estéril",
+   "lavar o local e procurar avaliação conforme protocolo ocupacional",
+   "rótulo, diluição e tempo de contato indicados"
+  ],
+  "correta": 1,
+  "explicacao": "Reencape causa acidentes.",
+  "imagem": "imagens/BOM-q40487.png"
+ },
+ {
+  "id": "q40488",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Biossegurança",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em acidente com perfurocortante, deve-se",
+  "alternativas": [
+   "entre pacientes e sempre que suja",
+   "EPI, remoção da matéria orgânica e desinfecção",
+   "lavar o local e procurar avaliação conforme protocolo ocupacional",
+   "limpeza e desinfecção conforme protocolo",
+   "limpos e desinfetados entre pacientes conforme material"
+  ],
+  "correta": 2,
+  "explicacao": "Profilaxia pode ser necessária."
+ },
+ {
+  "id": "q40489",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Biossegurança",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Derramamento de sangue deve ser contido com",
+  "alternativas": [
+   "rótulo, diluição e tempo de contato indicados",
+   "matéria orgânica reduz eficácia do desinfetante",
+   "descartado ou reprocessado, não usado como estéril",
+   "EPI, remoção da matéria orgânica e desinfecção",
+   "no compartimento assistencial após o atendimento"
+  ],
+  "correta": 3,
+  "explicacao": "Protege equipe e ambiente."
+ },
+ {
+  "id": "q40490",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Biossegurança",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Produtos químicos de limpeza devem ser usados conforme",
+  "alternativas": [
+   "limpos e desinfetados entre pacientes conforme material",
+   "entre pacientes e sempre que suja",
+   "reencapada com as duas mãos",
+   "limpeza e desinfecção conforme protocolo",
+   "rótulo, diluição e tempo de contato indicados"
+  ],
+  "correta": 4,
+  "explicacao": "Uso incorreto reduz eficácia e causa risco.",
+  "imagem": "imagens/BOM-q40490.png"
+ },
+ {
+  "id": "q40491",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Resíduos de saúde",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Resíduos infectantes de serviços de saúde devem ser acondicionados em",
+  "alternativas": [
+   "saco identificado conforme classificação vigente",
+   "não divulgar informações do paciente sem necessidade ou autorização",
+   "explicar conduta, riscos e alternativas em linguagem compreensível",
+   "recipiente rígido, resistente e identificado",
+   "resíduo do grupo comum, conforme plano local"
+  ],
+  "correta": 0,
+  "explicacao": "Segregação correta protege coletores."
+ },
+ {
+  "id": "q40492",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Resíduos de saúde",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Perfurocortantes devem ser descartados em",
+  "alternativas": [
+   "prestar socorro imediato para preservar a vida",
+   "recipiente rígido, resistente e identificado",
+   "no local e momento de sua geração",
+   "preenchido acima do limite indicado",
+   "necessárias ao cuidado e à continuidade assistencial"
+  ],
+  "correta": 1,
+  "explicacao": "Evita perfuração e infecção."
+ },
+ {
+  "id": "q40493",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Resíduos de saúde",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Segregação de resíduos deve ocorrer",
+  "alternativas": [
+   "resíduo do grupo comum, conforme plano local",
+   "não divulgar informações do paciente sem necessidade ou autorização",
+   "no local e momento de sua geração",
+   "explicar conduta, riscos e alternativas em linguagem compreensível",
+   "claro, cronológico, legível e fiel aos fatos"
+  ],
+  "correta": 2,
+  "explicacao": "Misturar resíduos aumenta risco e custo.",
+  "imagem": "imagens/BOM-q40493.png"
+ },
+ {
+  "id": "q40494",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Resíduos de saúde",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Resíduo comum sem contaminação pode ser descartado como",
+  "alternativas": [
+   "necessárias ao cuidado e à continuidade assistencial",
+   "prestar socorro imediato para preservar a vida",
+   "saco identificado conforme classificação vigente",
+   "resíduo do grupo comum, conforme plano local",
+   "preenchido acima do limite indicado"
+  ],
+  "correta": 3,
+  "explicacao": "Nem todo resíduo é infectante."
+ },
+ {
+  "id": "q40495",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Resíduos de saúde",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Recipiente de perfurocortante não deve ser",
+  "alternativas": [
+   "claro, cronológico, legível e fiel aos fatos",
+   "recipiente rígido, resistente e identificado",
+   "não divulgar informações do paciente sem necessidade ou autorização",
+   "explicar conduta, riscos e alternativas em linguagem compreensível",
+   "preenchido acima do limite indicado"
+  ],
+  "correta": 4,
+  "explicacao": "Excesso aumenta acidente."
+ },
+ {
+  "id": "q40496",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Ética",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Sigilo profissional significa",
+  "alternativas": [
+   "não divulgar informações do paciente sem necessidade ou autorização",
+   "no local e momento de sua geração",
+   "necessárias ao cuidado e à continuidade assistencial",
+   "prestar socorro imediato para preservar a vida",
+   "saco identificado conforme classificação vigente"
+  ],
+  "correta": 0,
+  "explicacao": "Protege privacidade.",
+  "imagem": "imagens/BOM-q40496.png"
+ },
+ {
+  "id": "q40497",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Ética",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Informações do paciente podem ser compartilhadas com a equipe quando",
+  "alternativas": [
+   "explicar conduta, riscos e alternativas em linguagem compreensível",
+   "necessárias ao cuidado e à continuidade assistencial",
+   "claro, cronológico, legível e fiel aos fatos",
+   "recipiente rígido, resistente e identificado",
+   "resíduo do grupo comum, conforme plano local"
+  ],
+  "correta": 1,
+  "explicacao": "Compartilhamento é funcional."
+ },
+ {
+  "id": "q40498",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Ética",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Consentimento informado envolve",
+  "alternativas": [
+   "saco identificado conforme classificação vigente",
+   "no local e momento de sua geração",
+   "explicar conduta, riscos e alternativas em linguagem compreensível",
+   "preenchido acima do limite indicado",
+   "prestar socorro imediato para preservar a vida"
+  ],
+  "correta": 2,
+  "explicacao": "Respeita autonomia."
+ },
+ {
+  "id": "q40499",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Ética",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em emergência com risco de vida e paciente inconsciente, deve-se",
+  "alternativas": [
+   "resíduo do grupo comum, conforme plano local",
+   "não divulgar informações do paciente sem necessidade ou autorização",
+   "claro, cronológico, legível e fiel aos fatos",
+   "prestar socorro imediato para preservar a vida",
+   "recipiente rígido, resistente e identificado"
+  ],
+  "correta": 3,
+  "explicacao": "Presume-se consentimento para salvar vida.",
+  "imagem": "imagens/BOM-q40499.png"
+ },
+ {
+  "id": "q40500",
+  "materia": "Biossegurança e Enfermagem Básica",
+  "assunto": "Ética",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Registro de enfermagem deve ser",
+  "alternativas": [
+   "necessárias ao cuidado e à continuidade assistencial",
+   "saco identificado conforme classificação vigente",
+   "no local e momento de sua geração",
+   "preenchido acima do limite indicado",
+   "claro, cronológico, legível e fiel aos fatos"
+  ],
+  "correta": 4,
+  "explicacao": "Registro é documento legal e assistencial."
+ },
+ {
+  "id": "q40501",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "CTB",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Veículos de emergência em serviço de urgência têm, conforme o CTB",
+  "alternativas": [
+   "prioridade de passagem, respeitada a segurança",
+   "dispositivos luminosos e sonoros acionados",
+   "dirigir com prudência e não colocar outros em risco",
+   "necessário ao socorro e sinalizado, sem bloquear risco maior",
+   "alertar condutores e proteger área de atendimento"
+  ],
+  "correta": 0,
+  "explicacao": "Prioridade não dispensa cautela."
+ },
+ {
+  "id": "q40502",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "CTB",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A prioridade de veículo de emergência é sinalizada por",
+  "alternativas": [
+   "desrespeitar algumas normas de circulação conforme previsão legal e segurança",
+   "dispositivos luminosos e sonoros acionados",
+   "local seguro para equipe, vítima e trânsito",
+   "quando necessário alertar e obter prioridade em urgência",
+   "facilitar a passagem, deslocando-se com segurança"
+  ],
+  "correta": 1,
+  "explicacao": "Sirene e luzes alertam demais condutores.",
+  "imagem": "imagens/BOM-q40502.png"
+ },
+ {
+  "id": "q40503",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "CTB",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Ao perceber ambulância em urgência, demais condutores devem",
+  "alternativas": [
+   "alertar condutores e proteger área de atendimento",
+   "durante deslocamento urgente e atendimento em via, conforme necessidade",
+   "facilitar a passagem, deslocando-se com segurança",
+   "dirigir com prudência e não colocar outros em risco",
+   "necessário ao socorro e sinalizado, sem bloquear risco maior"
+  ],
+  "correta": 2,
+  "explicacao": "Abrir caminho sem criar risco."
+ },
+ {
+  "id": "q40504",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "CTB",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Mesmo com prioridade, o condutor socorrista deve",
+  "alternativas": [
+   "prioridade de passagem, respeitada a segurança",
+   "desrespeitar algumas normas de circulação conforme previsão legal e segurança",
+   "local seguro para equipe, vítima e trânsito",
+   "dirigir com prudência e não colocar outros em risco",
+   "quando necessário alertar e obter prioridade em urgência"
+  ],
+  "correta": 3,
+  "explicacao": "Prioridade não é autorização para imprudência."
+ },
+ {
+  "id": "q40505",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "CTB",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Veículos de emergência podem, em serviço urgente e com sinalização",
+  "alternativas": [
+   "necessário ao socorro e sinalizado, sem bloquear risco maior",
+   "alertar condutores e proteger área de atendimento",
+   "durante deslocamento urgente e atendimento em via, conforme necessidade",
+   "dispositivos luminosos e sonoros acionados",
+   "desrespeitar algumas normas de circulação conforme previsão legal e segurança"
+  ],
+  "correta": 4,
+  "explicacao": "Exceções são condicionadas.",
+  "imagem": "imagens/BOM-q40505.png"
+ },
+ {
+  "id": "q40506",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Estacionamento",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Ambulância em atendimento pode estacionar em local proibido quando",
+  "alternativas": [
+   "necessário ao socorro e sinalizado, sem bloquear risco maior",
+   "quando necessário alertar e obter prioridade em urgência",
+   "prioridade de passagem, respeitada a segurança",
+   "facilitar a passagem, deslocando-se com segurança",
+   "local seguro para equipe, vítima e trânsito"
+  ],
+  "correta": 0,
+  "explicacao": "Necessidade do socorro justifica com segurança."
+ },
+ {
+  "id": "q40507",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Estacionamento",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Ao estacionar para atendimento, deve-se priorizar",
+  "alternativas": [
+   "dispositivos luminosos e sonoros acionados",
+   "local seguro para equipe, vítima e trânsito",
+   "dirigir com prudência e não colocar outros em risco",
+   "alertar condutores e proteger área de atendimento",
+   "durante deslocamento urgente e atendimento em via, conforme necessidade"
+  ],
+  "correta": 1,
+  "explicacao": "Segurança orienta posicionamento."
+ },
+ {
+  "id": "q40508",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Sinalização",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Cone e sinalização da cena servem para",
+  "alternativas": [
+   "desrespeitar algumas normas de circulação conforme previsão legal e segurança",
+   "quando necessário alertar e obter prioridade em urgência",
+   "alertar condutores e proteger área de atendimento",
+   "prioridade de passagem, respeitada a segurança",
+   "facilitar a passagem, deslocando-se com segurança"
+  ],
+  "correta": 2,
+  "explicacao": "Sinalização reduz colisões secundárias.",
+  "imagem": "imagens/BOM-q40508.png"
+ },
+ {
+  "id": "q40509",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "CTB",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O uso de sirene deve ocorrer",
+  "alternativas": [
+   "durante deslocamento urgente e atendimento em via, conforme necessidade",
+   "dispositivos luminosos e sonoros acionados",
+   "dirigir com prudência e não colocar outros em risco",
+   "quando necessário alertar e obter prioridade em urgência",
+   "necessário ao socorro e sinalizado, sem bloquear risco maior"
+  ],
+  "correta": 3,
+  "explicacao": "Uso indevido gera risco e desgaste."
+ },
+ {
+  "id": "q40510",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "CTB",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Luzes de emergência devem permanecer acionadas",
+  "alternativas": [
+   "facilitar a passagem, deslocando-se com segurança",
+   "desrespeitar algumas normas de circulação conforme previsão legal e segurança",
+   "local seguro para equipe, vítima e trânsito",
+   "prioridade de passagem, respeitada a segurança",
+   "durante deslocamento urgente e atendimento em via, conforme necessidade"
+  ],
+  "correta": 4,
+  "explicacao": "Alertam entorno."
+ },
+ {
+  "id": "q40511",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Direção defensiva significa",
+  "alternativas": [
+   "antecipar riscos e agir para evitar acidentes",
+   "desvia atenção visual, manual e cognitiva",
+   "reduzir, certificar-se da segurança e só então avançar",
+   "tempo e espaço para frear em imprevisto",
+   "com visibilidade e espaço seguros"
+  ],
+  "correta": 0,
+  "explicacao": "Prevenção é central.",
+  "imagem": "imagens/BOM-q40511.png"
+ },
+ {
+  "id": "q40512",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Distância segura do veículo à frente permite",
+  "alternativas": [
+   "pneu perde contato com pista por lâmina de água",
+   "tempo e espaço para frear em imprevisto",
+   "reduzir velocidade e aumentar distância de segurança",
+   "reduz atenção e tempo de reação",
+   "por condutor e ocupantes, conforme condições do atendimento"
+  ],
+  "correta": 1,
+  "explicacao": "Evita colisão traseira."
+ },
+ {
+  "id": "q40513",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em pista molhada, o condutor deve",
+  "alternativas": [
+   "com visibilidade e espaço seguros",
+   "desvia atenção visual, manual e cognitiva",
+   "reduzir velocidade e aumentar distância de segurança",
+   "reduzir, certificar-se da segurança e só então avançar",
+   "verificar espelhos e movimentar-se com cautela antes de manobrar"
+  ],
+  "correta": 2,
+  "explicacao": "Aderência diminui."
+ },
+ {
+  "id": "q40514",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Ultrapassagem com ambulância só deve ocorrer",
+  "alternativas": [
+   "por condutor e ocupantes, conforme condições do atendimento",
+   "pneu perde contato com pista por lâmina de água",
+   "antecipar riscos e agir para evitar acidentes",
+   "com visibilidade e espaço seguros",
+   "reduz atenção e tempo de reação"
+  ],
+  "correta": 3,
+  "explicacao": "Urgência não elimina risco.",
+  "imagem": "imagens/BOM-q40514.png"
+ },
+ {
+  "id": "q40515",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Cansaço do condutor aumenta risco porque",
+  "alternativas": [
+   "verificar espelhos e movimentar-se com cautela antes de manobrar",
+   "tempo e espaço para frear em imprevisto",
+   "desvia atenção visual, manual e cognitiva",
+   "reduzir, certificar-se da segurança e só então avançar",
+   "reduz atenção e tempo de reação"
+  ],
+  "correta": 4,
+  "explicacao": "Fadiga compromete direção."
+ },
+ {
+  "id": "q40516",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Uso de celular ao dirigir é perigoso porque",
+  "alternativas": [
+   "desvia atenção visual, manual e cognitiva",
+   "reduzir velocidade e aumentar distância de segurança",
+   "por condutor e ocupantes, conforme condições do atendimento",
+   "pneu perde contato com pista por lâmina de água",
+   "antecipar riscos e agir para evitar acidentes"
+  ],
+  "correta": 0,
+  "explicacao": "Distração causa acidentes."
+ },
+ {
+  "id": "q40517",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Cinto de segurança deve ser usado",
+  "alternativas": [
+   "reduzir, certificar-se da segurança e só então avançar",
+   "por condutor e ocupantes, conforme condições do atendimento",
+   "verificar espelhos e movimentar-se com cautela antes de manobrar",
+   "tempo e espaço para frear em imprevisto",
+   "com visibilidade e espaço seguros"
+  ],
+  "correta": 1,
+  "explicacao": "Protege em colisão.",
+  "imagem": "imagens/BOM-q40517.png"
+ },
+ {
+  "id": "q40518",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em cruzamento com sinal vermelho em urgência, deve-se",
+  "alternativas": [
+   "antecipar riscos e agir para evitar acidentes",
+   "reduzir velocidade e aumentar distância de segurança",
+   "reduzir, certificar-se da segurança e só então avançar",
+   "reduz atenção e tempo de reação",
+   "pneu perde contato com pista por lâmina de água"
+  ],
+  "correta": 2,
+  "explicacao": "Prioridade exige cautela redobrada."
+ },
+ {
+  "id": "q40519",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Aquaplanagem ocorre quando",
+  "alternativas": [
+   "com visibilidade e espaço seguros",
+   "desvia atenção visual, manual e cognitiva",
+   "verificar espelhos e movimentar-se com cautela antes de manobrar",
+   "pneu perde contato com pista por lâmina de água",
+   "tempo e espaço para frear em imprevisto"
+  ],
+  "correta": 3,
+  "explicacao": "Velocidade e pneu gasto agravam."
+ },
+ {
+  "id": "q40520",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Ponto cego exige do condutor",
+  "alternativas": [
+   "por condutor e ocupantes, conforme condições do atendimento",
+   "antecipar riscos e agir para evitar acidentes",
+   "reduzir velocidade e aumentar distância de segurança",
+   "reduz atenção e tempo de reação",
+   "verificar espelhos e movimentar-se com cautela antes de manobrar"
+  ],
+  "correta": 4,
+  "explicacao": "Áreas não visíveis escondem veículos.",
+  "imagem": "imagens/BOM-q40520.png"
+ },
+ {
+  "id": "q40521",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "CNH",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Para conduzir ambulância, em regra, exige-se CNH de categoria",
+  "alternativas": [
+   "D",
+   "transporte de passageiros com lotação superior a oito lugares, excluído o condutor",
+   "direção defensiva, primeiros socorros e legislação de trânsito",
+   "pneus, freios, luzes, sirene, combustível e equipamentos essenciais",
+   "aderência e frenagem, sobretudo em pista molhada"
+  ],
+  "correta": 0,
+  "explicacao": "Categoria D abrange veículos de passageiros acima de oito lugares e é exigida para emergência."
+ },
+ {
+  "id": "q40522",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "CNH",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A categoria D habilita conduzir veículos destinados a",
+  "alternativas": [
+   "infração e responsabilidade administrativa e legal",
+   "transporte de passageiros com lotação superior a oito lugares, excluído o condutor",
+   "periodicamente e conforme orientação do fabricante",
+   "retirar veículo de operação e comunicar manutenção",
+   "curso especializado de condutor de veículo de emergência"
+  ],
+  "correta": 1,
+  "explicacao": "Definição do CTB."
+ },
+ {
+  "id": "q40523",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Curso especializado",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Condutor de veículo de emergência deve possuir",
+  "alternativas": [
+   "aderência e frenagem, sobretudo em pista molhada",
+   "acessível, válido e com pressão adequada",
+   "curso especializado de condutor de veículo de emergência",
+   "direção defensiva, primeiros socorros e legislação de trânsito",
+   "pneus, freios, luzes, sirene, combustível e equipamentos essenciais"
+  ],
+  "correta": 2,
+  "explicacao": "Formação específica é exigida.",
+  "imagem": "imagens/BOM-q40523.png"
+ },
+ {
+  "id": "q40524",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Curso especializado",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O curso de condutor de emergência aborda, entre outros temas",
+  "alternativas": [
+   "D",
+   "infração e responsabilidade administrativa e legal",
+   "periodicamente e conforme orientação do fabricante",
+   "direção defensiva, primeiros socorros e legislação de trânsito",
+   "retirar veículo de operação e comunicar manutenção"
+  ],
+  "correta": 3,
+  "explicacao": "Forma condutor socorrista."
+ },
+ {
+  "id": "q40525",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "CNH",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Dirigir veículo de emergência sem habilitação adequada pode gerar",
+  "alternativas": [
+   "pneus, freios, luzes, sirene, combustível e equipamentos essenciais",
+   "aderência e frenagem, sobretudo em pista molhada",
+   "acessível, válido e com pressão adequada",
+   "transporte de passageiros com lotação superior a oito lugares, excluído o condutor",
+   "infração e responsabilidade administrativa e legal"
+  ],
+  "correta": 4,
+  "explicacao": "Habilitação é requisito."
+ },
+ {
+  "id": "q40526",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Manutenção preventiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Antes do plantão, o condutor deve verificar",
+  "alternativas": [
+   "pneus, freios, luzes, sirene, combustível e equipamentos essenciais",
+   "retirar veículo de operação e comunicar manutenção",
+   "D",
+   "curso especializado de condutor de veículo de emergência",
+   "periodicamente e conforme orientação do fabricante"
+  ],
+  "correta": 0,
+  "explicacao": "Checklist previne falhas.",
+  "imagem": "imagens/BOM-q40526.png"
+ },
+ {
+  "id": "q40527",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Manutenção preventiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Nível de óleo e água do motor deve ser conferido",
+  "alternativas": [
+   "transporte de passageiros com lotação superior a oito lugares, excluído o condutor",
+   "periodicamente e conforme orientação do fabricante",
+   "direção defensiva, primeiros socorros e legislação de trânsito",
+   "aderência e frenagem, sobretudo em pista molhada",
+   "acessível, válido e com pressão adequada"
+  ],
+  "correta": 1,
+  "explicacao": "Evita dano ao motor."
+ },
+ {
+  "id": "q40528",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Manutenção preventiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Pneu careca compromete principalmente",
+  "alternativas": [
+   "infração e responsabilidade administrativa e legal",
+   "retirar veículo de operação e comunicar manutenção",
+   "aderência e frenagem, sobretudo em pista molhada",
+   "D",
+   "curso especializado de condutor de veículo de emergência"
+  ],
+  "correta": 2,
+  "explicacao": "Aumenta distância de parada."
+ },
+ {
+  "id": "q40529",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Manutenção preventiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Freio com pedal baixo ou ruído anormal exige",
+  "alternativas": [
+   "acessível, válido e com pressão adequada",
+   "transporte de passageiros com lotação superior a oito lugares, excluído o condutor",
+   "direção defensiva, primeiros socorros e legislação de trânsito",
+   "retirar veículo de operação e comunicar manutenção",
+   "pneus, freios, luzes, sirene, combustível e equipamentos essenciais"
+  ],
+  "correta": 3,
+  "explicacao": "Segurança prevalece.",
+  "imagem": "imagens/BOM-q40529.png"
+ },
+ {
+  "id": "q40530",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Manutenção preventiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Extintor da viatura deve estar",
+  "alternativas": [
+   "curso especializado de condutor de veículo de emergência",
+   "infração e responsabilidade administrativa e legal",
+   "periodicamente e conforme orientação do fabricante",
+   "D",
+   "acessível, válido e com pressão adequada"
+  ],
+  "correta": 4,
+  "explicacao": "Equipamento de segurança obrigatório."
+ },
+ {
+  "id": "q40531",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Manutenção preventiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Combustível insuficiente em ambulância de plantão representa",
+  "alternativas": [
+   "risco operacional de interromper atendimento",
+   "reduzir velocidade e posicionar viatura protegendo a cena",
+   "reduzir velocidade e usar luzes adequadas",
+   "fixado com segurança e com válvula protegida",
+   "reduzir e garantir passagem segura do pedestre"
+  ],
+  "correta": 0,
+  "explicacao": "Viatura deve estar pronta."
+ },
+ {
+  "id": "q40532",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Manutenção preventiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Cilindro de oxigênio deve ser transportado",
+  "alternativas": [
+   "preparar material, imobilização e transporte da vítima",
+   "fixado com segurança e com válvula protegida",
+   "tornar-se projéteis em frenagem ou colisão",
+   "suave, evitando acelerações e frenagens bruscas",
+   "visibilidade do veículo para outros condutores"
+  ],
+  "correta": 1,
+  "explicacao": "Evita queda e vazamento.",
+  "imagem": "imagens/BOM-q40532.png"
+ },
+ {
+  "id": "q40533",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Manutenção preventiva",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Macas e equipamentos soltos na ambulância podem",
+  "alternativas": [
+   "reduzir e garantir passagem segura do pedestre",
+   "reduzir velocidade e posicionar viatura protegendo a cena",
+   "tornar-se projéteis em frenagem ou colisão",
+   "reduzir velocidade e usar luzes adequadas",
+   "reduzir tempo de resposta e transporte"
+  ],
+  "correta": 2,
+  "explicacao": "Fixação é segurança."
+ },
+ {
+  "id": "q40534",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Trânsito",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em via com pedestre atravessando, mesmo em urgência, deve-se",
+  "alternativas": [
+   "visibilidade do veículo para outros condutores",
+   "preparar material, imobilização e transporte da vítima",
+   "risco operacional de interromper atendimento",
+   "reduzir e garantir passagem segura do pedestre",
+   "suave, evitando acelerações e frenagens bruscas"
+  ],
+  "correta": 3,
+  "explicacao": "Vida do pedestre prevalece."
+ },
+ {
+  "id": "q40535",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Trânsito",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Transporte de paciente grave exige condução",
+  "alternativas": [
+   "reduzir tempo de resposta e transporte",
+   "fixado com segurança e com válvula protegida",
+   "reduzir velocidade e posicionar viatura protegendo a cena",
+   "reduzir velocidade e usar luzes adequadas",
+   "suave, evitando acelerações e frenagens bruscas"
+  ],
+  "correta": 4,
+  "explicacao": "Estabilidade protege paciente e equipe.",
+  "imagem": "imagens/BOM-q40535.png"
+ },
+ {
+  "id": "q40536",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Trânsito",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Ao aproximar-se de local de acidente, deve-se",
+  "alternativas": [
+   "reduzir velocidade e posicionar viatura protegendo a cena",
+   "tornar-se projéteis em frenagem ou colisão",
+   "visibilidade do veículo para outros condutores",
+   "preparar material, imobilização e transporte da vítima",
+   "risco operacional de interromper atendimento"
+  ],
+  "correta": 0,
+  "explicacao": "Viatura pode ser barreira de proteção."
+ },
+ {
+  "id": "q40537",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Trânsito",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Faróis acesos aumentam",
+  "alternativas": [
+   "reduzir velocidade e usar luzes adequadas",
+   "visibilidade do veículo para outros condutores",
+   "reduzir tempo de resposta e transporte",
+   "fixado com segurança e com válvula protegida",
+   "reduzir e garantir passagem segura do pedestre"
+  ],
+  "correta": 1,
+  "explicacao": "Ser visto previne colisão."
+ },
+ {
+  "id": "q40538",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Trânsito",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Em neblina intensa, a conduta segura é",
+  "alternativas": [
+   "risco operacional de interromper atendimento",
+   "tornar-se projéteis em frenagem ou colisão",
+   "reduzir velocidade e usar luzes adequadas",
+   "suave, evitando acelerações e frenagens bruscas",
+   "preparar material, imobilização e transporte da vítima"
+  ],
+  "correta": 2,
+  "explicacao": "Visibilidade reduzida exige cautela.",
+  "imagem": "imagens/BOM-q40538.png"
+ },
+ {
+  "id": "q40539",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Trânsito",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O condutor socorrista também auxilia a equipe em",
+  "alternativas": [
+   "reduzir e garantir passagem segura do pedestre",
+   "reduzir velocidade e posicionar viatura protegendo a cena",
+   "reduzir tempo de resposta e transporte",
+   "preparar material, imobilização e transporte da vítima",
+   "fixado com segurança e com válvula protegida"
+  ],
+  "correta": 3,
+  "explicacao": "É membro da equipe assistencial."
+ },
+ {
+  "id": "q40540",
+  "materia": "Trânsito para Condutor Socorrista",
+  "assunto": "Trânsito",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Conhecer vias e hospitais da região ajuda a",
+  "alternativas": [
+   "visibilidade do veículo para outros condutores",
+   "risco operacional de interromper atendimento",
+   "tornar-se projéteis em frenagem ou colisão",
+   "suave, evitando acelerações e frenagens bruscas",
+   "reduzir tempo de resposta e transporte"
+  ],
+  "correta": 4,
+  "explicacao": "Geografia operacional importa."
+ },
+ {
+  "id": "q40541",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Central de regulação",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O acionamento do SAMU ocorre pelo telefone",
+  "alternativas": [
+   "192",
+   "técnico auxiliar de regulação médica",
+   "médico regulador",
+   "médico regulador, conforme gravidade",
+   "equipe localizar rapidamente o paciente"
+  ],
+  "correta": 0,
+  "explicacao": "Número nacional do SAMU.",
+  "imagem": "imagens/BOM-q40541.png"
+ },
+ {
+  "id": "q40542",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Central de regulação",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "TARM significa",
+  "alternativas": [
+   "orientar primeiros socorros até chegada da equipe",
+   "técnico auxiliar de regulação médica",
+   "comunicar-se com equipes e apoiar despacho e acompanhamento das viaturas",
+   "ocupa linha e viatura que poderiam atender emergência real",
+   "identificar local, telefone de contato e queixa principal"
+  ],
+  "correta": 1,
+  "explicacao": "Recebe e registra chamadas."
+ },
+ {
+  "id": "q40543",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Central de regulação",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O TARM, ao atender ligação, deve inicialmente",
+  "alternativas": [
+   "equipe localizar rapidamente o paciente",
+   "pela regulação, conforme gravidade e capacidade do serviço",
+   "identificar local, telefone de contato e queixa principal",
+   "médico regulador",
+   "médico regulador, conforme gravidade"
+  ],
+  "correta": 2,
+  "explicacao": "Dados permitem retorno e despacho."
+ },
+ {
+  "id": "q40544",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Central de regulação",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Após triagem inicial do TARM, a chamada é encaminhada ao",
+  "alternativas": [
+   "192",
+   "orientar primeiros socorros até chegada da equipe",
+   "comunicar-se com equipes e apoiar despacho e acompanhamento das viaturas",
+   "médico regulador",
+   "ocupa linha e viatura que poderiam atender emergência real"
+  ],
+  "correta": 3,
+  "explicacao": "Médico decide recurso e orientação.",
+  "imagem": "imagens/BOM-q40544.png"
+ },
+ {
+  "id": "q40545",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Regulação médica",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "O médico regulador pode, por telefone",
+  "alternativas": [
+   "médico regulador, conforme gravidade",
+   "equipe localizar rapidamente o paciente",
+   "pela regulação, conforme gravidade e capacidade do serviço",
+   "técnico auxiliar de regulação médica",
+   "orientar primeiros socorros até chegada da equipe"
+  ],
+  "correta": 4,
+  "explicacao": "Orientação precoce salva vidas."
+ },
+ {
+  "id": "q40546",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Regulação médica",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "A decisão sobre enviar USB ou USA cabe, em regra, ao",
+  "alternativas": [
+   "médico regulador, conforme gravidade",
+   "ocupa linha e viatura que poderiam atender emergência real",
+   "192",
+   "identificar local, telefone de contato e queixa principal",
+   "comunicar-se com equipes e apoiar despacho e acompanhamento das viaturas"
+  ],
+  "correta": 0,
+  "explicacao": "Recurso proporcional à necessidade."
+ },
+ {
+  "id": "q40547",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Comunicação",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Rádio-operador tem função de",
+  "alternativas": [
+   "técnico auxiliar de regulação médica",
+   "comunicar-se com equipes e apoiar despacho e acompanhamento das viaturas",
+   "médico regulador",
+   "equipe localizar rapidamente o paciente",
+   "pela regulação, conforme gravidade e capacidade do serviço"
+  ],
+  "correta": 1,
+  "explicacao": "Mantém fluxo operacional.",
+  "imagem": "imagens/BOM-q40547.png"
+ },
+ {
+  "id": "q40548",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Fluxo da ligação",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Informar endereço completo e ponto de referência ajuda a",
+  "alternativas": [
+   "orientar primeiros socorros até chegada da equipe",
+   "ocupa linha e viatura que poderiam atender emergência real",
+   "equipe localizar rapidamente o paciente",
+   "192",
+   "identificar local, telefone de contato e queixa principal"
+  ],
+  "correta": 2,
+  "explicacao": "Localização precisa reduz atraso."
+ },
+ {
+  "id": "q40549",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Fluxo da ligação",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Trote ao 192 é prejudicial porque",
+  "alternativas": [
+   "pela regulação, conforme gravidade e capacidade do serviço",
+   "técnico auxiliar de regulação médica",
+   "médico regulador",
+   "ocupa linha e viatura que poderiam atender emergência real",
+   "médico regulador, conforme gravidade"
+  ],
+  "correta": 3,
+  "explicacao": "Trote pode custar vidas."
+ },
+ {
+  "id": "q40550",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Regulação médica",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Destino hospitalar do paciente deve ser definido",
+  "alternativas": [
+   "identificar local, telefone de contato e queixa principal",
+   "orientar primeiros socorros até chegada da equipe",
+   "comunicar-se com equipes e apoiar despacho e acompanhamento das viaturas",
+   "192",
+   "pela regulação, conforme gravidade e capacidade do serviço"
+  ],
+  "correta": 4,
+  "explicacao": "Evita peregrinação.",
+  "imagem": "imagens/BOM-q40550.png"
+ },
+ {
+  "id": "q40551",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Comunicação",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Comunicação fechada em equipe significa",
+  "alternativas": [
+   "confirmar recebimento e entendimento da mensagem",
+   "indevido e viola privacidade e ética profissional",
+   "clara, empática e sem promessas irreais",
+   "não omitir dados críticos",
+   "avaliar tempo-resposta e qualidade do serviço"
+  ],
+  "correta": 0,
+  "explicacao": "Reduz erro de interpretação."
+ },
+ {
+  "id": "q40552",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Comunicação",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Ao passar caso, usar estrutura organizada ajuda a",
+  "alternativas": [
+   "comunicar regulação e reavaliar destino e condutas",
+   "não omitir dados críticos",
+   "horários, achados, condutas e destino do paciente",
+   "dever ético e componente do cuidado humanizado",
+   "orientar riscos, envolver regulação e registrar a recusa"
+  ],
+  "correta": 1,
+  "explicacao": "Padroniza handoff."
+ },
+ {
+  "id": "q40553",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Registros",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Registro do atendimento deve conter",
+  "alternativas": [
+   "avaliar tempo-resposta e qualidade do serviço",
+   "indevido e viola privacidade e ética profissional",
+   "horários, achados, condutas e destino do paciente",
+   "clara, empática e sem promessas irreais",
+   "ética, equidade e justiça no acesso"
+  ],
+  "correta": 2,
+  "explicacao": "Documenta cuidado prestado.",
+  "imagem": "imagens/BOM-q40553.png"
+ },
+ {
+  "id": "q40554",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Registros",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Horários de acionamento, chegada e saída são importantes para",
+  "alternativas": [
+   "orientar riscos, envolver regulação e registrar a recusa",
+   "comunicar regulação e reavaliar destino e condutas",
+   "confirmar recebimento e entendimento da mensagem",
+   "avaliar tempo-resposta e qualidade do serviço",
+   "dever ético e componente do cuidado humanizado"
+  ],
+  "correta": 3,
+  "explicacao": "Indicadores orientam melhoria."
+ },
+ {
+  "id": "q40555",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Ética",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Tratar paciente e família com respeito, mesmo sob tensão, é",
+  "alternativas": [
+   "ética, equidade e justiça no acesso",
+   "não omitir dados críticos",
+   "indevido e viola privacidade e ética profissional",
+   "clara, empática e sem promessas irreais",
+   "dever ético e componente do cuidado humanizado"
+  ],
+  "correta": 4,
+  "explicacao": "Respeito sustenta confiança."
+ },
+ {
+  "id": "q40556",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Ética",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Fotografar paciente para divulgação pessoal é",
+  "alternativas": [
+   "indevido e viola privacidade e ética profissional",
+   "horários, achados, condutas e destino do paciente",
+   "orientar riscos, envolver regulação e registrar a recusa",
+   "comunicar regulação e reavaliar destino e condutas",
+   "confirmar recebimento e entendimento da mensagem"
+  ],
+  "correta": 0,
+  "explicacao": "Imagem exige autorização e finalidade legítima.",
+  "imagem": "imagens/BOM-q40556.png"
+ },
+ {
+  "id": "q40557",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Ética",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Diante de recusa de transporte por paciente consciente e orientado, deve-se",
+  "alternativas": [
+   "clara, empática e sem promessas irreais",
+   "orientar riscos, envolver regulação e registrar a recusa",
+   "ética, equidade e justiça no acesso",
+   "não omitir dados críticos",
+   "avaliar tempo-resposta e qualidade do serviço"
+  ],
+  "correta": 1,
+  "explicacao": "Autonomia com informação."
+ },
+ {
+  "id": "q40558",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Comunicação",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Com família em crise, a comunicação deve ser",
+  "alternativas": [
+   "confirmar recebimento e entendimento da mensagem",
+   "horários, achados, condutas e destino do paciente",
+   "clara, empática e sem promessas irreais",
+   "dever ético e componente do cuidado humanizado",
+   "comunicar regulação e reavaliar destino e condutas"
+  ],
+  "correta": 2,
+  "explicacao": "Informação honesta acolhe."
+ },
+ {
+  "id": "q40559",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Regulação médica",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Se quadro do paciente piora durante transporte, a equipe deve",
+  "alternativas": [
+   "avaliar tempo-resposta e qualidade do serviço",
+   "indevido e viola privacidade e ética profissional",
+   "ética, equidade e justiça no acesso",
+   "comunicar regulação e reavaliar destino e condutas",
+   "não omitir dados críticos"
+  ],
+  "correta": 3,
+  "explicacao": "Mudança clínica altera plano.",
+  "imagem": "imagens/BOM-q40559.png"
+ },
+ {
+  "id": "q40560",
+  "materia": "Regulação, Comunicação e Ética",
+  "assunto": "Ética",
+  "concursos": [
+   "samu"
+  ],
+  "enunciado": "Priorizar atendimento por gravidade, sem discriminação, expressa",
+  "alternativas": [
+   "orientar riscos, envolver regulação e registrar a recusa",
+   "confirmar recebimento e entendimento da mensagem",
+   "horários, achados, condutas e destino do paciente",
+   "dever ético e componente do cuidado humanizado",
+   "ética, equidade e justiça no acesso"
+  ],
+  "correta": 4,
+  "explicacao": "Necessidade clínica orienta."
+ }
+]

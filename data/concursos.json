@@ -93,7 +93,10 @@
     "id": "cbm",
     "nome": "CBM - Corpo de Bombeiros Militar",
     "banca": "CBM",
-    "arquivo": "questoes/cbm.json"
+    "arquivo": "questoes/cbm.json",
+    "compartilhados": [
+      "questoes/comum-bombeiros-samu.json"
+    ]
   },
   {
     "id": "pp",
@@ -117,7 +120,10 @@
     "id": "samu",
     "nome": "SAMU - Serviço de Atendimento Móvel de Urgência",
     "banca": "SAMU",
-    "arquivo": "questoes/samu.json"
+    "arquivo": "questoes/samu.json",
+    "compartilhados": [
+      "questoes/comum-bombeiros-samu.json"
+    ]
   },
   {
     "id": "aman",
@@ -258,7 +264,10 @@
     "id": "cbc",
     "nome": "CBC - Corpo de Bombeiros Civil",
     "banca": "CBC",
-    "arquivo": "questoes/cbc.json"
+    "arquivo": "questoes/cbc.json",
+    "compartilhados": [
+      "questoes/comum-bombeiros-samu.json"
+    ]
   },
   {
     "id": "bb",

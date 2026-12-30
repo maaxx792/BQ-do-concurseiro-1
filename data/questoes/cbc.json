@@ -1,1 +1,4769 @@
-[]
+[
+ {
+  "id": "q39601",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintores — classe A",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um shopping center em funcionamento. Qual conjunto de materiais é típico de um incêndio classe A, combatido com água ou espuma?",
+  "alternativas": [
+   "Madeira, papel, tecido e outros sólidos combustíveis",
+   "Líquidos inflamáveis e graxas",
+   "Equipamentos elétricos energizados",
+   "Metais combustíveis como magnésio",
+   "Óleos de cozinha em fritadeiras"
+  ],
+  "correta": 0,
+  "explicacao": "Classe A envolve sólidos combustíveis comuns, nos quais o resfriamento é essencial.",
+  "imagem": "imagens/BOM-q39601.png"
+ },
+ {
+  "id": "q39602",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintores — classe B",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma escola em funcionamento. Um derramamento de gasolina pegando fogo caracteriza principalmente incêndio de qual classe?",
+  "alternativas": [
+   "Classe A, de sólidos comuns",
+   "Classe B, de líquidos inflamáveis",
+   "Classe C, de equipamentos energizados",
+   "Classe D, de metais combustíveis",
+   "Classe K, de óleos de cozinha"
+  ],
+  "correta": 1,
+  "explicacao": "Líquidos inflamáveis e combustíveis são classe B; água em jato pode espalhar o produto."
+ },
+ {
+  "id": "q39603",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintores — classe C",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um hospital em funcionamento. Diante de fogo em quadro elétrico energizado, qual cuidado é indispensável na escolha do extintor?",
+  "alternativas": [
+   "Usar água em jato direto sobre os condutores",
+   "Usar espuma, pois ela isola totalmente a corrente",
+   "Usar agente não condutor de eletricidade, como CO₂ ou pó químico",
+   "Molhar o piso antes de combater para resfriar o local",
+   "Usar qualquer extintor, pois a classe não importa"
+  ],
+  "correta": 2,
+  "explicacao": "Em classe C, o agente não pode conduzir eletricidade e expor o operador a choque."
+ },
+ {
+  "id": "q39604",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintores — classe D",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um condomínio residencial em funcionamento. Incêndios em metais combustíveis, como magnésio e titânio, exigem o quê?",
+  "alternativas": [
+   "Água em grande vazão para resfriar rapidamente",
+   "Espuma mecânica comum de classe B",
+   "CO₂ comum, sempre suficiente para qualquer metal",
+   "Agente extintor especial para classe D, indicado ao metal envolvido",
+   "Areia molhada lançada de perto sem proteção"
+  ],
+  "correta": 3,
+  "explicacao": "Metais combustíveis reagem de forma específica e requerem agente classe D apropriado.",
+  "imagem": "imagens/BOM-q39604.png"
+ },
+ {
+  "id": "q39605",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintores — classe K",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma indústria em funcionamento. Fogo em óleo quente de fritadeira industrial é classificado como:",
+  "alternativas": [
+   "Classe A, por ocorrer em cozinha",
+   "Classe C, por haver equipamento elétrico próximo",
+   "Classe D, por envolver metal da fritadeira",
+   "Classe B comum, sem nenhuma particularidade",
+   "Classe K, ligada a óleos e gorduras de cozinha"
+  ],
+  "correta": 4,
+  "explicacao": "Óleos e gorduras de cozinha formam a classe K e pedem agente saponificante específico."
+ },
+ {
+  "id": "q39606",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintor de CO₂",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um teatro em dia de evento em funcionamento. Qual é uma vantagem típica do extintor de dióxido de carbono (CO₂)?",
+  "alternativas": [
+   "Não deixa resíduo, sendo útil em equipamentos elétricos e eletrônicos",
+   "Resfria profundamente grandes pilhas de madeira",
+   "Forma película duradoura sobre líquidos inflamáveis",
+   "Pode ser usado sem risco em ambiente totalmente confinado",
+   "Substitui o sistema fixo de qualquer edificação"
+  ],
+  "correta": 0,
+  "explicacao": "O CO₂ abafa sem resíduo, mas exige cuidado em locais confinados pela redução de oxigênio."
+ },
+ {
+  "id": "q39607",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintor ABC",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um prédio de escritórios em funcionamento. Um extintor de pó químico ABC é chamado multipropósito porque atende principalmente:",
+  "alternativas": [
+   "Somente metais combustíveis e óleos de cozinha",
+   "Sólidos combustíveis, líquidos inflamáveis e equipamentos energizados",
+   "Apenas gases sob pressão em tubulações",
+   "Somente incêndios florestais de grande porte",
+   "Apenas materiais radioativos e explosivos"
+  ],
+  "correta": 1,
+  "explicacao": "O pó ABC cobre as classes A, B e C, dentro dos limites do equipamento.",
+  "imagem": "imagens/BOM-q39607.png"
+ },
+ {
+  "id": "q39608",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Inspeção de extintores",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um hotel em funcionamento. Na inspeção visual de um extintor, qual conjunto deve ser verificado?",
+  "alternativas": [
+   "Apenas a cor do cilindro e a altura da placa",
+   "Somente se ele foi usado alguma vez no ano",
+   "Acesso livre, lacre íntegro, manômetro na faixa adequada e identificação legível",
+   "Apenas o peso estimado ao levantá-lo com uma mão",
+   "Somente a existência de um extintor reserva no prédio"
+  ],
+  "correta": 2,
+  "explicacao": "Inspeção confere condição aparente, pressão indicada, lacre, acesso e identificação."
+ },
+ {
+  "id": "q39609",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Manômetro do extintor",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um galpão logístico em funcionamento. Se o ponteiro do manômetro de um extintor pressurizado estiver fora da faixa verde, a conduta correta é:",
+  "alternativas": [
+   "Agitar o cilindro até o ponteiro voltar ao centro",
+   "Testá-lo descarregando parte da carga no corredor",
+   "Ignorar, pois o manômetro é apenas decorativo",
+   "Retirá-lo de serviço e encaminhá-lo para manutenção, substituindo-o no local",
+   "Apertar a válvula para aumentar a pressão interna"
+  ],
+  "correta": 3,
+  "explicacao": "Pressão fora da faixa indica possível perda de carga e exige manutenção especializada."
+ },
+ {
+  "id": "q39610",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Posicionamento de extintores",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um supermercado em funcionamento. Qual posicionamento de extintor está correto em uma edificação?",
+  "alternativas": [
+   "Escondido atrás de caixas para não poluir o ambiente",
+   "Dentro de sala trancada, acessível só à chefia",
+   "Atrás de porta que abre sobre ele, sem sinalização",
+   "No fundo de depósito, longe de qualquer rota de fuga",
+   "Visível, sinalizado e com acesso livre, próximo a rotas de circulação"
+  ],
+  "correta": 4,
+  "explicacao": "Extintor deve ser localizado e alcançado rapidamente, sem obstáculos.",
+  "imagem": "imagens/BOM-q39610.png"
+ },
+ {
+  "id": "q39611",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Sinalização de extintor",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um shopping center em funcionamento. A sinalização do ponto de extintor serve principalmente para:",
+  "alternativas": [
+   "Permitir sua rápida localização e indicar que a área deve ficar desobstruída",
+   "Substituir a manutenção periódica do equipamento",
+   "Autorizar o armazenamento de caixas sob o extintor",
+   "Indicar que qualquer pessoa pode recarregá-lo no local",
+   "Dispensar treinamento de quem trabalha no setor"
+  ],
+  "correta": 0,
+  "explicacao": "Placa e demarcação ajudam a encontrar o extintor e a manter o acesso livre."
+ },
+ {
+  "id": "q39612",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Saídas de emergência",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma escola em funcionamento. Em local de reunião de público, a porta de saída de emergência deve, em regra:",
+  "alternativas": [
+   "Abrir para dentro, contra a multidão que foge",
+   "Abrir no sentido do fluxo de evacuação e permitir saída rápida",
+   "Permanecer trancada com chave guardada na portaria",
+   "Ser bloqueada por catracas durante eventos lotados",
+   "Ter abertura apenas com autorização da administração"
+  ],
+  "correta": 1,
+  "explicacao": "Portas de saída devem facilitar o escoamento, sem travas que retardem a fuga."
+ },
+ {
+  "id": "q39613",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Barra antipânico",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um hospital em funcionamento. A barra antipânico em uma porta de saída tem a função de:",
+  "alternativas": [
+   "Trancar a porta automaticamente em caso de incêndio",
+   "Substituir a sinalização de saída do ambiente",
+   "Permitir a abertura com simples pressão, mesmo sob aglomeração",
+   "Impedir a entrada de fumaça por tempo indeterminado",
+   "Acionar os sprinklers quando a porta é aberta"
+  ],
+  "correta": 2,
+  "explicacao": "A barra permite abertura rápida por pressão, essencial em pânico e lotação.",
+  "imagem": "imagens/BOM-q39613.png"
+ },
+ {
+  "id": "q39614",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Portas corta-fogo",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um condomínio residencial em funcionamento. Qual conduta mantém a função de uma porta corta-fogo?",
+  "alternativas": [
+   "Amarrá-la aberta para ventilar o corredor",
+   "Retirar a mola para facilitar a passagem de carrinhos",
+   "Instalar fechadura que exija chave dos dois lados",
+   "Mantê-la fechada e sem calços, com fechamento automático funcionando",
+   "Usá-la como apoio para empilhar materiais"
+  ],
+  "correta": 3,
+  "explicacao": "Porta corta-fogo aberta ou travada perde a função de barrar chamas e fumaça."
+ },
+ {
+  "id": "q39615",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Escadas de emergência",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma indústria em funcionamento. Em uma escada de emergência enclausurada, é proibido, do ponto de vista de segurança:",
+  "alternativas": [
+   "Manter sua porta corta-fogo fechada",
+   "Sinalizar os pavimentos atendidos",
+   "Manter iluminação de emergência funcionando",
+   "Deixar o corrimão livre para apoio",
+   "Usá-la como depósito de materiais ou mobiliário"
+  ],
+  "correta": 4,
+  "explicacao": "Depósitos na escada obstruem a fuga e acrescentam carga de incêndio à rota protegida."
+ },
+ {
+  "id": "q39616",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Iluminação de emergência",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um teatro em dia de evento em funcionamento. A iluminação de emergência de uma rota de fuga deve:",
+  "alternativas": [
+   "Acender automaticamente na falta de energia e orientar o trajeto de saída",
+   "Funcionar apenas quando acionada manualmente na portaria",
+   "Iluminar somente a fachada externa da edificação",
+   "Ser desligada durante simulados para economizar bateria",
+   "Substituir as placas de sinalização de saída"
+  ],
+  "correta": 0,
+  "explicacao": "Ela garante visibilidade da rota quando a iluminação normal falha.",
+  "imagem": "imagens/BOM-q39616.png"
+ },
+ {
+  "id": "q39617",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Sinalização de saída",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um prédio de escritórios em funcionamento. Placas fotoluminescentes de saída são importantes porque:",
+  "alternativas": [
+   "Dispensam rotas de fuga dimensionadas",
+   "Continuam visíveis por algum tempo mesmo sem energia elétrica",
+   "Apagam o fogo ao absorver a fumaça do ambiente",
+   "Substituem o alarme sonoro de evacuação",
+   "Indicam onde guardar materiais inflamáveis"
+  ],
+  "correta": 1,
+  "explicacao": "Material fotoluminescente emite luz após exposição e ajuda na orientação sem energia."
+ },
+ {
+  "id": "q39618",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Detectores de fumaça",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um hotel em funcionamento. Detectores automáticos de fumaça têm como função principal:",
+  "alternativas": [
+   "Apagar qualquer incêndio sem intervenção humana",
+   "Abrir todas as portas corta-fogo do prédio",
+   "Perceber precocemente produtos da combustão e gerar alarme",
+   "Desligar definitivamente a energia da edificação",
+   "Substituir a brigada de incêndio do local"
+  ],
+  "correta": 2,
+  "explicacao": "Detecção precoce reduz o tempo de resposta e favorece evacuação e combate inicial."
+ },
+ {
+  "id": "q39619",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Detector de calor",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um galpão logístico em funcionamento. Em ambientes com vapor ou poeira que geram alarmes falsos de fumaça, pode ser mais adequado:",
+  "alternativas": [
+   "Detector de fumaça mais sensível que o comum",
+   "Nenhum detector, pois o risco deixa de existir",
+   "Apenas uma placa de advertência na parede",
+   "Detector de calor, que responde à temperatura ou à sua elevação rápida",
+   "Extintor maior, sem sistema de detecção"
+  ],
+  "correta": 3,
+  "explicacao": "Detectores térmicos são indicados onde fumaça/vapor prejudicam o sensor óptico.",
+  "imagem": "imagens/BOM-q39619.png"
+ },
+ {
+  "id": "q39620",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Alarme de incêndio",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um supermercado em funcionamento. Acionadores manuais de alarme (botoeiras) devem estar:",
+  "alternativas": [
+   "Escondidos para evitar acionamentos indevidos",
+   "Somente dentro da sala da administração",
+   "Atrás de móveis pesados, longe do público",
+   "Apenas no último pavimento da edificação",
+   "Em locais visíveis e acessíveis, próximos a rotas de fuga e saídas"
+  ],
+  "correta": 4,
+  "explicacao": "Quem percebe o fogo precisa acionar o alarme rapidamente no caminho de saída."
+ },
+ {
+  "id": "q39621",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Hidrantes",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um shopping center em funcionamento. Em uma caixa de hidrante predial, espera-se encontrar, além do registro:",
+  "alternativas": [
+   "Mangueira, esguicho e chave de conexão, prontos para uso",
+   "Somente um extintor portátil reserva",
+   "Apenas placas de sinalização dobradas",
+   "Produtos de limpeza do andar",
+   "Ferramentas de manutenção elétrica"
+  ],
+  "correta": 0,
+  "explicacao": "O hidrante só é útil se mangueira, esguicho e chave estiverem completos e acessíveis."
+ },
+ {
+  "id": "q39622",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Mangotinhos",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma escola em funcionamento. O mangotinho (hidrante de parede com mangueira semirrígida) caracteriza-se por:",
+  "alternativas": [
+   "Exigir sempre duas mangueiras de grande diâmetro acopladas",
+   "Permitir uso rápido por ocupantes treinados, sem montar linhas longas",
+   "Funcionar apenas com água de caminhão do Corpo de Bombeiros",
+   "Ser indicado para incêndios em metais combustíveis",
+   "Substituir extintores em qualquer situação"
+  ],
+  "correta": 1,
+  "explicacao": "A mangueira semirrígida enrolada facilita o primeiro combate por pessoa treinada.",
+  "imagem": "imagens/BOM-q39622.png"
+ },
+ {
+  "id": "q39623",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Sprinklers",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um hospital em funcionamento. Quando um incêndio aquece o ambiente com chuveiros automáticos (sprinklers), em regra:",
+  "alternativas": [
+   "Abrem todos os chuveiros do prédio ao mesmo tempo",
+   "Abre somente o chuveiro mais distante do fogo",
+   "Abrem apenas os chuveiros próximos ao foco, atingidos pelo calor",
+   "Nenhum chuveiro abre sem acionamento manual",
+   "Os chuveiros liberam pó químico sobre o foco"
+  ],
+  "correta": 2,
+  "explicacao": "Cada sprinkler possui elemento termossensível próprio e atua localmente."
+ },
+ {
+  "id": "q39624",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Sprinklers — obstruções",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um condomínio residencial em funcionamento. Para não prejudicar um sprinkler, deve-se evitar:",
+  "alternativas": [
+   "Manter o registro do sistema aberto e supervisionado",
+   "Inspecionar visualmente os chuveiros periodicamente",
+   "Sinalizar a válvula de controle do sistema",
+   "Pendurar objetos nele ou empilhar mercadorias obstruindo o jato",
+   "Registrar não conformidades encontradas na vistoria"
+  ],
+  "correta": 3,
+  "explicacao": "Obstruções deformam a distribuição da água e reduzem a eficácia do sistema."
+ },
+ {
+  "id": "q39625",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Compartimentação",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma indústria em funcionamento. A compartimentação de uma edificação tem por objetivo:",
+  "alternativas": [
+   "Eliminar a necessidade de saídas de emergência",
+   "Aumentar a carga de incêndio permitida sem limites",
+   "Substituir detectores e alarmes do prédio",
+   "Permitir portas corta-fogo permanentemente abertas",
+   "Retardar a propagação de chamas e fumaça entre setores"
+  ],
+  "correta": 4,
+  "explicacao": "Paredes, lajes e portas resistentes ao fogo confinam o incêndio por tempo determinado.",
+  "imagem": "imagens/BOM-q39625.png"
+ },
+ {
+  "id": "q39626",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Carga de incêndio",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um teatro em dia de evento em funcionamento. Carga de incêndio de um ambiente refere-se a:",
+  "alternativas": [
+   "Quantidade de material combustível existente em relação à área",
+   "Peso total da estrutura de concreto do prédio",
+   "Pressão da água disponível nos hidrantes",
+   "Número de pessoas que cabem no ambiente",
+   "Voltagem dos equipamentos elétricos instalados"
+  ],
+  "correta": 0,
+  "explicacao": "Quanto maior a carga de incêndio, maior o potencial de severidade e as exigências de proteção."
+ },
+ {
+  "id": "q39627",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "AVCB",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um prédio de escritórios em funcionamento. O AVCB (Auto de Vistoria do Corpo de Bombeiros) atesta, em conceito:",
+  "alternativas": [
+   "Que o prédio está isento de qualquer fiscalização futura",
+   "Que a edificação foi vistoriada e atende às medidas de segurança contra incêndio exigidas",
+   "Que não é preciso manter extintores após a vistoria",
+   "A propriedade do imóvel em nome do ocupante",
+   "A dispensa de brigada em qualquer tipo de ocupação"
+  ],
+  "correta": 1,
+  "explicacao": "O AVCB comprova conformidade das medidas de segurança no momento da vistoria, exigindo manutenção contínua."
+ },
+ {
+  "id": "q39628",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "CLCB",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um hotel em funcionamento. O CLCB (Certificado de Licenciamento do Corpo de Bombeiros) é, em conceito:",
+  "alternativas": [
+   "Certificado exclusivo para grandes indústrias químicas",
+   "Autorização para armazenar explosivos sem controle",
+   "Licenciamento simplificado para edificações de baixo risco, conforme critérios aplicáveis",
+   "Documento que substitui alvará de qualquer atividade",
+   "Vistoria detalhada de hospitais de grande porte"
+  ],
+  "correta": 2,
+  "explicacao": "O CLCB simplifica o licenciamento de ocupações de baixo risco que atendem aos critérios.",
+  "imagem": "imagens/BOM-q39628.png"
+ },
+ {
+  "id": "q39629",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "NR-23",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um galpão logístico em funcionamento. A NR-23 trata, em linhas gerais, de:",
+  "alternativas": [
+   "Trabalho em altura em torres de transmissão",
+   "Ergonomia de postos de trabalho administrativos",
+   "Transporte rodoviário de produtos perigosos",
+   "Proteção contra incêndios nos locais de trabalho, incluindo saídas, equipamentos e treinamento",
+   "Ruído ocupacional em ambientes industriais"
+  ],
+  "correta": 3,
+  "explicacao": "A NR-23 estabelece medidas de prevenção e combate a incêndio e abandono de área no trabalho."
+ },
+ {
+  "id": "q39630",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Elevadores em incêndio",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um supermercado em funcionamento. Durante incêndio em edificação, quanto aos elevadores comuns, a orientação geral é:",
+  "alternativas": [
+   "Usá-los preferencialmente para descer mais rápido",
+   "Parar em todos os andares para recolher ocupantes",
+   "Usá-los apenas com as portas entreabertas",
+   "Desligar a energia do prédio antes de embarcar",
+   "Não utilizá-los para evacuação; usar as escadas de emergência"
+  ],
+  "correta": 4,
+  "explicacao": "Elevadores podem parar, abrir no andar do fogo ou falhar; a rota segura é a escada protegida."
+ },
+ {
+  "id": "q39631",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintores — classe A",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um condomínio residencial, surge a seguinte questão. Qual conjunto de materiais é típico de um incêndio classe A, combatido com água ou espuma?",
+  "alternativas": [
+   "Madeira, papel, tecido e outros sólidos combustíveis",
+   "Equipamentos elétricos energizados",
+   "Metais combustíveis como magnésio",
+   "Óleos de cozinha em fritadeiras",
+   "Líquidos inflamáveis e graxas"
+  ],
+  "correta": 0,
+  "explicacao": "Classe A envolve sólidos combustíveis comuns, nos quais o resfriamento é essencial.",
+  "imagem": "imagens/BOM-q39631.png"
+ },
+ {
+  "id": "q39632",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintores — classe B",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em uma indústria, surge a seguinte questão. Um derramamento de gasolina pegando fogo caracteriza principalmente incêndio de qual classe?",
+  "alternativas": [
+   "Classe C, de equipamentos energizados",
+   "Classe B, de líquidos inflamáveis",
+   "Classe D, de metais combustíveis",
+   "Classe K, de óleos de cozinha",
+   "Classe A, de sólidos comuns"
+  ],
+  "correta": 1,
+  "explicacao": "Líquidos inflamáveis e combustíveis são classe B; água em jato pode espalhar o produto."
+ },
+ {
+  "id": "q39633",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintores — classe C",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um teatro em dia de evento, surge a seguinte questão. Diante de fogo em quadro elétrico energizado, qual cuidado é indispensável na escolha do extintor?",
+  "alternativas": [
+   "Usar espuma, pois ela isola totalmente a corrente",
+   "Molhar o piso antes de combater para resfriar o local",
+   "Usar agente não condutor de eletricidade, como CO₂ ou pó químico",
+   "Usar qualquer extintor, pois a classe não importa",
+   "Usar água em jato direto sobre os condutores"
+  ],
+  "correta": 2,
+  "explicacao": "Em classe C, o agente não pode conduzir eletricidade e expor o operador a choque."
+ },
+ {
+  "id": "q39634",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintores — classe D",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um prédio de escritórios, surge a seguinte questão. Incêndios em metais combustíveis, como magnésio e titânio, exigem o quê?",
+  "alternativas": [
+   "Espuma mecânica comum de classe B",
+   "CO₂ comum, sempre suficiente para qualquer metal",
+   "Areia molhada lançada de perto sem proteção",
+   "Agente extintor especial para classe D, indicado ao metal envolvido",
+   "Água em grande vazão para resfriar rapidamente"
+  ],
+  "correta": 3,
+  "explicacao": "Metais combustíveis reagem de forma específica e requerem agente classe D apropriado.",
+  "imagem": "imagens/BOM-q39634.png"
+ },
+ {
+  "id": "q39635",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintores — classe K",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um hotel, surge a seguinte questão. Fogo em óleo quente de fritadeira industrial é classificado como:",
+  "alternativas": [
+   "Classe C, por haver equipamento elétrico próximo",
+   "Classe D, por envolver metal da fritadeira",
+   "Classe B comum, sem nenhuma particularidade",
+   "Classe A, por ocorrer em cozinha",
+   "Classe K, ligada a óleos e gorduras de cozinha"
+  ],
+  "correta": 4,
+  "explicacao": "Óleos e gorduras de cozinha formam a classe K e pedem agente saponificante específico."
+ },
+ {
+  "id": "q39636",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintor de CO₂",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um galpão logístico, surge a seguinte questão. Qual é uma vantagem típica do extintor de dióxido de carbono (CO₂)?",
+  "alternativas": [
+   "Não deixa resíduo, sendo útil em equipamentos elétricos e eletrônicos",
+   "Forma película duradoura sobre líquidos inflamáveis",
+   "Pode ser usado sem risco em ambiente totalmente confinado",
+   "Substitui o sistema fixo de qualquer edificação",
+   "Resfria profundamente grandes pilhas de madeira"
+  ],
+  "correta": 0,
+  "explicacao": "O CO₂ abafa sem resíduo, mas exige cuidado em locais confinados pela redução de oxigênio."
+ },
+ {
+  "id": "q39637",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintor ABC",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um supermercado, surge a seguinte questão. Um extintor de pó químico ABC é chamado multipropósito porque atende principalmente:",
+  "alternativas": [
+   "Apenas gases sob pressão em tubulações",
+   "Sólidos combustíveis, líquidos inflamáveis e equipamentos energizados",
+   "Somente incêndios florestais de grande porte",
+   "Apenas materiais radioativos e explosivos",
+   "Somente metais combustíveis e óleos de cozinha"
+  ],
+  "correta": 1,
+  "explicacao": "O pó ABC cobre as classes A, B e C, dentro dos limites do equipamento.",
+  "imagem": "imagens/BOM-q39637.png"
+ },
+ {
+  "id": "q39638",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Inspeção de extintores",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um shopping center, surge a seguinte questão. Na inspeção visual de um extintor, qual conjunto deve ser verificado?",
+  "alternativas": [
+   "Somente se ele foi usado alguma vez no ano",
+   "Apenas o peso estimado ao levantá-lo com uma mão",
+   "Acesso livre, lacre íntegro, manômetro na faixa adequada e identificação legível",
+   "Somente a existência de um extintor reserva no prédio",
+   "Apenas a cor do cilindro e a altura da placa"
+  ],
+  "correta": 2,
+  "explicacao": "Inspeção confere condição aparente, pressão indicada, lacre, acesso e identificação."
+ },
+ {
+  "id": "q39639",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Manômetro do extintor",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em uma escola, surge a seguinte questão. Se o ponteiro do manômetro de um extintor pressurizado estiver fora da faixa verde, a conduta correta é:",
+  "alternativas": [
+   "Testá-lo descarregando parte da carga no corredor",
+   "Ignorar, pois o manômetro é apenas decorativo",
+   "Apertar a válvula para aumentar a pressão interna",
+   "Retirá-lo de serviço e encaminhá-lo para manutenção, substituindo-o no local",
+   "Agitar o cilindro até o ponteiro voltar ao centro"
+  ],
+  "correta": 3,
+  "explicacao": "Pressão fora da faixa indica possível perda de carga e exige manutenção especializada."
+ },
+ {
+  "id": "q39640",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Posicionamento de extintores",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um hospital, surge a seguinte questão. Qual posicionamento de extintor está correto em uma edificação?",
+  "alternativas": [
+   "Dentro de sala trancada, acessível só à chefia",
+   "Atrás de porta que abre sobre ele, sem sinalização",
+   "No fundo de depósito, longe de qualquer rota de fuga",
+   "Escondido atrás de caixas para não poluir o ambiente",
+   "Visível, sinalizado e com acesso livre, próximo a rotas de circulação"
+  ],
+  "correta": 4,
+  "explicacao": "Extintor deve ser localizado e alcançado rapidamente, sem obstáculos.",
+  "imagem": "imagens/BOM-q39640.png"
+ },
+ {
+  "id": "q39641",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Sinalização de extintor",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um condomínio residencial, surge a seguinte questão. A sinalização do ponto de extintor serve principalmente para:",
+  "alternativas": [
+   "Permitir sua rápida localização e indicar que a área deve ficar desobstruída",
+   "Autorizar o armazenamento de caixas sob o extintor",
+   "Indicar que qualquer pessoa pode recarregá-lo no local",
+   "Dispensar treinamento de quem trabalha no setor",
+   "Substituir a manutenção periódica do equipamento"
+  ],
+  "correta": 0,
+  "explicacao": "Placa e demarcação ajudam a encontrar o extintor e a manter o acesso livre."
+ },
+ {
+  "id": "q39642",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Saídas de emergência",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em uma indústria, surge a seguinte questão. Em local de reunião de público, a porta de saída de emergência deve, em regra:",
+  "alternativas": [
+   "Permanecer trancada com chave guardada na portaria",
+   "Abrir no sentido do fluxo de evacuação e permitir saída rápida",
+   "Ser bloqueada por catracas durante eventos lotados",
+   "Ter abertura apenas com autorização da administração",
+   "Abrir para dentro, contra a multidão que foge"
+  ],
+  "correta": 1,
+  "explicacao": "Portas de saída devem facilitar o escoamento, sem travas que retardem a fuga."
+ },
+ {
+  "id": "q39643",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Barra antipânico",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um teatro em dia de evento, surge a seguinte questão. A barra antipânico em uma porta de saída tem a função de:",
+  "alternativas": [
+   "Substituir a sinalização de saída do ambiente",
+   "Impedir a entrada de fumaça por tempo indeterminado",
+   "Permitir a abertura com simples pressão, mesmo sob aglomeração",
+   "Acionar os sprinklers quando a porta é aberta",
+   "Trancar a porta automaticamente em caso de incêndio"
+  ],
+  "correta": 2,
+  "explicacao": "A barra permite abertura rápida por pressão, essencial em pânico e lotação.",
+  "imagem": "imagens/BOM-q39643.png"
+ },
+ {
+  "id": "q39644",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Portas corta-fogo",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um prédio de escritórios, surge a seguinte questão. Qual conduta mantém a função de uma porta corta-fogo?",
+  "alternativas": [
+   "Retirar a mola para facilitar a passagem de carrinhos",
+   "Instalar fechadura que exija chave dos dois lados",
+   "Usá-la como apoio para empilhar materiais",
+   "Mantê-la fechada e sem calços, com fechamento automático funcionando",
+   "Amarrá-la aberta para ventilar o corredor"
+  ],
+  "correta": 3,
+  "explicacao": "Porta corta-fogo aberta ou travada perde a função de barrar chamas e fumaça."
+ },
+ {
+  "id": "q39645",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Escadas de emergência",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um hotel, surge a seguinte questão. Em uma escada de emergência enclausurada, é proibido, do ponto de vista de segurança:",
+  "alternativas": [
+   "Sinalizar os pavimentos atendidos",
+   "Manter iluminação de emergência funcionando",
+   "Deixar o corrimão livre para apoio",
+   "Manter sua porta corta-fogo fechada",
+   "Usá-la como depósito de materiais ou mobiliário"
+  ],
+  "correta": 4,
+  "explicacao": "Depósitos na escada obstruem a fuga e acrescentam carga de incêndio à rota protegida."
+ },
+ {
+  "id": "q39646",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Iluminação de emergência",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um galpão logístico, surge a seguinte questão. A iluminação de emergência de uma rota de fuga deve:",
+  "alternativas": [
+   "Acender automaticamente na falta de energia e orientar o trajeto de saída",
+   "Iluminar somente a fachada externa da edificação",
+   "Ser desligada durante simulados para economizar bateria",
+   "Substituir as placas de sinalização de saída",
+   "Funcionar apenas quando acionada manualmente na portaria"
+  ],
+  "correta": 0,
+  "explicacao": "Ela garante visibilidade da rota quando a iluminação normal falha.",
+  "imagem": "imagens/BOM-q39646.png"
+ },
+ {
+  "id": "q39647",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Sinalização de saída",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um supermercado, surge a seguinte questão. Placas fotoluminescentes de saída são importantes porque:",
+  "alternativas": [
+   "Apagam o fogo ao absorver a fumaça do ambiente",
+   "Continuam visíveis por algum tempo mesmo sem energia elétrica",
+   "Substituem o alarme sonoro de evacuação",
+   "Indicam onde guardar materiais inflamáveis",
+   "Dispensam rotas de fuga dimensionadas"
+  ],
+  "correta": 1,
+  "explicacao": "Material fotoluminescente emite luz após exposição e ajuda na orientação sem energia."
+ },
+ {
+  "id": "q39648",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Detectores de fumaça",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um shopping center, surge a seguinte questão. Detectores automáticos de fumaça têm como função principal:",
+  "alternativas": [
+   "Abrir todas as portas corta-fogo do prédio",
+   "Desligar definitivamente a energia da edificação",
+   "Perceber precocemente produtos da combustão e gerar alarme",
+   "Substituir a brigada de incêndio do local",
+   "Apagar qualquer incêndio sem intervenção humana"
+  ],
+  "correta": 2,
+  "explicacao": "Detecção precoce reduz o tempo de resposta e favorece evacuação e combate inicial."
+ },
+ {
+  "id": "q39649",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Detector de calor",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em uma escola, surge a seguinte questão. Em ambientes com vapor ou poeira que geram alarmes falsos de fumaça, pode ser mais adequado:",
+  "alternativas": [
+   "Nenhum detector, pois o risco deixa de existir",
+   "Apenas uma placa de advertência na parede",
+   "Extintor maior, sem sistema de detecção",
+   "Detector de calor, que responde à temperatura ou à sua elevação rápida",
+   "Detector de fumaça mais sensível que o comum"
+  ],
+  "correta": 3,
+  "explicacao": "Detectores térmicos são indicados onde fumaça/vapor prejudicam o sensor óptico.",
+  "imagem": "imagens/BOM-q39649.png"
+ },
+ {
+  "id": "q39650",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Alarme de incêndio",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um hospital, surge a seguinte questão. Acionadores manuais de alarme (botoeiras) devem estar:",
+  "alternativas": [
+   "Somente dentro da sala da administração",
+   "Atrás de móveis pesados, longe do público",
+   "Apenas no último pavimento da edificação",
+   "Escondidos para evitar acionamentos indevidos",
+   "Em locais visíveis e acessíveis, próximos a rotas de fuga e saídas"
+  ],
+  "correta": 4,
+  "explicacao": "Quem percebe o fogo precisa acionar o alarme rapidamente no caminho de saída."
+ },
+ {
+  "id": "q39651",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Hidrantes",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um condomínio residencial, surge a seguinte questão. Em uma caixa de hidrante predial, espera-se encontrar, além do registro:",
+  "alternativas": [
+   "Mangueira, esguicho e chave de conexão, prontos para uso",
+   "Apenas placas de sinalização dobradas",
+   "Produtos de limpeza do andar",
+   "Ferramentas de manutenção elétrica",
+   "Somente um extintor portátil reserva"
+  ],
+  "correta": 0,
+  "explicacao": "O hidrante só é útil se mangueira, esguicho e chave estiverem completos e acessíveis."
+ },
+ {
+  "id": "q39652",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Mangotinhos",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em uma indústria, surge a seguinte questão. O mangotinho (hidrante de parede com mangueira semirrígida) caracteriza-se por:",
+  "alternativas": [
+   "Funcionar apenas com água de caminhão do Corpo de Bombeiros",
+   "Permitir uso rápido por ocupantes treinados, sem montar linhas longas",
+   "Ser indicado para incêndios em metais combustíveis",
+   "Substituir extintores em qualquer situação",
+   "Exigir sempre duas mangueiras de grande diâmetro acopladas"
+  ],
+  "correta": 1,
+  "explicacao": "A mangueira semirrígida enrolada facilita o primeiro combate por pessoa treinada.",
+  "imagem": "imagens/BOM-q39652.png"
+ },
+ {
+  "id": "q39653",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Sprinklers",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um teatro em dia de evento, surge a seguinte questão. Quando um incêndio aquece o ambiente com chuveiros automáticos (sprinklers), em regra:",
+  "alternativas": [
+   "Abre somente o chuveiro mais distante do fogo",
+   "Nenhum chuveiro abre sem acionamento manual",
+   "Abrem apenas os chuveiros próximos ao foco, atingidos pelo calor",
+   "Os chuveiros liberam pó químico sobre o foco",
+   "Abrem todos os chuveiros do prédio ao mesmo tempo"
+  ],
+  "correta": 2,
+  "explicacao": "Cada sprinkler possui elemento termossensível próprio e atua localmente."
+ },
+ {
+  "id": "q39654",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Sprinklers — obstruções",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um prédio de escritórios, surge a seguinte questão. Para não prejudicar um sprinkler, deve-se evitar:",
+  "alternativas": [
+   "Inspecionar visualmente os chuveiros periodicamente",
+   "Sinalizar a válvula de controle do sistema",
+   "Registrar não conformidades encontradas na vistoria",
+   "Pendurar objetos nele ou empilhar mercadorias obstruindo o jato",
+   "Manter o registro do sistema aberto e supervisionado"
+  ],
+  "correta": 3,
+  "explicacao": "Obstruções deformam a distribuição da água e reduzem a eficácia do sistema."
+ },
+ {
+  "id": "q39655",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Compartimentação",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um hotel, surge a seguinte questão. A compartimentação de uma edificação tem por objetivo:",
+  "alternativas": [
+   "Aumentar a carga de incêndio permitida sem limites",
+   "Substituir detectores e alarmes do prédio",
+   "Permitir portas corta-fogo permanentemente abertas",
+   "Eliminar a necessidade de saídas de emergência",
+   "Retardar a propagação de chamas e fumaça entre setores"
+  ],
+  "correta": 4,
+  "explicacao": "Paredes, lajes e portas resistentes ao fogo confinam o incêndio por tempo determinado.",
+  "imagem": "imagens/BOM-q39655.png"
+ },
+ {
+  "id": "q39656",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Carga de incêndio",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um galpão logístico, surge a seguinte questão. Carga de incêndio de um ambiente refere-se a:",
+  "alternativas": [
+   "Quantidade de material combustível existente em relação à área",
+   "Pressão da água disponível nos hidrantes",
+   "Número de pessoas que cabem no ambiente",
+   "Voltagem dos equipamentos elétricos instalados",
+   "Peso total da estrutura de concreto do prédio"
+  ],
+  "correta": 0,
+  "explicacao": "Quanto maior a carga de incêndio, maior o potencial de severidade e as exigências de proteção."
+ },
+ {
+  "id": "q39657",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "AVCB",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um supermercado, surge a seguinte questão. O AVCB (Auto de Vistoria do Corpo de Bombeiros) atesta, em conceito:",
+  "alternativas": [
+   "Que não é preciso manter extintores após a vistoria",
+   "Que a edificação foi vistoriada e atende às medidas de segurança contra incêndio exigidas",
+   "A propriedade do imóvel em nome do ocupante",
+   "A dispensa de brigada em qualquer tipo de ocupação",
+   "Que o prédio está isento de qualquer fiscalização futura"
+  ],
+  "correta": 1,
+  "explicacao": "O AVCB comprova conformidade das medidas de segurança no momento da vistoria, exigindo manutenção contínua."
+ },
+ {
+  "id": "q39658",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "CLCB",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um shopping center, surge a seguinte questão. O CLCB (Certificado de Licenciamento do Corpo de Bombeiros) é, em conceito:",
+  "alternativas": [
+   "Autorização para armazenar explosivos sem controle",
+   "Documento que substitui alvará de qualquer atividade",
+   "Licenciamento simplificado para edificações de baixo risco, conforme critérios aplicáveis",
+   "Vistoria detalhada de hospitais de grande porte",
+   "Certificado exclusivo para grandes indústrias químicas"
+  ],
+  "correta": 2,
+  "explicacao": "O CLCB simplifica o licenciamento de ocupações de baixo risco que atendem aos critérios.",
+  "imagem": "imagens/BOM-q39658.png"
+ },
+ {
+  "id": "q39659",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "NR-23",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em uma escola, surge a seguinte questão. A NR-23 trata, em linhas gerais, de:",
+  "alternativas": [
+   "Ergonomia de postos de trabalho administrativos",
+   "Transporte rodoviário de produtos perigosos",
+   "Ruído ocupacional em ambientes industriais",
+   "Proteção contra incêndios nos locais de trabalho, incluindo saídas, equipamentos e treinamento",
+   "Trabalho em altura em torres de transmissão"
+  ],
+  "correta": 3,
+  "explicacao": "A NR-23 estabelece medidas de prevenção e combate a incêndio e abandono de área no trabalho."
+ },
+ {
+  "id": "q39660",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Elevadores em incêndio",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante vistoria de prevenção em um hospital, surge a seguinte questão. Durante incêndio em edificação, quanto aos elevadores comuns, a orientação geral é:",
+  "alternativas": [
+   "Parar em todos os andares para recolher ocupantes",
+   "Usá-los apenas com as portas entreabertas",
+   "Desligar a energia do prédio antes de embarcar",
+   "Usá-los preferencialmente para descer mais rápido",
+   "Não utilizá-los para evacuação; usar as escadas de emergência"
+  ],
+  "correta": 4,
+  "explicacao": "Elevadores podem parar, abrir no andar do fogo ou falhar; a rota segura é a escada protegida."
+ },
+ {
+  "id": "q39661",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintores — classe A",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um prédio de escritórios precisa orientar sua equipe. Qual conjunto de materiais é típico de um incêndio classe A, combatido com água ou espuma?",
+  "alternativas": [
+   "Madeira, papel, tecido e outros sólidos combustíveis",
+   "Metais combustíveis como magnésio",
+   "Óleos de cozinha em fritadeiras",
+   "Líquidos inflamáveis e graxas",
+   "Equipamentos elétricos energizados"
+  ],
+  "correta": 0,
+  "explicacao": "Classe A envolve sólidos combustíveis comuns, nos quais o resfriamento é essencial.",
+  "imagem": "imagens/BOM-q39661.png"
+ },
+ {
+  "id": "q39662",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintores — classe B",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um hotel precisa orientar sua equipe. Um derramamento de gasolina pegando fogo caracteriza principalmente incêndio de qual classe?",
+  "alternativas": [
+   "Classe D, de metais combustíveis",
+   "Classe B, de líquidos inflamáveis",
+   "Classe K, de óleos de cozinha",
+   "Classe A, de sólidos comuns",
+   "Classe C, de equipamentos energizados"
+  ],
+  "correta": 1,
+  "explicacao": "Líquidos inflamáveis e combustíveis são classe B; água em jato pode espalhar o produto."
+ },
+ {
+  "id": "q39663",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintores — classe C",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um galpão logístico precisa orientar sua equipe. Diante de fogo em quadro elétrico energizado, qual cuidado é indispensável na escolha do extintor?",
+  "alternativas": [
+   "Molhar o piso antes de combater para resfriar o local",
+   "Usar qualquer extintor, pois a classe não importa",
+   "Usar agente não condutor de eletricidade, como CO₂ ou pó químico",
+   "Usar água em jato direto sobre os condutores",
+   "Usar espuma, pois ela isola totalmente a corrente"
+  ],
+  "correta": 2,
+  "explicacao": "Em classe C, o agente não pode conduzir eletricidade e expor o operador a choque."
+ },
+ {
+  "id": "q39664",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintores — classe D",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um supermercado precisa orientar sua equipe. Incêndios em metais combustíveis, como magnésio e titânio, exigem o quê?",
+  "alternativas": [
+   "CO₂ comum, sempre suficiente para qualquer metal",
+   "Areia molhada lançada de perto sem proteção",
+   "Água em grande vazão para resfriar rapidamente",
+   "Agente extintor especial para classe D, indicado ao metal envolvido",
+   "Espuma mecânica comum de classe B"
+  ],
+  "correta": 3,
+  "explicacao": "Metais combustíveis reagem de forma específica e requerem agente classe D apropriado.",
+  "imagem": "imagens/BOM-q39664.png"
+ },
+ {
+  "id": "q39665",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintores — classe K",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um shopping center precisa orientar sua equipe. Fogo em óleo quente de fritadeira industrial é classificado como:",
+  "alternativas": [
+   "Classe D, por envolver metal da fritadeira",
+   "Classe B comum, sem nenhuma particularidade",
+   "Classe A, por ocorrer em cozinha",
+   "Classe C, por haver equipamento elétrico próximo",
+   "Classe K, ligada a óleos e gorduras de cozinha"
+  ],
+  "correta": 4,
+  "explicacao": "Óleos e gorduras de cozinha formam a classe K e pedem agente saponificante específico."
+ },
+ {
+  "id": "q39666",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintor de CO₂",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de uma escola precisa orientar sua equipe. Qual é uma vantagem típica do extintor de dióxido de carbono (CO₂)?",
+  "alternativas": [
+   "Não deixa resíduo, sendo útil em equipamentos elétricos e eletrônicos",
+   "Pode ser usado sem risco em ambiente totalmente confinado",
+   "Substitui o sistema fixo de qualquer edificação",
+   "Resfria profundamente grandes pilhas de madeira",
+   "Forma película duradoura sobre líquidos inflamáveis"
+  ],
+  "correta": 0,
+  "explicacao": "O CO₂ abafa sem resíduo, mas exige cuidado em locais confinados pela redução de oxigênio."
+ },
+ {
+  "id": "q39667",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Extintor ABC",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um hospital precisa orientar sua equipe. Um extintor de pó químico ABC é chamado multipropósito porque atende principalmente:",
+  "alternativas": [
+   "Somente incêndios florestais de grande porte",
+   "Sólidos combustíveis, líquidos inflamáveis e equipamentos energizados",
+   "Apenas materiais radioativos e explosivos",
+   "Somente metais combustíveis e óleos de cozinha",
+   "Apenas gases sob pressão em tubulações"
+  ],
+  "correta": 1,
+  "explicacao": "O pó ABC cobre as classes A, B e C, dentro dos limites do equipamento.",
+  "imagem": "imagens/BOM-q39667.png"
+ },
+ {
+  "id": "q39668",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Inspeção de extintores",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um condomínio residencial precisa orientar sua equipe. Na inspeção visual de um extintor, qual conjunto deve ser verificado?",
+  "alternativas": [
+   "Apenas o peso estimado ao levantá-lo com uma mão",
+   "Somente a existência de um extintor reserva no prédio",
+   "Acesso livre, lacre íntegro, manômetro na faixa adequada e identificação legível",
+   "Apenas a cor do cilindro e a altura da placa",
+   "Somente se ele foi usado alguma vez no ano"
+  ],
+  "correta": 2,
+  "explicacao": "Inspeção confere condição aparente, pressão indicada, lacre, acesso e identificação."
+ },
+ {
+  "id": "q39669",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Manômetro do extintor",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de uma indústria precisa orientar sua equipe. Se o ponteiro do manômetro de um extintor pressurizado estiver fora da faixa verde, a conduta correta é:",
+  "alternativas": [
+   "Ignorar, pois o manômetro é apenas decorativo",
+   "Apertar a válvula para aumentar a pressão interna",
+   "Agitar o cilindro até o ponteiro voltar ao centro",
+   "Retirá-lo de serviço e encaminhá-lo para manutenção, substituindo-o no local",
+   "Testá-lo descarregando parte da carga no corredor"
+  ],
+  "correta": 3,
+  "explicacao": "Pressão fora da faixa indica possível perda de carga e exige manutenção especializada."
+ },
+ {
+  "id": "q39670",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Posicionamento de extintores",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um teatro em dia de evento precisa orientar sua equipe. Qual posicionamento de extintor está correto em uma edificação?",
+  "alternativas": [
+   "Atrás de porta que abre sobre ele, sem sinalização",
+   "No fundo de depósito, longe de qualquer rota de fuga",
+   "Escondido atrás de caixas para não poluir o ambiente",
+   "Dentro de sala trancada, acessível só à chefia",
+   "Visível, sinalizado e com acesso livre, próximo a rotas de circulação"
+  ],
+  "correta": 4,
+  "explicacao": "Extintor deve ser localizado e alcançado rapidamente, sem obstáculos.",
+  "imagem": "imagens/BOM-q39670.png"
+ },
+ {
+  "id": "q39671",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Sinalização de extintor",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um prédio de escritórios precisa orientar sua equipe. A sinalização do ponto de extintor serve principalmente para:",
+  "alternativas": [
+   "Permitir sua rápida localização e indicar que a área deve ficar desobstruída",
+   "Indicar que qualquer pessoa pode recarregá-lo no local",
+   "Dispensar treinamento de quem trabalha no setor",
+   "Substituir a manutenção periódica do equipamento",
+   "Autorizar o armazenamento de caixas sob o extintor"
+  ],
+  "correta": 0,
+  "explicacao": "Placa e demarcação ajudam a encontrar o extintor e a manter o acesso livre."
+ },
+ {
+  "id": "q39672",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Saídas de emergência",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um hotel precisa orientar sua equipe. Em local de reunião de público, a porta de saída de emergência deve, em regra:",
+  "alternativas": [
+   "Ser bloqueada por catracas durante eventos lotados",
+   "Abrir no sentido do fluxo de evacuação e permitir saída rápida",
+   "Ter abertura apenas com autorização da administração",
+   "Abrir para dentro, contra a multidão que foge",
+   "Permanecer trancada com chave guardada na portaria"
+  ],
+  "correta": 1,
+  "explicacao": "Portas de saída devem facilitar o escoamento, sem travas que retardem a fuga."
+ },
+ {
+  "id": "q39673",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Barra antipânico",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um galpão logístico precisa orientar sua equipe. A barra antipânico em uma porta de saída tem a função de:",
+  "alternativas": [
+   "Impedir a entrada de fumaça por tempo indeterminado",
+   "Acionar os sprinklers quando a porta é aberta",
+   "Permitir a abertura com simples pressão, mesmo sob aglomeração",
+   "Trancar a porta automaticamente em caso de incêndio",
+   "Substituir a sinalização de saída do ambiente"
+  ],
+  "correta": 2,
+  "explicacao": "A barra permite abertura rápida por pressão, essencial em pânico e lotação.",
+  "imagem": "imagens/BOM-q39673.png"
+ },
+ {
+  "id": "q39674",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Portas corta-fogo",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um supermercado precisa orientar sua equipe. Qual conduta mantém a função de uma porta corta-fogo?",
+  "alternativas": [
+   "Instalar fechadura que exija chave dos dois lados",
+   "Usá-la como apoio para empilhar materiais",
+   "Amarrá-la aberta para ventilar o corredor",
+   "Mantê-la fechada e sem calços, com fechamento automático funcionando",
+   "Retirar a mola para facilitar a passagem de carrinhos"
+  ],
+  "correta": 3,
+  "explicacao": "Porta corta-fogo aberta ou travada perde a função de barrar chamas e fumaça."
+ },
+ {
+  "id": "q39675",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Escadas de emergência",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um shopping center precisa orientar sua equipe. Em uma escada de emergência enclausurada, é proibido, do ponto de vista de segurança:",
+  "alternativas": [
+   "Manter iluminação de emergência funcionando",
+   "Deixar o corrimão livre para apoio",
+   "Manter sua porta corta-fogo fechada",
+   "Sinalizar os pavimentos atendidos",
+   "Usá-la como depósito de materiais ou mobiliário"
+  ],
+  "correta": 4,
+  "explicacao": "Depósitos na escada obstruem a fuga e acrescentam carga de incêndio à rota protegida."
+ },
+ {
+  "id": "q39676",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Iluminação de emergência",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de uma escola precisa orientar sua equipe. A iluminação de emergência de uma rota de fuga deve:",
+  "alternativas": [
+   "Acender automaticamente na falta de energia e orientar o trajeto de saída",
+   "Ser desligada durante simulados para economizar bateria",
+   "Substituir as placas de sinalização de saída",
+   "Funcionar apenas quando acionada manualmente na portaria",
+   "Iluminar somente a fachada externa da edificação"
+  ],
+  "correta": 0,
+  "explicacao": "Ela garante visibilidade da rota quando a iluminação normal falha.",
+  "imagem": "imagens/BOM-q39676.png"
+ },
+ {
+  "id": "q39677",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Sinalização de saída",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um hospital precisa orientar sua equipe. Placas fotoluminescentes de saída são importantes porque:",
+  "alternativas": [
+   "Substituem o alarme sonoro de evacuação",
+   "Continuam visíveis por algum tempo mesmo sem energia elétrica",
+   "Indicam onde guardar materiais inflamáveis",
+   "Dispensam rotas de fuga dimensionadas",
+   "Apagam o fogo ao absorver a fumaça do ambiente"
+  ],
+  "correta": 1,
+  "explicacao": "Material fotoluminescente emite luz após exposição e ajuda na orientação sem energia."
+ },
+ {
+  "id": "q39678",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Detectores de fumaça",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um condomínio residencial precisa orientar sua equipe. Detectores automáticos de fumaça têm como função principal:",
+  "alternativas": [
+   "Desligar definitivamente a energia da edificação",
+   "Substituir a brigada de incêndio do local",
+   "Perceber precocemente produtos da combustão e gerar alarme",
+   "Apagar qualquer incêndio sem intervenção humana",
+   "Abrir todas as portas corta-fogo do prédio"
+  ],
+  "correta": 2,
+  "explicacao": "Detecção precoce reduz o tempo de resposta e favorece evacuação e combate inicial."
+ },
+ {
+  "id": "q39679",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Detector de calor",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de uma indústria precisa orientar sua equipe. Em ambientes com vapor ou poeira que geram alarmes falsos de fumaça, pode ser mais adequado:",
+  "alternativas": [
+   "Apenas uma placa de advertência na parede",
+   "Extintor maior, sem sistema de detecção",
+   "Detector de fumaça mais sensível que o comum",
+   "Detector de calor, que responde à temperatura ou à sua elevação rápida",
+   "Nenhum detector, pois o risco deixa de existir"
+  ],
+  "correta": 3,
+  "explicacao": "Detectores térmicos são indicados onde fumaça/vapor prejudicam o sensor óptico.",
+  "imagem": "imagens/BOM-q39679.png"
+ },
+ {
+  "id": "q39680",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Alarme de incêndio",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um teatro em dia de evento precisa orientar sua equipe. Acionadores manuais de alarme (botoeiras) devem estar:",
+  "alternativas": [
+   "Atrás de móveis pesados, longe do público",
+   "Apenas no último pavimento da edificação",
+   "Escondidos para evitar acionamentos indevidos",
+   "Somente dentro da sala da administração",
+   "Em locais visíveis e acessíveis, próximos a rotas de fuga e saídas"
+  ],
+  "correta": 4,
+  "explicacao": "Quem percebe o fogo precisa acionar o alarme rapidamente no caminho de saída."
+ },
+ {
+  "id": "q39681",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Hidrantes",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um prédio de escritórios precisa orientar sua equipe. Em uma caixa de hidrante predial, espera-se encontrar, além do registro:",
+  "alternativas": [
+   "Mangueira, esguicho e chave de conexão, prontos para uso",
+   "Produtos de limpeza do andar",
+   "Ferramentas de manutenção elétrica",
+   "Somente um extintor portátil reserva",
+   "Apenas placas de sinalização dobradas"
+  ],
+  "correta": 0,
+  "explicacao": "O hidrante só é útil se mangueira, esguicho e chave estiverem completos e acessíveis."
+ },
+ {
+  "id": "q39682",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Mangotinhos",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um hotel precisa orientar sua equipe. O mangotinho (hidrante de parede com mangueira semirrígida) caracteriza-se por:",
+  "alternativas": [
+   "Ser indicado para incêndios em metais combustíveis",
+   "Permitir uso rápido por ocupantes treinados, sem montar linhas longas",
+   "Substituir extintores em qualquer situação",
+   "Exigir sempre duas mangueiras de grande diâmetro acopladas",
+   "Funcionar apenas com água de caminhão do Corpo de Bombeiros"
+  ],
+  "correta": 1,
+  "explicacao": "A mangueira semirrígida enrolada facilita o primeiro combate por pessoa treinada.",
+  "imagem": "imagens/BOM-q39682.png"
+ },
+ {
+  "id": "q39683",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Sprinklers",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um galpão logístico precisa orientar sua equipe. Quando um incêndio aquece o ambiente com chuveiros automáticos (sprinklers), em regra:",
+  "alternativas": [
+   "Nenhum chuveiro abre sem acionamento manual",
+   "Os chuveiros liberam pó químico sobre o foco",
+   "Abrem apenas os chuveiros próximos ao foco, atingidos pelo calor",
+   "Abrem todos os chuveiros do prédio ao mesmo tempo",
+   "Abre somente o chuveiro mais distante do fogo"
+  ],
+  "correta": 2,
+  "explicacao": "Cada sprinkler possui elemento termossensível próprio e atua localmente."
+ },
+ {
+  "id": "q39684",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Sprinklers — obstruções",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um supermercado precisa orientar sua equipe. Para não prejudicar um sprinkler, deve-se evitar:",
+  "alternativas": [
+   "Sinalizar a válvula de controle do sistema",
+   "Registrar não conformidades encontradas na vistoria",
+   "Manter o registro do sistema aberto e supervisionado",
+   "Pendurar objetos nele ou empilhar mercadorias obstruindo o jato",
+   "Inspecionar visualmente os chuveiros periodicamente"
+  ],
+  "correta": 3,
+  "explicacao": "Obstruções deformam a distribuição da água e reduzem a eficácia do sistema."
+ },
+ {
+  "id": "q39685",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Compartimentação",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um shopping center precisa orientar sua equipe. A compartimentação de uma edificação tem por objetivo:",
+  "alternativas": [
+   "Substituir detectores e alarmes do prédio",
+   "Permitir portas corta-fogo permanentemente abertas",
+   "Eliminar a necessidade de saídas de emergência",
+   "Aumentar a carga de incêndio permitida sem limites",
+   "Retardar a propagação de chamas e fumaça entre setores"
+  ],
+  "correta": 4,
+  "explicacao": "Paredes, lajes e portas resistentes ao fogo confinam o incêndio por tempo determinado.",
+  "imagem": "imagens/BOM-q39685.png"
+ },
+ {
+  "id": "q39686",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Carga de incêndio",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de uma escola precisa orientar sua equipe. Carga de incêndio de um ambiente refere-se a:",
+  "alternativas": [
+   "Quantidade de material combustível existente em relação à área",
+   "Número de pessoas que cabem no ambiente",
+   "Voltagem dos equipamentos elétricos instalados",
+   "Peso total da estrutura de concreto do prédio",
+   "Pressão da água disponível nos hidrantes"
+  ],
+  "correta": 0,
+  "explicacao": "Quanto maior a carga de incêndio, maior o potencial de severidade e as exigências de proteção."
+ },
+ {
+  "id": "q39687",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "AVCB",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um hospital precisa orientar sua equipe. O AVCB (Auto de Vistoria do Corpo de Bombeiros) atesta, em conceito:",
+  "alternativas": [
+   "A propriedade do imóvel em nome do ocupante",
+   "Que a edificação foi vistoriada e atende às medidas de segurança contra incêndio exigidas",
+   "A dispensa de brigada em qualquer tipo de ocupação",
+   "Que o prédio está isento de qualquer fiscalização futura",
+   "Que não é preciso manter extintores após a vistoria"
+  ],
+  "correta": 1,
+  "explicacao": "O AVCB comprova conformidade das medidas de segurança no momento da vistoria, exigindo manutenção contínua."
+ },
+ {
+  "id": "q39688",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "CLCB",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um condomínio residencial precisa orientar sua equipe. O CLCB (Certificado de Licenciamento do Corpo de Bombeiros) é, em conceito:",
+  "alternativas": [
+   "Documento que substitui alvará de qualquer atividade",
+   "Vistoria detalhada de hospitais de grande porte",
+   "Licenciamento simplificado para edificações de baixo risco, conforme critérios aplicáveis",
+   "Certificado exclusivo para grandes indústrias químicas",
+   "Autorização para armazenar explosivos sem controle"
+  ],
+  "correta": 2,
+  "explicacao": "O CLCB simplifica o licenciamento de ocupações de baixo risco que atendem aos critérios.",
+  "imagem": "imagens/BOM-q39688.png"
+ },
+ {
+  "id": "q39689",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "NR-23",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de uma indústria precisa orientar sua equipe. A NR-23 trata, em linhas gerais, de:",
+  "alternativas": [
+   "Transporte rodoviário de produtos perigosos",
+   "Ruído ocupacional em ambientes industriais",
+   "Trabalho em altura em torres de transmissão",
+   "Proteção contra incêndios nos locais de trabalho, incluindo saídas, equipamentos e treinamento",
+   "Ergonomia de postos de trabalho administrativos"
+  ],
+  "correta": 3,
+  "explicacao": "A NR-23 estabelece medidas de prevenção e combate a incêndio e abandono de área no trabalho."
+ },
+ {
+  "id": "q39690",
+  "materia": "Prevenção e Normas Técnicas",
+  "assunto": "Elevadores em incêndio",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Um responsável pela segurança de um teatro em dia de evento precisa orientar sua equipe. Durante incêndio em edificação, quanto aos elevadores comuns, a orientação geral é:",
+  "alternativas": [
+   "Usá-los apenas com as portas entreabertas",
+   "Desligar a energia do prédio antes de embarcar",
+   "Usá-los preferencialmente para descer mais rápido",
+   "Parar em todos os andares para recolher ocupantes",
+   "Não utilizá-los para evacuação; usar as escadas de emergência"
+  ],
+  "correta": 4,
+  "explicacao": "Elevadores podem parar, abrir no andar do fogo ou falhar; a rota segura é a escada protegida."
+ },
+ {
+  "id": "q39691",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Brigada — conceito",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um shopping center com brigada de incêndio organizada. A brigada de incêndio de uma edificação é formada, em essência, por:",
+  "alternativas": [
+   "Pessoas da própria ocupação, treinadas para prevenção, combate inicial e abandono de área",
+   "Somente bombeiros militares de folga",
+   "Apenas funcionários da empresa de limpeza",
+   "Moradores vizinhos voluntários sem treinamento",
+   "Somente a equipe de segurança patrimonial armada"
+  ],
+  "correta": 0,
+  "explicacao": "A brigada é composta por ocupantes treinados que atuam até a chegada do socorro externo.",
+  "imagem": "imagens/BOM-q39691.png"
+ },
+ {
+  "id": "q39692",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Composição da brigada",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma escola com brigada de incêndio organizada. A composição de uma brigada deve considerar principalmente:",
+  "alternativas": [
+   "Apenas o número de vagas de estacionamento",
+   "Risco da ocupação, população fixa e flutuante e turnos de funcionamento",
+   "Somente a idade média dos funcionários",
+   "Apenas a quantidade de extintores comprados",
+   "Somente a vontade dos voluntários disponíveis"
+  ],
+  "correta": 1,
+  "explicacao": "Dimensionamento depende de risco, população e turnos para haver cobertura contínua."
+ },
+ {
+  "id": "q39693",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Treinamento da brigada",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um hospital com brigada de incêndio organizada. O treinamento de brigadistas deve abranger:",
+  "alternativas": [
+   "Somente leitura de apostila, sem prática",
+   "Apenas combate com mangueiras de grande vazão",
+   "Teoria e prática: prevenção, extintores, abandono de área e primeiros socorros",
+   "Somente primeiros socorros, sem prevenção",
+   "Apenas evacuação, sem uso de equipamentos"
+  ],
+  "correta": 2,
+  "explicacao": "Formação completa combina prevenção, combate inicial, abandono e socorro básico."
+ },
+ {
+  "id": "q39694",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Líder da brigada",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um condomínio residencial com brigada de incêndio organizada. Em uma emergência, o líder da brigada tem como papel central:",
+  "alternativas": [
+   "Combater sozinho o foco, sem delegar tarefas",
+   "Impedir a saída dos ocupantes até o fim do incêndio",
+   "Desligar o alarme para não assustar o público",
+   "Coordenar as ações da equipe e a comunicação com o socorro externo",
+   "Aguardar ordens da imprensa antes de evacuar"
+  ],
+  "correta": 3,
+  "explicacao": "O líder organiza equipes, decide abandono e faz a interface com os bombeiros.",
+  "imagem": "imagens/BOM-q39694.png"
+ },
+ {
+  "id": "q39695",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Conhecimento da edificação",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma indústria com brigada de incêndio organizada. Um brigadista deve conhecer, antes de qualquer emergência:",
+  "alternativas": [
+   "Apenas o ramal telefônico da diretoria",
+   "Somente o caminho até seu posto de trabalho",
+   "Apenas onde ficam os veículos da empresa",
+   "Somente o horário de funcionamento da portaria",
+   "Rotas de fuga, localização de extintores, hidrantes, alarmes e quadros de energia"
+  ],
+  "correta": 4,
+  "explicacao": "Conhecimento prévio da planta e dos sistemas acelera a resposta."
+ },
+ {
+  "id": "q39696",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Plano de emergência",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um teatro em dia de evento com brigada de incêndio organizada. O plano de emergência de uma edificação serve para:",
+  "alternativas": [
+   "Definir previamente ações, responsáveis, rotas e comunicação em sinistros",
+   "Substituir o treinamento prático da brigada",
+   "Autorizar o uso de elevadores em incêndio",
+   "Eliminar a necessidade de simulados periódicos",
+   "Dispensar a manutenção dos sistemas de segurança"
+  ],
+  "correta": 0,
+  "explicacao": "Plano prévio evita improvisação e define funções e procedimentos."
+ },
+ {
+  "id": "q39697",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Rotas de fuga",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um prédio de escritórios com brigada de incêndio organizada. Uma rota de fuga adequada deve ser:",
+  "alternativas": [
+   "Conhecida apenas pela chefia do setor",
+   "Sinalizada, desobstruída e conduzir a local seguro fora da edificação",
+   "Bloqueada por materiais fora do horário comercial",
+   "Direcionada ao subsolo, onde há menos fumaça",
+   "Usada como área de armazenamento temporário"
+  ],
+  "correta": 1,
+  "explicacao": "Rota livre e sinalizada é condição básica do abandono seguro.",
+  "imagem": "imagens/BOM-q39697.png"
+ },
+ {
+  "id": "q39698",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Ponto de encontro",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um hotel com brigada de incêndio organizada. O ponto de encontro após o abandono de área deve ficar:",
+  "alternativas": [
+   "No hall de entrada, junto às portas de saída",
+   "Na garagem subterrânea do prédio",
+   "Em local seguro, afastado da edificação e conhecido por todos",
+   "Ao lado do depósito de inflamáveis",
+   "Em frente à saída de veículos de emergência"
+  ],
+  "correta": 2,
+  "explicacao": "O ponto de encontro permite conferência de pessoas sem expor o grupo ao risco."
+ },
+ {
+  "id": "q39699",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Simulados",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um galpão logístico com brigada de incêndio organizada. Simulados de abandono de área servem para:",
+  "alternativas": [
+   "Dispensar o plano de emergência escrito",
+   "Provar que incêndios nunca ocorrerão no local",
+   "Substituir a manutenção de alarmes e extintores",
+   "Treinar ocupantes e brigada, testar rotas, tempos e comunicação",
+   "Evitar que visitantes conheçam as rotas de fuga"
+  ],
+  "correta": 3,
+  "explicacao": "Simulado revela falhas de rota, sinalização e coordenação antes da emergência real."
+ },
+ {
+  "id": "q39700",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Controle de pânico",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um supermercado com brigada de incêndio organizada. Para reduzir pânico durante evacuação, a brigada deve:",
+  "alternativas": [
+   "Gritar ordens contraditórias para acelerar a saída",
+   "Esconder a informação de todos os ocupantes",
+   "Desligar a iluminação para forçar atenção",
+   "Bloquear uma saída para concentrar o fluxo",
+   "Dar instruções claras e calmas, orientando o fluxo sem correria"
+  ],
+  "correta": 4,
+  "explicacao": "Comunicação clara e condução firme evitam atropelamentos e decisões perigosas.",
+  "imagem": "imagens/BOM-q39700.png"
+ },
+ {
+  "id": "q39701",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Mobilidade reduzida",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um shopping center com brigada de incêndio organizada. No abandono, pessoas com mobilidade reduzida devem:",
+  "alternativas": [
+   "Receber auxílio planejado, com rotas acessíveis ou áreas de refúgio conforme o plano",
+   "Ser deixadas para sair por último, sem assistência",
+   "Usar elevador comum sozinhas em qualquer caso",
+   "Aguardar dentro de banheiros sem comunicação",
+   "Descer escadas correndo para não atrasar o grupo"
+  ],
+  "correta": 0,
+  "explicacao": "O plano deve prever auxílio, refúgio protegido e comunicação para quem não usa escadas."
+ },
+ {
+  "id": "q39702",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Conferência de pessoas",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma escola com brigada de incêndio organizada. Após a evacuação, a conferência no ponto de encontro tem por finalidade:",
+  "alternativas": [
+   "Autorizar o retorno imediato de todos ao prédio",
+   "Identificar ausências e informar aos bombeiros quem pode ter ficado dentro",
+   "Encerrar a ocorrência sem avisar o socorro externo",
+   "Contar apenas funcionários, ignorando visitantes",
+   "Substituir a busca feita pelos bombeiros militares"
+  ],
+  "correta": 1,
+  "explicacao": "Saber quem falta orienta busca e salvamento pelas equipes especializadas."
+ },
+ {
+  "id": "q39703",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Desligamentos seguros",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um hospital com brigada de incêndio organizada. Ao perceber incêndio, desligar energia ou gás do setor só deve ser feito:",
+  "alternativas": [
+   "Antes de qualquer aviso, mesmo com chamas próximas",
+   "Por qualquer visitante, sem conhecimento do quadro",
+   "Se for seguro e sem atrasar o alarme e a evacuação",
+   "Somente depois que todos retornarem ao prédio",
+   "Nunca, mesmo havendo risco elétrico evidente"
+  ],
+  "correta": 2,
+  "explicacao": "Desligamentos ajudam, mas não podem expor o brigadista nem retardar o abandono.",
+  "imagem": "imagens/BOM-q39703.png"
+ },
+ {
+  "id": "q39704",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Combate inicial",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um condomínio residencial com brigada de incêndio organizada. O combate ao princípio de incêndio pelo brigadista é adequado quando:",
+  "alternativas": [
+   "A fumaça já tomou todo o ambiente",
+   "O fogo atinge grande área e o teto do local",
+   "Não se sabe o que está queimando nem há saída próxima",
+   "O foco é pequeno, há rota de fuga às costas e extintor apropriado",
+   "O extintor disponível é incompatível com a classe do fogo"
+  ],
+  "correta": 3,
+  "explicacao": "Combate inicial só com segurança, agente correto e possibilidade de recuo."
+ },
+ {
+  "id": "q39705",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Abandono parcial e total",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma indústria com brigada de incêndio organizada. O abandono parcial de uma edificação é indicado quando:",
+  "alternativas": [
+   "Há fumaça se espalhando por todas as escadas",
+   "O alarme foi acionado por engano comprovado",
+   "O incêndio atinge a estrutura de vários pavimentos",
+   "Não existe brigada treinada no local",
+   "O risco está confinado a um setor e os demais podem aguardar em segurança, conforme o plano"
+  ],
+  "correta": 4,
+  "explicacao": "Em hospitais e grandes edificações, evacua-se primeiro o setor afetado e os adjacentes."
+ },
+ {
+  "id": "q39706",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Varredura de ambientes",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um teatro em dia de evento com brigada de incêndio organizada. Na evacuação, a varredura de banheiros e salas fechadas serve para:",
+  "alternativas": [
+   "Confirmar que ninguém ficou para trás, sem se expor à fumaça",
+   "Recolher objetos pessoais dos ocupantes",
+   "Trancar todas as portas com chave por fora",
+   "Desligar computadores de todos os setores",
+   "Procurar a origem do incêndio em meio às chamas"
+  ],
+  "correta": 0,
+  "explicacao": "Verificação rápida de ambientes evita vítimas esquecidas, respeitando o limite de segurança.",
+  "imagem": "imagens/BOM-q39706.png"
+ },
+ {
+  "id": "q39707",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Retorno ao prédio",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um prédio de escritórios com brigada de incêndio organizada. Após evacuar por incêndio, os ocupantes só devem retornar:",
+  "alternativas": [
+   "Assim que a fumaça diminuir visivelmente",
+   "Após liberação das autoridades responsáveis pela ocorrência",
+   "Quando precisarem buscar objetos pessoais",
+   "Após dez minutos, independentemente da situação",
+   "Se o alarme parar de soar por conta própria"
+  ],
+  "correta": 1,
+  "explicacao": "Retorno prematuro expõe a fumaça residual, reignição e danos estruturais."
+ },
+ {
+  "id": "q39708",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Chegada do Corpo de Bombeiros",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um hotel com brigada de incêndio organizada. Com a chegada do Corpo de Bombeiros Militar, a brigada deve:",
+  "alternativas": [
+   "Continuar agindo de forma independente e contrária às ordens",
+   "Abandonar o local sem informar ausências",
+   "Passar informações do sinistro e atuar sob coordenação da autoridade presente",
+   "Impedir o acesso das viaturas para organizar o trânsito",
+   "Desligar hidrantes para economizar água"
+  ],
+  "correta": 2,
+  "explicacao": "A brigada apoia com informações e passa a seguir a coordenação dos bombeiros."
+ },
+ {
+  "id": "q39709",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Registro da ocorrência",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um galpão logístico com brigada de incêndio organizada. Registrar a ocorrência após um sinistro ou simulado permite:",
+  "alternativas": [
+   "Evitar qualquer responsabilização futura automaticamente",
+   "Dispensar treinamentos seguintes da brigada",
+   "Substituir a comunicação aos órgãos competentes",
+   "Avaliar falhas, tempos de resposta e melhorar o plano de emergência",
+   "Apagar alarmes falsos do histórico do sistema"
+  ],
+  "correta": 3,
+  "explicacao": "Registro e análise posterior transformam a experiência em melhoria do plano.",
+  "imagem": "imagens/BOM-q39709.png"
+ },
+ {
+  "id": "q39710",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "EPI da brigada",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um supermercado com brigada de incêndio organizada. O equipamento de proteção do brigadista deve ser:",
+  "alternativas": [
+   "Improvisado com roupas comuns de tecido sintético",
+   "Guardado trancado, sem acesso durante o turno",
+   "Usado apenas em simulados, nunca em ocorrência real",
+   "Compartilhado sem higienização entre turnos",
+   "Adequado à função, conservado e de conhecimento prévio de uso"
+  ],
+  "correta": 4,
+  "explicacao": "EPI correto e acessível protege sem atrasar a resposta."
+ },
+ {
+  "id": "q39711",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Visitantes",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um shopping center com brigada de incêndio organizada. Visitantes e público flutuante, em emergência, devem ser:",
+  "alternativas": [
+   "Orientados pela brigada e conduzidos às rotas de fuga e ao ponto de encontro",
+   "Deixados a encontrar sozinhos a saída",
+   "Conduzidos ao elevador para descer mais rápido",
+   "Mantidos no local até o fim do evento",
+   "Excluídos da conferência de pessoas"
+  ],
+  "correta": 0,
+  "explicacao": "Quem não conhece o prédio depende de orientação ativa da equipe."
+ },
+ {
+  "id": "q39712",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Crianças em escolas",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma escola com brigada de incêndio organizada. Em escola, o abandono com crianças exige especialmente:",
+  "alternativas": [
+   "Que cada criança escolha sua própria rota",
+   "Condução organizada por turmas, com conferência nominal no ponto de encontro",
+   "Uso do elevador para os menores descerem primeiro",
+   "Retorno à sala para buscar mochilas antes de sair",
+   "Dispersão imediata das turmas ao sair do prédio"
+  ],
+  "correta": 1,
+  "explicacao": "Organização por turma e conferência evitam extravio de crianças.",
+  "imagem": "imagens/BOM-q39712.png"
+ },
+ {
+  "id": "q39713",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Pacientes em hospitais",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um hospital com brigada de incêndio organizada. Em hospital, a evacuação de pacientes acamados deve priorizar:",
+  "alternativas": [
+   "Descida imediata por escadas sem auxílio",
+   "Uso de elevadores comuns sem acompanhamento",
+   "Transferência horizontal para setor protegido e uso de meios adequados de transporte",
+   "Retirada de todos os equipamentos antes do paciente",
+   "Aguardar no quarto com a porta aberta para a fumaça"
+  ],
+  "correta": 2,
+  "explicacao": "Compartimentação e transferência horizontal protegem quem não pode se deslocar sozinho."
+ },
+ {
+  "id": "q39714",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Comunicação interna",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere um condomínio residencial com brigada de incêndio organizada. Rádios ou meios de comunicação da brigada são importantes para:",
+  "alternativas": [
+   "Substituir o alarme sonoro para os ocupantes",
+   "Evitar acionar o Corpo de Bombeiros",
+   "Transmitir ordens contraditórias entre setores",
+   "Coordenar equipes, confirmar setores evacuados e pedir apoio",
+   "Dispensar o líder da brigada na emergência"
+  ],
+  "correta": 3,
+  "explicacao": "Comunicação rápida coordena varredura, combate e conferência."
+ },
+ {
+  "id": "q39715",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Alarme falso",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma indústria com brigada de incêndio organizada. Diante de alarme de incêndio ainda não confirmado, a brigada deve:",
+  "alternativas": [
+   "Desligar o sistema e voltar ao trabalho normalmente",
+   "Aguardar vários minutos para ver se para sozinho",
+   "Proibir ocupantes de se dirigirem às saídas",
+   "Trancar as portas para evitar tumulto",
+   "Investigar com segurança e preparar a evacuação, sem simplesmente ignorar o sinal"
+  ],
+  "correta": 4,
+  "explicacao": "Todo alarme deve ser tratado como real até verificação segura em contrário.",
+  "imagem": "imagens/BOM-q39715.png"
+ },
+ {
+  "id": "q39716",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Brigada — conceito",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um condomínio residencial, surge a seguinte questão. A brigada de incêndio de uma edificação é formada, em essência, por:",
+  "alternativas": [
+   "Pessoas da própria ocupação, treinadas para prevenção, combate inicial e abandono de área",
+   "Apenas funcionários da empresa de limpeza",
+   "Moradores vizinhos voluntários sem treinamento",
+   "Somente a equipe de segurança patrimonial armada",
+   "Somente bombeiros militares de folga"
+  ],
+  "correta": 0,
+  "explicacao": "A brigada é composta por ocupantes treinados que atuam até a chegada do socorro externo."
+ },
+ {
+  "id": "q39717",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Composição da brigada",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em uma indústria, surge a seguinte questão. A composição de uma brigada deve considerar principalmente:",
+  "alternativas": [
+   "Somente a idade média dos funcionários",
+   "Risco da ocupação, população fixa e flutuante e turnos de funcionamento",
+   "Apenas a quantidade de extintores comprados",
+   "Somente a vontade dos voluntários disponíveis",
+   "Apenas o número de vagas de estacionamento"
+  ],
+  "correta": 1,
+  "explicacao": "Dimensionamento depende de risco, população e turnos para haver cobertura contínua."
+ },
+ {
+  "id": "q39718",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Treinamento da brigada",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um teatro em dia de evento, surge a seguinte questão. O treinamento de brigadistas deve abranger:",
+  "alternativas": [
+   "Apenas combate com mangueiras de grande vazão",
+   "Somente primeiros socorros, sem prevenção",
+   "Teoria e prática: prevenção, extintores, abandono de área e primeiros socorros",
+   "Apenas evacuação, sem uso de equipamentos",
+   "Somente leitura de apostila, sem prática"
+  ],
+  "correta": 2,
+  "explicacao": "Formação completa combina prevenção, combate inicial, abandono e socorro básico.",
+  "imagem": "imagens/BOM-q39718.png"
+ },
+ {
+  "id": "q39719",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Líder da brigada",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um prédio de escritórios, surge a seguinte questão. Em uma emergência, o líder da brigada tem como papel central:",
+  "alternativas": [
+   "Impedir a saída dos ocupantes até o fim do incêndio",
+   "Desligar o alarme para não assustar o público",
+   "Aguardar ordens da imprensa antes de evacuar",
+   "Coordenar as ações da equipe e a comunicação com o socorro externo",
+   "Combater sozinho o foco, sem delegar tarefas"
+  ],
+  "correta": 3,
+  "explicacao": "O líder organiza equipes, decide abandono e faz a interface com os bombeiros."
+ },
+ {
+  "id": "q39720",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Conhecimento da edificação",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um hotel, surge a seguinte questão. Um brigadista deve conhecer, antes de qualquer emergência:",
+  "alternativas": [
+   "Somente o caminho até seu posto de trabalho",
+   "Apenas onde ficam os veículos da empresa",
+   "Somente o horário de funcionamento da portaria",
+   "Apenas o ramal telefônico da diretoria",
+   "Rotas de fuga, localização de extintores, hidrantes, alarmes e quadros de energia"
+  ],
+  "correta": 4,
+  "explicacao": "Conhecimento prévio da planta e dos sistemas acelera a resposta."
+ },
+ {
+  "id": "q39721",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Plano de emergência",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um galpão logístico, surge a seguinte questão. O plano de emergência de uma edificação serve para:",
+  "alternativas": [
+   "Definir previamente ações, responsáveis, rotas e comunicação em sinistros",
+   "Autorizar o uso de elevadores em incêndio",
+   "Eliminar a necessidade de simulados periódicos",
+   "Dispensar a manutenção dos sistemas de segurança",
+   "Substituir o treinamento prático da brigada"
+  ],
+  "correta": 0,
+  "explicacao": "Plano prévio evita improvisação e define funções e procedimentos.",
+  "imagem": "imagens/BOM-q39721.png"
+ },
+ {
+  "id": "q39722",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Rotas de fuga",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um supermercado, surge a seguinte questão. Uma rota de fuga adequada deve ser:",
+  "alternativas": [
+   "Bloqueada por materiais fora do horário comercial",
+   "Sinalizada, desobstruída e conduzir a local seguro fora da edificação",
+   "Direcionada ao subsolo, onde há menos fumaça",
+   "Usada como área de armazenamento temporário",
+   "Conhecida apenas pela chefia do setor"
+  ],
+  "correta": 1,
+  "explicacao": "Rota livre e sinalizada é condição básica do abandono seguro."
+ },
+ {
+  "id": "q39723",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Ponto de encontro",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um shopping center, surge a seguinte questão. O ponto de encontro após o abandono de área deve ficar:",
+  "alternativas": [
+   "Na garagem subterrânea do prédio",
+   "Ao lado do depósito de inflamáveis",
+   "Em local seguro, afastado da edificação e conhecido por todos",
+   "Em frente à saída de veículos de emergência",
+   "No hall de entrada, junto às portas de saída"
+  ],
+  "correta": 2,
+  "explicacao": "O ponto de encontro permite conferência de pessoas sem expor o grupo ao risco."
+ },
+ {
+  "id": "q39724",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Simulados",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em uma escola, surge a seguinte questão. Simulados de abandono de área servem para:",
+  "alternativas": [
+   "Provar que incêndios nunca ocorrerão no local",
+   "Substituir a manutenção de alarmes e extintores",
+   "Evitar que visitantes conheçam as rotas de fuga",
+   "Treinar ocupantes e brigada, testar rotas, tempos e comunicação",
+   "Dispensar o plano de emergência escrito"
+  ],
+  "correta": 3,
+  "explicacao": "Simulado revela falhas de rota, sinalização e coordenação antes da emergência real.",
+  "imagem": "imagens/BOM-q39724.png"
+ },
+ {
+  "id": "q39725",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Controle de pânico",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um hospital, surge a seguinte questão. Para reduzir pânico durante evacuação, a brigada deve:",
+  "alternativas": [
+   "Esconder a informação de todos os ocupantes",
+   "Desligar a iluminação para forçar atenção",
+   "Bloquear uma saída para concentrar o fluxo",
+   "Gritar ordens contraditórias para acelerar a saída",
+   "Dar instruções claras e calmas, orientando o fluxo sem correria"
+  ],
+  "correta": 4,
+  "explicacao": "Comunicação clara e condução firme evitam atropelamentos e decisões perigosas."
+ },
+ {
+  "id": "q39726",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Mobilidade reduzida",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um condomínio residencial, surge a seguinte questão. No abandono, pessoas com mobilidade reduzida devem:",
+  "alternativas": [
+   "Receber auxílio planejado, com rotas acessíveis ou áreas de refúgio conforme o plano",
+   "Usar elevador comum sozinhas em qualquer caso",
+   "Aguardar dentro de banheiros sem comunicação",
+   "Descer escadas correndo para não atrasar o grupo",
+   "Ser deixadas para sair por último, sem assistência"
+  ],
+  "correta": 0,
+  "explicacao": "O plano deve prever auxílio, refúgio protegido e comunicação para quem não usa escadas."
+ },
+ {
+  "id": "q39727",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Conferência de pessoas",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em uma indústria, surge a seguinte questão. Após a evacuação, a conferência no ponto de encontro tem por finalidade:",
+  "alternativas": [
+   "Encerrar a ocorrência sem avisar o socorro externo",
+   "Identificar ausências e informar aos bombeiros quem pode ter ficado dentro",
+   "Contar apenas funcionários, ignorando visitantes",
+   "Substituir a busca feita pelos bombeiros militares",
+   "Autorizar o retorno imediato de todos ao prédio"
+  ],
+  "correta": 1,
+  "explicacao": "Saber quem falta orienta busca e salvamento pelas equipes especializadas.",
+  "imagem": "imagens/BOM-q39727.png"
+ },
+ {
+  "id": "q39728",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Desligamentos seguros",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um teatro em dia de evento, surge a seguinte questão. Ao perceber incêndio, desligar energia ou gás do setor só deve ser feito:",
+  "alternativas": [
+   "Por qualquer visitante, sem conhecimento do quadro",
+   "Somente depois que todos retornarem ao prédio",
+   "Se for seguro e sem atrasar o alarme e a evacuação",
+   "Nunca, mesmo havendo risco elétrico evidente",
+   "Antes de qualquer aviso, mesmo com chamas próximas"
+  ],
+  "correta": 2,
+  "explicacao": "Desligamentos ajudam, mas não podem expor o brigadista nem retardar o abandono."
+ },
+ {
+  "id": "q39729",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Combate inicial",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um prédio de escritórios, surge a seguinte questão. O combate ao princípio de incêndio pelo brigadista é adequado quando:",
+  "alternativas": [
+   "O fogo atinge grande área e o teto do local",
+   "Não se sabe o que está queimando nem há saída próxima",
+   "O extintor disponível é incompatível com a classe do fogo",
+   "O foco é pequeno, há rota de fuga às costas e extintor apropriado",
+   "A fumaça já tomou todo o ambiente"
+  ],
+  "correta": 3,
+  "explicacao": "Combate inicial só com segurança, agente correto e possibilidade de recuo."
+ },
+ {
+  "id": "q39730",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Abandono parcial e total",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um hotel, surge a seguinte questão. O abandono parcial de uma edificação é indicado quando:",
+  "alternativas": [
+   "O alarme foi acionado por engano comprovado",
+   "O incêndio atinge a estrutura de vários pavimentos",
+   "Não existe brigada treinada no local",
+   "Há fumaça se espalhando por todas as escadas",
+   "O risco está confinado a um setor e os demais podem aguardar em segurança, conforme o plano"
+  ],
+  "correta": 4,
+  "explicacao": "Em hospitais e grandes edificações, evacua-se primeiro o setor afetado e os adjacentes.",
+  "imagem": "imagens/BOM-q39730.png"
+ },
+ {
+  "id": "q39731",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Varredura de ambientes",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um galpão logístico, surge a seguinte questão. Na evacuação, a varredura de banheiros e salas fechadas serve para:",
+  "alternativas": [
+   "Confirmar que ninguém ficou para trás, sem se expor à fumaça",
+   "Trancar todas as portas com chave por fora",
+   "Desligar computadores de todos os setores",
+   "Procurar a origem do incêndio em meio às chamas",
+   "Recolher objetos pessoais dos ocupantes"
+  ],
+  "correta": 0,
+  "explicacao": "Verificação rápida de ambientes evita vítimas esquecidas, respeitando o limite de segurança."
+ },
+ {
+  "id": "q39732",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Retorno ao prédio",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um supermercado, surge a seguinte questão. Após evacuar por incêndio, os ocupantes só devem retornar:",
+  "alternativas": [
+   "Quando precisarem buscar objetos pessoais",
+   "Após liberação das autoridades responsáveis pela ocorrência",
+   "Após dez minutos, independentemente da situação",
+   "Se o alarme parar de soar por conta própria",
+   "Assim que a fumaça diminuir visivelmente"
+  ],
+  "correta": 1,
+  "explicacao": "Retorno prematuro expõe a fumaça residual, reignição e danos estruturais."
+ },
+ {
+  "id": "q39733",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Chegada do Corpo de Bombeiros",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um shopping center, surge a seguinte questão. Com a chegada do Corpo de Bombeiros Militar, a brigada deve:",
+  "alternativas": [
+   "Abandonar o local sem informar ausências",
+   "Impedir o acesso das viaturas para organizar o trânsito",
+   "Passar informações do sinistro e atuar sob coordenação da autoridade presente",
+   "Desligar hidrantes para economizar água",
+   "Continuar agindo de forma independente e contrária às ordens"
+  ],
+  "correta": 2,
+  "explicacao": "A brigada apoia com informações e passa a seguir a coordenação dos bombeiros.",
+  "imagem": "imagens/BOM-q39733.png"
+ },
+ {
+  "id": "q39734",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Registro da ocorrência",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em uma escola, surge a seguinte questão. Registrar a ocorrência após um sinistro ou simulado permite:",
+  "alternativas": [
+   "Dispensar treinamentos seguintes da brigada",
+   "Substituir a comunicação aos órgãos competentes",
+   "Apagar alarmes falsos do histórico do sistema",
+   "Avaliar falhas, tempos de resposta e melhorar o plano de emergência",
+   "Evitar qualquer responsabilização futura automaticamente"
+  ],
+  "correta": 3,
+  "explicacao": "Registro e análise posterior transformam a experiência em melhoria do plano."
+ },
+ {
+  "id": "q39735",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "EPI da brigada",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um hospital, surge a seguinte questão. O equipamento de proteção do brigadista deve ser:",
+  "alternativas": [
+   "Guardado trancado, sem acesso durante o turno",
+   "Usado apenas em simulados, nunca em ocorrência real",
+   "Compartilhado sem higienização entre turnos",
+   "Improvisado com roupas comuns de tecido sintético",
+   "Adequado à função, conservado e de conhecimento prévio de uso"
+  ],
+  "correta": 4,
+  "explicacao": "EPI correto e acessível protege sem atrasar a resposta."
+ },
+ {
+  "id": "q39736",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Visitantes",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um condomínio residencial, surge a seguinte questão. Visitantes e público flutuante, em emergência, devem ser:",
+  "alternativas": [
+   "Orientados pela brigada e conduzidos às rotas de fuga e ao ponto de encontro",
+   "Conduzidos ao elevador para descer mais rápido",
+   "Mantidos no local até o fim do evento",
+   "Excluídos da conferência de pessoas",
+   "Deixados a encontrar sozinhos a saída"
+  ],
+  "correta": 0,
+  "explicacao": "Quem não conhece o prédio depende de orientação ativa da equipe.",
+  "imagem": "imagens/BOM-q39736.png"
+ },
+ {
+  "id": "q39737",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Crianças em escolas",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em uma indústria, surge a seguinte questão. Em escola, o abandono com crianças exige especialmente:",
+  "alternativas": [
+   "Uso do elevador para os menores descerem primeiro",
+   "Condução organizada por turmas, com conferência nominal no ponto de encontro",
+   "Retorno à sala para buscar mochilas antes de sair",
+   "Dispersão imediata das turmas ao sair do prédio",
+   "Que cada criança escolha sua própria rota"
+  ],
+  "correta": 1,
+  "explicacao": "Organização por turma e conferência evitam extravio de crianças."
+ },
+ {
+  "id": "q39738",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Pacientes em hospitais",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um teatro em dia de evento, surge a seguinte questão. Em hospital, a evacuação de pacientes acamados deve priorizar:",
+  "alternativas": [
+   "Uso de elevadores comuns sem acompanhamento",
+   "Retirada de todos os equipamentos antes do paciente",
+   "Transferência horizontal para setor protegido e uso de meios adequados de transporte",
+   "Aguardar no quarto com a porta aberta para a fumaça",
+   "Descida imediata por escadas sem auxílio"
+  ],
+  "correta": 2,
+  "explicacao": "Compartimentação e transferência horizontal protegem quem não pode se deslocar sozinho."
+ },
+ {
+  "id": "q39739",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Comunicação interna",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um prédio de escritórios, surge a seguinte questão. Rádios ou meios de comunicação da brigada são importantes para:",
+  "alternativas": [
+   "Evitar acionar o Corpo de Bombeiros",
+   "Transmitir ordens contraditórias entre setores",
+   "Dispensar o líder da brigada na emergência",
+   "Coordenar equipes, confirmar setores evacuados e pedir apoio",
+   "Substituir o alarme sonoro para os ocupantes"
+  ],
+  "correta": 3,
+  "explicacao": "Comunicação rápida coordena varredura, combate e conferência.",
+  "imagem": "imagens/BOM-q39739.png"
+ },
+ {
+  "id": "q39740",
+  "materia": "Brigada e Abandono de Área",
+  "assunto": "Alarme falso",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante simulado de abandono em um hotel, surge a seguinte questão. Diante de alarme de incêndio ainda não confirmado, a brigada deve:",
+  "alternativas": [
+   "Aguardar vários minutos para ver se para sozinho",
+   "Proibir ocupantes de se dirigirem às saídas",
+   "Trancar as portas para evitar tumulto",
+   "Desligar o sistema e voltar ao trabalho normalmente",
+   "Investigar com segurança e preparar a evacuação, sem simplesmente ignorar o sinal"
+  ],
+  "correta": 4,
+  "explicacao": "Todo alarme deve ser tratado como real até verificação segura em contrário."
+ },
+ {
+  "id": "q39741",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Segurança da cena",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um shopping center, considere a situação a seguir. Antes de socorrer uma vítima, a primeira avaliação do socorrista deve ser:",
+  "alternativas": [
+   "A segurança da cena, para não se tornar outra vítima",
+   "A idade exata da vítima",
+   "Se há câmeras registrando o atendimento",
+   "O plano de saúde da vítima",
+   "A causa jurídica do acidente"
+  ],
+  "correta": 0,
+  "explicacao": "Cena insegura exige afastamento, isolamento e acionamento de apoio especializado."
+ },
+ {
+  "id": "q39742",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Acionamento do socorro",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em uma escola, considere a situação a seguir. Em emergência com vítima grave em edificação, deve-se acionar:",
+  "alternativas": [
+   "Apenas a administração do condomínio",
+   "O serviço de emergência adequado (193/192), informando local e situação",
+   "Somente familiares da vítima",
+   "A imprensa local para registrar o fato",
+   "Nenhum serviço, se houver brigadista no local"
+  ],
+  "correta": 1,
+  "explicacao": "Acionamento precoce traz suporte avançado enquanto o primeiro atendimento ocorre.",
+  "imagem": "imagens/BOM-q39742.png"
+ },
+ {
+  "id": "q39743",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "RCP em adulto",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um hospital, considere a situação a seguir. Na parada cardiorrespiratória de adulto, as compressões torácicas devem ser feitas:",
+  "alternativas": [
+   "Sobre o abdômen, com ritmo lento",
+   "Apenas com as pontas dos dedos, sem comprimir",
+   "No centro do tórax, com ritmo rápido e profundidade adequada, minimizando interrupções",
+   "Somente após chegada do médico ao local",
+   "Com pausas longas a cada poucos segundos"
+  ],
+  "correta": 2,
+  "explicacao": "Compressões eficazes e contínuas mantêm circulação até o suporte avançado."
+ },
+ {
+  "id": "q39744",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "DEA — uso",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um condomínio residencial, considere a situação a seguir. Ao chegar um desfibrilador externo automático (DEA), a conduta é:",
+  "alternativas": [
+   "Aguardar um médico para poder ligá-lo",
+   "Usá-lo somente se a vítima estiver consciente",
+   "Colocar as pás sobre roupas grossas e molhadas",
+   "Ligá-lo, seguir suas instruções de voz e manter compressões até a análise",
+   "Interromper tudo e esperar o aparelho decidir sozinho"
+  ],
+  "correta": 3,
+  "explicacao": "O DEA orienta o socorrista leigo treinado e analisa o ritmo automaticamente."
+ },
+ {
+  "id": "q39745",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "DEA — choque",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em uma indústria, considere a situação a seguir. Durante a análise e o choque do DEA, todos devem:",
+  "alternativas": [
+   "Segurar a vítima para ela não se mover",
+   "Continuar as compressões sem interrupção",
+   "Molhar o tórax para melhorar o contato",
+   "Retirar as pás do aparelho imediatamente",
+   "Afastar-se e não tocar na vítima"
+  ],
+  "correta": 4,
+  "explicacao": "Contato durante o choque pode ferir o socorrista e prejudicar a análise.",
+  "imagem": "imagens/BOM-q39745.png"
+ },
+ {
+  "id": "q39746",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Engasgo em adulto consciente",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um teatro em dia de evento, considere a situação a seguir. Adulto consciente engasgado, sem conseguir falar ou tossir eficazmente, deve receber:",
+  "alternativas": [
+   "Compressões abdominais (manobra de Heimlich) por pessoa treinada",
+   "Grandes goles de água para empurrar o objeto",
+   "Tapas fortes nas costas com a vítima deitada de barriga para cima",
+   "Introdução dos dedos às cegas na garganta",
+   "Aguardar vários minutos sem intervir"
+  ],
+  "correta": 0,
+  "explicacao": "Obstrução grave em consciente exige manobra de desobstrução imediata."
+ },
+ {
+  "id": "q39747",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Engasgo com inconsciência",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um prédio de escritórios, considere a situação a seguir. Se a vítima de engasgo ficar inconsciente, deve-se:",
+  "alternativas": [
+   "Continuar apenas com tapas nas costas",
+   "Iniciar RCP e acionar socorro, verificando a boca quando indicado",
+   "Oferecer água assim que ela acordar",
+   "Colocá-la sentada e aguardar recuperação espontânea",
+   "Suspender qualquer atendimento até o médico chegar"
+  ],
+  "correta": 1,
+  "explicacao": "Inconsciência por obstrução evolui para parada e exige compressões."
+ },
+ {
+  "id": "q39748",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Queimaduras — resfriamento",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um hotel, considere a situação a seguir. Em queimadura térmica recente, a primeira medida local é:",
+  "alternativas": [
+   "Aplicar pasta de dente ou manteiga sobre a lesão",
+   "Cobrir com gelo direto por tempo prolongado",
+   "Resfriar com água corrente em temperatura ambiente por vários minutos",
+   "Romper as bolhas para drenar o líquido",
+   "Aplicar álcool para desinfetar a área queimada"
+  ],
+  "correta": 2,
+  "explicacao": "Água corrente reduz a temperatura dos tecidos; produtos caseiros e gelo agravam a lesão.",
+  "imagem": "imagens/BOM-q39748.png"
+ },
+ {
+  "id": "q39749",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Queimaduras — bolhas",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um galpão logístico, considere a situação a seguir. Quanto às bolhas de uma queimadura, deve-se:",
+  "alternativas": [
+   "Estourá-las com agulha não estéril",
+   "Arrancar a pele solta para limpar melhor",
+   "Aplicar pomadas caseiras sobre a bolha aberta",
+   "Não rompê-las e proteger a área com cobertura limpa",
+   "Lavar com água sanitária diluída"
+  ],
+  "correta": 3,
+  "explicacao": "Bolha íntegra protege contra infecção; rompimento aumenta risco e dor."
+ },
+ {
+  "id": "q39750",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Queimadura elétrica",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um supermercado, considere a situação a seguir. Em vítima de choque elétrico ainda em contato com a fonte, deve-se primeiro:",
+  "alternativas": [
+   "Puxar a vítima pelas mãos imediatamente",
+   "Jogar água sobre a vítima e a fonte",
+   "Iniciar compressões com a vítima ainda energizada",
+   "Aguardar a vítima se soltar sozinha sem acionar ajuda",
+   "Desligar a energia ou afastar a fonte com material isolante, sem tocar na vítima"
+  ],
+  "correta": 4,
+  "explicacao": "Contato direto transfere a corrente ao socorrista; a fonte precisa ser neutralizada."
+ },
+ {
+  "id": "q39751",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Intoxicação por fumaça",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um shopping center, considere a situação a seguir. Vítima retirada de ambiente com muita fumaça deve ser:",
+  "alternativas": [
+   "Levada ao ar fresco, avaliada e encaminhada para atendimento, mesmo se parecer bem",
+   "Liberada imediatamente se conseguir falar",
+   "Colocada para dormir em ambiente fechado",
+   "Orientada a voltar ao local para buscar pertences",
+   "Tratada apenas com água e repouso no local do incêndio"
+  ],
+  "correta": 0,
+  "explicacao": "Lesões por inalação podem piorar tardiamente e exigem avaliação médica.",
+  "imagem": "imagens/BOM-q39751.png"
+ },
+ {
+  "id": "q39752",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Monóxido de carbono",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em uma escola, considere a situação a seguir. O monóxido de carbono (CO) é especialmente perigoso porque:",
+  "alternativas": [
+   "Tem cheiro forte que sempre alerta as vítimas",
+   "É incolor e inodoro e compromete o transporte de oxigênio no sangue",
+   "Só faz mal em ambientes abertos e ventilados",
+   "É visível como fumaça preta densa",
+   "Não atravessa as vias aéreas humanas"
+  ],
+  "correta": 1,
+  "explicacao": "Sem odor nem cor, o CO intoxica sem aviso e exige ventilação e socorro."
+ },
+ {
+  "id": "q39753",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Dor torácica",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um hospital, considere a situação a seguir. Pessoa com dor forte no peito, suando e com falta de ar deve:",
+  "alternativas": [
+   "Caminhar até o hospital mais próximo sozinha",
+   "Dirigir o próprio carro para ganhar tempo",
+   "Repousar, não fazer esforço e ter socorro acionado imediatamente",
+   "Aguardar horas para ver se a dor passa",
+   "Fazer exercício leve para testar o coração"
+  ],
+  "correta": 2,
+  "explicacao": "Dor torácica pode indicar infarto; esforço aumenta o risco e o tempo é decisivo."
+ },
+ {
+  "id": "q39754",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Sinais de AVC",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um condomínio residencial, considere a situação a seguir. Sinais clássicos de AVC incluem:",
+  "alternativas": [
+   "Febre alta e manchas vermelhas na pele",
+   "Dor lombar ao levantar peso",
+   "Coceira intensa e inchaço dos lábios",
+   "Fraqueza ou queda de um lado da face, dificuldade de fala e perda de força em um braço",
+   "Cãibras nas duas pernas após exercício"
+  ],
+  "correta": 3,
+  "explicacao": "Reconhecimento rápido do AVC permite tratamento dentro da janela terapêutica.",
+  "imagem": "imagens/BOM-q39754.png"
+ },
+ {
+  "id": "q39755",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Convulsão",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em uma indústria, considere a situação a seguir. Durante uma convulsão, a conduta correta é:",
+  "alternativas": [
+   "Segurar a língua com os dedos para não enrolar",
+   "Colocar colher entre os dentes da vítima",
+   "Imobilizar à força os membros que se debatem",
+   "Jogar água fria no rosto até a crise parar",
+   "Proteger a cabeça, afastar objetos e não colocar nada na boca da vítima"
+  ],
+  "correta": 4,
+  "explicacao": "Não se introduz objetos na boca; protege-se de traumas e aguarda-se o fim da crise."
+ },
+ {
+  "id": "q39756",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Hemorragia externa",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um teatro em dia de evento, considere a situação a seguir. Sangramento externo intenso deve ser controlado inicialmente com:",
+  "alternativas": [
+   "Pressão direta firme sobre o ferimento com pano limpo",
+   "Água quente corrente sobre o corte",
+   "Retirada de qualquer objeto cravado no ferimento",
+   "Aguardar o sangramento parar sozinho",
+   "Aplicação de pó caseiro sobre a ferida"
+  ],
+  "correta": 0,
+  "explicacao": "Compressão direta é a medida inicial mais eficaz contra hemorragia externa."
+ },
+ {
+  "id": "q39757",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Objeto cravado",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um prédio de escritórios, considere a situação a seguir. Objeto cravado em ferimento deve ser:",
+  "alternativas": [
+   "Retirado rapidamente para facilitar o curativo",
+   "Mantido no local e estabilizado até atendimento especializado",
+   "Empurrado mais fundo para estancar o sangue",
+   "Movimentado para verificar a profundidade",
+   "Lavado com álcool ao redor da entrada"
+  ],
+  "correta": 1,
+  "explicacao": "Retirar objeto cravado pode liberar sangramento grave controlado por ele.",
+  "imagem": "imagens/BOM-q39757.png"
+ },
+ {
+  "id": "q39758",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Fraturas",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um hotel, considere a situação a seguir. Em suspeita de fratura, a conduta adequada é:",
+  "alternativas": [
+   "Colocar o osso no lugar puxando o membro",
+   "Fazer a vítima apoiar peso para testar a lesão",
+   "Imobilizar na posição encontrada, sem tentar realinhar o membro",
+   "Aplicar torniquete em qualquer fratura fechada",
+   "Movimentar repetidamente para avaliar a dor"
+  ],
+  "correta": 2,
+  "explicacao": "Imobilização reduz dor e evita agravar lesões de vasos e nervos."
+ },
+ {
+  "id": "q39759",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Trauma de coluna",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um galpão logístico, considere a situação a seguir. Vítima de queda de altura com dor nas costas deve ser:",
+  "alternativas": [
+   "Sentada imediatamente para respirar melhor",
+   "Colocada de pé para verificar se consegue andar",
+   "Transportada nos braços por uma única pessoa",
+   "Movimentada o mínimo possível, aguardando equipe especializada",
+   "Virada de bruços para aliviar a dor"
+  ],
+  "correta": 3,
+  "explicacao": "Movimentação inadequada pode agravar lesão medular."
+ },
+ {
+  "id": "q39760",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Hipoglicemia",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um supermercado, considere a situação a seguir. Pessoa diabética consciente, suando e confusa por provável hipoglicemia, pode receber:",
+  "alternativas": [
+   "Insulina aplicada por leigo sem prescrição",
+   "Grande refeição gordurosa como primeira medida",
+   "Água com sal em grande quantidade",
+   "Nada, aguardando desmaio para agir",
+   "Açúcar de absorção rápida por via oral, se conseguir engolir com segurança"
+  ],
+  "correta": 4,
+  "explicacao": "Glicose oral rápida corrige hipoglicemia em quem está consciente e engole bem.",
+  "imagem": "imagens/BOM-q39760.png"
+ },
+ {
+  "id": "q39761",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Desmaio",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um shopping center, considere a situação a seguir. Após desmaio simples, sem trauma, a vítima que recobra a consciência deve:",
+  "alternativas": [
+   "Permanecer deitada por alguns minutos e levantar-se lentamente, sendo avaliada",
+   "Levantar-se correndo para retomar atividades",
+   "Dirigir imediatamente para casa",
+   "Receber tapas fortes no rosto para acordar de vez",
+   "Ser colocada em pé e sacudida pelos ombros"
+  ],
+  "correta": 0,
+  "explicacao": "Recuperação gradual e avaliação da causa evitam nova queda e lesão."
+ },
+ {
+  "id": "q39762",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Sinais de choque",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em uma escola, considere a situação a seguir. Pele pálida e fria, pulso rápido e confusão após trauma sugerem:",
+  "alternativas": [
+   "Apenas cansaço comum sem importância",
+   "Choque, exigindo socorro imediato e manutenção da vítima aquecida e deitada",
+   "Necessidade de caminhar para ativar a circulação",
+   "Ingestão de grande volume de líquidos por via oral",
+   "Alta imediata se a vítima conseguir falar"
+  ],
+  "correta": 1,
+  "explicacao": "Choque indica falha circulatória grave e risco de morte."
+ },
+ {
+  "id": "q39763",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Insolação",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um hospital, considere a situação a seguir. Em pessoa com insolação grave, pele quente e confusão mental, deve-se:",
+  "alternativas": [
+   "Cobri-la com cobertores para suar mais",
+   "Oferecer bebida alcoólica para relaxar",
+   "Retirá-la do calor, resfriar o corpo e acionar socorro",
+   "Mantê-la ao sol até a temperatura baixar sozinha",
+   "Apenas observar por várias horas sem intervir"
+  ],
+  "correta": 2,
+  "explicacao": "Resfriamento rápido e socorro são decisivos na insolação grave.",
+  "imagem": "imagens/BOM-q39763.png"
+ },
+ {
+  "id": "q39764",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Múltiplas vítimas",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em um condomínio residencial, considere a situação a seguir. Em evento com várias vítimas, a triagem serve para:",
+  "alternativas": [
+   "Atender primeiro quem gritar mais alto",
+   "Atender apenas vítimas conhecidas da equipe",
+   "Aguardar todos os familiares chegarem",
+   "Priorizar atendimento conforme gravidade e chance de sobrevivência",
+   "Transportar todos ao mesmo tempo sem avaliação"
+  ],
+  "correta": 3,
+  "explicacao": "Triagem organiza recursos limitados para salvar o maior número possível."
+ },
+ {
+  "id": "q39765",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "RCP em criança",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante atendimento em uma indústria, considere a situação a seguir. Na RCP de criança, em comparação ao adulto:",
+  "alternativas": [
+   "Usa-se exatamente a mesma força de um adulto grande",
+   "Não se fazem compressões, apenas ventilação",
+   "O DEA nunca pode ser usado em criança",
+   "Aguarda-se o responsável autorizar o atendimento",
+   "As compressões são adaptadas ao tamanho do tórax, com técnica proporcional"
+  ],
+  "correta": 4,
+  "explicacao": "Técnica e força devem ser proporcionais ao tamanho da criança, sem atrasar o socorro."
+ },
+ {
+  "id": "q39766",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Segurança da cena",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Antes de socorrer uma vítima, a primeira avaliação do socorrista deve ser:",
+  "alternativas": [
+   "A segurança da cena, para não se tornar outra vítima",
+   "Se há câmeras registrando o atendimento",
+   "O plano de saúde da vítima",
+   "A causa jurídica do acidente",
+   "A idade exata da vítima"
+  ],
+  "correta": 0,
+  "explicacao": "Cena insegura exige afastamento, isolamento e acionamento de apoio especializado.",
+  "imagem": "imagens/BOM-q39766.png"
+ },
+ {
+  "id": "q39767",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Acionamento do socorro",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Em emergência com vítima grave em edificação, deve-se acionar:",
+  "alternativas": [
+   "Somente familiares da vítima",
+   "O serviço de emergência adequado (193/192), informando local e situação",
+   "A imprensa local para registrar o fato",
+   "Nenhum serviço, se houver brigadista no local",
+   "Apenas a administração do condomínio"
+  ],
+  "correta": 1,
+  "explicacao": "Acionamento precoce traz suporte avançado enquanto o primeiro atendimento ocorre."
+ },
+ {
+  "id": "q39768",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "RCP em adulto",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Na parada cardiorrespiratória de adulto, as compressões torácicas devem ser feitas:",
+  "alternativas": [
+   "Apenas com as pontas dos dedos, sem comprimir",
+   "Somente após chegada do médico ao local",
+   "No centro do tórax, com ritmo rápido e profundidade adequada, minimizando interrupções",
+   "Com pausas longas a cada poucos segundos",
+   "Sobre o abdômen, com ritmo lento"
+  ],
+  "correta": 2,
+  "explicacao": "Compressões eficazes e contínuas mantêm circulação até o suporte avançado."
+ },
+ {
+  "id": "q39769",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "DEA — uso",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Ao chegar um desfibrilador externo automático (DEA), a conduta é:",
+  "alternativas": [
+   "Usá-lo somente se a vítima estiver consciente",
+   "Colocar as pás sobre roupas grossas e molhadas",
+   "Interromper tudo e esperar o aparelho decidir sozinho",
+   "Ligá-lo, seguir suas instruções de voz e manter compressões até a análise",
+   "Aguardar um médico para poder ligá-lo"
+  ],
+  "correta": 3,
+  "explicacao": "O DEA orienta o socorrista leigo treinado e analisa o ritmo automaticamente.",
+  "imagem": "imagens/BOM-q39769.png"
+ },
+ {
+  "id": "q39770",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "DEA — choque",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Durante a análise e o choque do DEA, todos devem:",
+  "alternativas": [
+   "Continuar as compressões sem interrupção",
+   "Molhar o tórax para melhorar o contato",
+   "Retirar as pás do aparelho imediatamente",
+   "Segurar a vítima para ela não se mover",
+   "Afastar-se e não tocar na vítima"
+  ],
+  "correta": 4,
+  "explicacao": "Contato durante o choque pode ferir o socorrista e prejudicar a análise."
+ },
+ {
+  "id": "q39771",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Engasgo em adulto consciente",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Adulto consciente engasgado, sem conseguir falar ou tossir eficazmente, deve receber:",
+  "alternativas": [
+   "Compressões abdominais (manobra de Heimlich) por pessoa treinada",
+   "Tapas fortes nas costas com a vítima deitada de barriga para cima",
+   "Introdução dos dedos às cegas na garganta",
+   "Aguardar vários minutos sem intervir",
+   "Grandes goles de água para empurrar o objeto"
+  ],
+  "correta": 0,
+  "explicacao": "Obstrução grave em consciente exige manobra de desobstrução imediata."
+ },
+ {
+  "id": "q39772",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Engasgo com inconsciência",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Se a vítima de engasgo ficar inconsciente, deve-se:",
+  "alternativas": [
+   "Oferecer água assim que ela acordar",
+   "Iniciar RCP e acionar socorro, verificando a boca quando indicado",
+   "Colocá-la sentada e aguardar recuperação espontânea",
+   "Suspender qualquer atendimento até o médico chegar",
+   "Continuar apenas com tapas nas costas"
+  ],
+  "correta": 1,
+  "explicacao": "Inconsciência por obstrução evolui para parada e exige compressões.",
+  "imagem": "imagens/BOM-q39772.png"
+ },
+ {
+  "id": "q39773",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Queimaduras — resfriamento",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Em queimadura térmica recente, a primeira medida local é:",
+  "alternativas": [
+   "Cobrir com gelo direto por tempo prolongado",
+   "Romper as bolhas para drenar o líquido",
+   "Resfriar com água corrente em temperatura ambiente por vários minutos",
+   "Aplicar álcool para desinfetar a área queimada",
+   "Aplicar pasta de dente ou manteiga sobre a lesão"
+  ],
+  "correta": 2,
+  "explicacao": "Água corrente reduz a temperatura dos tecidos; produtos caseiros e gelo agravam a lesão."
+ },
+ {
+  "id": "q39774",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Queimaduras — bolhas",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Quanto às bolhas de uma queimadura, deve-se:",
+  "alternativas": [
+   "Arrancar a pele solta para limpar melhor",
+   "Aplicar pomadas caseiras sobre a bolha aberta",
+   "Lavar com água sanitária diluída",
+   "Não rompê-las e proteger a área com cobertura limpa",
+   "Estourá-las com agulha não estéril"
+  ],
+  "correta": 3,
+  "explicacao": "Bolha íntegra protege contra infecção; rompimento aumenta risco e dor."
+ },
+ {
+  "id": "q39775",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Queimadura elétrica",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Em vítima de choque elétrico ainda em contato com a fonte, deve-se primeiro:",
+  "alternativas": [
+   "Jogar água sobre a vítima e a fonte",
+   "Iniciar compressões com a vítima ainda energizada",
+   "Aguardar a vítima se soltar sozinha sem acionar ajuda",
+   "Puxar a vítima pelas mãos imediatamente",
+   "Desligar a energia ou afastar a fonte com material isolante, sem tocar na vítima"
+  ],
+  "correta": 4,
+  "explicacao": "Contato direto transfere a corrente ao socorrista; a fonte precisa ser neutralizada.",
+  "imagem": "imagens/BOM-q39775.png"
+ },
+ {
+  "id": "q39776",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Intoxicação por fumaça",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Vítima retirada de ambiente com muita fumaça deve ser:",
+  "alternativas": [
+   "Levada ao ar fresco, avaliada e encaminhada para atendimento, mesmo se parecer bem",
+   "Colocada para dormir em ambiente fechado",
+   "Orientada a voltar ao local para buscar pertences",
+   "Tratada apenas com água e repouso no local do incêndio",
+   "Liberada imediatamente se conseguir falar"
+  ],
+  "correta": 0,
+  "explicacao": "Lesões por inalação podem piorar tardiamente e exigem avaliação médica."
+ },
+ {
+  "id": "q39777",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Monóxido de carbono",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. O monóxido de carbono (CO) é especialmente perigoso porque:",
+  "alternativas": [
+   "Só faz mal em ambientes abertos e ventilados",
+   "É incolor e inodoro e compromete o transporte de oxigênio no sangue",
+   "É visível como fumaça preta densa",
+   "Não atravessa as vias aéreas humanas",
+   "Tem cheiro forte que sempre alerta as vítimas"
+  ],
+  "correta": 1,
+  "explicacao": "Sem odor nem cor, o CO intoxica sem aviso e exige ventilação e socorro."
+ },
+ {
+  "id": "q39778",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Dor torácica",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Pessoa com dor forte no peito, suando e com falta de ar deve:",
+  "alternativas": [
+   "Dirigir o próprio carro para ganhar tempo",
+   "Aguardar horas para ver se a dor passa",
+   "Repousar, não fazer esforço e ter socorro acionado imediatamente",
+   "Fazer exercício leve para testar o coração",
+   "Caminhar até o hospital mais próximo sozinha"
+  ],
+  "correta": 2,
+  "explicacao": "Dor torácica pode indicar infarto; esforço aumenta o risco e o tempo é decisivo.",
+  "imagem": "imagens/BOM-q39778.png"
+ },
+ {
+  "id": "q39779",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Sinais de AVC",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Sinais clássicos de AVC incluem:",
+  "alternativas": [
+   "Dor lombar ao levantar peso",
+   "Coceira intensa e inchaço dos lábios",
+   "Cãibras nas duas pernas após exercício",
+   "Fraqueza ou queda de um lado da face, dificuldade de fala e perda de força em um braço",
+   "Febre alta e manchas vermelhas na pele"
+  ],
+  "correta": 3,
+  "explicacao": "Reconhecimento rápido do AVC permite tratamento dentro da janela terapêutica."
+ },
+ {
+  "id": "q39780",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Convulsão",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Durante uma convulsão, a conduta correta é:",
+  "alternativas": [
+   "Colocar colher entre os dentes da vítima",
+   "Imobilizar à força os membros que se debatem",
+   "Jogar água fria no rosto até a crise parar",
+   "Segurar a língua com os dedos para não enrolar",
+   "Proteger a cabeça, afastar objetos e não colocar nada na boca da vítima"
+  ],
+  "correta": 4,
+  "explicacao": "Não se introduz objetos na boca; protege-se de traumas e aguarda-se o fim da crise."
+ },
+ {
+  "id": "q39781",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Hemorragia externa",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Sangramento externo intenso deve ser controlado inicialmente com:",
+  "alternativas": [
+   "Pressão direta firme sobre o ferimento com pano limpo",
+   "Retirada de qualquer objeto cravado no ferimento",
+   "Aguardar o sangramento parar sozinho",
+   "Aplicação de pó caseiro sobre a ferida",
+   "Água quente corrente sobre o corte"
+  ],
+  "correta": 0,
+  "explicacao": "Compressão direta é a medida inicial mais eficaz contra hemorragia externa.",
+  "imagem": "imagens/BOM-q39781.png"
+ },
+ {
+  "id": "q39782",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Objeto cravado",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Objeto cravado em ferimento deve ser:",
+  "alternativas": [
+   "Empurrado mais fundo para estancar o sangue",
+   "Mantido no local e estabilizado até atendimento especializado",
+   "Movimentado para verificar a profundidade",
+   "Lavado com álcool ao redor da entrada",
+   "Retirado rapidamente para facilitar o curativo"
+  ],
+  "correta": 1,
+  "explicacao": "Retirar objeto cravado pode liberar sangramento grave controlado por ele."
+ },
+ {
+  "id": "q39783",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Fraturas",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Em suspeita de fratura, a conduta adequada é:",
+  "alternativas": [
+   "Fazer a vítima apoiar peso para testar a lesão",
+   "Aplicar torniquete em qualquer fratura fechada",
+   "Imobilizar na posição encontrada, sem tentar realinhar o membro",
+   "Movimentar repetidamente para avaliar a dor",
+   "Colocar o osso no lugar puxando o membro"
+  ],
+  "correta": 2,
+  "explicacao": "Imobilização reduz dor e evita agravar lesões de vasos e nervos."
+ },
+ {
+  "id": "q39784",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Trauma de coluna",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Vítima de queda de altura com dor nas costas deve ser:",
+  "alternativas": [
+   "Colocada de pé para verificar se consegue andar",
+   "Transportada nos braços por uma única pessoa",
+   "Virada de bruços para aliviar a dor",
+   "Movimentada o mínimo possível, aguardando equipe especializada",
+   "Sentada imediatamente para respirar melhor"
+  ],
+  "correta": 3,
+  "explicacao": "Movimentação inadequada pode agravar lesão medular.",
+  "imagem": "imagens/BOM-q39784.png"
+ },
+ {
+  "id": "q39785",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Hipoglicemia",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Pessoa diabética consciente, suando e confusa por provável hipoglicemia, pode receber:",
+  "alternativas": [
+   "Grande refeição gordurosa como primeira medida",
+   "Água com sal em grande quantidade",
+   "Nada, aguardando desmaio para agir",
+   "Insulina aplicada por leigo sem prescrição",
+   "Açúcar de absorção rápida por via oral, se conseguir engolir com segurança"
+  ],
+  "correta": 4,
+  "explicacao": "Glicose oral rápida corrige hipoglicemia em quem está consciente e engole bem."
+ },
+ {
+  "id": "q39786",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Desmaio",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Após desmaio simples, sem trauma, a vítima que recobra a consciência deve:",
+  "alternativas": [
+   "Permanecer deitada por alguns minutos e levantar-se lentamente, sendo avaliada",
+   "Dirigir imediatamente para casa",
+   "Receber tapas fortes no rosto para acordar de vez",
+   "Ser colocada em pé e sacudida pelos ombros",
+   "Levantar-se correndo para retomar atividades"
+  ],
+  "correta": 0,
+  "explicacao": "Recuperação gradual e avaliação da causa evitam nova queda e lesão."
+ },
+ {
+  "id": "q39787",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Sinais de choque",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Pele pálida e fria, pulso rápido e confusão após trauma sugerem:",
+  "alternativas": [
+   "Necessidade de caminhar para ativar a circulação",
+   "Choque, exigindo socorro imediato e manutenção da vítima aquecida e deitada",
+   "Ingestão de grande volume de líquidos por via oral",
+   "Alta imediata se a vítima conseguir falar",
+   "Apenas cansaço comum sem importância"
+  ],
+  "correta": 1,
+  "explicacao": "Choque indica falha circulatória grave e risco de morte.",
+  "imagem": "imagens/BOM-q39787.png"
+ },
+ {
+  "id": "q39788",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Insolação",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Em pessoa com insolação grave, pele quente e confusão mental, deve-se:",
+  "alternativas": [
+   "Oferecer bebida alcoólica para relaxar",
+   "Mantê-la ao sol até a temperatura baixar sozinha",
+   "Retirá-la do calor, resfriar o corpo e acionar socorro",
+   "Apenas observar por várias horas sem intervir",
+   "Cobri-la com cobertores para suar mais"
+  ],
+  "correta": 2,
+  "explicacao": "Resfriamento rápido e socorro são decisivos na insolação grave."
+ },
+ {
+  "id": "q39789",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "Múltiplas vítimas",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Em evento com várias vítimas, a triagem serve para:",
+  "alternativas": [
+   "Atender apenas vítimas conhecidas da equipe",
+   "Aguardar todos os familiares chegarem",
+   "Transportar todos ao mesmo tempo sem avaliação",
+   "Priorizar atendimento conforme gravidade e chance de sobrevivência",
+   "Atender primeiro quem gritar mais alto"
+  ],
+  "correta": 3,
+  "explicacao": "Triagem organiza recursos limitados para salvar o maior número possível."
+ },
+ {
+  "id": "q39790",
+  "materia": "Primeiros Socorros Aplicados",
+  "assunto": "RCP em criança",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Em um evento com grande público, a equipe de socorro depara-se com a seguinte questão. Na RCP de criança, em comparação ao adulto:",
+  "alternativas": [
+   "Não se fazem compressões, apenas ventilação",
+   "O DEA nunca pode ser usado em criança",
+   "Aguarda-se o responsável autorizar o atendimento",
+   "Usa-se exatamente a mesma força de um adulto grande",
+   "As compressões são adaptadas ao tamanho do tórax, com técnica proporcional"
+  ],
+  "correta": 4,
+  "explicacao": "Técnica e força devem ser proporcionais ao tamanho da criança, sem atrasar o socorro.",
+  "imagem": "imagens/BOM-q39790.png"
+ },
+ {
+  "id": "q39791",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "GLP — comportamento",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um shopping center, com uso de gás e produtos inflamáveis. O GLP vazado tende a acumular-se:",
+  "alternativas": [
+   "Nas partes baixas do ambiente, por ser mais pesado que o ar",
+   "Junto ao teto, por ser mais leve que o ar",
+   "Apenas dentro de tubulações de água",
+   "Somente em ambientes refrigerados",
+   "De forma uniforme, sem risco de concentração"
+  ],
+  "correta": 0,
+  "explicacao": "GLP é mais denso que o ar e se acumula em fossos, ralos e partes baixas."
+ },
+ {
+  "id": "q39792",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Vazamento de GLP",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de uma escola, com uso de gás e produtos inflamáveis. Ao perceber forte cheiro de gás de cozinha, a primeira conduta é:",
+  "alternativas": [
+   "Acender a luz para procurar o vazamento",
+   "Não acionar interruptores nem gerar faíscas, afastar pessoas e ventilar com segurança",
+   "Usar isqueiro para localizar o ponto do vazamento",
+   "Ligar ventilador elétrico comum apontado para o botijão",
+   "Fechar todas as janelas para conter o gás"
+  ],
+  "correta": 1,
+  "explicacao": "Faíscas elétricas podem inflamar a mistura de GLP com ar."
+ },
+ {
+  "id": "q39793",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Registro do botijão",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um hospital, com uso de gás e produtos inflamáveis. Em vazamento de GLP, fechar o registro do botijão deve ser feito:",
+  "alternativas": [
+   "Somente depois de acender o fogão para consumir o gás",
+   "Por criança, por ter mãos menores",
+   "Se for possível sem se expor a risco, interrompendo a fonte do vazamento",
+   "Apenas com ferramenta que produza faíscas",
+   "Nunca, pois o gás precisa continuar vazando"
+  ],
+  "correta": 2,
+  "explicacao": "Interromper a fonte é essencial, desde que sem exposição indevida.",
+  "imagem": "imagens/BOM-q39793.png"
+ },
+ {
+  "id": "q39794",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Armazenamento de botijões",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um condomínio residencial, com uso de gás e produtos inflamáveis. Botijões de GLP devem ser armazenados:",
+  "alternativas": [
+   "Deitados sob a pia, junto a produtos de limpeza",
+   "Ao lado de fogão a lenha aceso",
+   "Em porão fechado sem ventilação",
+   "Em local ventilado, afastado de calor e fontes de ignição, na posição vertical",
+   "Empilhados sem qualquer fixação em corredor de fuga"
+  ],
+  "correta": 3,
+  "explicacao": "Ventilação, distância de ignição e posição vertical reduzem risco de vazamento e incêndio."
+ },
+ {
+  "id": "q39795",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Posição do botijão",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de uma indústria, com uso de gás e produtos inflamáveis. O botijão de GLP em uso deve permanecer:",
+  "alternativas": [
+   "Deitado, para o gás sair mais fácil",
+   "Invertido, com a válvula para baixo",
+   "Inclinado sobre tijolos soltos",
+   "Dentro de caixa fechada sem ventilação",
+   "Na posição vertical, sobre superfície firme"
+  ],
+  "correta": 4,
+  "explicacao": "Posição vertical garante funcionamento correto da válvula e do regulador."
+ },
+ {
+  "id": "q39796",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Mangueira e regulador",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um teatro em dia de evento, com uso de gás e produtos inflamáveis. Mangueira e regulador de GLP devem ser:",
+  "alternativas": [
+   "Apropriados ao uso, dentro da validade e substituídos quando danificados",
+   "Reaproveitados indefinidamente, mesmo ressecados",
+   "Substituídos por mangueira de jardim comum",
+   "Fixados com fita adesiva em caso de vazamento",
+   "Testados com chama para verificar vazamentos"
+  ],
+  "correta": 0,
+  "explicacao": "Componentes vencidos ou improvisados são causa frequente de vazamentos.",
+  "imagem": "imagens/BOM-q39796.png"
+ },
+ {
+  "id": "q39797",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Teste de vazamento",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um prédio de escritórios, com uso de gás e produtos inflamáveis. Para verificar vazamento em conexão de GLP, o método seguro é:",
+  "alternativas": [
+   "Passar chama de fósforo ao redor da conexão",
+   "Aplicar água com sabão e observar formação de bolhas",
+   "Cheirar de perto por vários minutos",
+   "Usar vela acesa em ambiente escuro",
+   "Apertar a conexão até parar o chiado, sem testar"
+  ],
+  "correta": 1,
+  "explicacao": "Espuma de sabão revela vazamento sem fonte de ignição."
+ },
+ {
+  "id": "q39798",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Líquidos inflamáveis",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um hotel, com uso de gás e produtos inflamáveis. Líquidos inflamáveis se caracterizam por:",
+  "alternativas": [
+   "Serem impossíveis de inflamar sem aquecimento extremo",
+   "Não produzirem vapores em nenhuma condição",
+   "Liberar vapores que podem inflamar-se com facilidade à temperatura ambiente",
+   "Serem sempre mais pesados que a água",
+   "Não exigirem ventilação no armazenamento"
+  ],
+  "correta": 2,
+  "explicacao": "Vapores inflamáveis, e não só o líquido, são o principal risco de ignição."
+ },
+ {
+  "id": "q39799",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Armazenamento de inflamáveis",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um galpão logístico, com uso de gás e produtos inflamáveis. Depósito de líquidos inflamáveis deve ter, entre outras medidas:",
+  "alternativas": [
+   "Caixas de papelão empilhadas junto aos tambores",
+   "Fogareiro para aquecer o ambiente no inverno",
+   "Saídas bloqueadas para evitar furtos",
+   "Ventilação, contenção de derramamentos e afastamento de fontes de ignição",
+   "Tambores abertos para facilitar o manuseio"
+  ],
+  "correta": 3,
+  "explicacao": "Ventilação dilui vapores, contenção limita derrame e ignição deve ficar longe.",
+  "imagem": "imagens/BOM-q39799.png"
+ },
+ {
+  "id": "q39800",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Derramamento inflamável",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um supermercado, com uso de gás e produtos inflamáveis. Diante de derramamento de líquido inflamável, deve-se:",
+  "alternativas": [
+   "Jogar água em jato para empurrar o produto ao ralo",
+   "Varrer o líquido para a rua com vassoura comum",
+   "Acender o produto para consumi-lo rapidamente",
+   "Permitir circulação de veículos sobre o derrame",
+   "Isolar a área, eliminar fontes de ignição e conter o produto sem espalhá-lo"
+  ],
+  "correta": 4,
+  "explicacao": "Água pode espalhar inflamável; isolamento e contenção vêm primeiro."
+ },
+ {
+  "id": "q39801",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "FISPQ",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um shopping center, com uso de gás e produtos inflamáveis. A FISPQ de um produto químico serve para:",
+  "alternativas": [
+   "Informar riscos, manuseio, armazenamento e medidas de emergência do produto",
+   "Substituir o rótulo e a sinalização do recipiente",
+   "Autorizar mistura com qualquer outro produto",
+   "Dispensar o uso de EPI no manuseio",
+   "Servir apenas como documento comercial de venda"
+  ],
+  "correta": 0,
+  "explicacao": "A ficha de segurança orienta prevenção e resposta a vazamentos e exposição."
+ },
+ {
+  "id": "q39802",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Classes de risco",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de uma escola, com uso de gás e produtos inflamáveis. Rótulos e pictogramas de produtos perigosos permitem:",
+  "alternativas": [
+   "Saber o preço de venda do produto",
+   "Identificar rapidamente o tipo de risco, como inflamável, corrosivo ou tóxico",
+   "Dispensar a leitura da FISPQ em emergência",
+   "Misturar produtos de classes diferentes sem cuidado",
+   "Armazenar tudo junto para economizar espaço"
+  ],
+  "correta": 1,
+  "explicacao": "Sinalização de risco orienta armazenamento, transporte e resposta inicial.",
+  "imagem": "imagens/BOM-q39802.png"
+ },
+ {
+  "id": "q39803",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Produtos incompatíveis",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um hospital, com uso de gás e produtos inflamáveis. Produtos químicos incompatíveis, como oxidantes e inflamáveis, devem ser:",
+  "alternativas": [
+   "Guardados lado a lado para facilitar a conferência",
+   "Misturados em um único recipiente maior",
+   "Armazenados separados, para evitar reação perigosa em caso de vazamento",
+   "Colocados sobre a mesma contenção sem barreira",
+   "Armazenados junto a alimentos e medicamentos"
+  ],
+  "correta": 2,
+  "explicacao": "Separação de incompatíveis evita reações que geram calor, gases ou explosão."
+ },
+ {
+  "id": "q39804",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Eletricidade estática",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um condomínio residencial, com uso de gás e produtos inflamáveis. No transvasamento de líquidos inflamáveis, o aterramento serve para:",
+  "alternativas": [
+   "Aquecer o líquido durante a transferência",
+   "Aumentar a velocidade de enchimento do recipiente",
+   "Substituir a ventilação do local",
+   "Dissipar eletricidade estática e evitar faísca capaz de inflamar vapores",
+   "Dispensar o uso de recipientes apropriados"
+  ],
+  "correta": 3,
+  "explicacao": "Faísca estática é fonte de ignição clássica em transferência de inflamáveis."
+ },
+ {
+  "id": "q39805",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Gás natural x GLP",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de uma indústria, com uso de gás e produtos inflamáveis. Diferentemente do GLP, o gás natural vazado tende a:",
+  "alternativas": [
+   "Acumular-se em ralos e fossos baixos",
+   "Transformar-se em líquido no piso",
+   "Não apresentar risco de explosão",
+   "Ser visível como nuvem colorida",
+   "Subir e acumular-se nas partes altas, por ser mais leve que o ar"
+  ],
+  "correta": 4,
+  "explicacao": "A densidade em relação ao ar define onde o gás se concentra e onde ventilar.",
+  "imagem": "imagens/BOM-q39805.png"
+ },
+ {
+  "id": "q39806",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Grande vazamento de gás",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um teatro em dia de evento, com uso de gás e produtos inflamáveis. Em vazamento grande e contínuo de gás, a conduta prioritária é:",
+  "alternativas": [
+   "Evacuar e isolar a área e acionar o Corpo de Bombeiros",
+   "Entrar com extintor para procurar a origem sem proteção",
+   "Permanecer no local abrindo janelas por tempo prolongado",
+   "Ligar exaustores comuns para retirar o gás",
+   "Tentar soldar a tubulação com o gás vazando"
+  ],
+  "correta": 0,
+  "explicacao": "Grande vazamento exige isolamento, evacuação e equipe especializada."
+ },
+ {
+  "id": "q39807",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Jato de gás em chamas",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um prédio de escritórios, com uso de gás e produtos inflamáveis. Apagar com extintor a chama de um jato de gás sem fechar a fonte é perigoso porque:",
+  "alternativas": [
+   "A chama de gás nunca pode ser apagada em hipótese alguma",
+   "O gás continua vazando e pode formar nuvem explosiva e reacender",
+   "O extintor perde a validade após o uso",
+   "A fumaça aumenta e prejudica a visibilidade apenas",
+   "O gás se transforma em líquido inflamável no piso"
+  ],
+  "correta": 1,
+  "explicacao": "Sem interromper a fonte, apagar a chama cria risco maior de explosão."
+ },
+ {
+  "id": "q39808",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "EPI em derramamento",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um hotel, com uso de gás e produtos inflamáveis. Ao conter derramamento de produto químico, o brigadista deve:",
+  "alternativas": [
+   "Trabalhar de chinelos e sem luvas para ter agilidade",
+   "Usar apenas máscara de tecido comum para qualquer gás",
+   "Usar EPI compatível com o produto e conhecer seus riscos pela FISPQ",
+   "Ignorar o rótulo para ganhar tempo",
+   "Provar o produto para identificar sua natureza"
+  ],
+  "correta": 2,
+  "explicacao": "EPI inadequado expõe a queimaduras químicas e intoxicação.",
+  "imagem": "imagens/BOM-q39808.png"
+ },
+ {
+  "id": "q39809",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Área classificada",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um galpão logístico, com uso de gás e produtos inflamáveis. Em área com atmosfera potencialmente inflamável, equipamentos elétricos devem ser:",
+  "alternativas": [
+   "Comuns, desde que novos",
+   "Ligados apenas durante o dia",
+   "Instalados junto ao piso onde o GLP se acumula",
+   "Apropriados para esse risco, evitando faíscas e superfícies quentes inadequadas",
+   "Substituídos por velas em caso de falta de energia"
+  ],
+  "correta": 3,
+  "explicacao": "Equipamentos para áreas classificadas reduzem fontes de ignição."
+ },
+ {
+  "id": "q39810",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Transporte de cilindros",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere a rotina de um supermercado, com uso de gás e produtos inflamáveis. Cilindros de gás devem ser transportados:",
+  "alternativas": [
+   "Rolando sobre o piso para economizar esforço",
+   "Deitados soltos na carroceria, sem fixação",
+   "Com a válvula aberta para aliviar pressão",
+   "Junto a passageiros em veículo fechado sem ventilação",
+   "Na vertical, fixados e com proteção da válvula, sem rolar pelo chão"
+  ],
+  "correta": 4,
+  "explicacao": "Fixação e proteção da válvula evitam queda, dano e vazamento."
+ },
+ {
+  "id": "q39811",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "GLP — comportamento",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um condomínio residencial, a equipe avalia riscos com inflamáveis e produtos perigosos. O GLP vazado tende a acumular-se:",
+  "alternativas": [
+   "Nas partes baixas do ambiente, por ser mais pesado que o ar",
+   "Apenas dentro de tubulações de água",
+   "Somente em ambientes refrigerados",
+   "De forma uniforme, sem risco de concentração",
+   "Junto ao teto, por ser mais leve que o ar"
+  ],
+  "correta": 0,
+  "explicacao": "GLP é mais denso que o ar e se acumula em fossos, ralos e partes baixas.",
+  "imagem": "imagens/BOM-q39811.png"
+ },
+ {
+  "id": "q39812",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Vazamento de GLP",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em uma indústria, a equipe avalia riscos com inflamáveis e produtos perigosos. Ao perceber forte cheiro de gás de cozinha, a primeira conduta é:",
+  "alternativas": [
+   "Usar isqueiro para localizar o ponto do vazamento",
+   "Não acionar interruptores nem gerar faíscas, afastar pessoas e ventilar com segurança",
+   "Ligar ventilador elétrico comum apontado para o botijão",
+   "Fechar todas as janelas para conter o gás",
+   "Acender a luz para procurar o vazamento"
+  ],
+  "correta": 1,
+  "explicacao": "Faíscas elétricas podem inflamar a mistura de GLP com ar."
+ },
+ {
+  "id": "q39813",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Registro do botijão",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um teatro em dia de evento, a equipe avalia riscos com inflamáveis e produtos perigosos. Em vazamento de GLP, fechar o registro do botijão deve ser feito:",
+  "alternativas": [
+   "Por criança, por ter mãos menores",
+   "Apenas com ferramenta que produza faíscas",
+   "Se for possível sem se expor a risco, interrompendo a fonte do vazamento",
+   "Nunca, pois o gás precisa continuar vazando",
+   "Somente depois de acender o fogão para consumir o gás"
+  ],
+  "correta": 2,
+  "explicacao": "Interromper a fonte é essencial, desde que sem exposição indevida."
+ },
+ {
+  "id": "q39814",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Armazenamento de botijões",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um prédio de escritórios, a equipe avalia riscos com inflamáveis e produtos perigosos. Botijões de GLP devem ser armazenados:",
+  "alternativas": [
+   "Ao lado de fogão a lenha aceso",
+   "Em porão fechado sem ventilação",
+   "Empilhados sem qualquer fixação em corredor de fuga",
+   "Em local ventilado, afastado de calor e fontes de ignição, na posição vertical",
+   "Deitados sob a pia, junto a produtos de limpeza"
+  ],
+  "correta": 3,
+  "explicacao": "Ventilação, distância de ignição e posição vertical reduzem risco de vazamento e incêndio.",
+  "imagem": "imagens/BOM-q39814.png"
+ },
+ {
+  "id": "q39815",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Posição do botijão",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um hotel, a equipe avalia riscos com inflamáveis e produtos perigosos. O botijão de GLP em uso deve permanecer:",
+  "alternativas": [
+   "Invertido, com a válvula para baixo",
+   "Inclinado sobre tijolos soltos",
+   "Dentro de caixa fechada sem ventilação",
+   "Deitado, para o gás sair mais fácil",
+   "Na posição vertical, sobre superfície firme"
+  ],
+  "correta": 4,
+  "explicacao": "Posição vertical garante funcionamento correto da válvula e do regulador."
+ },
+ {
+  "id": "q39816",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Mangueira e regulador",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um galpão logístico, a equipe avalia riscos com inflamáveis e produtos perigosos. Mangueira e regulador de GLP devem ser:",
+  "alternativas": [
+   "Apropriados ao uso, dentro da validade e substituídos quando danificados",
+   "Substituídos por mangueira de jardim comum",
+   "Fixados com fita adesiva em caso de vazamento",
+   "Testados com chama para verificar vazamentos",
+   "Reaproveitados indefinidamente, mesmo ressecados"
+  ],
+  "correta": 0,
+  "explicacao": "Componentes vencidos ou improvisados são causa frequente de vazamentos."
+ },
+ {
+  "id": "q39817",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Teste de vazamento",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um supermercado, a equipe avalia riscos com inflamáveis e produtos perigosos. Para verificar vazamento em conexão de GLP, o método seguro é:",
+  "alternativas": [
+   "Cheirar de perto por vários minutos",
+   "Aplicar água com sabão e observar formação de bolhas",
+   "Usar vela acesa em ambiente escuro",
+   "Apertar a conexão até parar o chiado, sem testar",
+   "Passar chama de fósforo ao redor da conexão"
+  ],
+  "correta": 1,
+  "explicacao": "Espuma de sabão revela vazamento sem fonte de ignição.",
+  "imagem": "imagens/BOM-q39817.png"
+ },
+ {
+  "id": "q39818",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Líquidos inflamáveis",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um shopping center, a equipe avalia riscos com inflamáveis e produtos perigosos. Líquidos inflamáveis se caracterizam por:",
+  "alternativas": [
+   "Não produzirem vapores em nenhuma condição",
+   "Serem sempre mais pesados que a água",
+   "Liberar vapores que podem inflamar-se com facilidade à temperatura ambiente",
+   "Não exigirem ventilação no armazenamento",
+   "Serem impossíveis de inflamar sem aquecimento extremo"
+  ],
+  "correta": 2,
+  "explicacao": "Vapores inflamáveis, e não só o líquido, são o principal risco de ignição."
+ },
+ {
+  "id": "q39819",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Armazenamento de inflamáveis",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em uma escola, a equipe avalia riscos com inflamáveis e produtos perigosos. Depósito de líquidos inflamáveis deve ter, entre outras medidas:",
+  "alternativas": [
+   "Fogareiro para aquecer o ambiente no inverno",
+   "Saídas bloqueadas para evitar furtos",
+   "Tambores abertos para facilitar o manuseio",
+   "Ventilação, contenção de derramamentos e afastamento de fontes de ignição",
+   "Caixas de papelão empilhadas junto aos tambores"
+  ],
+  "correta": 3,
+  "explicacao": "Ventilação dilui vapores, contenção limita derrame e ignição deve ficar longe."
+ },
+ {
+  "id": "q39820",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Derramamento inflamável",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um hospital, a equipe avalia riscos com inflamáveis e produtos perigosos. Diante de derramamento de líquido inflamável, deve-se:",
+  "alternativas": [
+   "Varrer o líquido para a rua com vassoura comum",
+   "Acender o produto para consumi-lo rapidamente",
+   "Permitir circulação de veículos sobre o derrame",
+   "Jogar água em jato para empurrar o produto ao ralo",
+   "Isolar a área, eliminar fontes de ignição e conter o produto sem espalhá-lo"
+  ],
+  "correta": 4,
+  "explicacao": "Água pode espalhar inflamável; isolamento e contenção vêm primeiro.",
+  "imagem": "imagens/BOM-q39820.png"
+ },
+ {
+  "id": "q39821",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "FISPQ",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um condomínio residencial, a equipe avalia riscos com inflamáveis e produtos perigosos. A FISPQ de um produto químico serve para:",
+  "alternativas": [
+   "Informar riscos, manuseio, armazenamento e medidas de emergência do produto",
+   "Autorizar mistura com qualquer outro produto",
+   "Dispensar o uso de EPI no manuseio",
+   "Servir apenas como documento comercial de venda",
+   "Substituir o rótulo e a sinalização do recipiente"
+  ],
+  "correta": 0,
+  "explicacao": "A ficha de segurança orienta prevenção e resposta a vazamentos e exposição."
+ },
+ {
+  "id": "q39822",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Classes de risco",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em uma indústria, a equipe avalia riscos com inflamáveis e produtos perigosos. Rótulos e pictogramas de produtos perigosos permitem:",
+  "alternativas": [
+   "Dispensar a leitura da FISPQ em emergência",
+   "Identificar rapidamente o tipo de risco, como inflamável, corrosivo ou tóxico",
+   "Misturar produtos de classes diferentes sem cuidado",
+   "Armazenar tudo junto para economizar espaço",
+   "Saber o preço de venda do produto"
+  ],
+  "correta": 1,
+  "explicacao": "Sinalização de risco orienta armazenamento, transporte e resposta inicial."
+ },
+ {
+  "id": "q39823",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Produtos incompatíveis",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um teatro em dia de evento, a equipe avalia riscos com inflamáveis e produtos perigosos. Produtos químicos incompatíveis, como oxidantes e inflamáveis, devem ser:",
+  "alternativas": [
+   "Misturados em um único recipiente maior",
+   "Colocados sobre a mesma contenção sem barreira",
+   "Armazenados separados, para evitar reação perigosa em caso de vazamento",
+   "Armazenados junto a alimentos e medicamentos",
+   "Guardados lado a lado para facilitar a conferência"
+  ],
+  "correta": 2,
+  "explicacao": "Separação de incompatíveis evita reações que geram calor, gases ou explosão.",
+  "imagem": "imagens/BOM-q39823.png"
+ },
+ {
+  "id": "q39824",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Eletricidade estática",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um prédio de escritórios, a equipe avalia riscos com inflamáveis e produtos perigosos. No transvasamento de líquidos inflamáveis, o aterramento serve para:",
+  "alternativas": [
+   "Aumentar a velocidade de enchimento do recipiente",
+   "Substituir a ventilação do local",
+   "Dispensar o uso de recipientes apropriados",
+   "Dissipar eletricidade estática e evitar faísca capaz de inflamar vapores",
+   "Aquecer o líquido durante a transferência"
+  ],
+  "correta": 3,
+  "explicacao": "Faísca estática é fonte de ignição clássica em transferência de inflamáveis."
+ },
+ {
+  "id": "q39825",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Gás natural x GLP",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um hotel, a equipe avalia riscos com inflamáveis e produtos perigosos. Diferentemente do GLP, o gás natural vazado tende a:",
+  "alternativas": [
+   "Transformar-se em líquido no piso",
+   "Não apresentar risco de explosão",
+   "Ser visível como nuvem colorida",
+   "Acumular-se em ralos e fossos baixos",
+   "Subir e acumular-se nas partes altas, por ser mais leve que o ar"
+  ],
+  "correta": 4,
+  "explicacao": "A densidade em relação ao ar define onde o gás se concentra e onde ventilar."
+ },
+ {
+  "id": "q39826",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Grande vazamento de gás",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um galpão logístico, a equipe avalia riscos com inflamáveis e produtos perigosos. Em vazamento grande e contínuo de gás, a conduta prioritária é:",
+  "alternativas": [
+   "Evacuar e isolar a área e acionar o Corpo de Bombeiros",
+   "Permanecer no local abrindo janelas por tempo prolongado",
+   "Ligar exaustores comuns para retirar o gás",
+   "Tentar soldar a tubulação com o gás vazando",
+   "Entrar com extintor para procurar a origem sem proteção"
+  ],
+  "correta": 0,
+  "explicacao": "Grande vazamento exige isolamento, evacuação e equipe especializada.",
+  "imagem": "imagens/BOM-q39826.png"
+ },
+ {
+  "id": "q39827",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Jato de gás em chamas",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um supermercado, a equipe avalia riscos com inflamáveis e produtos perigosos. Apagar com extintor a chama de um jato de gás sem fechar a fonte é perigoso porque:",
+  "alternativas": [
+   "O extintor perde a validade após o uso",
+   "O gás continua vazando e pode formar nuvem explosiva e reacender",
+   "A fumaça aumenta e prejudica a visibilidade apenas",
+   "O gás se transforma em líquido inflamável no piso",
+   "A chama de gás nunca pode ser apagada em hipótese alguma"
+  ],
+  "correta": 1,
+  "explicacao": "Sem interromper a fonte, apagar a chama cria risco maior de explosão."
+ },
+ {
+  "id": "q39828",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "EPI em derramamento",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um shopping center, a equipe avalia riscos com inflamáveis e produtos perigosos. Ao conter derramamento de produto químico, o brigadista deve:",
+  "alternativas": [
+   "Usar apenas máscara de tecido comum para qualquer gás",
+   "Ignorar o rótulo para ganhar tempo",
+   "Usar EPI compatível com o produto e conhecer seus riscos pela FISPQ",
+   "Provar o produto para identificar sua natureza",
+   "Trabalhar de chinelos e sem luvas para ter agilidade"
+  ],
+  "correta": 2,
+  "explicacao": "EPI inadequado expõe a queimaduras químicas e intoxicação."
+ },
+ {
+  "id": "q39829",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Área classificada",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em uma escola, a equipe avalia riscos com inflamáveis e produtos perigosos. Em área com atmosfera potencialmente inflamável, equipamentos elétricos devem ser:",
+  "alternativas": [
+   "Ligados apenas durante o dia",
+   "Instalados junto ao piso onde o GLP se acumula",
+   "Substituídos por velas em caso de falta de energia",
+   "Apropriados para esse risco, evitando faíscas e superfícies quentes inadequadas",
+   "Comuns, desde que novos"
+  ],
+  "correta": 3,
+  "explicacao": "Equipamentos para áreas classificadas reduzem fontes de ignição.",
+  "imagem": "imagens/BOM-q39829.png"
+ },
+ {
+  "id": "q39830",
+  "materia": "GLP, Inflamáveis e Produtos Perigosos",
+  "assunto": "Transporte de cilindros",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante inspeção em um hospital, a equipe avalia riscos com inflamáveis e produtos perigosos. Cilindros de gás devem ser transportados:",
+  "alternativas": [
+   "Deitados soltos na carroceria, sem fixação",
+   "Com a válvula aberta para aliviar pressão",
+   "Junto a passageiros em veículo fechado sem ventilação",
+   "Rolando sobre o piso para economizar esforço",
+   "Na vertical, fixados e com proteção da válvula, sem rolar pelo chão"
+  ],
+  "correta": 4,
+  "explicacao": "Fixação e proteção da válvula evitam queda, dano e vazamento."
+ },
+ {
+  "id": "q39831",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Lei 11.901/2009",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma edificação que contrata bombeiros civis. A Lei nº 11.901/2009 dispõe sobre:",
+  "alternativas": [
+   "A profissão de bombeiro civil e suas atribuições",
+   "A criação dos Corpos de Bombeiros Militares estaduais",
+   "O Código de Trânsito Brasileiro",
+   "A regulamentação do trabalho doméstico",
+   "O Estatuto do Desarmamento"
+  ],
+  "correta": 0,
+  "explicacao": "A lei federal de 2009 regulamenta a profissão de bombeiro civil."
+ },
+ {
+  "id": "q39832",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Definição legal",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma edificação que contrata bombeiros civis. Nos termos da Lei 11.901/2009, bombeiro civil é o profissional que:",
+  "alternativas": [
+   "Exerce função militar de policiamento ostensivo",
+   "Atua na prevenção e combate a incêndios e em primeiros socorros, em edificações e eventos",
+   "Fiscaliza trânsito em vias públicas",
+   "Atua apenas como voluntário sem vínculo profissional",
+   "Substitui o Corpo de Bombeiros Militar em qualquer ocorrência"
+  ],
+  "correta": 1,
+  "explicacao": "A definição legal centra-se em prevenção, combate inicial e socorro em locais de atuação.",
+  "imagem": "imagens/BOM-q39832.png"
+ },
+ {
+  "id": "q39833",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Classificação",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma edificação que contrata bombeiros civis. A classificação legal do bombeiro civil compreende os níveis:",
+  "alternativas": [
+   "Soldado, cabo e sargento",
+   "Júnior, pleno e sênior",
+   "Básico, líder e mestre",
+   "Auxiliar, técnico e engenheiro",
+   "Voluntário, contratado e concursado"
+  ],
+  "correta": 2,
+  "explicacao": "A lei prevê três níveis: básico, líder e mestre."
+ },
+ {
+  "id": "q39834",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Bombeiro civil básico",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma edificação que contrata bombeiros civis. O bombeiro civil básico caracteriza-se, em linhas gerais, por:",
+  "alternativas": [
+   "Curso superior de engenharia com especialização",
+   "Ser oficial da reserva do Corpo de Bombeiros Militar",
+   "Não necessitar de qualquer curso de formação",
+   "Formação específica na área e escolaridade mínima prevista em lei para o nível",
+   "Exercer apenas funções administrativas"
+  ],
+  "correta": 3,
+  "explicacao": "O nível básico exige formação própria e escolaridade mínima legal."
+ },
+ {
+  "id": "q39835",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Bombeiro civil líder",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma edificação que contrata bombeiros civis. O bombeiro civil líder distingue-se por:",
+  "alternativas": [
+   "Ser o funcionário mais antigo da empresa, sem formação específica",
+   "Ter patente militar equivalente a capitão",
+   "Atuar somente em eventos esportivos",
+   "Não poder coordenar brigadistas",
+   "Maior escolaridade e formação técnica, podendo chefiar equipe em turno"
+  ],
+  "correta": 4,
+  "explicacao": "O líder possui formação técnica e responsabilidade de chefia de equipe.",
+  "imagem": "imagens/BOM-q39835.png"
+ },
+ {
+  "id": "q39836",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Bombeiro civil mestre",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma edificação que contrata bombeiros civis. O bombeiro civil mestre é o nível que exige:",
+  "alternativas": [
+   "Formação superior em engenharia com especialização na área de prevenção e combate a incêndio",
+   "Apenas ensino fundamental e curso básico",
+   "Somente experiência prática, sem escolaridade",
+   "Curso de medicina de emergência",
+   "Registro como policial civil"
+  ],
+  "correta": 0,
+  "explicacao": "O nível mestre é o mais elevado, com formação superior e especialização."
+ },
+ {
+  "id": "q39837",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Jornada de trabalho",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma edificação que contrata bombeiros civis. A jornada prevista em lei para o bombeiro civil é, em regra:",
+  "alternativas": [
+   "8 horas diárias, de segunda a sexta, sem plantões",
+   "12 horas de trabalho por 36 horas de descanso",
+   "24 horas de trabalho por 24 de descanso",
+   "6 horas diárias, sem trabalho noturno",
+   "Horário livre, definido apenas pelo empregador"
+  ],
+  "correta": 1,
+  "explicacao": "A lei estabelece a escala de 12x36 para o bombeiro civil."
+ },
+ {
+  "id": "q39838",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Adicional de periculosidade",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma edificação que contrata bombeiros civis. Entre os direitos do bombeiro civil previstos em lei está:",
+  "alternativas": [
+   "Isenção total de imposto de renda vitalícia",
+   "Aposentadoria automática após cinco anos",
+   "Adicional de periculosidade sobre o salário mensal",
+   "Moradia gratuita fornecida pelo município",
+   "Porte de arma funcional"
+  ],
+  "correta": 2,
+  "explicacao": "A lei assegura adicional de periculosidade, além de outros direitos.",
+  "imagem": "imagens/BOM-q39838.png"
+ },
+ {
+  "id": "q39839",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Uniforme e EPI",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma edificação que contrata bombeiros civis. Quanto a uniforme e equipamentos de proteção, a lei prevê que:",
+  "alternativas": [
+   "Devem ser comprados pelo próprio profissional",
+   "São dispensáveis em edificações comerciais",
+   "Podem ser substituídos por roupa comum",
+   "Devem ser fornecidos pelo empregador, sem custo ao bombeiro civil",
+   "Só são exigidos em indústrias químicas"
+  ],
+  "correta": 3,
+  "explicacao": "Uniforme especial e EPI são obrigação do empregador."
+ },
+ {
+  "id": "q39840",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Seguro de vida",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma edificação que contrata bombeiros civis. A Lei 11.901/2009 assegura ao bombeiro civil, entre outros direitos:",
+  "alternativas": [
+   "Plano de saúde vitalício para toda a família",
+   "Veículo próprio para deslocamento",
+   "Bolsa de estudos no exterior",
+   "Isenção de contribuição previdenciária",
+   "Seguro de vida custeado pelo empregador"
+  ],
+  "correta": 4,
+  "explicacao": "Seguro de vida é direito expresso do bombeiro civil."
+ },
+ {
+  "id": "q39841",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Reciclagem periódica",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma edificação que contrata bombeiros civis. A reciclagem periódica do bombeiro civil tem por finalidade:",
+  "alternativas": [
+   "Atualizar conhecimentos e técnicas de prevenção, combate e socorro",
+   "Substituir a formação inicial do profissional",
+   "Autorizar atuação como bombeiro militar",
+   "Dispensar o uso de EPI em ocorrências",
+   "Eliminar a necessidade de simulados na edificação"
+  ],
+  "correta": 0,
+  "explicacao": "Atualização periódica mantém o profissional apto às técnicas vigentes.",
+  "imagem": "imagens/BOM-q39841.png"
+ },
+ {
+  "id": "q39842",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Coordenação em sinistro",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma edificação que contrata bombeiros civis. Atuando em sinistro conjunto com o Corpo de Bombeiros Militar, o bombeiro civil:",
+  "alternativas": [
+   "Assume o comando de todas as equipes militares",
+   "Subordina-se à coordenação da autoridade do Corpo de Bombeiros Militar presente",
+   "Atua de forma totalmente independente das ordens recebidas",
+   "Deve abandonar o local imediatamente sem informar nada",
+   "Pode impedir a entrada das viaturas militares"
+  ],
+  "correta": 1,
+  "explicacao": "Em ação conjunta, a coordenação é do Corpo de Bombeiros Militar."
+ },
+ {
+  "id": "q39843",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Brigadista x bombeiro civil",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma edificação que contrata bombeiros civis. A diferença essencial entre brigadista e bombeiro civil é que:",
+  "alternativas": [
+   "Não há diferença alguma entre os dois",
+   "O brigadista tem formação superior obrigatória",
+   "O brigadista é ocupante treinado da edificação; o bombeiro civil é profissional contratado para a função",
+   "O bombeiro civil é sempre voluntário sem remuneração",
+   "O brigadista comanda o Corpo de Bombeiros Militar"
+  ],
+  "correta": 2,
+  "explicacao": "Brigada é função acumulada por ocupantes; bombeiro civil é profissão regulamentada."
+ },
+ {
+  "id": "q39844",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Atribuições preventivas",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma edificação que contrata bombeiros civis. Entre as atribuições preventivas do bombeiro civil estão:",
+  "alternativas": [
+   "Emitir multas de trânsito no entorno da edificação",
+   "Investigar crimes ocorridos no local",
+   "Autorizar obras estruturais no prédio",
+   "Inspecionar equipamentos, rotas de fuga e orientar ocupantes e brigada",
+   "Fiscalizar impostos da empresa contratante"
+  ],
+  "correta": 3,
+  "explicacao": "Prevenção inclui inspeção de sistemas, rotas e orientação de pessoas.",
+  "imagem": "imagens/BOM-q39844.png"
+ },
+ {
+  "id": "q39845",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Obrigatoriedade local",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Considere uma edificação que contrata bombeiros civis. A obrigatoriedade de bombeiro civil em determinada edificação ou evento depende, em regra:",
+  "alternativas": [
+   "Apenas da vontade dos ocupantes do local",
+   "Somente de decisão da seguradora do imóvel",
+   "Exclusivamente da Lei 11.901/2009, sem normas locais",
+   "Do número de vagas de estacionamento do prédio",
+   "De normas estaduais/municipais conforme risco, ocupação e público"
+  ],
+  "correta": 4,
+  "explicacao": "Leis locais definem onde a presença do bombeiro civil é exigida."
+ },
+ {
+  "id": "q39846",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Lei 11.901/2009",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante o treinamento de uma equipe de bombeiros civis, surge a dúvida a seguir. A Lei nº 11.901/2009 dispõe sobre:",
+  "alternativas": [
+   "A profissão de bombeiro civil e suas atribuições",
+   "O Código de Trânsito Brasileiro",
+   "A regulamentação do trabalho doméstico",
+   "O Estatuto do Desarmamento",
+   "A criação dos Corpos de Bombeiros Militares estaduais"
+  ],
+  "correta": 0,
+  "explicacao": "A lei federal de 2009 regulamenta a profissão de bombeiro civil."
+ },
+ {
+  "id": "q39847",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Definição legal",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante o treinamento de uma equipe de bombeiros civis, surge a dúvida a seguir. Nos termos da Lei 11.901/2009, bombeiro civil é o profissional que:",
+  "alternativas": [
+   "Fiscaliza trânsito em vias públicas",
+   "Atua na prevenção e combate a incêndios e em primeiros socorros, em edificações e eventos",
+   "Atua apenas como voluntário sem vínculo profissional",
+   "Substitui o Corpo de Bombeiros Militar em qualquer ocorrência",
+   "Exerce função militar de policiamento ostensivo"
+  ],
+  "correta": 1,
+  "explicacao": "A definição legal centra-se em prevenção, combate inicial e socorro em locais de atuação.",
+  "imagem": "imagens/BOM-q39847.png"
+ },
+ {
+  "id": "q39848",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Classificação",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante o treinamento de uma equipe de bombeiros civis, surge a dúvida a seguir. A classificação legal do bombeiro civil compreende os níveis:",
+  "alternativas": [
+   "Júnior, pleno e sênior",
+   "Auxiliar, técnico e engenheiro",
+   "Básico, líder e mestre",
+   "Voluntário, contratado e concursado",
+   "Soldado, cabo e sargento"
+  ],
+  "correta": 2,
+  "explicacao": "A lei prevê três níveis: básico, líder e mestre."
+ },
+ {
+  "id": "q39849",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Bombeiro civil básico",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante o treinamento de uma equipe de bombeiros civis, surge a dúvida a seguir. O bombeiro civil básico caracteriza-se, em linhas gerais, por:",
+  "alternativas": [
+   "Ser oficial da reserva do Corpo de Bombeiros Militar",
+   "Não necessitar de qualquer curso de formação",
+   "Exercer apenas funções administrativas",
+   "Formação específica na área e escolaridade mínima prevista em lei para o nível",
+   "Curso superior de engenharia com especialização"
+  ],
+  "correta": 3,
+  "explicacao": "O nível básico exige formação própria e escolaridade mínima legal."
+ },
+ {
+  "id": "q39850",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Bombeiro civil líder",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante o treinamento de uma equipe de bombeiros civis, surge a dúvida a seguir. O bombeiro civil líder distingue-se por:",
+  "alternativas": [
+   "Ter patente militar equivalente a capitão",
+   "Atuar somente em eventos esportivos",
+   "Não poder coordenar brigadistas",
+   "Ser o funcionário mais antigo da empresa, sem formação específica",
+   "Maior escolaridade e formação técnica, podendo chefiar equipe em turno"
+  ],
+  "correta": 4,
+  "explicacao": "O líder possui formação técnica e responsabilidade de chefia de equipe.",
+  "imagem": "imagens/BOM-q39850.png"
+ },
+ {
+  "id": "q39851",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Bombeiro civil mestre",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante o treinamento de uma equipe de bombeiros civis, surge a dúvida a seguir. O bombeiro civil mestre é o nível que exige:",
+  "alternativas": [
+   "Formação superior em engenharia com especialização na área de prevenção e combate a incêndio",
+   "Somente experiência prática, sem escolaridade",
+   "Curso de medicina de emergência",
+   "Registro como policial civil",
+   "Apenas ensino fundamental e curso básico"
+  ],
+  "correta": 0,
+  "explicacao": "O nível mestre é o mais elevado, com formação superior e especialização."
+ },
+ {
+  "id": "q39852",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Jornada de trabalho",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante o treinamento de uma equipe de bombeiros civis, surge a dúvida a seguir. A jornada prevista em lei para o bombeiro civil é, em regra:",
+  "alternativas": [
+   "24 horas de trabalho por 24 de descanso",
+   "12 horas de trabalho por 36 horas de descanso",
+   "6 horas diárias, sem trabalho noturno",
+   "Horário livre, definido apenas pelo empregador",
+   "8 horas diárias, de segunda a sexta, sem plantões"
+  ],
+  "correta": 1,
+  "explicacao": "A lei estabelece a escala de 12x36 para o bombeiro civil."
+ },
+ {
+  "id": "q39853",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Adicional de periculosidade",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante o treinamento de uma equipe de bombeiros civis, surge a dúvida a seguir. Entre os direitos do bombeiro civil previstos em lei está:",
+  "alternativas": [
+   "Aposentadoria automática após cinco anos",
+   "Moradia gratuita fornecida pelo município",
+   "Adicional de periculosidade sobre o salário mensal",
+   "Porte de arma funcional",
+   "Isenção total de imposto de renda vitalícia"
+  ],
+  "correta": 2,
+  "explicacao": "A lei assegura adicional de periculosidade, além de outros direitos.",
+  "imagem": "imagens/BOM-q39853.png"
+ },
+ {
+  "id": "q39854",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Uniforme e EPI",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante o treinamento de uma equipe de bombeiros civis, surge a dúvida a seguir. Quanto a uniforme e equipamentos de proteção, a lei prevê que:",
+  "alternativas": [
+   "São dispensáveis em edificações comerciais",
+   "Podem ser substituídos por roupa comum",
+   "Só são exigidos em indústrias químicas",
+   "Devem ser fornecidos pelo empregador, sem custo ao bombeiro civil",
+   "Devem ser comprados pelo próprio profissional"
+  ],
+  "correta": 3,
+  "explicacao": "Uniforme especial e EPI são obrigação do empregador."
+ },
+ {
+  "id": "q39855",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Seguro de vida",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante o treinamento de uma equipe de bombeiros civis, surge a dúvida a seguir. A Lei 11.901/2009 assegura ao bombeiro civil, entre outros direitos:",
+  "alternativas": [
+   "Veículo próprio para deslocamento",
+   "Bolsa de estudos no exterior",
+   "Isenção de contribuição previdenciária",
+   "Plano de saúde vitalício para toda a família",
+   "Seguro de vida custeado pelo empregador"
+  ],
+  "correta": 4,
+  "explicacao": "Seguro de vida é direito expresso do bombeiro civil."
+ },
+ {
+  "id": "q39856",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Reciclagem periódica",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante o treinamento de uma equipe de bombeiros civis, surge a dúvida a seguir. A reciclagem periódica do bombeiro civil tem por finalidade:",
+  "alternativas": [
+   "Atualizar conhecimentos e técnicas de prevenção, combate e socorro",
+   "Autorizar atuação como bombeiro militar",
+   "Dispensar o uso de EPI em ocorrências",
+   "Eliminar a necessidade de simulados na edificação",
+   "Substituir a formação inicial do profissional"
+  ],
+  "correta": 0,
+  "explicacao": "Atualização periódica mantém o profissional apto às técnicas vigentes.",
+  "imagem": "imagens/BOM-q39856.png"
+ },
+ {
+  "id": "q39857",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Coordenação em sinistro",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante o treinamento de uma equipe de bombeiros civis, surge a dúvida a seguir. Atuando em sinistro conjunto com o Corpo de Bombeiros Militar, o bombeiro civil:",
+  "alternativas": [
+   "Atua de forma totalmente independente das ordens recebidas",
+   "Subordina-se à coordenação da autoridade do Corpo de Bombeiros Militar presente",
+   "Deve abandonar o local imediatamente sem informar nada",
+   "Pode impedir a entrada das viaturas militares",
+   "Assume o comando de todas as equipes militares"
+  ],
+  "correta": 1,
+  "explicacao": "Em ação conjunta, a coordenação é do Corpo de Bombeiros Militar."
+ },
+ {
+  "id": "q39858",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Brigadista x bombeiro civil",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante o treinamento de uma equipe de bombeiros civis, surge a dúvida a seguir. A diferença essencial entre brigadista e bombeiro civil é que:",
+  "alternativas": [
+   "O brigadista tem formação superior obrigatória",
+   "O bombeiro civil é sempre voluntário sem remuneração",
+   "O brigadista é ocupante treinado da edificação; o bombeiro civil é profissional contratado para a função",
+   "O brigadista comanda o Corpo de Bombeiros Militar",
+   "Não há diferença alguma entre os dois"
+  ],
+  "correta": 2,
+  "explicacao": "Brigada é função acumulada por ocupantes; bombeiro civil é profissão regulamentada."
+ },
+ {
+  "id": "q39859",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Atribuições preventivas",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante o treinamento de uma equipe de bombeiros civis, surge a dúvida a seguir. Entre as atribuições preventivas do bombeiro civil estão:",
+  "alternativas": [
+   "Investigar crimes ocorridos no local",
+   "Autorizar obras estruturais no prédio",
+   "Fiscalizar impostos da empresa contratante",
+   "Inspecionar equipamentos, rotas de fuga e orientar ocupantes e brigada",
+   "Emitir multas de trânsito no entorno da edificação"
+  ],
+  "correta": 3,
+  "explicacao": "Prevenção inclui inspeção de sistemas, rotas e orientação de pessoas.",
+  "imagem": "imagens/BOM-q39859.png"
+ },
+ {
+  "id": "q39860",
+  "materia": "Legislação do Bombeiro Civil",
+  "assunto": "Obrigatoriedade local",
+  "concursos": [
+   "cbc"
+  ],
+  "enunciado": "Durante o treinamento de uma equipe de bombeiros civis, surge a dúvida a seguir. A obrigatoriedade de bombeiro civil em determinada edificação ou evento depende, em regra:",
+  "alternativas": [
+   "Somente de decisão da seguradora do imóvel",
+   "Exclusivamente da Lei 11.901/2009, sem normas locais",
+   "Do número de vagas de estacionamento do prédio",
+   "Apenas da vontade dos ocupantes do local",
+   "De normas estaduais/municipais conforme risco, ocupação e público"
+  ],
+  "correta": 4,
+  "explicacao": "Leis locais definem onde a presença do bombeiro civil é exigida."
+ }
+]

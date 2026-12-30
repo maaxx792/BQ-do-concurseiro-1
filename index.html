@@ -100,29 +100,52 @@ async function materiais(){
     if(sb){ const r = await sb.from("acessos").select("concurso,aprovado,sincronizado,erro"); if(r.error) throw r.error; acessos = r.data; }
   } catch(e){ return aviso(e.message); }
   P.vistos ??= {};
-  main.innerHTML = `<h1>Materiais</h1><div id="player"></div>` + concursos.map(c => {
-    const a = acessos.find(x => x.concurso === c.id), itens = lista.filter(m => m.concurso === c.id);
+  const liberado = !sb || acessos.some(a => a.aprovado && a.sincronizado);
+  const pendente = acessos.some(a => a.aprovado && !a.sincronizado && !a.erro);
+  const comErro = acessos.some(a => a.aprovado && a.erro);
+  let topoHtml = "";
+  if(sb && !liberado){
+    topoHtml = `<section class="box"><h2>Libere seu acesso</h2>
+      <p>${comErro ? "Houve um problema ao liberar no Drive. Avise o administrador." : pendente ? "Código aceito, liberando no Drive. Atualize em instantes." : "Cole o código de acesso que você recebeu na compra. Ele vale para uma única conta Google: confira se você está logado na conta certa (" + esc(user.email) + ")."}</p>
+      <input id="codigo" placeholder="XXXX-XXXX-XXXX" autocomplete="off" style="text-transform:uppercase">
+      <button class="pri" id="resgatar">Liberar acesso</button></section>`;
+  }
+  if(sb && liberado){
+    topoHtml = `<section class="box"><h2>Alterar conta Google</h2>
+      <p>Vai trocar de conta? Gere um código de transferência e cole ele logado na conta nova. Ao resgatar, o acesso sai desta conta (${esc(user.email)}) e vai para a nova.</p>
+      <button class="pri" id="transferir">Gerar código de transferência</button><p id="codtransf"></p></section>`;
+  }
+  main.innerHTML = `<h1>Materiais</h1>` + topoHtml + concursos.map(c => {
+    const itens = lista.filter(m => m.concurso === c.id);
     const feitos = itens.filter(m => P.vistos[m.drive_id]).length;
-    const corpo = !sb || (a?.aprovado && a.sincronizado)
+    const corpo = liberado
       ? itens.map(m => `<button class="alt" data-id="${esc(m.drive_id)}" data-t="${esc(m.titulo)}"><span>${P.vistos[m.drive_id]?"✓":"▶"}</span>${esc(m.titulo)}</button>`).join("") || "<p>Ainda sem materiais.</p>"
-      : a ? `<p>${a.erro ? "Houve um problema ao liberar. Avise o administrador." : a.aprovado ? "Aprovado, liberando no Drive. Atualize em instantes." : "Pedido enviado, aguardando aprovação."}</p>`
-      : `<button class="pri" data-pedir="${esc(c.id)}">Pedir acesso</button>`;
+      : "<p>Libere o acesso com seu código para abrir os materiais.</p>";
     return `<section class="box"><h2>${esc(c.nome)}</h2><small>${feitos} de ${itens.length} concluídos</small>${corpo}</section>`;
   }).join("");
-  main.querySelectorAll("[data-pedir]").forEach(b => b.onclick = async () => {
-    b.disabled = true;
-    const {error} = await sb.from("acessos").insert({email:user.email.toLowerCase(), concurso:b.dataset.pedir});
-    if(error) aviso(error.message); else materiais();
-  });
+  const btnResgatar = $("#resgatar");
+  if(btnResgatar) btnResgatar.onclick = async () => {
+    const codigo = $("#codigo").value.trim();
+    if(!codigo) return aviso("Cole o código de acesso.");
+    btnResgatar.disabled = true;
+    const {data, error} = await sb.rpc("resgatar_codigo", {p_codigo: codigo});
+    if(error){ btnResgatar.disabled = false; return aviso(error.message); }
+    if(data === "ok" || data === "ja_tem_acesso"){ aviso("Acesso liberado!"); materiais(); }
+    else if(data === "bloqueado"){ btnResgatar.disabled = false; aviso("Muitas tentativas erradas. Tente de novo em 1 hora."); }
+    else { btnResgatar.disabled = false; aviso("Código inválido ou já usado. Confira e tente de novo."); }
+  };
+  const btnTransf = $("#transferir");
+  if(btnTransf) btnTransf.onclick = async () => {
+    btnTransf.disabled = true;
+    const {data, error} = await sb.rpc("gerar_transferencia");
+    if(error){ btnTransf.disabled = false; return aviso(error.message); }
+    $("#codtransf").innerHTML = `Seu código de transferência: <b>${esc(data)}</b><br>Guarde bem: ele só pode ser usado uma vez, na conta nova.`;
+  };
   main.querySelectorAll("[data-id]").forEach(b => b.onclick = () => {
-    const id = b.dataset.id, url = "https://drive.google.com/file/d/" + encodeURIComponent(id);
-    $("#player").innerHTML = `<section class="box"><h2>${esc(b.dataset.t)}</h2><iframe src="${url}/preview" title="Material" style="width:100%;height:60vh;border:0" allow="autoplay" allowfullscreen></iframe>
-    <p><a href="${url}/view" target="_blank" rel="noopener" style="color:var(--pen)">Não carregou? Abrir no Drive</a></p><button class="pri" id="feito">Marcar como concluído</button></section>`;
-    $("#feito").onclick = () => {
-      if(!P.vistos[id]){ P.vistos[id] = 1; P.xp += 5; salvar(); aviso("+5 XP"); }
-      b.querySelector("span").textContent = "✓";
-    };
-    $("#player").scrollIntoView({behavior:"smooth"});
+    const id = b.dataset.id;
+    if(!P.vistos[id]){ P.vistos[id] = 1; P.xp += 5; salvar(); aviso("+5 XP"); }
+    b.querySelector("span").textContent = "✓";
+    open("https://drive.google.com/drive/folders/" + encodeURIComponent(id), "_blank", "noopener");
   });
 }
 

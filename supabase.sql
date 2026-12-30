@@ -35,3 +35,111 @@ create policy "pedir acesso" on public.acessos for insert to authenticated
   );
 grant select, insert on public.acessos to authenticated;
 grant all on public.acessos, public.pastas to service_role;
+
+-- Códigos de acesso de uso único (liberação automática)
+create table public.codigos (
+  id bigint generated always as identity primary key,
+  codigo_hash text not null unique,
+  tipo text not null default 'venda' check (tipo in ('venda','transferencia')),
+  origem_email text,
+  usado_por text,
+  usado_em timestamptz,
+  ativo boolean not null default true,
+  criado_em timestamptz not null default now()
+);
+alter table public.codigos enable row level security;
+grant all on public.codigos to service_role;
+
+create table public.tentativas_codigo (
+  email text primary key,
+  falhas int not null default 0,
+  bloqueado_ate timestamptz
+);
+alter table public.tentativas_codigo enable row level security;
+grant all on public.tentativas_codigo to service_role;
+
+insert into public.pastas (concurso, folder_id)
+values ('geral', '1N1REqQJJUD2ybRHudk6MXMIYfkX9Ox_2')
+on conflict (concurso) do update set folder_id = excluded.folder_id;
+
+create or replace function public.resgatar_codigo(p_codigo text)
+returns text
+language plpgsql
+security definer
+set search_path = public
+as $$
+declare
+  v_email text := lower((select auth.jwt()->>'email'));
+  v_hash text;
+  v_codigo public.codigos%rowtype;
+  v_tent public.tentativas_codigo%rowtype;
+begin
+  if v_email is null or not ((select auth.jwt()->'app_metadata'->'providers') ? 'google') then
+    return 'sem_login_google';
+  end if;
+  if exists (select 1 from public.acessos where email = v_email and aprovado) then
+    return 'ja_tem_acesso';
+  end if;
+  select * into v_tent from public.tentativas_codigo where email = v_email;
+  if v_tent.bloqueado_ate is not null and v_tent.bloqueado_ate > now() then
+    return 'bloqueado';
+  end if;
+  v_hash := encode(sha256(convert_to(regexp_replace(upper(p_codigo), '[^A-Z0-9]', '', 'g'), 'UTF8')), 'hex');
+  select * into v_codigo from public.codigos
+    where codigo_hash = v_hash and ativo and usado_por is null
+    for update;
+  if not found then
+    insert into public.tentativas_codigo (email, falhas, bloqueado_ate)
+    values (v_email, 1, null)
+    on conflict (email) do update set
+      falhas = public.tentativas_codigo.falhas + 1,
+      bloqueado_ate = case when public.tentativas_codigo.falhas + 1 >= 5
+        then now() + interval '1 hour' else public.tentativas_codigo.bloqueado_ate end;
+    return 'codigo_invalido';
+  end if;
+  update public.codigos set usado_por = v_email, usado_em = now() where id = v_codigo.id;
+  if v_codigo.tipo = 'transferencia' and v_codigo.origem_email is not null
+     and v_codigo.origem_email <> v_email then
+    update public.acessos set aprovado = false
+      where email = v_codigo.origem_email and aprovado;
+  end if;
+  insert into public.acessos (email, concurso, aprovado)
+  values (v_email, 'geral', true)
+  on conflict (email, concurso) do update set aprovado = true, erro = null;
+  delete from public.tentativas_codigo where email = v_email;
+  return 'ok';
+end;
+$$;
+revoke all on function public.resgatar_codigo(text) from public, anon;
+grant execute on function public.resgatar_codigo(text) to authenticated;
+
+create or replace function public.gerar_transferencia()
+returns text
+language plpgsql
+security definer
+set search_path = public
+as $$
+declare
+  v_email text := lower((select auth.jwt()->>'email'));
+  v_alfabeto text := 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+  v_raw text := '';
+  v_codigo text;
+  i int;
+begin
+  if v_email is null or not exists (
+    select 1 from public.acessos where email = v_email and aprovado) then
+    raise exception 'sem acesso ativo';
+  end if;
+  update public.codigos set ativo = false
+    where tipo = 'transferencia' and origem_email = v_email and usado_por is null;
+  for i in 1..12 loop
+    v_raw := v_raw || substr(v_alfabeto, 1 + floor(random() * length(v_alfabeto))::int, 1);
+  end loop;
+  v_codigo := substr(v_raw,1,4) || '-' || substr(v_raw,5,4) || '-' || substr(v_raw,9,4);
+  insert into public.codigos (codigo_hash, tipo, origem_email)
+  values (encode(sha256(convert_to(v_raw, 'UTF8')), 'hex'), 'transferencia', v_email);
+  return v_codigo;
+end;
+$$;
+revoke all on function public.gerar_transferencia() from public, anon;
+grant execute on function public.gerar_transferencia() to authenticated;

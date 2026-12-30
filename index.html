@@ -63,6 +63,30 @@ const BASE = "./data/";        // https://raw.githubusercontent.com/USUARIO/REPO
 const sb = SUPABASE_URL ? supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
 const $ = s => document.querySelector(s), main = $("main");
 const esc = t => String(t ?? "").replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+// símbolos matemáticos: sqrt(3) vira √3, pi vira π, x^2 vira x², H2O vira H₂O etc.
+const fmt = texto => {
+  let s = esc(texto);
+  const sup = {"-":"⁻","+":"⁺","(":"⁽",")":"⁾","/":"ᐟ","0":"⁰","1":"¹","2":"²","3":"³","4":"⁴","5":"⁵","6":"⁶","7":"⁷","8":"⁸","9":"⁹","a":"ᵃ","b":"ᵇ","c":"ᶜ","d":"ᵈ","e":"ᵉ","f":"ᶠ","g":"ᵍ","h":"ʰ","i":"ⁱ","j":"ʲ","k":"ᵏ","l":"ˡ","m":"ᵐ","n":"ⁿ","o":"ᵒ","p":"ᵖ","r":"ʳ","s":"ˢ","t":"ᵗ","u":"ᵘ","v":"ᵛ","w":"ʷ","x":"ˣ","y":"ʸ","z":"ᶻ"};
+  const sub = {"-":"₋","+":"₊","(":"₍",")":"₎","0":"₀","1":"₁","2":"₂","3":"₃","4":"₄","5":"₅","6":"₆","7":"₇","8":"₈","9":"₉","a":"ₐ","e":"ₑ","h":"ₕ","i":"ᵢ","j":"ⱼ","k":"ₖ","l":"ₗ","m":"ₘ","n":"ₙ","o":"ₒ","p":"ₚ","r":"ᵣ","s":"ₛ","t":"ₜ","u":"ᵤ","v":"ᵥ","x":"ₓ"};
+  const mapa = (m, str) => [...str].map(ch => m[ch] || ch).join("");
+  s = s.replace(/sqrt\(([^()]*)\)/g, (m, d) => "√" + (/^[\wπ]+$/.test(d) ? d : "(" + d + ")"));
+  s = s.replace(/\bsqrt\b/g, "√");
+  s = s.replace(/(?<![A-Za-zÀ-ÿ])pi(?![A-Za-zÀ-ÿ])/g, "π");
+  s = s.replace(/\btheta\b/gi, "θ").replace(/\balfa\b/gi, "α").replace(/\bbeta\b/gi, "β")
+       .replace(/\bgama\b/gi, "γ").replace(/\bdelta\b/gi, "Δ").replace(/\blambda\b/gi, "λ")
+       .replace(/\bomega\b/gi, "Ω").replace(/\bmu\b/g, "μ");
+  s = s.replace(/\^\(([^()]*)\)/g, (m, d) => mapa(sup, d));
+  s = s.replace(/\^(-?[\w]+)/g, (m, d) => mapa(sup, d));
+  s = s.replace(/_\(([^()]*)\)/g, (m, d) => mapa(sub, d));
+  s = s.replace(/_(-?[\w]+)/g, (m, d) => mapa(sub, d));
+  s = s.replace(/&#60;=/g, "≤").replace(/&#62;=/g, "≥").replace(/!=/g, "≠")
+       .replace(/-&#62;/g, "→").replace(/\+-/g, "±").replace(/\*/g, "·");
+  // fórmulas químicas: H2O, CaCO3, H2SO4, (OH)2
+  s = s.replace(/([A-Z][a-z]?)(\d+)(?=[A-Z\s+→,.;:)]|$)/g, (m, el, n) => el + mapa(sub, n));
+  s = s.replace(/(\))(\d+)(?=[A-Z\s+→,.;:]|$)/g, (m, f, n) => f + mapa(sub, n));
+  return s;
+};
+
 const novo = () => ({v:1, xp:0, seq:0, ult:"", hoje:0, meta:10, atual:"", resp:{}, anki:{}});
 const dia = (d = 0) => new Date(Date.now() + d*864e5).toLocaleDateString("sv");
 let user = null, P = novo(), concursos = [], cache = {}, timer, sujo = false;
@@ -305,8 +329,8 @@ function questao(c, fila, i){
   const q = fila[i]; if(!q) return abrir(c);
   topo("lista");
   main.innerHTML = `<section class="box"><small>${esc(q.materia)}, questão ${i+1} de ${fila.length}</small>
-  <p>${esc(q.enunciado)}</p>${q.imagem ? `<a href="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" target="_blank" rel="noopener" title="Toque para ampliar"><img class="fig" src="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" alt="Figura da questão"></a>` : ""}
-  ${q.alternativas.map((a,k) => `<button class="alt" data-k="${k}"><span>${"ABCDE"[k]}</span>${esc(a)}</button>`).join("")}<div id="fim" aria-live="polite"></div></section>`;
+  <p>${fmt(q.enunciado)}</p>${q.imagem ? `<a href="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" target="_blank" rel="noopener" title="Toque para ampliar"><img class="fig" src="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" alt="Figura da questão"></a>` : ""}
+  ${q.alternativas.map((a,k) => `<button class="alt" data-k="${k}"><span>${"ABCDE"[k]}</span>${fmt(a)}</button>`).join("")}<div id="fim" aria-live="polite"></div></section>`;
   const botoes = main.querySelectorAll(".alt");
   botoes.forEach(b => b.onclick = () => {
     const k = +b.dataset.k, acertou = k === q.correta, resp = P.resp[c.id];
@@ -315,7 +339,7 @@ function questao(c, fila, i){
     botoes[q.correta].classList.add("ok"); if(!acertou) b.classList.add("no"); else confete();
     resp[q.id] = acertou ? 1 : 0; P.xp += xp;
     marcarDia(); salvar();
-    $("#fim").innerHTML = `<h3>${acertou?"Certa resposta":"Resposta errada"}, +${xp} XP</h3><p>${esc(q.explicacao)}</p><button class="pri" id="prox">${i+1<fila.length?"Próxima questão":"Terminar"}</button>`;
+    $("#fim").innerHTML = `<h3>${acertou?"Certa resposta":"Resposta errada"}, +${xp} XP</h3><p>${fmt(q.explicacao)}</p><button class="pri" id="prox">${i+1<fila.length?"Próxima questão":"Terminar"}</button>`;
     $("#prox").onclick = () => questao(c, fila, i+1);
   });
 }
@@ -370,8 +394,8 @@ function prova(c, cfg, fila, i, respostas, fimEm){
     return Math.floor(s/3600) + ":" + String(Math.floor(s%3600/60)).padStart(2,"0") + ":" + String(s%60).padStart(2,"0"); };
   main.innerHTML = `<section class="box"><small>Simulado ${esc(c.nome)} — ${esc(q.materia)}, questão ${i+1} de ${fila.length} · <b id="relogio">${relogio()}</b> restantes</small>
   <div class="bar"><i style="width:${Object.keys(respostas).length/fila.length*100}%"></i></div>
-  <p>${esc(q.enunciado)}</p>${q.imagem ? `<a href="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" target="_blank" rel="noopener" title="Toque para ampliar"><img class="fig" src="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" alt="Figura da questão"></a>` : ""}
-  ${q.alternativas.map((a,k) => `<button class="alt${respostas[q.id] === k ? " ok" : ""}" data-k="${k}"><span>${"ABCDE"[k]}</span>${esc(a)}</button>`).join("")}
+  <p>${fmt(q.enunciado)}</p>${q.imagem ? `<a href="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" target="_blank" rel="noopener" title="Toque para ampliar"><img class="fig" src="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" alt="Figura da questão"></a>` : ""}
+  ${q.alternativas.map((a,k) => `<button class="alt${respostas[q.id] === k ? " ok" : ""}" data-k="${k}"><span>${"ABCDE"[k]}</span>${fmt(a)}</button>`).join("")}
   <p>${i ? `<button id="ant">Anterior</button> ` : ""}${i+1 < fila.length ? `<button class="pri" id="prox">Próxima</button> ` : ""}<button id="fin">Finalizar simulado</button></p></section>`;
   clearInterval(window._simTimer);
   window._simTimer = setInterval(() => {
@@ -409,9 +433,9 @@ function resultado(c, fila, respostas){
   ${Object.entries(porMateria).map(([m,[a,t]]) => `<p>${esc(m)} <small>${a} de ${t}</small></p><div class="bar"><i style="width:${a/t*100}%"></i></div>`).join("")}
   <button class="pri" id="voltar">Voltar ao painel</button> <button id="outro">Outro simulado</button></section>
   <h2>Correção</h2>` + fila.map((q,i) => `<section class="box"><small>${i+1}. ${esc(q.materia)} — ${respostas[q.id] === undefined ? "em branco" : respostas[q.id] === q.correta ? "certa" : "errada"}</small>
-  <p>${esc(q.enunciado)}</p>
-  ${q.alternativas.map((a,k) => `<button class="alt${k === q.correta ? " ok" : respostas[q.id] === k ? " no" : ""}" disabled><span>${"ABCDE"[k]}</span>${esc(a)}</button>`).join("")}
-  <p>${esc(q.explicacao)}</p></section>`).join("");
+  <p>${fmt(q.enunciado)}</p>
+  ${q.alternativas.map((a,k) => `<button class="alt${k === q.correta ? " ok" : respostas[q.id] === k ? " no" : ""}" disabled><span>${"ABCDE"[k]}</span>${fmt(a)}</button>`).join("")}
+  <p>${fmt(q.explicacao)}</p></section>`).join("");
   $("#voltar").onclick = painel;
   $("#outro").onclick = simulado;
 }

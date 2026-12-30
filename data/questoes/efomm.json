@@ -1,1 +1,6602 @@
-[]
+[
+ {
+  "id": "q45601",
+  "materia": "Matemática",
+  "assunto": "Progressão aritmética",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Numa progressão aritmética de primeiro termo 3 e razão 4, o 12º termo vale: (contexto: Progressão aritmética, EFOMM).",
+  "alternativas": [
+   "48",
+   "43",
+   "55",
+   "51",
+   "47"
+  ],
+  "correta": 4,
+  "explicacao": "a_12 = 3 + 11·(4) = 47.",
+  "imagem": "imagens/MIL-q45601.png"
+ },
+ {
+  "id": "q45602",
+  "materia": "Matemática",
+  "assunto": "Progressão aritmética",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Numa progressão aritmética de primeiro termo 5 e razão -2, o 15º termo vale:",
+  "alternativas": [
+   "-22",
+   "-25",
+   "-27",
+   "-21",
+   "-23"
+  ],
+  "correta": 4,
+  "explicacao": "a_15 = 5 + 14·(-2) = -23."
+ },
+ {
+  "id": "q45603",
+  "materia": "Matemática",
+  "assunto": "Progressão aritmética",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Numa progressão aritmética de primeiro termo -2 e razão 5, o 10º termo vale:",
+  "alternativas": [
+   "48",
+   "38",
+   "43",
+   "44",
+   "53"
+  ],
+  "correta": 2,
+  "explicacao": "a_10 = -2 + 9·(5) = 43."
+ },
+ {
+  "id": "q45604",
+  "materia": "Matemática",
+  "assunto": "Progressão aritmética",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Numa progressão aritmética de primeiro termo 7 e razão 3, o 20º termo vale:",
+  "alternativas": [
+   "70",
+   "64",
+   "65",
+   "61",
+   "67"
+  ],
+  "correta": 1,
+  "explicacao": "a_20 = 7 + 19·(3) = 64.",
+  "imagem": "imagens/MIL-q45604.png"
+ },
+ {
+  "id": "q45605",
+  "materia": "Matemática",
+  "assunto": "Progressão aritmética",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Numa progressão aritmética de primeiro termo 1 e razão 6, o 9º termo vale:",
+  "alternativas": [
+   "61",
+   "43",
+   "50",
+   "49",
+   "55"
+  ],
+  "correta": 3,
+  "explicacao": "a_9 = 1 + 8·(6) = 49."
+ },
+ {
+  "id": "q45606",
+  "materia": "Matemática",
+  "assunto": "Progressão geométrica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A soma dos 6 primeiros termos da PG de primeiro termo 2 e razão 2 é:",
+  "alternativas": [
+   "190",
+   "116",
+   "136",
+   "124",
+   "126"
+  ],
+  "correta": 4,
+  "explicacao": "S = 2·(2^6-1)/(2-1) = 126 (soma direta dos termos)."
+ },
+ {
+  "id": "q45607",
+  "materia": "Matemática",
+  "assunto": "Progressão geométrica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A soma dos 4 primeiros termos da PG de primeiro termo 3 e razão 3 é:",
+  "alternativas": [
+   "110",
+   "201",
+   "120",
+   "117",
+   "130"
+  ],
+  "correta": 2,
+  "explicacao": "S = 3·(3^4-1)/(3-1) = 120 (soma direta dos termos).",
+  "imagem": "imagens/MIL-q45607.png"
+ },
+ {
+  "id": "q45608",
+  "materia": "Matemática",
+  "assunto": "Progressão geométrica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A soma dos 5 primeiros termos da PG de primeiro termo 5 e razão 2 é:",
+  "alternativas": [
+   "155",
+   "150",
+   "235",
+   "145",
+   "165"
+  ],
+  "correta": 0,
+  "explicacao": "S = 5·(2^5-1)/(2-1) = 155 (soma direta dos termos)."
+ },
+ {
+  "id": "q45609",
+  "materia": "Matemática",
+  "assunto": "Progressão geométrica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A soma dos 4 primeiros termos da PG de primeiro termo 1 e razão 4 é:",
+  "alternativas": [
+   "84",
+   "85",
+   "95",
+   "149",
+   "75"
+  ],
+  "correta": 1,
+  "explicacao": "S = 1·(4^4-1)/(4-1) = 85 (soma direta dos termos)."
+ },
+ {
+  "id": "q45610",
+  "materia": "Matemática",
+  "assunto": "Progressão geométrica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A soma dos 7 primeiros termos da PG de primeiro termo 4 e razão -1 é:",
+  "alternativas": [
+   "14",
+   "0",
+   "-6",
+   "8",
+   "4"
+  ],
+  "correta": 4,
+  "explicacao": "S = 4·(-1^7-1)/(-1-1) = 4 (soma direta dos termos).",
+  "imagem": "imagens/MIL-q45610.png"
+ },
+ {
+  "id": "q45611",
+  "materia": "Matemática",
+  "assunto": "Equação do 2º grau",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se r e s são as raízes de x^2 - 7x + 12 = 0, então r^2 + s^2 vale:",
+  "alternativas": [
+   "32",
+   "49",
+   "1",
+   "25",
+   "18"
+  ],
+  "correta": 3,
+  "explicacao": "r+s=7 e rs=12; r^2+s^2=(r+s)^2-2rs=25."
+ },
+ {
+  "id": "q45612",
+  "materia": "Matemática",
+  "assunto": "Equação do 2º grau",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se r e s são as raízes de x^2 + 3x - 10 = 0, então r^2 + s^2 vale:",
+  "alternativas": [
+   "29",
+   "49",
+   "9",
+   "32",
+   "26"
+  ],
+  "correta": 0,
+  "explicacao": "r+s=-3 e rs=-10; r^2+s^2=(r+s)^2-2rs=29."
+ },
+ {
+  "id": "q45613",
+  "materia": "Matemática",
+  "assunto": "Equação do 2º grau",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se r e s são as raízes de x^2 - 5x + 6 = 0, então r^2 + s^2 vale:",
+  "alternativas": [
+   "8",
+   "13",
+   "25",
+   "18",
+   "1"
+  ],
+  "correta": 1,
+  "explicacao": "r+s=5 e rs=6; r^2+s^2=(r+s)^2-2rs=13.",
+  "imagem": "imagens/MIL-q45613.png"
+ },
+ {
+  "id": "q45614",
+  "materia": "Matemática",
+  "assunto": "Equação do 2º grau",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se r e s são as raízes de x^2 - 0x - 16 = 0, então r^2 + s^2 vale:",
+  "alternativas": [
+   "32",
+   "0",
+   "42",
+   "36",
+   "64"
+  ],
+  "correta": 0,
+  "explicacao": "r+s=0 e rs=-16; r^2+s^2=(r+s)^2-2rs=32."
+ },
+ {
+  "id": "q45615",
+  "materia": "Matemática",
+  "assunto": "Equação do 2º grau",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se r e s são as raízes de x^2 + 8x + 15 = 0, então r^2 + s^2 vale:",
+  "alternativas": [
+   "26",
+   "64",
+   "34",
+   "42",
+   "4"
+  ],
+  "correta": 2,
+  "explicacao": "r+s=-8 e rs=15; r^2+s^2=(r+s)^2-2rs=34."
+ },
+ {
+  "id": "q45616",
+  "materia": "Matemática",
+  "assunto": "Funções",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Sendo f(x) = 2x + 1 e g(x) = x^2 + 3, o valor de f(g(2)) é:",
+  "alternativas": [
+   "17",
+   "13",
+   "11",
+   "15",
+   "19"
+  ],
+  "correta": 3,
+  "explicacao": "g(2)=7; f(7)=15.",
+  "imagem": "imagens/MIL-q45616.png"
+ },
+ {
+  "id": "q45617",
+  "materia": "Matemática",
+  "assunto": "Funções",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Sendo f(x) = 3x - 1 e g(x) = x^2 + 2, o valor de f(g(1)) é:",
+  "alternativas": [
+   "10",
+   "11",
+   "6",
+   "8",
+   "5"
+  ],
+  "correta": 3,
+  "explicacao": "g(1)=3; f(3)=8."
+ },
+ {
+  "id": "q45618",
+  "materia": "Matemática",
+  "assunto": "Funções",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Sendo f(x) = -1x + 4 e g(x) = x^2 + 5, o valor de f(g(3)) é:",
+  "alternativas": [
+   "-11",
+   "-4",
+   "-9",
+   "-16",
+   "-10"
+  ],
+  "correta": 4,
+  "explicacao": "g(3)=14; f(14)=-10."
+ },
+ {
+  "id": "q45619",
+  "materia": "Matemática",
+  "assunto": "Funções",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Sendo f(x) = 4x + 0 e g(x) = x^2 - 2, o valor de f(g(2)) é:",
+  "alternativas": [
+   "4",
+   "8",
+   "18",
+   "12",
+   "25"
+  ],
+  "correta": 1,
+  "explicacao": "g(2)=2; f(2)=8.",
+  "imagem": "imagens/MIL-q45619.png"
+ },
+ {
+  "id": "q45620",
+  "materia": "Matemática",
+  "assunto": "Funções",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Sendo f(x) = 1x + 5 e g(x) = x^2 + 1, o valor de f(g(-1)) é:",
+  "alternativas": [
+   "5",
+   "9",
+   "8",
+   "6",
+   "7"
+  ],
+  "correta": 4,
+  "explicacao": "g(-1)=2; f(2)=7."
+ },
+ {
+  "id": "q45621",
+  "materia": "Matemática",
+  "assunto": "Logaritmos",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O conjunto solução, nos reais, da equação log_2(x + 3) = 5 é:",
+  "alternativas": [
+   "{26}",
+   "{32}",
+   "{29}",
+   "{31}",
+   "{27}"
+  ],
+  "correta": 2,
+  "explicacao": "x + 3 = 2^5 = 32, logo x=29."
+ },
+ {
+  "id": "q45622",
+  "materia": "Matemática",
+  "assunto": "Logaritmos",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O conjunto solução, nos reais, da equação log_3(x - 2) = 3 é:",
+  "alternativas": [
+   "{29}",
+   "{31}",
+   "{27}",
+   "{32}",
+   "{26}"
+  ],
+  "correta": 0,
+  "explicacao": "x - 2 = 3^3 = 27, logo x=29.",
+  "imagem": "imagens/MIL-q45622.png"
+ },
+ {
+  "id": "q45623",
+  "materia": "Matemática",
+  "assunto": "Logaritmos",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O conjunto solução, nos reais, da equação log_2(x + 1) = 7 é:",
+  "alternativas": [
+   "{125}",
+   "{128}",
+   "{127}",
+   "{129}",
+   "{126}"
+  ],
+  "correta": 2,
+  "explicacao": "x + 1 = 2^7 = 128, logo x=127."
+ },
+ {
+  "id": "q45624",
+  "materia": "Matemática",
+  "assunto": "Logaritmos",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O conjunto solução, nos reais, da equação log_5(x + 4) = 2 é:",
+  "alternativas": [
+   "{25}",
+   "{21}",
+   "{26}",
+   "{16}",
+   "{17}"
+  ],
+  "correta": 1,
+  "explicacao": "x + 4 = 5^2 = 25, logo x=21."
+ },
+ {
+  "id": "q45625",
+  "materia": "Matemática",
+  "assunto": "Logaritmos",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O conjunto solução, nos reais, da equação log_10(x - 5) = 2 é:",
+  "alternativas": [
+   "{95}",
+   "{100}",
+   "{115}",
+   "{105}",
+   "{110}"
+  ],
+  "correta": 3,
+  "explicacao": "x - 5 = 10^2 = 100, logo x=105.",
+  "imagem": "imagens/MIL-q45625.png"
+ },
+ {
+  "id": "q45626",
+  "materia": "Matemática",
+  "assunto": "Função exponencial",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A solução de 2^x = 2^3 · 2^5 é x igual a:",
+  "alternativas": [
+   "9",
+   "8",
+   "6",
+   "7",
+   "10"
+  ],
+  "correta": 1,
+  "explicacao": "2^x=2^8, logo x=8."
+ },
+ {
+  "id": "q45627",
+  "materia": "Matemática",
+  "assunto": "Função exponencial",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A solução de 3^x = 3^2 · 3^4 é x igual a:",
+  "alternativas": [
+   "6",
+   "8",
+   "4",
+   "5",
+   "7"
+  ],
+  "correta": 0,
+  "explicacao": "3^x=3^6, logo x=6."
+ },
+ {
+  "id": "q45628",
+  "materia": "Matemática",
+  "assunto": "Função exponencial",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A solução de 2^x = 2^6 · 2^2 é x igual a:",
+  "alternativas": [
+   "7",
+   "10",
+   "8",
+   "9",
+   "6"
+  ],
+  "correta": 2,
+  "explicacao": "2^x=2^8, logo x=8.",
+  "imagem": "imagens/MIL-q45628.png"
+ },
+ {
+  "id": "q45629",
+  "materia": "Matemática",
+  "assunto": "Função exponencial",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A solução de 5^x = 5^1 · 5^3 é x igual a:",
+  "alternativas": [
+   "6",
+   "3",
+   "2",
+   "5",
+   "4"
+  ],
+  "correta": 4,
+  "explicacao": "5^x=5^4, logo x=4."
+ },
+ {
+  "id": "q45630",
+  "materia": "Matemática",
+  "assunto": "Função exponencial",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A solução de 4^x = 4^2 · 4^3 é x igual a:",
+  "alternativas": [
+   "5",
+   "7",
+   "6",
+   "3",
+   "4"
+  ],
+  "correta": 0,
+  "explicacao": "4^x=4^5, logo x=5."
+ },
+ {
+  "id": "q45631",
+  "materia": "Matemática",
+  "assunto": "Trigonometria",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se x é um ângulo agudo e sen(x) = 3/5, então cos(x) vale:",
+  "alternativas": [
+   "-4/5",
+   "3/5",
+   "4/5",
+   "5/4",
+   "4/3"
+  ],
+  "correta": 2,
+  "explicacao": "cos^2(x)=1-(3/5)^2=(4/5)^2 e cos(x)>0.",
+  "imagem": "imagens/MIL-q45631.png"
+ },
+ {
+  "id": "q45632",
+  "materia": "Matemática",
+  "assunto": "Trigonometria",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se x é um ângulo agudo e sen(x) = 5/13, então cos(x) vale:",
+  "alternativas": [
+   "5/13",
+   "13/12",
+   "12/5",
+   "-12/13",
+   "12/13"
+  ],
+  "correta": 4,
+  "explicacao": "cos^2(x)=1-(5/13)^2=(12/13)^2 e cos(x)>0."
+ },
+ {
+  "id": "q45633",
+  "materia": "Matemática",
+  "assunto": "Trigonometria",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se x é um ângulo agudo e sen(x) = 8/17, então cos(x) vale:",
+  "alternativas": [
+   "15/8",
+   "17/15",
+   "8/17",
+   "15/17",
+   "-15/17"
+  ],
+  "correta": 3,
+  "explicacao": "cos^2(x)=1-(8/17)^2=(15/17)^2 e cos(x)>0."
+ },
+ {
+  "id": "q45634",
+  "materia": "Matemática",
+  "assunto": "Trigonometria",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se x é um ângulo agudo e sen(x) = 12/13, então cos(x) vale:",
+  "alternativas": [
+   "5/12",
+   "-5/13",
+   "5/13",
+   "13/5",
+   "12/13"
+  ],
+  "correta": 2,
+  "explicacao": "cos^2(x)=1-(12/13)^2=(5/13)^2 e cos(x)>0.",
+  "imagem": "imagens/MIL-q45634.png"
+ },
+ {
+  "id": "q45635",
+  "materia": "Matemática",
+  "assunto": "Trigonometria",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se x é um ângulo agudo e sen(x) = 7/25, então cos(x) vale:",
+  "alternativas": [
+   "-24/25",
+   "25/24",
+   "7/25",
+   "24/7",
+   "24/25"
+  ],
+  "correta": 4,
+  "explicacao": "cos^2(x)=1-(7/25)^2=(24/25)^2 e cos(x)>0."
+ },
+ {
+  "id": "q45636",
+  "materia": "Matemática",
+  "assunto": "Números complexos",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O módulo do número complexo z = 3 + 4i é: (contexto: Números complexos, EFOMM).",
+  "alternativas": [
+   "6",
+   "7",
+   "3",
+   "5",
+   "4"
+  ],
+  "correta": 3,
+  "explicacao": "|z|=sqrt(3^2+4^2)=sqrt(25)=5."
+ },
+ {
+  "id": "q45637",
+  "materia": "Matemática",
+  "assunto": "Números complexos",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O módulo do número complexo z = 5 + 12i é: (contexto: Números complexos, EFOMM).",
+  "alternativas": [
+   "15",
+   "14",
+   "11",
+   "12",
+   "13"
+  ],
+  "correta": 4,
+  "explicacao": "|z|=sqrt(5^2+12^2)=sqrt(169)=13.",
+  "imagem": "imagens/MIL-q45637.png"
+ },
+ {
+  "id": "q45638",
+  "materia": "Matemática",
+  "assunto": "Números complexos",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O módulo do número complexo z = 8 + 6i é:",
+  "alternativas": [
+   "9",
+   "10",
+   "11",
+   "12",
+   "8"
+  ],
+  "correta": 1,
+  "explicacao": "|z|=sqrt(8^2+6^2)=sqrt(100)=10."
+ },
+ {
+  "id": "q45639",
+  "materia": "Matemática",
+  "assunto": "Números complexos",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O módulo do número complexo z = -5 + 12i é: (contexto: Números complexos, EFOMM) (variante q45639).",
+  "alternativas": [
+   "13",
+   "11",
+   "12",
+   "15",
+   "14"
+  ],
+  "correta": 0,
+  "explicacao": "|z|=sqrt(-5^2+12^2)=sqrt(169)=13."
+ },
+ {
+  "id": "q45640",
+  "materia": "Matemática",
+  "assunto": "Números complexos",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O módulo do número complexo z = 7 + 24i é: (contexto: Números complexos, EFOMM).",
+  "alternativas": [
+   "27",
+   "26",
+   "24",
+   "23",
+   "25"
+  ],
+  "correta": 4,
+  "explicacao": "|z|=sqrt(7^2+24^2)=sqrt(625)=25.",
+  "imagem": "imagens/MIL-q45640.png"
+ },
+ {
+  "id": "q45641",
+  "materia": "Matemática",
+  "assunto": "Matrizes e determinantes",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O determinante da matriz [[2, 3], [1, 4]] vale:",
+  "alternativas": [
+   "-3",
+   "2",
+   "5",
+   "13",
+   "8"
+  ],
+  "correta": 2,
+  "explicacao": "det = 2·4 - 3·1 = 5."
+ },
+ {
+  "id": "q45642",
+  "materia": "Matemática",
+  "assunto": "Matrizes e determinantes",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O determinante da matriz [[5, -1], [2, 3]] vale:",
+  "alternativas": [
+   "2",
+   "19",
+   "15",
+   "17",
+   "32"
+  ],
+  "correta": 3,
+  "explicacao": "det = 5·3 - -1·2 = 17."
+ },
+ {
+  "id": "q45643",
+  "materia": "Matemática",
+  "assunto": "Matrizes e determinantes",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O determinante da matriz [[-2, 4], [3, 1]] vale:",
+  "alternativas": [
+   "-14",
+   "-16",
+   "-2",
+   "-26",
+   "-12"
+  ],
+  "correta": 0,
+  "explicacao": "det = -2·1 - 4·3 = -14.",
+  "imagem": "imagens/MIL-q45643.png"
+ },
+ {
+  "id": "q45644",
+  "materia": "Matemática",
+  "assunto": "Matrizes e determinantes",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O determinante da matriz [[6, 2], [-3, 2]] vale:",
+  "alternativas": [
+   "24",
+   "18",
+   "30",
+   "6",
+   "12"
+  ],
+  "correta": 1,
+  "explicacao": "det = 6·2 - 2·-3 = 18."
+ },
+ {
+  "id": "q45645",
+  "materia": "Matemática",
+  "assunto": "Matrizes e determinantes",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O determinante da matriz [[1, 7], [2, 5]] vale:",
+  "alternativas": [
+   "5",
+   "-9",
+   "-23",
+   "-14",
+   "-4"
+  ],
+  "correta": 1,
+  "explicacao": "det = 1·5 - 7·2 = -9."
+ },
+ {
+  "id": "q45646",
+  "materia": "Matemática",
+  "assunto": "Sistemas lineares",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "No sistema x + y = 7 e x - y = 3, o valor de x é:",
+  "alternativas": [
+   "4",
+   "7",
+   "6",
+   "5",
+   "3"
+  ],
+  "correta": 3,
+  "explicacao": "Somando as equações, 2x=10, logo x=5 (e y=2).",
+  "imagem": "imagens/MIL-q45646.png"
+ },
+ {
+  "id": "q45647",
+  "materia": "Matemática",
+  "assunto": "Sistemas lineares",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "No sistema x + y = 2 e x - y = 4, o valor de x é:",
+  "alternativas": [
+   "2",
+   "4",
+   "20",
+   "3",
+   "13"
+  ],
+  "correta": 3,
+  "explicacao": "Somando as equações, 2x=6, logo x=3 (e y=-1)."
+ },
+ {
+  "id": "q45648",
+  "materia": "Matemática",
+  "assunto": "Sistemas lineares",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "No sistema x + y = 2 e x - y = -6, o valor de x é:",
+  "alternativas": [
+   "-1",
+   "-3",
+   "-2",
+   "-6",
+   "2"
+  ],
+  "correta": 2,
+  "explicacao": "Somando as equações, 2x=-4, logo x=-2 (e y=4)."
+ },
+ {
+  "id": "q45649",
+  "materia": "Matemática",
+  "assunto": "Sistemas lineares",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "No sistema x + y = 10 e x - y = 4, o valor de x é:",
+  "alternativas": [
+   "6",
+   "8",
+   "7",
+   "10",
+   "4"
+  ],
+  "correta": 2,
+  "explicacao": "Somando as equações, 2x=14, logo x=7 (e y=3).",
+  "imagem": "imagens/MIL-q45649.png"
+ },
+ {
+  "id": "q45650",
+  "materia": "Matemática",
+  "assunto": "Sistemas lineares",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "No sistema x + y = 6 e x - y = -6, o valor de x é:",
+  "alternativas": [
+   "-6",
+   "1",
+   "-1",
+   "6",
+   "0"
+  ],
+  "correta": 4,
+  "explicacao": "Somando as equações, 2x=0, logo x=0 (e y=6)."
+ },
+ {
+  "id": "q45651",
+  "materia": "Matemática",
+  "assunto": "Análise combinatória",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O número de subconjuntos com 3 elementos de um conjunto com 8 elementos é:",
+  "alternativas": [
+   "28",
+   "48",
+   "80",
+   "56",
+   "84"
+  ],
+  "correta": 3,
+  "explicacao": "C(8,3) = 8!/(3!5!) = 56."
+ },
+ {
+  "id": "q45652",
+  "materia": "Matemática",
+  "assunto": "Análise combinatória",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O número de subconjuntos com 2 elementos de um conjunto com 10 elementos é:",
+  "alternativas": [
+   "35",
+   "55",
+   "65",
+   "62",
+   "45"
+  ],
+  "correta": 4,
+  "explicacao": "C(10,2) = 10!/(2!8!) = 45.",
+  "imagem": "imagens/MIL-q45652.png"
+ },
+ {
+  "id": "q45653",
+  "materia": "Matemática",
+  "assunto": "Análise combinatória",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O número de subconjuntos com 4 elementos de um conjunto com 7 elementos é:",
+  "alternativas": [
+   "0",
+   "35",
+   "63",
+   "28",
+   "70"
+  ],
+  "correta": 1,
+  "explicacao": "C(7,4) = 7!/(4!3!) = 35."
+ },
+ {
+  "id": "q45654",
+  "materia": "Matemática",
+  "assunto": "Análise combinatória",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O número de subconjuntos com 3 elementos de um conjunto com 9 elementos é:",
+  "alternativas": [
+   "84",
+   "48",
+   "120",
+   "111",
+   "75"
+  ],
+  "correta": 0,
+  "explicacao": "C(9,3) = 9!/(3!6!) = 84."
+ },
+ {
+  "id": "q45655",
+  "materia": "Matemática",
+  "assunto": "Análise combinatória",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O número de subconjuntos com 2 elementos de um conjunto com 12 elementos é:",
+  "alternativas": [
+   "90",
+   "66",
+   "78",
+   "54",
+   "76"
+  ],
+  "correta": 1,
+  "explicacao": "C(12,2) = 12!/(2!10!) = 66.",
+  "imagem": "imagens/MIL-q45655.png"
+ },
+ {
+  "id": "q45656",
+  "materia": "Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma urna contém 3 bolas vermelhas e 5 azuis, todas iguais exceto pela cor. Retirando uma bola ao acaso, a probabilidade de ela ser vermelha é:",
+  "alternativas": [
+   "5/3",
+   "5/8",
+   "1/2",
+   "3/8",
+   "3/5"
+  ],
+  "correta": 3,
+  "explicacao": "Casos favoráveis 3 em 8 possíveis: 3/8."
+ },
+ {
+  "id": "q45657",
+  "materia": "Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma urna contém 4 bolas vermelhas e 6 azuis, todas iguais exceto pela cor. Retirando uma bola ao acaso, a probabilidade de ela ser vermelha é:",
+  "alternativas": [
+   "2/5",
+   "2/3",
+   "1/2",
+   "3/2",
+   "3/5"
+  ],
+  "correta": 0,
+  "explicacao": "Casos favoráveis 4 em 10 possíveis: 2/5."
+ },
+ {
+  "id": "q45658",
+  "materia": "Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma urna contém 2 bolas vermelhas e 8 azuis, todas iguais exceto pela cor. Retirando uma bola ao acaso, a probabilidade de ela ser vermelha é:",
+  "alternativas": [
+   "3/10",
+   "1/5",
+   "4",
+   "4/5",
+   "1/4"
+  ],
+  "correta": 1,
+  "explicacao": "Casos favoráveis 2 em 10 possíveis: 1/5.",
+  "imagem": "imagens/MIL-q45658.png"
+ },
+ {
+  "id": "q45659",
+  "materia": "Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma urna contém 5 bolas vermelhas e 5 azuis, todas iguais exceto pela cor. Retirando uma bola ao acaso, a probabilidade de ela ser vermelha é:",
+  "alternativas": [
+   "3/5",
+   "7/15",
+   "1/2",
+   "9/17",
+   "1"
+  ],
+  "correta": 2,
+  "explicacao": "Casos favoráveis 5 em 10 possíveis: 1/2."
+ },
+ {
+  "id": "q45660",
+  "materia": "Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma urna contém 6 bolas vermelhas e 9 azuis, todas iguais exceto pela cor. Retirando uma bola ao acaso, a probabilidade de ela ser vermelha é:",
+  "alternativas": [
+   "2/5",
+   "3/5",
+   "7/15",
+   "3/2",
+   "2/3"
+  ],
+  "correta": 0,
+  "explicacao": "Casos favoráveis 6 em 15 possíveis: 2/5."
+ },
+ {
+  "id": "q45661",
+  "materia": "Matemática",
+  "assunto": "Geometria plana",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A área de um círculo de raio 3 cm é, em cm^2:",
+  "alternativas": [
+   "3pi",
+   "12pi",
+   "9pi",
+   "15pi",
+   "6pi"
+  ],
+  "correta": 2,
+  "explicacao": "A = pi·r^2 = pi·3^2 = 9pi.",
+  "imagem": "imagens/MIL-q45661.png"
+ },
+ {
+  "id": "q45662",
+  "materia": "Matemática",
+  "assunto": "Geometria plana",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A área de um círculo de raio 5 cm é, em cm^2:",
+  "alternativas": [
+   "5pi",
+   "10pi",
+   "25pi",
+   "30pi",
+   "35pi"
+  ],
+  "correta": 2,
+  "explicacao": "A = pi·r^2 = pi·5^2 = 25pi."
+ },
+ {
+  "id": "q45663",
+  "materia": "Matemática",
+  "assunto": "Geometria plana",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A área de um círculo de raio 6 cm é, em cm^2:",
+  "alternativas": [
+   "6pi",
+   "12pi",
+   "36pi",
+   "42pi",
+   "48pi"
+  ],
+  "correta": 2,
+  "explicacao": "A = pi·r^2 = pi·6^2 = 36pi."
+ },
+ {
+  "id": "q45664",
+  "materia": "Matemática",
+  "assunto": "Geometria plana",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A área de um círculo de raio 10 cm é, em cm^2:",
+  "alternativas": [
+   "100pi",
+   "120pi",
+   "110pi",
+   "20pi",
+   "10pi"
+  ],
+  "correta": 0,
+  "explicacao": "A = pi·r^2 = pi·10^2 = 100pi.",
+  "imagem": "imagens/MIL-q45664.png"
+ },
+ {
+  "id": "q45665",
+  "materia": "Matemática",
+  "assunto": "Geometria plana",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A área de um círculo de raio 7 cm é, em cm^2:",
+  "alternativas": [
+   "56pi",
+   "14pi",
+   "7pi",
+   "49pi",
+   "63pi"
+  ],
+  "correta": 3,
+  "explicacao": "A = pi·r^2 = pi·7^2 = 49pi."
+ },
+ {
+  "id": "q45666",
+  "materia": "Matemática",
+  "assunto": "Geometria analítica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A distância entre os pontos A(1, 2) e B(4, 6) é:",
+  "alternativas": [
+   "6",
+   "3",
+   "5",
+   "7",
+   "4"
+  ],
+  "correta": 2,
+  "explicacao": "d=sqrt(3^2+4^2)=sqrt(25)=5."
+ },
+ {
+  "id": "q45667",
+  "materia": "Matemática",
+  "assunto": "Geometria analítica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A distância entre os pontos A(1, 2) e B(7, 10) é:",
+  "alternativas": [
+   "9",
+   "8",
+   "12",
+   "11",
+   "10"
+  ],
+  "correta": 4,
+  "explicacao": "d=sqrt(6^2+8^2)=sqrt(100)=10.",
+  "imagem": "imagens/MIL-q45667.png"
+ },
+ {
+  "id": "q45668",
+  "materia": "Matemática",
+  "assunto": "Geometria analítica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A distância entre os pontos A(1, 2) e B(6, 14) é:",
+  "alternativas": [
+   "11",
+   "13",
+   "15",
+   "14",
+   "12"
+  ],
+  "correta": 1,
+  "explicacao": "d=sqrt(5^2+12^2)=sqrt(169)=13."
+ },
+ {
+  "id": "q45669",
+  "materia": "Matemática",
+  "assunto": "Geometria analítica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A distância entre os pontos A(1, 2) e B(9, 17) é:",
+  "alternativas": [
+   "17",
+   "18",
+   "16",
+   "19",
+   "15"
+  ],
+  "correta": 0,
+  "explicacao": "d=sqrt(8^2+15^2)=sqrt(289)=17."
+ },
+ {
+  "id": "q45670",
+  "materia": "Matemática",
+  "assunto": "Geometria analítica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A distância entre os pontos A(1, 2) e B(8, 26) é:",
+  "alternativas": [
+   "27",
+   "25",
+   "24",
+   "26",
+   "23"
+  ],
+  "correta": 1,
+  "explicacao": "d=sqrt(7^2+24^2)=sqrt(625)=25.",
+  "imagem": "imagens/MIL-q45670.png"
+ },
+ {
+  "id": "q45671",
+  "materia": "Matemática",
+  "assunto": "Polinômios",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O resto da divisão de P(x) = 1x^2 - 2x + 3 por (x - 2) é:",
+  "alternativas": [
+   "4",
+   "3",
+   "7",
+   "2",
+   "-1"
+  ],
+  "correta": 1,
+  "explicacao": "Pelo teorema do resto, o resto é P(2)=3."
+ },
+ {
+  "id": "q45672",
+  "materia": "Matemática",
+  "assunto": "Polinômios",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O resto da divisão de P(x) = 2x^2 + 0x - 5 por (x - 3) é:",
+  "alternativas": [
+   "14",
+   "13",
+   "19",
+   "7",
+   "12"
+  ],
+  "correta": 1,
+  "explicacao": "Pelo teorema do resto, o resto é P(3)=13."
+ },
+ {
+  "id": "q45673",
+  "materia": "Matemática",
+  "assunto": "Polinômios",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O resto da divisão de P(x) = -1x^2 + 4x + 1 por (x - 1) é:",
+  "alternativas": [
+   "5",
+   "6",
+   "3",
+   "4",
+   "2"
+  ],
+  "correta": 3,
+  "explicacao": "Pelo teorema do resto, o resto é P(1)=4.",
+  "imagem": "imagens/MIL-q45673.png"
+ },
+ {
+  "id": "q45674",
+  "materia": "Matemática",
+  "assunto": "Polinômios",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O resto da divisão de P(x) = 3x^2 - 3x + 2 por (x + 1) é:",
+  "alternativas": [
+   "8",
+   "9",
+   "6",
+   "7",
+   "10"
+  ],
+  "correta": 0,
+  "explicacao": "Pelo teorema do resto, o resto é P(-1)=8."
+ },
+ {
+  "id": "q45675",
+  "materia": "Matemática",
+  "assunto": "Polinômios",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O resto da divisão de P(x) = 1x^2 + 5x - 4 por (x - 0) é:",
+  "alternativas": [
+   "-3",
+   "-7",
+   "-4",
+   "-1",
+   "-5"
+  ],
+  "correta": 2,
+  "explicacao": "Pelo teorema do resto, o resto é P(0)=-4."
+ },
+ {
+  "id": "q45676",
+  "materia": "Matemática",
+  "assunto": "Inequações",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A solução, nos reais, da inequação 2x > 6 é:",
+  "alternativas": [
+   "x >= 3",
+   "x < 3",
+   "x > 4",
+   "x < 2",
+   "x > 3"
+  ],
+  "correta": 4,
+  "explicacao": "Dividindo por 2>0, mantém-se o sentido: x > 3.",
+  "imagem": "imagens/MIL-q45676.png"
+ },
+ {
+  "id": "q45677",
+  "materia": "Matemática",
+  "assunto": "Inequações",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A solução, nos reais, da inequação 3x > -9 é:",
+  "alternativas": [
+   "x > -2",
+   "x < -3",
+   "x > -3",
+   "x < -4",
+   "x >= -3"
+  ],
+  "correta": 2,
+  "explicacao": "Dividindo por 3>0, mantém-se o sentido: x > -3."
+ },
+ {
+  "id": "q45678",
+  "materia": "Matemática",
+  "assunto": "Inequações",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A solução, nos reais, da inequação -2x > 8 é:",
+  "alternativas": [
+   "x <= -4",
+   "x < -3",
+   "x > -4",
+   "x < -4",
+   "x > -5"
+  ],
+  "correta": 3,
+  "explicacao": "Dividindo por -2<0, inverte-se o sentido: x < -4."
+ },
+ {
+  "id": "q45679",
+  "materia": "Matemática",
+  "assunto": "Inequações",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A solução, nos reais, da inequação 4x > 12 é:",
+  "alternativas": [
+   "x >= 3",
+   "x > 4",
+   "x > 3",
+   "x < 2",
+   "x < 3"
+  ],
+  "correta": 2,
+  "explicacao": "Dividindo por 4>0, mantém-se o sentido: x > 3.",
+  "imagem": "imagens/MIL-q45679.png"
+ },
+ {
+  "id": "q45680",
+  "materia": "Matemática",
+  "assunto": "Inequações",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A solução, nos reais, da inequação -3x > -6 é:",
+  "alternativas": [
+   "x <= 2",
+   "x < 2",
+   "x > 2",
+   "x > 1",
+   "x < 3"
+  ],
+  "correta": 1,
+  "explicacao": "Dividindo por -3<0, inverte-se o sentido: x < 2."
+ },
+ {
+  "id": "q45681",
+  "materia": "Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um produto de R$ 200,00 sofreu aumento de 15%. Seu novo preço, em reais, é:",
+  "alternativas": [
+   "260",
+   "200",
+   "220",
+   "240",
+   "230"
+  ],
+  "correta": 4,
+  "explicacao": "200·(1+15/100)=230."
+ },
+ {
+  "id": "q45682",
+  "materia": "Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um produto de R$ 80,00 sofreu aumento de 25%. Seu novo preço, em reais, é:",
+  "alternativas": [
+   "100",
+   "120",
+   "80",
+   "110",
+   "90"
+  ],
+  "correta": 0,
+  "explicacao": "80·(1+25/100)=100.",
+  "imagem": "imagens/MIL-q45682.png"
+ },
+ {
+  "id": "q45683",
+  "materia": "Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um produto de R$ 150,00 sofreu aumento de 10%. Seu novo preço, em reais, é:",
+  "alternativas": [
+   "175",
+   "155",
+   "165",
+   "150",
+   "180"
+  ],
+  "correta": 2,
+  "explicacao": "150·(1+10/100)=165."
+ },
+ {
+  "id": "q45684",
+  "materia": "Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um produto de R$ 400,00 sofreu aumento de 5%. Seu novo preço, em reais, é:",
+  "alternativas": [
+   "430",
+   "400",
+   "410",
+   "420",
+   "440"
+  ],
+  "correta": 3,
+  "explicacao": "400·(1+5/100)=420."
+ },
+ {
+  "id": "q45685",
+  "materia": "Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um produto de R$ 60,00 sofreu aumento de 30%. Seu novo preço, em reais, é:",
+  "alternativas": [
+   "68",
+   "60",
+   "96",
+   "88",
+   "78"
+  ],
+  "correta": 4,
+  "explicacao": "60·(1+30/100)=78.",
+  "imagem": "imagens/MIL-q45685.png"
+ },
+ {
+  "id": "q45686",
+  "materia": "Matemática",
+  "assunto": "Limites",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O limite de (x^2 - 1)/(x - 1) quando x tende a 1 é:",
+  "alternativas": [
+   "2",
+   "12",
+   "19",
+   "3",
+   "1"
+  ],
+  "correta": 0,
+  "explicacao": "x^2-1=(x-1)(x+1); cancelando, resta x+1 -> 2."
+ },
+ {
+  "id": "q45687",
+  "materia": "Matemática",
+  "assunto": "Limites",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O limite de (x^2 - 4)/(x - 2) quando x tende a 2 é:",
+  "alternativas": [
+   "2",
+   "4",
+   "3",
+   "5",
+   "6"
+  ],
+  "correta": 1,
+  "explicacao": "x^2-4=(x-2)(x+2); cancelando, resta x+2 -> 4."
+ },
+ {
+  "id": "q45688",
+  "materia": "Matemática",
+  "assunto": "Limites",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O limite de (x^2 - 9)/(x - 3) quando x tende a 3 é:",
+  "alternativas": [
+   "6",
+   "9",
+   "7",
+   "3",
+   "5"
+  ],
+  "correta": 0,
+  "explicacao": "x^2-9=(x-3)(x+3); cancelando, resta x+3 -> 6.",
+  "imagem": "imagens/MIL-q45688.png"
+ },
+ {
+  "id": "q45689",
+  "materia": "Matemática",
+  "assunto": "Limites",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O limite de (x^2 - 1)/(x + 1) quando x tende a -1 é: (contexto: Limites, EFOMM).",
+  "alternativas": [
+   "15",
+   "-2",
+   "-1",
+   "-3",
+   "8"
+  ],
+  "correta": 1,
+  "explicacao": "x^2-1=(x--1)(x+-1); cancelando, resta x+-1 -> -2."
+ },
+ {
+  "id": "q45690",
+  "materia": "Matemática",
+  "assunto": "Limites",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O limite de (x^2 - 16)/(x - 4) quando x tende a 4 é:",
+  "alternativas": [
+   "12",
+   "7",
+   "4",
+   "8",
+   "9"
+  ],
+  "correta": 3,
+  "explicacao": "x^2-16=(x-4)(x+4); cancelando, resta x+4 -> 8."
+ },
+ {
+  "id": "q45691",
+  "materia": "Matemática",
+  "assunto": "Derivadas",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se f(x) = 1x^3 + 0x, então f'(3) vale:",
+  "alternativas": [
+   "33",
+   "28",
+   "21",
+   "27",
+   "26"
+  ],
+  "correta": 3,
+  "explicacao": "f'(x)=3x^2 + 0; f'(3)=27.",
+  "imagem": "imagens/MIL-q45691.png"
+ },
+ {
+  "id": "q45692",
+  "materia": "Matemática",
+  "assunto": "Derivadas",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se f(x) = 2x^3 - 1x, então f'(2) vale:",
+  "alternativas": [
+   "25",
+   "23",
+   "21",
+   "19",
+   "27"
+  ],
+  "correta": 1,
+  "explicacao": "f'(x)=6x^2 - 1; f'(2)=23."
+ },
+ {
+  "id": "q45693",
+  "materia": "Matemática",
+  "assunto": "Derivadas",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se f(x) = 1x^3 + 5x, então f'(-1) vale:",
+  "alternativas": [
+   "7",
+   "9",
+   "6",
+   "8",
+   "10"
+  ],
+  "correta": 3,
+  "explicacao": "f'(x)=3x^2 + 5; f'(-1)=8."
+ },
+ {
+  "id": "q45694",
+  "materia": "Matemática",
+  "assunto": "Derivadas",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se f(x) = 3x^3 + 2x, então f'(1) vale:",
+  "alternativas": [
+   "13",
+   "14",
+   "8",
+   "11",
+   "9"
+  ],
+  "correta": 3,
+  "explicacao": "f'(x)=9x^2 + 2; f'(1)=11.",
+  "imagem": "imagens/MIL-q45694.png"
+ },
+ {
+  "id": "q45695",
+  "materia": "Matemática",
+  "assunto": "Derivadas",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se f(x) = -1x^3 + 4x, então f'(2) vale:",
+  "alternativas": [
+   "-8",
+   "-7",
+   "-9",
+   "-4",
+   "-12"
+  ],
+  "correta": 0,
+  "explicacao": "f'(x)=-3x^2 + 4; f'(2)=-8."
+ },
+ {
+  "id": "q45696",
+  "materia": "Matemática",
+  "assunto": "Integrais",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O valor de integral de 0 a 2 de 1x^2 dx é:",
+  "alternativas": [
+   "4/3",
+   "5/3",
+   "8/3",
+   "11/3",
+   "14/3"
+  ],
+  "correta": 2,
+  "explicacao": "Primitiva 1x^3/3; de 0 a 2: 1·2^3/3=8/3."
+ },
+ {
+  "id": "q45697",
+  "materia": "Matemática",
+  "assunto": "Integrais",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O valor de integral de 0 a 1 de 3x^2 dx é:",
+  "alternativas": [
+   "1/2",
+   "1",
+   "2",
+   "0",
+   "3"
+  ],
+  "correta": 1,
+  "explicacao": "Primitiva 3x^3/3; de 0 a 1: 3·1^3/3=1.",
+  "imagem": "imagens/MIL-q45697.png"
+ },
+ {
+  "id": "q45698",
+  "materia": "Matemática",
+  "assunto": "Integrais",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O valor de integral de 0 a 3 de 2x^2 dx é:",
+  "alternativas": [
+   "9",
+   "17",
+   "20",
+   "18",
+   "19"
+  ],
+  "correta": 3,
+  "explicacao": "Primitiva 2x^3/3; de 0 a 3: 2·3^3/3=18."
+ },
+ {
+  "id": "q45699",
+  "materia": "Matemática",
+  "assunto": "Integrais",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O valor de integral de 0 a 3 de 1x^2 dx é:",
+  "alternativas": [
+   "9",
+   "9/2",
+   "10",
+   "8",
+   "11"
+  ],
+  "correta": 0,
+  "explicacao": "Primitiva 1x^3/3; de 0 a 3: 1·3^3/3=9."
+ },
+ {
+  "id": "q45700",
+  "materia": "Matemática",
+  "assunto": "Integrais",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O valor de integral de 0 a 2 de 6x^2 dx é:",
+  "alternativas": [
+   "16",
+   "17",
+   "18",
+   "15",
+   "8"
+  ],
+  "correta": 0,
+  "explicacao": "Primitiva 6x^3/3; de 0 a 2: 6·2^3/3=16.",
+  "imagem": "imagens/MIL-q45700.png"
+ },
+ {
+  "id": "q45701",
+  "materia": "Matemática",
+  "assunto": "Derivadas",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se f(x) = sen(x) + e^x, então f'(0) vale:",
+  "alternativas": [
+   "3",
+   "-1",
+   "1",
+   "0",
+   "2"
+  ],
+  "correta": 4,
+  "explicacao": "f'(x)=cos(x)+e^x; f'(0)=1+1=2."
+ },
+ {
+  "id": "q45702",
+  "materia": "Matemática",
+  "assunto": "Derivadas",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se f(x) = cos(x), então f'(pi/2) vale:",
+  "alternativas": [
+   "-2",
+   "1",
+   "2",
+   "-1",
+   "0"
+  ],
+  "correta": 3,
+  "explicacao": "f'(x)=-sen(x); f'(pi/2)=-1."
+ },
+ {
+  "id": "q45703",
+  "materia": "Matemática",
+  "assunto": "Derivadas",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se f(x) = ln(x), com x>0, então f'(2) vale:",
+  "alternativas": [
+   "-1/2",
+   "1",
+   "1/4",
+   "2",
+   "1/2"
+  ],
+  "correta": 4,
+  "explicacao": "f'(x)=1/x; f'(2)=1/2.",
+  "imagem": "imagens/MIL-q45703.png"
+ },
+ {
+  "id": "q45704",
+  "materia": "Matemática",
+  "assunto": "Derivadas",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se f(x) = x·e^x, então f'(0) vale:",
+  "alternativas": [
+   "1",
+   "e",
+   "2",
+   "-1",
+   "0"
+  ],
+  "correta": 0,
+  "explicacao": "f'(x)=e^x+x·e^x; f'(0)=1."
+ },
+ {
+  "id": "q45705",
+  "materia": "Matemática",
+  "assunto": "Derivadas",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Se f(x) = sqrt(x), com x>0, então f'(4) vale:",
+  "alternativas": [
+   "1/4",
+   "4",
+   "1/2",
+   "1/8",
+   "2"
+  ],
+  "correta": 0,
+  "explicacao": "f'(x)=1/(2sqrt(x)); f'(4)=1/4."
+ },
+ {
+  "id": "q45706",
+  "materia": "Matemática",
+  "assunto": "Integrais e limites",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O valor de integral de 1 a e de (1/x) dx é:",
+  "alternativas": [
+   "0",
+   "2",
+   "1/e",
+   "e",
+   "1"
+  ],
+  "correta": 4,
+  "explicacao": "Primitiva ln(x); ln(e)-ln(1)=1.",
+  "imagem": "imagens/MIL-q45706.png"
+ },
+ {
+  "id": "q45707",
+  "materia": "Matemática",
+  "assunto": "Integrais e limites",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O limite de sen(x)/x quando x tende a 0 é:",
+  "alternativas": [
+   "não existe",
+   "0",
+   "-1",
+   "pi",
+   "1"
+  ],
+  "correta": 4,
+  "explicacao": "Limite fundamental trigonométrico: sen(x)/x -> 1."
+ },
+ {
+  "id": "q45708",
+  "materia": "Matemática",
+  "assunto": "Integrais e limites",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O valor de integral de 0 a pi de sen(x) dx é:",
+  "alternativas": [
+   "-2",
+   "pi",
+   "1",
+   "0",
+   "2"
+  ],
+  "correta": 4,
+  "explicacao": "Primitiva -cos(x); -cos(pi)+cos(0)=1+1=2."
+ },
+ {
+  "id": "q45709",
+  "materia": "Matemática",
+  "assunto": "Integrais e limites",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O limite de (1 + 1/x)^x quando x tende a +infinito é:",
+  "alternativas": [
+   "infinito",
+   "e",
+   "pi",
+   "0",
+   "1"
+  ],
+  "correta": 1,
+  "explicacao": "Limite fundamental exponencial, igual a e.",
+  "imagem": "imagens/MIL-q45709.png"
+ },
+ {
+  "id": "q45710",
+  "materia": "Matemática",
+  "assunto": "Integrais e limites",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A área sob a curva y = x, de x=0 até x=4, acima do eixo x, é:",
+  "alternativas": [
+   "16",
+   "12",
+   "8",
+   "2",
+   "4"
+  ],
+  "correta": 2,
+  "explicacao": "Integral de 0 a 4 de x dx = [x^2/2] = 8."
+ },
+ {
+  "id": "q45711",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um móvel em movimento uniforme com velocidade de 12 m/s percorre, em 5 s, uma distância, em metros, de:",
+  "alternativas": [
+   "60",
+   "48",
+   "72",
+   "55",
+   "65"
+  ],
+  "correta": 0,
+  "explicacao": "d=v·t=12·5=60 m."
+ },
+ {
+  "id": "q45712",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um móvel em movimento uniforme com velocidade de 20 m/s percorre, em 3 s, uma distância, em metros, de:",
+  "alternativas": [
+   "57",
+   "63",
+   "60",
+   "40",
+   "80"
+  ],
+  "correta": 2,
+  "explicacao": "d=v·t=20·3=60 m.",
+  "imagem": "imagens/MIL-q45712.png"
+ },
+ {
+  "id": "q45713",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um móvel em movimento uniforme com velocidade de 8 m/s percorre, em 7 s, uma distância, em metros, de:",
+  "alternativas": [
+   "63",
+   "48",
+   "49",
+   "64",
+   "56"
+  ],
+  "correta": 4,
+  "explicacao": "d=v·t=8·7=56 m."
+ },
+ {
+  "id": "q45714",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um móvel em movimento uniforme com velocidade de 15 m/s percorre, em 4 s, uma distância, em metros, de:",
+  "alternativas": [
+   "56",
+   "75",
+   "64",
+   "60",
+   "45"
+  ],
+  "correta": 3,
+  "explicacao": "d=v·t=15·4=60 m."
+ },
+ {
+  "id": "q45715",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um móvel em movimento uniforme com velocidade de 25 m/s percorre, em 2 s, uma distância, em metros, de:",
+  "alternativas": [
+   "50",
+   "75",
+   "48",
+   "52",
+   "25"
+  ],
+  "correta": 0,
+  "explicacao": "d=v·t=25·2=50 m.",
+  "imagem": "imagens/MIL-q45715.png"
+ },
+ {
+  "id": "q45716",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um móvel parte com velocidade 5 m/s e aceleração constante de 2 m/s^2. Após 4 s, sua velocidade, em m/s, é:",
+  "alternativas": [
+   "11",
+   "13",
+   "9",
+   "15",
+   "17"
+  ],
+  "correta": 1,
+  "explicacao": "v=v0+a·t=5+2·4=13 m/s."
+ },
+ {
+  "id": "q45717",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um móvel parte com velocidade 0 m/s e aceleração constante de 3 m/s^2. Após 6 s, sua velocidade, em m/s, é:",
+  "alternativas": [
+   "15",
+   "24",
+   "21",
+   "12",
+   "18"
+  ],
+  "correta": 4,
+  "explicacao": "v=v0+a·t=0+3·6=18 m/s."
+ },
+ {
+  "id": "q45718",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um móvel parte com velocidade 10 m/s e aceleração constante de -2 m/s^2. Após 3 s, sua velocidade, em m/s, é:",
+  "alternativas": [
+   "6",
+   "7",
+   "1",
+   "4",
+   "2"
+  ],
+  "correta": 3,
+  "explicacao": "v=v0+a·t=10+-2·3=4 m/s.",
+  "imagem": "imagens/MIL-q45718.png"
+ },
+ {
+  "id": "q45719",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um móvel parte com velocidade 2 m/s e aceleração constante de 5 m/s^2. Após 2 s, sua velocidade, em m/s, é:",
+  "alternativas": [
+   "14",
+   "10",
+   "7",
+   "12",
+   "17"
+  ],
+  "correta": 3,
+  "explicacao": "v=v0+a·t=2+5·2=12 m/s."
+ },
+ {
+  "id": "q45720",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um móvel parte com velocidade 8 m/s e aceleração constante de 1 m/s^2. Após 7 s, sua velocidade, em m/s, é:",
+  "alternativas": [
+   "15",
+   "8",
+   "14",
+   "16",
+   "22"
+  ],
+  "correta": 0,
+  "explicacao": "v=v0+a·t=8+1·7=15 m/s."
+ },
+ {
+  "id": "q45721",
+  "materia": "Física",
+  "assunto": "Queda livre",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Abandonado do repouso, um corpo em queda livre (g=10 m/s^2, sem resistência do ar) cai, em 2 s, uma altura, em metros, de:",
+  "alternativas": [
+   "20",
+   "15",
+   "25",
+   "40",
+   "0"
+  ],
+  "correta": 0,
+  "explicacao": "h=g·t^2/2=5·2^2=20 m.",
+  "imagem": "imagens/MIL-q45721.png"
+ },
+ {
+  "id": "q45722",
+  "materia": "Física",
+  "assunto": "Queda livre",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Abandonado do repouso, um corpo em queda livre (g=10 m/s^2, sem resistência do ar) cai, em 3 s, uma altura, em metros, de:",
+  "alternativas": [
+   "40",
+   "45",
+   "75",
+   "15",
+   "50"
+  ],
+  "correta": 1,
+  "explicacao": "h=g·t^2/2=5·3^2=45 m."
+ },
+ {
+  "id": "q45723",
+  "materia": "Física",
+  "assunto": "Queda livre",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Abandonado do repouso, um corpo em queda livre (g=10 m/s^2, sem resistência do ar) cai, em 4 s, uma altura, em metros, de:",
+  "alternativas": [
+   "75",
+   "120",
+   "80",
+   "85",
+   "40"
+  ],
+  "correta": 2,
+  "explicacao": "h=g·t^2/2=5·4^2=80 m."
+ },
+ {
+  "id": "q45724",
+  "materia": "Física",
+  "assunto": "Queda livre",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Abandonado do repouso, um corpo em queda livre (g=10 m/s^2, sem resistência do ar) cai, em 5 s, uma altura, em metros, de:",
+  "alternativas": [
+   "175",
+   "120",
+   "125",
+   "130",
+   "75"
+  ],
+  "correta": 2,
+  "explicacao": "h=g·t^2/2=5·5^2=125 m.",
+  "imagem": "imagens/MIL-q45724.png"
+ },
+ {
+  "id": "q45725",
+  "materia": "Física",
+  "assunto": "Queda livre",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Abandonado do repouso, um corpo em queda livre (g=10 m/s^2, sem resistência do ar) cai, em 1 s, uma altura, em metros, de:",
+  "alternativas": [
+   "10",
+   "5",
+   "0",
+   "-5",
+   "15"
+  ],
+  "correta": 1,
+  "explicacao": "h=g·t^2/2=5·1^2=5 m."
+ },
+ {
+  "id": "q45726",
+  "materia": "Física",
+  "assunto": "Dinâmica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A força resultante necessária para imprimir aceleração de 3 m/s^2 a um corpo de 4 kg, em newtons, é:",
+  "alternativas": [
+   "16",
+   "15",
+   "9",
+   "12",
+   "8"
+  ],
+  "correta": 3,
+  "explicacao": "F=m·a=4·3=12 N."
+ },
+ {
+  "id": "q45727",
+  "materia": "Física",
+  "assunto": "Dinâmica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A força resultante necessária para imprimir aceleração de 2 m/s^2 a um corpo de 10 kg, em newtons, é:",
+  "alternativas": [
+   "20",
+   "18",
+   "22",
+   "10",
+   "30"
+  ],
+  "correta": 0,
+  "explicacao": "F=m·a=10·2=20 N.",
+  "imagem": "imagens/MIL-q45727.png"
+ },
+ {
+  "id": "q45728",
+  "materia": "Física",
+  "assunto": "Dinâmica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A força resultante necessária para imprimir aceleração de 6 m/s^2 a um corpo de 5 kg, em newtons, é:",
+  "alternativas": [
+   "36",
+   "30",
+   "25",
+   "35",
+   "24"
+  ],
+  "correta": 1,
+  "explicacao": "F=m·a=5·6=30 N."
+ },
+ {
+  "id": "q45729",
+  "materia": "Física",
+  "assunto": "Dinâmica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A força resultante necessária para imprimir aceleração de 9 m/s^2 a um corpo de 2 kg, em newtons, é:",
+  "alternativas": [
+   "9",
+   "18",
+   "16",
+   "27",
+   "20"
+  ],
+  "correta": 1,
+  "explicacao": "F=m·a=2·9=18 N."
+ },
+ {
+  "id": "q45730",
+  "materia": "Física",
+  "assunto": "Dinâmica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A força resultante necessária para imprimir aceleração de 5 m/s^2 a um corpo de 8 kg, em newtons, é:",
+  "alternativas": [
+   "40",
+   "35",
+   "45",
+   "48",
+   "32"
+  ],
+  "correta": 0,
+  "explicacao": "F=m·a=8·5=40 N.",
+  "imagem": "imagens/MIL-q45730.png"
+ },
+ {
+  "id": "q45731",
+  "materia": "Física",
+  "assunto": "Energia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A energia cinética de um corpo de 2 kg a 6 m/s, em joules, é:",
+  "alternativas": [
+   "26",
+   "24",
+   "36",
+   "48",
+   "46"
+  ],
+  "correta": 2,
+  "explicacao": "Ec=m·v^2/2=2·6^2/2=36 J."
+ },
+ {
+  "id": "q45732",
+  "materia": "Física",
+  "assunto": "Energia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A energia cinética de um corpo de 4 kg a 5 m/s, em joules, é:",
+  "alternativas": [
+   "30",
+   "70",
+   "60",
+   "50",
+   "40"
+  ],
+  "correta": 3,
+  "explicacao": "Ec=m·v^2/2=4·5^2/2=50 J."
+ },
+ {
+  "id": "q45733",
+  "materia": "Física",
+  "assunto": "Energia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A energia cinética de um corpo de 10 kg a 4 m/s, em joules, é:",
+  "alternativas": [
+   "90",
+   "70",
+   "40",
+   "80",
+   "120"
+  ],
+  "correta": 3,
+  "explicacao": "Ec=m·v^2/2=10·4^2/2=80 J.",
+  "imagem": "imagens/MIL-q45733.png"
+ },
+ {
+  "id": "q45734",
+  "materia": "Física",
+  "assunto": "Energia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A energia cinética de um corpo de 1 kg a 10 m/s, em joules, é:",
+  "alternativas": [
+   "67",
+   "60",
+   "50",
+   "40",
+   "74"
+  ],
+  "correta": 2,
+  "explicacao": "Ec=m·v^2/2=1·10^2/2=50 J."
+ },
+ {
+  "id": "q45735",
+  "materia": "Física",
+  "assunto": "Energia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A energia cinética de um corpo de 8 kg a 3 m/s, em joules, é:",
+  "alternativas": [
+   "60",
+   "46",
+   "12",
+   "36",
+   "26"
+  ],
+  "correta": 3,
+  "explicacao": "Ec=m·v^2/2=8·3^2/2=36 J."
+ },
+ {
+  "id": "q45736",
+  "materia": "Física",
+  "assunto": "Energia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um corpo cai de 5 m a partir do repouso (g=10 m/s^2, sem atrito). Ao atingir o solo, sua velocidade, em m/s, é:",
+  "alternativas": [
+   "10",
+   "15",
+   "8",
+   "5",
+   "12"
+  ],
+  "correta": 0,
+  "explicacao": "m·g·h=m·v^2/2 => v=sqrt(2·10·5)=10 m/s.",
+  "imagem": "imagens/MIL-q45736.png"
+ },
+ {
+  "id": "q45737",
+  "materia": "Física",
+  "assunto": "Energia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um corpo cai de 20 m a partir do repouso (g=10 m/s^2, sem atrito). Ao atingir o solo, sua velocidade, em m/s, é:",
+  "alternativas": [
+   "25",
+   "15",
+   "20",
+   "18",
+   "22"
+  ],
+  "correta": 2,
+  "explicacao": "m·g·h=m·v^2/2 => v=sqrt(2·10·20)=20 m/s."
+ },
+ {
+  "id": "q45738",
+  "materia": "Física",
+  "assunto": "Energia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um corpo cai de 45 m a partir do repouso (g=10 m/s^2, sem atrito). Ao atingir o solo, sua velocidade, em m/s, é:",
+  "alternativas": [
+   "30",
+   "32",
+   "35",
+   "25",
+   "28"
+  ],
+  "correta": 0,
+  "explicacao": "m·g·h=m·v^2/2 => v=sqrt(2·10·45)=30 m/s."
+ },
+ {
+  "id": "q45739",
+  "materia": "Física",
+  "assunto": "Energia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um corpo cai de 80 m a partir do repouso (g=10 m/s^2, sem atrito). Ao atingir o solo, sua velocidade, em m/s, é:",
+  "alternativas": [
+   "42",
+   "38",
+   "40",
+   "45",
+   "35"
+  ],
+  "correta": 2,
+  "explicacao": "m·g·h=m·v^2/2 => v=sqrt(2·10·80)=40 m/s.",
+  "imagem": "imagens/MIL-q45739.png"
+ },
+ {
+  "id": "q45740",
+  "materia": "Física",
+  "assunto": "Energia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um corpo cai de 125 m a partir do repouso (g=10 m/s^2, sem atrito). Ao atingir o solo, sua velocidade, em m/s, é:",
+  "alternativas": [
+   "50",
+   "52",
+   "45",
+   "48",
+   "55"
+  ],
+  "correta": 0,
+  "explicacao": "m·g·h=m·v^2/2 => v=sqrt(2·10·125)=50 m/s."
+ },
+ {
+  "id": "q45741",
+  "materia": "Física",
+  "assunto": "Quantidade de movimento",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A quantidade de movimento de um corpo de 3 kg com velocidade de 8 m/s, em kg·m/s, é:",
+  "alternativas": [
+   "16",
+   "27",
+   "21",
+   "24",
+   "32"
+  ],
+  "correta": 3,
+  "explicacao": "Q=m·v=3·8=24 kg·m/s."
+ },
+ {
+  "id": "q45742",
+  "materia": "Física",
+  "assunto": "Quantidade de movimento",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A quantidade de movimento de um corpo de 5 kg com velocidade de 4 m/s, em kg·m/s, é:",
+  "alternativas": [
+   "20",
+   "25",
+   "16",
+   "24",
+   "15"
+  ],
+  "correta": 0,
+  "explicacao": "Q=m·v=5·4=20 kg·m/s.",
+  "imagem": "imagens/MIL-q45742.png"
+ },
+ {
+  "id": "q45743",
+  "materia": "Física",
+  "assunto": "Quantidade de movimento",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A quantidade de movimento de um corpo de 2 kg com velocidade de 15 m/s, em kg·m/s, é:",
+  "alternativas": [
+   "15",
+   "30",
+   "28",
+   "45",
+   "32"
+  ],
+  "correta": 1,
+  "explicacao": "Q=m·v=2·15=30 kg·m/s."
+ },
+ {
+  "id": "q45744",
+  "materia": "Física",
+  "assunto": "Quantidade de movimento",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A quantidade de movimento de um corpo de 10 kg com velocidade de 6 m/s, em kg·m/s, é:",
+  "alternativas": [
+   "60",
+   "54",
+   "66",
+   "50",
+   "70"
+  ],
+  "correta": 0,
+  "explicacao": "Q=m·v=10·6=60 kg·m/s."
+ },
+ {
+  "id": "q45745",
+  "materia": "Física",
+  "assunto": "Quantidade de movimento",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A quantidade de movimento de um corpo de 4 kg com velocidade de 9 m/s, em kg·m/s, é:",
+  "alternativas": [
+   "40",
+   "27",
+   "36",
+   "45",
+   "32"
+  ],
+  "correta": 2,
+  "explicacao": "Q=m·v=4·9=36 kg·m/s.",
+  "imagem": "imagens/MIL-q45745.png"
+ },
+ {
+  "id": "q45746",
+  "materia": "Física",
+  "assunto": "Movimento circular",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um corpo de 2 kg descreve trajetória circular de raio 3 m com velocidade 6 m/s. A força centrípeta, em newtons, vale:",
+  "alternativas": [
+   "12",
+   "21",
+   "27",
+   "24",
+   "36"
+  ],
+  "correta": 3,
+  "explicacao": "Fc=m·v^2/r=2·6^2/3=24 N."
+ },
+ {
+  "id": "q45747",
+  "materia": "Física",
+  "assunto": "Movimento circular",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um corpo de 1 kg descreve trajetória circular de raio 5 m com velocidade 10 m/s. A força centrípeta, em newtons, vale:",
+  "alternativas": [
+   "15",
+   "10",
+   "30",
+   "25",
+   "20"
+  ],
+  "correta": 4,
+  "explicacao": "Fc=m·v^2/r=1·10^2/5=20 N."
+ },
+ {
+  "id": "q45748",
+  "materia": "Física",
+  "assunto": "Movimento circular",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um corpo de 4 kg descreve trajetória circular de raio 2 m com velocidade 4 m/s. A força centrípeta, em newtons, vale:",
+  "alternativas": [
+   "16",
+   "30",
+   "34",
+   "48",
+   "32"
+  ],
+  "correta": 4,
+  "explicacao": "Fc=m·v^2/r=4·4^2/2=32 N.",
+  "imagem": "imagens/MIL-q45748.png"
+ },
+ {
+  "id": "q45749",
+  "materia": "Física",
+  "assunto": "Movimento circular",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um corpo de 5 kg descreve trajetória circular de raio 1 m com velocidade 2 m/s. A força centrípeta, em newtons, vale:",
+  "alternativas": [
+   "19",
+   "10",
+   "21",
+   "20",
+   "30"
+  ],
+  "correta": 3,
+  "explicacao": "Fc=m·v^2/r=5·2^2/1=20 N."
+ },
+ {
+  "id": "q45750",
+  "materia": "Física",
+  "assunto": "Movimento circular",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um corpo de 3 kg descreve trajetória circular de raio 9 m com velocidade 9 m/s. A força centrípeta, em newtons, vale:",
+  "alternativas": [
+   "18",
+   "54",
+   "0",
+   "27",
+   "36"
+  ],
+  "correta": 3,
+  "explicacao": "Fc=m·v^2/r=3·9^2/9=27 N."
+ },
+ {
+  "id": "q45751",
+  "materia": "Física",
+  "assunto": "Gravitação",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O peso de um corpo de 60 kg num local onde g=10 m/s^2, em newtons, é:",
+  "alternativas": [
+   "600",
+   "660",
+   "610",
+   "540",
+   "590"
+  ],
+  "correta": 0,
+  "explicacao": "P=m·g=60·10=600 N.",
+  "imagem": "imagens/MIL-q45751.png"
+ },
+ {
+  "id": "q45752",
+  "materia": "Física",
+  "assunto": "Gravitação",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O peso de um corpo de 5 kg num local onde g=10 m/s^2, em newtons, é:",
+  "alternativas": [
+   "45",
+   "50",
+   "60",
+   "55",
+   "40"
+  ],
+  "correta": 1,
+  "explicacao": "P=m·g=5·10=50 N."
+ },
+ {
+  "id": "q45753",
+  "materia": "Física",
+  "assunto": "Gravitação",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O peso de um corpo de 80 kg num local onde g=10 m/s^2, em newtons, é:",
+  "alternativas": [
+   "720",
+   "800",
+   "810",
+   "790",
+   "880"
+  ],
+  "correta": 1,
+  "explicacao": "P=m·g=80·10=800 N."
+ },
+ {
+  "id": "q45754",
+  "materia": "Física",
+  "assunto": "Gravitação",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O peso de um corpo de 12 kg num local onde g=5 m/s^2, em newtons, é:",
+  "alternativas": [
+   "48",
+   "72",
+   "55",
+   "65",
+   "60"
+  ],
+  "correta": 4,
+  "explicacao": "P=m·g=12·5=60 N.",
+  "imagem": "imagens/MIL-q45754.png"
+ },
+ {
+  "id": "q45755",
+  "materia": "Física",
+  "assunto": "Gravitação",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O peso de um corpo de 9 kg num local onde g=10 m/s^2, em newtons, é:",
+  "alternativas": [
+   "100",
+   "90",
+   "81",
+   "80",
+   "99"
+  ],
+  "correta": 1,
+  "explicacao": "P=m·g=9·10=90 N."
+ },
+ {
+  "id": "q45756",
+  "materia": "Física",
+  "assunto": "Hidrostática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A pressão hidrostática a 5 m de profundidade num líquido de densidade 1000 kg/m^3 (g=10 m/s^2), em pascals, é:",
+  "alternativas": [
+   "49950",
+   "50050",
+   "50000",
+   "51000",
+   "49000"
+  ],
+  "correta": 2,
+  "explicacao": "p=rho·g·h=1000·10·5=50000 Pa."
+ },
+ {
+  "id": "q45757",
+  "materia": "Física",
+  "assunto": "Hidrostática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A pressão hidrostática a 2 m de profundidade num líquido de densidade 1000 kg/m^3 (g=10 m/s^2), em pascals, é:",
+  "alternativas": [
+   "20020",
+   "21000",
+   "20000",
+   "19000",
+   "19980"
+  ],
+  "correta": 2,
+  "explicacao": "p=rho·g·h=1000·10·2=20000 Pa.",
+  "imagem": "imagens/MIL-q45757.png"
+ },
+ {
+  "id": "q45758",
+  "materia": "Física",
+  "assunto": "Hidrostática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A pressão hidrostática a 5 m de profundidade num líquido de densidade 800 kg/m^3 (g=10 m/s^2), em pascals, é:",
+  "alternativas": [
+   "39950",
+   "39200",
+   "40800",
+   "40050",
+   "40000"
+  ],
+  "correta": 4,
+  "explicacao": "p=rho·g·h=800·10·5=40000 Pa."
+ },
+ {
+  "id": "q45759",
+  "materia": "Física",
+  "assunto": "Hidrostática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A pressão hidrostática a 10 m de profundidade num líquido de densidade 1000 kg/m^3 (g=10 m/s^2), em pascals, é:",
+  "alternativas": [
+   "99900",
+   "100100",
+   "100000",
+   "99000",
+   "101000"
+  ],
+  "correta": 2,
+  "explicacao": "p=rho·g·h=1000·10·10=100000 Pa."
+ },
+ {
+  "id": "q45760",
+  "materia": "Física",
+  "assunto": "Hidrostática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A pressão hidrostática a 4 m de profundidade num líquido de densidade 500 kg/m^3 (g=10 m/s^2), em pascals, é:",
+  "alternativas": [
+   "20040",
+   "19500",
+   "20000",
+   "20500",
+   "19960"
+  ],
+  "correta": 2,
+  "explicacao": "p=rho·g·h=500·10·4=20000 Pa.",
+  "imagem": "imagens/MIL-q45760.png"
+ },
+ {
+  "id": "q45761",
+  "materia": "Física",
+  "assunto": "Termologia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma barra de 10 m, com coeficiente de dilatação linear 2·10^-5 /°C, é aquecida de 50 °C. Sua dilatação, em milímetros, é:",
+  "alternativas": [
+   "11",
+   "10",
+   "20",
+   "5",
+   "21/2"
+  ],
+  "correta": 1,
+  "explicacao": "deltaL=L0·alpha·deltaT=10·2·10^-5·50 m = 10 mm."
+ },
+ {
+  "id": "q45762",
+  "materia": "Física",
+  "assunto": "Termologia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma barra de 5 m, com coeficiente de dilatação linear 1·10^-5 /°C, é aquecida de 100 °C. Sua dilatação, em milímetros, é:",
+  "alternativas": [
+   "11/2",
+   "10",
+   "6",
+   "5/2",
+   "5"
+  ],
+  "correta": 4,
+  "explicacao": "deltaL=L0·alpha·deltaT=5·1·10^-5·100 m = 5 mm."
+ },
+ {
+  "id": "q45763",
+  "materia": "Física",
+  "assunto": "Termologia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma barra de 20 m, com coeficiente de dilatação linear 3·10^-5 /°C, é aquecida de 10 °C. Sua dilatação, em milímetros, é:",
+  "alternativas": [
+   "13/2",
+   "3",
+   "12",
+   "7",
+   "6"
+  ],
+  "correta": 4,
+  "explicacao": "deltaL=L0·alpha·deltaT=20·3·10^-5·10 m = 6 mm.",
+  "imagem": "imagens/MIL-q45763.png"
+ },
+ {
+  "id": "q45764",
+  "materia": "Física",
+  "assunto": "Termologia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma barra de 2 m, com coeficiente de dilatação linear 5·10^-5 /°C, é aquecida de 40 °C. Sua dilatação, em milímetros, é:",
+  "alternativas": [
+   "2",
+   "9/2",
+   "4",
+   "5",
+   "8"
+  ],
+  "correta": 2,
+  "explicacao": "deltaL=L0·alpha·deltaT=2·5·10^-5·40 m = 4 mm."
+ },
+ {
+  "id": "q45765",
+  "materia": "Física",
+  "assunto": "Termologia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma barra de 4 m, com coeficiente de dilatação linear 2·10^-5 /°C, é aquecida de 25 °C. Sua dilatação, em milímetros, é:",
+  "alternativas": [
+   "3",
+   "4",
+   "5/2",
+   "2",
+   "1"
+  ],
+  "correta": 3,
+  "explicacao": "deltaL=L0·alpha·deltaT=4·2·10^-5·25 m = 2 mm."
+ },
+ {
+  "id": "q45766",
+  "materia": "Física",
+  "assunto": "Calorimetria",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O calor necessário para aquecer 200 g de uma substância de calor específico 1 cal/(g·°C) de 30 °C, em calorias, é:",
+  "alternativas": [
+   "6300",
+   "5700",
+   "6200",
+   "6000",
+   "5800"
+  ],
+  "correta": 3,
+  "explicacao": "Q=m·c·deltaT=200·1·30=6000 cal.",
+  "imagem": "imagens/MIL-q45766.png"
+ },
+ {
+  "id": "q45767",
+  "materia": "Física",
+  "assunto": "Calorimetria",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O calor necessário para aquecer 500 g de uma substância de calor específico 1 cal/(g·°C) de 20 °C, em calorias, é:",
+  "alternativas": [
+   "10500",
+   "9800",
+   "9500",
+   "10200",
+   "10000"
+  ],
+  "correta": 4,
+  "explicacao": "Q=m·c·deltaT=500·1·20=10000 cal."
+ },
+ {
+  "id": "q45768",
+  "materia": "Física",
+  "assunto": "Calorimetria",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O calor necessário para aquecer 100 g de uma substância de calor específico 2 cal/(g·°C) de 15 °C, em calorias, é:",
+  "alternativas": [
+   "2900",
+   "3100",
+   "3150",
+   "2850",
+   "3000"
+  ],
+  "correta": 4,
+  "explicacao": "Q=m·c·deltaT=100·2·15=3000 cal."
+ },
+ {
+  "id": "q45769",
+  "materia": "Física",
+  "assunto": "Calorimetria",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O calor necessário para aquecer 1000 g de uma substância de calor específico 1 cal/(g·°C) de 10 °C, em calorias, é:",
+  "alternativas": [
+   "10000",
+   "11000",
+   "10100",
+   "9900",
+   "9000"
+  ],
+  "correta": 0,
+  "explicacao": "Q=m·c·deltaT=1000·1·10=10000 cal.",
+  "imagem": "imagens/MIL-q45769.png"
+ },
+ {
+  "id": "q45770",
+  "materia": "Física",
+  "assunto": "Calorimetria",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O calor necessário para aquecer 250 g de uma substância de calor específico 4 cal/(g·°C) de 8 °C, em calorias, é:",
+  "alternativas": [
+   "8080",
+   "8000",
+   "8250",
+   "7750",
+   "7920"
+  ],
+  "correta": 1,
+  "explicacao": "Q=m·c·deltaT=250·4·8=8000 cal."
+ },
+ {
+  "id": "q45771",
+  "materia": "Física",
+  "assunto": "Gases",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um gás ideal ocupa 2 L a 300 K sob pressão constante. Aquecido até 600 K, seu volume, em litros, passa a:",
+  "alternativas": [
+   "5",
+   "4",
+   "3",
+   "8",
+   "1"
+  ],
+  "correta": 1,
+  "explicacao": "V1/T1=V2/T2 => V2=2·600/300=4 L."
+ },
+ {
+  "id": "q45772",
+  "materia": "Física",
+  "assunto": "Gases",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um gás ideal ocupa 3 L a 200 K sob pressão constante. Aquecido até 400 K, seu volume, em litros, passa a:",
+  "alternativas": [
+   "5",
+   "6",
+   "12",
+   "3/2",
+   "7"
+  ],
+  "correta": 1,
+  "explicacao": "V1/T1=V2/T2 => V2=3·400/200=6 L.",
+  "imagem": "imagens/MIL-q45772.png"
+ },
+ {
+  "id": "q45773",
+  "materia": "Física",
+  "assunto": "Gases",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um gás ideal ocupa 5 L a 250 K sob pressão constante. Aquecido até 500 K, seu volume, em litros, passa a:",
+  "alternativas": [
+   "11",
+   "20",
+   "5/2",
+   "9",
+   "10"
+  ],
+  "correta": 4,
+  "explicacao": "V1/T1=V2/T2 => V2=5·500/250=10 L."
+ },
+ {
+  "id": "q45774",
+  "materia": "Física",
+  "assunto": "Gases",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um gás ideal ocupa 4 L a 300 K sob pressão constante. Aquecido até 450 K, seu volume, em litros, passa a:",
+  "alternativas": [
+   "5",
+   "6",
+   "7",
+   "8/3",
+   "12"
+  ],
+  "correta": 1,
+  "explicacao": "V1/T1=V2/T2 => V2=4·450/300=6 L."
+ },
+ {
+  "id": "q45775",
+  "materia": "Física",
+  "assunto": "Gases",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um gás ideal ocupa 6 L a 200 K sob pressão constante. Aquecido até 300 K, seu volume, em litros, passa a:",
+  "alternativas": [
+   "8",
+   "10",
+   "9",
+   "18",
+   "4"
+  ],
+  "correta": 2,
+  "explicacao": "V1/T1=V2/T2 => V2=6·300/200=9 L.",
+  "imagem": "imagens/MIL-q45775.png"
+ },
+ {
+  "id": "q45776",
+  "materia": "Física",
+  "assunto": "Ondas",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma onda de comprimento de onda 2 m e frequência 50 Hz propaga-se com velocidade, em m/s, de:",
+  "alternativas": [
+   "150",
+   "80",
+   "50",
+   "120",
+   "100"
+  ],
+  "correta": 4,
+  "explicacao": "v=lambda·f=2·50=100 m/s."
+ },
+ {
+  "id": "q45777",
+  "materia": "Física",
+  "assunto": "Ondas",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma onda de comprimento de onda 3 m e frequência 100 Hz propaga-se com velocidade, em m/s, de:",
+  "alternativas": [
+   "200",
+   "330",
+   "270",
+   "400",
+   "300"
+  ],
+  "correta": 4,
+  "explicacao": "v=lambda·f=3·100=300 m/s."
+ },
+ {
+  "id": "q45778",
+  "materia": "Física",
+  "assunto": "Ondas",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma onda de comprimento de onda 5 m e frequência 20 Hz propaga-se com velocidade, em m/s, de:",
+  "alternativas": [
+   "50",
+   "80",
+   "150",
+   "120",
+   "100"
+  ],
+  "correta": 4,
+  "explicacao": "v=lambda·f=5·20=100 m/s.",
+  "imagem": "imagens/MIL-q45778.png"
+ },
+ {
+  "id": "q45779",
+  "materia": "Física",
+  "assunto": "Ondas",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma onda de comprimento de onda 4 m e frequência 75 Hz propaga-se com velocidade, em m/s, de:",
+  "alternativas": [
+   "225",
+   "260",
+   "375",
+   "300",
+   "340"
+  ],
+  "correta": 3,
+  "explicacao": "v=lambda·f=4·75=300 m/s."
+ },
+ {
+  "id": "q45780",
+  "materia": "Física",
+  "assunto": "Ondas",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma onda de comprimento de onda 10 m e frequência 30 Hz propaga-se com velocidade, em m/s, de:",
+  "alternativas": [
+   "200",
+   "270",
+   "400",
+   "330",
+   "300"
+  ],
+  "correta": 4,
+  "explicacao": "v=lambda·f=10·30=300 m/s."
+ },
+ {
+  "id": "q45781",
+  "materia": "Física",
+  "assunto": "Óptica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma lente convergente de distância focal 10 cm forma imagem de um objeto a 30 cm da lente. A distância da imagem à lente, em cm, é:",
+  "alternativas": [
+   "20",
+   "10",
+   "30",
+   "15",
+   "31"
+  ],
+  "correta": 3,
+  "explicacao": "1/p'=1/10-1/30 => p'=15 cm.",
+  "imagem": "imagens/MIL-q45781.png"
+ },
+ {
+  "id": "q45782",
+  "materia": "Física",
+  "assunto": "Óptica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma lente convergente de distância focal 20 cm forma imagem de um objeto a 60 cm da lente. A distância da imagem à lente, em cm, é:",
+  "alternativas": [
+   "35",
+   "60",
+   "30",
+   "20",
+   "25"
+  ],
+  "correta": 2,
+  "explicacao": "1/p'=1/20-1/60 => p'=30 cm."
+ },
+ {
+  "id": "q45783",
+  "materia": "Física",
+  "assunto": "Óptica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma lente convergente de distância focal 15 cm forma imagem de um objeto a 30 cm da lente. A distância da imagem à lente, em cm, é:",
+  "alternativas": [
+   "46",
+   "30",
+   "15",
+   "35",
+   "25"
+  ],
+  "correta": 1,
+  "explicacao": "1/p'=1/15-1/30 => p'=30 cm."
+ },
+ {
+  "id": "q45784",
+  "materia": "Física",
+  "assunto": "Óptica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma lente convergente de distância focal 12 cm forma imagem de um objeto a 24 cm da lente. A distância da imagem à lente, em cm, é:",
+  "alternativas": [
+   "24",
+   "29",
+   "19",
+   "12",
+   "40"
+  ],
+  "correta": 0,
+  "explicacao": "1/p'=1/12-1/24 => p'=24 cm.",
+  "imagem": "imagens/MIL-q45784.png"
+ },
+ {
+  "id": "q45785",
+  "materia": "Física",
+  "assunto": "Óptica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma lente convergente de distância focal 20 cm forma imagem de um objeto a 30 cm da lente. A distância da imagem à lente, em cm, é:",
+  "alternativas": [
+   "60",
+   "20",
+   "65",
+   "55",
+   "30"
+  ],
+  "correta": 0,
+  "explicacao": "1/p'=1/20-1/30 => p'=60 cm."
+ },
+ {
+  "id": "q45786",
+  "materia": "Física",
+  "assunto": "Eletrodinâmica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um resistor de 10 ohms é percorrido por corrente de 2 A. A tensão entre seus terminais, em volts, é:",
+  "alternativas": [
+   "22",
+   "30",
+   "20",
+   "18",
+   "10"
+  ],
+  "correta": 2,
+  "explicacao": "U=R·I=10·2=20 V."
+ },
+ {
+  "id": "q45787",
+  "materia": "Física",
+  "assunto": "Eletrodinâmica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um resistor de 5 ohms é percorrido por corrente de 4 A. A tensão entre seus terminais, em volts, é:",
+  "alternativas": [
+   "15",
+   "20",
+   "25",
+   "24",
+   "16"
+  ],
+  "correta": 1,
+  "explicacao": "U=R·I=5·4=20 V.",
+  "imagem": "imagens/MIL-q45787.png"
+ },
+ {
+  "id": "q45788",
+  "materia": "Física",
+  "assunto": "Eletrodinâmica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um resistor de 20 ohms é percorrido por corrente de 3 A. A tensão entre seus terminais, em volts, é:",
+  "alternativas": [
+   "60",
+   "57",
+   "63",
+   "40",
+   "80"
+  ],
+  "correta": 0,
+  "explicacao": "U=R·I=20·3=60 V."
+ },
+ {
+  "id": "q45789",
+  "materia": "Física",
+  "assunto": "Eletrodinâmica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um resistor de 12 ohms é percorrido por corrente de 5 A. A tensão entre seus terminais, em volts, é:",
+  "alternativas": [
+   "55",
+   "60",
+   "72",
+   "65",
+   "48"
+  ],
+  "correta": 1,
+  "explicacao": "U=R·I=12·5=60 V."
+ },
+ {
+  "id": "q45790",
+  "materia": "Física",
+  "assunto": "Eletrodinâmica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um resistor de 8 ohms é percorrido por corrente de 6 A. A tensão entre seus terminais, em volts, é:",
+  "alternativas": [
+   "56",
+   "40",
+   "42",
+   "54",
+   "48"
+  ],
+  "correta": 4,
+  "explicacao": "U=R·I=8·6=48 V.",
+  "imagem": "imagens/MIL-q45790.png"
+ },
+ {
+  "id": "q45791",
+  "materia": "Física",
+  "assunto": "Eletrodinâmica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um aparelho ligado a 110 V consome corrente de 2 A. Sua potência, em watts, é:",
+  "alternativas": [
+   "110",
+   "240",
+   "330",
+   "200",
+   "220"
+  ],
+  "correta": 4,
+  "explicacao": "P=U·I=110·2=220 W."
+ },
+ {
+  "id": "q45792",
+  "materia": "Física",
+  "assunto": "Eletrodinâmica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um aparelho ligado a 220 V consome corrente de 5 A. Sua potência, em watts, é:",
+  "alternativas": [
+   "1100",
+   "1050",
+   "1320",
+   "1150",
+   "880"
+  ],
+  "correta": 0,
+  "explicacao": "P=U·I=220·5=1100 W."
+ },
+ {
+  "id": "q45793",
+  "materia": "Física",
+  "assunto": "Eletrodinâmica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um aparelho ligado a 12 V consome corrente de 3 A. Sua potência, em watts, é:",
+  "alternativas": [
+   "6",
+   "24",
+   "66",
+   "48",
+   "36"
+  ],
+  "correta": 4,
+  "explicacao": "P=U·I=12·3=36 W.",
+  "imagem": "imagens/MIL-q45793.png"
+ },
+ {
+  "id": "q45794",
+  "materia": "Física",
+  "assunto": "Eletrodinâmica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um aparelho ligado a 24 V consome corrente de 4 A. Sua potência, em watts, é:",
+  "alternativas": [
+   "96",
+   "120",
+   "72",
+   "136",
+   "56"
+  ],
+  "correta": 0,
+  "explicacao": "P=U·I=24·4=96 W."
+ },
+ {
+  "id": "q45795",
+  "materia": "Física",
+  "assunto": "Eletrodinâmica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Um aparelho ligado a 100 V consome corrente de 6 A. Sua potência, em watts, é:",
+  "alternativas": [
+   "660",
+   "540",
+   "700",
+   "600",
+   "500"
+  ],
+  "correta": 3,
+  "explicacao": "P=U·I=100·6=600 W."
+ },
+ {
+  "id": "q45796",
+  "materia": "Física",
+  "assunto": "Eletrostática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma carga de 2·10^-6 C num campo elétrico uniforme de 500 N/C sofre força, em newtons, de:",
+  "alternativas": [
+   "1100·10^-6",
+   "100·10^-6",
+   "1000·10^-6",
+   "10000·10^-6",
+   "1000·10^-3"
+  ],
+  "correta": 2,
+  "explicacao": "F=q·E=2·10^-6·500=1000·10^-6 N.",
+  "imagem": "imagens/MIL-q45796.png"
+ },
+ {
+  "id": "q45797",
+  "materia": "Física",
+  "assunto": "Eletrostática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma carga de 5·10^-6 C num campo elétrico uniforme de 200 N/C sofre força, em newtons, de:",
+  "alternativas": [
+   "100·10^-6",
+   "1100·10^-6",
+   "10000·10^-6",
+   "1000·10^-6",
+   "1000·10^-3"
+  ],
+  "correta": 3,
+  "explicacao": "F=q·E=5·10^-6·200=1000·10^-6 N."
+ },
+ {
+  "id": "q45798",
+  "materia": "Física",
+  "assunto": "Eletrostática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma carga de 4·10^-6 C num campo elétrico uniforme de 250 N/C sofre força, em newtons, de:",
+  "alternativas": [
+   "1000·10^-3",
+   "1100·10^-6",
+   "100·10^-6",
+   "1000·10^-6",
+   "10000·10^-6"
+  ],
+  "correta": 3,
+  "explicacao": "F=q·E=4·10^-6·250=1000·10^-6 N."
+ },
+ {
+  "id": "q45799",
+  "materia": "Física",
+  "assunto": "Eletrostática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma carga de 10·10^-6 C num campo elétrico uniforme de 100 N/C sofre força, em newtons, de:",
+  "alternativas": [
+   "100·10^-6",
+   "1000·10^-6",
+   "1000·10^-3",
+   "10000·10^-6",
+   "1100·10^-6"
+  ],
+  "correta": 1,
+  "explicacao": "F=q·E=10·10^-6·100=1000·10^-6 N.",
+  "imagem": "imagens/MIL-q45799.png"
+ },
+ {
+  "id": "q45800",
+  "materia": "Física",
+  "assunto": "Eletrostática",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Uma carga de 3·10^-6 C num campo elétrico uniforme de 300 N/C sofre força, em newtons, de:",
+  "alternativas": [
+   "900·10^-3",
+   "9000·10^-6",
+   "900·10^-6",
+   "1000·10^-6",
+   "90·10^-6"
+  ],
+  "correta": 2,
+  "explicacao": "F=q·E=3·10^-6·300=900·10^-6 N."
+ },
+ {
+  "id": "q45801",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Leia: 'O navio partiu ao amanhecer, mas a tripulação só percebeu a calmaria horas depois, quando as velas já pendiam sem vento.' Segundo o texto, a calmaria foi percebida:",
+  "alternativas": [
+   "horas após a partida",
+   "durante a noite anterior",
+   "ao chegar ao destino",
+   "no momento da partida",
+   "antes do amanhecer"
+  ],
+  "correta": 0,
+  "explicacao": "O texto diz 'só percebeu a calmaria horas depois'."
+ },
+ {
+  "id": "q45802",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Leia: 'Embora estudasse pouco, Marta foi aprovada; já o irmão, que passava as noites nos livros, não obteve a nota mínima.' O texto sugere que:",
+  "alternativas": [
+   "Marta não fez a prova",
+   "Marta estudava mais que o irmão",
+   "ambos foram reprovados",
+   "o irmão foi aprovado com nota mínima",
+   "o tempo de estudo, sozinho, não garantiu a aprovação do irmão"
+  ],
+  "correta": 4,
+  "explicacao": "Contraste entre pouco estudo/aprovação e muito estudo/reprovação.",
+  "imagem": "imagens/MIL-q45802.png"
+ },
+ {
+  "id": "q45803",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Leia: 'A biblioteca ampliará o horário justamente nos meses de prova, quando a procura dobra.' A ampliação ocorrerá:",
+  "alternativas": [
+   "apenas aos domingos",
+   "nos meses de prova",
+   "durante as férias",
+   "quando a procura cair",
+   "no início do ano"
+  ],
+  "correta": 1,
+  "explicacao": "Está explícito: 'nos meses de prova'."
+ },
+ {
+  "id": "q45804",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Leia: 'O preço caiu, mas as vendas não reagiram: o consumidor, endividado, adiou qualquer compra não essencial.' A causa apontada para as vendas fracas é:",
+  "alternativas": [
+   "o aumento dos impostos citado",
+   "a falta de produtos",
+   "a queda do preço",
+   "o endividamento do consumidor",
+   "a propaganda excessiva"
+  ],
+  "correta": 3,
+  "explicacao": "O texto atribui ao consumidor endividado."
+ },
+ {
+  "id": "q45805",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Leia: 'Ele falava baixo, não por timidez, mas para obrigar os ouvintes a se aproximarem.' A fala baixa era:",
+  "alternativas": [
+   "efeito de uma doença",
+   "medo de ser ouvido",
+   "uma estratégia para atrair a atenção dos ouvintes",
+   "sinal de timidez",
+   "hábito sem intenção"
+  ],
+  "correta": 2,
+  "explicacao": "O texto nega timidez e indica finalidade.",
+  "imagem": "imagens/MIL-q45805.png"
+ },
+ {
+  "id": "q45806",
+  "materia": "Português",
+  "assunto": "Semântica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'O candidato apresentou um argumento sólido', 'sólido' significa:",
+  "alternativas": [
+   "líquido",
+   "frágil",
+   "antigo",
+   "consistente",
+   "curto"
+  ],
+  "correta": 3,
+  "explicacao": "Argumento sólido = consistente, bem fundamentado."
+ },
+ {
+  "id": "q45807",
+  "materia": "Português",
+  "assunto": "Semântica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O antônimo de 'efêmero' é:",
+  "alternativas": [
+   "fugaz",
+   "passageiro",
+   "breve",
+   "instável",
+   "duradouro"
+  ],
+  "correta": 4,
+  "explicacao": "Efêmero = passageiro; antônimo: duradouro."
+ },
+ {
+  "id": "q45808",
+  "materia": "Português",
+  "assunto": "Semântica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Em 'A notícia se espalhou rapidamente pela cidade', 'se espalhou' equivale a:",
+  "alternativas": [
+   "se propagou",
+   "se repetiu em segredo",
+   "se escondeu",
+   "se confirmou",
+   "se apagou"
+  ],
+  "correta": 0,
+  "explicacao": "Espalhar-se = propagar-se.",
+  "imagem": "imagens/MIL-q45808.png"
+ },
+ {
+  "id": "q45809",
+  "materia": "Português",
+  "assunto": "Semântica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Ele foi acusado de conduta leviana', 'leviana' significa:",
+  "alternativas": [
+   "irresponsável",
+   "silenciosa",
+   "cuidadosa",
+   "lenta",
+   "pesada"
+  ],
+  "correta": 0,
+  "explicacao": "Leviano = irresponsável, inconsequente."
+ },
+ {
+  "id": "q45810",
+  "materia": "Português",
+  "assunto": "Semântica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "O sinônimo de 'contudo' é:",
+  "alternativas": [
+   "portanto",
+   "entretanto",
+   "assim",
+   "logo",
+   "pois"
+  ],
+  "correta": 1,
+  "explicacao": "Ambos indicam oposição/contraste."
+ },
+ {
+  "id": "q45811",
+  "materia": "Português",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'O mar estava calmo naquela manhã', a palavra 'calmo' é:",
+  "alternativas": [
+   "substantivo",
+   "verbo",
+   "preposição",
+   "advérbio",
+   "adjetivo"
+  ],
+  "correta": 4,
+  "explicacao": "Qualifica o substantivo 'mar'.",
+  "imagem": "imagens/MIL-q45811.png"
+ },
+ {
+  "id": "q45812",
+  "materia": "Português",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Ela chegou cedo ao quartel', a palavra 'cedo' é:",
+  "alternativas": [
+   "artigo",
+   "pronome",
+   "adjetivo",
+   "conjunção",
+   "advérbio"
+  ],
+  "correta": 4,
+  "explicacao": "Modifica o verbo 'chegou', indicando tempo."
+ },
+ {
+  "id": "q45813",
+  "materia": "Português",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Nós estudaremos amanhã', a palavra 'nós' é:",
+  "alternativas": [
+   "preposição",
+   "advérbio",
+   "interjeição",
+   "substantivo",
+   "pronome pessoal"
+  ],
+  "correta": 4,
+  "explicacao": "Pronome pessoal do caso reto, 1ª pessoa do plural."
+ },
+ {
+  "id": "q45814",
+  "materia": "Português",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Comprou livros e cadernos', a palavra 'e' é:",
+  "alternativas": [
+   "conjunção",
+   "verbo",
+   "preposição",
+   "pronome",
+   "artigo"
+  ],
+  "correta": 0,
+  "explicacao": "Liga dois termos de mesma função: conjunção aditiva.",
+  "imagem": "imagens/MIL-q45814.png"
+ },
+ {
+  "id": "q45815",
+  "materia": "Português",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'A casa de pedra resistiu', a palavra 'de' é:",
+  "alternativas": [
+   "adjetivo",
+   "advérbio",
+   "pronome",
+   "conjunção",
+   "preposição"
+  ],
+  "correta": 4,
+  "explicacao": "Liga 'casa' a 'pedra': preposição."
+ },
+ {
+  "id": "q45816",
+  "materia": "Português",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Os alunos entregaram as provas ao professor', o sujeito é:",
+  "alternativas": [
+   "o professor",
+   "as provas",
+   "Os alunos",
+   "entregaram",
+   "ao professor"
+  ],
+  "correta": 2,
+  "explicacao": "Quem entregou: os alunos."
+ },
+ {
+  "id": "q45817",
+  "materia": "Português",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'O diretor elogiou o aluno dedicado', o objeto direto é:",
+  "alternativas": [
+   "o aluno dedicado",
+   "O diretor",
+   "elogiou",
+   "dedicado",
+   "o diretor elogiou"
+  ],
+  "correta": 0,
+  "explicacao": "Quem foi elogiado, sem preposição: o aluno dedicado.",
+  "imagem": "imagens/MIL-q45817.png"
+ },
+ {
+  "id": "q45818",
+  "materia": "Português",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Precisamos de ajuda imediata', o termo 'de ajuda imediata' é:",
+  "alternativas": [
+   "objeto direto",
+   "vocativo",
+   "objeto indireto",
+   "sujeito",
+   "adjunto adverbial"
+  ],
+  "correta": 2,
+  "explicacao": "Verbo precisar exige preposição 'de': objeto indireto."
+ },
+ {
+  "id": "q45819",
+  "materia": "Português",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Maria, venha cá!', o termo 'Maria' exerce função de:",
+  "alternativas": [
+   "vocativo",
+   "sujeito",
+   "aposto",
+   "objeto direto",
+   "predicativo"
+  ],
+  "correta": 0,
+  "explicacao": "Termo de chamamento: vocativo."
+ },
+ {
+  "id": "q45820",
+  "materia": "Português",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'O livro que comprei é raro', a oração 'que comprei' é:",
+  "alternativas": [
+   "subordinada adverbial",
+   "principal",
+   "subordinada substantiva",
+   "subordinada adjetiva",
+   "coordenada adversativa"
+  ],
+  "correta": 3,
+  "explicacao": "Qualifica o substantivo 'livro': adjetiva.",
+  "imagem": "imagens/MIL-q45820.png"
+ },
+ {
+  "id": "q45821",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase com concordância verbal correta:",
+  "alternativas": [
+   "Fazem-se necessário novas medidas.",
+   "Fazem-se necessárias novas medidas.",
+   "Fazem-se necessária novas medidas.",
+   "Faz-se necessário novas medidas.",
+   "Faz-se necessárias novas medidas."
+  ],
+  "correta": 1,
+  "explicacao": "Sujeito 'novas medidas' (plural) concorda com 'fazem-se necessárias'."
+ },
+ {
+  "id": "q45822",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase correta quanto ao verbo haver:",
+  "alternativas": [
+   "Haviam muitos candidato na sala.",
+   "Havia muitos candidatos na sala.",
+   "Houve muitos candidatos haviam na sala.",
+   "Havia muitos candidato na sala.",
+   "Haviam muitos candidatos na sala."
+  ],
+  "correta": 1,
+  "explicacao": "Haver impessoal (=existir) fica na 3ª pessoa do singular."
+ },
+ {
+  "id": "q45823",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase correta quanto ao sujeito coletivo:",
+  "alternativas": [
+   "A maioria dos alunos compareceram à aula.",
+   "A maioria dos alunos compareceram às aula.",
+   "A maioria dos aluno compareceu à aula.",
+   "A maioria dos alunos comparece à aulas ontem.",
+   "A maioria dos alunos compareceu à aula."
+  ],
+  "correta": 4,
+  "explicacao": "Núcleo 'maioria' (singular) admite o verbo no singular.",
+  "imagem": "imagens/MIL-q45823.png"
+ },
+ {
+  "id": "q45824",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase correta quanto à fração como sujeito:",
+  "alternativas": [
+   "Dois terços da turma faltava ontem todos.",
+   "Dois terços da turma falta sempre ontem.",
+   "Dois terços da turma faltaram.",
+   "Dois terço da turma faltaram.",
+   "Dois terços da turma faltou."
+  ],
+  "correta": 2,
+  "explicacao": "Com fração no plural, o verbo vai ao plural."
+ },
+ {
+  "id": "q45825",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase correta quanto ao verbo impessoal de fenômeno natural:",
+  "alternativas": [
+   "Choveu muito durante a madrugada.",
+   "Choveu muitos durante a madrugada.",
+   "Choveram muita chuva ontem.",
+   "Chove muito ontem durante a madrugada.",
+   "Choveram muito durante a madrugada."
+  ],
+  "correta": 0,
+  "explicacao": "Chover, fenômeno natural, é impessoal: 3ª pessoa do singular."
+ },
+ {
+  "id": "q45826",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase em que o uso da crase está correto:",
+  "alternativas": [
+   "Ele chegou à uma hora qualquer sem artigo definido.",
+   "Fomos à praia no domingo.",
+   "Vou à trabalho amanhã.",
+   "Fomos à pé até lá.",
+   "Entreguei o livro à ele."
+  ],
+  "correta": 1,
+  "explicacao": "Ir a + a praia (artigo) = à praia. Antes de pronome e de palavra masculina não há crase.",
+  "imagem": "imagens/MIL-q45826.png"
+ },
+ {
+  "id": "q45827",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase correta quanto à crase:",
+  "alternativas": [
+   "Refiro-me à você.",
+   "Refiro-me à uma decisão qualquer.",
+   "Refiro-me à decisão tomada ontem.",
+   "Refiro-me à decidir ontem.",
+   "Refiro-me à decisões tomadas ontem."
+  ],
+  "correta": 2,
+  "explicacao": "Referir-se a + a decisão = à decisão."
+ },
+ {
+  "id": "q45828",
+  "materia": "Português",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase com regência correta:",
+  "alternativas": [
+   "Chegamos no porto cedo.",
+   "Assistimos o filme ontem, no sentido de presenciar.",
+   "Prefiro café do que chá.",
+   "Obedeço o regulamento.",
+   "Assistimos ao filme ontem."
+  ],
+  "correta": 4,
+  "explicacao": "Assistir (=presenciar) pede 'a': assistimos ao filme."
+ },
+ {
+  "id": "q45829",
+  "materia": "Português",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase correta quanto à regência de preferir:",
+  "alternativas": [
+   "Prefiro chá a café.",
+   "Prefiro chá sobre café.",
+   "Prefiro chá ante café.",
+   "Prefiro chá do que café.",
+   "Prefiro mais chá que café."
+  ],
+  "correta": 0,
+  "explicacao": "Preferir é transitivo direto e indireto: preferir X a Y.",
+  "imagem": "imagens/MIL-q45829.png"
+ },
+ {
+  "id": "q45830",
+  "materia": "Português",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase correta quanto à regência de chegar:",
+  "alternativas": [
+   "Ele chegou para o aeroporto às oito.",
+   "Ele chegou ao aeroporto as oito horas em ponto sem crase.",
+   "Ele chegou em aeroporto às oito.",
+   "Ele chegou ao aeroporto às oito.",
+   "Ele chegou no aeroporto às oito."
+  ],
+  "correta": 3,
+  "explicacao": "Chegar pede preposição 'a': chegou ao aeroporto."
+ },
+ {
+  "id": "q45831",
+  "materia": "Português",
+  "assunto": "Pontuação",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase pontuada corretamente (adjunto intercalado): (contexto: Pontuação, EFOMM).",
+  "alternativas": [
+   "Os alunos, cansados saíram mais cedo.",
+   "Os alunos, cansados, saíram mais cedo.",
+   "Os alunos cansados, saíram mais cedo.",
+   "Os alunos cansados saíram, mais cedo.",
+   "Os, alunos cansados saíram mais cedo."
+  ],
+  "correta": 1,
+  "explicacao": "Adjunto intercalado entre vírgulas; não se separa sujeito do verbo."
+ },
+ {
+  "id": "q45832",
+  "materia": "Português",
+  "assunto": "Pontuação",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase pontuada corretamente (enumeração): (contexto: Pontuação, EFOMM).",
+  "alternativas": [
+   "Comprei pão, leite, e, frutas.",
+   "Comprei, pão leite e frutas.",
+   "Comprei pão, leite e frutas.",
+   "Comprei pão leite, e frutas.",
+   "Comprei: pão leite e frutas."
+  ],
+  "correta": 2,
+  "explicacao": "Itens de enumeração separados por vírgula, sem vírgula antes do 'e' final simples.",
+  "imagem": "imagens/MIL-q45832.png"
+ },
+ {
+  "id": "q45833",
+  "materia": "Português",
+  "assunto": "Pontuação",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase pontuada corretamente (oração subordinada anteposta): (contexto: Pontuação, EFOMM).",
+  "alternativas": [
+   "Se chover, ficaremos em casa.",
+   "Se chover, ficaremos, em casa.",
+   "Se chover ficaremos em, casa.",
+   "Se, chover ficaremos em casa.",
+   "Se chover ficaremos, em casa."
+  ],
+  "correta": 0,
+  "explicacao": "Oração subordinada adverbial anteposta é separada por vírgula."
+ },
+ {
+  "id": "q45834",
+  "materia": "Português",
+  "assunto": "Pontuação",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase pontuada corretamente (discurso direto):",
+  "alternativas": [
+   "O professor disse; 'Estudem o capítulo cinco'",
+   "O professor disse 'Estudem, o capítulo cinco.'",
+   "O professor disse: 'Estudem o capítulo cinco.'",
+   "O professor disse: Estudem, o capítulo, cinco.",
+   "O professor, disse: Estudem o capítulo cinco"
+  ],
+  "correta": 2,
+  "explicacao": "Dois-pontos introduzem a fala citada."
+ },
+ {
+  "id": "q45835",
+  "materia": "Português",
+  "assunto": "Pontuação",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase pontuada corretamente (aposto explicativo): (contexto: Pontuação, EFOMM).",
+  "alternativas": [
+   "Maria a melhor aluna da turma, foi premiada.",
+   "Maria, a melhor aluna da turma, foi premiada.",
+   "Maria a melhor, aluna da turma, foi premiada.",
+   "Maria, a melhor aluna da turma foi premiada.",
+   "Maria, a melhor aluna, da turma foi premiada."
+  ],
+  "correta": 1,
+  "explicacao": "Aposto explicativo entre vírgulas.",
+  "imagem": "imagens/MIL-q45835.png"
+ },
+ {
+  "id": "q45836",
+  "materia": "Português",
+  "assunto": "Acentuação",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a palavra acentuada corretamente (hiato com u):",
+  "alternativas": [
+   "saudé",
+   "sáude",
+   "saúde",
+   "saude",
+   "saúdee"
+  ],
+  "correta": 2,
+  "explicacao": "Hiato com 'u' tônico: saúde."
+ },
+ {
+  "id": "q45837",
+  "materia": "Português",
+  "assunto": "Acentuação",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a palavra acentuada corretamente (ditongo aberto): (contexto: Acentuação, EFOMM).",
+  "alternativas": [
+   "heroi",
+   "herói",
+   "hérói",
+   "héroi",
+   "heróí"
+  ],
+  "correta": 1,
+  "explicacao": "Ditongo aberto 'ói' tônico: herói."
+ },
+ {
+  "id": "q45838",
+  "materia": "Português",
+  "assunto": "Acentuação",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a palavra acentuada corretamente (paroxítona terminada em i):",
+  "alternativas": [
+   "taxi",
+   "tàxi",
+   "táxí",
+   "taxí",
+   "táxi"
+  ],
+  "correta": 4,
+  "explicacao": "Paroxítona terminada em 'i': táxi.",
+  "imagem": "imagens/MIL-q45838.png"
+ },
+ {
+  "id": "q45839",
+  "materia": "Português",
+  "assunto": "Acentuação",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a palavra acentuada corretamente (paroxítona terminada em ditongo nasal):",
+  "alternativas": [
+   "órfão",
+   "orfao",
+   "órfãó",
+   "orfão",
+   "órfao"
+  ],
+  "correta": 0,
+  "explicacao": "Paroxítona terminada em ditongo nasal: órfão."
+ },
+ {
+  "id": "q45840",
+  "materia": "Português",
+  "assunto": "Acentuação",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a palavra acentuada corretamente (hiato com i):",
+  "alternativas": [
+   "juizés",
+   "juízez",
+   "juízes",
+   "júizes",
+   "juizes"
+  ],
+  "correta": 2,
+  "explicacao": "Hiato com 'i' tônico: juízes."
+ },
+ {
+  "id": "q45841",
+  "materia": "Português",
+  "assunto": "Ortografia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a palavra grafada corretamente (uso do ç):",
+  "alternativas": [
+   "essecão",
+   "excessão",
+   "excesão",
+   "eceção",
+   "exceção"
+  ],
+  "correta": 4,
+  "explicacao": "Grafia correta: exceção.",
+  "imagem": "imagens/MIL-q45841.png"
+ },
+ {
+  "id": "q45842",
+  "materia": "Português",
+  "assunto": "Ortografia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a palavra grafada corretamente (uso do s):",
+  "alternativas": [
+   "análisse",
+   "análisze",
+   "análize",
+   "análise",
+   "analize"
+  ],
+  "correta": 3,
+  "explicacao": "Grafia correta: análise, com 's'."
+ },
+ {
+  "id": "q45843",
+  "materia": "Português",
+  "assunto": "Ortografia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a palavra grafada corretamente (sílaba inicial):",
+  "alternativas": [
+   "previlegiado",
+   "privilejiado",
+   "privilegiadoo",
+   "privilegiado",
+   "privelegiado"
+  ],
+  "correta": 3,
+  "explicacao": "Grafia correta: privilegiado."
+ },
+ {
+  "id": "q45844",
+  "materia": "Português",
+  "assunto": "Ortografia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a palavra grafada corretamente (terminação -cente):",
+  "alternativas": [
+   "beneficente",
+   "beneficenteh",
+   "beneficemte",
+   "beneficiente",
+   "benefiscente"
+  ],
+  "correta": 0,
+  "explicacao": "Grafia correta: beneficente.",
+  "imagem": "imagens/MIL-q45844.png"
+ },
+ {
+  "id": "q45845",
+  "materia": "Português",
+  "assunto": "Ortografia",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a palavra grafada corretamente (uso do h inicial):",
+  "alternativas": [
+   "hezitar",
+   "esitar",
+   "ezitar",
+   "hesitar",
+   "hesittar"
+  ],
+  "correta": 3,
+  "explicacao": "Grafia correta: hesitar, com 'h' e 's'."
+ },
+ {
+  "id": "q45846",
+  "materia": "Português",
+  "assunto": "Verbos",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Se eu tivesse tempo, viajaria', 'tivesse' está no:",
+  "alternativas": [
+   "imperativo",
+   "futuro do pretérito",
+   "pretérito imperfeito do subjuntivo",
+   "gerúndio",
+   "presente do indicativo"
+  ],
+  "correta": 2,
+  "explicacao": "Forma do imperfeito do subjuntivo de 'ter'."
+ },
+ {
+  "id": "q45847",
+  "materia": "Português",
+  "assunto": "Verbos",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Ele estudará amanhã', 'estudará' está no:",
+  "alternativas": [
+   "futuro do presente do indicativo",
+   "futuro do pretérito",
+   "presente do subjuntivo",
+   "pretérito perfeito",
+   "imperfeito do indicativo"
+  ],
+  "correta": 0,
+  "explicacao": "Ação futura certa: futuro do presente.",
+  "imagem": "imagens/MIL-q45847.png"
+ },
+ {
+  "id": "q45848",
+  "materia": "Português",
+  "assunto": "Verbos",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Não faça barulho', 'faça' está no:",
+  "alternativas": [
+   "infinitivo",
+   "particípio",
+   "presente do indicativo",
+   "imperativo negativo",
+   "pretérito perfeito"
+  ],
+  "correta": 3,
+  "explicacao": "Ordem negativa: imperativo negativo."
+ },
+ {
+  "id": "q45849",
+  "materia": "Português",
+  "assunto": "Verbos",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A forma 'cantando' é o:",
+  "alternativas": [
+   "particípio",
+   "infinitivo",
+   "subjuntivo",
+   "gerúndio",
+   "imperativo"
+  ],
+  "correta": 3,
+  "explicacao": "Terminação -ando: gerúndio."
+ },
+ {
+  "id": "q45850",
+  "materia": "Português",
+  "assunto": "Verbos",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Quando ele chegar, avise-me', 'chegar' está no:",
+  "alternativas": [
+   "infinitivo pessoal apenas",
+   "futuro do subjuntivo",
+   "imperativo afirmativo",
+   "pretérito perfeito",
+   "presente do indicativo"
+  ],
+  "correta": 1,
+  "explicacao": "Após 'quando' indicando futuro: futuro do subjuntivo.",
+  "imagem": "imagens/MIL-q45850.png"
+ },
+ {
+  "id": "q45851",
+  "materia": "Português",
+  "assunto": "Pronomes",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'O aluno entregou o trabalho e ele foi elogiado', 'ele' refere-se a:",
+  "alternativas": [
+   "o aluno",
+   "o elogio",
+   "o professor não citado",
+   "ninguém",
+   "o trabalho"
+  ],
+  "correta": 0,
+  "explicacao": "Quem foi elogiado é o aluno."
+ },
+ {
+  "id": "q45852",
+  "materia": "Português",
+  "assunto": "Pronomes",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Assinale a frase com pronome oblíquo empregado corretamente:",
+  "alternativas": [
+   "Entregaram eu o documento ontem.",
+   "Entregaram a mim-me o documento ontem.",
+   "Entregaram-me o documento ontem.",
+   "Entregaram-me-lo o documento ontem.",
+   "Me entregaram o documento ontem, em início de frase formal."
+  ],
+  "correta": 2,
+  "explicacao": "Ênclise correta: entregaram-me."
+ },
+ {
+  "id": "q45853",
+  "materia": "Português",
+  "assunto": "Pronomes",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Este livro é meu', 'meu' é pronome:",
+  "alternativas": [
+   "pessoal reto",
+   "demonstrativo",
+   "possessivo",
+   "relativo",
+   "indefinido"
+  ],
+  "correta": 2,
+  "explicacao": "Indica posse: meu.",
+  "imagem": "imagens/MIL-q45853.png"
+ },
+ {
+  "id": "q45854",
+  "materia": "Português",
+  "assunto": "Pronomes",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Alguém bateu à porta', 'alguém' é pronome:",
+  "alternativas": [
+   "relativo",
+   "interrogativo",
+   "demonstrativo",
+   "indefinido",
+   "possessivo"
+  ],
+  "correta": 3,
+  "explicacao": "Refere-se a pessoa indeterminada: indefinido."
+ },
+ {
+  "id": "q45855",
+  "materia": "Português",
+  "assunto": "Pronomes",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'O livro que li é ótimo', 'que' é pronome:",
+  "alternativas": [
+   "indefinido",
+   "demonstrativo",
+   "interrogativo",
+   "possessivo",
+   "relativo"
+  ],
+  "correta": 4,
+  "explicacao": "Retoma 'livro': pronome relativo."
+ },
+ {
+  "id": "q45856",
+  "materia": "Português",
+  "assunto": "Figuras de linguagem",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Ele tem um coração de pedra', há:",
+  "alternativas": [
+   "metáfora",
+   "hipérbole",
+   "prosopopeia",
+   "eufemismo",
+   "ironia"
+  ],
+  "correta": 0,
+  "explicacao": "Comparação implícita: coração = pedra (insensível).",
+  "imagem": "imagens/MIL-q45856.png"
+ },
+ {
+  "id": "q45857",
+  "materia": "Português",
+  "assunto": "Figuras de linguagem",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Já lhe disse isso mil vezes', há:",
+  "alternativas": [
+   "eufemismo",
+   "hipérbole",
+   "metáfora",
+   "antítese",
+   "aliteração"
+  ],
+  "correta": 1,
+  "explicacao": "Exagero intencional: mil vezes."
+ },
+ {
+  "id": "q45858",
+  "materia": "Português",
+  "assunto": "Figuras de linguagem",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'O vento sussurrava entre as árvores', há:",
+  "alternativas": [
+   "ironia",
+   "metonímia",
+   "prosopopeia",
+   "paradoxo",
+   "hipérbole"
+  ],
+  "correta": 2,
+  "explicacao": "Atribui ação humana (sussurrar) ao vento."
+ },
+ {
+  "id": "q45859",
+  "materia": "Português",
+  "assunto": "Figuras de linguagem",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Ele partiu desta para melhor', há:",
+  "alternativas": [
+   "antítese",
+   "hipérbole",
+   "ironia",
+   "eufemismo",
+   "aliteração"
+  ],
+  "correta": 3,
+  "explicacao": "Suaviza a ideia de morte: eufemismo.",
+  "imagem": "imagens/MIL-q45859.png"
+ },
+ {
+  "id": "q45860",
+  "materia": "Português",
+  "assunto": "Figuras de linguagem",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Que belo trabalho, destruiu tudo!', dita com reprovação, há:",
+  "alternativas": [
+   "hipérbole",
+   "metáfora",
+   "ironia",
+   "prosopopeia",
+   "eufemismo"
+  ],
+  "correta": 2,
+  "explicacao": "Diz o contrário do que se quer expressar: ironia."
+ },
+ {
+  "id": "q45861",
+  "materia": "Português",
+  "assunto": "Coesão textual",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "'Estudou muito; ____, não foi aprovado.' O conector que expressa contraste é:",
+  "alternativas": [
+   "assim",
+   "contudo",
+   "logo",
+   "por isso",
+   "portanto"
+  ],
+  "correta": 1,
+  "explicacao": "Contraste entre esforço e resultado: contudo."
+ },
+ {
+  "id": "q45862",
+  "materia": "Português",
+  "assunto": "Coesão textual",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "'Choveu a noite toda; ____, as ruas amanheceram alagadas.' O conector de consequência é:",
+  "alternativas": [
+   "embora",
+   "todavia",
+   "mas",
+   "portanto",
+   "contudo"
+  ],
+  "correta": 3,
+  "explicacao": "Consequência: portanto.",
+  "imagem": "imagens/MIL-q45862.png"
+ },
+ {
+  "id": "q45863",
+  "materia": "Português",
+  "assunto": "Coesão textual",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "'____ estivesse cansado, continuou trabalhando.' O conector de concessão é:",
+  "alternativas": [
+   "Porque",
+   "Portanto",
+   "Logo",
+   "Pois",
+   "Embora"
+  ],
+  "correta": 4,
+  "explicacao": "Concessão: embora."
+ },
+ {
+  "id": "q45864",
+  "materia": "Português",
+  "assunto": "Coesão textual",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "'Ele não veio ____ estava doente.' O conector de causa é:",
+  "alternativas": [
+   "embora",
+   "portanto",
+   "porque",
+   "contudo",
+   "todavia"
+  ],
+  "correta": 2,
+  "explicacao": "Causa da ausência: porque."
+ },
+ {
+  "id": "q45865",
+  "materia": "Português",
+  "assunto": "Coesão textual",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "'Primeiro, revise a teoria; ____, resolva os exercícios.' O conector de sequência é:",
+  "alternativas": [
+   "embora",
+   "portanto",
+   "mas",
+   "depois",
+   "contudo"
+  ],
+  "correta": 3,
+  "explicacao": "Sequência temporal: depois.",
+  "imagem": "imagens/MIL-q45865.png"
+ },
+ {
+  "id": "q45866",
+  "materia": "Português",
+  "assunto": "Vozes verbais",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A voz passiva de 'O professor corrigiu as provas' é:",
+  "alternativas": [
+   "O professor foi corrigido pelas provas.",
+   "As provas são corrigir pelo professor.",
+   "As provas corrigiram o professor.",
+   "Corrigiu-se o professor as provas.",
+   "As provas foram corrigidas pelo professor."
+  ],
+  "correta": 4,
+  "explicacao": "Objeto vira sujeito; verbo ser + particípio."
+ },
+ {
+  "id": "q45867",
+  "materia": "Português",
+  "assunto": "Vozes verbais",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A voz passiva de 'A equipe construiu a ponte' é:",
+  "alternativas": [
+   "A equipe foi construída pela ponte.",
+   "A ponte foi construída pela equipe.",
+   "A ponte construiu a equipe.",
+   "A ponte é construir pela equipe.",
+   "Construiu-se a equipe a ponte."
+  ],
+  "correta": 1,
+  "explicacao": "A ponte (objeto) torna-se sujeito paciente."
+ },
+ {
+  "id": "q45868",
+  "materia": "Português",
+  "assunto": "Vozes verbais",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'O livro foi lido por todos', a voz é:",
+  "alternativas": [
+   "ativa",
+   "passiva analítica",
+   "impessoal",
+   "reflexiva",
+   "passiva sintética"
+  ],
+  "correta": 1,
+  "explicacao": "Ser + particípio: passiva analítica.",
+  "imagem": "imagens/MIL-q45868.png"
+ },
+ {
+  "id": "q45869",
+  "materia": "Português",
+  "assunto": "Vozes verbais",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Vendem-se casas', a voz é:",
+  "alternativas": [
+   "passiva sintética",
+   "ativa",
+   "impessoal com sujeito indeterminado apenas",
+   "reflexiva recíproca",
+   "passiva analítica"
+  ],
+  "correta": 0,
+  "explicacao": "Verbo + se com sujeito paciente 'casas': passiva sintética."
+ },
+ {
+  "id": "q45870",
+  "materia": "Português",
+  "assunto": "Vozes verbais",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Eles se abraçaram', a voz é:",
+  "alternativas": [
+   "passiva analítica",
+   "ativa simples",
+   "impessoal",
+   "passiva sintética",
+   "reflexiva recíproca"
+  ],
+  "correta": 4,
+  "explicacao": "Ação mútua entre os sujeitos: reflexiva recíproca."
+ },
+ {
+  "id": "q45871",
+  "materia": "Português",
+  "assunto": "Período composto",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Em 'Saí cedo porque tinha prova', a oração 'porque tinha prova' é subordinada adverbial:",
+  "alternativas": [
+   "final",
+   "causal",
+   "condicional",
+   "temporal",
+   "concessiva"
+  ],
+  "correta": 1,
+  "explicacao": "Indica a causa de sair cedo.",
+  "imagem": "imagens/MIL-q45871.png"
+ },
+ {
+  "id": "q45872",
+  "materia": "Português",
+  "assunto": "Período composto",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Em 'Se estudar, será aprovado', a oração 'Se estudar' é subordinada adverbial:",
+  "alternativas": [
+   "causal",
+   "conformativa",
+   "temporal",
+   "comparativa",
+   "condicional"
+  ],
+  "correta": 4,
+  "explicacao": "Indica condição."
+ },
+ {
+  "id": "q45873",
+  "materia": "Português",
+  "assunto": "Período composto",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Em 'Estude para que aprenda', a oração 'para que aprenda' é subordinada adverbial:",
+  "alternativas": [
+   "consecutiva",
+   "causal",
+   "condicional",
+   "final",
+   "temporal"
+  ],
+  "correta": 3,
+  "explicacao": "Indica finalidade."
+ },
+ {
+  "id": "q45874",
+  "materia": "Português",
+  "assunto": "Período composto",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Em 'Quando cheguei, ele saiu', a oração 'Quando cheguei' é subordinada adverbial:",
+  "alternativas": [
+   "final",
+   "causal",
+   "temporal",
+   "concessiva",
+   "condicional"
+  ],
+  "correta": 2,
+  "explicacao": "Indica tempo.",
+  "imagem": "imagens/MIL-q45874.png"
+ },
+ {
+  "id": "q45875",
+  "materia": "Português",
+  "assunto": "Período composto",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Em 'Ele é tão alto quanto o pai', a relação expressa é de:",
+  "alternativas": [
+   "finalidade",
+   "causa",
+   "concessão",
+   "comparação",
+   "condição"
+  ],
+  "correta": 3,
+  "explicacao": "Tão... quanto: comparação."
+ },
+ {
+  "id": "q45876",
+  "materia": "Português",
+  "assunto": "Semântica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'A manga da camisa rasgou', 'manga' refere-se a:",
+  "alternativas": [
+   "ferramenta",
+   "parte da roupa que cobre o braço",
+   "fruta tropical",
+   "peça de motor",
+   "tipo de peixe"
+  ],
+  "correta": 1,
+  "explicacao": "Contexto de camisa indica a parte da roupa."
+ },
+ {
+  "id": "q45877",
+  "materia": "Português",
+  "assunto": "Semântica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'O banco aprovou o empréstimo', 'banco' refere-se a:",
+  "alternativas": [
+   "instituição financeira",
+   "assento comprido",
+   "mesa de trabalho",
+   "grupo de peixes",
+   "conjunto de areia no rio"
+  ],
+  "correta": 0,
+  "explicacao": "Empréstimo indica instituição financeira.",
+  "imagem": "imagens/MIL-q45877.png"
+ },
+ {
+  "id": "q45878",
+  "materia": "Português",
+  "assunto": "Semântica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'Ele quebrou a cabeça do prego', o sentido é:",
+  "alternativas": [
+   "irônico",
+   "figurado de esforço mental",
+   "eufemístico",
+   "metafórico de coração",
+   "literal"
+  ],
+  "correta": 4,
+  "explicacao": "Cabeça do prego é parte física: sentido literal."
+ },
+ {
+  "id": "q45879",
+  "materia": "Português",
+  "assunto": "Semântica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "A frase ambígua é:",
+  "alternativas": [
+   "O aluno estudou ontem.",
+   "Vi o homem com o telescópio.",
+   "Ele corre todos os dias.",
+   "Maria comprou um livro novo.",
+   "O navio partiu cedo."
+  ],
+  "correta": 1,
+  "explicacao": "Não se sabe quem tinha o telescópio: ambiguidade."
+ },
+ {
+  "id": "q45880",
+  "materia": "Português",
+  "assunto": "Semântica",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Na frase 'A leitura enriquece o espírito', 'enriquece' está em sentido:",
+  "alternativas": [
+   "técnico jurídico",
+   "matemático",
+   "geográfico",
+   "figurado",
+   "literal financeiro"
+  ],
+  "correta": 3,
+  "explicacao": "Enriquecer o espírito é sentido figurado.",
+  "imagem": "imagens/MIL-q45880.png"
+ },
+ {
+  "id": "q45881",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Read: 'The ferry leaves at six, but passengers must arrive thirty minutes earlier to board.' Passengers should arrive at:",
+  "alternativas": [
+   "6:30",
+   "5:30",
+   "6:00",
+   "5:00",
+   "7:00"
+  ],
+  "correta": 1,
+  "explicacao": "Six minus thirty minutes is 5:30."
+ },
+ {
+  "id": "q45882",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Read: 'Although the exam was difficult, most candidates finished it before the deadline.' Most candidates:",
+  "alternativas": [
+   "did not take the exam",
+   "failed to finish",
+   "asked for more time",
+   "finished the exam in time",
+   "found it easy and left early"
+  ],
+  "correta": 3,
+  "explicacao": "They finished before the deadline."
+ },
+ {
+  "id": "q45883",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Read: 'The library will close earlier on Fridays during the winter.' In winter, on Fridays, the library:",
+  "alternativas": [
+   "closes only in summer",
+   "closes earlier than usual",
+   "opens earlier",
+   "stays open all night",
+   "does not open"
+  ],
+  "correta": 1,
+  "explicacao": "Explicit in the text.",
+  "imagem": "imagens/MIL-q45883.png"
+ },
+ {
+  "id": "q45884",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Read: 'She saved money for two years in order to buy a small boat.' She saved money because she wanted to:",
+  "alternativas": [
+   "sell a boat",
+   "rent a house",
+   "pay a fine",
+   "travel abroad",
+   "buy a small boat"
+  ],
+  "correta": 4,
+  "explicacao": "Purpose stated: to buy a small boat."
+ },
+ {
+  "id": "q45885",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Read: 'The captain ordered the crew to secure the cargo before the storm arrived.' The cargo had to be secured:",
+  "alternativas": [
+   "during the storm only",
+   "before the storm",
+   "when they reached port",
+   "the next day",
+   "after the storm"
+  ],
+  "correta": 1,
+  "explicacao": "Explicit: before the storm arrived."
+ },
+ {
+  "id": "q45886",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "The word 'rapid' is closest in meaning to:",
+  "alternativas": [
+   "late",
+   "slow",
+   "quiet",
+   "weak",
+   "fast"
+  ],
+  "correta": 4,
+  "explicacao": "Rapid = fast.",
+  "imagem": "imagens/MIL-q45886.png"
+ },
+ {
+  "id": "q45887",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "The word 'ancient' is closest in meaning to:",
+  "alternativas": [
+   "modern",
+   "recent",
+   "brand new",
+   "young",
+   "very old"
+  ],
+  "correta": 4,
+  "explicacao": "Ancient = very old."
+ },
+ {
+  "id": "q45888",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "The word 'purchase' is closest in meaning to:",
+  "alternativas": [
+   "sell",
+   "borrow",
+   "return",
+   "steal",
+   "buy"
+  ],
+  "correta": 4,
+  "explicacao": "Purchase = buy."
+ },
+ {
+  "id": "q45889",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "The word 'difficult' is closest in meaning to:",
+  "alternativas": [
+   "hard",
+   "light",
+   "simple",
+   "easy",
+   "clear"
+  ],
+  "correta": 0,
+  "explicacao": "Difficult = hard.",
+  "imagem": "imagens/MIL-q45889.png"
+ },
+ {
+  "id": "q45890",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "The opposite of 'generous' is:",
+  "alternativas": [
+   "selfish",
+   "kind",
+   "honest",
+   "brave",
+   "helpful"
+  ],
+  "correta": 0,
+  "explicacao": "Generous vs selfish."
+ },
+ {
+  "id": "q45891",
+  "materia": "Inglês",
+  "assunto": "Past simple",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct sentence (past simple):",
+  "alternativas": [
+   "She gone to school yesterday.",
+   "She go to school yesterday.",
+   "She going to school yesterday.",
+   "She goes to school yesterday.",
+   "She went to school yesterday."
+  ],
+  "correta": 4,
+  "explicacao": "Past simple of go is went."
+ },
+ {
+  "id": "q45892",
+  "materia": "Inglês",
+  "assunto": "Past simple",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'They ____ the match last night.'",
+  "alternativas": [
+   "win",
+   "won",
+   "winning",
+   "winned",
+   "wins"
+  ],
+  "correta": 1,
+  "explicacao": "Past simple of win is won.",
+  "imagem": "imagens/MIL-q45892.png"
+ },
+ {
+  "id": "q45893",
+  "materia": "Inglês",
+  "assunto": "Past simple",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'He ____ his keys two days ago.'",
+  "alternativas": [
+   "losing",
+   "loses",
+   "lose",
+   "losted",
+   "lost"
+  ],
+  "correta": 4,
+  "explicacao": "Past simple of lose is lost."
+ },
+ {
+  "id": "q45894",
+  "materia": "Inglês",
+  "assunto": "Past simple",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct sentence (past simple negative):",
+  "alternativas": [
+   "We did not see the film.",
+   "We do not saw the film yesterday.",
+   "We did not saw the film.",
+   "We not see the film yesterday.",
+   "We did not seen the film."
+  ],
+  "correta": 0,
+  "explicacao": "After did, use base form see."
+ },
+ {
+  "id": "q45895",
+  "materia": "Inglês",
+  "assunto": "Past simple",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: '____ you call her yesterday?'",
+  "alternativas": [
+   "Does",
+   "Did",
+   "Was",
+   "Were",
+   "Do"
+  ],
+  "correta": 1,
+  "explicacao": "Past simple question with Did + base form.",
+  "imagem": "imagens/MIL-q45895.png"
+ },
+ {
+  "id": "q45896",
+  "materia": "Inglês",
+  "assunto": "Present perfect",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'I ____ never been to London.'",
+  "alternativas": [
+   "do",
+   "has",
+   "have",
+   "am",
+   "was yesterday"
+  ],
+  "correta": 2,
+  "explicacao": "I have never been..."
+ },
+ {
+  "id": "q45897",
+  "materia": "Inglês",
+  "assunto": "Present perfect",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'She ____ just finished her homework.'",
+  "alternativas": [
+   "is finish",
+   "was finish",
+   "has",
+   "have",
+   "did finishes"
+  ],
+  "correta": 2,
+  "explicacao": "She has just finished..."
+ },
+ {
+  "id": "q45898",
+  "materia": "Inglês",
+  "assunto": "Present perfect",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct sentence (present perfect with since):",
+  "alternativas": [
+   "They have lived here since 2015.",
+   "They lives here since 2015.",
+   "They have live here since 2015.",
+   "They has lived here since 2015.",
+   "They have lived here for 2015."
+  ],
+  "correta": 0,
+  "explicacao": "Since + starting point; have lived.",
+  "imagem": "imagens/MIL-q45898.png"
+ },
+ {
+  "id": "q45899",
+  "materia": "Inglês",
+  "assunto": "Present perfect",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'Have you ____ your keys?'",
+  "alternativas": [
+   "finding yesterday",
+   "found",
+   "find",
+   "finds",
+   "finded"
+  ],
+  "correta": 1,
+  "explicacao": "Present perfect uses past participle found."
+ },
+ {
+  "id": "q45900",
+  "materia": "Inglês",
+  "assunto": "Present perfect",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct sentence (present perfect with already):",
+  "alternativas": [
+   "He has already eaten lunch.",
+   "He have already eaten lunch.",
+   "He has already eat lunch.",
+   "He already has eat lunch yesterday.",
+   "He has eaten lunch yesterday ago."
+  ],
+  "correta": 0,
+  "explicacao": "Has + past participle eaten; already fits present perfect."
+ },
+ {
+  "id": "q45901",
+  "materia": "Inglês",
+  "assunto": "Future forms",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'Watch out! You ____ drop the glass.'",
+  "alternativas": [
+   "will to",
+   "go to drops",
+   "drops",
+   "are going to",
+   "are go"
+  ],
+  "correta": 3,
+  "explicacao": "Prediction based on present evidence: going to.",
+  "imagem": "imagens/MIL-q45901.png"
+ },
+ {
+  "id": "q45902",
+  "materia": "Inglês",
+  "assunto": "Future forms",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'I promise I ____ help you tomorrow.'",
+  "alternativas": [
+   "helped",
+   "will",
+   "am help",
+   "will to",
+   "helps"
+  ],
+  "correta": 1,
+  "explicacao": "Promise: will + base form."
+ },
+ {
+  "id": "q45903",
+  "materia": "Inglês",
+  "assunto": "Future forms",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct sentence (future arrangement):",
+  "alternativas": [
+   "We will meets them at seven tonight.",
+   "We are meet them at seven tonight.",
+   "We meets them at seven tonight.",
+   "We are meeting them at seven tonight.",
+   "We meeting them at seven tonight."
+  ],
+  "correta": 3,
+  "explicacao": "Present continuous for arranged future."
+ },
+ {
+  "id": "q45904",
+  "materia": "Inglês",
+  "assunto": "Future forms",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'The train ____ at 9:15 tomorrow morning.'",
+  "alternativas": [
+   "leave",
+   "will leaves",
+   "leaves",
+   "leaving",
+   "left tomorrow"
+  ],
+  "correta": 2,
+  "explicacao": "Timetable: present simple leaves.",
+  "imagem": "imagens/MIL-q45904.png"
+ },
+ {
+  "id": "q45905",
+  "materia": "Inglês",
+  "assunto": "Future forms",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'By this time tomorrow, she ____ in Rio.'",
+  "alternativas": [
+   "is yesterday",
+   "be will",
+   "will is",
+   "was being tomorrow",
+   "will be"
+  ],
+  "correta": 4,
+  "explicacao": "Future state: will be."
+ },
+ {
+  "id": "q45906",
+  "materia": "Inglês",
+  "assunto": "Conditionals",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'If it rains, we ____ at home.'",
+  "alternativas": [
+   "would have stay",
+   "will stay",
+   "stays yesterday",
+   "staying",
+   "would stayed"
+  ],
+  "correta": 1,
+  "explicacao": "First conditional: if + present, will + base."
+ },
+ {
+  "id": "q45907",
+  "materia": "Inglês",
+  "assunto": "Conditionals",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'If I were rich, I ____ travel the world.'",
+  "alternativas": [
+   "will to",
+   "would have travels",
+   "did travel tomorrow",
+   "would",
+   "am"
+  ],
+  "correta": 3,
+  "explicacao": "Second conditional: would + base.",
+  "imagem": "imagens/MIL-q45907.png"
+ },
+ {
+  "id": "q45908",
+  "materia": "Inglês",
+  "assunto": "Conditionals",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'If you heat ice, it ____.'",
+  "alternativas": [
+   "melting",
+   "melts",
+   "melted tomorrow",
+   "will melts",
+   "would melt yesterday"
+  ],
+  "correta": 1,
+  "explicacao": "Zero conditional: general truth, present simple."
+ },
+ {
+  "id": "q45909",
+  "materia": "Inglês",
+  "assunto": "Conditionals",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'If she had studied, she ____ passed.'",
+  "alternativas": [
+   "would have",
+   "had would",
+   "would has",
+   "would passing",
+   "will have"
+  ],
+  "correta": 0,
+  "explicacao": "Third conditional: would have + participle."
+ },
+ {
+  "id": "q45910",
+  "materia": "Inglês",
+  "assunto": "Conditionals",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct sentence (unless):",
+  "alternativas": [
+   "Unless you hurried tomorrow, you will miss.",
+   "Unless you hurry not, you will miss.",
+   "Unless you will hurry, you miss the bus yesterday.",
+   "Unless you hurry, you will miss the bus.",
+   "Unless you hurry, you would missed the bus."
+  ],
+  "correta": 3,
+  "explicacao": "Unless = if not; first conditional.",
+  "imagem": "imagens/MIL-q45910.png"
+ },
+ {
+  "id": "q45911",
+  "materia": "Inglês",
+  "assunto": "Passive voice",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the passive form of 'They built the bridge in 1990.'",
+  "alternativas": [
+   "The bridge built in 1990 by them is.",
+   "The bridge was built in 1990.",
+   "The bridge was build in 1990.",
+   "The bridge has build in 1990 yesterday.",
+   "The bridge is build in 1990."
+  ],
+  "correta": 1,
+  "explicacao": "Was + past participle built."
+ },
+ {
+  "id": "q45912",
+  "materia": "Inglês",
+  "assunto": "Passive voice",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'English ____ in many countries.'",
+  "alternativas": [
+   "is speak",
+   "speaks",
+   "is speaking by people only",
+   "is spoken",
+   "spoke by"
+  ],
+  "correta": 3,
+  "explicacao": "Passive: is spoken."
+ },
+ {
+  "id": "q45913",
+  "materia": "Inglês",
+  "assunto": "Passive voice",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the passive form of 'Someone stole my bike.'",
+  "alternativas": [
+   "My bike is stole yesterday.",
+   "My bike was steal.",
+   "My bike stole.",
+   "My bike was stolen.",
+   "My bike has steal."
+  ],
+  "correta": 3,
+  "explicacao": "Was stolen.",
+  "imagem": "imagens/MIL-q45913.png"
+ },
+ {
+  "id": "q45914",
+  "materia": "Inglês",
+  "assunto": "Passive voice",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'The letters ____ tomorrow.'",
+  "alternativas": [
+   "will be send",
+   "are send tomorrow",
+   "will be sent",
+   "sends tomorrow by",
+   "will sent"
+  ],
+  "correta": 2,
+  "explicacao": "Future passive: will be sent."
+ },
+ {
+  "id": "q45915",
+  "materia": "Inglês",
+  "assunto": "Passive voice",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the passive form of 'The teacher checks the tests every week.'",
+  "alternativas": [
+   "The tests are checked every week.",
+   "The tests is checked every week.",
+   "The tests are check every week.",
+   "The tests were checked every week now.",
+   "The tests check every week by teacher is."
+  ],
+  "correta": 0,
+  "explicacao": "Present passive plural: are checked."
+ },
+ {
+  "id": "q45916",
+  "materia": "Inglês",
+  "assunto": "Modal verbs",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'You ____ wear a seat belt. It is the law.'",
+  "alternativas": [
+   "must",
+   "must wearing",
+   "musts",
+   "musted",
+   "must to"
+  ],
+  "correta": 0,
+  "explicacao": "Obligation: must + base.",
+  "imagem": "imagens/MIL-q45916.png"
+ },
+ {
+  "id": "q45917",
+  "materia": "Inglês",
+  "assunto": "Modal verbs",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: '____ I open the window, please?'",
+  "alternativas": [
+   "Shall to",
+   "Must to",
+   "Do must",
+   "May",
+   "Am"
+  ],
+  "correta": 3,
+  "explicacao": "Permission request: May I...?"
+ },
+ {
+  "id": "q45918",
+  "materia": "Inglês",
+  "assunto": "Modal verbs",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'He ____ swim very well when he was five.'",
+  "alternativas": [
+   "cans",
+   "could swimming",
+   "could to",
+   "can yesterday",
+   "could"
+  ],
+  "correta": 4,
+  "explicacao": "Past ability: could."
+ },
+ {
+  "id": "q45919",
+  "materia": "Inglês",
+  "assunto": "Modal verbs",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'You ____ smoke here. It is forbidden.'",
+  "alternativas": [
+   "mustn't to",
+   "must not",
+   "must not smoking",
+   "not must",
+   "must not to"
+  ],
+  "correta": 1,
+  "explicacao": "Prohibition: must not.",
+  "imagem": "imagens/MIL-q45919.png"
+ },
+ {
+  "id": "q45920",
+  "materia": "Inglês",
+  "assunto": "Modal verbs",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'She ____ be tired after such a long trip.'",
+  "alternativas": [
+   "must to",
+   "musts",
+   "must",
+   "musted",
+   "must being"
+  ],
+  "correta": 2,
+  "explicacao": "Logical deduction: must be."
+ },
+ {
+  "id": "q45921",
+  "materia": "Inglês",
+  "assunto": "Prepositions",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct preposition: 'The ship arrived ____ the port at dawn.'",
+  "alternativas": [
+   "by of",
+   "in to",
+   "from to",
+   "on of",
+   "at"
+  ],
+  "correta": 4,
+  "explicacao": "Arrive at a place."
+ },
+ {
+  "id": "q45922",
+  "materia": "Inglês",
+  "assunto": "Prepositions",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct preposition: 'She is interested ____ music.'",
+  "alternativas": [
+   "in",
+   "with of",
+   "at",
+   "for to",
+   "on"
+  ],
+  "correta": 0,
+  "explicacao": "Interested in.",
+  "imagem": "imagens/MIL-q45922.png"
+ },
+ {
+  "id": "q45923",
+  "materia": "Inglês",
+  "assunto": "Prepositions",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct preposition: 'He has lived here ____ 2010.'",
+  "alternativas": [
+   "since",
+   "for",
+   "by",
+   "from to",
+   "until of"
+  ],
+  "correta": 0,
+  "explicacao": "Since + starting point."
+ },
+ {
+  "id": "q45924",
+  "materia": "Inglês",
+  "assunto": "Prepositions",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct preposition: 'The book is ____ the table.'",
+  "alternativas": [
+   "between of",
+   "at of",
+   "on",
+   "in to",
+   "under of"
+  ],
+  "correta": 2,
+  "explicacao": "On the surface of the table."
+ },
+ {
+  "id": "q45925",
+  "materia": "Inglês",
+  "assunto": "Prepositions",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct preposition: 'She travelled ____ train.'",
+  "alternativas": [
+   "at",
+   "on to",
+   "by",
+   "in of",
+   "with of"
+  ],
+  "correta": 2,
+  "explicacao": "By train (means of transport).",
+  "imagem": "imagens/MIL-q45925.png"
+ },
+ {
+  "id": "q45926",
+  "materia": "Inglês",
+  "assunto": "Comparatives",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'This exercise is ____ than the last one.'",
+  "alternativas": [
+   "more easy",
+   "easier",
+   "easiest than",
+   "easyer",
+   "most easy than"
+  ],
+  "correta": 1,
+  "explicacao": "Easier than."
+ },
+ {
+  "id": "q45927",
+  "materia": "Inglês",
+  "assunto": "Comparatives",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'He is the ____ student in the class.'",
+  "alternativas": [
+   "goodest",
+   "better",
+   "best",
+   "most good",
+   "more best"
+  ],
+  "correta": 2,
+  "explicacao": "Superlative of good is best."
+ },
+ {
+  "id": "q45928",
+  "materia": "Inglês",
+  "assunto": "Comparatives",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'Today is ____ than yesterday.'",
+  "alternativas": [
+   "hotter",
+   "hoter",
+   "more hot",
+   "hottest than",
+   "most hot than"
+  ],
+  "correta": 0,
+  "explicacao": "Hotter than.",
+  "imagem": "imagens/MIL-q45928.png"
+ },
+ {
+  "id": "q45929",
+  "materia": "Inglês",
+  "assunto": "Comparatives",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct sentence (comparative):",
+  "alternativas": [
+   "She is tallest than her brother.",
+   "She is more tall than her brother.",
+   "She is taller than her brother.",
+   "She is tall than her brother.",
+   "She is taller that her brother."
+  ],
+  "correta": 2,
+  "explicacao": "Taller than."
+ },
+ {
+  "id": "q45930",
+  "materia": "Inglês",
+  "assunto": "Comparatives",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'This is the ____ film I have ever seen.'",
+  "alternativas": [
+   "baddest",
+   "most bad",
+   "worst",
+   "more worst",
+   "worse"
+  ],
+  "correta": 2,
+  "explicacao": "Superlative of bad is worst."
+ },
+ {
+  "id": "q45931",
+  "materia": "Inglês",
+  "assunto": "Relative clauses",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct pronoun: 'The man ____ called you is my uncle.'",
+  "alternativas": [
+   "who",
+   "what",
+   "which for people only here",
+   "whom is subject",
+   "whose is subject"
+  ],
+  "correta": 0,
+  "explicacao": "Who for people as subject.",
+  "imagem": "imagens/MIL-q45931.png"
+ },
+ {
+  "id": "q45932",
+  "materia": "Inglês",
+  "assunto": "Relative clauses",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct pronoun: 'The book ____ I bought is new.'",
+  "alternativas": [
+   "where",
+   "who for things",
+   "whose",
+   "whom subject",
+   "that"
+  ],
+  "correta": 4,
+  "explicacao": "That for things as object."
+ },
+ {
+  "id": "q45933",
+  "materia": "Inglês",
+  "assunto": "Relative clauses",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct pronoun: 'This is the house ____ I was born.'",
+  "alternativas": [
+   "which person",
+   "who",
+   "whose",
+   "where",
+   "whom"
+  ],
+  "correta": 3,
+  "explicacao": "Where for place."
+ },
+ {
+  "id": "q45934",
+  "materia": "Inglês",
+  "assunto": "Relative clauses",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct pronoun: 'The girl ____ bag was stolen cried.'",
+  "alternativas": [
+   "which bag person",
+   "where bag",
+   "who bag",
+   "whose",
+   "whom bag"
+  ],
+  "correta": 3,
+  "explicacao": "Whose shows possession.",
+  "imagem": "imagens/MIL-q45934.png"
+ },
+ {
+  "id": "q45935",
+  "materia": "Inglês",
+  "assunto": "Relative clauses",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct sentence (relative clause):",
+  "alternativas": [
+   "The car where he drives is red.",
+   "The car that he drives is red.",
+   "The car who he drives is red.",
+   "The car whose he drives is red.",
+   "The car whom he drives is red."
+  ],
+  "correta": 1,
+  "explicacao": "That for a thing."
+ },
+ {
+  "id": "q45936",
+  "materia": "Inglês",
+  "assunto": "Reported speech",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the reported form: He said, 'I am tired.' He said that he ____ tired.",
+  "alternativas": [
+   "were I",
+   "is yesterday",
+   "be",
+   "am",
+   "was"
+  ],
+  "correta": 4,
+  "explicacao": "Backshift: am -> was."
+ },
+ {
+  "id": "q45937",
+  "materia": "Inglês",
+  "assunto": "Reported speech",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the reported form: She said, 'I will call you.' She said she ____ call me.",
+  "alternativas": [
+   "would",
+   "would to",
+   "call",
+   "calls",
+   "will yesterday"
+  ],
+  "correta": 0,
+  "explicacao": "Will -> would in reported speech.",
+  "imagem": "imagens/MIL-q45937.png"
+ },
+ {
+  "id": "q45938",
+  "materia": "Inglês",
+  "assunto": "Reported speech",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the reported form: 'Where do you live?' he asked. He asked where I ____.",
+  "alternativas": [
+   "to live",
+   "live yesterday",
+   "lives",
+   "lived",
+   "living"
+  ],
+  "correta": 3,
+  "explicacao": "Backshift: live -> lived."
+ },
+ {
+  "id": "q45939",
+  "materia": "Inglês",
+  "assunto": "Reported speech",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the reported form: 'Open the door,' she told me. She told me ____ the door.",
+  "alternativas": [
+   "opening only",
+   "that open",
+   "to open",
+   "open yesterday",
+   "opens"
+  ],
+  "correta": 2,
+  "explicacao": "Tell someone to do something."
+ },
+ {
+  "id": "q45940",
+  "materia": "Inglês",
+  "assunto": "Reported speech",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the reported form: He said, 'I have finished.' He said he ____ finished.",
+  "alternativas": [
+   "have",
+   "having",
+   "has yesterday",
+   "finish",
+   "had"
+  ],
+  "correta": 4,
+  "explicacao": "Present perfect -> past perfect had finished.",
+  "imagem": "imagens/MIL-q45940.png"
+ },
+ {
+  "id": "q45941",
+  "materia": "Inglês",
+  "assunto": "Phrasal verbs",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct meaning: 'Please turn off the lights.' Turn off means:",
+  "alternativas": [
+   "switch on",
+   "increase",
+   "repair",
+   "paint",
+   "switch off"
+  ],
+  "correta": 4,
+  "explicacao": "Turn off = switch off."
+ },
+ {
+  "id": "q45942",
+  "materia": "Inglês",
+  "assunto": "Phrasal verbs",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'I am looking ____ my keys. I cannot find them.'",
+  "alternativas": [
+   "for",
+   "up to",
+   "after of",
+   "into of",
+   "at of"
+  ],
+  "correta": 0,
+  "explicacao": "Look for = search."
+ },
+ {
+  "id": "q45943",
+  "materia": "Inglês",
+  "assunto": "Phrasal verbs",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct meaning: 'The plane took off at noon.' Took off means:",
+  "alternativas": [
+   "arrived",
+   "was repaired",
+   "left the ground",
+   "stopped",
+   "landed"
+  ],
+  "correta": 2,
+  "explicacao": "Take off = leave the ground.",
+  "imagem": "imagens/MIL-q45943.png"
+ },
+ {
+  "id": "q45944",
+  "materia": "Inglês",
+  "assunto": "Phrasal verbs",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'Please fill ____ this form.'",
+  "alternativas": [
+   "at",
+   "on of",
+   "up to",
+   "out of",
+   "in"
+  ],
+  "correta": 4,
+  "explicacao": "Fill in a form."
+ },
+ {
+  "id": "q45945",
+  "materia": "Inglês",
+  "assunto": "Phrasal verbs",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct meaning: 'She gave up smoking last year.' Gave up means:",
+  "alternativas": [
+   "started",
+   "hid",
+   "continued",
+   "stopped",
+   "enjoyed"
+  ],
+  "correta": 3,
+  "explicacao": "Give up = stop doing."
+ },
+ {
+  "id": "q45946",
+  "materia": "Inglês",
+  "assunto": "Quantifiers",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'There is not ____ water in the bottle.'",
+  "alternativas": [
+   "much",
+   "several of",
+   "many",
+   "a few of",
+   "few"
+  ],
+  "correta": 0,
+  "explicacao": "Much with uncountable water in negative.",
+  "imagem": "imagens/MIL-q45946.png"
+ },
+ {
+  "id": "q45947",
+  "materia": "Inglês",
+  "assunto": "Quantifiers",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'How ____ students are there?'",
+  "alternativas": [
+   "many",
+   "little",
+   "a little",
+   "much",
+   "amount"
+  ],
+  "correta": 0,
+  "explicacao": "Many with countable students."
+ },
+ {
+  "id": "q45948",
+  "materia": "Inglês",
+  "assunto": "Quantifiers",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'I have ____ friends in this city, only two.'",
+  "alternativas": [
+   "amount of",
+   "a little",
+   "few",
+   "little",
+   "much"
+  ],
+  "correta": 2,
+  "explicacao": "Few with countable friends, negative sense."
+ },
+ {
+  "id": "q45949",
+  "materia": "Inglês",
+  "assunto": "Quantifiers",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'Would you like ____ coffee?'",
+  "alternativas": [
+   "many of",
+   "some",
+   "any of no",
+   "several coffee",
+   "few of"
+  ],
+  "correta": 1,
+  "explicacao": "Some in offers.",
+  "imagem": "imagens/MIL-q45949.png"
+ },
+ {
+  "id": "q45950",
+  "materia": "Inglês",
+  "assunto": "Quantifiers",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct form: 'There are ____ books on the shelf.'",
+  "alternativas": [
+   "a little",
+   "some",
+   "little",
+   "amount",
+   "much"
+  ],
+  "correta": 1,
+  "explicacao": "Some with plural countable in affirmative."
+ },
+ {
+  "id": "q45951",
+  "materia": "Inglês",
+  "assunto": "Articles",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct article: 'She is ____ honest person.'",
+  "alternativas": [
+   "a",
+   "the one only",
+   "a the",
+   "an",
+   "no article needed here"
+  ],
+  "correta": 3,
+  "explicacao": "An before vowel sound in honest."
+ },
+ {
+  "id": "q45952",
+  "materia": "Inglês",
+  "assunto": "Articles",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct article: '____ sun rises in the east.'",
+  "alternativas": [
+   "One of",
+   "A",
+   "An",
+   "The",
+   "No article"
+  ],
+  "correta": 3,
+  "explicacao": "Unique noun: the sun.",
+  "imagem": "imagens/MIL-q45952.png"
+ },
+ {
+  "id": "q45953",
+  "materia": "Inglês",
+  "assunto": "Articles",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct sentence (article with musical instrument):",
+  "alternativas": [
+   "He plays an piano very well.",
+   "He play the piano very well yesterday now.",
+   "He plays the piano very well.",
+   "He plays a piano the very well.",
+   "He plays piano the very well."
+  ],
+  "correta": 2,
+  "explicacao": "Play the piano."
+ },
+ {
+  "id": "q45954",
+  "materia": "Inglês",
+  "assunto": "Articles",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct article: 'I saw ____ film last night. The film was great.'",
+  "alternativas": [
+   "an",
+   "the first mention only",
+   "a the",
+   "a",
+   "no article"
+  ],
+  "correta": 3,
+  "explicacao": "First mention: a film."
+ },
+ {
+  "id": "q45955",
+  "materia": "Inglês",
+  "assunto": "Articles",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct sentence (no article):",
+  "alternativas": [
+   "She go to school by bus.",
+   "She goes to a school by an bus.",
+   "She goes to the school by the bus every day as pupil.",
+   "She goes to school by bus.",
+   "She goes to school by a bus the."
+  ],
+  "correta": 3,
+  "explicacao": "Go to school (as pupil), by bus: no article.",
+  "imagem": "imagens/MIL-q45955.png"
+ },
+ {
+  "id": "q45956",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct connector: 'He studied hard; ____, he passed the exam.'",
+  "alternativas": [
+   "but",
+   "although",
+   "therefore",
+   "however",
+   "despite"
+  ],
+  "correta": 2,
+  "explicacao": "Result: therefore."
+ },
+ {
+  "id": "q45957",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct connector: '____ it was raining, we went out.'",
+  "alternativas": [
+   "Unless of",
+   "So that",
+   "Because of rain only",
+   "Therefore",
+   "Although"
+  ],
+  "correta": 4,
+  "explicacao": "Concession: Although."
+ },
+ {
+  "id": "q45958",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct connector: 'She was tired ____ she had worked all day.'",
+  "alternativas": [
+   "but",
+   "however",
+   "therefore",
+   "although",
+   "because"
+  ],
+  "correta": 4,
+  "explicacao": "Reason: because.",
+  "imagem": "imagens/MIL-q45958.png"
+ },
+ {
+  "id": "q45959",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct connector: 'Take an umbrella ____ it rains.' (contexto: Connectors, EFOMM).",
+  "alternativas": [
+   "although of",
+   "in case",
+   "however",
+   "therefore",
+   "despite"
+  ],
+  "correta": 1,
+  "explicacao": "Precaution: in case."
+ },
+ {
+  "id": "q45960",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "efomm"
+  ],
+  "enunciado": "Choose the correct connector: 'He is not only intelligent ____ also hardworking.'",
+  "alternativas": [
+   "and also but",
+   "however",
+   "but",
+   "although",
+   "therefore"
+  ],
+  "correta": 2,
+  "explicacao": "Not only... but also."
+ }
+]

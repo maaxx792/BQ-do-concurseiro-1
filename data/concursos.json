@@ -147,19 +147,28 @@
     "id": "aman",
     "nome": "AMAN - Academia Militar das Agulhas Negras",
     "banca": "Exército/AMAN",
-    "arquivo": "questoes/aman.json"
+    "arquivo": "questoes/aman.json",
+    "compartilhados": [
+      "questoes/comum-militares.json"
+    ]
   },
   {
     "id": "efomm",
     "nome": "EFOMM - Escola de Formação de Oficiais da Marinha Mercante",
     "banca": "Marinha/EFOMM",
-    "arquivo": "questoes/efomm.json"
+    "arquivo": "questoes/efomm.json",
+    "compartilhados": [
+      "questoes/comum-militares.json"
+    ]
   },
   {
     "id": "afa",
     "nome": "AFA - Academia da Força Aérea",
     "banca": "FAB/AFA",
-    "arquivo": "questoes/afa.json"
+    "arquivo": "questoes/afa.json",
+    "compartilhados": [
+      "questoes/comum-militares.json"
+    ]
   },
   {
     "id": "rfb",

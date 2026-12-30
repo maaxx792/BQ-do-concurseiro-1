@@ -1,1 +1,8436 @@
-[]
+[
+ {
+  "id": "q44601",
+  "materia": "Matemática",
+  "assunto": "Progressão aritmética",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Numa progressão aritmética de primeiro termo 3 e razão 4, o 12º termo vale:",
+  "alternativas": [
+   "54",
+   "40",
+   "47",
+   "61",
+   "23"
+  ],
+  "correta": 2,
+  "explicacao": "a_12 = a_1 + (12-1)r = 3 + 11.(4) = 47.",
+  "imagem": "imagens/MIL-q44601.png"
+ },
+ {
+  "id": "q44602",
+  "materia": "Matemática",
+  "assunto": "Progressão aritmética",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A soma dos 20 primeiros termos da PA de primeiro termo 2 e razão 3 é:",
+  "alternativas": [
+   "610",
+   "518",
+   "794",
+   "305",
+   "702"
+  ],
+  "correta": 0,
+  "explicacao": "a_20=59; S_20=20.(2+59)/2=610."
+ },
+ {
+  "id": "q44603",
+  "materia": "Matemática",
+  "assunto": "Progressão geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Numa progressão geométrica de primeiro termo 2 e razão 3, o 6º termo vale:",
+  "alternativas": [
+   "632",
+   "243",
+   "559",
+   "413",
+   "486"
+  ],
+  "correta": 4,
+  "explicacao": "a_6=a_1.q^(5)=2.3^5=486."
+ },
+ {
+  "id": "q44604",
+  "materia": "Matemática",
+  "assunto": "Progressão geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A soma dos infinitos termos da PG de primeiro termo 12 e razão 1/3 é:",
+  "alternativas": [
+   "27",
+   "18",
+   "21",
+   "15",
+   "24"
+  ],
+  "correta": 1,
+  "explicacao": "S = a_1/(1-q) = 12/(1-1/3) = 18.",
+  "imagem": "imagens/MIL-q44604.png"
+ },
+ {
+  "id": "q44605",
+  "materia": "Matemática",
+  "assunto": "Logaritmos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se log_2(x - 3) = 4, então x vale:",
+  "alternativas": [
+   "22",
+   "16",
+   "25",
+   "19",
+   "9"
+  ],
+  "correta": 3,
+  "explicacao": "x-3=2^4=16, logo x=19."
+ },
+ {
+  "id": "q44606",
+  "materia": "Matemática",
+  "assunto": "Equação exponencial",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A solução de 2^(x + 1) = 32 é x igual a:",
+  "alternativas": [
+   "3",
+   "6",
+   "4",
+   "7",
+   "5"
+  ],
+  "correta": 2,
+  "explicacao": "2^(x+1)=2^5, logo x+1=5 e x=4."
+ },
+ {
+  "id": "q44607",
+  "materia": "Matemática",
+  "assunto": "Equação do 2º grau",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se r e s são as raízes de x^2 - 7x + 10 = 0, então r^2 + s^2 vale:",
+  "alternativas": [
+   "29",
+   "37",
+   "14",
+   "33",
+   "25"
+  ],
+  "correta": 0,
+  "explicacao": "r+s=7 e rs=10; r^2+s^2=(r+s)^2-2rs=7^2-2.10=29.",
+  "imagem": "imagens/MIL-q44607.png"
+ },
+ {
+  "id": "q44608",
+  "materia": "Matemática",
+  "assunto": "Funções",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se f(x) = 3x + 1 e g(x) = x^2 - 4, então f(g(3)) vale:",
+  "alternativas": [
+   "8",
+   "18",
+   "14",
+   "20",
+   "16"
+  ],
+  "correta": 4,
+  "explicacao": "g(3)=3^2-4=5; f(5)=3.5+1=16."
+ },
+ {
+  "id": "q44609",
+  "materia": "Matemática",
+  "assunto": "Função inversa",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se f(x) = (2x + 6)/4, então f^(-1)(5) vale:",
+  "alternativas": [
+   "8",
+   "7",
+   "6",
+   "9",
+   "10"
+  ],
+  "correta": 1,
+  "explicacao": "y=(2x+6)/4 dá x=(4y-6)/2; para y=5, x=(4.5-6)/2=7."
+ },
+ {
+  "id": "q44610",
+  "materia": "Matemática",
+  "assunto": "Trigonometria",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se sen(t) = 3/5 e cos(t) = 4/5, com t agudo, então sen(2t) vale:",
+  "alternativas": [
+   "23/25",
+   "26/25",
+   "48/25",
+   "24/25",
+   "1"
+  ],
+  "correta": 3,
+  "explicacao": "sen(2t)=2.sen(t).cos(t)=2.(3/5).(4/5)=24/25.",
+  "imagem": "imagens/MIL-q44610.png"
+ },
+ {
+  "id": "q44611",
+  "materia": "Matemática",
+  "assunto": "Trigonometria",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se tg(t) = 1/2, então tg(2t) vale:",
+  "alternativas": [
+   "2",
+   "8/3",
+   "4/3",
+   "5/3",
+   "1"
+  ],
+  "correta": 2,
+  "explicacao": "tg(2t)=2tg(t)/(1-tg^2(t))=2.(1/2)/(1-1/4)=4/3."
+ },
+ {
+  "id": "q44612",
+  "materia": "Matemática",
+  "assunto": "Lei dos cossenos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Num triângulo, dois lados medem 5 e 8 e formam ângulo de 60°. O terceiro lado mede:",
+  "alternativas": [
+   "7",
+   "9",
+   "6",
+   "sqrt(39)",
+   "sqrt(89)"
+  ],
+  "correta": 0,
+  "explicacao": "c^2=5^2+8^2-2.5.8.cos(60°)=25+64-40=49, logo c=7."
+ },
+ {
+  "id": "q44613",
+  "materia": "Matemática",
+  "assunto": "Números complexos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O módulo do número complexo z = 3 - 4i é: (contexto: Números complexos, AFA).",
+  "alternativas": [
+   "6",
+   "4",
+   "7",
+   "2",
+   "5"
+  ],
+  "correta": 4,
+  "explicacao": "|z|=sqrt(3^2+4^2)=sqrt(25)=5.",
+  "imagem": "imagens/MIL-q44613.png"
+ },
+ {
+  "id": "q44614",
+  "materia": "Matemática",
+  "assunto": "Números complexos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O valor de i^23 é:",
+  "alternativas": [
+   "i",
+   "-i",
+   "-1",
+   "0",
+   "1"
+  ],
+  "correta": 1,
+  "explicacao": "i^4=1 e 23=4.5+3, logo i^23=i^3=-i."
+ },
+ {
+  "id": "q44615",
+  "materia": "Matemática",
+  "assunto": "Análise combinatória",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O coeficiente binomial C(10,3) vale:",
+  "alternativas": [
+   "156",
+   "60",
+   "138",
+   "120",
+   "102"
+  ],
+  "correta": 3,
+  "explicacao": "C(10,3)=10!/(3!7!)=120."
+ },
+ {
+  "id": "q44616",
+  "materia": "Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No lançamento de dois dados honestos, a probabilidade de a soma ser 7 é:",
+  "alternativas": [
+   "7/36",
+   "1/12",
+   "1/6",
+   "1/4",
+   "5/36"
+  ],
+  "correta": 2,
+  "explicacao": "Há 6 pares favoráveis entre 36 possíveis: 6/36=1/6.",
+  "imagem": "imagens/MIL-q44616.png"
+ },
+ {
+  "id": "q44617",
+  "materia": "Matemática",
+  "assunto": "Análise combinatória",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "De quantas maneiras pode-se formar uma comissão de 3 pessoas escolhidas entre 8 pessoas?",
+  "alternativas": [
+   "56",
+   "64",
+   "48",
+   "72",
+   "28"
+  ],
+  "correta": 0,
+  "explicacao": "É uma combinação: C(8,3)=56."
+ },
+ {
+  "id": "q44618",
+  "materia": "Matemática",
+  "assunto": "Determinantes",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O determinante da matriz [[4, 2], [1, 5]] vale:",
+  "alternativas": [
+   "15",
+   "24",
+   "9",
+   "21",
+   "18"
+  ],
+  "correta": 4,
+  "explicacao": "det=4.5-(2).(1)=18."
+ },
+ {
+  "id": "q44619",
+  "materia": "Matemática",
+  "assunto": "Matrizes",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se A = [[2, 1], [3, 4]] e B = [[5, 2], [1, 3]], o elemento da 1ª linha e 2ª coluna de AB vale:",
+  "alternativas": [
+   "9",
+   "7",
+   "3",
+   "8",
+   "6"
+  ],
+  "correta": 1,
+  "explicacao": "É 2.2+1.3=7.",
+  "imagem": "imagens/MIL-q44619.png"
+ },
+ {
+  "id": "q44620",
+  "materia": "Matemática",
+  "assunto": "Sistemas lineares",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se x + y = 7 e x - y = 3, então x.y vale:",
+  "alternativas": [
+   "5",
+   "12",
+   "8",
+   "10",
+   "14"
+  ],
+  "correta": 3,
+  "explicacao": "Somando, 2x=10, x=5 e y=2; x.y=10."
+ },
+ {
+  "id": "q44621",
+  "materia": "Matemática",
+  "assunto": "Geometria analítica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A distância entre os pontos (1, 2) e (4, 6) é:",
+  "alternativas": [
+   "6",
+   "4",
+   "5",
+   "7",
+   "2"
+  ],
+  "correta": 2,
+  "explicacao": "d=sqrt((3)^2+(4)^2)=sqrt(25)=5."
+ },
+ {
+  "id": "q44622",
+  "materia": "Matemática",
+  "assunto": "Geometria analítica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A circunferência x^2 + y^2 - 4x + 6y - 12 = 0 tem raio igual a:",
+  "alternativas": [
+   "5",
+   "4",
+   "7",
+   "2",
+   "6"
+  ],
+  "correta": 0,
+  "explicacao": "Completando quadrados: (x-2)^2+(y-(-3))^2=25, logo o raio é 5.",
+  "imagem": "imagens/MIL-q44622.png"
+ },
+ {
+  "id": "q44623",
+  "materia": "Matemática",
+  "assunto": "Geometria analítica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma reta perpendicular à reta de coeficiente angular 2/3 tem coeficiente angular:",
+  "alternativas": [
+   "-1/2",
+   "-3",
+   "-1",
+   "-2",
+   "-3/2"
+  ],
+  "correta": 4,
+  "explicacao": "Retas perpendiculares têm coeficientes com produto -1: m=-1/(2/3)=-3/2."
+ },
+ {
+  "id": "q44624",
+  "materia": "Matemática",
+  "assunto": "Função quadrática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O valor mínimo de f(x) = x^2 - 6x + 5 é:",
+  "alternativas": [
+   "-1",
+   "-4",
+   "-3",
+   "-5",
+   "-2"
+  ],
+  "correta": 1,
+  "explicacao": "O vértice tem x=3; f(3)=-4, que é o valor mínimo."
+ },
+ {
+  "id": "q44625",
+  "materia": "Matemática",
+  "assunto": "Polinômios",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O resto da divisão de P(x) = x^3 - 2x + 5 por (x - (2)) é:",
+  "alternativas": [
+   "10",
+   "8",
+   "11",
+   "9",
+   "4"
+  ],
+  "correta": 3,
+  "explicacao": "Pelo teorema do resto, o resto é P(2)=2^3-2.(2)+5=9.",
+  "imagem": "imagens/MIL-q44625.png"
+ },
+ {
+  "id": "q44626",
+  "materia": "Matemática",
+  "assunto": "Inequações",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O conjunto solução de x^2 - 7x + 10 <= 0 é:",
+  "alternativas": [
+   "(2, 5)",
+   "[5, +infinito)",
+   "[2, 5]",
+   "(-infinito, 2]",
+   "(-infinito, 2] U [5, +infinito)"
+  ],
+  "correta": 2,
+  "explicacao": "x^2-7x+10=(x-2)(x-5); a parábola é <=0 entre as raízes 2 e 5."
+ },
+ {
+  "id": "q44627",
+  "materia": "Matemática",
+  "assunto": "Equação modular",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A soma das soluções de |x - 4| = 7 é:",
+  "alternativas": [
+   "8",
+   "10",
+   "4",
+   "9",
+   "7"
+  ],
+  "correta": 0,
+  "explicacao": "x-4=7 ou x-4=-7: x=11 ou x=-3; soma=8."
+ },
+ {
+  "id": "q44628",
+  "materia": "Matemática",
+  "assunto": "Matemática financeira",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um capital de R$ 1000 aplicado a juros compostos de 10% ao ano, por 2 anos, gera montante de:",
+  "alternativas": [
+   "605 reais",
+   "1392 reais",
+   "1028 reais",
+   "1574 reais",
+   "1210 reais"
+  ],
+  "correta": 4,
+  "explicacao": "M=1000.(1+10/100)^2=1210.",
+  "imagem": "imagens/MIL-q44628.png"
+ },
+ {
+  "id": "q44629",
+  "materia": "Matemática",
+  "assunto": "Geometria plana",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O número de diagonais de um polígono convexo de 10 lados é:",
+  "alternativas": [
+   "40",
+   "35",
+   "30",
+   "45",
+   "17"
+  ],
+  "correta": 1,
+  "explicacao": "d=n(n-3)/2=10.7/2=35."
+ },
+ {
+  "id": "q44630",
+  "materia": "Matemática",
+  "assunto": "Geometria plana",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A área de um setor circular de raio 6 e ângulo central de 60° é:",
+  "alternativas": [
+   "3pi",
+   "11pi",
+   "18pi",
+   "6pi",
+   "12pi"
+  ],
+  "correta": 3,
+  "explicacao": "A=(60/360).pi.6^2=6pi."
+ },
+ {
+  "id": "q44631",
+  "materia": "Matemática",
+  "assunto": "Geometria espacial",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O volume de um paralelepípedo retângulo de arestas 3, 4 e 5 é:",
+  "alternativas": [
+   "78 u.v.",
+   "30 u.v.",
+   "60 u.v.",
+   "69 u.v.",
+   "51 u.v."
+  ],
+  "correta": 2,
+  "explicacao": "V=3.4.5=60.",
+  "imagem": "imagens/MIL-q44631.png"
+ },
+ {
+  "id": "q44632",
+  "materia": "Matemática",
+  "assunto": "Geometria espacial",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O volume de uma esfera de raio 3 é:",
+  "alternativas": [
+   "36pi",
+   "48pi",
+   "72pi",
+   "9pi",
+   "108pi"
+  ],
+  "correta": 0,
+  "explicacao": "V=(4/3)pi r^3=(4/3)pi.3^3=36pi."
+ },
+ {
+  "id": "q44633",
+  "materia": "Matemática",
+  "assunto": "Geometria espacial",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O volume de um cone circular reto de raio 3 e altura 4 é:",
+  "alternativas": [
+   "36pi",
+   "6pi",
+   "21pi",
+   "24pi",
+   "12pi"
+  ],
+  "correta": 4,
+  "explicacao": "V=(1/3)pi r^2 h=(1/3)pi.3^2.4=12pi."
+ },
+ {
+  "id": "q44634",
+  "materia": "Matemática",
+  "assunto": "Semelhança de triângulos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um poste de 2 m projeta sombra de 3 m. No mesmo instante, um prédio projeta sombra de 15 m. A altura do prédio é:",
+  "alternativas": [
+   "8 m",
+   "10 m",
+   "14 m",
+   "16 m",
+   "12 m"
+  ],
+  "correta": 1,
+  "explicacao": "Por semelhança, H/15=2/3, logo H=10 m.",
+  "imagem": "imagens/MIL-q44634.png"
+ },
+ {
+  "id": "q44635",
+  "materia": "Matemática",
+  "assunto": "Sequências",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma sequência satisfaz a_1 = 2 e a_(n+1) = a_n + 3. Então a_10 vale:",
+  "alternativas": [
+   "37",
+   "14",
+   "33",
+   "29",
+   "25"
+  ],
+  "correta": 3,
+  "explicacao": "É uma PA de razão 3: a_10=2+9.3=29."
+ },
+ {
+  "id": "q44636",
+  "materia": "Matemática",
+  "assunto": "Funções",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O domínio da função f(x) = log_3(x - (4)) é:",
+  "alternativas": [
+   "todos os reais",
+   "x >= 4",
+   "x > 4",
+   "x < 4",
+   "x != 4"
+  ],
+  "correta": 2,
+  "explicacao": "O logaritmando deve ser positivo: x-(4)>0, ou seja, x>4."
+ },
+ {
+  "id": "q44637",
+  "materia": "Matemática",
+  "assunto": "Função exponencial",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma população de 500 indivíduos dobra a cada ano. Após 4 anos, ela será de:",
+  "alternativas": [
+   "8000",
+   "9200",
+   "6800",
+   "10400",
+   "4000"
+  ],
+  "correta": 0,
+  "explicacao": "P=500.2^4=8000 indivíduos.",
+  "imagem": "imagens/MIL-q44637.png"
+ },
+ {
+  "id": "q44638",
+  "materia": "Matemática",
+  "assunto": "Logaritmos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O valor de log_2(8) + log_3(9) é: (contexto: Logaritmos, AFA).",
+  "alternativas": [
+   "4",
+   "7",
+   "2",
+   "6",
+   "5"
+  ],
+  "correta": 4,
+  "explicacao": "log_2(8)=3 e log_3(9)=2; soma=5."
+ },
+ {
+  "id": "q44639",
+  "materia": "Matemática",
+  "assunto": "Trigonometria",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se tg(A) = 1/2 e tg(B) = 1/3, então tg(A + B) vale:",
+  "alternativas": [
+   "3",
+   "1",
+   "4",
+   "2",
+   "0"
+  ],
+  "correta": 1,
+  "explicacao": "tg(A+B)=(tgA+tgB)/(1-tgA.tgB)=(1/2+1/3)/(1-1/6)=1."
+ },
+ {
+  "id": "q44640",
+  "materia": "Matemática",
+  "assunto": "Lei dos senos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Num triângulo, um lado de medida 6 é oposto ao ângulo de 30°, e outro lado é oposto ao ângulo de 90°. Esse outro lado mede:",
+  "alternativas": [
+   "6",
+   "14",
+   "10",
+   "12",
+   "16"
+  ],
+  "correta": 3,
+  "explicacao": "Pela lei dos senos, 6/sen(30°)=b/sen(90°), ou seja, 6/(1/2)=b, b=12.",
+  "imagem": "imagens/MIL-q44640.png"
+ },
+ {
+  "id": "q44641",
+  "materia": "Matemática",
+  "assunto": "Vetores",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O produto escalar dos vetores u = (2, 3) e w = (4, -1) é:",
+  "alternativas": [
+   "6",
+   "4",
+   "5",
+   "7",
+   "2"
+  ],
+  "correta": 2,
+  "explicacao": "u.w=2.4+(3).(-1)=5."
+ },
+ {
+  "id": "q44642",
+  "materia": "Matemática",
+  "assunto": "Geometria analítica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A distância do ponto (0, 0) à reta 3x + 4y - 10 = 0 é:",
+  "alternativas": [
+   "2",
+   "1",
+   "4",
+   "5",
+   "3"
+  ],
+  "correta": 0,
+  "explicacao": "d=|3.0+4.0-10|/sqrt(3^2+4^2)=10/5=2."
+ },
+ {
+  "id": "q44643",
+  "materia": "Matemática",
+  "assunto": "Cônicas",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Na elipse x^2/25 + y^2/9 = 1, a distância entre os focos é:",
+  "alternativas": [
+   "10",
+   "4",
+   "9",
+   "7",
+   "8"
+  ],
+  "correta": 4,
+  "explicacao": "c^2=a^2-b^2=25-9=16, c=4; distância focal=2c=8.",
+  "imagem": "imagens/MIL-q44643.png"
+ },
+ {
+  "id": "q44644",
+  "materia": "Matemática",
+  "assunto": "Análise combinatória",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Quantos anagramas tem uma palavra com 6 letras, das quais exatamente duas são iguais entre si e as demais distintas?",
+  "alternativas": [
+   "180",
+   "360",
+   "414",
+   "306",
+   "468"
+  ],
+  "correta": 1,
+  "explicacao": "Permutação com repetição: 6!/2!=360."
+ },
+ {
+  "id": "q44645",
+  "materia": "Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma urna tem 3 bolas vermelhas e 7 azuis. Retirando uma bola ao acaso, a probabilidade de ela não ser vermelha é:",
+  "alternativas": [
+   "3/10",
+   "1/2",
+   "9/10",
+   "7/10",
+   "1/10"
+  ],
+  "correta": 3,
+  "explicacao": "São 7 favoráveis em 10: 7/10=7/10."
+ },
+ {
+  "id": "q44646",
+  "materia": "Matemática",
+  "assunto": "Estatística",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A média ponderada das notas 6, 8 e 10, com pesos 1, 2 e 3, respectivamente, é:",
+  "alternativas": [
+   "25/3",
+   "28/3",
+   "26/3",
+   "52/3",
+   "9"
+  ],
+  "correta": 2,
+  "explicacao": "M=(6.1+8.2+10.3)/(6)=26/3.",
+  "imagem": "imagens/MIL-q44646.png"
+ },
+ {
+  "id": "q44647",
+  "materia": "Matemática",
+  "assunto": "Aritmética",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O resto da divisão de 2^10 por 7 é:",
+  "alternativas": [
+   "2",
+   "4",
+   "5",
+   "3",
+   "1"
+  ],
+  "correta": 0,
+  "explicacao": "2^10=1024; dividindo por 7, o resto é 2."
+ },
+ {
+  "id": "q44648",
+  "materia": "Matemática",
+  "assunto": "Números complexos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "As raízes de x^2 - 2x + 5 = 0 são:",
+  "alternativas": [
+   "-1 + 2i e -1 - 2i",
+   "1 + 2i e -1 - 2i",
+   "2 + 1i e 2 - 1i",
+   "3 e -1",
+   "1 + 2i e 1 - 2i"
+  ],
+  "correta": 4,
+  "explicacao": "Delta=4-4.5=-16; x=(2 +/- 4i)/2=1 +/- 2i."
+ },
+ {
+  "id": "q44649",
+  "materia": "Matemática",
+  "assunto": "Inequações",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A solução de 2^x > 32 é:",
+  "alternativas": [
+   "x < 5",
+   "x > 5",
+   "x >= 5",
+   "x > 32",
+   "x < 32"
+  ],
+  "correta": 1,
+  "explicacao": "2^x>2^5 e a base é maior que 1, logo x>5.",
+  "imagem": "imagens/MIL-q44649.png"
+ },
+ {
+  "id": "q44650",
+  "materia": "Matemática",
+  "assunto": "Função quadrática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O valor máximo de f(x) = -x^2 + 10x é:",
+  "alternativas": [
+   "21",
+   "33",
+   "12",
+   "25",
+   "29"
+  ],
+  "correta": 3,
+  "explicacao": "O vértice está em x=5; f(5)=-5^2+10.5=25."
+ },
+ {
+  "id": "q44651",
+  "materia": "Matemática",
+  "assunto": "Progressão geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Numa PG, a_2 = 6 e a_5 = 48. A razão da PG é:",
+  "alternativas": [
+   "4",
+   "5",
+   "2",
+   "3",
+   "1"
+  ],
+  "correta": 2,
+  "explicacao": "a_5/a_2=q^3=48/6=8, logo q=2."
+ },
+ {
+  "id": "q44652",
+  "materia": "Matemática",
+  "assunto": "Sequências",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A soma 1/(1.2) + 1/(2.3) + ... + 1/(9.10) vale:",
+  "alternativas": [
+   "9/10",
+   "9/5",
+   "1",
+   "4/5",
+   "11/10"
+  ],
+  "correta": 0,
+  "explicacao": "Cada parcela é 1/k-1/(k+1); a soma telescópica é 1-1/10=9/10.",
+  "imagem": "imagens/MIL-q44652.png"
+ },
+ {
+  "id": "q44653",
+  "materia": "Matemática",
+  "assunto": "Trigonometria",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Para qualquer t real, sen^2(t) + cos^2(t) + tg(45°) + 3 vale:",
+  "alternativas": [
+   "6",
+   "4",
+   "7",
+   "2",
+   "5"
+  ],
+  "correta": 4,
+  "explicacao": "sen^2+cos^2=1 e tg(45°)=1; total=1+1+3=5."
+ },
+ {
+  "id": "q44654",
+  "materia": "Matemática",
+  "assunto": "Geometria analítica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A área do triângulo de vértices (0, 0), (6, 0) e (0, 4) é:",
+  "alternativas": [
+   "10",
+   "12",
+   "16",
+   "18",
+   "14"
+  ],
+  "correta": 1,
+  "explicacao": "É retângulo de catetos 6 e 4: A=6.4/2=12."
+ },
+ {
+  "id": "q44655",
+  "materia": "Matemática",
+  "assunto": "Geometria plana",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um ângulo inscrito numa circunferência subtende o mesmo arco que um ângulo central de 80°. O ângulo inscrito mede:",
+  "alternativas": [
+   "52°",
+   "20°",
+   "46°",
+   "40°",
+   "34°"
+  ],
+  "correta": 3,
+  "explicacao": "O inscrito é metade do central: 80/2=40°.",
+  "imagem": "imagens/MIL-q44655.png"
+ },
+ {
+  "id": "q44656",
+  "materia": "Matemática",
+  "assunto": "Geometria plana",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "De um ponto externo P, traça-se uma tangente PT a uma circunferência e uma secante que a corta a distâncias 4 e 9 de P. O comprimento PT é:",
+  "alternativas": [
+   "3",
+   "7",
+   "6",
+   "5",
+   "8"
+  ],
+  "correta": 2,
+  "explicacao": "Potência de ponto: PT^2=4.9=36, logo PT=6."
+ },
+ {
+  "id": "q44657",
+  "materia": "Matemática",
+  "assunto": "Inequações",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O conjunto solução de log_2(x) < 3 é:",
+  "alternativas": [
+   "0 < x < 8",
+   "x < 8",
+   "x > 8",
+   "0 < x < 3",
+   "x > 3"
+  ],
+  "correta": 0,
+  "explicacao": "Exige x>0 e, como a base é maior que 1, x<2^3=8."
+ },
+ {
+  "id": "q44658",
+  "materia": "Matemática",
+  "assunto": "Matrizes",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Na inversa da matriz [[2, 1], [1, 1]], o elemento da 1ª linha e 1ª coluna vale:",
+  "alternativas": [
+   "0",
+   "3",
+   "4",
+   "2",
+   "1"
+  ],
+  "correta": 4,
+  "explicacao": "A inversa é (1/1).[[1, -1], [-1, 2]]; o elemento pedido é 1/1=1.",
+  "imagem": "imagens/MIL-q44658.png"
+ },
+ {
+  "id": "q44659",
+  "materia": "Matemática",
+  "assunto": "Sistemas lineares",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Resolvendo o sistema 2x + y = 8 e x - y = 1, obtém-se x igual a:",
+  "alternativas": [
+   "5",
+   "3",
+   "6",
+   "4",
+   "2"
+  ],
+  "correta": 1,
+  "explicacao": "Somando as equações, 3x=9, logo x=3 (e y=2)."
+ },
+ {
+  "id": "q44660",
+  "materia": "Matemática",
+  "assunto": "Binômio de Newton",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No desenvolvimento de (x + 2)^5, o coeficiente de x^3 é:",
+  "alternativas": [
+   "20",
+   "46",
+   "34",
+   "40",
+   "52"
+  ],
+  "correta": 3,
+  "explicacao": "C(5,3).2^2=10.4=40."
+ },
+ {
+  "id": "q44661",
+  "materia": "Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma urna tem 4 bolas vermelhas entre 10 bolas. Retirando duas bolas sem reposição, a probabilidade de ambas serem vermelhas é:",
+  "alternativas": [
+   "1/5",
+   "1/15",
+   "2/15",
+   "4/15",
+   "8/15"
+  ],
+  "correta": 2,
+  "explicacao": "P=(4/10).(3/9)=2/15.",
+  "imagem": "imagens/MIL-q44661.png"
+ },
+ {
+  "id": "q44662",
+  "materia": "Matemática",
+  "assunto": "Análise combinatória",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Quantos números de três algarismos têm todos os algarismos distintos?",
+  "alternativas": [
+   "648",
+   "551",
+   "842",
+   "324",
+   "745"
+  ],
+  "correta": 0,
+  "explicacao": "Centenas: 9 opções (sem zero); dezenas: 9; unidades: 8. Total=9.9.8=648."
+ },
+ {
+  "id": "q44663",
+  "materia": "Matemática",
+  "assunto": "Progressão aritmética",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Inserindo 5 meios aritméticos entre 5 e 29, a razão da PA obtida é:",
+  "alternativas": [
+   "6",
+   "7",
+   "5",
+   "3",
+   "4"
+  ],
+  "correta": 4,
+  "explicacao": "r=(29-5)/(5+1)=24/6=4."
+ },
+ {
+  "id": "q44664",
+  "materia": "Matemática",
+  "assunto": "Funções",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se f(x) = x^4 + 2, então f(-3) - f(3) vale:",
+  "alternativas": [
+   "6",
+   "0",
+   "166",
+   "-166",
+   "83"
+  ],
+  "correta": 1,
+  "explicacao": "f é par, pois só há potências pares: f(-3)=f(3)=83; a diferença é 0.",
+  "imagem": "imagens/MIL-q44664.png"
+ },
+ {
+  "id": "q44665",
+  "materia": "Matemática",
+  "assunto": "Progressão geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A soma dos 6 primeiros termos da PG de primeiro termo 3 e razão 2 é:",
+  "alternativas": [
+   "217",
+   "161",
+   "245",
+   "189",
+   "94"
+  ],
+  "correta": 3,
+  "explicacao": "S_6=3.(2^6-1)/(2-1)=189."
+ },
+ {
+  "id": "q44666",
+  "materia": "Matemática",
+  "assunto": "Progressão aritmética",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Numa progressão aritmética de primeiro termo 7 e razão -2, o 15º termo vale:",
+  "alternativas": [
+   "-24",
+   "-15",
+   "-21",
+   "-12",
+   "-18"
+  ],
+  "correta": 2,
+  "explicacao": "a_15 = a_1 + (15-1)r = 7 + 14.(-2) = -21."
+ },
+ {
+  "id": "q44667",
+  "materia": "Matemática",
+  "assunto": "Progressão aritmética",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A soma dos 16 primeiros termos da PA de primeiro termo 5 e razão 2 é:",
+  "alternativas": [
+   "320",
+   "416",
+   "160",
+   "368",
+   "272"
+  ],
+  "correta": 0,
+  "explicacao": "a_16=35; S_16=16.(5+35)/2=320.",
+  "imagem": "imagens/MIL-q44667.png"
+ },
+ {
+  "id": "q44668",
+  "materia": "Matemática",
+  "assunto": "Progressão geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Numa progressão geométrica de primeiro termo 5 e razão 2, o 8º termo vale:",
+  "alternativas": [
+   "320",
+   "736",
+   "544",
+   "832",
+   "640"
+  ],
+  "correta": 4,
+  "explicacao": "a_8=a_1.q^(7)=5.2^7=640."
+ },
+ {
+  "id": "q44669",
+  "materia": "Matemática",
+  "assunto": "Progressão geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A soma dos infinitos termos da PG de primeiro termo 20 e razão 1/2 é:",
+  "alternativas": [
+   "46",
+   "40",
+   "34",
+   "52",
+   "58"
+  ],
+  "correta": 1,
+  "explicacao": "S = a_1/(1-q) = 20/(1-1/2) = 40."
+ },
+ {
+  "id": "q44670",
+  "materia": "Matemática",
+  "assunto": "Logaritmos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se log_2(x - 5) = 3, então x vale:",
+  "alternativas": [
+   "11",
+   "17",
+   "6",
+   "13",
+   "15"
+  ],
+  "correta": 3,
+  "explicacao": "x-5=2^3=8, logo x=13.",
+  "imagem": "imagens/MIL-q44670.png"
+ },
+ {
+  "id": "q44671",
+  "materia": "Matemática",
+  "assunto": "Equação exponencial",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A solução de 2^(x + 2) = 64 é x igual a:",
+  "alternativas": [
+   "6",
+   "7",
+   "4",
+   "5",
+   "3"
+  ],
+  "correta": 2,
+  "explicacao": "2^(x+2)=2^6, logo x+2=6 e x=4."
+ },
+ {
+  "id": "q44672",
+  "materia": "Matemática",
+  "assunto": "Equação do 2º grau",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se r e s são as raízes de x^2 - 9x + 14 = 0, então r^2 + s^2 vale:",
+  "alternativas": [
+   "53",
+   "26",
+   "61",
+   "45",
+   "69"
+  ],
+  "correta": 0,
+  "explicacao": "r+s=9 e rs=14; r^2+s^2=(r+s)^2-2rs=9^2-2.14=53."
+ },
+ {
+  "id": "q44673",
+  "materia": "Matemática",
+  "assunto": "Funções",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se f(x) = 2x - 5 e g(x) = x^2 - 1, então f(g(4)) vale:",
+  "alternativas": [
+   "29",
+   "21",
+   "33",
+   "12",
+   "25"
+  ],
+  "correta": 4,
+  "explicacao": "g(4)=4^2-1=15; f(15)=2.15-5=25.",
+  "imagem": "imagens/MIL-q44673.png"
+ },
+ {
+  "id": "q44674",
+  "materia": "Matemática",
+  "assunto": "Função inversa",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se f(x) = (3x + 9)/3, então f^(-1)(7) vale:",
+  "alternativas": [
+   "3",
+   "4",
+   "6",
+   "7",
+   "5"
+  ],
+  "correta": 1,
+  "explicacao": "y=(3x+9)/3 dá x=(3y-9)/3; para y=7, x=(3.7-9)/3=4."
+ },
+ {
+  "id": "q44675",
+  "materia": "Matemática",
+  "assunto": "Trigonometria",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se sen(t) = 5/13 e cos(t) = 12/13, com t agudo, então sen(2t) vale:",
+  "alternativas": [
+   "122/169",
+   "240/169",
+   "121/169",
+   "120/169",
+   "119/169"
+  ],
+  "correta": 3,
+  "explicacao": "sen(2t)=2.sen(t).cos(t)=2.(5/13).(12/13)=120/169."
+ },
+ {
+  "id": "q44676",
+  "materia": "Matemática",
+  "assunto": "Trigonometria",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se tg(t) = 1/3, então tg(2t) vale:",
+  "alternativas": [
+   "3/2",
+   "1",
+   "3/4",
+   "1/2",
+   "5/4"
+  ],
+  "correta": 2,
+  "explicacao": "tg(2t)=2tg(t)/(1-tg^2(t))=2.(1/3)/(1-1/9)=3/4.",
+  "imagem": "imagens/MIL-q44676.png"
+ },
+ {
+  "id": "q44677",
+  "materia": "Matemática",
+  "assunto": "Lei dos cossenos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Num triângulo, dois lados medem 3 e 5 e formam ângulo de 60°. O terceiro lado mede:",
+  "alternativas": [
+   "sqrt(19)",
+   "4",
+   "sqrt(31)",
+   "sqrt(34)",
+   "7"
+  ],
+  "correta": 0,
+  "explicacao": "c^2=3^2+5^2-2.3.5.cos(60°)=9+25-15=19, logo c=sqrt(19)."
+ },
+ {
+  "id": "q44678",
+  "materia": "Matemática",
+  "assunto": "Números complexos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O módulo do número complexo z = 6 + 8i é:",
+  "alternativas": [
+   "8",
+   "14",
+   "5",
+   "12",
+   "10"
+  ],
+  "correta": 4,
+  "explicacao": "|z|=sqrt(6^2+8^2)=sqrt(100)=10."
+ },
+ {
+  "id": "q44679",
+  "materia": "Matemática",
+  "assunto": "Números complexos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O valor de i^34 é:",
+  "alternativas": [
+   "-i",
+   "-1",
+   "0",
+   "1",
+   "i"
+  ],
+  "correta": 1,
+  "explicacao": "i^4=1 e 34=4.8+2, logo i^34=i^2=-1.",
+  "imagem": "imagens/MIL-q44679.png"
+ },
+ {
+  "id": "q44680",
+  "materia": "Matemática",
+  "assunto": "Análise combinatória",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O coeficiente binomial C(12,4) vale:",
+  "alternativas": [
+   "247",
+   "569",
+   "421",
+   "495",
+   "643"
+  ],
+  "correta": 3,
+  "explicacao": "C(12,4)=12!/(4!8!)=495."
+ },
+ {
+  "id": "q44681",
+  "materia": "Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No lançamento de dois dados honestos, a probabilidade de a soma ser 9 é:",
+  "alternativas": [
+   "1/12",
+   "1/4",
+   "1/9",
+   "5/36",
+   "7/36"
+  ],
+  "correta": 2,
+  "explicacao": "Há 4 pares favoráveis entre 36 possíveis: 4/36=1/9."
+ },
+ {
+  "id": "q44682",
+  "materia": "Matemática",
+  "assunto": "Análise combinatória",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "De quantas maneiras pode-se formar uma comissão de 2 pessoas escolhidas entre 9 pessoas?",
+  "alternativas": [
+   "36",
+   "31",
+   "46",
+   "18",
+   "41"
+  ],
+  "correta": 0,
+  "explicacao": "É uma combinação: C(9,2)=36.",
+  "imagem": "imagens/MIL-q44682.png"
+ },
+ {
+  "id": "q44683",
+  "materia": "Matemática",
+  "assunto": "Determinantes",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O determinante da matriz [[3, -2], [4, 1]] vale:",
+  "alternativas": [
+   "15",
+   "5",
+   "13",
+   "9",
+   "11"
+  ],
+  "correta": 4,
+  "explicacao": "det=3.1-(-2).(4)=11."
+ },
+ {
+  "id": "q44684",
+  "materia": "Matemática",
+  "assunto": "Matrizes",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se A = [[1, 5], [2, 3]] e B = [[4, 1], [2, 6]], o elemento da 1ª linha e 2ª coluna de AB vale:",
+  "alternativas": [
+   "15",
+   "31",
+   "36",
+   "26",
+   "41"
+  ],
+  "correta": 1,
+  "explicacao": "É 1.1+5.6=31."
+ },
+ {
+  "id": "q44685",
+  "materia": "Matemática",
+  "assunto": "Sistemas lineares",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se x + y = 11 e x - y = -3, então x.y vale:",
+  "alternativas": [
+   "32",
+   "24",
+   "36",
+   "28",
+   "14"
+  ],
+  "correta": 3,
+  "explicacao": "Somando, 2x=8, x=4 e y=7; x.y=28.",
+  "imagem": "imagens/MIL-q44685.png"
+ },
+ {
+  "id": "q44686",
+  "materia": "Matemática",
+  "assunto": "Geometria analítica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A distância entre os pontos (-1, 3) e (2, -1) é:",
+  "alternativas": [
+   "4",
+   "7",
+   "5",
+   "2",
+   "6"
+  ],
+  "correta": 2,
+  "explicacao": "d=sqrt((3)^2+(-4)^2)=sqrt(25)=5."
+ },
+ {
+  "id": "q44687",
+  "materia": "Matemática",
+  "assunto": "Geometria analítica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A circunferência x^2 + y^2 + 2x - 8y + 8 = 0 tem raio igual a:",
+  "alternativas": [
+   "3",
+   "5",
+   "6",
+   "4",
+   "2"
+  ],
+  "correta": 0,
+  "explicacao": "Completando quadrados: (x--1)^2+(y-(4))^2=9, logo o raio é 3."
+ },
+ {
+  "id": "q44688",
+  "materia": "Matemática",
+  "assunto": "Geometria analítica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma reta perpendicular à reta de coeficiente angular -4/5 tem coeficiente angular:",
+  "alternativas": [
+   "5/2",
+   "3/2",
+   "1",
+   "7/4",
+   "5/4"
+  ],
+  "correta": 4,
+  "explicacao": "Retas perpendiculares têm coeficientes com produto -1: m=-1/(-4/5)=5/4.",
+  "imagem": "imagens/MIL-q44688.png"
+ },
+ {
+  "id": "q44689",
+  "materia": "Matemática",
+  "assunto": "Função quadrática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O valor máximo de f(x) = -x^2 + 4x + 3 é:",
+  "alternativas": [
+   "8",
+   "7",
+   "6",
+   "9",
+   "10"
+  ],
+  "correta": 1,
+  "explicacao": "O vértice tem x=2; f(2)=7, que é o valor máximo."
+ },
+ {
+  "id": "q44690",
+  "materia": "Matemática",
+  "assunto": "Polinômios",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O resto da divisão de P(x) = x^3 - 2x + 4 por (x - (-1)) é:",
+  "alternativas": [
+   "4",
+   "7",
+   "2",
+   "5",
+   "6"
+  ],
+  "correta": 3,
+  "explicacao": "Pelo teorema do resto, o resto é P(-1)=-1^3-2.(-1)+4=5."
+ },
+ {
+  "id": "q44691",
+  "materia": "Matemática",
+  "assunto": "Inequações",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O conjunto solução de x^2 - 5x + 4 <= 0 é:",
+  "alternativas": [
+   "[4, +infinito)",
+   "(-infinito, 1]",
+   "[1, 4]",
+   "(-infinito, 1] U [4, +infinito)",
+   "(1, 4)"
+  ],
+  "correta": 2,
+  "explicacao": "x^2-5x+4=(x-1)(x-4); a parábola é <=0 entre as raízes 1 e 4.",
+  "imagem": "imagens/MIL-q44691.png"
+ },
+ {
+  "id": "q44692",
+  "materia": "Matemática",
+  "assunto": "Equação modular",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A soma das soluções de |x - 2| = 5 é:",
+  "alternativas": [
+   "4",
+   "7",
+   "5",
+   "3",
+   "6"
+  ],
+  "correta": 0,
+  "explicacao": "x-2=5 ou x-2=-5: x=7 ou x=-3; soma=4."
+ },
+ {
+  "id": "q44693",
+  "materia": "Matemática",
+  "assunto": "Matemática financeira",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um capital de R$ 2000 aplicado a juros compostos de 20% ao ano, por 2 anos, gera montante de:",
+  "alternativas": [
+   "3312 reais",
+   "2448 reais",
+   "3744 reais",
+   "1440 reais",
+   "2880 reais"
+  ],
+  "correta": 4,
+  "explicacao": "M=2000.(1+20/100)^2=2880."
+ },
+ {
+  "id": "q44694",
+  "materia": "Matemática",
+  "assunto": "Geometria plana",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O número de diagonais de um polígono convexo de 12 lados é:",
+  "alternativas": [
+   "46",
+   "54",
+   "70",
+   "27",
+   "62"
+  ],
+  "correta": 1,
+  "explicacao": "d=n(n-3)/2=12.9/2=54.",
+  "imagem": "imagens/MIL-q44694.png"
+ },
+ {
+  "id": "q44695",
+  "materia": "Matemática",
+  "assunto": "Geometria plana",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A área de um setor circular de raio 9 e ângulo central de 40° é:",
+  "alternativas": [
+   "14pi",
+   "27pi",
+   "18pi",
+   "9pi",
+   "9/2pi"
+  ],
+  "correta": 3,
+  "explicacao": "A=(40/360).pi.9^2=9pi."
+ },
+ {
+  "id": "q44696",
+  "materia": "Matemática",
+  "assunto": "Geometria espacial",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O volume de um paralelepípedo retângulo de arestas 2, 6 e 7 é:",
+  "alternativas": [
+   "42 u.v.",
+   "97 u.v.",
+   "84 u.v.",
+   "71 u.v.",
+   "110 u.v."
+  ],
+  "correta": 2,
+  "explicacao": "V=2.6.7=84."
+ },
+ {
+  "id": "q44697",
+  "materia": "Matemática",
+  "assunto": "Geometria espacial",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O volume de uma esfera de raio 6 é:",
+  "alternativas": [
+   "288pi",
+   "576pi",
+   "72pi",
+   "864pi",
+   "300pi"
+  ],
+  "correta": 0,
+  "explicacao": "V=(4/3)pi r^3=(4/3)pi.6^3=288pi.",
+  "imagem": "imagens/MIL-q44697.png"
+ },
+ {
+  "id": "q44698",
+  "materia": "Matemática",
+  "assunto": "Geometria espacial",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O volume de um cone circular reto de raio 6 e altura 5 é:",
+  "alternativas": [
+   "30pi",
+   "69pi",
+   "120pi",
+   "180pi",
+   "60pi"
+  ],
+  "correta": 4,
+  "explicacao": "V=(1/3)pi r^2 h=(1/3)pi.6^2.5=60pi."
+ },
+ {
+  "id": "q44699",
+  "materia": "Matemática",
+  "assunto": "Semelhança de triângulos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um poste de 3 m projeta sombra de 4 m. No mesmo instante, um prédio projeta sombra de 20 m. A altura do prédio é:",
+  "alternativas": [
+   "19 m",
+   "15 m",
+   "21 m",
+   "17 m",
+   "13 m"
+  ],
+  "correta": 1,
+  "explicacao": "Por semelhança, H/20=3/4, logo H=15 m."
+ },
+ {
+  "id": "q44700",
+  "materia": "Matemática",
+  "assunto": "Sequências",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma sequência satisfaz a_1 = 5 e a_(n+1) = a_n + 4. Então a_9 vale:",
+  "alternativas": [
+   "18",
+   "43",
+   "31",
+   "37",
+   "49"
+  ],
+  "correta": 3,
+  "explicacao": "É uma PA de razão 4: a_9=5+8.4=37.",
+  "imagem": "imagens/MIL-q44700.png"
+ },
+ {
+  "id": "q44701",
+  "materia": "Matemática",
+  "assunto": "Funções",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O domínio da função f(x) = log_3(x - (-2)) é:",
+  "alternativas": [
+   "x >= -2",
+   "x < -2",
+   "x > -2",
+   "x != -2",
+   "todos os reais"
+  ],
+  "correta": 2,
+  "explicacao": "O logaritmando deve ser positivo: x-(-2)>0, ou seja, x>-2."
+ },
+ {
+  "id": "q44702",
+  "materia": "Matemática",
+  "assunto": "Função exponencial",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma população de 800 indivíduos dobra a cada ano. Após 3 anos, ela será de:",
+  "alternativas": [
+   "6400",
+   "5440",
+   "8320",
+   "3200",
+   "7360"
+  ],
+  "correta": 0,
+  "explicacao": "P=800.2^3=6400 indivíduos."
+ },
+ {
+  "id": "q44703",
+  "materia": "Matemática",
+  "assunto": "Logaritmos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O valor de log_2(16) + log_3(27) é: (contexto: Logaritmos, AFA).",
+  "alternativas": [
+   "9",
+   "3",
+   "8",
+   "6",
+   "7"
+  ],
+  "correta": 4,
+  "explicacao": "log_2(16)=4 e log_3(27)=3; soma=7.",
+  "imagem": "imagens/MIL-q44703.png"
+ },
+ {
+  "id": "q44704",
+  "materia": "Matemática",
+  "assunto": "Trigonometria",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se tg(A) = 2/3 e tg(B) = 1/5, então tg(A + B) vale:",
+  "alternativas": [
+   "4",
+   "1",
+   "2",
+   "0",
+   "3"
+  ],
+  "correta": 1,
+  "explicacao": "tg(A+B)=(tgA+tgB)/(1-tgA.tgB)=(2/3+1/5)/(1-2/15)=1."
+ },
+ {
+  "id": "q44705",
+  "materia": "Matemática",
+  "assunto": "Lei dos senos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Num triângulo, um lado de medida 10 é oposto ao ângulo de 30°, e outro lado é oposto ao ângulo de 90°. Esse outro lado mede:",
+  "alternativas": [
+   "23",
+   "17",
+   "26",
+   "20",
+   "10"
+  ],
+  "correta": 3,
+  "explicacao": "Pela lei dos senos, 10/sen(30°)=b/sen(90°), ou seja, 10/(1/2)=b, b=20."
+ },
+ {
+  "id": "q44706",
+  "materia": "Matemática",
+  "assunto": "Vetores",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O produto escalar dos vetores u = (5, -2) e w = (3, 4) é:",
+  "alternativas": [
+   "6",
+   "9",
+   "7",
+   "3",
+   "8"
+  ],
+  "correta": 2,
+  "explicacao": "u.w=5.3+(-2).(4)=7.",
+  "imagem": "imagens/MIL-q44706.png"
+ },
+ {
+  "id": "q44707",
+  "materia": "Matemática",
+  "assunto": "Geometria analítica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A distância do ponto (0, 0) à reta 3x + 4y - 15 = 0 é:",
+  "alternativas": [
+   "3",
+   "5",
+   "6",
+   "4",
+   "2"
+  ],
+  "correta": 0,
+  "explicacao": "d=|3.0+4.0-15|/sqrt(3^2+4^2)=15/5=3."
+ },
+ {
+  "id": "q44708",
+  "materia": "Matemática",
+  "assunto": "Cônicas",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Na elipse x^2/100 + y^2/36 = 1, a distância entre os focos é:",
+  "alternativas": [
+   "8",
+   "18",
+   "14",
+   "20",
+   "16"
+  ],
+  "correta": 4,
+  "explicacao": "c^2=a^2-b^2=100-36=64, c=8; distância focal=2c=16."
+ },
+ {
+  "id": "q44709",
+  "materia": "Matemática",
+  "assunto": "Análise combinatória",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Quantos anagramas tem uma palavra com 7 letras, das quais exatamente duas são iguais entre si e as demais distintas?",
+  "alternativas": [
+   "2898",
+   "2520",
+   "2142",
+   "3276",
+   "1260"
+  ],
+  "correta": 1,
+  "explicacao": "Permutação com repetição: 7!/2!=2520.",
+  "imagem": "imagens/MIL-q44709.png"
+ },
+ {
+  "id": "q44710",
+  "materia": "Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma urna tem 4 bolas vermelhas e 8 azuis. Retirando uma bola ao acaso, a probabilidade de ela não ser vermelha é:",
+  "alternativas": [
+   "1/2",
+   "11/12",
+   "1/12",
+   "2/3",
+   "1/3"
+  ],
+  "correta": 3,
+  "explicacao": "São 8 favoráveis em 12: 8/12=2/3."
+ },
+ {
+  "id": "q44711",
+  "materia": "Matemática",
+  "assunto": "Estatística",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A média ponderada das notas 5, 7 e 9, com pesos 2, 3 e 5, respectivamente, é:",
+  "alternativas": [
+   "8",
+   "76/5",
+   "38/5",
+   "39/5",
+   "37/5"
+  ],
+  "correta": 2,
+  "explicacao": "M=(5.2+7.3+9.5)/(10)=38/5."
+ },
+ {
+  "id": "q44712",
+  "materia": "Matemática",
+  "assunto": "Aritmética",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O resto da divisão de 2^12 por 5 é:",
+  "alternativas": [
+   "1",
+   "4",
+   "2",
+   "0",
+   "3"
+  ],
+  "correta": 0,
+  "explicacao": "2^12=4096; dividindo por 5, o resto é 1.",
+  "imagem": "imagens/MIL-q44712.png"
+ },
+ {
+  "id": "q44713",
+  "materia": "Matemática",
+  "assunto": "Números complexos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "As raízes de x^2 - 4x + 13 = 0 são:",
+  "alternativas": [
+   "2 + 3i e -2 - 3i",
+   "3 + 2i e 3 - 2i",
+   "5 e -1",
+   "-2 + 3i e -2 - 3i",
+   "2 + 3i e 2 - 3i"
+  ],
+  "correta": 4,
+  "explicacao": "Delta=16-4.13=-36; x=(4 +/- 6i)/2=2 +/- 3i."
+ },
+ {
+  "id": "q44714",
+  "materia": "Matemática",
+  "assunto": "Inequações",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A solução de 2^x > 128 é:",
+  "alternativas": [
+   "x >= 7",
+   "x > 7",
+   "x > 128",
+   "x < 128",
+   "x < 7"
+  ],
+  "correta": 1,
+  "explicacao": "2^x>2^7 e a base é maior que 1, logo x>7."
+ },
+ {
+  "id": "q44715",
+  "materia": "Matemática",
+  "assunto": "Função quadrática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O valor máximo de f(x) = -x^2 + 12x é:",
+  "alternativas": [
+   "46",
+   "18",
+   "41",
+   "36",
+   "31"
+  ],
+  "correta": 3,
+  "explicacao": "O vértice está em x=6; f(6)=-6^2+12.6=36.",
+  "imagem": "imagens/MIL-q44715.png"
+ },
+ {
+  "id": "q44716",
+  "materia": "Matemática",
+  "assunto": "Progressão geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Numa PG, a_2 = 12 e a_5 = 324. A razão da PG é:",
+  "alternativas": [
+   "6",
+   "4",
+   "3",
+   "2",
+   "5"
+  ],
+  "correta": 2,
+  "explicacao": "a_5/a_2=q^3=324/12=27, logo q=3."
+ },
+ {
+  "id": "q44717",
+  "materia": "Matemática",
+  "assunto": "Sequências",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A soma 1/(1.2) + 1/(2.3) + ... + 1/(19.20) vale:",
+  "alternativas": [
+   "19/20",
+   "1",
+   "9/10",
+   "21/20",
+   "19/10"
+  ],
+  "correta": 0,
+  "explicacao": "Cada parcela é 1/k-1/(k+1); a soma telescópica é 1-1/20=19/20."
+ },
+ {
+  "id": "q44718",
+  "materia": "Matemática",
+  "assunto": "Trigonometria",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Para qualquer t real, sen^2(t) + cos^2(t) + tg(45°) + 5 vale:",
+  "alternativas": [
+   "6",
+   "9",
+   "3",
+   "8",
+   "7"
+  ],
+  "correta": 4,
+  "explicacao": "sen^2+cos^2=1 e tg(45°)=1; total=1+1+5=7.",
+  "imagem": "imagens/MIL-q44718.png"
+ },
+ {
+  "id": "q44719",
+  "materia": "Matemática",
+  "assunto": "Geometria analítica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A área do triângulo de vértices (0, 0), (10, 0) e (0, 3) é:",
+  "alternativas": [
+   "19",
+   "15",
+   "21",
+   "17",
+   "13"
+  ],
+  "correta": 1,
+  "explicacao": "É retângulo de catetos 10 e 3: A=10.3/2=15."
+ },
+ {
+  "id": "q44720",
+  "materia": "Matemática",
+  "assunto": "Geometria plana",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um ângulo inscrito numa circunferência subtende o mesmo arco que um ângulo central de 120°. O ângulo inscrito mede:",
+  "alternativas": [
+   "30°",
+   "69°",
+   "51°",
+   "60°",
+   "78°"
+  ],
+  "correta": 3,
+  "explicacao": "O inscrito é metade do central: 120/2=60°."
+ },
+ {
+  "id": "q44721",
+  "materia": "Matemática",
+  "assunto": "Geometria plana",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "De um ponto externo P, traça-se uma tangente PT a uma circunferência e uma secante que a corta a distâncias 2 e 8 de P. O comprimento PT é:",
+  "alternativas": [
+   "5",
+   "3",
+   "4",
+   "6",
+   "7"
+  ],
+  "correta": 2,
+  "explicacao": "Potência de ponto: PT^2=2.8=16, logo PT=4.",
+  "imagem": "imagens/MIL-q44721.png"
+ },
+ {
+  "id": "q44722",
+  "materia": "Matemática",
+  "assunto": "Inequações",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O conjunto solução de log_2(x) < 4 é:",
+  "alternativas": [
+   "0 < x < 16",
+   "x > 16",
+   "0 < x < 4",
+   "x > 4",
+   "x < 16"
+  ],
+  "correta": 0,
+  "explicacao": "Exige x>0 e, como a base é maior que 1, x<2^4=16."
+ },
+ {
+  "id": "q44723",
+  "materia": "Matemática",
+  "assunto": "Matrizes",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Na inversa da matriz [[3, 1], [2, 1]], o elemento da 1ª linha e 1ª coluna vale:",
+  "alternativas": [
+   "3",
+   "4",
+   "2",
+   "0",
+   "1"
+  ],
+  "correta": 4,
+  "explicacao": "A inversa é (1/1).[[1, -1], [-2, 3]]; o elemento pedido é 1/1=1."
+ },
+ {
+  "id": "q44724",
+  "materia": "Matemática",
+  "assunto": "Sistemas lineares",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Resolvendo o sistema 2x + y = 11 e x - y = 4, obtém-se x igual a:",
+  "alternativas": [
+   "2",
+   "5",
+   "6",
+   "4",
+   "7"
+  ],
+  "correta": 1,
+  "explicacao": "Somando as equações, 3x=15, logo x=5 (e y=1).",
+  "imagem": "imagens/MIL-q44724.png"
+ },
+ {
+  "id": "q44725",
+  "materia": "Matemática",
+  "assunto": "Binômio de Newton",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No desenvolvimento de (x + 1)^6, o coeficiente de x^4 é:",
+  "alternativas": [
+   "17",
+   "13",
+   "19",
+   "15",
+   "7"
+  ],
+  "correta": 3,
+  "explicacao": "C(6,4).1^2=15.1=15."
+ },
+ {
+  "id": "q44726",
+  "materia": "Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma urna tem 5 bolas vermelhas entre 12 bolas. Retirando duas bolas sem reposição, a probabilidade de ambas serem vermelhas é:",
+  "alternativas": [
+   "4/33",
+   "7/33",
+   "5/33",
+   "10/33",
+   "2/11"
+  ],
+  "correta": 2,
+  "explicacao": "P=(5/12).(4/11)=5/33."
+ },
+ {
+  "id": "q44727",
+  "materia": "Matemática",
+  "assunto": "Análise combinatória",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Quantos números de quatro algarismos têm todos os algarismos distintos?",
+  "alternativas": [
+   "4536",
+   "5896",
+   "2268",
+   "5216",
+   "3856"
+  ],
+  "correta": 0,
+  "explicacao": "Milhares: 9 opções; centenas: 9; dezenas: 8; unidades: 7. Total=9.9.8.7=4536.",
+  "imagem": "imagens/MIL-q44727.png"
+ },
+ {
+  "id": "q44728",
+  "materia": "Matemática",
+  "assunto": "Progressão aritmética",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Inserindo 8 meios aritméticos entre 4 e 40, a razão da PA obtida é:",
+  "alternativas": [
+   "7",
+   "5",
+   "3",
+   "6",
+   "4"
+  ],
+  "correta": 4,
+  "explicacao": "r=(40-4)/(8+1)=36/9=4."
+ },
+ {
+  "id": "q44729",
+  "materia": "Matemática",
+  "assunto": "Funções",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Se f(x) = x^4 + 5, então f(-2) - f(2) vale:",
+  "alternativas": [
+   "42",
+   "0",
+   "-42",
+   "21",
+   "4"
+  ],
+  "correta": 1,
+  "explicacao": "f é par, pois só há potências pares: f(-2)=f(2)=21; a diferença é 0."
+ },
+ {
+  "id": "q44730",
+  "materia": "Matemática",
+  "assunto": "Progressão geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A soma dos 5 primeiros termos da PG de primeiro termo 2 e razão 3 é:",
+  "alternativas": [
+   "206",
+   "314",
+   "121",
+   "242",
+   "278"
+  ],
+  "correta": 3,
+  "explicacao": "S_5=2.(3^5-1)/(3-1)=242.",
+  "imagem": "imagens/MIL-q44730.png"
+ },
+ {
+  "id": "q44731",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um móvel em movimento uniforme com velocidade de 20 m/s percorre, em 15 s, a distância de:",
+  "alternativas": [
+   "345 m",
+   "255 m",
+   "300 m",
+   "390 m",
+   "150 m"
+  ],
+  "correta": 2,
+  "explicacao": "Delta s = v.t = 20.15 = 300 m."
+ },
+ {
+  "id": "q44732",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um móvel parte com velocidade 10 m/s e aceleração constante de 2 m/s^2. Após 6 s, sua velocidade é:",
+  "alternativas": [
+   "22 m/s",
+   "19 m/s",
+   "28 m/s",
+   "11 m/s",
+   "25 m/s"
+  ],
+  "correta": 0,
+  "explicacao": "v=v_0+a.t=10+2.6=22 m/s."
+ },
+ {
+  "id": "q44733",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um móvel com velocidade inicial 0 m/s e aceleração constante de 4 m/s^2 desloca-se, em 5 s, de:",
+  "alternativas": [
+   "66 m",
+   "25 m",
+   "58 m",
+   "42 m",
+   "50 m"
+  ],
+  "correta": 4,
+  "explicacao": "Delta s=v_0.t+a.t^2/2=0.5+4.5^2/2=50 m.",
+  "imagem": "imagens/MIL-q44733.png"
+ },
+ {
+  "id": "q44734",
+  "materia": "Física",
+  "assunto": "Queda livre",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Abandonado do repouso, um corpo em queda livre (g = 10 m/s^2) cai, em 3 s, a altura de:",
+  "alternativas": [
+   "22 m",
+   "45 m",
+   "52 m",
+   "38 m",
+   "59 m"
+  ],
+  "correta": 1,
+  "explicacao": "h=g.t^2/2=10.3^2/2=45 m."
+ },
+ {
+  "id": "q44735",
+  "materia": "Física",
+  "assunto": "Lançamento de projéteis",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um projétil é lançado com velocidade de 20 m/s a 45° da horizontal (g = 10 m/s^2). Seu alcance horizontal, em solo plano, é:",
+  "alternativas": [
+   "46 m",
+   "34 m",
+   "52 m",
+   "40 m",
+   "20 m"
+  ],
+  "correta": 3,
+  "explicacao": "A=v_0^2.sen(90°)/g=20^2/10=40 m."
+ },
+ {
+  "id": "q44736",
+  "materia": "Física",
+  "assunto": "Lançamento de projéteis",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um projétil lançado obliquamente tem componente vertical inicial de velocidade igual a 20 m/s (g = 10 m/s^2). Sua altura máxima acima do ponto de lançamento é:",
+  "alternativas": [
+   "17 m",
+   "26 m",
+   "20 m",
+   "10 m",
+   "23 m"
+  ],
+  "correta": 2,
+  "explicacao": "H=v_y^2/(2g)=20^2/20=20 m.",
+  "imagem": "imagens/MIL-q44736.png"
+ },
+ {
+  "id": "q44737",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Dois veículos movem-se em sentidos opostos com velocidades de 60 km/h e 40 km/h. A velocidade de aproximação entre eles é:",
+  "alternativas": [
+   "100 km/h",
+   "130 km/h",
+   "50 km/h",
+   "115 km/h",
+   "85 km/h"
+  ],
+  "correta": 0,
+  "explicacao": "Em sentidos opostos, somam-se: 60+40=100 km/h."
+ },
+ {
+  "id": "q44738",
+  "materia": "Física",
+  "assunto": "Movimento circular",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um móvel descreve uma circunferência de raio 50 m com velocidade escalar constante de 20 m/s. Sua aceleração centrípeta é:",
+  "alternativas": [
+   "4 m/s^2",
+   "9 m/s^2",
+   "7 m/s^2",
+   "10 m/s^2",
+   "8 m/s^2"
+  ],
+  "correta": 4,
+  "explicacao": "a_cp=v^2/R=20^2/50=8 m/s^2."
+ },
+ {
+  "id": "q44739",
+  "materia": "Física",
+  "assunto": "Dinâmica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma força resultante constante imprime a um corpo de 5 kg aceleração de 4 m/s^2. A intensidade dessa força é:",
+  "alternativas": [
+   "23 N",
+   "20 N",
+   "17 N",
+   "26 N",
+   "10 N"
+  ],
+  "correta": 1,
+  "explicacao": "F=m.a=5.4=20 N.",
+  "imagem": "imagens/MIL-q44739.png"
+ },
+ {
+  "id": "q44740",
+  "materia": "Física",
+  "assunto": "Dinâmica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um bloco de 10 kg sobre superfície horizontal (g = 10 m/s^2) é puxado por força horizontal de 50 N. Sendo o coeficiente de atrito cinético igual a 1/5, a aceleração do bloco é:",
+  "alternativas": [
+   "2 m/s^2",
+   "5 m/s^2",
+   "6 m/s^2",
+   "3 m/s^2",
+   "4 m/s^2"
+  ],
+  "correta": 3,
+  "explicacao": "Atrito=1/5.10.10=20 N; a=(50-20)/10=3 m/s^2."
+ },
+ {
+  "id": "q44741",
+  "materia": "Física",
+  "assunto": "Dinâmica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um bloco desliza sem atrito por um plano inclinado de 30° em relação à horizontal (g = 10 m/s^2). Sua aceleração ao longo do plano é:",
+  "alternativas": [
+   "7 m/s^2",
+   "2 m/s^2",
+   "5 m/s^2",
+   "6 m/s^2",
+   "4 m/s^2"
+  ],
+  "correta": 2,
+  "explicacao": "a=g.sen(30°)=10.(1/2)=5 m/s^2."
+ },
+ {
+  "id": "q44742",
+  "materia": "Física",
+  "assunto": "Dinâmica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Dois blocos de massas 6 kg e 4 kg estão ligados por fio ideal que passa por polia ideal (máquina de Atwood, g = 10 m/s^2). A aceleração do sistema é:",
+  "alternativas": [
+   "2 m/s^2",
+   "5 m/s^2",
+   "3 m/s^2",
+   "1 m/s^2",
+   "4 m/s^2"
+  ],
+  "correta": 0,
+  "explicacao": "a=(m1-m2)g/(m1+m2)=(6-4).10/(6+4)=2 m/s^2.",
+  "imagem": "imagens/MIL-q44742.png"
+ },
+ {
+  "id": "q44743",
+  "materia": "Física",
+  "assunto": "Elasticidade",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma mola de constante elástica 200 N/m sustenta verticalmente um corpo de 4 kg (g = 10 m/s^2). No equilíbrio, a deformação da mola é:",
+  "alternativas": [
+   "2/5 m",
+   "0 m",
+   "3/5 m",
+   "7/5 m",
+   "1/5 m"
+  ],
+  "correta": 4,
+  "explicacao": "k.x=m.g, logo x=4.10/200=1/5 m."
+ },
+ {
+  "id": "q44744",
+  "materia": "Física",
+  "assunto": "Trabalho e energia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma força constante de 50 N forma 60° com o deslocamento de 8 m de um corpo. O trabalho dessa força é:",
+  "alternativas": [
+   "170 J",
+   "200 J",
+   "260 J",
+   "100 J",
+   "230 J"
+  ],
+  "correta": 1,
+  "explicacao": "W=F.d.cos(60°)=50.8.(1/2)=200 J."
+ },
+ {
+  "id": "q44745",
+  "materia": "Física",
+  "assunto": "Trabalho e energia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A energia cinética de um corpo de 4 kg com velocidade de 10 m/s é:",
+  "alternativas": [
+   "260 J",
+   "100 J",
+   "230 J",
+   "200 J",
+   "170 J"
+  ],
+  "correta": 3,
+  "explicacao": "E_c=m.v^2/2=4.10^2/2=200 J.",
+  "imagem": "imagens/MIL-q44745.png"
+ },
+ {
+  "id": "q44746",
+  "materia": "Física",
+  "assunto": "Trabalho e energia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um corpo de 5 kg está a 12 m de altura em relação ao solo (g = 10 m/s^2). Sua energia potencial gravitacional em relação ao solo é:",
+  "alternativas": [
+   "300 J",
+   "690 J",
+   "600 J",
+   "510 J",
+   "780 J"
+  ],
+  "correta": 2,
+  "explicacao": "E_p=m.g.h=5.10.12=600 J."
+ },
+ {
+  "id": "q44747",
+  "materia": "Física",
+  "assunto": "Conservação de energia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um corpo abandonado do repouso de uma altura de 20 m, sem resistência do ar (g = 10 m/s^2), atinge o solo com velocidade de:",
+  "alternativas": [
+   "20 m/s",
+   "23 m/s",
+   "17 m/s",
+   "26 m/s",
+   "10 m/s"
+  ],
+  "correta": 0,
+  "explicacao": "m.g.h=m.v^2/2, v=sqrt(2.g.h)=sqrt(2.10.20)=20 m/s."
+ },
+ {
+  "id": "q44748",
+  "materia": "Física",
+  "assunto": "Potência",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um motor exerce força de tração de 200 N sobre um veículo que se move a 15 m/s. A potência desenvolvida é:",
+  "alternativas": [
+   "2550 W",
+   "3900 W",
+   "1500 W",
+   "3450 W",
+   "3000 W"
+  ],
+  "correta": 4,
+  "explicacao": "P=F.v=200.15=3000 W.",
+  "imagem": "imagens/MIL-q44748.png"
+ },
+ {
+  "id": "q44749",
+  "materia": "Física",
+  "assunto": "Quantidade de movimento",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A quantidade de movimento de um corpo de 6 kg com velocidade de 12 m/s é:",
+  "alternativas": [
+   "94 kg.m/s",
+   "72 kg.m/s",
+   "36 kg.m/s",
+   "83 kg.m/s",
+   "61 kg.m/s"
+  ],
+  "correta": 1,
+  "explicacao": "p=m.v=6.12=72 kg.m/s."
+ },
+ {
+  "id": "q44750",
+  "materia": "Física",
+  "assunto": "Colisões",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um corpo de 4 kg a 10 m/s colide e gruda num corpo de 6 kg inicialmente em repouso. A velocidade do conjunto após a colisão é:",
+  "alternativas": [
+   "7 m/s",
+   "5 m/s",
+   "3 m/s",
+   "4 m/s",
+   "6 m/s"
+  ],
+  "correta": 3,
+  "explicacao": "Conservação de p: 4.10=(4+6)v, v=4 m/s."
+ },
+ {
+  "id": "q44751",
+  "materia": "Física",
+  "assunto": "Impulso",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma força constante de 100 N atua durante 3 s sobre um corpo. O impulso dessa força é:",
+  "alternativas": [
+   "345 N.s",
+   "255 N.s",
+   "300 N.s",
+   "390 N.s",
+   "150 N.s"
+  ],
+  "correta": 2,
+  "explicacao": "I=F.Delta t=100.3=300 N.s.",
+  "imagem": "imagens/MIL-q44751.png"
+ },
+ {
+  "id": "q44752",
+  "materia": "Física",
+  "assunto": "Gravitação",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Dois corpos atraem-se com força F. Se a distância entre eles for multiplicada por 2, mantidas as massas, a nova força de atração será:",
+  "alternativas": [
+   "F/4",
+   "4F",
+   "2F",
+   "F",
+   "F/2"
+  ],
+  "correta": 0,
+  "explicacao": "F é inversamente proporcional ao quadrado da distância: F' = F/2^2 = F/4."
+ },
+ {
+  "id": "q44753",
+  "materia": "Física",
+  "assunto": "Gravitação",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um satélite em órbita circular de raio R tem velocidade orbital de 8 km/s. Outro satélite, em órbita circular de raio 4R em torno do mesmo planeta, terá velocidade orbital de:",
+  "alternativas": [
+   "6 km/s",
+   "7 km/s",
+   "5 km/s",
+   "3 km/s",
+   "4 km/s"
+  ],
+  "correta": 4,
+  "explicacao": "v é proporcional a 1/sqrt(R); quadruplicar R reduz v à metade: 8/2=4 km/s."
+ },
+ {
+  "id": "q44754",
+  "materia": "Física",
+  "assunto": "Leis de Kepler",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um planeta em órbita circular de raio R tem período de 2 anos. Outro planeta, em órbita circular de raio 4R em torno da mesma estrela, terá período de:",
+  "alternativas": [
+   "8 anos",
+   "16 anos",
+   "18 anos",
+   "14 anos",
+   "20 anos"
+  ],
+  "correta": 1,
+  "explicacao": "Por Kepler, T^2 proporcional a R^3; raio 4 vezes maior dá período 4^(3/2)=8 vezes maior: 16 anos.",
+  "imagem": "imagens/MIL-q44754.png"
+ },
+ {
+  "id": "q44755",
+  "materia": "Física",
+  "assunto": "Estática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma força de 40 N é aplicada perpendicularmente a uma chave, a 3 m do eixo de rotação. O torque produzido é:",
+  "alternativas": [
+   "138 N.m",
+   "102 N.m",
+   "156 N.m",
+   "120 N.m",
+   "60 N.m"
+  ],
+  "correta": 3,
+  "explicacao": "tau=F.d=40.3=120 N.m."
+ },
+ {
+  "id": "q44756",
+  "materia": "Física",
+  "assunto": "Estática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Numa alavanca em equilíbrio, um peso de 600 N atua a 2 m do apoio. A força aplicada a 3 m do apoio, do outro lado, para equilibrá-lo é:",
+  "alternativas": [
+   "340 N",
+   "520 N",
+   "400 N",
+   "580 N",
+   "460 N"
+  ],
+  "correta": 2,
+  "explicacao": "F.3=600.2, logo F=400 N."
+ },
+ {
+  "id": "q44757",
+  "materia": "Física",
+  "assunto": "Hidrostática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma força de 500 N é distribuída uniformemente sobre uma área de 1/10 m^2. A pressão exercida é:",
+  "alternativas": [
+   "5000 Pa",
+   "6500 Pa",
+   "7250 Pa",
+   "5750 Pa",
+   "4250 Pa"
+  ],
+  "correta": 0,
+  "explicacao": "p=F/A=500/1/10=5000 Pa.",
+  "imagem": "imagens/MIL-q44757.png"
+ },
+ {
+  "id": "q44758",
+  "materia": "Física",
+  "assunto": "Hidrostática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A pressão hidrostática a 5 m de profundidade num lago (densidade da água 1000 kg/m^3, g = 10 m/s^2), desprezando a pressão atmosférica, é:",
+  "alternativas": [
+   "25000 Pa",
+   "57500 Pa",
+   "42500 Pa",
+   "65000 Pa",
+   "50000 Pa"
+  ],
+  "correta": 4,
+  "explicacao": "p=rho.g.h=1000.10.5=50000 Pa."
+ },
+ {
+  "id": "q44759",
+  "materia": "Física",
+  "assunto": "Hidrostática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um corpo totalmente imerso em água (densidade 1000 kg/m^3, g = 10 m/s^2) desloca 1/10 m^3 de água. O empuxo sobre ele é:",
+  "alternativas": [
+   "1150 N",
+   "1000 N",
+   "850 N",
+   "1300 N",
+   "1450 N"
+  ],
+  "correta": 1,
+  "explicacao": "E=rho.g.V=1000.10.1/10=1000 N."
+ },
+ {
+  "id": "q44760",
+  "materia": "Física",
+  "assunto": "Hidrostática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Numa prensa hidráulica, os êmbolos têm áreas de 2 cm^2 e 10 cm^2. Aplicando 100 N no êmbolo menor, a força obtida no maior é:",
+  "alternativas": [
+   "425 N",
+   "650 N",
+   "250 N",
+   "500 N",
+   "575 N"
+  ],
+  "correta": 3,
+  "explicacao": "F2/F1=A2/A1, F2=100.10/2=500 N.",
+  "imagem": "imagens/MIL-q44760.png"
+ },
+ {
+  "id": "q44761",
+  "materia": "Física",
+  "assunto": "Hidrodinâmica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Num tubo horizontal, um líquido incompressível passa com velocidade de 4 m/s por uma seção de área 10 cm^2 e depois por uma seção de área 5 cm^2, onde sua velocidade é:",
+  "alternativas": [
+   "10 m/s",
+   "11 m/s",
+   "8 m/s",
+   "9 m/s",
+   "7 m/s"
+  ],
+  "correta": 2,
+  "explicacao": "A1.v1=A2.v2, v2=10.4/5=8 m/s."
+ },
+ {
+  "id": "q44762",
+  "materia": "Física",
+  "assunto": "Física moderna",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma amostra radioativa de 80 g sofre 3 meias-vidas sucessivas. A massa restante da substância original é:",
+  "alternativas": [
+   "10 g",
+   "5 g",
+   "12 g",
+   "8 g",
+   "14 g"
+  ],
+  "correta": 0,
+  "explicacao": "A cada meia-vida a massa cai à metade: 80/2^3=10 g."
+ },
+ {
+  "id": "q44763",
+  "materia": "Física",
+  "assunto": "Termologia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma barra de 10 m, com coeficiente de dilatação linear de 2.10^(-5) °C^(-1), é aquecida de 50 °C. Sua dilatação é:",
+  "alternativas": [
+   "0,1 m",
+   "0,001 m",
+   "0,2 m",
+   "1 m",
+   "0,01 m"
+  ],
+  "correta": 4,
+  "explicacao": "Delta L=L0.alfa.Delta T=10.2.10^(-5).50=0,01 m.",
+  "imagem": "imagens/MIL-q44763.png"
+ },
+ {
+  "id": "q44764",
+  "materia": "Física",
+  "assunto": "Calorimetria",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Para aquecer 200 g de uma substância de calor específico 1 cal/(g.°C) de 30 °C, a quantidade de calor necessária é:",
+  "alternativas": [
+   "5100 cal",
+   "6000 cal",
+   "7800 cal",
+   "3000 cal",
+   "6900 cal"
+  ],
+  "correta": 1,
+  "explicacao": "Q=m.c.Delta T=200.1.30=6000 cal."
+ },
+ {
+  "id": "q44765",
+  "materia": "Física",
+  "assunto": "Calorimetria",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Misturam-se massas iguais de água a 80 °C e a 20 °C, num recipiente termicamente isolado. A temperatura de equilíbrio é:",
+  "alternativas": [
+   "66 °C",
+   "25 °C",
+   "58 °C",
+   "50 °C",
+   "42 °C"
+  ],
+  "correta": 3,
+  "explicacao": "Massas iguais: T=(80+20)/2=50 °C."
+ },
+ {
+  "id": "q44766",
+  "materia": "Física",
+  "assunto": "Gases",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um gás ideal com 2 mol ocupa 10 L a 300 K (R = 0,08 atm.L/(mol.K)). Sua pressão é:",
+  "alternativas": [
+   "48/5 atm",
+   "5 atm",
+   "24/5 atm",
+   "23/5 atm",
+   "26/5 atm"
+  ],
+  "correta": 2,
+  "explicacao": "pV=nRT, p=2.0,08.300/10=24/5 atm.",
+  "imagem": "imagens/MIL-q44766.png"
+ },
+ {
+  "id": "q44767",
+  "materia": "Física",
+  "assunto": "Gases",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um gás ideal sofre transformação isotérmica: de pressão 4 atm e volume 6 L para volume 3 L. A nova pressão é:",
+  "alternativas": [
+   "8 atm",
+   "9 atm",
+   "7 atm",
+   "10 atm",
+   "11 atm"
+  ],
+  "correta": 0,
+  "explicacao": "p1.V1=p2.V2, p2=4.6/3=8 atm."
+ },
+ {
+  "id": "q44768",
+  "materia": "Física",
+  "assunto": "Termodinâmica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um gás expande-se sob pressão constante de 200 kPa, com aumento de volume de 3 L. O trabalho realizado pelo gás é:",
+  "alternativas": [
+   "510 J",
+   "780 J",
+   "300 J",
+   "690 J",
+   "600 J"
+  ],
+  "correta": 4,
+  "explicacao": "W=p.Delta V=200.3=600 J (1 kPa.L=1 J)."
+ },
+ {
+  "id": "q44769",
+  "materia": "Física",
+  "assunto": "Termodinâmica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma máquina térmica recebe 1000 J de calor da fonte quente e realiza 400 J de trabalho por ciclo. Seu rendimento é:",
+  "alternativas": [
+   "52%",
+   "40%",
+   "20%",
+   "46%",
+   "34%"
+  ],
+  "correta": 1,
+  "explicacao": "eta=W/Qh=400/1000=40%.",
+  "imagem": "imagens/MIL-q44769.png"
+ },
+ {
+  "id": "q44770",
+  "materia": "Física",
+  "assunto": "Oscilações",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um pêndulo simples de comprimento 10 m oscila num local com g = 10 m/s^2. Seu período é:",
+  "alternativas": [
+   "pi/2 s",
+   "pi s",
+   "4pi s",
+   "2pi s",
+   "2 s"
+  ],
+  "correta": 3,
+  "explicacao": "T=2pi.sqrt(L/g)=2pi.sqrt(10/10)=2pi s."
+ },
+ {
+  "id": "q44771",
+  "materia": "Física",
+  "assunto": "Oscilações",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um corpo de 4 kg ligado a uma mola de constante 100 N/m oscila sem atrito. O período de oscilação é:",
+  "alternativas": [
+   "4/5pi s",
+   "1/5pi s",
+   "2/5pi s",
+   "pi s",
+   "2pi s"
+  ],
+  "correta": 2,
+  "explicacao": "T=2pi.sqrt(m/k)=2pi.sqrt(4/100)=2/5pi s."
+ },
+ {
+  "id": "q44772",
+  "materia": "Física",
+  "assunto": "Ondas",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma onda de comprimento de onda 2 m tem frequência de 50 Hz. Sua velocidade de propagação é:",
+  "alternativas": [
+   "100 m/s",
+   "85 m/s",
+   "130 m/s",
+   "50 m/s",
+   "115 m/s"
+  ],
+  "correta": 0,
+  "explicacao": "v=lambda.f=2.50=100 m/s.",
+  "imagem": "imagens/MIL-q44772.png"
+ },
+ {
+  "id": "q44773",
+  "materia": "Física",
+  "assunto": "Ondas",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma onda periódica tem período de 1/50 s. Sua frequência é:",
+  "alternativas": [
+   "66 Hz",
+   "74 Hz",
+   "58 Hz",
+   "42 Hz",
+   "50 Hz"
+  ],
+  "correta": 4,
+  "explicacao": "f=1/T=1/(1/50)=50 Hz."
+ },
+ {
+  "id": "q44774",
+  "materia": "Física",
+  "assunto": "Ondas sonoras",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma fonte sonora de frequência 680 Hz aproxima-se de um observador parado com velocidade de 34 m/s (velocidade do som = 340 m/s). A frequência percebida é:",
+  "alternativas": [
+   "13600/9 Hz",
+   "6800/9 Hz",
+   "2267/3 Hz",
+   "6799/9 Hz",
+   "6802/9 Hz"
+  ],
+  "correta": 1,
+  "explicacao": "f'=f.v/(v-vs)=680.340/(340-34)=6800/9 Hz."
+ },
+ {
+  "id": "q44775",
+  "materia": "Física",
+  "assunto": "Óptica geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um objeto está a 30 cm de um espelho côncavo de distância focal 20 cm. A distância da imagem ao espelho é:",
+  "alternativas": [
+   "69 cm",
+   "51 cm",
+   "78 cm",
+   "60 cm",
+   "87 cm"
+  ],
+  "correta": 3,
+  "explicacao": "1/f=1/p+1/p', 1/p'=1/20-1/30, p'=60 cm.",
+  "imagem": "imagens/MIL-q44775.png"
+ },
+ {
+  "id": "q44776",
+  "materia": "Física",
+  "assunto": "Óptica geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um objeto está a 30 cm de uma lente convergente de distância focal 10 cm. A distância da imagem à lente é:",
+  "alternativas": [
+   "13 cm",
+   "19 cm",
+   "15 cm",
+   "21 cm",
+   "17 cm"
+  ],
+  "correta": 2,
+  "explicacao": "1/f=1/p+1/p', 1/p'=1/10-1/30, p'=15 cm."
+ },
+ {
+  "id": "q44777",
+  "materia": "Física",
+  "assunto": "Óptica geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um raio de luz passa de um meio de índice 1 para outro de índice 3/2. Se o seno do ângulo de incidência é 3/5, o seno do ângulo de refração é:",
+  "alternativas": [
+   "2/5",
+   "4/5",
+   "8/5",
+   "3/5",
+   "1/5"
+  ],
+  "correta": 0,
+  "explicacao": "n1.sen(i)=n2.sen(r), sen(r)=1.3/5/3/2=2/5."
+ },
+ {
+  "id": "q44778",
+  "materia": "Física",
+  "assunto": "Óptica geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um meio tem índice de refração 2 em relação ao ar. O seno do ângulo limite para a reflexão total, na passagem desse meio para o ar, é:",
+  "alternativas": [
+   "7/2",
+   "1",
+   "0",
+   "3/2",
+   "1/2"
+  ],
+  "correta": 4,
+  "explicacao": "sen(L)=1/n=1/(2)=1/2.",
+  "imagem": "imagens/MIL-q44778.png"
+ },
+ {
+  "id": "q44779",
+  "materia": "Física",
+  "assunto": "Óptica geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A luz propaga-se num meio com velocidade de 200000 km/s (c = 300000 km/s). O índice de refração desse meio é:",
+  "alternativas": [
+   "2",
+   "3/2",
+   "1",
+   "5/2",
+   "3"
+  ],
+  "correta": 1,
+  "explicacao": "n=c/v=300000/200000=3/2."
+ },
+ {
+  "id": "q44780",
+  "materia": "Física",
+  "assunto": "Física moderna",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um fóton de energia 6 eV incide sobre um metal cuja função trabalho é 2 eV. A energia cinética máxima do elétron ejetado é:",
+  "alternativas": [
+   "3 eV",
+   "6 eV",
+   "7 eV",
+   "4 eV",
+   "5 eV"
+  ],
+  "correta": 3,
+  "explicacao": "E_c=hf-phi=6-2=4 eV."
+ },
+ {
+  "id": "q44781",
+  "materia": "Física",
+  "assunto": "Eletrostática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Duas cargas de 2 microC e 3 microC estão a 1 m uma da outra no vácuo (k = 9.10^9 N.m^2/C^2). A força elétrica entre elas é:",
+  "alternativas": [
+   "54.10^(-6) N",
+   "108.10^(-3) N",
+   "54.10^(-3) N",
+   "540.10^(-3) N",
+   "27/5.10^(-3) N"
+  ],
+  "correta": 2,
+  "explicacao": "F=k.q1.q2/r^2=9.10^9.(2.10^(-6)).(3.10^(-6))/1^2=54.10^(-3) N.",
+  "imagem": "imagens/MIL-q44781.png"
+ },
+ {
+  "id": "q44782",
+  "materia": "Física",
+  "assunto": "Eletrostática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma carga puntiforme de 4 microC cria, a 2 m de distância no vácuo (k = 9.10^9 N.m^2/C^2), um campo elétrico de intensidade:",
+  "alternativas": [
+   "9000 N/C",
+   "4500 N/C",
+   "10350 N/C",
+   "7650 N/C",
+   "11700 N/C"
+  ],
+  "correta": 0,
+  "explicacao": "E=k.Q/r^2=9.10^9.4.10^(-6)/2^2=9000 N/C."
+ },
+ {
+  "id": "q44783",
+  "materia": "Física",
+  "assunto": "Eletrostática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O potencial elétrico a 3 m de uma carga puntiforme de 2 microC no vácuo (k = 9.10^9 N.m^2/C^2) é:",
+  "alternativas": [
+   "6900 V",
+   "5100 V",
+   "7800 V",
+   "3000 V",
+   "6000 V"
+  ],
+  "correta": 4,
+  "explicacao": "V=k.Q/r=9.10^9.2.10^(-6)/3=6000 V."
+ },
+ {
+  "id": "q44784",
+  "materia": "Física",
+  "assunto": "Capacitores",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um capacitor armazena carga de 60 microC sob tensão de 12 V. Sua capacitância é:",
+  "alternativas": [
+   "4 microF",
+   "5 microF",
+   "7 microF",
+   "8 microF",
+   "6 microF"
+  ],
+  "correta": 1,
+  "explicacao": "C=Q/V=60/12=5 microF.",
+  "imagem": "imagens/MIL-q44784.png"
+ },
+ {
+  "id": "q44785",
+  "materia": "Física",
+  "assunto": "Capacitores",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A energia armazenada num capacitor de 10 microF sob tensão de 20 V é:",
+  "alternativas": [
+   "2600 microJ",
+   "2900 microJ",
+   "2300 microJ",
+   "2000 microJ",
+   "1700 microJ"
+  ],
+  "correta": 3,
+  "explicacao": "E=C.V^2/2=10.20^2/2=2000 microJ."
+ },
+ {
+  "id": "q44786",
+  "materia": "Física",
+  "assunto": "Capacitores",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Dois capacitores de 6 microF e 3 microF são associados em série. A capacitância equivalente é:",
+  "alternativas": [
+   "5 microF",
+   "3 microF",
+   "2 microF",
+   "1 microF",
+   "4 microF"
+  ],
+  "correta": 2,
+  "explicacao": "1/C=1/6+1/3, C=2 microF."
+ },
+ {
+  "id": "q44787",
+  "materia": "Física",
+  "assunto": "Circuitos elétricos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Dois resistores de 6 ohms e 3 ohms são associados em paralelo. A resistência equivalente é:",
+  "alternativas": [
+   "2 ohms",
+   "3 ohms",
+   "1 ohms",
+   "4 ohms",
+   "5 ohms"
+  ],
+  "correta": 0,
+  "explicacao": "R=(6.3)/(6+3)=2 ohms.",
+  "imagem": "imagens/MIL-q44787.png"
+ },
+ {
+  "id": "q44788",
+  "materia": "Física",
+  "assunto": "Circuitos elétricos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um resistor de 8 ohms é submetido a uma tensão de 24 V. A corrente que o atravessa é:",
+  "alternativas": [
+   "2 A",
+   "5 A",
+   "6 A",
+   "4 A",
+   "3 A"
+  ],
+  "correta": 4,
+  "explicacao": "i=V/R=24/8=3 A."
+ },
+ {
+  "id": "q44789",
+  "materia": "Física",
+  "assunto": "Circuitos elétricos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um aparelho ligado a 220 V é percorrido por corrente de 5 A. A potência elétrica dissipada é:",
+  "alternativas": [
+   "1430 W",
+   "1100 W",
+   "550 W",
+   "1265 W",
+   "935 W"
+  ],
+  "correta": 1,
+  "explicacao": "P=V.i=220.5=1100 W."
+ },
+ {
+  "id": "q44790",
+  "materia": "Física",
+  "assunto": "Circuitos elétricos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um chuveiro de 1000 W permanece ligado por 2 h. A energia elétrica consumida é:",
+  "alternativas": [
+   "5 kWh",
+   "3 kWh",
+   "1 kWh",
+   "2 kWh",
+   "4 kWh"
+  ],
+  "correta": 3,
+  "explicacao": "E=P.t=(1000/1000) kW.2 h=2 kWh.",
+  "imagem": "imagens/MIL-q44790.png"
+ },
+ {
+  "id": "q44791",
+  "materia": "Física",
+  "assunto": "Circuitos elétricos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um gerador de força eletromotriz 24 V e resistência interna 2 ohms alimenta um resistor de 10 ohms. A corrente no circuito é:",
+  "alternativas": [
+   "3 A",
+   "1 A",
+   "2 A",
+   "4 A",
+   "5 A"
+  ],
+  "correta": 2,
+  "explicacao": "i=E/(R+r)=24/(10+2)=2 A."
+ },
+ {
+  "id": "q44792",
+  "materia": "Física",
+  "assunto": "Magnetismo",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma carga de 2 microC move-se a 100 m/s perpendicularmente a um campo magnético de 3 T. A força magnética sobre ela é:",
+  "alternativas": [
+   "600 microN",
+   "510 microN",
+   "780 microN",
+   "300 microN",
+   "690 microN"
+  ],
+  "correta": 0,
+  "explicacao": "F=q.v.B=2.10^(-6).100.3=600.10^(-6) N=600 microN."
+ },
+ {
+  "id": "q44793",
+  "materia": "Física",
+  "assunto": "Magnetismo",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um fio retilíneo de 3 m, percorrido por corrente de 5 A, está perpendicular a um campo magnético de 2 T. A força magnética sobre o fio é:",
+  "alternativas": [
+   "38 N",
+   "15 N",
+   "34 N",
+   "26 N",
+   "30 N"
+  ],
+  "correta": 4,
+  "explicacao": "F=B.i.L=2.5.3=30 N.",
+  "imagem": "imagens/MIL-q44793.png"
+ },
+ {
+  "id": "q44794",
+  "materia": "Física",
+  "assunto": "Magnetismo",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A intensidade do campo magnético a 1/10 m de um fio retilíneo longo percorrido por corrente de 10 A (mu_0/(2pi) = 2.10^(-7) T.m/A) é:",
+  "alternativas": [
+   "29 microT",
+   "20 microT",
+   "23 microT",
+   "17 microT",
+   "26 microT"
+  ],
+  "correta": 1,
+  "explicacao": "B=2.10^(-7).i/r=2.10^(-7).10/1/10=20 microT."
+ },
+ {
+  "id": "q44795",
+  "materia": "Física",
+  "assunto": "Indução eletromagnética",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O fluxo magnético através de uma espira varia de 3/5 Wb em 1/5 s. A força eletromotriz induzida média, em módulo, é:",
+  "alternativas": [
+   "4 V",
+   "2 V",
+   "5 V",
+   "3 V",
+   "6 V"
+  ],
+  "correta": 3,
+  "explicacao": "|e|=Delta phi/Delta t=3/5/1/5=3 V."
+ },
+ {
+  "id": "q44796",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um móvel em movimento uniforme com velocidade de 25 m/s percorre, em 12 s, a distância de:",
+  "alternativas": [
+   "255 m",
+   "390 m",
+   "300 m",
+   "150 m",
+   "345 m"
+  ],
+  "correta": 2,
+  "explicacao": "Delta s = v.t = 25.12 = 300 m.",
+  "imagem": "imagens/MIL-q44796.png"
+ },
+ {
+  "id": "q44797",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um móvel parte com velocidade 5 m/s e aceleração constante de 3 m/s^2. Após 8 s, sua velocidade é:",
+  "alternativas": [
+   "29 m/s",
+   "37 m/s",
+   "14 m/s",
+   "33 m/s",
+   "25 m/s"
+  ],
+  "correta": 0,
+  "explicacao": "v=v_0+a.t=5+3.8=29 m/s."
+ },
+ {
+  "id": "q44798",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um móvel com velocidade inicial 10 m/s e aceleração constante de 2 m/s^2 desloca-se, em 6 s, de:",
+  "alternativas": [
+   "48 m",
+   "110 m",
+   "82 m",
+   "124 m",
+   "96 m"
+  ],
+  "correta": 4,
+  "explicacao": "Delta s=v_0.t+a.t^2/2=10.6+2.6^2/2=96 m."
+ },
+ {
+  "id": "q44799",
+  "materia": "Física",
+  "assunto": "Queda livre",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Abandonado do repouso, um corpo em queda livre (g = 10 m/s^2) cai, em 4 s, a altura de:",
+  "alternativas": [
+   "92 m",
+   "80 m",
+   "68 m",
+   "104 m",
+   "40 m"
+  ],
+  "correta": 1,
+  "explicacao": "h=g.t^2/2=10.4^2/2=80 m.",
+  "imagem": "imagens/MIL-q44799.png"
+ },
+ {
+  "id": "q44800",
+  "materia": "Física",
+  "assunto": "Lançamento de projéteis",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um projétil é lançado com velocidade de 30 m/s a 45° da horizontal (g = 10 m/s^2). Seu alcance horizontal, em solo plano, é:",
+  "alternativas": [
+   "76 m",
+   "118 m",
+   "45 m",
+   "90 m",
+   "104 m"
+  ],
+  "correta": 3,
+  "explicacao": "A=v_0^2.sen(90°)/g=30^2/10=90 m."
+ },
+ {
+  "id": "q44801",
+  "materia": "Física",
+  "assunto": "Lançamento de projéteis",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um projétil lançado obliquamente tem componente vertical inicial de velocidade igual a 30 m/s (g = 10 m/s^2). Sua altura máxima acima do ponto de lançamento é:",
+  "alternativas": [
+   "59 m",
+   "22 m",
+   "45 m",
+   "52 m",
+   "38 m"
+  ],
+  "correta": 2,
+  "explicacao": "H=v_y^2/(2g)=30^2/20=45 m."
+ },
+ {
+  "id": "q44802",
+  "materia": "Física",
+  "assunto": "Cinemática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Dois veículos movem-se em sentidos opostos com velocidades de 90 km/h e 50 km/h. A velocidade de aproximação entre eles é:",
+  "alternativas": [
+   "140 km/h",
+   "70 km/h",
+   "161 km/h",
+   "119 km/h",
+   "182 km/h"
+  ],
+  "correta": 0,
+  "explicacao": "Em sentidos opostos, somam-se: 90+50=140 km/h.",
+  "imagem": "imagens/MIL-q44802.png"
+ },
+ {
+  "id": "q44803",
+  "materia": "Física",
+  "assunto": "Movimento circular",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um móvel descreve uma circunferência de raio 90 m com velocidade escalar constante de 30 m/s. Sua aceleração centrípeta é:",
+  "alternativas": [
+   "12 m/s^2",
+   "8 m/s^2",
+   "14 m/s^2",
+   "5 m/s^2",
+   "10 m/s^2"
+  ],
+  "correta": 4,
+  "explicacao": "a_cp=v^2/R=30^2/90=10 m/s^2."
+ },
+ {
+  "id": "q44804",
+  "materia": "Física",
+  "assunto": "Dinâmica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma força resultante constante imprime a um corpo de 8 kg aceleração de 3 m/s^2. A intensidade dessa força é:",
+  "alternativas": [
+   "20 N",
+   "24 N",
+   "32 N",
+   "12 N",
+   "28 N"
+  ],
+  "correta": 1,
+  "explicacao": "F=m.a=8.3=24 N."
+ },
+ {
+  "id": "q44805",
+  "materia": "Física",
+  "assunto": "Dinâmica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um bloco de 20 kg sobre superfície horizontal (g = 10 m/s^2) é puxado por força horizontal de 60 N. Sendo o coeficiente de atrito cinético igual a 1/10, a aceleração do bloco é:",
+  "alternativas": [
+   "4 m/s^2",
+   "5 m/s^2",
+   "3 m/s^2",
+   "2 m/s^2",
+   "1 m/s^2"
+  ],
+  "correta": 3,
+  "explicacao": "Atrito=1/10.20.10=20 N; a=(60-20)/20=2 m/s^2.",
+  "imagem": "imagens/MIL-q44805.png"
+ },
+ {
+  "id": "q44806",
+  "materia": "Física",
+  "assunto": "Dinâmica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um bloco desliza por um plano inclinado de 37° (sen 37° = 0,6; cos 37° = 0,8), com coeficiente de atrito cinético 0,25 e g = 10 m/s^2. Sua aceleração ao longo do plano é:",
+  "alternativas": [
+   "7 m/s^2",
+   "5 m/s^2",
+   "4 m/s^2",
+   "3 m/s^2",
+   "6 m/s^2"
+  ],
+  "correta": 2,
+  "explicacao": "a=g(sen37°-mu.cos37°)=10(0,6-0,25.0,8)=10.0,4=4 m/s^2."
+ },
+ {
+  "id": "q44807",
+  "materia": "Física",
+  "assunto": "Dinâmica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Dois blocos de massas 9 kg e 3 kg estão ligados por fio ideal que passa por polia ideal (máquina de Atwood, g = 10 m/s^2). A aceleração do sistema é:",
+  "alternativas": [
+   "5 m/s^2",
+   "6 m/s^2",
+   "4 m/s^2",
+   "7 m/s^2",
+   "8 m/s^2"
+  ],
+  "correta": 0,
+  "explicacao": "a=(m1-m2)g/(m1+m2)=(9-3).10/(9+3)=5 m/s^2."
+ },
+ {
+  "id": "q44808",
+  "materia": "Física",
+  "assunto": "Elasticidade",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma mola de constante elástica 500 N/m sustenta verticalmente um corpo de 5 kg (g = 10 m/s^2). No equilíbrio, a deformação da mola é:",
+  "alternativas": [
+   "0 m",
+   "3/10 m",
+   "7/10 m",
+   "1/5 m",
+   "1/10 m"
+  ],
+  "correta": 4,
+  "explicacao": "k.x=m.g, logo x=5.10/500=1/10 m.",
+  "imagem": "imagens/MIL-q44808.png"
+ },
+ {
+  "id": "q44809",
+  "materia": "Física",
+  "assunto": "Trabalho e energia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma força constante de 80 N forma 60° com o deslocamento de 5 m de um corpo. O trabalho dessa força é:",
+  "alternativas": [
+   "260 J",
+   "200 J",
+   "100 J",
+   "230 J",
+   "170 J"
+  ],
+  "correta": 1,
+  "explicacao": "W=F.d.cos(60°)=80.5.(1/2)=200 J."
+ },
+ {
+  "id": "q44810",
+  "materia": "Física",
+  "assunto": "Trabalho e energia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A energia cinética de um corpo de 2 kg com velocidade de 20 m/s é:",
+  "alternativas": [
+   "200 J",
+   "460 J",
+   "340 J",
+   "400 J",
+   "520 J"
+  ],
+  "correta": 3,
+  "explicacao": "E_c=m.v^2/2=2.20^2/2=400 J."
+ },
+ {
+  "id": "q44811",
+  "materia": "Física",
+  "assunto": "Trabalho e energia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um corpo de 10 kg está a 8 m de altura em relação ao solo (g = 10 m/s^2). Sua energia potencial gravitacional em relação ao solo é:",
+  "alternativas": [
+   "920 J",
+   "680 J",
+   "800 J",
+   "1040 J",
+   "400 J"
+  ],
+  "correta": 2,
+  "explicacao": "E_p=m.g.h=10.10.8=800 J.",
+  "imagem": "imagens/MIL-q44811.png"
+ },
+ {
+  "id": "q44812",
+  "materia": "Física",
+  "assunto": "Conservação de energia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um corpo abandonado do repouso de uma altura de 45 m, sem resistência do ar (g = 10 m/s^2), atinge o solo com velocidade de:",
+  "alternativas": [
+   "30 m/s",
+   "26 m/s",
+   "38 m/s",
+   "15 m/s",
+   "34 m/s"
+  ],
+  "correta": 0,
+  "explicacao": "m.g.h=m.v^2/2, v=sqrt(2.g.h)=sqrt(2.10.45)=30 m/s."
+ },
+ {
+  "id": "q44813",
+  "materia": "Física",
+  "assunto": "Potência",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um motor exerce força de tração de 500 N sobre um veículo que se move a 8 m/s. A potência desenvolvida é:",
+  "alternativas": [
+   "5200 W",
+   "2000 W",
+   "4600 W",
+   "3400 W",
+   "4000 W"
+  ],
+  "correta": 4,
+  "explicacao": "P=F.v=500.8=4000 W."
+ },
+ {
+  "id": "q44814",
+  "materia": "Física",
+  "assunto": "Quantidade de movimento",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A quantidade de movimento de um corpo de 15 kg com velocidade de 8 m/s é:",
+  "alternativas": [
+   "60 kg.m/s",
+   "120 kg.m/s",
+   "138 kg.m/s",
+   "102 kg.m/s",
+   "156 kg.m/s"
+  ],
+  "correta": 1,
+  "explicacao": "p=m.v=15.8=120 kg.m/s.",
+  "imagem": "imagens/MIL-q44814.png"
+ },
+ {
+  "id": "q44815",
+  "materia": "Física",
+  "assunto": "Colisões",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um corpo de 3 kg a 20 m/s colide e gruda num corpo de 7 kg inicialmente em repouso. A velocidade do conjunto após a colisão é:",
+  "alternativas": [
+   "7 m/s",
+   "5 m/s",
+   "8 m/s",
+   "6 m/s",
+   "9 m/s"
+  ],
+  "correta": 3,
+  "explicacao": "Conservação de p: 3.20=(3+7)v, v=6 m/s."
+ },
+ {
+  "id": "q44816",
+  "materia": "Física",
+  "assunto": "Impulso",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma força constante de 250 N atua durante 2 s sobre um corpo. O impulso dessa força é:",
+  "alternativas": [
+   "425 N.s",
+   "650 N.s",
+   "500 N.s",
+   "250 N.s",
+   "575 N.s"
+  ],
+  "correta": 2,
+  "explicacao": "I=F.Delta t=250.2=500 N.s."
+ },
+ {
+  "id": "q44817",
+  "materia": "Física",
+  "assunto": "Gravitação",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Dois corpos atraem-se com força F. Se a distância entre eles for multiplicada por 3, mantidas as massas, a nova força de atração será:",
+  "alternativas": [
+   "F/9",
+   "3F",
+   "F",
+   "F/3",
+   "9F"
+  ],
+  "correta": 0,
+  "explicacao": "F é inversamente proporcional ao quadrado da distância: F' = F/3^2 = F/9.",
+  "imagem": "imagens/MIL-q44817.png"
+ },
+ {
+  "id": "q44818",
+  "materia": "Física",
+  "assunto": "Gravitação",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um satélite em órbita circular de raio R tem velocidade orbital de 12 km/s. Outro satélite, em órbita circular de raio 4R em torno do mesmo planeta, terá velocidade orbital de:",
+  "alternativas": [
+   "9 km/s",
+   "7 km/s",
+   "5 km/s",
+   "8 km/s",
+   "6 km/s"
+  ],
+  "correta": 4,
+  "explicacao": "v é proporcional a 1/sqrt(R); quadruplicar R reduz v à metade: 12/2=6 km/s."
+ },
+ {
+  "id": "q44819",
+  "materia": "Física",
+  "assunto": "Leis de Kepler",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um planeta em órbita circular de raio R tem período de 3 anos. Outro planeta, em órbita circular de raio 4R em torno da mesma estrela, terá período de:",
+  "alternativas": [
+   "28 anos",
+   "24 anos",
+   "20 anos",
+   "32 anos",
+   "12 anos"
+  ],
+  "correta": 1,
+  "explicacao": "Por Kepler, T^2 proporcional a R^3; raio 4 vezes maior dá período 4^(3/2)=8 vezes maior: 24 anos."
+ },
+ {
+  "id": "q44820",
+  "materia": "Física",
+  "assunto": "Estática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma força de 25 N é aplicada perpendicularmente a uma chave, a 4 m do eixo de rotação. O torque produzido é:",
+  "alternativas": [
+   "85 N.m",
+   "130 N.m",
+   "50 N.m",
+   "100 N.m",
+   "115 N.m"
+  ],
+  "correta": 3,
+  "explicacao": "tau=F.d=25.4=100 N.m.",
+  "imagem": "imagens/MIL-q44820.png"
+ },
+ {
+  "id": "q44821",
+  "materia": "Física",
+  "assunto": "Estática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Numa alavanca em equilíbrio, um peso de 400 N atua a 3 m do apoio. A força aplicada a 4 m do apoio, do outro lado, para equilibrá-lo é:",
+  "alternativas": [
+   "390 N",
+   "435 N",
+   "300 N",
+   "345 N",
+   "255 N"
+  ],
+  "correta": 2,
+  "explicacao": "F.4=400.3, logo F=300 N."
+ },
+ {
+  "id": "q44822",
+  "materia": "Física",
+  "assunto": "Hidrostática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma força de 900 N é distribuída uniformemente sobre uma área de 3/10 m^2. A pressão exercida é:",
+  "alternativas": [
+   "3000 Pa",
+   "4350 Pa",
+   "3450 Pa",
+   "2550 Pa",
+   "3900 Pa"
+  ],
+  "correta": 0,
+  "explicacao": "p=F/A=900/3/10=3000 Pa."
+ },
+ {
+  "id": "q44823",
+  "materia": "Física",
+  "assunto": "Hidrostática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A pressão hidrostática a 12 m de profundidade num lago (densidade da água 1000 kg/m^3, g = 10 m/s^2), desprezando a pressão atmosférica, é:",
+  "alternativas": [
+   "138000 Pa",
+   "102000 Pa",
+   "156000 Pa",
+   "60000 Pa",
+   "120000 Pa"
+  ],
+  "correta": 4,
+  "explicacao": "p=rho.g.h=1000.10.12=120000 Pa.",
+  "imagem": "imagens/MIL-q44823.png"
+ },
+ {
+  "id": "q44824",
+  "materia": "Física",
+  "assunto": "Hidrostática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um corpo totalmente imerso em água (densidade 1000 kg/m^3, g = 10 m/s^2) desloca 1/5 m^3 de água. O empuxo sobre ele é:",
+  "alternativas": [
+   "1700 N",
+   "2000 N",
+   "2600 N",
+   "2900 N",
+   "2300 N"
+  ],
+  "correta": 1,
+  "explicacao": "E=rho.g.V=1000.10.1/5=2000 N."
+ },
+ {
+  "id": "q44825",
+  "materia": "Física",
+  "assunto": "Hidrostática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Numa prensa hidráulica, os êmbolos têm áreas de 5 cm^2 e 20 cm^2. Aplicando 200 N no êmbolo menor, a força obtida no maior é:",
+  "alternativas": [
+   "1040 N",
+   "400 N",
+   "920 N",
+   "800 N",
+   "680 N"
+  ],
+  "correta": 3,
+  "explicacao": "F2/F1=A2/A1, F2=200.20/5=800 N."
+ },
+ {
+  "id": "q44826",
+  "materia": "Física",
+  "assunto": "Hidrodinâmica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Num tubo horizontal, um líquido incompressível passa com velocidade de 3 m/s por uma seção de área 20 cm^2 e depois por uma seção de área 10 cm^2, onde sua velocidade é:",
+  "alternativas": [
+   "9 m/s",
+   "7 m/s",
+   "6 m/s",
+   "5 m/s",
+   "8 m/s"
+  ],
+  "correta": 2,
+  "explicacao": "A1.v1=A2.v2, v2=20.3/10=6 m/s.",
+  "imagem": "imagens/MIL-q44826.png"
+ },
+ {
+  "id": "q44827",
+  "materia": "Física",
+  "assunto": "Física moderna",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma amostra radioativa de 160 g sofre 4 meias-vidas sucessivas. A massa restante da substância original é:",
+  "alternativas": [
+   "10 g",
+   "12 g",
+   "8 g",
+   "14 g",
+   "5 g"
+  ],
+  "correta": 0,
+  "explicacao": "A cada meia-vida a massa cai à metade: 160/2^4=10 g."
+ },
+ {
+  "id": "q44828",
+  "materia": "Física",
+  "assunto": "Termologia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma barra de 20 m, com coeficiente de dilatação linear de 1.10^(-5) °C^(-1), é aquecida de 100 °C. Sua dilatação é:",
+  "alternativas": [
+   "0,002 m",
+   "0,1 m",
+   "2 m",
+   "0,2 m",
+   "0,02 m"
+  ],
+  "correta": 4,
+  "explicacao": "Delta L=L0.alfa.Delta T=20.1.10^(-5).100=0,02 m."
+ },
+ {
+  "id": "q44829",
+  "materia": "Física",
+  "assunto": "Calorimetria",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Para aquecer 500 g de uma substância de calor específico 1/5 cal/(g.°C) de 40 °C, a quantidade de calor necessária é:",
+  "alternativas": [
+   "5200 cal",
+   "4000 cal",
+   "5800 cal",
+   "4600 cal",
+   "3400 cal"
+  ],
+  "correta": 1,
+  "explicacao": "Q=m.c.Delta T=500.1/5.40=4000 cal.",
+  "imagem": "imagens/MIL-q44829.png"
+ },
+ {
+  "id": "q44830",
+  "materia": "Física",
+  "assunto": "Calorimetria",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Misturam-se massas iguais de água a 90 °C e a 30 °C, num recipiente termicamente isolado. A temperatura de equilíbrio é:",
+  "alternativas": [
+   "30 °C",
+   "69 °C",
+   "51 °C",
+   "60 °C",
+   "78 °C"
+  ],
+  "correta": 3,
+  "explicacao": "Massas iguais: T=(90+30)/2=60 °C."
+ },
+ {
+  "id": "q44831",
+  "materia": "Física",
+  "assunto": "Gases",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um gás ideal com 1 mol ocupa 8 L a 400 K (R = 0,08 atm.L/(mol.K)). Sua pressão é:",
+  "alternativas": [
+   "5 atm",
+   "3 atm",
+   "4 atm",
+   "6 atm",
+   "7 atm"
+  ],
+  "correta": 2,
+  "explicacao": "pV=nRT, p=1.0,08.400/8=4 atm."
+ },
+ {
+  "id": "q44832",
+  "materia": "Física",
+  "assunto": "Gases",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um gás ideal sofre transformação isotérmica: de pressão 6 atm e volume 10 L para volume 4 L. A nova pressão é:",
+  "alternativas": [
+   "15 atm",
+   "13 atm",
+   "19 atm",
+   "21 atm",
+   "17 atm"
+  ],
+  "correta": 0,
+  "explicacao": "p1.V1=p2.V2, p2=6.10/4=15 atm.",
+  "imagem": "imagens/MIL-q44832.png"
+ },
+ {
+  "id": "q44833",
+  "materia": "Física",
+  "assunto": "Termodinâmica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um gás expande-se sob pressão constante de 500 kPa, com aumento de volume de 2 L. O trabalho realizado pelo gás é:",
+  "alternativas": [
+   "1300 J",
+   "500 J",
+   "1150 J",
+   "850 J",
+   "1000 J"
+  ],
+  "correta": 4,
+  "explicacao": "W=p.Delta V=500.2=1000 J (1 kPa.L=1 J)."
+ },
+ {
+  "id": "q44834",
+  "materia": "Física",
+  "assunto": "Termodinâmica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma máquina térmica recebe 2000 J de calor da fonte quente e realiza 500 J de trabalho por ciclo. Seu rendimento é:",
+  "alternativas": [
+   "12%",
+   "25%",
+   "29%",
+   "21%",
+   "33%"
+  ],
+  "correta": 1,
+  "explicacao": "eta=W/Qh=500/2000=25%."
+ },
+ {
+  "id": "q44835",
+  "materia": "Física",
+  "assunto": "Oscilações",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um pêndulo simples de comprimento 2,5 m oscila num local com g = 10 m/s^2. Seu período é:",
+  "alternativas": [
+   "2pi s",
+   "pi/2 s",
+   "1 s",
+   "pi s",
+   "4pi s"
+  ],
+  "correta": 3,
+  "explicacao": "T=2pi.sqrt(2,5/10)=2pi.(1/2)=pi s.",
+  "imagem": "imagens/MIL-q44835.png"
+ },
+ {
+  "id": "q44836",
+  "materia": "Física",
+  "assunto": "Oscilações",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um corpo de 9 kg ligado a uma mola de constante 100 N/m oscila sem atrito. O período de oscilação é:",
+  "alternativas": [
+   "3/10pi s",
+   "pi s",
+   "3/5pi s",
+   "2pi s",
+   "6/5pi s"
+  ],
+  "correta": 2,
+  "explicacao": "T=2pi.sqrt(m/k)=2pi.sqrt(9/100)=3/5pi s."
+ },
+ {
+  "id": "q44837",
+  "materia": "Física",
+  "assunto": "Ondas",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma onda de comprimento de onda 1/2 m tem frequência de 680 Hz. Sua velocidade de propagação é:",
+  "alternativas": [
+   "340 m/s",
+   "442 m/s",
+   "493 m/s",
+   "391 m/s",
+   "289 m/s"
+  ],
+  "correta": 0,
+  "explicacao": "v=lambda.f=1/2.680=340 m/s."
+ },
+ {
+  "id": "q44838",
+  "materia": "Física",
+  "assunto": "Ondas",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma onda periódica tem período de 1/200 s. Sua frequência é:",
+  "alternativas": [
+   "290 Hz",
+   "230 Hz",
+   "170 Hz",
+   "260 Hz",
+   "200 Hz"
+  ],
+  "correta": 4,
+  "explicacao": "f=1/T=1/(1/200)=200 Hz.",
+  "imagem": "imagens/MIL-q44838.png"
+ },
+ {
+  "id": "q44839",
+  "materia": "Física",
+  "assunto": "Ondas sonoras",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma fonte sonora de frequência 850 Hz aproxima-se de um observador parado com velocidade de 34 m/s (velocidade do som = 340 m/s). A frequência percebida é:",
+  "alternativas": [
+   "8501/9 Hz",
+   "8500/9 Hz",
+   "2833/3 Hz",
+   "2834/3 Hz",
+   "17000/9 Hz"
+  ],
+  "correta": 1,
+  "explicacao": "f'=f.v/(v-vs)=850.340/(340-34)=8500/9 Hz."
+ },
+ {
+  "id": "q44840",
+  "materia": "Física",
+  "assunto": "Óptica geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um objeto está a 15 cm de um espelho côncavo de distância focal 10 cm. A distância da imagem ao espelho é:",
+  "alternativas": [
+   "26 cm",
+   "38 cm",
+   "42 cm",
+   "30 cm",
+   "34 cm"
+  ],
+  "correta": 3,
+  "explicacao": "1/f=1/p+1/p', 1/p'=1/10-1/15, p'=30 cm."
+ },
+ {
+  "id": "q44841",
+  "materia": "Física",
+  "assunto": "Óptica geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um objeto está a 30 cm de uma lente convergente de distância focal 20 cm. A distância da imagem à lente é:",
+  "alternativas": [
+   "78 cm",
+   "87 cm",
+   "60 cm",
+   "69 cm",
+   "51 cm"
+  ],
+  "correta": 2,
+  "explicacao": "1/f=1/p+1/p', 1/p'=1/20-1/30, p'=60 cm.",
+  "imagem": "imagens/MIL-q44841.png"
+ },
+ {
+  "id": "q44842",
+  "materia": "Física",
+  "assunto": "Óptica geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um raio de luz passa de um meio de índice 4/3 para outro de índice 1. Se o seno do ângulo de incidência é 3/5, o seno do ângulo de refração é:",
+  "alternativas": [
+   "4/5",
+   "8/5",
+   "1",
+   "3/5",
+   "6/5"
+  ],
+  "correta": 0,
+  "explicacao": "n1.sen(i)=n2.sen(r), sen(r)=4/3.3/5/1=4/5."
+ },
+ {
+  "id": "q44843",
+  "materia": "Física",
+  "assunto": "Óptica geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um meio tem índice de refração 4/3 em relação ao ar. O seno do ângulo limite para a reflexão total, na passagem desse meio para o ar, é:",
+  "alternativas": [
+   "1",
+   "1/2",
+   "5/4",
+   "3/2",
+   "3/4"
+  ],
+  "correta": 4,
+  "explicacao": "sen(L)=1/n=1/(4/3)=3/4."
+ },
+ {
+  "id": "q44844",
+  "materia": "Física",
+  "assunto": "Óptica geométrica",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A luz propaga-se num meio com velocidade de 150000 km/s (c = 300000 km/s). O índice de refração desse meio é:",
+  "alternativas": [
+   "1",
+   "2",
+   "4",
+   "5",
+   "3"
+  ],
+  "correta": 1,
+  "explicacao": "n=c/v=300000/150000=2.",
+  "imagem": "imagens/MIL-q44844.png"
+ },
+ {
+  "id": "q44845",
+  "materia": "Física",
+  "assunto": "Física moderna",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um fóton de energia 8 eV incide sobre um metal cuja função trabalho é 3 eV. A energia cinética máxima do elétron ejetado é:",
+  "alternativas": [
+   "7 eV",
+   "2 eV",
+   "6 eV",
+   "5 eV",
+   "4 eV"
+  ],
+  "correta": 3,
+  "explicacao": "E_c=hf-phi=8-3=5 eV."
+ },
+ {
+  "id": "q44846",
+  "materia": "Física",
+  "assunto": "Eletrostática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Duas cargas de 4 microC e 5 microC estão a 2 m uma da outra no vácuo (k = 9.10^9 N.m^2/C^2). A força elétrica entre elas é:",
+  "alternativas": [
+   "90.10^(-3) N",
+   "450.10^(-3) N",
+   "45.10^(-3) N",
+   "9/2.10^(-3) N",
+   "45.10^(-6) N"
+  ],
+  "correta": 2,
+  "explicacao": "F=k.q1.q2/r^2=9.10^9.(4.10^(-6)).(5.10^(-6))/2^2=45.10^(-3) N."
+ },
+ {
+  "id": "q44847",
+  "materia": "Física",
+  "assunto": "Eletrostática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma carga puntiforme de 9 microC cria, a 3 m de distância no vácuo (k = 9.10^9 N.m^2/C^2), um campo elétrico de intensidade:",
+  "alternativas": [
+   "9000 N/C",
+   "10350 N/C",
+   "7650 N/C",
+   "11700 N/C",
+   "4500 N/C"
+  ],
+  "correta": 0,
+  "explicacao": "E=k.Q/r^2=9.10^9.9.10^(-6)/3^2=9000 N/C.",
+  "imagem": "imagens/MIL-q44847.png"
+ },
+ {
+  "id": "q44848",
+  "materia": "Física",
+  "assunto": "Eletrostática",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O potencial elétrico a 3 m de uma carga puntiforme de 5 microC no vácuo (k = 9.10^9 N.m^2/C^2) é:",
+  "alternativas": [
+   "12750 V",
+   "19500 V",
+   "7500 V",
+   "17250 V",
+   "15000 V"
+  ],
+  "correta": 4,
+  "explicacao": "V=k.Q/r=9.10^9.5.10^(-6)/3=15000 V."
+ },
+ {
+  "id": "q44849",
+  "materia": "Física",
+  "assunto": "Capacitores",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um capacitor armazena carga de 100 microC sob tensão de 25 V. Sua capacitância é:",
+  "alternativas": [
+   "6 microF",
+   "4 microF",
+   "7 microF",
+   "5 microF",
+   "3 microF"
+  ],
+  "correta": 1,
+  "explicacao": "C=Q/V=100/25=4 microF."
+ },
+ {
+  "id": "q44850",
+  "materia": "Física",
+  "assunto": "Capacitores",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A energia armazenada num capacitor de 20 microF sob tensão de 10 V é:",
+  "alternativas": [
+   "1450 microJ",
+   "1150 microJ",
+   "850 microJ",
+   "1000 microJ",
+   "1300 microJ"
+  ],
+  "correta": 3,
+  "explicacao": "E=C.V^2/2=20.10^2/2=1000 microJ.",
+  "imagem": "imagens/MIL-q44850.png"
+ },
+ {
+  "id": "q44851",
+  "materia": "Física",
+  "assunto": "Capacitores",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Dois capacitores de 12 microF e 4 microF são associados em série. A capacitância equivalente é:",
+  "alternativas": [
+   "4 microF",
+   "2 microF",
+   "3 microF",
+   "5 microF",
+   "6 microF"
+  ],
+  "correta": 2,
+  "explicacao": "1/C=1/12+1/4, C=3 microF."
+ },
+ {
+  "id": "q44852",
+  "materia": "Física",
+  "assunto": "Circuitos elétricos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Dois resistores de 12 ohms e 4 ohms são associados em paralelo. A resistência equivalente é:",
+  "alternativas": [
+   "3 ohms",
+   "2 ohms",
+   "5 ohms",
+   "6 ohms",
+   "4 ohms"
+  ],
+  "correta": 0,
+  "explicacao": "R=(12.4)/(12+4)=3 ohms."
+ },
+ {
+  "id": "q44853",
+  "materia": "Física",
+  "assunto": "Circuitos elétricos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um resistor de 12 ohms é submetido a uma tensão de 36 V. A corrente que o atravessa é:",
+  "alternativas": [
+   "5 A",
+   "6 A",
+   "4 A",
+   "2 A",
+   "3 A"
+  ],
+  "correta": 4,
+  "explicacao": "i=V/R=36/12=3 A.",
+  "imagem": "imagens/MIL-q44853.png"
+ },
+ {
+  "id": "q44854",
+  "materia": "Física",
+  "assunto": "Circuitos elétricos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um aparelho ligado a 110 V é percorrido por corrente de 10 A. A potência elétrica dissipada é:",
+  "alternativas": [
+   "550 W",
+   "1100 W",
+   "1265 W",
+   "935 W",
+   "1430 W"
+  ],
+  "correta": 1,
+  "explicacao": "P=V.i=110.10=1100 W."
+ },
+ {
+  "id": "q44855",
+  "materia": "Física",
+  "assunto": "Circuitos elétricos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um chuveiro de 2000 W permanece ligado por 3 h. A energia elétrica consumida é:",
+  "alternativas": [
+   "7 kWh",
+   "5 kWh",
+   "8 kWh",
+   "6 kWh",
+   "3 kWh"
+  ],
+  "correta": 3,
+  "explicacao": "E=P.t=(2000/1000) kW.3 h=6 kWh."
+ },
+ {
+  "id": "q44856",
+  "materia": "Física",
+  "assunto": "Circuitos elétricos",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um gerador de força eletromotriz 36 V e resistência interna 3 ohms alimenta um resistor de 15 ohms. A corrente no circuito é:",
+  "alternativas": [
+   "1 A",
+   "4 A",
+   "2 A",
+   "5 A",
+   "3 A"
+  ],
+  "correta": 2,
+  "explicacao": "i=E/(R+r)=36/(15+3)=2 A.",
+  "imagem": "imagens/MIL-q44856.png"
+ },
+ {
+  "id": "q44857",
+  "materia": "Física",
+  "assunto": "Magnetismo",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Uma carga de 5 microC move-se a 200 m/s perpendicularmente a um campo magnético de 2 T. A força magnética sobre ela é:",
+  "alternativas": [
+   "2000 microN",
+   "2600 microN",
+   "1000 microN",
+   "2300 microN",
+   "1700 microN"
+  ],
+  "correta": 0,
+  "explicacao": "F=q.v.B=5.10^(-6).200.2=2000.10^(-6) N=2000 microN."
+ },
+ {
+  "id": "q44858",
+  "materia": "Física",
+  "assunto": "Magnetismo",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Um fio retilíneo de 2 m, percorrido por corrente de 4 A, está perpendicular a um campo magnético de 3 T. A força magnética sobre o fio é:",
+  "alternativas": [
+   "12 N",
+   "28 N",
+   "20 N",
+   "32 N",
+   "24 N"
+  ],
+  "correta": 4,
+  "explicacao": "F=B.i.L=3.4.2=24 N."
+ },
+ {
+  "id": "q44859",
+  "materia": "Física",
+  "assunto": "Magnetismo",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "A intensidade do campo magnético a 1/5 m de um fio retilíneo longo percorrido por corrente de 20 A (mu_0/(2pi) = 2.10^(-7) T.m/A) é:",
+  "alternativas": [
+   "23 microT",
+   "20 microT",
+   "17 microT",
+   "26 microT",
+   "29 microT"
+  ],
+  "correta": 1,
+  "explicacao": "B=2.10^(-7).i/r=2.10^(-7).20/1/5=20 microT.",
+  "imagem": "imagens/MIL-q44859.png"
+ },
+ {
+  "id": "q44860",
+  "materia": "Física",
+  "assunto": "Indução eletromagnética",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "O fluxo magnético através de uma espira varia de 4/5 Wb em 2/5 s. A força eletromotriz induzida média, em módulo, é:",
+  "alternativas": [
+   "1 V",
+   "4 V",
+   "5 V",
+   "2 V",
+   "3 V"
+  ],
+  "correta": 3,
+  "explicacao": "|e|=Delta phi/Delta t=4/5/2/5=2 V."
+ },
+ {
+  "id": "q44861",
+  "materia": "Português",
+  "assunto": "Semântica — sinonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No uso culto da língua, o vocábulo “efêmero” é sinônimo de:",
+  "alternativas": [
+   "passageiro",
+   "devorador",
+   "perspicaz",
+   "implacável",
+   "frágil"
+  ],
+  "correta": 0,
+  "explicacao": "“efêmero” equivale a “passageiro”."
+ },
+ {
+  "id": "q44862",
+  "materia": "Português",
+  "assunto": "Semântica — sinonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No uso culto da língua, o vocábulo “voraz” é sinônimo de:",
+  "alternativas": [
+   "perspicaz",
+   "devorador",
+   "implacável",
+   "frágil",
+   "extenso"
+  ],
+  "correta": 1,
+  "explicacao": "“voraz” equivale a “devorador”.",
+  "imagem": "imagens/MIL-q44862.png"
+ },
+ {
+  "id": "q44863",
+  "materia": "Português",
+  "assunto": "Semântica — sinonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No uso culto da língua, o vocábulo “sagaz” é sinônimo de:",
+  "alternativas": [
+   "implacável",
+   "frágil",
+   "perspicaz",
+   "extenso",
+   "severo"
+  ],
+  "correta": 2,
+  "explicacao": "“sagaz” equivale a “perspicaz”."
+ },
+ {
+  "id": "q44864",
+  "materia": "Português",
+  "assunto": "Semântica — sinonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No uso culto da língua, o vocábulo “inexorável” é sinônimo de:",
+  "alternativas": [
+   "frágil",
+   "extenso",
+   "severo",
+   "implacável",
+   "tranquilo"
+  ],
+  "correta": 3,
+  "explicacao": "“inexorável” equivale a “implacável”."
+ },
+ {
+  "id": "q44865",
+  "materia": "Português",
+  "assunto": "Semântica — sinonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No uso culto da língua, o vocábulo “tênue” é sinônimo de:",
+  "alternativas": [
+   "extenso",
+   "severo",
+   "tranquilo",
+   "difícil",
+   "frágil"
+  ],
+  "correta": 4,
+  "explicacao": "“tênue” equivale a “frágil”.",
+  "imagem": "imagens/MIL-q44865.png"
+ },
+ {
+  "id": "q44866",
+  "materia": "Português",
+  "assunto": "Semântica — sinonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No uso culto da língua, o vocábulo “prolixo” é sinônimo de:",
+  "alternativas": [
+   "extenso",
+   "severo",
+   "tranquilo",
+   "difícil",
+   "claro"
+  ],
+  "correta": 0,
+  "explicacao": "“prolixo” equivale a “extenso”."
+ },
+ {
+  "id": "q44867",
+  "materia": "Português",
+  "assunto": "Semântica — sinonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No uso culto da língua, o vocábulo “austero” é sinônimo de:",
+  "alternativas": [
+   "tranquilo",
+   "severo",
+   "difícil",
+   "claro",
+   "honesto"
+  ],
+  "correta": 1,
+  "explicacao": "“austero” equivale a “severo”."
+ },
+ {
+  "id": "q44868",
+  "materia": "Português",
+  "assunto": "Semântica — sinonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No uso culto da língua, o vocábulo “sereno” é sinônimo de:",
+  "alternativas": [
+   "passageiro",
+   "devorador",
+   "tranquilo",
+   "perspicaz",
+   "implacável"
+  ],
+  "correta": 2,
+  "explicacao": "“sereno” equivale a “tranquilo”.",
+  "imagem": "imagens/MIL-q44868.png"
+ },
+ {
+  "id": "q44869",
+  "materia": "Português",
+  "assunto": "Semântica — sinonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No uso culto da língua, o vocábulo “árduo” é sinônimo de:",
+  "alternativas": [
+   "devorador",
+   "perspicaz",
+   "implacável",
+   "difícil",
+   "frágil"
+  ],
+  "correta": 3,
+  "explicacao": "“árduo” equivale a “difícil”."
+ },
+ {
+  "id": "q44870",
+  "materia": "Português",
+  "assunto": "Semântica — sinonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No uso culto da língua, o vocábulo “lúcido” é sinônimo de:",
+  "alternativas": [
+   "perspicaz",
+   "implacável",
+   "frágil",
+   "extenso",
+   "claro"
+  ],
+  "correta": 4,
+  "explicacao": "“lúcido” equivale a “claro”."
+ },
+ {
+  "id": "q44871",
+  "materia": "Português",
+  "assunto": "Semântica — sinonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No uso culto da língua, o vocábulo “íntegro” é sinônimo de:",
+  "alternativas": [
+   "honesto",
+   "implacável",
+   "frágil",
+   "extenso",
+   "severo"
+  ],
+  "correta": 0,
+  "explicacao": "“íntegro” equivale a “honesto”.",
+  "imagem": "imagens/MIL-q44871.png"
+ },
+ {
+  "id": "q44872",
+  "materia": "Português",
+  "assunto": "Semântica — sinonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No uso culto da língua, o vocábulo “vasto” é sinônimo de:",
+  "alternativas": [
+   "frágil",
+   "amplo",
+   "extenso",
+   "severo",
+   "tranquilo"
+  ],
+  "correta": 1,
+  "explicacao": "“vasto” equivale a “amplo”."
+ },
+ {
+  "id": "q44873",
+  "materia": "Português",
+  "assunto": "Semântica — sinonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No uso culto da língua, o vocábulo “preciso” é sinônimo de:",
+  "alternativas": [
+   "extenso",
+   "severo",
+   "exato",
+   "tranquilo",
+   "difícil"
+  ],
+  "correta": 2,
+  "explicacao": "“preciso” equivale a “exato”."
+ },
+ {
+  "id": "q44874",
+  "materia": "Português",
+  "assunto": "Semântica — sinonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No uso culto da língua, o vocábulo “notório” é sinônimo de:",
+  "alternativas": [
+   "severo",
+   "tranquilo",
+   "difícil",
+   "conhecido",
+   "claro"
+  ],
+  "correta": 3,
+  "explicacao": "“notório” equivale a “conhecido”.",
+  "imagem": "imagens/MIL-q44874.png"
+ },
+ {
+  "id": "q44875",
+  "materia": "Português",
+  "assunto": "Semântica — sinonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "No uso culto da língua, o vocábulo “singelo” é sinônimo de:",
+  "alternativas": [
+   "passageiro",
+   "devorador",
+   "perspicaz",
+   "implacável",
+   "simples"
+  ],
+  "correta": 4,
+  "explicacao": "“singelo” equivale a “simples”."
+ },
+ {
+  "id": "q44876",
+  "materia": "Português",
+  "assunto": "Semântica — antonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale o antônimo de “escasso”:",
+  "alternativas": [
+   "abundante",
+   "transparente",
+   "duradouro",
+   "amigável",
+   "flexível"
+  ],
+  "correta": 0,
+  "explicacao": "O oposto de “escasso” é “abundante”."
+ },
+ {
+  "id": "q44877",
+  "materia": "Português",
+  "assunto": "Semântica — antonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale o antônimo de “opaco”:",
+  "alternativas": [
+   "duradouro",
+   "transparente",
+   "amigável",
+   "flexível",
+   "profundo"
+  ],
+  "correta": 1,
+  "explicacao": "O oposto de “opaco” é “transparente”.",
+  "imagem": "imagens/MIL-q44877.png"
+ },
+ {
+  "id": "q44878",
+  "materia": "Português",
+  "assunto": "Semântica — antonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale o antônimo de “efêmero”:",
+  "alternativas": [
+   "amigável",
+   "flexível",
+   "duradouro",
+   "profundo",
+   "ordenado"
+  ],
+  "correta": 2,
+  "explicacao": "O oposto de “efêmero” é “duradouro”."
+ },
+ {
+  "id": "q44879",
+  "materia": "Português",
+  "assunto": "Semântica — antonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale o antônimo de “hostil”:",
+  "alternativas": [
+   "flexível",
+   "profundo",
+   "ordenado",
+   "amigável",
+   "extrovertido"
+  ],
+  "correta": 3,
+  "explicacao": "O oposto de “hostil” é “amigável”."
+ },
+ {
+  "id": "q44880",
+  "materia": "Português",
+  "assunto": "Semântica — antonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale o antônimo de “rigoroso”:",
+  "alternativas": [
+   "profundo",
+   "ordenado",
+   "extrovertido",
+   "moderno",
+   "flexível"
+  ],
+  "correta": 4,
+  "explicacao": "O oposto de “rigoroso” é “flexível”.",
+  "imagem": "imagens/MIL-q44880.png"
+ },
+ {
+  "id": "q44881",
+  "materia": "Português",
+  "assunto": "Semântica — antonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale o antônimo de “superficial”:",
+  "alternativas": [
+   "profundo",
+   "ordenado",
+   "extrovertido",
+   "moderno",
+   "ruidoso"
+  ],
+  "correta": 0,
+  "explicacao": "O oposto de “superficial” é “profundo”."
+ },
+ {
+  "id": "q44882",
+  "materia": "Português",
+  "assunto": "Semântica — antonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale o antônimo de “caótico”:",
+  "alternativas": [
+   "abundante",
+   "ordenado",
+   "transparente",
+   "duradouro",
+   "amigável"
+  ],
+  "correta": 1,
+  "explicacao": "O oposto de “caótico” é “ordenado”."
+ },
+ {
+  "id": "q44883",
+  "materia": "Português",
+  "assunto": "Semântica — antonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale o antônimo de “tímido”:",
+  "alternativas": [
+   "transparente",
+   "duradouro",
+   "extrovertido",
+   "amigável",
+   "flexível"
+  ],
+  "correta": 2,
+  "explicacao": "O oposto de “tímido” é “extrovertido”.",
+  "imagem": "imagens/MIL-q44883.png"
+ },
+ {
+  "id": "q44884",
+  "materia": "Português",
+  "assunto": "Semântica — antonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale o antônimo de “antigo”:",
+  "alternativas": [
+   "duradouro",
+   "amigável",
+   "flexível",
+   "moderno",
+   "profundo"
+  ],
+  "correta": 3,
+  "explicacao": "O oposto de “antigo” é “moderno”."
+ },
+ {
+  "id": "q44885",
+  "materia": "Português",
+  "assunto": "Semântica — antonímia",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale o antônimo de “silencioso”:",
+  "alternativas": [
+   "amigável",
+   "flexível",
+   "profundo",
+   "ordenado",
+   "ruidoso"
+  ],
+  "correta": 4,
+  "explicacao": "O oposto de “silencioso” é “ruidoso”."
+ },
+ {
+  "id": "q44886",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto ao emprego da crase (contexto: a escola):",
+  "alternativas": [
+   "Fomos à escola pela manhã.",
+   "Ele retornou a cidade natal.",
+   "Refiro-me a obra citada.",
+   "Chegaremos a reunião no horário.",
+   "Ela dedicou-se a pesquisa científica."
+  ],
+  "correta": 0,
+  "explicacao": "Há fusão da preposição “a” com o artigo “a” antes de substantivo feminino determinado.",
+  "imagem": "imagens/MIL-q44886.png"
+ },
+ {
+  "id": "q44887",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto ao emprego da crase (contexto: a cidade natal):",
+  "alternativas": [
+   "Refiro-me a obra citada.",
+   "Ele retornou à cidade natal.",
+   "Chegaremos a reunião no horário.",
+   "Ela dedicou-se a pesquisa científica.",
+   "O aluno foi a biblioteca estudar."
+  ],
+  "correta": 1,
+  "explicacao": "Há fusão da preposição “a” com o artigo “a” antes de substantivo feminino determinado."
+ },
+ {
+  "id": "q44888",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto ao emprego da crase (contexto: a obra citada):",
+  "alternativas": [
+   "Chegaremos a reunião no horário.",
+   "Ela dedicou-se a pesquisa científica.",
+   "Refiro-me à obra citada.",
+   "O aluno foi a biblioteca estudar.",
+   "Assistimos a apresentação teatral."
+  ],
+  "correta": 2,
+  "explicacao": "Há fusão da preposição “a” com o artigo “a” antes de substantivo feminino determinado."
+ },
+ {
+  "id": "q44889",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto ao emprego da crase (contexto: a reunião):",
+  "alternativas": [
+   "Ela dedicou-se a pesquisa científica.",
+   "O aluno foi a biblioteca estudar.",
+   "Assistimos a apresentação teatral.",
+   "Chegaremos à reunião no horário.",
+   "Ele obedeceu a ordem recebida."
+  ],
+  "correta": 3,
+  "explicacao": "Há fusão da preposição “a” com o artigo “a” antes de substantivo feminino determinado.",
+  "imagem": "imagens/MIL-q44889.png"
+ },
+ {
+  "id": "q44890",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto ao emprego da crase (contexto: a pesquisa):",
+  "alternativas": [
+   "O aluno foi a biblioteca estudar.",
+   "Assistimos a apresentação teatral.",
+   "Ele obedeceu a ordem recebida.",
+   "Voltamos a praia ao entardecer.",
+   "Ela dedicou-se à pesquisa científica."
+  ],
+  "correta": 4,
+  "explicacao": "Há fusão da preposição “a” com o artigo “a” antes de substantivo feminino determinado."
+ },
+ {
+  "id": "q44891",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto ao emprego da crase (contexto: a biblioteca):",
+  "alternativas": [
+   "O aluno foi à biblioteca estudar.",
+   "Assistimos a apresentação teatral.",
+   "Ele obedeceu a ordem recebida.",
+   "Voltamos a praia ao entardecer.",
+   "Ela escreveu a diretora da escola."
+  ],
+  "correta": 0,
+  "explicacao": "Há fusão da preposição “a” com o artigo “a” antes de substantivo feminino determinado."
+ },
+ {
+  "id": "q44892",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto ao emprego da crase (contexto: a apresentação):",
+  "alternativas": [
+   "Ele obedeceu a ordem recebida.",
+   "Assistimos à apresentação teatral.",
+   "Voltamos a praia ao entardecer.",
+   "Ela escreveu a diretora da escola.",
+   "O trem chegou a estação central."
+  ],
+  "correta": 1,
+  "explicacao": "Há fusão da preposição “a” com o artigo “a” antes de substantivo feminino determinado.",
+  "imagem": "imagens/MIL-q44892.png"
+ },
+ {
+  "id": "q44893",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto ao emprego da crase (contexto: a ordem):",
+  "alternativas": [
+   "Voltamos a praia ao entardecer.",
+   "Ela escreveu a diretora da escola.",
+   "Ele obedeceu à ordem recebida.",
+   "O trem chegou a estação central.",
+   "Dediquei o livro a minha mãe."
+  ],
+  "correta": 2,
+  "explicacao": "Há fusão da preposição “a” com o artigo “a” antes de substantivo feminino determinado."
+ },
+ {
+  "id": "q44894",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto ao emprego da crase (contexto: a praia):",
+  "alternativas": [
+   "Ela escreveu a diretora da escola.",
+   "O trem chegou a estação central.",
+   "Dediquei o livro a minha mãe.",
+   "Voltamos à praia ao entardecer.",
+   "Ele foi a feira comprar frutas."
+  ],
+  "correta": 3,
+  "explicacao": "Há fusão da preposição “a” com o artigo “a” antes de substantivo feminino determinado."
+ },
+ {
+  "id": "q44895",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto ao emprego da crase (contexto: a diretora):",
+  "alternativas": [
+   "O trem chegou a estação central.",
+   "Dediquei o livro a minha mãe.",
+   "Ele foi a feira comprar frutas.",
+   "A equipe chegou a final do torneio.",
+   "Ela escreveu à diretora da escola."
+  ],
+  "correta": 4,
+  "explicacao": "Há fusão da preposição “a” com o artigo “a” antes de substantivo feminino determinado.",
+  "imagem": "imagens/MIL-q44895.png"
+ },
+ {
+  "id": "q44896",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto ao emprego da crase (contexto: a estação):",
+  "alternativas": [
+   "O trem chegou à estação central.",
+   "Dediquei o livro a minha mãe.",
+   "Ele foi a feira comprar frutas.",
+   "A equipe chegou a final do torneio.",
+   "Ela compareceu a cerimônia oficial."
+  ],
+  "correta": 0,
+  "explicacao": "Há fusão da preposição “a” com o artigo “a” antes de substantivo feminino determinado."
+ },
+ {
+  "id": "q44897",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto ao emprego da crase (contexto: a mãe):",
+  "alternativas": [
+   "Ele foi a feira comprar frutas.",
+   "Dediquei o livro à minha mãe.",
+   "A equipe chegou a final do torneio.",
+   "Ela compareceu a cerimônia oficial.",
+   "Fomos a escola pela manhã."
+  ],
+  "correta": 1,
+  "explicacao": "Há fusão da preposição “a” com o artigo “a” antes de substantivo feminino determinado."
+ },
+ {
+  "id": "q44898",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto ao emprego da crase (contexto: a feira):",
+  "alternativas": [
+   "A equipe chegou a final do torneio.",
+   "Ela compareceu a cerimônia oficial.",
+   "Ele foi à feira comprar frutas.",
+   "Fomos a escola pela manhã.",
+   "Ele retornou a cidade natal."
+  ],
+  "correta": 2,
+  "explicacao": "Há fusão da preposição “a” com o artigo “a” antes de substantivo feminino determinado.",
+  "imagem": "imagens/MIL-q44898.png"
+ },
+ {
+  "id": "q44899",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto ao emprego da crase (contexto: a final):",
+  "alternativas": [
+   "Ela compareceu a cerimônia oficial.",
+   "Fomos a escola pela manhã.",
+   "Ele retornou a cidade natal.",
+   "A equipe chegou à final do torneio.",
+   "Refiro-me a obra citada."
+  ],
+  "correta": 3,
+  "explicacao": "Há fusão da preposição “a” com o artigo “a” antes de substantivo feminino determinado."
+ },
+ {
+  "id": "q44900",
+  "materia": "Português",
+  "assunto": "Crase",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto ao emprego da crase (contexto: a cerimônia):",
+  "alternativas": [
+   "Fomos a escola pela manhã.",
+   "Ele retornou a cidade natal.",
+   "Refiro-me a obra citada.",
+   "Chegaremos a reunião no horário.",
+   "Ela compareceu à cerimônia oficial."
+  ],
+  "correta": 4,
+  "explicacao": "Há fusão da preposição “a” com o artigo “a” antes de substantivo feminino determinado."
+ },
+ {
+  "id": "q44901",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete corretamente: “Os candidatos ___ cedo ao local da prova.”",
+  "alternativas": [
+   "chegaram",
+   "chegou",
+   "chegarndo",
+   "chegoum",
+   "havia chegaram"
+  ],
+  "correta": 0,
+  "explicacao": "O sujeito está no plural; o verbo deve concordar com ele: “chegaram”.",
+  "imagem": "imagens/MIL-q44901.png"
+ },
+ {
+  "id": "q44902",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete corretamente: “As alunas ___ durante toda a tarde.”",
+  "alternativas": [
+   "estudou",
+   "estudaram",
+   "estudarndo",
+   "estudoum",
+   "havia estudaram"
+  ],
+  "correta": 1,
+  "explicacao": "O sujeito está no plural; o verbo deve concordar com ele: “estudaram”."
+ },
+ {
+  "id": "q44903",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete corretamente: “Os oficiais ___ da cerimônia.”",
+  "alternativas": [
+   "participou",
+   "participarndo",
+   "participaram",
+   "participoum",
+   "havia participaram"
+  ],
+  "correta": 2,
+  "explicacao": "O sujeito está no plural; o verbo deve concordar com ele: “participaram”."
+ },
+ {
+  "id": "q44904",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete corretamente: “As aeronaves ___ ao amanhecer.”",
+  "alternativas": [
+   "decolou",
+   "decolarndo",
+   "decoloum",
+   "decolaram",
+   "havia decolaram"
+  ],
+  "correta": 3,
+  "explicacao": "O sujeito está no plural; o verbo deve concordar com ele: “decolaram”.",
+  "imagem": "imagens/MIL-q44904.png"
+ },
+ {
+  "id": "q44905",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete corretamente: “Os livros ___ sobre a mesa.”",
+  "alternativas": [
+   "estava",
+   "estavndo",
+   "estavas",
+   "havia estavam",
+   "estavam"
+  ],
+  "correta": 4,
+  "explicacao": "O sujeito está no plural; o verbo deve concordar com ele: “estavam”."
+ },
+ {
+  "id": "q44906",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete corretamente: “As equipes ___ a etapa inicial.”",
+  "alternativas": [
+   "venceram",
+   "venceu",
+   "vencerndo",
+   "venceum",
+   "havia venceram"
+  ],
+  "correta": 0,
+  "explicacao": "O sujeito está no plural; o verbo deve concordar com ele: “venceram”."
+ },
+ {
+  "id": "q44907",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete corretamente: “Os professores ___ as avaliações.”",
+  "alternativas": [
+   "corrigiu",
+   "corrigiram",
+   "corrigirndo",
+   "corrigium",
+   "havia corrigiram"
+  ],
+  "correta": 1,
+  "explicacao": "O sujeito está no plural; o verbo deve concordar com ele: “corrigiram”.",
+  "imagem": "imagens/MIL-q44907.png"
+ },
+ {
+  "id": "q44908",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete corretamente: “As crianças ___ no pátio.”",
+  "alternativas": [
+   "brincou",
+   "brincarndo",
+   "brincaram",
+   "brincoum",
+   "havia brincaram"
+  ],
+  "correta": 2,
+  "explicacao": "O sujeito está no plural; o verbo deve concordar com ele: “brincaram”."
+ },
+ {
+  "id": "q44909",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete corretamente: “Os soldados ___ em formação.”",
+  "alternativas": [
+   "marchou",
+   "marcharndo",
+   "marchoum",
+   "marcharam",
+   "havia marcharam"
+  ],
+  "correta": 3,
+  "explicacao": "O sujeito está no plural; o verbo deve concordar com ele: “marcharam”."
+ },
+ {
+  "id": "q44910",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete corretamente: “As janelas ___ abertas.”",
+  "alternativas": [
+   "permaneceu",
+   "permanecerndo",
+   "permaneceum",
+   "havia permaneceram",
+   "permaneceram"
+  ],
+  "correta": 4,
+  "explicacao": "O sujeito está no plural; o verbo deve concordar com ele: “permaneceram”.",
+  "imagem": "imagens/MIL-q44910.png"
+ },
+ {
+  "id": "q44911",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete corretamente: “Os atletas ___ intensamente.”",
+  "alternativas": [
+   "treinaram",
+   "treinou",
+   "treinarndo",
+   "treinoum",
+   "havia treinaram"
+  ],
+  "correta": 0,
+  "explicacao": "O sujeito está no plural; o verbo deve concordar com ele: “treinaram”."
+ },
+ {
+  "id": "q44912",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete corretamente: “As cartas ___ entregues ontem.”",
+  "alternativas": [
+   "foi",
+   "foram",
+   "forndo",
+   "fois",
+   "havia foram"
+  ],
+  "correta": 1,
+  "explicacao": "O sujeito está no plural; o verbo deve concordar com ele: “foram”."
+ },
+ {
+  "id": "q44913",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete corretamente: “Os navios ___ do porto.”",
+  "alternativas": [
+   "partiu",
+   "partirndo",
+   "partiram",
+   "partium",
+   "havia partiram"
+  ],
+  "correta": 2,
+  "explicacao": "O sujeito está no plural; o verbo deve concordar com ele: “partiram”.",
+  "imagem": "imagens/MIL-q44913.png"
+ },
+ {
+  "id": "q44914",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete corretamente: “As flores ___ o jardim.”",
+  "alternativas": [
+   "perfumou",
+   "perfumarndo",
+   "perfumoum",
+   "perfumaram",
+   "havia perfumaram"
+  ],
+  "correta": 3,
+  "explicacao": "O sujeito está no plural; o verbo deve concordar com ele: “perfumaram”."
+ },
+ {
+  "id": "q44915",
+  "materia": "Português",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete corretamente: “Os alunos ___ as questões.”",
+  "alternativas": [
+   "resolveu",
+   "resolverndo",
+   "resolveum",
+   "havia resolveram",
+   "resolveram"
+  ],
+  "correta": 4,
+  "explicacao": "O sujeito está no plural; o verbo deve concordar com ele: “resolveram”."
+ },
+ {
+  "id": "q44916",
+  "materia": "Português",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete segundo a norma culta: “Ele assistiu ___ filme ontem.”",
+  "alternativas": [
+   "ao",
+   "o",
+   "no",
+   "pelo",
+   "com o"
+  ],
+  "correta": 0,
+  "explicacao": "Assistir, no sentido de presenciar, é transitivo indireto: assistir a algo.",
+  "imagem": "imagens/MIL-q44916.png"
+ },
+ {
+  "id": "q44917",
+  "materia": "Português",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete segundo a norma culta: “Ela obedece ___ regulamento.”",
+  "alternativas": [
+   "o",
+   "ao",
+   "no",
+   "pelo",
+   "com o"
+  ],
+  "correta": 1,
+  "explicacao": "Obedecer exige a preposição “a”."
+ },
+ {
+  "id": "q44918",
+  "materia": "Português",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete segundo a norma culta: “O aluno aspirante ___ vaga sonhada dedicou-se.”",
+  "alternativas": [
+   "a",
+   "na",
+   "à",
+   "pela",
+   "com a"
+  ],
+  "correta": 2,
+  "explicacao": "Aspirar, no sentido de desejar, pede “a”."
+ },
+ {
+  "id": "q44919",
+  "materia": "Português",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete segundo a norma culta: “Ele chegou ___ aeroporto cedo.”",
+  "alternativas": [
+   "no",
+   "o",
+   "pelo",
+   "ao",
+   "para o"
+  ],
+  "correta": 3,
+  "explicacao": "Chegar indica destino com “a”, não “em”, na norma culta.",
+  "imagem": "imagens/MIL-q44919.png"
+ },
+ {
+  "id": "q44920",
+  "materia": "Português",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete segundo a norma culta: “Ela prefere chá ___ café.”",
+  "alternativas": [
+   "do que",
+   "que",
+   "de",
+   "com",
+   "a"
+  ],
+  "correta": 4,
+  "explicacao": "Preferir constrói-se com “a”: preferir X a Y."
+ },
+ {
+  "id": "q44921",
+  "materia": "Português",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete segundo a norma culta: “O professor referiu-se ___ tema.”",
+  "alternativas": [
+   "ao",
+   "o",
+   "no",
+   "pelo",
+   "sobre o"
+  ],
+  "correta": 0,
+  "explicacao": "Referir-se pede a preposição “a”."
+ },
+ {
+  "id": "q44922",
+  "materia": "Português",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete segundo a norma culta: “Ele simpatizou ___ novo colega.”",
+  "alternativas": [
+   "o",
+   "com o",
+   "ao",
+   "no",
+   "pelo"
+  ],
+  "correta": 1,
+  "explicacao": "Simpatizar é regido por “com”.",
+  "imagem": "imagens/MIL-q44922.png"
+ },
+ {
+  "id": "q44923",
+  "materia": "Português",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete segundo a norma culta: “Ela namora ___ colega de turma.”",
+  "alternativas": [
+   "com o",
+   "ao",
+   "o",
+   "no",
+   "pelo"
+  ],
+  "correta": 2,
+  "explicacao": "Namorar é transitivo direto na norma culta."
+ },
+ {
+  "id": "q44924",
+  "materia": "Português",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete segundo a norma culta: “Ele pagou ___ conta no caixa.”",
+  "alternativas": [
+   "à",
+   "na",
+   "pela",
+   "a",
+   "com a"
+  ],
+  "correta": 3,
+  "explicacao": "Pagar algo é transitivo direto."
+ },
+ {
+  "id": "q44925",
+  "materia": "Português",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Complete segundo a norma culta: “Ela respondeu ___ pergunta do professor.”",
+  "alternativas": [
+   "a",
+   "na",
+   "pela",
+   "com a",
+   "à"
+  ],
+  "correta": 4,
+  "explicacao": "Responder a algo exige preposição “a”, com crase antes de “pergunta”.",
+  "imagem": "imagens/MIL-q44925.png"
+ },
+ {
+  "id": "q44926",
+  "materia": "Português",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“Os cadetes estudaram a matéria.” O sujeito é:",
+  "alternativas": [
+   "Os cadetes",
+   "a matéria",
+   "estudaram",
+   "cadetes estudaram",
+   "a matéria estudaram"
+  ],
+  "correta": 0,
+  "explicacao": "“Os cadetes” pratica a ação e concorda com o verbo."
+ },
+ {
+  "id": "q44927",
+  "materia": "Português",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“A bandeira foi hasteada pela manhã.” O núcleo do sujeito é:",
+  "alternativas": [
+   "manhã",
+   "bandeira",
+   "hasteada",
+   "foi",
+   "pela"
+  ],
+  "correta": 1,
+  "explicacao": "O núcleo do sujeito “A bandeira” é “bandeira”."
+ },
+ {
+  "id": "q44928",
+  "materia": "Português",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“Entreguei o relatório ao comandante.” “ao comandante” é:",
+  "alternativas": [
+   "sujeito",
+   "objeto direto",
+   "objeto indireto",
+   "adjunto adverbial",
+   "vocativo"
+  ],
+  "correta": 2,
+  "explicacao": "É o complemento preposicionado do verbo entregar.",
+  "imagem": "imagens/MIL-q44928.png"
+ },
+ {
+  "id": "q44929",
+  "materia": "Português",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“O aluno dedicado venceu.” “dedicado” é:",
+  "alternativas": [
+   "objeto direto",
+   "predicativo do objeto",
+   "aposto",
+   "adjunto adnominal",
+   "complemento nominal"
+  ],
+  "correta": 3,
+  "explicacao": "Caracteriza o substantivo “aluno” dentro do sujeito."
+ },
+ {
+  "id": "q44930",
+  "materia": "Português",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“Choveu muito ontem.” A oração é:",
+  "alternativas": [
+   "com sujeito oculto",
+   "com sujeito composto",
+   "com sujeito indeterminado",
+   "com sujeito simples",
+   "sem sujeito"
+  ],
+  "correta": 4,
+  "explicacao": "Verbo que indica fenômeno da natureza é impessoal."
+ },
+ {
+  "id": "q44931",
+  "materia": "Português",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“Precisa-se de voluntários.” O sujeito é:",
+  "alternativas": [
+   "indeterminado",
+   "voluntários",
+   "se",
+   "de voluntários",
+   "oculto"
+  ],
+  "correta": 0,
+  "explicacao": "Verbo na 3ª pessoa do singular com “se” indica indeterminação.",
+  "imagem": "imagens/MIL-q44931.png"
+ },
+ {
+  "id": "q44932",
+  "materia": "Português",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“Maria, venha aqui.” “Maria” exerce função de:",
+  "alternativas": [
+   "sujeito",
+   "vocativo",
+   "aposto",
+   "objeto direto",
+   "adjunto adnominal"
+  ],
+  "correta": 1,
+  "explicacao": "É termo de chamamento, isolado por vírgula."
+ },
+ {
+  "id": "q44933",
+  "materia": "Português",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“O Brasil, país continental, tem grande diversidade.” O trecho entre vírgulas é:",
+  "alternativas": [
+   "vocativo",
+   "objeto direto",
+   "aposto",
+   "predicativo",
+   "adjunto adverbial"
+  ],
+  "correta": 2,
+  "explicacao": "Explica e especifica o termo “O Brasil”."
+ },
+ {
+  "id": "q44934",
+  "materia": "Português",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“Ele chegou cansado.” “cansado” é:",
+  "alternativas": [
+   "objeto direto",
+   "adjunto adnominal",
+   "complemento nominal",
+   "predicativo do sujeito",
+   "aposto"
+  ],
+  "correta": 3,
+  "explicacao": "Atribui estado ao sujeito por meio de verbo de ação.",
+  "imagem": "imagens/MIL-q44934.png"
+ },
+ {
+  "id": "q44935",
+  "materia": "Português",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“Gosto de música clássica.” “de música clássica” é:",
+  "alternativas": [
+   "objeto direto",
+   "adjunto adverbial",
+   "sujeito",
+   "vocativo",
+   "objeto indireto"
+  ],
+  "correta": 4,
+  "explicacao": "Complemento preposicionado do verbo gostar."
+ },
+ {
+  "id": "q44936",
+  "materia": "Português",
+  "assunto": "Figuras de linguagem",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Na frase “O vento sussurrava entre as árvores.”, predomina a figura denominada:",
+  "alternativas": [
+   "prosopopeia",
+   "metáfora",
+   "metonímia",
+   "hipérbole",
+   "antítese"
+  ],
+  "correta": 0,
+  "explicacao": "O recurso expressivo empregado é a prosopopeia."
+ },
+ {
+  "id": "q44937",
+  "materia": "Português",
+  "assunto": "Figuras de linguagem",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Na frase “Ele tem um coração de pedra.”, predomina a figura denominada:",
+  "alternativas": [
+   "metonímia",
+   "metáfora",
+   "hipérbole",
+   "antítese",
+   "ironia"
+  ],
+  "correta": 1,
+  "explicacao": "O recurso expressivo empregado é a metáfora.",
+  "imagem": "imagens/MIL-q44937.png"
+ },
+ {
+  "id": "q44938",
+  "materia": "Português",
+  "assunto": "Figuras de linguagem",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Na frase “Li Machado de Assis na escola.”, predomina a figura denominada:",
+  "alternativas": [
+   "hipérbole",
+   "antítese",
+   "metonímia",
+   "ironia",
+   "eufemismo"
+  ],
+  "correta": 2,
+  "explicacao": "O recurso expressivo empregado é a metonímia."
+ },
+ {
+  "id": "q44939",
+  "materia": "Português",
+  "assunto": "Figuras de linguagem",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Na frase “Estou morrendo de fome.”, predomina a figura denominada:",
+  "alternativas": [
+   "prosopopeia",
+   "metáfora",
+   "metonímia",
+   "hipérbole",
+   "antítese"
+  ],
+  "correta": 3,
+  "explicacao": "O recurso expressivo empregado é a hipérbole."
+ },
+ {
+  "id": "q44940",
+  "materia": "Português",
+  "assunto": "Figuras de linguagem",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Na frase “O silêncio gritava na sala vazia.”, predomina a figura denominada:",
+  "alternativas": [
+   "metáfora",
+   "metonímia",
+   "hipérbole",
+   "ironia",
+   "antítese"
+  ],
+  "correta": 4,
+  "explicacao": "O recurso expressivo empregado é a antítese.",
+  "imagem": "imagens/MIL-q44940.png"
+ },
+ {
+  "id": "q44941",
+  "materia": "Português",
+  "assunto": "Figuras de linguagem",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Na frase “A cidade dormia sob a chuva.”, predomina a figura denominada:",
+  "alternativas": [
+   "prosopopeia",
+   "hipérbole",
+   "antítese",
+   "ironia",
+   "eufemismo"
+  ],
+  "correta": 0,
+  "explicacao": "O recurso expressivo empregado é a prosopopeia."
+ },
+ {
+  "id": "q44942",
+  "materia": "Português",
+  "assunto": "Figuras de linguagem",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Na frase “Seus olhos são dois faróis.”, predomina a figura denominada:",
+  "alternativas": [
+   "prosopopeia",
+   "metáfora",
+   "metonímia",
+   "hipérbole",
+   "antítese"
+  ],
+  "correta": 1,
+  "explicacao": "O recurso expressivo empregado é a metáfora."
+ },
+ {
+  "id": "q44943",
+  "materia": "Português",
+  "assunto": "Figuras de linguagem",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Na frase “Ele é um gigante de dois metros.”, predomina a figura denominada:",
+  "alternativas": [
+   "metáfora",
+   "metonímia",
+   "hipérbole",
+   "antítese",
+   "ironia"
+  ],
+  "correta": 2,
+  "explicacao": "O recurso expressivo empregado é a hipérbole.",
+  "imagem": "imagens/MIL-q44943.png"
+ },
+ {
+  "id": "q44944",
+  "materia": "Português",
+  "assunto": "Figuras de linguagem",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Na frase “A luz venceu a escuridão da dúvida.”, predomina a figura denominada:",
+  "alternativas": [
+   "metonímia",
+   "hipérbole",
+   "ironia",
+   "antítese",
+   "eufemismo"
+  ],
+  "correta": 3,
+  "explicacao": "O recurso expressivo empregado é a antítese."
+ },
+ {
+  "id": "q44945",
+  "materia": "Português",
+  "assunto": "Figuras de linguagem",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Na frase “Comprei um Picasso para a sala.”, predomina a figura denominada:",
+  "alternativas": [
+   "prosopopeia",
+   "metáfora",
+   "hipérbole",
+   "antítese",
+   "metonímia"
+  ],
+  "correta": 4,
+  "explicacao": "O recurso expressivo empregado é a metonímia."
+ },
+ {
+  "id": "q44946",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“Ao amanhecer, o pescador recolheu as redes vazias, mas sorriu: o mar, dizia, sempre devolve o que guarda.” A atitude do pescador revela:",
+  "alternativas": [
+   "esperança diante da adversidade",
+   "revolta contra o mar",
+   "indiferença pelo trabalho",
+   "medo da pesca",
+   "certeza de enriquecer"
+  ],
+  "correta": 0,
+  "explicacao": "Mesmo com redes vazias, ele sorri e confia no futuro.",
+  "imagem": "imagens/MIL-q44946.png"
+ },
+ {
+  "id": "q44947",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“A biblioteca fechava às seis, mas os livros continuavam abertos na memória de quem os lera.” O sentido predominante é:",
+  "alternativas": [
+   "a biblioteca funcionava à noite",
+   "a leitura permanece além do espaço físico",
+   "os livros eram esquecidos",
+   "a memória substituía a leitura",
+   "o horário era irrelevante"
+  ],
+  "correta": 1,
+  "explicacao": "O texto opõe o fechamento físico à permanência da leitura."
+ },
+ {
+  "id": "q44948",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“Quem planta pressa colhe tropeço; quem cultiva paciência colhe caminho.” A ideia central é:",
+  "alternativas": [
+   "a agricultura exige pressa",
+   "tropeços são inevitáveis",
+   "a paciência favorece bons resultados",
+   "caminhos são colhidos",
+   "plantar é inútil"
+  ],
+  "correta": 2,
+  "explicacao": "O provérbio autoral valoriza a paciência."
+ },
+ {
+  "id": "q44949",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“O relógio da estação marcava sempre a mesma hora, e ainda assim ninguém chegava atrasado à despedida.” Sugere-se que:",
+  "alternativas": [
+   "o relógio estava certo",
+   "todos moravam na estação",
+   "despedidas eram proibidas",
+   "a emoção tornava o tempo secundário",
+   "o trem nunca partia"
+  ],
+  "correta": 3,
+  "explicacao": "Apesar do relógio parado, o momento da despedida importava.",
+  "imagem": "imagens/MIL-q44949.png"
+ },
+ {
+  "id": "q44950",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“Ela guardou a carta sem abrir: algumas respostas, pensou, precisam amadurecer antes de serem lidas.” Infere-se que ela:",
+  "alternativas": [
+   "perdeu a carta",
+   "não sabia ler",
+   "rejeitou o remetente",
+   "esqueceu a carta",
+   "adiou a leitura por cautela emocional"
+  ],
+  "correta": 4,
+  "explicacao": "Ela escolhe esperar antes de conhecer a resposta."
+ },
+ {
+  "id": "q44951",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“A ponte nova encurtou a distância entre as margens, mas foi a conversa dos moradores que aproximou as vilas.” O texto valoriza:",
+  "alternativas": [
+   "o diálogo como aproximação humana",
+   "apenas a obra de engenharia",
+   "o isolamento das vilas",
+   "a distância entre margens",
+   "o silêncio dos moradores"
+  ],
+  "correta": 0,
+  "explicacao": "A aproximação real veio da conversa."
+ },
+ {
+  "id": "q44952",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“O jardineiro podava os galhos secos para que a árvore gastasse força no que ainda podia florescer.” Em sentido figurado, a poda representa:",
+  "alternativas": [
+   "destruir a árvore",
+   "eliminar o que impede o crescimento",
+   "evitar flores",
+   "gastar força inutilmente",
+   "secar os galhos"
+  ],
+  "correta": 1,
+  "explicacao": "Retirar o seco permite florescer.",
+  "imagem": "imagens/MIL-q44952.png"
+ },
+ {
+  "id": "q44953",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“Numa cidade de janelas fechadas, um único sino aberto ao vento bastava para acordar as ruas.” A imagem sugere:",
+  "alternativas": [
+   "a cidade era silenciosa sempre",
+   "janelas não existiam",
+   "um sinal pode mobilizar a coletividade",
+   "o vento fechava ruas",
+   "sinos acordam janelas"
+  ],
+  "correta": 2,
+  "explicacao": "Um único sino desperta todas as ruas."
+ },
+ {
+  "id": "q44954",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“Ele estudava em voz baixa, como quem conversa com o futuro sem querer assustá-lo.” A comparação indica:",
+  "alternativas": [
+   "medo de estudar",
+   "conversa com colegas",
+   "recusa do futuro",
+   "dedicação serena e esperançosa",
+   "estudo em voz alta"
+  ],
+  "correta": 3,
+  "explicacao": "Há serenidade e esperança no estudo."
+ },
+ {
+  "id": "q44955",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“A chuva lavou a praça, mas não apagou as pegadas de quem ali protestara por justiça.” Infere-se que:",
+  "alternativas": [
+   "a praça ficou suja",
+   "a chuva apagou tudo",
+   "ninguém protestou",
+   "pegadas são de lama apenas",
+   "a memória da luta permanece"
+  ],
+  "correta": 4,
+  "explicacao": "As pegadas simbolizam a permanência da luta.",
+  "imagem": "imagens/MIL-q44955.png"
+ },
+ {
+  "id": "q44956",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“O capitão olhou o mapa rasgado e traçou a rota pela memória das estrelas.” A atitude demonstra:",
+  "alternativas": [
+   "recurso à experiência diante da falta de instrumentos",
+   "desprezo pela navegação",
+   "certeza do mapa",
+   "medo das estrelas",
+   "abandono da rota"
+  ],
+  "correta": 0,
+  "explicacao": "Sem mapa íntegro, ele usa a memória."
+ },
+ {
+  "id": "q44957",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“Guardar sementes é apostar que o inverno não terá a última palavra.” A frase expressa:",
+  "alternativas": [
+   "medo permanente do inverno",
+   "confiança na renovação",
+   "recusa da agricultura",
+   "certeza do frio eterno",
+   "desprezo pelas sementes"
+  ],
+  "correta": 1,
+  "explicacao": "Guardar sementes é apostar no futuro."
+ },
+ {
+  "id": "q44958",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“A menina contava nuvens como quem conta moedas para comprar um pedaço de céu.” Predomina no trecho:",
+  "alternativas": [
+   "cálculo financeiro",
+   "crítica ao céu",
+   "imaginação infantil",
+   "medo das nuvens",
+   "comércio de moedas"
+  ],
+  "correta": 2,
+  "explicacao": "A comparação revela fantasia infantil.",
+  "imagem": "imagens/MIL-q44958.png"
+ },
+ {
+  "id": "q44959",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“Quando a fábrica fechou, a vila aprendeu a fazer do silêncio uma oficina de recomeços.” O silêncio é associado a:",
+  "alternativas": [
+   "fim definitivo da vila",
+   "barulho da fábrica",
+   "recusa ao trabalho",
+   "reconstrução após a crise",
+   "esquecimento do passado"
+  ],
+  "correta": 3,
+  "explicacao": "Do silêncio nascem recomeços."
+ },
+ {
+  "id": "q44960",
+  "materia": "Português",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "“O poeta riscou o verso perfeito: preferia a verdade tropeçando à mentira bem rimada.” Valoriza-se:",
+  "alternativas": [
+   "a rima acima da verdade",
+   "a mentira bem construída",
+   "o verso sem sentido",
+   "o apagamento da poesia",
+   "a sinceridade acima da forma perfeita"
+  ],
+  "correta": 4,
+  "explicacao": "Ele prefere verdade imperfeita a mentira rimada."
+ },
+ {
+  "id": "q44961",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “rapid”:",
+  "alternativas": [
+   "fast",
+   "rare",
+   "courageous",
+   "very old",
+   "exact"
+  ],
+  "correta": 0,
+  "explicacao": "“rapid” means “fast”.",
+  "imagem": "imagens/MIL-q44961.png"
+ },
+ {
+  "id": "q44962",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “scarce”:",
+  "alternativas": [
+   "courageous",
+   "rare",
+   "very old",
+   "exact",
+   "delicate"
+  ],
+  "correta": 1,
+  "explicacao": "“scarce” means “rare”."
+ },
+ {
+  "id": "q44963",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “brave”:",
+  "alternativas": [
+   "very old",
+   "exact",
+   "courageous",
+   "delicate",
+   "giving"
+  ],
+  "correta": 2,
+  "explicacao": "“brave” means “courageous”."
+ },
+ {
+  "id": "q44964",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “ancient”:",
+  "alternativas": [
+   "exact",
+   "delicate",
+   "giving",
+   "very old",
+   "unfriendly"
+  ],
+  "correta": 3,
+  "explicacao": "“ancient” means “very old”.",
+  "imagem": "imagens/MIL-q44964.png"
+ },
+ {
+  "id": "q44965",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “precise”:",
+  "alternativas": [
+   "delicate",
+   "giving",
+   "unfriendly",
+   "bright",
+   "exact"
+  ],
+  "correta": 4,
+  "explicacao": "“precise” means “exact”."
+ },
+ {
+  "id": "q44966",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “fragile”:",
+  "alternativas": [
+   "delicate",
+   "giving",
+   "unfriendly",
+   "bright",
+   "careful"
+  ],
+  "correta": 0,
+  "explicacao": "“fragile” means “delicate”."
+ },
+ {
+  "id": "q44967",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “generous”:",
+  "alternativas": [
+   "unfriendly",
+   "giving",
+   "bright",
+   "careful",
+   "necessary"
+  ],
+  "correta": 1,
+  "explicacao": "“generous” means “giving”.",
+  "imagem": "imagens/MIL-q44967.png"
+ },
+ {
+  "id": "q44968",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “hostile”:",
+  "alternativas": [
+   "bright",
+   "careful",
+   "unfriendly",
+   "necessary",
+   "clear"
+  ],
+  "correta": 2,
+  "explicacao": "“hostile” means “unfriendly”."
+ },
+ {
+  "id": "q44969",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “vivid”:",
+  "alternativas": [
+   "careful",
+   "necessary",
+   "clear",
+   "bright",
+   "dependable"
+  ],
+  "correta": 3,
+  "explicacao": "“vivid” means “bright”."
+ },
+ {
+  "id": "q44970",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “cautious”:",
+  "alternativas": [
+   "necessary",
+   "clear",
+   "dependable",
+   "adaptable",
+   "careful"
+  ],
+  "correta": 4,
+  "explicacao": "“cautious” means “careful”.",
+  "imagem": "imagens/MIL-q44970.png"
+ },
+ {
+  "id": "q44971",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “essential”:",
+  "alternativas": [
+   "necessary",
+   "fast",
+   "rare",
+   "courageous",
+   "very old"
+  ],
+  "correta": 0,
+  "explicacao": "“essential” means “necessary”."
+ },
+ {
+  "id": "q44972",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “obvious”:",
+  "alternativas": [
+   "rare",
+   "clear",
+   "courageous",
+   "very old",
+   "exact"
+  ],
+  "correta": 1,
+  "explicacao": "“obvious” means “clear”."
+ },
+ {
+  "id": "q44973",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “reliable”:",
+  "alternativas": [
+   "courageous",
+   "very old",
+   "dependable",
+   "exact",
+   "delicate"
+  ],
+  "correta": 2,
+  "explicacao": "“reliable” means “dependable”.",
+  "imagem": "imagens/MIL-q44973.png"
+ },
+ {
+  "id": "q44974",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “flexible”:",
+  "alternativas": [
+   "very old",
+   "exact",
+   "delicate",
+   "adaptable",
+   "giving"
+  ],
+  "correta": 3,
+  "explicacao": "“flexible” means “adaptable”."
+ },
+ {
+  "id": "q44975",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “accurate”:",
+  "alternativas": [
+   "exact",
+   "delicate",
+   "giving",
+   "unfriendly",
+   "correct"
+  ],
+  "correta": 4,
+  "explicacao": "“accurate” means “correct”."
+ },
+ {
+  "id": "q44976",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “temporary”:",
+  "alternativas": [
+   "short-term",
+   "delicate",
+   "giving",
+   "unfriendly",
+   "bright"
+  ],
+  "correta": 0,
+  "explicacao": "“temporary” means “short-term”.",
+  "imagem": "imagens/MIL-q44976.png"
+ },
+ {
+  "id": "q44977",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “permanent”:",
+  "alternativas": [
+   "giving",
+   "lasting",
+   "unfriendly",
+   "bright",
+   "careful"
+  ],
+  "correta": 1,
+  "explicacao": "“permanent” means “lasting”."
+ },
+ {
+  "id": "q44978",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “complex”:",
+  "alternativas": [
+   "unfriendly",
+   "bright",
+   "complicated",
+   "careful",
+   "necessary"
+  ],
+  "correta": 2,
+  "explicacao": "“complex” means “complicated”."
+ },
+ {
+  "id": "q44979",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “efficient”:",
+  "alternativas": [
+   "bright",
+   "careful",
+   "necessary",
+   "effective",
+   "clear"
+  ],
+  "correta": 3,
+  "explicacao": "“efficient” means “effective”.",
+  "imagem": "imagens/MIL-q44979.png"
+ },
+ {
+  "id": "q44980",
+  "materia": "Inglês",
+  "assunto": "Vocabulary",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the closest synonym for “sufficient”:",
+  "alternativas": [
+   "careful",
+   "necessary",
+   "clear",
+   "dependable",
+   "enough"
+  ],
+  "correta": 4,
+  "explicacao": "“sufficient” means “enough”."
+ },
+ {
+  "id": "q44981",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “She ___ to school every day.” (contexto: Grammar, AFA).",
+  "alternativas": [
+   "goes",
+   "go",
+   "going",
+   "gone",
+   "went yesterday"
+  ],
+  "correta": 0,
+  "explicacao": "Third person singular in the present simple takes -s."
+ },
+ {
+  "id": "q44982",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “They ___ studying when I arrived.”",
+  "alternativas": [
+   "was",
+   "were",
+   "is",
+   "are yesterday",
+   "be"
+  ],
+  "correta": 1,
+  "explicacao": "Past continuous with a plural subject: were studying.",
+  "imagem": "imagens/MIL-q44982.png"
+ },
+ {
+  "id": "q44983",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “If it rains tomorrow, we ___ at home.” (contexto: Grammar, AFA).",
+  "alternativas": [
+   "would stayed",
+   "stays yesterday",
+   "will stay",
+   "stay yesterday",
+   "stayed tomorrow"
+  ],
+  "correta": 2,
+  "explicacao": "First conditional: if + present, will + verb."
+ },
+ {
+  "id": "q44984",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “The report ___ yesterday by the team.”",
+  "alternativas": [
+   "wrote",
+   "is write",
+   "writes",
+   "was written",
+   "has write"
+  ],
+  "correta": 3,
+  "explicacao": "Passive voice in the past: was written."
+ },
+ {
+  "id": "q44985",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “He has lived here ___ 2015.”",
+  "alternativas": [
+   "for",
+   "from yesterday",
+   "until ago",
+   "by ago",
+   "since"
+  ],
+  "correta": 4,
+  "explicacao": "Since + point in time with the present perfect.",
+  "imagem": "imagens/MIL-q44985.png"
+ },
+ {
+  "id": "q44986",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “She is taller ___ her brother.” (contexto: Grammar, AFA).",
+  "alternativas": [
+   "than",
+   "then",
+   "that",
+   "as tall",
+   "to"
+  ],
+  "correta": 0,
+  "explicacao": "Comparative adjectives are followed by than."
+ },
+ {
+  "id": "q44987",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “I ___ never seen such a view before.”",
+  "alternativas": [
+   "has",
+   "have",
+   "is",
+   "did yesterday",
+   "was"
+  ],
+  "correta": 1,
+  "explicacao": "Present perfect with I: have seen."
+ },
+ {
+  "id": "q44988",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “You ___ wear a helmet; it is mandatory.”",
+  "alternativas": [
+   "might yesterday",
+   "would yesterday",
+   "must",
+   "can yesterday",
+   "may yesterday"
+  ],
+  "correta": 2,
+  "explicacao": "Must expresses obligation.",
+  "imagem": "imagens/MIL-q44988.png"
+ },
+ {
+  "id": "q44989",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “The book ___ I bought is excellent.”",
+  "alternativas": [
+   "who person",
+   "where place",
+   "when time",
+   "that",
+   "whose owner"
+  ],
+  "correta": 3,
+  "explicacao": "That introduces a defining relative clause for things."
+ },
+ {
+  "id": "q44990",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “He asked me where I ___.”",
+  "alternativas": [
+   "live yesterday",
+   "lives tomorrow",
+   "living",
+   "to live yesterday",
+   "lived"
+  ],
+  "correta": 4,
+  "explicacao": "Reported speech shifts the verb to the past."
+ },
+ {
+  "id": "q44991",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “By this time tomorrow, she ___ the exam.”",
+  "alternativas": [
+   "will have finished",
+   "finishes yesterday",
+   "finished tomorrow",
+   "finish",
+   "has finish yesterday"
+  ],
+  "correta": 0,
+  "explicacao": "Future perfect: will have finished.",
+  "imagem": "imagens/MIL-q44991.png"
+ },
+ {
+  "id": "q44992",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “Neither the teacher nor the students ___ late.”",
+  "alternativas": [
+   "was",
+   "were",
+   "is",
+   "be",
+   "being"
+  ],
+  "correta": 1,
+  "explicacao": "The verb agrees with the nearer subject, students."
+ },
+ {
+  "id": "q44993",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “She avoided ___ about the problem.”",
+  "alternativas": [
+   "to talk yesterday",
+   "talk yesterday",
+   "talking",
+   "talked",
+   "talks"
+  ],
+  "correta": 2,
+  "explicacao": "Avoid is followed by the -ing form."
+ },
+ {
+  "id": "q44994",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “He is interested ___ aviation.”",
+  "alternativas": [
+   "on",
+   "at",
+   "for yesterday",
+   "in",
+   "with yesterday"
+  ],
+  "correta": 3,
+  "explicacao": "Interested in is the correct collocation.",
+  "imagem": "imagens/MIL-q44994.png"
+ },
+ {
+  "id": "q44995",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “The more you practice, ___ you become.”",
+  "alternativas": [
+   "more better",
+   "the best yesterday",
+   "better yesterday",
+   "most better",
+   "the better"
+  ],
+  "correta": 4,
+  "explicacao": "Parallel comparative: the more..., the better..."
+ },
+ {
+  "id": "q44996",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “She ___ her keys; she cannot find them.”",
+  "alternativas": [
+   "has lost",
+   "lose yesterday",
+   "loses yesterday",
+   "losing",
+   "losts"
+  ],
+  "correta": 0,
+  "explicacao": "Present perfect for a past action with present result."
+ },
+ {
+  "id": "q44997",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “If I ___ rich, I would travel the world.” (contexto: Grammar, AFA).",
+  "alternativas": [
+   "am yesterday",
+   "were",
+   "was being",
+   "be yesterday",
+   "is"
+  ],
+  "correta": 1,
+  "explicacao": "Second conditional uses were for unreal situations.",
+  "imagem": "imagens/MIL-q44997.png"
+ },
+ {
+  "id": "q44998",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “The children were made ___ quietly.”",
+  "alternativas": [
+   "sit yesterday",
+   "sitting yesterday",
+   "to sit",
+   "sat",
+   "sits"
+  ],
+  "correta": 2,
+  "explicacao": "Make in the passive takes to + infinitive."
+ },
+ {
+  "id": "q44999",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “He denied ___ the window.”",
+  "alternativas": [
+   "to break yesterday",
+   "break yesterday",
+   "broke",
+   "breaking",
+   "breaks"
+  ],
+  "correta": 3,
+  "explicacao": "Deny is followed by the -ing form."
+ },
+ {
+  "id": "q45000",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “She speaks English ___ than her sister.”",
+  "alternativas": [
+   "fluentlyer",
+   "most fluent yesterday",
+   "fluent",
+   "more fluent yesterday",
+   "more fluently"
+  ],
+  "correta": 4,
+  "explicacao": "Adverbs form the comparative with more.",
+  "imagem": "imagens/MIL-q45000.png"
+ },
+ {
+  "id": "q45001",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “Hardly ___ arrived when the phone rang.”",
+  "alternativas": [
+   "had he",
+   "he had yesterday",
+   "did he yesterday",
+   "he did",
+   "has he yesterday"
+  ],
+  "correta": 0,
+  "explicacao": "Inversion after hardly: had he arrived."
+ },
+ {
+  "id": "q45002",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “The meeting was postponed ___ the manager was ill.”",
+  "alternativas": [
+   "despite",
+   "because",
+   "unless yesterday",
+   "in order",
+   "whereas yesterday"
+  ],
+  "correta": 1,
+  "explicacao": "Because introduces the reason."
+ },
+ {
+  "id": "q45003",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “He suggested ___ earlier.”",
+  "alternativas": [
+   "to leave yesterday",
+   "leave yesterday",
+   "leaving",
+   "left",
+   "leaves"
+  ],
+  "correta": 2,
+  "explicacao": "Suggest is followed by the -ing form.",
+  "imagem": "imagens/MIL-q45003.png"
+ },
+ {
+  "id": "q45004",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “This is the ___ interesting book I have read.”",
+  "alternativas": [
+   "more yesterday",
+   "much yesterday",
+   "many",
+   "most",
+   "very yesterday"
+  ],
+  "correta": 3,
+  "explicacao": "Superlative: the most interesting."
+ },
+ {
+  "id": "q45005",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “She was used to ___ up early.”",
+  "alternativas": [
+   "get yesterday",
+   "got",
+   "gets",
+   "to get yesterday",
+   "getting"
+  ],
+  "correta": 4,
+  "explicacao": "Be used to + -ing form."
+ },
+ {
+  "id": "q45006",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “No sooner had we left ___ it started to rain.”",
+  "alternativas": [
+   "than",
+   "then",
+   "when yesterday",
+   "that yesterday",
+   "as yesterday"
+  ],
+  "correta": 0,
+  "explicacao": "No sooner... than is the fixed pair.",
+  "imagem": "imagens/MIL-q45006.png"
+ },
+ {
+  "id": "q45007",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “He would rather ___ at home tonight.”",
+  "alternativas": [
+   "to stay yesterday",
+   "stay",
+   "staying yesterday",
+   "stayed",
+   "stays"
+  ],
+  "correta": 1,
+  "explicacao": "Would rather + base verb."
+ },
+ {
+  "id": "q45008",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “The data ___ analyzed carefully.”",
+  "alternativas": [
+   "was yesterday singular",
+   "is yesterday",
+   "were",
+   "be",
+   "being"
+  ],
+  "correta": 2,
+  "explicacao": "Data is treated as plural here."
+ },
+ {
+  "id": "q45009",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “She is capable ___ solving the problem.”",
+  "alternativas": [
+   "to",
+   "for yesterday",
+   "with yesterday",
+   "of",
+   "at yesterday"
+  ],
+  "correta": 3,
+  "explicacao": "Capable of + -ing form.",
+  "imagem": "imagens/MIL-q45009.png"
+ },
+ {
+  "id": "q45010",
+  "materia": "Inglês",
+  "assunto": "Grammar",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct option: “Unless you hurry, you ___ the bus.”",
+  "alternativas": [
+   "would missed",
+   "miss yesterday",
+   "missed tomorrow",
+   "misses yesterday",
+   "will miss"
+  ],
+  "correta": 4,
+  "explicacao": "Unless = if not; first conditional result with will."
+ },
+ {
+  "id": "q45011",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Maria lives in Lisbon and works as a pilot. In free time, Maria enjoys flying.” What is Maria's profession?",
+  "alternativas": [
+   "a pilot",
+   "an engineer",
+   "a doctor",
+   "a teacher",
+   "an architect"
+  ],
+  "correta": 0,
+  "explicacao": "The text states that Maria works as a pilot."
+ },
+ {
+  "id": "q45012",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “James lives in London and works as an engineer. In free time, James enjoys building bridges.” What is James's profession?",
+  "alternativas": [
+   "a doctor",
+   "an engineer",
+   "a teacher",
+   "an architect",
+   "a sailor"
+  ],
+  "correta": 1,
+  "explicacao": "The text states that James works as an engineer.",
+  "imagem": "imagens/MIL-q45012.png"
+ },
+ {
+  "id": "q45013",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Ana lives in Recife and works as a doctor. In free time, Ana enjoys helping patients.” What is Ana's profession?",
+  "alternativas": [
+   "a teacher",
+   "an architect",
+   "a doctor",
+   "a sailor",
+   "a scientist"
+  ],
+  "correta": 2,
+  "explicacao": "The text states that Ana works as a doctor."
+ },
+ {
+  "id": "q45014",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Lucas lives in Toronto and works as a teacher. In free time, Lucas enjoys teaching history.” What is Lucas's profession?",
+  "alternativas": [
+   "an architect",
+   "a sailor",
+   "a scientist",
+   "a teacher",
+   "a chef"
+  ],
+  "correta": 3,
+  "explicacao": "The text states that Lucas works as a teacher."
+ },
+ {
+  "id": "q45015",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Sofia lives in Madrid and works as an architect. In free time, Sofia enjoys designing houses.” What is Sofia's profession?",
+  "alternativas": [
+   "a sailor",
+   "a scientist",
+   "a chef",
+   "a journalist",
+   "an architect"
+  ],
+  "correta": 4,
+  "explicacao": "The text states that Sofia works as an architect.",
+  "imagem": "imagens/MIL-q45015.png"
+ },
+ {
+  "id": "q45016",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Peter lives in Sydney and works as a sailor. In free time, Peter enjoys sailing.” What is Peter's profession?",
+  "alternativas": [
+   "a sailor",
+   "a scientist",
+   "a chef",
+   "a journalist",
+   "a musician"
+  ],
+  "correta": 0,
+  "explicacao": "The text states that Peter works as a sailor."
+ },
+ {
+  "id": "q45017",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Julia lives in Berlin and works as a scientist. In free time, Julia enjoys researching climate.” What is Julia's profession?",
+  "alternativas": [
+   "a chef",
+   "a scientist",
+   "a journalist",
+   "a musician",
+   "a lawyer"
+  ],
+  "correta": 1,
+  "explicacao": "The text states that Julia works as a scientist."
+ },
+ {
+  "id": "q45018",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Rafael lives in Paris and works as a chef. In free time, Rafael enjoys cooking.” What is Rafael's profession?",
+  "alternativas": [
+   "a journalist",
+   "a musician",
+   "a chef",
+   "a lawyer",
+   "a farmer"
+  ],
+  "correta": 2,
+  "explicacao": "The text states that Rafael works as a chef.",
+  "imagem": "imagens/MIL-q45018.png"
+ },
+ {
+  "id": "q45019",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Emma lives in Dublin and works as a journalist. In free time, Emma enjoys writing reports.” What is Emma's profession?",
+  "alternativas": [
+   "a musician",
+   "a lawyer",
+   "a farmer",
+   "a journalist",
+   "a designer"
+  ],
+  "correta": 3,
+  "explicacao": "The text states that Emma works as a journalist."
+ },
+ {
+  "id": "q45020",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Diego lives in Buenos Aires and works as a musician. In free time, Diego enjoys playing guitar.” What is Diego's profession?",
+  "alternativas": [
+   "a lawyer",
+   "a farmer",
+   "a designer",
+   "a photographer",
+   "a musician"
+  ],
+  "correta": 4,
+  "explicacao": "The text states that Diego works as a musician."
+ },
+ {
+  "id": "q45021",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Laura lives in Rome and works as a lawyer. In free time, Laura enjoys defending clients.” What is Laura's profession?",
+  "alternativas": [
+   "a lawyer",
+   "a farmer",
+   "a designer",
+   "a photographer",
+   "a nurse"
+  ],
+  "correta": 0,
+  "explicacao": "The text states that Laura works as a lawyer.",
+  "imagem": "imagens/MIL-q45021.png"
+ },
+ {
+  "id": "q45022",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Tom lives in Chicago and works as a farmer. In free time, Tom enjoys growing corn.” What is Tom's profession?",
+  "alternativas": [
+   "a designer",
+   "a farmer",
+   "a photographer",
+   "a nurse",
+   "a historian"
+  ],
+  "correta": 1,
+  "explicacao": "The text states that Tom works as a farmer."
+ },
+ {
+  "id": "q45023",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Beatriz lives in Porto and works as a designer. In free time, Beatriz enjoys creating posters.” What is Beatriz's profession?",
+  "alternativas": [
+   "a photographer",
+   "a nurse",
+   "a designer",
+   "a historian",
+   "a biologist"
+  ],
+  "correta": 2,
+  "explicacao": "The text states that Beatriz works as a designer."
+ },
+ {
+  "id": "q45024",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Oliver lives in Edinburgh and works as a photographer. In free time, Oliver enjoys taking pictures.” What is Oliver's profession?",
+  "alternativas": [
+   "a nurse",
+   "a historian",
+   "a biologist",
+   "a photographer",
+   "a firefighter"
+  ],
+  "correta": 3,
+  "explicacao": "The text states that Oliver works as a photographer.",
+  "imagem": "imagens/MIL-q45024.png"
+ },
+ {
+  "id": "q45025",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Camila lives in Fortaleza and works as a nurse. In free time, Camila enjoys caring for patients.” What is Camila's profession?",
+  "alternativas": [
+   "a historian",
+   "a biologist",
+   "a firefighter",
+   "a translator",
+   "a nurse"
+  ],
+  "correta": 4,
+  "explicacao": "The text states that Camila works as a nurse."
+ },
+ {
+  "id": "q45026",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Henry lives in Oxford and works as a historian. In free time, Henry enjoys studying the past.” What is Henry's profession?",
+  "alternativas": [
+   "a historian",
+   "a biologist",
+   "a firefighter",
+   "a translator",
+   "an athlete"
+  ],
+  "correta": 0,
+  "explicacao": "The text states that Henry works as a historian."
+ },
+ {
+  "id": "q45027",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Isabela lives in Manaus and works as a biologist. In free time, Isabela enjoys studying forests.” What is Isabela's profession?",
+  "alternativas": [
+   "a firefighter",
+   "a biologist",
+   "a translator",
+   "an athlete",
+   "a pilot"
+  ],
+  "correta": 1,
+  "explicacao": "The text states that Isabela works as a biologist.",
+  "imagem": "imagens/MIL-q45027.png"
+ },
+ {
+  "id": "q45028",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Jack lives in Boston and works as a firefighter. In free time, Jack enjoys rescuing people.” What is Jack's profession?",
+  "alternativas": [
+   "a translator",
+   "an athlete",
+   "a firefighter",
+   "a pilot",
+   "an engineer"
+  ],
+  "correta": 2,
+  "explicacao": "The text states that Jack works as a firefighter."
+ },
+ {
+  "id": "q45029",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Alice lives in Brussels and works as a translator. In free time, Alice enjoys translating books.” What is Alice's profession?",
+  "alternativas": [
+   "an athlete",
+   "a pilot",
+   "an engineer",
+   "a translator",
+   "a doctor"
+  ],
+  "correta": 3,
+  "explicacao": "The text states that Alice works as a translator."
+ },
+ {
+  "id": "q45030",
+  "materia": "Inglês",
+  "assunto": "Reading comprehension",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Read: “Gabriel lives in Kingston and works as an athlete. In free time, Gabriel enjoys running races.” What is Gabriel's profession?",
+  "alternativas": [
+   "a pilot",
+   "an engineer",
+   "a doctor",
+   "a teacher",
+   "an athlete"
+  ],
+  "correta": 4,
+  "explicacao": "The text states that Gabriel works as an athlete.",
+  "imagem": "imagens/MIL-q45030.png"
+ },
+ {
+  "id": "q45031",
+  "materia": "Inglês",
+  "assunto": "Prepositions and collocations",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct preposition: “She arrived ___ the airport at noon.”",
+  "alternativas": [
+   "at",
+   "on",
+   "of",
+   "in",
+   "for"
+  ],
+  "correta": 0,
+  "explicacao": "The correct collocation uses “at”."
+ },
+ {
+  "id": "q45032",
+  "materia": "Inglês",
+  "assunto": "Prepositions and collocations",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct preposition: “He depends ___ his team.”",
+  "alternativas": [
+   "of",
+   "on",
+   "in",
+   "for",
+   "to"
+  ],
+  "correta": 1,
+  "explicacao": "The correct collocation uses “on”."
+ },
+ {
+  "id": "q45033",
+  "materia": "Inglês",
+  "assunto": "Prepositions and collocations",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct preposition: “She is afraid ___ heights.”",
+  "alternativas": [
+   "in",
+   "for",
+   "of",
+   "to",
+   "from"
+  ],
+  "correta": 2,
+  "explicacao": "The correct collocation uses “of”.",
+  "imagem": "imagens/MIL-q45033.png"
+ },
+ {
+  "id": "q45034",
+  "materia": "Inglês",
+  "assunto": "Prepositions and collocations",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct preposition: “They succeeded ___ finishing early.”",
+  "alternativas": [
+   "for",
+   "to",
+   "from",
+   "in",
+   "with"
+  ],
+  "correta": 3,
+  "explicacao": "The correct collocation uses “in”."
+ },
+ {
+  "id": "q45035",
+  "materia": "Inglês",
+  "assunto": "Prepositions and collocations",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct preposition: “He apologized ___ being late.”",
+  "alternativas": [
+   "to",
+   "from",
+   "with",
+   "by",
+   "for"
+  ],
+  "correta": 4,
+  "explicacao": "The correct collocation uses “for”."
+ },
+ {
+  "id": "q45036",
+  "materia": "Inglês",
+  "assunto": "Prepositions and collocations",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct preposition: “She is proud ___ her students.”",
+  "alternativas": [
+   "of",
+   "at",
+   "on",
+   "in",
+   "for"
+  ],
+  "correta": 0,
+  "explicacao": "The correct collocation uses “of”.",
+  "imagem": "imagens/MIL-q45036.png"
+ },
+ {
+  "id": "q45037",
+  "materia": "Inglês",
+  "assunto": "Prepositions and collocations",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct preposition: “He insisted ___ paying the bill.”",
+  "alternativas": [
+   "of",
+   "on",
+   "in",
+   "for",
+   "to"
+  ],
+  "correta": 1,
+  "explicacao": "The correct collocation uses “on”."
+ },
+ {
+  "id": "q45038",
+  "materia": "Inglês",
+  "assunto": "Prepositions and collocations",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct preposition: “She is good ___ mathematics.”",
+  "alternativas": [
+   "in",
+   "for",
+   "at",
+   "to",
+   "from"
+  ],
+  "correta": 2,
+  "explicacao": "The correct collocation uses “at”."
+ },
+ {
+  "id": "q45039",
+  "materia": "Inglês",
+  "assunto": "Prepositions and collocations",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct preposition: “They are responsible ___ the project.”",
+  "alternativas": [
+   "in",
+   "to",
+   "from",
+   "for",
+   "with"
+  ],
+  "correta": 3,
+  "explicacao": "The correct collocation uses “for”.",
+  "imagem": "imagens/MIL-q45039.png"
+ },
+ {
+  "id": "q45040",
+  "materia": "Inglês",
+  "assunto": "Prepositions and collocations",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct preposition: “He is married ___ a doctor.”",
+  "alternativas": [
+   "for",
+   "from",
+   "with",
+   "by",
+   "to"
+  ],
+  "correta": 4,
+  "explicacao": "The correct collocation uses “to”."
+ },
+ {
+  "id": "q45041",
+  "materia": "Inglês",
+  "assunto": "Prepositions and collocations",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct preposition: “She prevented him ___ leaving.”",
+  "alternativas": [
+   "from",
+   "at",
+   "on",
+   "of",
+   "in"
+  ],
+  "correta": 0,
+  "explicacao": "The correct collocation uses “from”."
+ },
+ {
+  "id": "q45042",
+  "materia": "Inglês",
+  "assunto": "Prepositions and collocations",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct preposition: “He is aware ___ the risks.”",
+  "alternativas": [
+   "on",
+   "of",
+   "in",
+   "for",
+   "to"
+  ],
+  "correta": 1,
+  "explicacao": "The correct collocation uses “of”.",
+  "imagem": "imagens/MIL-q45042.png"
+ },
+ {
+  "id": "q45043",
+  "materia": "Inglês",
+  "assunto": "Prepositions and collocations",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct preposition: “She accused him ___ lying.”",
+  "alternativas": [
+   "in",
+   "for",
+   "of",
+   "to",
+   "from"
+  ],
+  "correta": 2,
+  "explicacao": "The correct collocation uses “of”."
+ },
+ {
+  "id": "q45044",
+  "materia": "Inglês",
+  "assunto": "Prepositions and collocations",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct preposition: “They are similar ___ each other.”",
+  "alternativas": [
+   "in",
+   "for",
+   "from",
+   "to",
+   "with"
+  ],
+  "correta": 3,
+  "explicacao": "The correct collocation uses “to”."
+ },
+ {
+  "id": "q45045",
+  "materia": "Inglês",
+  "assunto": "Prepositions and collocations",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct preposition: “He is fond ___ classical music.”",
+  "alternativas": [
+   "to",
+   "from",
+   "with",
+   "by",
+   "of"
+  ],
+  "correta": 4,
+  "explicacao": "The correct collocation uses “of”.",
+  "imagem": "imagens/MIL-q45045.png"
+ },
+ {
+  "id": "q45046",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct connector: “___ it was raining, they went hiking.”",
+  "alternativas": [
+   "Although",
+   "Because of",
+   "Despite of",
+   "Unless",
+   "So that"
+  ],
+  "correta": 0,
+  "explicacao": "Although introduces a contrast with a clause."
+ },
+ {
+  "id": "q45047",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct connector: “She studied hard ___ she could pass.”",
+  "alternativas": [
+   "although",
+   "so that",
+   "despite",
+   "unless",
+   "whereas"
+  ],
+  "correta": 1,
+  "explicacao": "So that expresses purpose."
+ },
+ {
+  "id": "q45048",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct connector: “He will come ___ he is invited.”",
+  "alternativas": [
+   "despite",
+   "because of",
+   "if",
+   "so that",
+   "whereas"
+  ],
+  "correta": 2,
+  "explicacao": "If introduces the condition.",
+  "imagem": "imagens/MIL-q45048.png"
+ },
+ {
+  "id": "q45049",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct connector: “___ the delay, the flight arrived safely.”",
+  "alternativas": [
+   "Although",
+   "Because",
+   "Unless",
+   "Despite",
+   "So that"
+  ],
+  "correta": 3,
+  "explicacao": "Despite is followed by a noun phrase."
+ },
+ {
+  "id": "q45050",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct connector: “She was tired; ___, she finished the work.”",
+  "alternativas": [
+   "therefore yesterday",
+   "because",
+   "unless",
+   "so that",
+   "however"
+  ],
+  "correta": 4,
+  "explicacao": "However introduces contrast."
+ },
+ {
+  "id": "q45051",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct connector: “He left early ___ avoid traffic.”",
+  "alternativas": [
+   "in order to",
+   "although",
+   "despite",
+   "unless",
+   "whereas"
+  ],
+  "correta": 0,
+  "explicacao": "In order to expresses purpose.",
+  "imagem": "imagens/MIL-q45051.png"
+ },
+ {
+  "id": "q45052",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct connector: “___ you apologize, she will not forgive you.”",
+  "alternativas": [
+   "Despite",
+   "Unless",
+   "Because of",
+   "So that",
+   "Whereas"
+  ],
+  "correta": 1,
+  "explicacao": "Unless means if not."
+ },
+ {
+  "id": "q45053",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct connector: “The task was difficult; ___, they completed it.”",
+  "alternativas": [
+   "because",
+   "unless",
+   "nevertheless",
+   "so that",
+   "whereas yesterday"
+  ],
+  "correta": 2,
+  "explicacao": "Nevertheless signals contrast."
+ },
+ {
+  "id": "q45054",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct connector: “She speaks French ___ her mother is French.”",
+  "alternativas": [
+   "despite",
+   "unless",
+   "so that",
+   "because",
+   "whereas yesterday"
+  ],
+  "correta": 3,
+  "explicacao": "Because gives the reason.",
+  "imagem": "imagens/MIL-q45054.png"
+ },
+ {
+  "id": "q45055",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct connector: “He is rich, ___ his brother is poor.”",
+  "alternativas": [
+   "because of",
+   "despite",
+   "unless",
+   "so that",
+   "whereas"
+  ],
+  "correta": 4,
+  "explicacao": "Whereas contrasts two situations."
+ },
+ {
+  "id": "q45056",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct connector: “Take an umbrella ___ it rains.”",
+  "alternativas": [
+   "in case",
+   "despite",
+   "because of",
+   "whereas",
+   "unless yesterday"
+  ],
+  "correta": 0,
+  "explicacao": "In case expresses precaution."
+ },
+ {
+  "id": "q45057",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct connector: “She worked hard; ___, she was promoted.”",
+  "alternativas": [
+   "although",
+   "consequently",
+   "unless",
+   "despite",
+   "whereas yesterday"
+  ],
+  "correta": 1,
+  "explicacao": "Consequently shows result.",
+  "imagem": "imagens/MIL-q45057.png"
+ },
+ {
+  "id": "q45058",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct connector: “___ he had studied, he failed the test.”",
+  "alternativas": [
+   "Because of",
+   "Despite of",
+   "Even though",
+   "So that",
+   "Unless"
+  ],
+  "correta": 2,
+  "explicacao": "Even though introduces concession."
+ },
+ {
+  "id": "q45059",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct connector: “He whispered ___ wake the baby.”",
+  "alternativas": [
+   "although",
+   "despite",
+   "unless",
+   "so as not to",
+   "whereas"
+  ],
+  "correta": 3,
+  "explicacao": "So as not to expresses negative purpose."
+ },
+ {
+  "id": "q45060",
+  "materia": "Inglês",
+  "assunto": "Connectors",
+  "concursos": [
+   "afa"
+  ],
+  "enunciado": "Choose the correct connector: “She will help you ___ you ask politely.”",
+  "alternativas": [
+   "despite",
+   "because of",
+   "whereas",
+   "so that yesterday",
+   "provided that"
+  ],
+  "correta": 4,
+  "explicacao": "Provided that introduces a condition.",
+  "imagem": "imagens/MIL-q45060.png"
+ }
+]

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gabarito: banco de questões</title>
+<title>BQ do Concurseiro: banco de questões</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#eef1f8;--card:#fff;--ink:#17214a;--soft:#5b648a;--line:#c9d0e6;--pen:#2743d6;--mark:#ffd84d;--ok:#147a4b;--no:#c2334d}
@@ -38,7 +38,7 @@ img{max-width:100%}#msg{position:fixed;bottom:16px;left:16px;right:16px;max-widt
 <script>
 // ===== CONFIGURE AQUI =====
 const SUPABASE_URL = "";       // https://xxxx.supabase.co
-const SUPABASE_ANON_KEY = "";  // chave anon/public (nunca a service_role)
+const SUPABASE_ANON_KEY = "";  // chave publishable (sb_publishable_...), nunca a secret
 const BASE = "./data/";        // https://raw.githubusercontent.com/USUARIO/REPO/main/data/
 // Sem as chaves, roda em modo demonstração (progresso no navegador).
 
@@ -76,25 +76,54 @@ addEventListener("visibilitychange", () => document.hidden && gravar());
 
 // ---------- telas ----------
 function topo(aba){
-  $("header").innerHTML = `<b>Gabarito</b><nav><button data-a="painel">Meu painel</button> <button data-a="lista">Concursos</button></nav>${sb ? '<button data-a="sair">Sair</button>' : ""}`;
+  $("header").innerHTML = `<b>BQ do Concurseiro</b><nav><button data-a="painel">Meu painel</button> <button data-a="lista">Concursos</button> <button data-a="materiais">Materiais</button></nav>${sb ? '<button data-a="sair">Sair</button>' : ""}`;
   $(`[data-a="${aba}"]`)?.setAttribute("aria-current","page");
-  $("header").querySelectorAll("button").forEach(b => b.onclick = () => ({painel, lista, sair})[b.dataset.a]());
+  $("header").querySelectorAll("button").forEach(b => b.onclick = () => ({painel, lista, materiais, sair})[b.dataset.a]());
 }
 async function sair(){ await gravar(); await sb.auth.signOut(); location.reload(); }
 
 function login(){
-  $("header").innerHTML = "<b>Gabarito</b>";
-  main.innerHTML = `<section class="box"><h1>Sua vaga começa na próxima questão</h1>
-  <input id="em" type="email" placeholder="E-mail" autocomplete="email"><input id="se" type="password" placeholder="Senha (mínimo 6 caracteres)" autocomplete="current-password">
-  <button class="pri" id="in">Entrar</button> <button id="up">Criar conta</button></section>`;
-  const vai = async criar => {
-    const cred = {email:$("#em").value.trim(), password:$("#se").value};
-    const {data, error} = await (criar ? sb.auth.signUp(cred) : sb.auth.signInWithPassword(cred));
-    if(error) return aviso(error.message);
-    if(!data.session) return aviso("Confirme o e-mail que enviamos e depois entre.");
-    iniciar(data.session);
+  $("header").innerHTML = "<b>BQ do Concurseiro</b>";
+  main.innerHTML = `<section class="box"><h1>Sua vaga começa na próxima questão</h1><button class="pri" id="g">Entrar com Google</button></section>`;
+  $("#g").onclick = async () => {
+    const {error} = await sb.auth.signInWithOAuth({provider:"google", options:{redirectTo:location.origin+location.pathname}});
+    if(error) aviso(error.message);
   };
-  $("#in").onclick = () => vai(false); $("#up").onclick = () => vai(true);
+}
+
+// ---------- materiais do Drive ----------
+async function materiais(){
+  topo("materiais");
+  let lista, acessos = [];
+  try {
+    lista = await json("materiais.json");
+    if(sb){ const r = await sb.from("acessos").select("concurso,aprovado,sincronizado,erro"); if(r.error) throw r.error; acessos = r.data; }
+  } catch(e){ return aviso(e.message); }
+  P.vistos ??= {};
+  main.innerHTML = `<h1>Materiais</h1><div id="player"></div>` + concursos.map(c => {
+    const a = acessos.find(x => x.concurso === c.id), itens = lista.filter(m => m.concurso === c.id);
+    const feitos = itens.filter(m => P.vistos[m.drive_id]).length;
+    const corpo = !sb || (a?.aprovado && a.sincronizado)
+      ? itens.map(m => `<button class="alt" data-id="${esc(m.drive_id)}" data-t="${esc(m.titulo)}"><span>${P.vistos[m.drive_id]?"✓":"▶"}</span>${esc(m.titulo)}</button>`).join("") || "<p>Ainda sem materiais.</p>"
+      : a ? `<p>${a.erro ? "Houve um problema ao liberar. Avise o administrador." : a.aprovado ? "Aprovado, liberando no Drive. Atualize em instantes." : "Pedido enviado, aguardando aprovação."}</p>`
+      : `<button class="pri" data-pedir="${esc(c.id)}">Pedir acesso</button>`;
+    return `<section class="box"><h2>${esc(c.nome)}</h2><small>${feitos} de ${itens.length} concluídos</small>${corpo}</section>`;
+  }).join("");
+  main.querySelectorAll("[data-pedir]").forEach(b => b.onclick = async () => {
+    b.disabled = true;
+    const {error} = await sb.from("acessos").insert({email:user.email.toLowerCase(), concurso:b.dataset.pedir});
+    if(error) aviso(error.message); else materiais();
+  });
+  main.querySelectorAll("[data-id]").forEach(b => b.onclick = () => {
+    const id = b.dataset.id, url = "https://drive.google.com/file/d/" + encodeURIComponent(id);
+    $("#player").innerHTML = `<section class="box"><h2>${esc(b.dataset.t)}</h2><iframe src="${url}/preview" title="Material" style="width:100%;height:60vh;border:0" allow="autoplay" allowfullscreen></iframe>
+    <p><a href="${url}/view" target="_blank" rel="noopener" style="color:var(--pen)">Não carregou? Abrir no Drive</a></p><button class="pri" id="feito">Marcar como concluído</button></section>`;
+    $("#feito").onclick = () => {
+      if(!P.vistos[id]){ P.vistos[id] = 1; P.xp += 5; salvar(); aviso("+5 XP"); }
+      b.querySelector("span").textContent = "✓";
+    };
+    $("#player").scrollIntoView({behavior:"smooth"});
+  });
 }
 
 function numeros(){

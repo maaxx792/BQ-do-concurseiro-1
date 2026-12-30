@@ -1,12 +1,6 @@
-# Gabarito: banco de questões para concursos
+# BQ do Concurseiro
 
-## Publicar
-1. Rode `supabase.sql` no SQL Editor do Supabase.
-2. No `index.html`, preencha `SUPABASE_URL` e `SUPABASE_ANON_KEY`. Deixe `BASE = "./data/"`.
-3. No GitHub: Settings > Pages > Deploy from a branch > `main` / `(root)`.
-4. No Supabase: Authentication > URL Configuration > Site URL = endereço do GitHub Pages.
-
-A chave anon pode ficar no repositório (a tabela é protegida por RLS). A `service_role` nunca.
+Siga `docs/AUTOMACAO.md` (banco, login e Drive) e `docs/MUSE.md` (materiais). No `index.html`, preencha `SUPABASE_URL` e `SUPABASE_ANON_KEY` (chave publishable). Publique em GitHub > Settings > Pages.
 
 ## Novo concurso
 Crie `data/questoes/nome.json` e adicione em `data/concursos.json`:
@@ -29,3 +23,5 @@ O arquivo é uma lista `[ {...}, {...} ]`:
 - `correta` começa em 0 (0 = A, 1 = B...). São aceitas até 5 alternativas.
 - `imagem` é opcional; o caminho parte da pasta `data/`.
 - Não repita nem mude o `id`: o progresso dos usuários depende dele.
+
+Cadastre também a pasta na tabela `pastas`.

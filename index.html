@@ -46,9 +46,25 @@ img{max-width:100%}
 body.fonte-grande{font-size:18px}
 body.sem-animacao *,body.sem-animacao *::before,body.sem-animacao *::after{animation:none!important;transition:none!important}
 body.claro{color-scheme:light;--bg:#f4f6fb;--card:#ffffff;--up:#eef2fa;--ink:#101828;--soft:#5b6b82;--line:#d5deee;--pen:#1f6bff;--mark:#0b47d1;background:radial-gradient(900px 500px at 85% -10%,#cfe0ff 0,transparent 70%),var(--bg)}
-body.claro nav{background:#ffffffe8}body.claro .dots i{background:#00000018}
-body.claro .anel div{background:#fff}body.claro .hero{background:linear-gradient(120deg,#2f7bff,#dbe8ff 75%)!important;color:#fff}
-body.claro .hero small{color:#e6efff}body.claro .entrar{background:linear-gradient(180deg,#fff,#eef2fa)}
+body.claro nav{background:#ffffffe8;box-shadow:0 8px 24px #1f6bff22}
+body.claro .dots i{background:#00000018}
+body.claro section.box{box-shadow:0 10px 26px #1f6bff14}
+body.claro .bar{background:#1f6bff1f}
+body.claro .anel{background:conic-gradient(var(--pen) calc(var(--p)*1%),#1f6bff22 0)}
+body.claro .anel div{background:#fff;color:var(--ink)}
+body.claro .hero{background:linear-gradient(120deg,#0b47d1,#2f7bff 80%)!important;color:#fff}
+body.claro .hero h1,body.claro .hero p,body.claro .hero .num{color:#fff}
+body.claro .hero small{color:#dbe8ff}
+body.claro .hero .bar{background:#ffffff33}body.claro .hero .bar i{background:#fff}
+body.claro .tile .num{color:var(--ink)}
+body.claro .capa b{color:#fff}body.claro .capa b small{color:#c8d0ea}
+body.claro .alt span{background:#dbe8ff;color:#0b47d1}
+body.claro .alt.ok{background:#35d3992e}body.claro .alt.no{background:#ff5d732e}
+body.claro .medal{opacity:.65}body.claro .medal.on{opacity:1}
+body.claro #msg{background:#101828;color:#fff;box-shadow:0 10px 30px #0003}
+body.claro .entrar{background:linear-gradient(180deg,#fff,#eef2fa);box-shadow:0 24px 60px #1f6bff2e}
+body.claro .google{border:1px solid var(--line)}
+body.claro a{color:#0b47d1}
 @media(min-width:900px){body.claro header{background:#fff}}
 body.login{padding:0}body.login header{display:none}body.login main{min-height:100vh;max-width:none;display:grid;place-items:center;padding:20px}
 .entrar{width:min(420px,100%);text-align:center;padding:44px 32px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(180deg,#0d1424,#05070c);box-shadow:0 30px 80px #1f6bff33;animation:entra .5s ease both}
@@ -312,7 +328,7 @@ async function painel(){
   main.innerHTML = `<section class="box hero"><div class="anel" style="--p:${P.xp%100}"><div><p class="num">${nivel}</p><small>nível</small></div></div>
   <div><h1>${patente}</h1><p>${P.xp} XP. Faltam ${100-P.xp%100} para o nível ${nivel+1}.</p><small>Meta de hoje: ${Math.min(hoje,P.meta)} de ${P.meta}</small><div class="bar"><i style="width:${Math.min(100,hoje/P.meta*100)}%"></i></div>
   <button class="pri" id="cont">Continuar estudando</button> <button id="sim">Fazer simulado</button> <button id="rev-anki">Revisar no Anki</button></div></section>
-  <section class="grid" style="margin-bottom:18px">${card(seqAtual(),"dias seguidos","#ffffff")}${card(n,"questões respondidas","#1f6bff")}${card((n?Math.round(ok/n*100):0)+"%","de acerto","#5c9dff")}${card(n-ok,"para revisar","#a9c8ff")}</section>
+  <section class="grid" style="margin-bottom:18px">${card(seqAtual(),"dias seguidos","#98a2b8")}${card(n,"questões respondidas","#1f6bff")}${card((n?Math.round(ok/n*100):0)+"%","de acerto","#5c9dff")}${card(n-ok,"para revisar","#7aa7e8")}</section>
   <section class="box"><h2>Sua semana</h2><div class="semana">${semana.map(([d,v]) => `<div>${v}<i style="height:${v/max*75}%"></i>${d}</div>`).join("")}</div></section>
   <section class="box"><h2>Desempenho por matéria</h2><div id="mat">Calculando…</div></section>
   <section class="box"><h2>Conquistas</h2><div class="grid">${medalhas.map(([t,d,on]) => `<div class="medal ${on?"on":""}"><b>${t}</b><br><small>${d}</small></div>`).join("")}</div></section>`;

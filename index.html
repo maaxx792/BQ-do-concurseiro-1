@@ -35,7 +35,8 @@ section.box{background:linear-gradient(180deg,var(--up),var(--card));border:1px 
 .capa b{position:absolute;inset:auto 0 0;padding:50px 14px 14px;background:linear-gradient(transparent,#000e);text-align:left;font:800 1.2rem/1.15 "Bricolage Grotesque",sans-serif}.capa b small{display:block;font:500 .8rem Figtree,sans-serif;color:#c8d0ea;margin-top:4px}
 .carta{min-height:220px;display:grid;place-content:center;text-align:center;font-size:1.35rem;white-space:pre-wrap;background:var(--card);border-radius:16px;padding:20px;margin:12px 0;animation:vira .45s ease}@keyframes vira{from{transform:rotateY(90deg)}}
 .confete{position:fixed;width:9px;height:14px;pointer-events:none;z-index:20}
-img{max-width:100%}hr{border:0;border-top:1px solid var(--line)}input{width:100%;margin-bottom:10px}
+img{max-width:100%}
+.fig{display:block;margin:14px auto;max-width:min(100%,560px);max-height:min(38vh,340px);width:auto;height:auto;object-fit:contain;background:#fff;border-radius:12px;padding:6px;cursor:zoom-in}hr{border:0;border-top:1px solid var(--line)}input{width:100%;margin-bottom:10px}
 #msg{position:fixed;z-index:30;top:14px;left:16px;right:16px;max-width:460px;margin:auto;background:#fff;color:#000;font-weight:700;padding:12px 16px;border-radius:14px}#msg:empty{display:none}
 @media(min-width:900px){body{padding-left:230px}header{position:fixed;inset:0 auto 0 0;width:230px;flex-direction:column;align-items:stretch;background:#05070c;border-right:1px solid var(--line);padding:24px 14px}header b{margin:0 0 24px}nav{position:static;grid-template-columns:1fr;gap:6px;background:none;border:0;padding:0}nav button{flex-direction:row;gap:12px;font-size:1rem;padding:12px}header>button{margin-top:auto}main{padding:36px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -203,13 +204,14 @@ async function painel(){
   const max = Math.max(P.meta, ...semana.map(x => x[1]));
   main.innerHTML = `<section class="box hero"><div class="anel" style="--p:${P.xp%100}"><div><p class="num">${nivel}</p><small>nível</small></div></div>
   <div><h1>${patente}</h1><p>${P.xp} XP. Faltam ${100-P.xp%100} para o nível ${nivel+1}.</p><small>Meta de hoje: ${Math.min(hoje,P.meta)} de ${P.meta}</small><div class="bar"><i style="width:${Math.min(100,hoje/P.meta*100)}%"></i></div>
-  <button class="pri" id="cont">Continuar estudando</button> <button id="rev-anki">Revisar no Anki</button></div></section>
+  <button class="pri" id="cont">Continuar estudando</button> <button id="sim">Fazer simulado</button> <button id="rev-anki">Revisar no Anki</button></div></section>
   <section class="grid" style="margin-bottom:18px">${card(seqAtual(),"dias seguidos","#ffffff")}${card(n,"questões respondidas","#1f6bff")}${card((n?Math.round(ok/n*100):0)+"%","de acerto","#5c9dff")}${card(n-ok,"para revisar","#a9c8ff")}</section>
   <section class="box"><h2>Sua semana</h2><div class="semana">${semana.map(([d,v]) => `<div>${v}<i style="height:${v/max*75}%"></i>${d}</div>`).join("")}</div></section>
   <section class="box"><h2>Desempenho por matéria</h2><div id="mat">Calculando…</div></section>
   <section class="box"><h2>Conquistas</h2><div class="grid">${medalhas.map(([t,d,on]) => `<div class="medal ${on?"on":""}"><b>${t}</b><br><small>${d}</small></div>`).join("")}</div></section>`;
   $("#cont").onclick = () => { const c = concursos.find(x => x.id === P.atual); c ? abrir(c) : lista(); };
   $("#rev-anki").onclick = anki;
+  $("#sim").onclick = simulado;
   const mat = {};
   for(const c of concursos.filter(c => P.resp[c.id])){
     try { for(const q of await questoes(c)){
@@ -270,29 +272,40 @@ function marcarDia(){
   if(P.hoje === P.meta) aviso("Meta do dia concluída!");
 }
 
+const embaralhar = a => { for(let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
 async function abrir(c){
   let qs; try { qs = await questoes(c); } catch(e){ return aviso(e.message); }
   P.atual = c.id; salvar(); topo("lista");
   const resp = P.resp[c.id] ??= {};
-  const erradas = qs.filter(q => resp[q.id] === 0);
-  main.innerHTML = `<section class="box"><h1>${esc(c.nome)}</h1><div class="dots">${qs.map(q => `<i class="${q.id in resp ? "d"+resp[q.id] : ""}"></i>`).join("")}</div>
-  <select id="m"><option value="">Todas as matérias</option>${[...new Set(qs.map(q=>q.materia))].map(m=>`<option>${esc(m)}</option>`).join("")}</select>
-  <p><button class="pri" id="novas">Resolver novas</button> <button id="rev">Revisar erros (${erradas.length})</button></p></section>`;
-  const ir = revisar => {
-    const m = $("#m").value;
-    const fila = qs.filter(q => (!m || q.materia===m) && (revisar ? resp[q.id]===0 : !(q.id in resp)));
-    for(let i = fila.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [fila[i], fila[j]] = [fila[j], fila[i]]; }
-    if(!fila.length) return aviso(revisar ? "Nenhum erro para revisar." : "Você já respondeu todas deste filtro.");
-    questao(c, fila, 0);
+  const materias = [...new Set(qs.map(q => q.materia))];
+  const divisao = (nome, filtro) => {
+    const todas = qs.filter(filtro);
+    const novas = todas.filter(q => !(q.id in resp)).length;
+    const erros = todas.filter(q => resp[q.id] === 0).length;
+    const feitas = todas.length - novas;
+    return `<section class="box"><h2>${esc(nome)}</h2>
+    <p><small>${todas.length} questões, ${feitas} respondidas, ${novas} novas${erros ? ", " + erros + " para revisar" : ""}</small></p>
+    <div class="bar"><i style="width:${todas.length ? feitas/todas.length*100 : 0}%"></i></div>
+    <button class="pri" data-m="${esc(nome)}" data-r="0">Resolver novas</button>
+    <button data-m="${esc(nome)}" data-r="1">Revisar erros (${erros})</button></section>`;
   };
-  $("#novas").onclick = () => ir(false); $("#rev").onclick = () => ir(true);
+  main.innerHTML = `<h1>${esc(c.nome)}</h1>` + divisao("Geral (todas as matérias)", () => true)
+    + materias.map(m => divisao(m, q => q.materia === m)).join("");
+  main.querySelectorAll("[data-m]").forEach(b => b.onclick = () => {
+    const revisar = b.dataset.r === "1", m = b.dataset.m;
+    const fila = embaralhar(qs.filter(q =>
+      (m.startsWith("Geral") || q.materia === m) && (revisar ? resp[q.id] === 0 : !(q.id in resp))));
+    if(!fila.length) return aviso(revisar ? "Nenhum erro para revisar aqui." : "Você já respondeu todas daqui.");
+    questao(c, fila, 0);
+  });
 }
 
 function questao(c, fila, i){
   const q = fila[i]; if(!q) return abrir(c);
   topo("lista");
   main.innerHTML = `<section class="box"><small>${esc(q.materia)}, questão ${i+1} de ${fila.length}</small>
-  <p>${esc(q.enunciado)}</p>${q.imagem ? `<img src="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" alt="Figura da questão">` : ""}
+  <p>${esc(q.enunciado)}</p>${q.imagem ? `<a href="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" target="_blank" rel="noopener" title="Toque para ampliar"><img class="fig" src="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" alt="Figura da questão"></a>` : ""}
   ${q.alternativas.map((a,k) => `<button class="alt" data-k="${k}"><span>${"ABCDE"[k]}</span>${esc(a)}</button>`).join("")}<div id="fim" aria-live="polite"></div></section>`;
   const botoes = main.querySelectorAll(".alt");
   botoes.forEach(b => b.onclick = () => {
@@ -305,6 +318,102 @@ function questao(c, fila, i){
     $("#fim").innerHTML = `<h3>${acertou?"Certa resposta":"Resposta errada"}, +${xp} XP</h3><p>${esc(q.explicacao)}</p><button class="pri" id="prox">${i+1<fila.length?"Próxima questão":"Terminar"}</button>`;
     $("#prox").onclick = () => questao(c, fila, i+1);
   });
+}
+
+
+// ---------- simulado no formato do concurso ----------
+const SIMULADOS = {
+  esa:   {tempo:240, materias:{"Matemática":14,"Português":14,"História do Brasil":6,"Geografia do Brasil":6,"Inglês":10}},
+  eam:   {tempo:240, materias:{"Português":15,"Matemática":15,"Física":8,"Química":7,"Inglês":5}},
+  eear:  {tempo:260, materias:{"Português":24,"Matemática":24,"Física":24,"Inglês":24}},
+  ita:   {tempo:300, materias:{"Matemática":12,"Física":12,"Química":12,"Inglês":12}},
+  ime:   {tempo:300, materias:{"Matemática":15,"Física":15,"Química":10}},
+  epcar: {tempo:320, materias:{"Português":16,"Matemática":16,"Inglês":16}},
+  espcex:{tempo:540, materias:{"Português":20,"Física":12,"Química":12,"Matemática":20,"Geografia":12,"História":12,"Inglês":12}},
+  cfn:   {tempo:180, materias:{"Português":25,"Matemática":25}},
+  cn:    {tempo:600, materias:{"Matemática":20,"Inglês":20,"Português":20,"Estudos Sociais":12,"Ciências":18}},
+  en:    {tempo:600, materias:{"Matemática":22,"Inglês":18,"Física":22,"Português":18}},
+  prf:   {tempo:270, materias:{"Legislação de Trânsito":30,"Língua Portuguesa":18,"Língua Estrangeira (Inglês)":8,"Informática":7,"Raciocínio Lógico-Matemático":6,"Ética e Cidadania":6,"Física":5,"Geopolítica":5,"Direito Administrativo":7,"Direito Constitucional":7,"Legislação Especial":6,"Direito Penal":5,"Direito Processual Penal":5,"Direitos Humanos":5}},
+  pf:    {tempo:270, materias:{"Informática":36,"Contabilidade Geral":24,"Língua Portuguesa":10,"Legislação Especial":10,"Estatística":8,"Raciocínio Lógico":8,"Noções de Direito Administrativo":6,"Noções de Direito Constitucional":6,"Noções de Direito Penal e Processual Penal":6,"Direitos Humanos":6}}
+};
+const totalSim = cfg => Object.values(cfg.materias).reduce((a,b) => a+b, 0);
+const fmtTempo = min => Math.floor(min/60) + "h" + (min%60 ? String(min%60).padStart(2,"0") : "");
+
+function simulado(){
+  topo("painel");
+  const opcoes = concursos.filter(c => SIMULADOS[c.id]);
+  main.innerHTML = `<section class="box"><h1>Simulado</h1>
+  <p>Escolha o concurso. O simulado carrega a quantidade exata de questões da prova, na mesma divisão por matéria, com cronômetro do tempo de prova. Sem correção durante: o resultado sai no final.</p>
+  <select id="sim-c">${opcoes.map(c => `<option value="${c.id}">${esc(c.nome)}</option>`).join("")}</select>
+  <p id="sim-info"></p>
+  <button class="pri" id="sim-ir">Começar simulado</button></section>`;
+  const info = () => {
+    const cfg = SIMULADOS[$("#sim-c").value];
+    $("#sim-info").innerHTML = `<small>${totalSim(cfg)} questões, ${fmtTempo(cfg.tempo)} de prova. ` +
+      Object.entries(cfg.materias).map(([m,n]) => esc(m) + " " + n).join(", ") + `.</small>`;
+  };
+  $("#sim-c").onchange = info; info();
+  $("#sim-ir").onclick = async () => {
+    const c = concursos.find(x => x.id === $("#sim-c").value), cfg = SIMULADOS[c.id];
+    let qs; try { qs = await questoes(c); } catch(e){ return aviso(e.message); }
+    const fila = Object.entries(cfg.materias).flatMap(([m,n]) =>
+      embaralhar(qs.filter(q => q.materia === m)).slice(0, n));
+    prova(c, cfg, fila, 0, {}, Date.now() + cfg.tempo * 60000);
+  };
+}
+
+function prova(c, cfg, fila, i, respostas, fimEm){
+  topo("painel");
+  const q = fila[i];
+  const restante = () => Math.max(0, Math.round((fimEm - Date.now()) / 1000));
+  const relogio = () => { const s = restante();
+    return Math.floor(s/3600) + ":" + String(Math.floor(s%3600/60)).padStart(2,"0") + ":" + String(s%60).padStart(2,"0"); };
+  main.innerHTML = `<section class="box"><small>Simulado ${esc(c.nome)} — ${esc(q.materia)}, questão ${i+1} de ${fila.length} · <b id="relogio">${relogio()}</b> restantes</small>
+  <div class="bar"><i style="width:${Object.keys(respostas).length/fila.length*100}%"></i></div>
+  <p>${esc(q.enunciado)}</p>${q.imagem ? `<a href="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" target="_blank" rel="noopener" title="Toque para ampliar"><img class="fig" src="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" alt="Figura da questão"></a>` : ""}
+  ${q.alternativas.map((a,k) => `<button class="alt${respostas[q.id] === k ? " ok" : ""}" data-k="${k}"><span>${"ABCDE"[k]}</span>${esc(a)}</button>`).join("")}
+  <p>${i ? `<button id="ant">Anterior</button> ` : ""}${i+1 < fila.length ? `<button class="pri" id="prox">Próxima</button> ` : ""}<button id="fin">Finalizar simulado</button></p></section>`;
+  clearInterval(window._simTimer);
+  window._simTimer = setInterval(() => {
+    const el = $("#relogio"); if(!el) return clearInterval(window._simTimer);
+    el.textContent = relogio();
+    if(restante() <= 0){ clearInterval(window._simTimer); aviso("Tempo esgotado!"); resultado(c, fila, respostas); }
+  }, 1000);
+  main.querySelectorAll(".alt").forEach(b => b.onclick = () => {
+    respostas[q.id] = +b.dataset.k;
+    if(i+1 < fila.length) prova(c, cfg, fila, i+1, respostas, fimEm);
+    else prova(c, cfg, fila, i, respostas, fimEm);
+  });
+  if($("#ant")) $("#ant").onclick = () => prova(c, cfg, fila, i-1, respostas, fimEm);
+  if($("#prox")) $("#prox").onclick = () => prova(c, cfg, fila, i+1, respostas, fimEm);
+  $("#fin").onclick = () => {
+    const faltam = fila.length - Object.keys(respostas).length;
+    if(faltam && !confirm(faltam + " questões sem resposta. Finalizar mesmo assim?")) return;
+    clearInterval(window._simTimer); resultado(c, fila, respostas);
+  };
+}
+
+function resultado(c, fila, respostas){
+  topo("painel");
+  const resp = P.resp[c.id] ??= {};
+  let acertos = 0; const porMateria = {};
+  for(const q of fila){
+    const acertou = respostas[q.id] === q.correta;
+    if(acertou) acertos++;
+    const m = porMateria[q.materia] ??= [0,0]; m[0] += acertou ? 1 : 0; m[1]++;
+    if(respostas[q.id] !== undefined) resp[q.id] = acertou ? 1 : 0;
+  }
+  P.xp += acertos * 5; marcarDia(); salvar();
+  main.innerHTML = `<section class="box"><h1>Resultado: ${acertos} de ${fila.length}</h1>
+  <p>${Math.round(acertos/fila.length*100)}% de acerto, +${acertos*5} XP.</p>
+  ${Object.entries(porMateria).map(([m,[a,t]]) => `<p>${esc(m)} <small>${a} de ${t}</small></p><div class="bar"><i style="width:${a/t*100}%"></i></div>`).join("")}
+  <button class="pri" id="voltar">Voltar ao painel</button> <button id="outro">Outro simulado</button></section>
+  <h2>Correção</h2>` + fila.map((q,i) => `<section class="box"><small>${i+1}. ${esc(q.materia)} — ${respostas[q.id] === undefined ? "em branco" : respostas[q.id] === q.correta ? "certa" : "errada"}</small>
+  <p>${esc(q.enunciado)}</p>
+  ${q.alternativas.map((a,k) => `<button class="alt${k === q.correta ? " ok" : respostas[q.id] === k ? " no" : ""}" disabled><span>${"ABCDE"[k]}</span>${esc(a)}</button>`).join("")}
+  <p>${esc(q.explicacao)}</p></section>`).join("");
+  $("#voltar").onclick = painel;
+  $("#outro").onclick = simulado;
 }
 
 async function iniciar(sessao){

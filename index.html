@@ -43,6 +43,11 @@ img{max-width:100%}
 #msg{position:fixed;z-index:30;top:14px;left:16px;right:16px;max-width:460px;margin:auto;background:#fff;color:#000;font-weight:700;padding:12px 16px;border-radius:14px}#msg:empty{display:none}
 @media(min-width:900px){body{padding-left:230px}header{position:fixed;inset:0 auto 0 0;width:230px;flex-direction:column;align-items:stretch;background:#05070c;border-right:1px solid var(--line);padding:24px 14px}header b{margin:0 0 24px}nav{position:static;grid-template-columns:1fr;gap:6px;background:none;border:0;padding:0}nav button{flex-direction:row;gap:12px;font-size:1rem;padding:12px}header>button{margin-top:auto}main{padding:36px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body.claro{color-scheme:light;--bg:#f4f6fb;--card:#ffffff;--up:#eef2fa;--ink:#101828;--soft:#5b6b82;--line:#d5deee;--pen:#1f6bff;--mark:#0b47d1;background:radial-gradient(900px 500px at 85% -10%,#cfe0ff 0,transparent 70%),var(--bg)}
+body.claro nav{background:#ffffffe8}body.claro .dots i{background:#00000018}
+body.claro .anel div{background:#fff}body.claro .hero{background:linear-gradient(120deg,#2f7bff,#dbe8ff 75%)!important;color:#fff}
+body.claro .hero small{color:#e6efff}body.claro .entrar{background:linear-gradient(180deg,#fff,#eef2fa)}
+@media(min-width:900px){body.claro header{background:#fff}}
 body.login{padding:0}body.login header{display:none}body.login main{min-height:100vh;max-width:none;display:grid;place-items:center;padding:20px}
 .entrar{width:min(420px,100%);text-align:center;padding:44px 32px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(180deg,#0d1424,#05070c);box-shadow:0 30px 80px #1f6bff33;animation:entra .5s ease both}
 .selo{width:76px;height:76px;margin:0 auto 20px;border-radius:22px;display:grid;place-items:center;font:800 1.9rem "Bricolage Grotesque",sans-serif;background:linear-gradient(135deg,#2f7bff,#0b47d1);box-shadow:0 12px 34px #1f6bff66}
@@ -65,6 +70,7 @@ const BASE = "./data/";        // https://raw.githubusercontent.com/USUARIO/REPO
 
 const sb = SUPABASE_URL ? supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
 const $ = s => document.querySelector(s), main = $("main");
+if(localStorage.getItem("tema") === "claro") document.body.classList.add("claro");
 const esc = t => String(t ?? "").replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 // símbolos matemáticos: sqrt(3) vira √3, pi vira π, x^2 vira x², H2O vira H₂O etc.
 const fmt = texto => {
@@ -123,9 +129,9 @@ addEventListener("visibilitychange", () => document.hidden && gravar());
 const ico = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const ABAS = [["painel","Início","M3 11l9-8 9 8M5 10v10h14V10"],["lista","Questões","M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"],["materiais","Materiais","M3 6a2 2 0 012-2h4l2 3h8a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2z"],["anki","Anki","M8 4h11a1 1 0 011 1v11M4 8h12v12H4z"]];
 function topo(aba){
-  $("header").innerHTML = `<b>BQ do Concurseiro</b><nav>${ABAS.map(([id,nome,d]) => `<button data-a="${id}">${ico(d)}${nome}</button>`).join("")}</nav>${sb ? '<button data-a="sair">Sair</button>' : ""}`;
+  $("header").innerHTML = `<b>BQ do Concurseiro</b><nav>${ABAS.map(([id,nome,d]) => `<button data-a="${id}">${ico(d)}${nome}</button>`).join("")}</nav><button data-a="configuracoes">⚙ Configurações</button>`;
   $(`[data-a="${aba}"]`)?.setAttribute("aria-current","page");
-  $("header").querySelectorAll("button").forEach(x => x.onclick = () => ({painel, lista:() => lista(), materiais:() => materiais(), anki, sair})[x.dataset.a]());
+  $("header").querySelectorAll("button").forEach(x => x.onclick = () => ({painel, lista:() => lista(), materiais:() => materiais(), anki, configuracoes})[x.dataset.a]());
   main.classList.remove("entra"); void main.offsetWidth; main.classList.add("entra"); scrollTo(0,0);
 }
 function confete(){
@@ -135,6 +141,44 @@ function confete(){
     c.animate([{transform:"none",opacity:1},{transform:`translate(${(Math.random()-.5)*600}px,${(Math.random()-.7)*500}px) rotate(${Math.random()*720}deg)`,opacity:0}],{duration:900+Math.random()*500,easing:"cubic-bezier(.2,.7,.4,1)"}).onfinish = () => c.remove();
   }
 }
+
+function configuracoes(){
+  topo("configuracoes");
+  const claro = document.body.classList.contains("claro");
+  main.innerHTML = `<section class="box"><h1>Configurações</h1>
+  <h2>Preferências</h2>
+  <p>Tema do site. O escuro é o padrão.</p>
+  <p><button class="${claro ? "" : "pri"}" id="tema-escuro">🌙 Escuro</button>
+  <button class="${claro ? "pri" : ""}" id="tema-claro">☀️ Claro</button></p>
+  <h2>Conta</h2>
+  <p><small>${user?.email ? "Logado como " + esc(user.email) : "Modo demonstração"}</small></p>
+  ${sb ? '<p><button id="sair">Sair da conta</button></p>' : ""}
+  <h2>Sobre</h2>
+  <p><a href="termos.html" target="_blank" rel="noopener">Termos de serviço</a></p>
+  <p><a href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></p>
+  ${sb ? `<h2>Excluir conta</h2>
+  <p><small>Apaga sua conta, seu progresso e seu acesso aos materiais. O código de acesso usado não volta. Essa ação não tem volta.</small></p>
+  <button id="excluir" style="border-color:var(--no);color:var(--no)">Excluir minha conta</button>` : ""}
+  </section>`;
+  const tema = claroNovo => {
+    document.body.classList.toggle("claro", claroNovo);
+    localStorage.setItem("tema", claroNovo ? "claro" : "escuro");
+    configuracoes();
+  };
+  $("#tema-escuro").onclick = () => tema(false);
+  $("#tema-claro").onclick = () => tema(true);
+  if($("#sair")) $("#sair").onclick = sair;
+  if($("#excluir")) $("#excluir").onclick = async () => {
+    if(!confirm("Excluir sua conta para sempre? Progresso e acesso serão apagados.")) return;
+    if(prompt('Digite EXCLUIR para confirmar:') !== "EXCLUIR") return aviso("Exclusão cancelada.");
+    const {error} = await sb.rpc("excluir_conta");
+    if(error) return aviso("Não foi possível excluir: " + error.message);
+    await sb.auth.signOut();
+    aviso("Conta excluída.");
+    location.reload();
+  };
+}
+
 async function sair(){ await gravar(); await sb.auth.signOut(); location.reload(); }
 
 function login(){

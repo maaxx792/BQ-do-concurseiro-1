@@ -143,3 +143,25 @@ end;
 $$;
 revoke all on function public.gerar_transferencia() from public, anon;
 grant execute on function public.gerar_transferencia() to authenticated;
+
+-- Exclusão da própria conta pelo usuário logado
+create or replace function public.excluir_conta()
+returns void
+language plpgsql
+security definer
+set search_path = public
+as $$
+declare
+  v_email text := lower((select auth.jwt()->>'email'));
+  v_uid uuid := (select auth.uid());
+begin
+  if v_uid is null then raise exception 'sem login'; end if;
+  -- desaprova acessos (webhook revoga no Drive) e apaga dados do usuário
+  update public.acessos set aprovado = false where email = v_email;
+  delete from public.progresso where user_id = v_uid;
+  delete from public.tentativas_codigo where email = v_email;
+  delete from auth.users where id = v_uid;
+end;
+$$;
+revoke all on function public.excluir_conta() from public, anon;
+grant execute on function public.excluir_conta() to authenticated;

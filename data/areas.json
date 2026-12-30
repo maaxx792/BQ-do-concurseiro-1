@@ -1,19 +1,39 @@
 [
  {
-  "id": "militares",
-  "nome": "Concursos Militares",
-  "capa": "capas/militares.jpg",
+  "id": "fiscal",
+  "nome": "Área Fiscal",
+  "capa": "capas/fiscal.jpg",
   "concursos": [
-   "esa",
-   "eam",
-   "eear",
-   "ita",
-   "ime",
-   "epcar",
-   "espcex",
-   "cfn",
-   "cn",
-   "en"
+   "aft",
+   "cgu",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "juridica",
+  "nome": "Área Jurídica",
+  "capa": "capas/juridica.jpg",
+  "concursos": [
+   "agu",
+   "dpu",
+   "mpu",
+   "stf",
+   "stj",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "bombeiros-samu",
+  "nome": "Bombeiros e SAMU",
+  "capa": "capas/bombeiros-samu.jpg",
+  "concursos": [
+   "cbc",
+   "cbm",
+   "samu"
   ]
  },
  {
@@ -21,26 +41,34 @@
   "nome": "Carreiras Policiais",
   "capa": "capas/policiais.jpg",
   "concursos": [
-   "prf",
-   "pf"
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "prf"
   ]
  },
  {
-  "id": "simulados",
-  "nome": "Simulados",
-  "capa": "capas/simulados.jpg",
+  "id": "militares",
+  "nome": "Concursos Militares",
+  "capa": "capas/militares.jpg",
   "concursos": [
-   "demo-geral",
-   "demo-censo"
-  ]
- },
- {
-  "id": "fiscal",
-  "nome": "Área Fiscal",
-  "capa": "capas/fiscal.jpg",
-  "concursos": [],
-  "abas": [
-   "materiais"
+   "afa",
+   "aman",
+   "cfn",
+   "cn",
+   "eam",
+   "eear",
+   "efomm",
+   "en",
+   "epcar",
+   "esa",
+   "espcex",
+   "ime",
+   "ita"
   ]
  },
  {
@@ -53,12 +81,12 @@
   ]
  },
  {
-  "id": "juridica",
-  "nome": "Área Jurídica",
-  "capa": "capas/juridica.jpg",
-  "concursos": [],
-  "abas": [
-   "materiais"
+  "id": "simulados",
+  "nome": "Simulados",
+  "capa": "capas/simulados.jpg",
+  "concursos": [
+   "demo-geral",
+   "demo-censo"
   ]
  }
 ]

@@ -1,7 +1,7 @@
 [
  {
   "id": "q39901",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Calor e temperatura",
   "concursos": [
    "cbm"
@@ -16,11 +16,12 @@
   ],
   "correta": 0,
   "explicacao": "F = C×9/5+32 = 0×9/5+32 = 32 °F.",
-  "imagem": "imagens/BOM-q39901.png"
+  "imagem": "imagens/BOM-q39901.png",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39902",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Calor e temperatura",
   "concursos": [
    "cbm"
@@ -34,11 +35,12 @@
    "183 K"
   ],
   "correta": 1,
-  "explicacao": "K = C+273 = 10+273 = 283 K."
+  "explicacao": "K = C+273 = 10+273 = 283 K.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39903",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Calor e temperatura",
   "concursos": [
    "cbm"
@@ -52,11 +54,12 @@
    "100 °F"
   ],
   "correta": 2,
-  "explicacao": "F = C×9/5+32 = 20×9/5+32 = 68 °F."
+  "explicacao": "F = C×9/5+32 = 20×9/5+32 = 68 °F.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39904",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Calor e temperatura",
   "concursos": [
    "cbm"
@@ -71,11 +74,12 @@
   ],
   "correta": 3,
   "explicacao": "K = C+273 = 25+273 = 298 K.",
-  "imagem": "imagens/BOM-q39904.png"
+  "imagem": "imagens/BOM-q39904.png",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39905",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Calor e temperatura",
   "concursos": [
    "cbm"
@@ -89,11 +93,12 @@
    "86 °F"
   ],
   "correta": 4,
-  "explicacao": "F = C×9/5+32 = 30×9/5+32 = 86 °F."
+  "explicacao": "F = C×9/5+32 = 30×9/5+32 = 86 °F.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39906",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Calor e temperatura",
   "concursos": [
    "cbm"
@@ -107,11 +112,12 @@
    "210 K"
   ],
   "correta": 0,
-  "explicacao": "K = C+273 = 37+273 = 310 K."
+  "explicacao": "K = C+273 = 37+273 = 310 K.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39907",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Calor e temperatura",
   "concursos": [
    "cbm"
@@ -126,11 +132,12 @@
   ],
   "correta": 1,
   "explicacao": "F = C×9/5+32 = 40×9/5+32 = 104 °F.",
-  "imagem": "imagens/BOM-q39907.png"
+  "imagem": "imagens/BOM-q39907.png",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39908",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Calor e temperatura",
   "concursos": [
    "cbm"
@@ -144,11 +151,12 @@
    "223 K"
   ],
   "correta": 2,
-  "explicacao": "K = C+273 = 50+273 = 323 K."
+  "explicacao": "K = C+273 = 50+273 = 323 K.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39909",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Calor e temperatura",
   "concursos": [
    "cbm"
@@ -162,11 +170,12 @@
    "172 °F"
   ],
   "correta": 3,
-  "explicacao": "F = C×9/5+32 = 60×9/5+32 = 140 °F."
+  "explicacao": "F = C×9/5+32 = 60×9/5+32 = 140 °F.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39910",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Calor e temperatura",
   "concursos": [
    "cbm"
@@ -181,11 +190,12 @@
   ],
   "correta": 4,
   "explicacao": "K = C+273 = 80+273 = 353 K.",
-  "imagem": "imagens/BOM-q39910.png"
+  "imagem": "imagens/BOM-q39910.png",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39911",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Calor e temperatura",
   "concursos": [
    "cbm"
@@ -199,11 +209,12 @@
    "244 °F"
   ],
   "correta": 0,
-  "explicacao": "F = C×9/5+32 = 100×9/5+32 = 212 °F."
+  "explicacao": "F = C×9/5+32 = 100×9/5+32 = 212 °F.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39912",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Calor e temperatura",
   "concursos": [
    "cbm"
@@ -217,11 +228,12 @@
    "O grau de agitação medido em graus Celsius"
   ],
   "correta": 1,
-  "explicacao": "Calor é energia transferida por diferença de temperatura."
+  "explicacao": "Calor é energia transferida por diferença de temperatura.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39913",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Calor e temperatura",
   "concursos": [
    "cbm"
@@ -236,11 +248,12 @@
   ],
   "correta": 2,
   "explicacao": "No equilíbrio térmico não há fluxo líquido de calor e as temperaturas são iguais.",
-  "imagem": "imagens/BOM-q39913.png"
+  "imagem": "imagens/BOM-q39913.png",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39914",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Calor e temperatura",
   "concursos": [
    "cbm"
@@ -254,11 +267,12 @@
    "Pascal"
   ],
   "correta": 3,
-  "explicacao": "Energia, inclusive calor, é medida em joule no SI."
+  "explicacao": "Energia, inclusive calor, é medida em joule no SI.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39915",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Calor e temperatura",
   "concursos": [
    "cbm"
@@ -272,11 +286,12 @@
    "A temperatura"
   ],
   "correta": 4,
-  "explicacao": "Termômetros indicam temperatura, não quantidade de calor."
+  "explicacao": "Termômetros indicam temperatura, não quantidade de calor.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39916",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Transferência de calor",
   "concursos": [
    "cbm"
@@ -291,11 +306,12 @@
   ],
   "correta": 0,
   "explicacao": "Em sólidos, o calor se propaga por condução, de partícula a partícula.",
-  "imagem": "imagens/BOM-q39916.png"
+  "imagem": "imagens/BOM-q39916.png",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39917",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Transferência de calor",
   "concursos": [
    "cbm"
@@ -309,11 +325,12 @@
    "Sublimação"
   ],
   "correta": 1,
-  "explicacao": "Fluidos aquecidos sobem e os frios descem: correntes de convecção."
+  "explicacao": "Fluidos aquecidos sobem e os frios descem: correntes de convecção.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39918",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Transferência de calor",
   "concursos": [
    "cbm"
@@ -327,11 +344,12 @@
    "Compressão"
   ],
   "correta": 2,
-  "explicacao": "Radiação eletromagnética não precisa de meio material."
+  "explicacao": "Radiação eletromagnética não precisa de meio material.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39919",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Transferência de calor",
   "concursos": [
    "cbm"
@@ -346,11 +364,12 @@
   ],
   "correta": 3,
   "explicacao": "Isolantes térmicos dificultam a condução até a mão.",
-  "imagem": "imagens/BOM-q39919.png"
+  "imagem": "imagens/BOM-q39919.png",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39920",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Transferência de calor",
   "concursos": [
    "cbm"
@@ -364,11 +383,12 @@
    "Refletem mais a radiação solar"
   ],
   "correta": 4,
-  "explicacao": "Superfícies claras refletem maior parte da radiação incidente."
+  "explicacao": "Superfícies claras refletem maior parte da radiação incidente.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39921",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Dilatação térmica",
   "concursos": [
    "cbm"
@@ -382,11 +402,12 @@
    "Vira líquido imediatamente"
   ],
   "correta": 0,
-  "explicacao": "O aquecimento provoca dilatação térmica na maioria dos materiais."
+  "explicacao": "O aquecimento provoca dilatação térmica na maioria dos materiais.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39922",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Dilatação térmica",
   "concursos": [
    "cbm"
@@ -401,11 +422,12 @@
   ],
   "correta": 1,
   "explicacao": "As folgas absorvem a dilatação e evitam deformações e trincas.",
-  "imagem": "imagens/BOM-q39922.png"
+  "imagem": "imagens/BOM-q39922.png",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39923",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Dilatação térmica",
   "concursos": [
    "cbm"
@@ -419,11 +441,12 @@
    "A pressão interna desaparece"
   ],
   "correta": 2,
-  "explicacao": "Metais dilatam mais que o vidro ao aquecer."
+  "explicacao": "Metais dilatam mais que o vidro ao aquecer.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39924",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Estados da matéria",
   "concursos": [
    "cbm"
@@ -437,11 +460,12 @@
    "Sublimação"
   ],
   "correta": 3,
-  "explicacao": "Fusão é a passagem do sólido para o líquido."
+  "explicacao": "Fusão é a passagem do sólido para o líquido.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39925",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Estados da matéria",
   "concursos": [
    "cbm"
@@ -456,11 +480,12 @@
   ],
   "correta": 4,
   "explicacao": "O vapor do ar condensa ao tocar a superfície fria.",
-  "imagem": "imagens/BOM-q39925.png"
+  "imagem": "imagens/BOM-q39925.png",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39926",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Estados da matéria",
   "concursos": [
    "cbm"
@@ -474,11 +499,12 @@
    "Solidificação"
   ],
   "correta": 0,
-  "explicacao": "Sublimação é a passagem direta do sólido ao gás."
+  "explicacao": "Sublimação é a passagem direta do sólido ao gás.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39927",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Estados da matéria",
   "concursos": [
    "cbm"
@@ -492,11 +518,12 @@
    "Iguala-se à do ambiente"
   ],
   "correta": 1,
-  "explicacao": "Na mudança de fase de substância pura a temperatura fica constante."
+  "explicacao": "Na mudança de fase de substância pura a temperatura fica constante.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39928",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Estados da matéria",
   "concursos": [
    "cbm"
@@ -511,11 +538,12 @@
   ],
   "correta": 2,
   "explicacao": "Vaporização é processo endotérmico.",
-  "imagem": "imagens/BOM-q39928.png"
+  "imagem": "imagens/BOM-q39928.png",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39929",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Estados da matéria",
   "concursos": [
    "cbm"
@@ -529,11 +557,12 @@
    "A altitude aumenta"
   ],
   "correta": 3,
-  "explicacao": "Maior pressão eleva a temperatura de ebulição."
+  "explicacao": "Maior pressão eleva a temperatura de ebulição.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39930",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Dilatação térmica",
   "concursos": [
    "cbm"
@@ -547,11 +576,12 @@
    "Dilatar-se, aumentando de volume"
   ],
   "correta": 4,
-  "explicacao": "Líquidos também sofrem dilatação térmica."
+  "explicacao": "Líquidos também sofrem dilatação térmica.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39931",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Combustão",
   "concursos": [
    "cbm"
@@ -566,11 +596,12 @@
   ],
   "correta": 0,
   "explicacao": "É o triângulo do fogo: combustível, comburente e calor.",
-  "imagem": "imagens/BOM-q39931.png"
+  "imagem": "imagens/BOM-q39931.png",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39932",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Combustão",
   "concursos": [
    "cbm"
@@ -584,11 +615,12 @@
    "Luz"
   ],
   "correta": 1,
-  "explicacao": "Abafamento reduz/impede o contato com o oxigênio."
+  "explicacao": "Abafamento reduz/impede o contato com o oxigênio.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39933",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Combustão",
   "concursos": [
    "cbm"
@@ -602,11 +634,12 @@
    "A pressão atmosférica"
   ],
   "correta": 2,
-  "explicacao": "Resfriamento retira calor até abaixo do ponto de ignição."
+  "explicacao": "Resfriamento retira calor até abaixo do ponto de ignição.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39934",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Combustão",
   "concursos": [
    "cbm"
@@ -621,11 +654,12 @@
   ],
   "correta": 3,
   "explicacao": "Combustão completa gera CO2 e H2O.",
-  "imagem": "imagens/BOM-q39934.png"
+  "imagem": "imagens/BOM-q39934.png",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39935",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Combustão",
   "concursos": [
    "cbm"
@@ -639,11 +673,12 @@
    "É tóxico e incolor/inodoro, ligando-se à hemoglobina"
   ],
   "correta": 4,
-  "explicacao": "CO intoxica sem odor nem cor, reduzindo o transporte de oxigênio."
+  "explicacao": "CO intoxica sem odor nem cor, reduzindo o transporte de oxigênio.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39936",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Oxidação",
   "concursos": [
    "cbm"
@@ -657,11 +692,12 @@
    "Gás carbônico seco"
   ],
   "correta": 0,
-  "explicacao": "Oxidação do ferro é favorecida por oxigênio e água."
+  "explicacao": "Oxidação do ferro é favorecida por oxigênio e água.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39937",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Oxidação",
   "concursos": [
    "cbm"
@@ -676,11 +712,12 @@
   ],
   "correta": 1,
   "explicacao": "Revestimentos isolam o metal dos agentes oxidantes.",
-  "imagem": "imagens/BOM-q39937.png"
+  "imagem": "imagens/BOM-q39937.png",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39938",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Gases e pressão",
   "concursos": [
    "cbm"
@@ -694,11 +731,12 @@
    "Vira negativa"
   ],
   "correta": 2,
-  "explicacao": "Menor volume, maior pressão (lei de Boyle, T constante)."
+  "explicacao": "Menor volume, maior pressão (lei de Boyle, T constante).",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39939",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Gases e pressão",
   "concursos": [
    "cbm"
@@ -712,11 +750,12 @@
    "Anular a pressão"
   ],
   "correta": 3,
-  "explicacao": "Maior agitação molecular aumenta a pressão a volume constante."
+  "explicacao": "Maior agitação molecular aumenta a pressão a volume constante.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39940",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Gases e pressão",
   "concursos": [
    "cbm"
@@ -731,11 +770,12 @@
   ],
   "correta": 4,
   "explicacao": "Valor padrão aproximado: 1 atm = 101,3 kPa.",
-  "imagem": "imagens/BOM-q39940.png"
+  "imagem": "imagens/BOM-q39940.png",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39941",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Gases e pressão",
   "concursos": [
    "cbm"
@@ -749,11 +789,12 @@
    "Infinita"
   ],
   "correta": 0,
-  "explicacao": "Há menos ar acima, logo menor pressão."
+  "explicacao": "Há menos ar acima, logo menor pressão.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39942",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Gases e pressão",
   "concursos": [
    "cbm"
@@ -767,11 +808,12 @@
    "Diminuir de massa"
   ],
   "correta": 1,
-  "explicacao": "Aquecimento eleva a pressão interna, com risco de ruptura."
+  "explicacao": "Aquecimento eleva a pressão interna, com risco de ruptura.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39943",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Combustão",
   "concursos": [
    "cbm"
@@ -786,11 +828,12 @@
   ],
   "correta": 2,
   "explicacao": "São substâncias que queimam liberando energia.",
-  "imagem": "imagens/BOM-q39943.png"
+  "imagem": "imagens/BOM-q39943.png",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39944",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Combustão",
   "concursos": [
    "cbm"
@@ -804,11 +847,12 @@
    "Perde toda a massa"
   ],
   "correta": 3,
-  "explicacao": "É a menor temperatura de liberação de vapores inflamáveis."
+  "explicacao": "É a menor temperatura de liberação de vapores inflamáveis.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39945",
-  "materia": "Física, Química e Ciências Naturais",
+  "materia": "Ciências da Natureza",
   "assunto": "Oxidação",
   "concursos": [
    "cbm"
@@ -822,12 +866,13 @@
    "Reações de oxidação que deterioram o produto"
   ],
   "correta": 4,
-  "explicacao": "Eles inibem/diminuem processos oxidativos."
+  "explicacao": "Eles inibem/diminuem processos oxidativos.",
+  "termos": "Ciências Física, Química e Ciências Naturais"
  },
  {
   "id": "q39946",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Eletricidade básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Eletricidade",
   "concursos": [
    "cbm"
   ],
@@ -841,12 +886,13 @@
   ],
   "correta": 0,
   "explicacao": "I = V/R = 12/4 = 3 A.",
-  "imagem": "imagens/BOM-q39946.png"
+  "imagem": "imagens/BOM-q39946.png",
+  "termos": "Ciências Eletricidade básica Física, Química e Ciências Naturais Física: eletricidade"
  },
  {
   "id": "q39947",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Eletricidade básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Eletricidade",
   "concursos": [
    "cbm"
   ],
@@ -859,12 +905,13 @@
    "8 A"
   ],
   "correta": 1,
-  "explicacao": "I = V/R = 24/6 = 4 A."
+  "explicacao": "I = V/R = 24/6 = 4 A.",
+  "termos": "Ciências Eletricidade básica Física, Química e Ciências Naturais Física: eletricidade"
  },
  {
   "id": "q39948",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Eletricidade básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Eletricidade",
   "concursos": [
    "cbm"
   ],
@@ -877,12 +924,13 @@
    "10 A"
   ],
   "correta": 2,
-  "explicacao": "I = V/R = 110/22 = 5 A."
+  "explicacao": "I = V/R = 110/22 = 5 A.",
+  "termos": "Ciências Eletricidade básica Física, Química e Ciências Naturais Física: eletricidade"
  },
  {
   "id": "q39949",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Eletricidade básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Eletricidade",
   "concursos": [
    "cbm"
   ],
@@ -896,12 +944,13 @@
   ],
   "correta": 3,
   "explicacao": "I = V/R = 220/44 = 5 A.",
-  "imagem": "imagens/BOM-q39949.png"
+  "imagem": "imagens/BOM-q39949.png",
+  "termos": "Ciências Eletricidade básica Física, Química e Ciências Naturais Física: eletricidade"
  },
  {
   "id": "q39950",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Eletricidade básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Eletricidade",
   "concursos": [
    "cbm"
   ],
@@ -914,12 +963,13 @@
    "3 A"
   ],
   "correta": 4,
-  "explicacao": "I = V/R = 9/3 = 3 A."
+  "explicacao": "I = V/R = 9/3 = 3 A.",
+  "termos": "Ciências Eletricidade básica Física, Química e Ciências Naturais Física: eletricidade"
  },
  {
   "id": "q39951",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Eletricidade básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Eletricidade",
   "concursos": [
    "cbm"
   ],
@@ -932,12 +982,13 @@
    "8 A"
   ],
   "correta": 0,
-  "explicacao": "I = V/R = 20/5 = 4 A."
+  "explicacao": "I = V/R = 20/5 = 4 A.",
+  "termos": "Ciências Eletricidade básica Física, Química e Ciências Naturais Física: eletricidade"
  },
  {
   "id": "q39952",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Eletricidade básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Eletricidade",
   "concursos": [
    "cbm"
   ],
@@ -951,12 +1002,13 @@
   ],
   "correta": 1,
   "explicacao": "P = V×I = 220×5 = 1100 W.",
-  "imagem": "imagens/BOM-q39952.png"
+  "imagem": "imagens/BOM-q39952.png",
+  "termos": "Ciências Eletricidade básica Física, Química e Ciências Naturais Física: eletricidade"
  },
  {
   "id": "q39953",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Eletricidade básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Eletricidade",
   "concursos": [
    "cbm"
   ],
@@ -969,12 +1021,13 @@
    "2200 W"
   ],
   "correta": 2,
-  "explicacao": "P = V×I = 110×10 = 1100 W."
+  "explicacao": "P = V×I = 110×10 = 1100 W.",
+  "termos": "Ciências Eletricidade básica Física, Química e Ciências Naturais Física: eletricidade"
  },
  {
   "id": "q39954",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Eletricidade básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Eletricidade",
   "concursos": [
    "cbm"
   ],
@@ -987,12 +1040,13 @@
    "48 W"
   ],
   "correta": 3,
-  "explicacao": "P = V×I = 12×2 = 24 W."
+  "explicacao": "P = V×I = 12×2 = 24 W.",
+  "termos": "Ciências Eletricidade básica Física, Química e Ciências Naturais Física: eletricidade"
  },
  {
   "id": "q39955",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Eletricidade básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Eletricidade",
   "concursos": [
    "cbm"
   ],
@@ -1006,12 +1060,13 @@
   ],
   "correta": 4,
   "explicacao": "P = V×I = 24×3 = 72 W.",
-  "imagem": "imagens/BOM-q39955.png"
+  "imagem": "imagens/BOM-q39955.png",
+  "termos": "Ciências Eletricidade básica Física, Química e Ciências Naturais Física: eletricidade"
  },
  {
   "id": "q39956",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Eletricidade básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Eletricidade",
   "concursos": [
    "cbm"
   ],
@@ -1024,12 +1079,13 @@
    "Há isolamento perfeito"
   ],
   "correta": 0,
-  "explicacao": "Baixa resistência gera corrente alta, aquecimento e risco de incêndio."
+  "explicacao": "Baixa resistência gera corrente alta, aquecimento e risco de incêndio.",
+  "termos": "Ciências Eletricidade básica Física, Química e Ciências Naturais Física: eletricidade"
  },
  {
   "id": "q39957",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Eletricidade básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Eletricidade",
   "concursos": [
    "cbm"
   ],
@@ -1042,12 +1098,13 @@
    "Medir temperatura"
   ],
   "correta": 1,
-  "explicacao": "Disjuntor protege a instalação desligando em falha."
+  "explicacao": "Disjuntor protege a instalação desligando em falha.",
+  "termos": "Ciências Eletricidade básica Física, Química e Ciências Naturais Física: eletricidade"
  },
  {
   "id": "q39958",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Eletricidade básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Eletricidade",
   "concursos": [
    "cbm"
   ],
@@ -1061,12 +1118,13 @@
   ],
   "correta": 2,
   "explicacao": "Isolante impede contato e fuga de corrente.",
-  "imagem": "imagens/BOM-q39958.png"
+  "imagem": "imagens/BOM-q39958.png",
+  "termos": "Ciências Eletricidade básica Física, Química e Ciências Naturais Física: eletricidade"
  },
  {
   "id": "q39959",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Eletricidade básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Eletricidade",
   "concursos": [
    "cbm"
   ],
@@ -1079,12 +1137,13 @@
    "Joule (J)"
   ],
   "correta": 3,
-  "explicacao": "Tensão (ddp) é medida em volts."
+  "explicacao": "Tensão (ddp) é medida em volts.",
+  "termos": "Ciências Eletricidade básica Física, Química e Ciências Naturais Física: eletricidade"
  },
  {
   "id": "q39960",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Eletricidade básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Eletricidade",
   "concursos": [
    "cbm"
   ],
@@ -1097,12 +1156,13 @@
    "Desligar/desenergizar o circuito"
   ],
   "correta": 4,
-  "explicacao": "Desenergizar reduz risco de choque; água conduz eletricidade."
+  "explicacao": "Desenergizar reduz risco de choque; água conduz eletricidade.",
+  "termos": "Ciências Eletricidade básica Física, Química e Ciências Naturais Física: eletricidade"
  },
  {
   "id": "q39961",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Mecânica básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Mecânica",
   "concursos": [
    "cbm"
   ],
@@ -1116,12 +1176,13 @@
   ],
   "correta": 0,
   "explicacao": "F = m×a = 10×2 = 20 N.",
-  "imagem": "imagens/BOM-q39961.png"
+  "imagem": "imagens/BOM-q39961.png",
+  "termos": "Ciências Física, Química e Ciências Naturais Física: mecânica Mecânica básica"
  },
  {
   "id": "q39962",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Mecânica básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Mecânica",
   "concursos": [
    "cbm"
   ],
@@ -1134,12 +1195,13 @@
    "40 N"
   ],
   "correta": 1,
-  "explicacao": "F = m×a = 5×4 = 20 N."
+  "explicacao": "F = m×a = 5×4 = 20 N.",
+  "termos": "Ciências Física, Química e Ciências Naturais Física: mecânica Mecânica básica"
  },
  {
   "id": "q39963",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Mecânica básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Mecânica",
   "concursos": [
    "cbm"
   ],
@@ -1152,12 +1214,13 @@
    "120 N"
   ],
   "correta": 2,
-  "explicacao": "F = m×a = 20×3 = 60 N."
+  "explicacao": "F = m×a = 20×3 = 60 N.",
+  "termos": "Ciências Física, Química e Ciências Naturais Física: mecânica Mecânica básica"
  },
  {
   "id": "q39964",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Mecânica básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Mecânica",
   "concursos": [
    "cbm"
   ],
@@ -1171,12 +1234,13 @@
   ],
   "correta": 3,
   "explicacao": "F = m×a = 8×5 = 40 N.",
-  "imagem": "imagens/BOM-q39964.png"
+  "imagem": "imagens/BOM-q39964.png",
+  "termos": "Ciências Física, Química e Ciências Naturais Física: mecânica Mecânica básica"
  },
  {
   "id": "q39965",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Mecânica básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Mecânica",
   "concursos": [
    "cbm"
   ],
@@ -1189,12 +1253,13 @@
    "Opor-se ao movimento relativo entre elas"
   ],
   "correta": 4,
-  "explicacao": "Atrito é força contrária ao deslizamento relativo."
+  "explicacao": "Atrito é força contrária ao deslizamento relativo.",
+  "termos": "Ciências Física, Química e Ciências Naturais Física: mecânica Mecânica básica"
  },
  {
   "id": "q39966",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Mecânica básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Mecânica",
   "concursos": [
    "cbm"
   ],
@@ -1207,12 +1272,13 @@
    "Resfriam o motor"
   ],
   "correta": 0,
-  "explicacao": "Maior aderência melhora tração e frenagem."
+  "explicacao": "Maior aderência melhora tração e frenagem.",
+  "termos": "Ciências Física, Química e Ciências Naturais Física: mecânica Mecânica básica"
  },
  {
   "id": "q39967",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Mecânica básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Mecânica",
   "concursos": [
    "cbm"
   ],
@@ -1226,12 +1292,13 @@
   ],
   "correta": 1,
   "explicacao": "Vantagem mecânica cresce com o braço de esforço.",
-  "imagem": "imagens/BOM-q39967.png"
+  "imagem": "imagens/BOM-q39967.png",
+  "termos": "Ciências Física, Química e Ciências Naturais Física: mecânica Mecânica básica"
  },
  {
   "id": "q39968",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Mecânica básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Mecânica",
   "concursos": [
    "cbm"
   ],
@@ -1244,12 +1311,13 @@
    "Impedir qualquer movimento"
   ],
   "correta": 2,
-  "explicacao": "Polia móvel distribui a carga e reduz a força aplicada."
+  "explicacao": "Polia móvel distribui a carga e reduz a força aplicada.",
+  "termos": "Ciências Física, Química e Ciências Naturais Física: mecânica Mecânica básica"
  },
  {
   "id": "q39969",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Mecânica básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Mecânica",
   "concursos": [
    "cbm"
   ],
@@ -1262,12 +1330,13 @@
    "Girar sem causa"
   ],
   "correta": 3,
-  "explicacao": "Primeira lei de Newton."
+  "explicacao": "Primeira lei de Newton.",
+  "termos": "Ciências Física, Química e Ciências Naturais Física: mecânica Mecânica básica"
  },
  {
   "id": "q39970",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Mecânica básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Mecânica",
   "concursos": [
    "cbm"
   ],
@@ -1281,12 +1350,13 @@
   ],
   "correta": 4,
   "explicacao": "Sem cinto, o corpo segue em movimento quando o veículo para.",
-  "imagem": "imagens/BOM-q39970.png"
+  "imagem": "imagens/BOM-q39970.png",
+  "termos": "Ciências Física, Química e Ciências Naturais Física: mecânica Mecânica básica"
  },
  {
   "id": "q39971",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Mecânica básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Mecânica",
   "concursos": [
    "cbm"
   ],
@@ -1299,12 +1369,13 @@
    "Negativa sempre"
   ],
   "correta": 0,
-  "explicacao": "a = F/m: massa maior, aceleração menor."
+  "explicacao": "a = F/m: massa maior, aceleração menor.",
+  "termos": "Ciências Física, Química e Ciências Naturais Física: mecânica Mecânica básica"
  },
  {
   "id": "q39972",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Mecânica básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Mecânica",
   "concursos": [
    "cbm"
   ],
@@ -1317,12 +1388,13 @@
    "Inércia horizontal"
   ],
   "correta": 1,
-  "explicacao": "A gravidade atrai o objeto para a Terra."
+  "explicacao": "A gravidade atrai o objeto para a Terra.",
+  "termos": "Ciências Física, Química e Ciências Naturais Física: mecânica Mecânica básica"
  },
  {
   "id": "q39973",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Mecânica básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Mecânica",
   "concursos": [
    "cbm"
   ],
@@ -1336,12 +1408,13 @@
   ],
   "correta": 2,
   "explicacao": "Lubrificante reduz contato direto e atrito.",
-  "imagem": "imagens/BOM-q39973.png"
+  "imagem": "imagens/BOM-q39973.png",
+  "termos": "Ciências Física, Química e Ciências Naturais Física: mecânica Mecânica básica"
  },
  {
   "id": "q39974",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Mecânica básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Mecânica",
   "concursos": [
    "cbm"
   ],
@@ -1354,12 +1427,13 @@
    "A caixa flutua"
   ],
   "correta": 3,
-  "explicacao": "Plano inclinado é máquina simples que reduz a força necessária."
+  "explicacao": "Plano inclinado é máquina simples que reduz a força necessária.",
+  "termos": "Ciências Física, Química e Ciências Naturais Física: mecânica Mecânica básica"
  },
  {
   "id": "q39975",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Mecânica básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Mecânica",
   "concursos": [
    "cbm"
   ],
@@ -1372,12 +1446,13 @@
    "Newton (N)"
   ],
   "correta": 4,
-  "explicacao": "Força é medida em newtons."
+  "explicacao": "Força é medida em newtons.",
+  "termos": "Ciências Física, Química e Ciências Naturais Física: mecânica Mecânica básica"
  },
  {
   "id": "q39976",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Ecologia e biologia básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Ecologia e biologia",
   "concursos": [
    "cbm"
   ],
@@ -1391,12 +1466,13 @@
   ],
   "correta": 0,
   "explicacao": "Fotossíntese: CO2 + água + luz → glicose + O2.",
-  "imagem": "imagens/BOM-q39976.png"
+  "imagem": "imagens/BOM-q39976.png",
+  "termos": "Ciências Ecologia e biologia básica Física, Química e Ciências Naturais"
  },
  {
   "id": "q39977",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Ecologia e biologia básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Ecologia e biologia",
   "concursos": [
    "cbm"
   ],
@@ -1409,12 +1485,13 @@
    "Parasitas"
   ],
   "correta": 1,
-  "explicacao": "Produtores fazem fotossíntese e baseiam a cadeia."
+  "explicacao": "Produtores fazem fotossíntese e baseiam a cadeia.",
+  "termos": "Ciências Ecologia e biologia básica Física, Química e Ciências Naturais"
  },
  {
   "id": "q39978",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Ecologia e biologia básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Ecologia e biologia",
   "concursos": [
    "cbm"
   ],
@@ -1427,12 +1504,13 @@
    "Polinizadores"
   ],
   "correta": 2,
-  "explicacao": "Decompositores reciclam nutrientes."
+  "explicacao": "Decompositores reciclam nutrientes.",
+  "termos": "Ciências Ecologia e biologia básica Física, Química e Ciências Naturais"
  },
  {
   "id": "q39979",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Ecologia e biologia básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Ecologia e biologia",
   "concursos": [
    "cbm"
   ],
@@ -1446,12 +1524,13 @@
   ],
   "correta": 3,
   "explicacao": "Gases de efeito estufa retêm parte do calor.",
-  "imagem": "imagens/BOM-q39979.png"
+  "imagem": "imagens/BOM-q39979.png",
+  "termos": "Ciências Ecologia e biologia básica Física, Química e Ciências Naturais"
  },
  {
   "id": "q39980",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Ecologia e biologia básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Ecologia e biologia",
   "concursos": [
    "cbm"
   ],
@@ -1464,12 +1543,13 @@
    "Destroem habitat, emitem CO2 e reduzem a biodiversidade"
   ],
   "correta": 4,
-  "explicacao": "Fogo descontrolado destrói ecossistemas e polui o ar."
+  "explicacao": "Fogo descontrolado destrói ecossistemas e polui o ar.",
+  "termos": "Ciências Ecologia e biologia básica Física, Química e Ciências Naturais"
  },
  {
   "id": "q39981",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Ecologia e biologia básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Ecologia e biologia",
   "concursos": [
    "cbm"
   ],
@@ -1482,12 +1562,13 @@
    "O osso"
   ],
   "correta": 0,
-  "explicacao": "Todos os seres vivos são formados por células."
+  "explicacao": "Todos os seres vivos são formados por células.",
+  "termos": "Ciências Ecologia e biologia básica Física, Química e Ciências Naturais"
  },
  {
   "id": "q39982",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Ecologia e biologia básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Ecologia e biologia",
   "concursos": [
    "cbm"
   ],
@@ -1501,12 +1582,13 @@
   ],
   "correta": 1,
   "explicacao": "O coração bombeia o sangue na circulação.",
-  "imagem": "imagens/BOM-q39982.png"
+  "imagem": "imagens/BOM-q39982.png",
+  "termos": "Ciências Ecologia e biologia básica Física, Química e Ciências Naturais"
  },
  {
   "id": "q39983",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Ecologia e biologia básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Ecologia e biologia",
   "concursos": [
    "cbm"
   ],
@@ -1519,12 +1601,13 @@
    "Vasos do fígado"
   ],
   "correta": 2,
-  "explicacao": "Alvéolos têm paredes finas para troca de O2 e CO2."
+  "explicacao": "Alvéolos têm paredes finas para troca de O2 e CO2.",
+  "termos": "Ciências Ecologia e biologia básica Física, Química e Ciências Naturais"
  },
  {
   "id": "q39984",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Ecologia e biologia básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Ecologia e biologia",
   "concursos": [
    "cbm"
   ],
@@ -1537,12 +1620,13 @@
    "Água parada de vala"
   ],
   "correta": 3,
-  "explicacao": "Potabilidade exige qualidade microbiológica e química."
+  "explicacao": "Potabilidade exige qualidade microbiológica e química.",
+  "termos": "Ciências Ecologia e biologia básica Física, Química e Ciências Naturais"
  },
  {
   "id": "q39985",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Ecologia e biologia básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Ecologia e biologia",
   "concursos": [
    "cbm"
   ],
@@ -1556,12 +1640,13 @@
   ],
   "correta": 4,
   "explicacao": "Raízes seguram o solo; sem vegetação, ele desliza com chuva.",
-  "imagem": "imagens/BOM-q39985.png"
+  "imagem": "imagens/BOM-q39985.png",
+  "termos": "Ciências Ecologia e biologia básica Física, Química e Ciências Naturais"
  },
  {
   "id": "q39986",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Ecologia e biologia básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Ecologia e biologia",
   "concursos": [
    "cbm"
   ],
@@ -1574,12 +1659,13 @@
    "Elimina poluentes"
   ],
   "correta": 0,
-  "explicacao": "Invasoras desequilibram cadeias alimentares."
+  "explicacao": "Invasoras desequilibram cadeias alimentares.",
+  "termos": "Ciências Ecologia e biologia básica Física, Química e Ciências Naturais"
  },
  {
   "id": "q39987",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Ecologia e biologia básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Ecologia e biologia",
   "concursos": [
    "cbm"
   ],
@@ -1592,12 +1678,13 @@
    "Formar ossos"
   ],
   "correta": 1,
-  "explicacao": "DNA guarda instruções hereditárias."
+  "explicacao": "DNA guarda instruções hereditárias.",
+  "termos": "Ciências Ecologia e biologia básica Física, Química e Ciências Naturais"
  },
  {
   "id": "q39988",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Ecologia e biologia básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Ecologia e biologia",
   "concursos": [
    "cbm"
   ],
@@ -1611,12 +1698,13 @@
   ],
   "correta": 2,
   "explicacao": "Vírus são parasitas intracelulares obrigatórios.",
-  "imagem": "imagens/BOM-q39988.png"
+  "imagem": "imagens/BOM-q39988.png",
+  "termos": "Ciências Ecologia e biologia básica Física, Química e Ciências Naturais"
  },
  {
   "id": "q39989",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Ecologia e biologia básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Ecologia e biologia",
   "concursos": [
    "cbm"
   ],
@@ -1629,12 +1717,13 @@
    "Destrói habitats"
   ],
   "correta": 3,
-  "explicacao": "Reciclar economiza recursos e energia."
+  "explicacao": "Reciclar economiza recursos e energia.",
+  "termos": "Ciências Ecologia e biologia básica Física, Química e Ciências Naturais"
  },
  {
   "id": "q39990",
-  "materia": "Física, Química e Ciências Naturais",
-  "assunto": "Ecologia e biologia básica",
+  "materia": "Ciências da Natureza",
+  "assunto": "Ecologia e biologia",
   "concursos": [
    "cbm"
   ],
@@ -1647,7 +1736,8 @@
    "Controlar populações de presas, mantendo equilíbrio"
   ],
   "correta": 4,
-  "explicacao": "Predação regula populações."
+  "explicacao": "Predação regula populações.",
+  "termos": "Ciências Ecologia e biologia básica Física, Química e Ciências Naturais"
  },
  {
   "id": "q39991",
@@ -1666,7 +1756,8 @@
   ],
   "correta": 0,
   "explicacao": "Ancoragem segura e redundância reduzem risco de falha.",
-  "imagem": "imagens/BOM-q39991.png"
+  "imagem": "imagens/BOM-q39991.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q39992",
@@ -1684,7 +1775,8 @@
    "Dispensa conferência"
   ],
   "correta": 1,
-  "explicacao": "Nó oito é padrão em amarração e ancoragem."
+  "explicacao": "Nó oito é padrão em amarração e ancoragem.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q39993",
@@ -1702,7 +1794,8 @@
    "Eliminar o capacete"
   ],
   "correta": 2,
-  "explicacao": "Descensor regula a descida com atrito controlado."
+  "explicacao": "Descensor regula a descida com atrito controlado.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q39994",
@@ -1721,7 +1814,8 @@
   ],
   "correta": 3,
   "explicacao": "Capacete reduz lesão craniana por impacto.",
-  "imagem": "imagens/BOM-q39994.png"
+  "imagem": "imagens/BOM-q39994.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q39995",
@@ -1739,7 +1833,8 @@
    "Inspecionado antes do uso e ajustado ao corpo"
   ],
   "correta": 4,
-  "explicacao": "Inspeção e ajuste correto são essenciais."
+  "explicacao": "Inspeção e ajuste correto são essenciais.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q39996",
@@ -1757,7 +1852,8 @@
    "Dispensar ancoragem"
   ],
   "correta": 0,
-  "explicacao": "Backup é redundância de segurança."
+  "explicacao": "Backup é redundância de segurança.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q39997",
@@ -1776,7 +1872,8 @@
   ],
   "correta": 1,
   "explicacao": "Maca equilibrada e vítima fixada evitam queda e agravamento.",
-  "imagem": "imagens/BOM-q39997.png"
+  "imagem": "imagens/BOM-q39997.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q39998",
@@ -1794,7 +1891,8 @@
    "Usadas como ancoragem principal"
   ],
   "correta": 2,
-  "explicacao": "Dano estrutural compromete a resistência."
+  "explicacao": "Dano estrutural compromete a resistência.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q39999",
@@ -1812,7 +1910,8 @@
    "Feita só ao final"
   ],
   "correta": 3,
-  "explicacao": "Comunicação padronizada evita erros."
+  "explicacao": "Comunicação padronizada evita erros.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40000",
@@ -1831,7 +1930,8 @@
   ],
   "correta": 4,
   "explicacao": "Trava fechada evita abertura acidental.",
-  "imagem": "imagens/BOM-q40000.png"
+  "imagem": "imagens/BOM-q40000.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40001",
@@ -1849,7 +1949,8 @@
    "Apenas vento"
   ],
   "correta": 0,
-  "explicacao": "Ancoragem exige grande margem de segurança."
+  "explicacao": "Ancoragem exige grande margem de segurança.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40002",
@@ -1867,7 +1968,8 @@
    "Ocupada por curiosos"
   ],
   "correta": 1,
-  "explicacao": "Isolamento previne acidentes com terceiros."
+  "explicacao": "Isolamento previne acidentes com terceiros.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40003",
@@ -1886,7 +1988,8 @@
   ],
   "correta": 2,
   "explicacao": "Conferência do nó é etapa obrigatória.",
-  "imagem": "imagens/BOM-q40003.png"
+  "imagem": "imagens/BOM-q40003.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40004",
@@ -1904,7 +2007,8 @@
    "Amarrar equipamentos leves apenas"
   ],
   "correta": 3,
-  "explicacao": "Sistema independente é backup de queda."
+  "explicacao": "Sistema independente é backup de queda.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40005",
@@ -1922,7 +2026,8 @@
    "Aplicando carga gradual e verificando ancoragens e nós"
   ],
   "correta": 4,
-  "explicacao": "Teste gradual revela falhas antes da carga total."
+  "explicacao": "Teste gradual revela falhas antes da carga total.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40006",
@@ -1941,7 +2046,8 @@
   ],
   "correta": 0,
   "explicacao": "Alcançar/lançar evita segunda vítima; entrar é último recurso treinado.",
-  "imagem": "imagens/BOM-q40006.png"
+  "imagem": "imagens/BOM-q40006.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40007",
@@ -1959,7 +2065,8 @@
    "Esperar 10 minutos para ver se acorda"
   ],
   "correta": 1,
-  "explicacao": "Parada respiratória/cardíaca exige RCP precoce."
+  "explicacao": "Parada respiratória/cardíaca exige RCP precoce.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40008",
@@ -1977,7 +2084,8 @@
    "Sem fechar as fivelas"
   ],
   "correta": 2,
-  "explicacao": "Colete mal ajustado pode sair na água."
+  "explicacao": "Colete mal ajustado pode sair na água.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40009",
@@ -1996,7 +2104,8 @@
   ],
   "correta": 3,
   "explicacao": "Correntes de retorno afastam da costa; nadar paralelo à praia ajuda a sair.",
-  "imagem": "imagens/BOM-q40009.png"
+  "imagem": "imagens/BOM-q40009.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40010",
@@ -2014,7 +2123,8 @@
    "A força da água pode derrubar e arrastar a pessoa"
   ],
   "correta": 4,
-  "explicacao": "Mesmo água na altura do joelho pode derrubar em correnteza."
+  "explicacao": "Mesmo água na altura do joelho pode derrubar em correnteza.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40011",
@@ -2032,7 +2142,8 @@
    "Amarrar o barco apenas"
   ],
   "correta": 0,
-  "explicacao": "Flutuador mantém vítima na superfície."
+  "explicacao": "Flutuador mantém vítima na superfície.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40012",
@@ -2051,7 +2162,8 @@
   ],
   "correta": 1,
   "explicacao": "Vítima em afogamento raramente consegue gritar.",
-  "imagem": "imagens/BOM-q40012.png"
+  "imagem": "imagens/BOM-q40012.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40013",
@@ -2069,7 +2181,8 @@
    "Voltar a nadar"
   ],
   "correta": 2,
-  "explicacao": "Aspiração de água pode causar piora posterior."
+  "explicacao": "Aspiração de água pode causar piora posterior.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40014",
@@ -2087,7 +2200,8 @@
    "Elimina ondas"
   ],
   "correta": 3,
-  "explicacao": "Sobrecarga compromete estabilidade."
+  "explicacao": "Sobrecarga compromete estabilidade.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40015",
@@ -2106,7 +2220,8 @@
   ],
   "correta": 4,
   "explicacao": "Fundo raso/desconhecido pode fraturar a coluna.",
-  "imagem": "imagens/BOM-q40015.png"
+  "imagem": "imagens/BOM-q40015.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40016",
@@ -2124,7 +2239,8 @@
    "O colete gera calor"
   ],
   "correta": 0,
-  "explicacao": "Água conduz calor e acelera resfriamento."
+  "explicacao": "Água conduz calor e acelera resfriamento.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40017",
@@ -2142,7 +2258,8 @@
    "Só no início do turno"
   ],
   "correta": 1,
-  "explicacao": "Prevenção e vigilância evitam afogamentos."
+  "explicacao": "Prevenção e vigilância evitam afogamentos.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40018",
@@ -2161,7 +2278,8 @@
   ],
   "correta": 2,
   "explicacao": "Boias não substituem supervisão.",
-  "imagem": "imagens/BOM-q40018.png"
+  "imagem": "imagens/BOM-q40018.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40019",
@@ -2179,7 +2297,8 @@
    "A correnteza ajuda a atravessar"
   ],
   "correta": 3,
-  "explicacao": "Água de enchente esconde perigos e arrasta veículos."
+  "explicacao": "Água de enchente esconde perigos e arrasta veículos.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40020",
@@ -2197,7 +2316,8 @@
    "Alertar banhistas e indicar áreas de risco/condutas"
   ],
   "correta": 4,
-  "explicacao": "Sinalização é prevenção."
+  "explicacao": "Sinalização é prevenção.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40021",
@@ -2216,7 +2336,8 @@
   ],
   "correta": 0,
   "explicacao": "Cena segura protege vítimas e socorristas.",
-  "imagem": "imagens/BOM-q40021.png"
+  "imagem": "imagens/BOM-q40021.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40022",
@@ -2234,7 +2355,8 @@
    "Dispensar EPI"
   ],
   "correta": 1,
-  "explicacao": "Veículo instável pode tombar/deslizar."
+  "explicacao": "Veículo instável pode tombar/deslizar.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40023",
@@ -2252,7 +2374,8 @@
    "Rebocar sem avaliar vítima"
   ],
   "correta": 2,
-  "explicacao": "Objetivo é acesso e extração segura."
+  "explicacao": "Objetivo é acesso e extração segura.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40024",
@@ -2271,7 +2394,8 @@
   ],
   "correta": 3,
   "explicacao": "Ferramenta potente exige técnica e segurança.",
-  "imagem": "imagens/BOM-q40024.png"
+  "imagem": "imagens/BOM-q40024.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40025",
@@ -2289,7 +2413,8 @@
    "Pode disparar durante o resgate e ferir vítima/equipe"
   ],
   "correta": 4,
-  "explicacao": "Deve-se evitar zona de disparo e desconectar energia conforme protocolo."
+  "explicacao": "Deve-se evitar zona de disparo e desconectar energia conforme protocolo.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40026",
@@ -2307,7 +2432,8 @@
    "Mover o veículo"
   ],
   "correta": 0,
-  "explicacao": "Corte de energia reduz riscos elétricos."
+  "explicacao": "Corte de energia reduz riscos elétricos.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40027",
@@ -2326,7 +2452,8 @@
   ],
   "correta": 1,
   "explicacao": "Combustível inflamável pode incendiar.",
-  "imagem": "imagens/BOM-q40027.png"
+  "imagem": "imagens/BOM-q40027.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40028",
@@ -2344,7 +2471,8 @@
    "Lesão leve de pele apenas"
   ],
   "correta": 2,
-  "explicacao": "Proteção da coluna em trauma significativo."
+  "explicacao": "Proteção da coluna em trauma significativo.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40029",
@@ -2362,7 +2490,8 @@
    "Facilitar furto"
   ],
   "correta": 3,
-  "explicacao": "Gerenciar vidros protege equipe e vítima."
+  "explicacao": "Gerenciar vidros protege equipe e vítima.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40030",
@@ -2381,7 +2510,8 @@
   ],
   "correta": 4,
   "explicacao": "Extração coordenada reduz lesões secundárias.",
-  "imagem": "imagens/BOM-q40030.png"
+  "imagem": "imagens/BOM-q40030.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40031",
@@ -2399,7 +2529,8 @@
    "Escondida"
   ],
   "correta": 0,
-  "explicacao": "Alerta antecipado evita novos acidentes."
+  "explicacao": "Alerta antecipado evita novos acidentes.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40032",
@@ -2417,7 +2548,8 @@
    "Óculos de sol comum apenas"
   ],
   "correta": 1,
-  "explicacao": "EPI protege de cortes, estilhaços e fluidos."
+  "explicacao": "EPI protege de cortes, estilhaços e fluidos.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40033",
@@ -2436,7 +2568,8 @@
   ],
   "correta": 2,
   "explicacao": "Colapso secundário é grande risco para socorristas.",
-  "imagem": "imagens/BOM-q40033.png"
+  "imagem": "imagens/BOM-q40033.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40034",
@@ -2454,7 +2587,8 @@
    "Aumentar o peso sobre a vítima"
   ],
   "correta": 3,
-  "explicacao": "Escoras reduzem risco de novo desabamento."
+  "explicacao": "Escoras reduzem risco de novo desabamento.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40035",
@@ -2472,7 +2606,8 @@
    "Ouvir respostas, batidas ou sons da vítima"
   ],
   "correta": 4,
-  "explicacao": "Escuta ativa localiza sobreviventes."
+  "explicacao": "Escuta ativa localiza sobreviventes.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40036",
@@ -2491,7 +2626,8 @@
   ],
   "correta": 0,
   "explicacao": "Faro canino indica presença humana.",
-  "imagem": "imagens/BOM-q40036.png"
+  "imagem": "imagens/BOM-q40036.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40037",
@@ -2509,7 +2645,8 @@
    "Entrar com cigarro"
   ],
   "correta": 1,
-  "explicacao": "Gás acumulado pode explodir."
+  "explicacao": "Gás acumulado pode explodir.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40038",
@@ -2527,7 +2664,8 @@
    "Substituir relatório"
   ],
   "correta": 2,
-  "explicacao": "Busca sistemática exige registro."
+  "explicacao": "Busca sistemática exige registro.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40039",
@@ -2546,7 +2684,8 @@
   ],
   "correta": 3,
   "explicacao": "Poeira irrita vias aéreas e olhos.",
-  "imagem": "imagens/BOM-q40039.png"
+  "imagem": "imagens/BOM-q40039.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40040",
@@ -2564,7 +2703,8 @@
    "Formar bolsões de sobrevivência para vítimas"
   ],
   "correta": 4,
-  "explicacao": "Vazios protegem parcialmente vítimas."
+  "explicacao": "Vazios protegem parcialmente vítimas.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40041",
@@ -2582,7 +2722,8 @@
    "Rapidamente sem avaliar"
   ],
   "correta": 0,
-  "explicacao": "Remoção descontrolada pode causar novo colapso."
+  "explicacao": "Remoção descontrolada pode causar novo colapso.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40042",
@@ -2601,7 +2742,8 @@
   ],
   "correta": 1,
   "explicacao": "Fios energizados causam choque e incêndio.",
-  "imagem": "imagens/BOM-q40042.png"
+  "imagem": "imagens/BOM-q40042.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40043",
@@ -2619,7 +2761,8 @@
    "Evitar isolamento"
   ],
   "correta": 2,
-  "explicacao": "Dados de ocupantes orientam a busca."
+  "explicacao": "Dados de ocupantes orientam a busca.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40044",
@@ -2637,7 +2780,8 @@
    "Apenas o nome do comandante"
   ],
   "correta": 3,
-  "explicacao": "Registro coordena operação prolongada."
+  "explicacao": "Registro coordena operação prolongada.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40045",
@@ -2656,7 +2800,8 @@
   ],
   "correta": 4,
   "explicacao": "EPR fornece ar respirável independente do ambiente.",
-  "imagem": "imagens/BOM-q40045.png"
+  "imagem": "imagens/BOM-q40045.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40046",
@@ -2674,7 +2819,8 @@
    "Choque de alta tensão sempre"
   ],
   "correta": 0,
-  "explicacao": "É barreira térmica, não proteção absoluta."
+  "explicacao": "É barreira térmica, não proteção absoluta.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40047",
@@ -2692,7 +2838,8 @@
    "Emprestar sem registro"
   ],
   "correta": 1,
-  "explicacao": "Inspeção detecta falhas antes da emergência."
+  "explicacao": "Inspeção detecta falhas antes da emergência.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40048",
@@ -2711,7 +2858,8 @@
   ],
   "correta": 2,
   "explicacao": "Extintor é para fogo inicial.",
-  "imagem": "imagens/BOM-q40048.png"
+  "imagem": "imagens/BOM-q40048.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40049",
@@ -2729,7 +2877,8 @@
    "Ficar em porão alagável"
   ],
   "correta": 3,
-  "explicacao": "Evacuação preventiva salva vidas."
+  "explicacao": "Evacuação preventiva salva vidas.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40050",
@@ -2747,7 +2896,8 @@
    "Trincas no solo/paredes, árvores inclinando e água barrenta surgindo"
   ],
   "correta": 4,
-  "explicacao": "Deformações indicam movimento do solo."
+  "explicacao": "Deformações indicam movimento do solo.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40051",
@@ -2766,7 +2916,8 @@
   ],
   "correta": 0,
   "explicacao": "Ocupação de várzea coloca pessoas na rota da água.",
-  "imagem": "imagens/BOM-q40051.png"
+  "imagem": "imagens/BOM-q40051.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40052",
@@ -2784,7 +2935,8 @@
    "Móveis pesados"
   ],
   "correta": 1,
-  "explicacao": "Kit facilita sobrevivência e evacuação."
+  "explicacao": "Kit facilita sobrevivência e evacuação.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40053",
@@ -2802,7 +2954,8 @@
    "Ignorada"
   ],
   "correta": 2,
-  "explicacao": "Água de enchente contamina reservatórios."
+  "explicacao": "Água de enchente contamina reservatórios.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40054",
@@ -2821,7 +2974,8 @@
   ],
   "correta": 3,
   "explicacao": "Planejamento coordena ações antes e durante desastre.",
-  "imagem": "imagens/BOM-q40054.png"
+  "imagem": "imagens/BOM-q40054.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40055",
@@ -2839,7 +2993,8 @@
    "Cortes, abrasão e contato com fluidos, conforme o tipo"
   ],
   "correta": 4,
-  "explicacao": "Tipo de luva deve casar com o risco."
+  "explicacao": "Tipo de luva deve casar com o risco.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40056",
@@ -2857,7 +3012,8 @@
    "Dispensar isolamento"
   ],
   "correta": 0,
-  "explicacao": "Visibilidade reduz acidentes."
+  "explicacao": "Visibilidade reduz acidentes.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40057",
@@ -2876,7 +3032,8 @@
   ],
   "correta": 1,
   "explicacao": "Raios buscam pontos altos e condutores.",
-  "imagem": "imagens/BOM-q40057.png"
+  "imagem": "imagens/BOM-q40057.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40058",
@@ -2894,7 +3051,8 @@
    "Somente em solo molhado"
   ],
   "correta": 2,
-  "explicacao": "Vento e inclinação aceleram propagação."
+  "explicacao": "Vento e inclinação aceleram propagação.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40059",
@@ -2912,7 +3070,8 @@
    "Produto químico de piscina"
   ],
   "correta": 3,
-  "explicacao": "Aceiro interrompe continuidade do combustível."
+  "explicacao": "Aceiro interrompe continuidade do combustível.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40060",
@@ -2931,7 +3090,8 @@
   ],
   "correta": 4,
   "explicacao": "Ataque direto é na frente/borda do incêndio.",
-  "imagem": "imagens/BOM-q40060.png"
+  "imagem": "imagens/BOM-q40060.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40061",
@@ -2949,7 +3109,8 @@
    "Perto de casas sem proteção"
   ],
   "correta": 0,
-  "explicacao": "Técnica avançada e arriscada se mal executada."
+  "explicacao": "Técnica avançada e arriscada se mal executada.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40062",
@@ -2967,7 +3128,8 @@
    "Sem luvas"
   ],
   "correta": 1,
-  "explicacao": "Calor, fumaça e terreno exigem proteção."
+  "explicacao": "Calor, fumaça e terreno exigem proteção.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40063",
@@ -2986,7 +3148,8 @@
   ],
   "correta": 2,
   "explicacao": "Partículas e gases irritam e intoxicam.",
-  "imagem": "imagens/BOM-q40063.png"
+  "imagem": "imagens/BOM-q40063.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40064",
@@ -3004,7 +3167,8 @@
    "Deixar o fogo sozinho"
   ],
   "correta": 3,
-  "explicacao": "Controle evita que vire incêndio."
+  "explicacao": "Controle evita que vire incêndio.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40065",
@@ -3022,7 +3186,8 @@
    "Igniciar e propagar fogo rapidamente"
   ],
   "correta": 4,
-  "explicacao": "Combustível fino seco é altamente inflamável."
+  "explicacao": "Combustível fino seco é altamente inflamável.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40066",
@@ -3041,7 +3206,8 @@
   ],
   "correta": 0,
   "explicacao": "Rescaldo evita reignição.",
-  "imagem": "imagens/BOM-q40066.png"
+  "imagem": "imagens/BOM-q40066.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40067",
@@ -3059,7 +3225,8 @@
    "Na direção da frente do fogo"
   ],
   "correta": 1,
-  "explicacao": "Fuga planejada salva a equipe se o vento mudar."
+  "explicacao": "Fuga planejada salva a equipe se o vento mudar.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40068",
@@ -3077,7 +3244,8 @@
    "Produzir aceiro"
   ],
   "correta": 2,
-  "explicacao": "Pequena fonte de ignição basta em material seco."
+  "explicacao": "Pequena fonte de ignição basta em material seco.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40069",
@@ -3096,7 +3264,8 @@
   ],
   "correta": 3,
   "explicacao": "Combustível úmido queima com mais dificuldade.",
-  "imagem": "imagens/BOM-q40069.png"
+  "imagem": "imagens/BOM-q40069.png",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40070",
@@ -3114,11 +3283,12 @@
    "Fogo pequeno é mais fácil e seguro de controlar"
   ],
   "correta": 4,
-  "explicacao": "Resposta precoce limita área queimada."
+  "explicacao": "Resposta precoce limita área queimada.",
+  "termos": "Resgate Salvamento"
  },
  {
   "id": "q40071",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3133,11 +3303,12 @@
   ],
   "correta": 0,
   "explicacao": "A dignidade da pessoa humana está entre os fundamentos da República, no art. 1º da Constituição.",
-  "imagem": "imagens/BOM-q40071.png"
+  "imagem": "imagens/BOM-q40071.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40072",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3151,11 +3322,12 @@
    "soberania, monarquia e voto censitário"
   ],
   "correta": 1,
-  "explicacao": "O art. 1º cita soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político."
+  "explicacao": "O art. 1º cita soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40073",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3169,11 +3341,12 @@
    "concentrar todo o poder na União"
   ],
   "correta": 2,
-  "explicacao": "Esse objetivo está expresso no art. 3º da Constituição."
+  "explicacao": "Esse objetivo está expresso no art. 3º da Constituição.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40074",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3188,11 +3361,12 @@
   ],
   "correta": 3,
   "explicacao": "O art. 2º prevê Legislativo, Executivo e Judiciário independentes e harmônicos.",
-  "imagem": "imagens/BOM-q40074.png"
+  "imagem": "imagens/BOM-q40074.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40075",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3206,11 +3380,12 @@
    "vida, liberdade, igualdade, segurança e propriedade"
   ],
   "correta": 4,
-  "explicacao": "São os direitos expressamente mencionados no caput do art. 5º."
+  "explicacao": "São os direitos expressamente mencionados no caput do art. 5º.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40076",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3224,11 +3399,12 @@
    "propriedade, por cobrança de tributo"
   ],
   "correta": 0,
-  "explicacao": "O habeas corpus protege a liberdade de locomoção contra ilegalidade ou abuso de poder."
+  "explicacao": "O habeas corpus protege a liberdade de locomoção contra ilegalidade ou abuso de poder.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40077",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3243,11 +3419,12 @@
   ],
   "correta": 1,
   "explicacao": "É a hipótese constitucional do mandado de segurança.",
-  "imagem": "imagens/BOM-q40077.png"
+  "imagem": "imagens/BOM-q40077.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40078",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3261,11 +3438,12 @@
    "sem prévia indenização em dinheiro em qualquer hipótese"
   ],
   "correta": 2,
-  "explicacao": "A garantia está no art. 5º, LIV, da Constituição."
+  "explicacao": "A garantia está no art. 5º, LIV, da Constituição.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40079",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3279,11 +3457,12 @@
    "até a publicação da notícia do fato"
   ],
   "correta": 3,
-  "explicacao": "A presunção de inocência vale até o trânsito em julgado da condenação."
+  "explicacao": "A presunção de inocência vale até o trânsito em julgado da condenação.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40080",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3298,11 +3477,12 @@
   ],
   "correta": 4,
   "explicacao": "O art. 5º, IV, garante a livre manifestação do pensamento e veda o anonimato.",
-  "imagem": "imagens/BOM-q40080.png"
+  "imagem": "imagens/BOM-q40080.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40081",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3316,11 +3496,12 @@
    "fiscalizar a limpeza do imóvel sem mandado"
   ],
   "correta": 0,
-  "explicacao": "A Constituição admite o ingresso sem consentimento em flagrante delito, desastre, para prestar socorro ou, durante o dia, por determinação judicial."
+  "explicacao": "A Constituição admite o ingresso sem consentimento em flagrante delito, desastre, para prestar socorro ou, durante o dia, por determinação judicial.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40082",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3334,11 +3515,12 @@
    "exceto quando houver interesse de qualquer particular"
   ],
   "correta": 1,
-  "explicacao": "O art. 5º, XII, protege esses sigilos, com exceção judicial para interceptação telefônica nas hipóteses legais."
+  "explicacao": "O art. 5º, XII, protege esses sigilos, com exceção judicial para interceptação telefônica nas hipóteses legais.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40083",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3353,11 +3535,12 @@
   ],
   "correta": 2,
   "explicacao": "A Constituição exige apenas aviso prévio à autoridade competente e que não frustre reunião anterior no mesmo local.",
-  "imagem": "imagens/BOM-q40083.png"
+  "imagem": "imagens/BOM-q40083.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40084",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3371,11 +3554,12 @@
    "toda associação depende de autorização do Estado para funcionar"
   ],
   "correta": 3,
-  "explicacao": "A liberdade de associação inclui não ser obrigado a se associar ou permanecer associado."
+  "explicacao": "A liberdade de associação inclui não ser obrigado a se associar ou permanecer associado.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40085",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3389,11 +3573,12 @@
    "função social"
   ],
   "correta": 4,
-  "explicacao": "A propriedade deve cumprir sua função social, conforme o art. 5º, XXIII."
+  "explicacao": "A propriedade deve cumprir sua função social, conforme o art. 5º, XXIII.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40086",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3408,11 +3593,12 @@
   ],
   "correta": 0,
   "explicacao": "É a composição prevista no art. 18 da Constituição.",
-  "imagem": "imagens/BOM-q40086.png"
+  "imagem": "imagens/BOM-q40086.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40087",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3426,11 +3612,12 @@
    "instituir o corpo de bombeiros de cada estado"
   ],
   "correta": 1,
-  "explicacao": "Declarar guerra e celebrar paz é competência privativa da União."
+  "explicacao": "Declarar guerra e celebrar paz é competência privativa da União.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40088",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3444,11 +3631,12 @@
    "declarar guerra a outro país"
   ],
   "correta": 2,
-  "explicacao": "Os estados se auto-organizam por suas Constituições, respeitada a Constituição Federal."
+  "explicacao": "Os estados se auto-organizam por suas Constituições, respeitada a Constituição Federal.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40089",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3463,11 +3651,12 @@
   ],
   "correta": 3,
   "explicacao": "A Lei Orgânica municipal deve respeitar as Constituições federal e estadual.",
-  "imagem": "imagens/BOM-q40089.png"
+  "imagem": "imagens/BOM-q40089.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40090",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3481,11 +3670,12 @@
    "não pode ser dividido em municípios"
   ],
   "correta": 4,
-  "explicacao": "A Constituição veda a divisão do Distrito Federal em municípios."
+  "explicacao": "A Constituição veda a divisão do Distrito Federal em municípios.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40091",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3499,11 +3689,12 @@
    "responsabilidade somente das Forças Armadas"
   ],
   "correta": 0,
-  "explicacao": "O art. 144 define a segurança pública como dever do Estado, direito e responsabilidade de todos."
+  "explicacao": "O art. 144 define a segurança pública como dever do Estado, direito e responsabilidade de todos.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40092",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3518,11 +3709,12 @@
   ],
   "correta": 1,
   "explicacao": "Essa é uma das atribuições constitucionais da polícia federal.",
-  "imagem": "imagens/BOM-q40092.png"
+  "imagem": "imagens/BOM-q40092.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40093",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3536,11 +3728,12 @@
    "dos portos municipais"
   ],
   "correta": 2,
-  "explicacao": "O art. 144 atribui à polícia rodoviária federal o patrulhamento ostensivo das rodovias federais."
+  "explicacao": "O art. 144 atribui à polícia rodoviária federal o patrulhamento ostensivo das rodovias federais.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40094",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3554,11 +3747,12 @@
    "o patrulhamento das rodovias federais"
   ],
   "correta": 3,
-  "explicacao": "É a atribuição constitucional das polícias civis."
+  "explicacao": "É a atribuição constitucional das polícias civis.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40095",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Constitucional",
   "concursos": [
    "cbm"
@@ -3573,11 +3767,12 @@
   ],
   "correta": 4,
   "explicacao": "O art. 144, § 5º, atribui aos corpos de bombeiros militares a execução de atividades de defesa civil.",
-  "imagem": "imagens/BOM-q40095.png"
+  "imagem": "imagens/BOM-q40095.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40096",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3591,11 +3786,12 @@
    "legalidade, sigilo, moralidade, pessoalidade e eficiência"
   ],
   "correta": 0,
-  "explicacao": "São os cinco princípios do caput do art. 37, conhecidos pela sigla LIMPE."
+  "explicacao": "São os cinco princípios do caput do art. 37, conhecidos pela sigla LIMPE.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40097",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3609,11 +3805,12 @@
    "sempre que não houver proibição expressa, como o particular"
   ],
   "correta": 1,
-  "explicacao": "Diferentemente do particular, o administrador público depende de autorização legal para agir."
+  "explicacao": "Diferentemente do particular, o administrador público depende de autorização legal para agir.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40098",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3628,11 +3825,12 @@
   ],
   "correta": 2,
   "explicacao": "A publicidade oficial deve ter caráter educativo, informativo ou de orientação social, sem promoção pessoal.",
-  "imagem": "imagens/BOM-q40098.png"
+  "imagem": "imagens/BOM-q40098.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40099",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3646,11 +3844,12 @@
    "lealdade pessoal ao governante"
   ],
   "correta": 3,
-  "explicacao": "A moralidade exige probidade e boa-fé na atuação administrativa."
+  "explicacao": "A moralidade exige probidade e boa-fé na atuação administrativa.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40100",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3664,11 +3863,12 @@
    "a divulgação oficial dos atos administrativos, ressalvadas as hipóteses legais de sigilo"
   ],
   "correta": 4,
-  "explicacao": "A regra é a transparência, com sigilo apenas nas hipóteses previstas em lei."
+  "explicacao": "A regra é a transparência, com sigilo apenas nas hipóteses previstas em lei.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40101",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3683,11 +3883,12 @@
   ],
   "correta": 0,
   "explicacao": "Eficiência envolve qualidade, presteza e bom uso dos recursos públicos.",
-  "imagem": "imagens/BOM-q40101.png"
+  "imagem": "imagens/BOM-q40101.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40102",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3701,11 +3902,12 @@
    "só vale se aprovado pelo Judiciário"
   ],
   "correta": 1,
-  "explicacao": "Trata-se de presunção relativa de conformidade com a lei."
+  "explicacao": "Trata-se de presunção relativa de conformidade com a lei.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40103",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3719,11 +3921,12 @@
    "desapropriar bens sem indenização"
   ],
   "correta": 2,
-  "explicacao": "A Administração pode executar diretamente o ato nas hipóteses admitidas, como na remoção de veículo irregular."
+  "explicacao": "A Administração pode executar diretamente o ato nas hipóteses admitidas, como na remoção de veículo irregular.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40104",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3738,11 +3941,12 @@
   ],
   "correta": 3,
   "explicacao": "São os cinco elementos clássicos do ato administrativo.",
-  "imagem": "imagens/BOM-q40104.png"
+  "imagem": "imagens/BOM-q40104.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40105",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3756,11 +3960,12 @@
    "ilegal, podendo ser anulado pela Administração ou pelo Judiciário"
   ],
   "correta": 4,
-  "explicacao": "Ato ilegal é anulado; ato legal inconveniente pode ser revogado pela Administração."
+  "explicacao": "Ato ilegal é anulado; ato legal inconveniente pode ser revogado pela Administração.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40106",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3774,11 +3979,12 @@
    "legislar em substituição ao Congresso"
   ],
   "correta": 0,
-  "explicacao": "O poder hierárquico estrutura internamente a Administração."
+  "explicacao": "O poder hierárquico estrutura internamente a Administração.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40107",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3793,11 +3999,12 @@
   ],
   "correta": 1,
   "explicacao": "Ele fundamenta, por exemplo, a aplicação de penalidades a servidores após processo administrativo.",
-  "imagem": "imagens/BOM-q40107.png"
+  "imagem": "imagens/BOM-q40107.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40108",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3811,11 +4018,12 @@
    "criar leis penais"
   ],
   "correta": 2,
-  "explicacao": "Regulamentos detalham a execução da lei, sem poder inovar contra ela."
+  "explicacao": "Regulamentos detalham a execução da lei, sem poder inovar contra ela.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40109",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3829,11 +4037,12 @@
    "comandar exércitos em guerra"
   ],
   "correta": 3,
-  "explicacao": "Exemplos são a fiscalização sanitária, de trânsito e de edificações."
+  "explicacao": "Exemplos são a fiscalização sanitária, de trânsito e de edificações.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40110",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3848,11 +4057,12 @@
   ],
   "correta": 4,
   "explicacao": "Excesso de poder é atuar além da competência; desvio de finalidade é buscar fim diverso do legal.",
-  "imagem": "imagens/BOM-q40110.png"
+  "imagem": "imagens/BOM-q40110.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40111",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3866,11 +4076,12 @@
    "somente os juízes e promotores"
   ],
   "correta": 0,
-  "explicacao": "O conceito abrange agentes políticos, servidores, empregados públicos e particulares em colaboração com o Estado."
+  "explicacao": "O conceito abrange agentes políticos, servidores, empregados públicos e particulares em colaboração com o Estado.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40112",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3884,11 +4095,12 @@
    "um ano de exercício, automaticamente"
   ],
   "correta": 1,
-  "explicacao": "A Constituição exige três anos de efetivo exercício e avaliação especial de desempenho."
+  "explicacao": "A Constituição exige três anos de efetivo exercício e avaliação especial de desempenho.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40113",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3903,11 +4115,12 @@
   ],
   "correta": 2,
   "explicacao": "O art. 37, § 6º, prevê responsabilidade objetiva das pessoas jurídicas de direito público e das prestadoras de serviço público.",
-  "imagem": "imagens/BOM-q40113.png"
+  "imagem": "imagens/BOM-q40113.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40114",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3921,11 +4134,12 @@
    "dispensar a observância da lei nas compras públicas"
   ],
   "correta": 3,
-  "explicacao": "A licitação busca isonomia e a proposta mais vantajosa, promovendo o desenvolvimento nacional sustentável."
+  "explicacao": "A licitação busca isonomia e a proposta mais vantajosa, promovendo o desenvolvimento nacional sustentável.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40115",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Administrativo",
   "concursos": [
    "cbm"
@@ -3939,11 +4153,12 @@
    "dolo do agente"
   ],
   "correta": 4,
-  "explicacao": "A Lei nº 14.230/2021 passou a exigir dolo para a configuração da improbidade administrativa."
+  "explicacao": "A Lei nº 14.230/2021 passou a exigir dolo para a configuração da improbidade administrativa.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40116",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Ambiental",
   "concursos": [
    "cbm"
@@ -3958,11 +4173,12 @@
   ],
   "correta": 0,
   "explicacao": "É o dever intergeracional previsto no art. 225.",
-  "imagem": "imagens/BOM-q40116.png"
+  "imagem": "imagens/BOM-q40116.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40117",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Ambiental",
   "concursos": [
    "cbm"
@@ -3976,11 +4192,12 @@
    "a privatização das florestas públicas"
   ],
   "correta": 1,
-  "explicacao": "É o objetivo geral declarado na Lei nº 6.938/1981."
+  "explicacao": "É o objetivo geral declarado na Lei nº 6.938/1981.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40118",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Ambiental",
   "concursos": [
    "cbm"
@@ -3994,11 +4211,12 @@
    "exclusivamente o Poder Judiciário"
   ],
   "correta": 2,
-  "explicacao": "O SISNAMA articula os entes federativos na gestão ambiental."
+  "explicacao": "O SISNAMA articula os entes federativos na gestão ambiental.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40119",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Ambiental",
   "concursos": [
    "cbm"
@@ -4013,11 +4231,12 @@
   ],
   "correta": 3,
   "explicacao": "Atividades efetiva ou potencialmente poluidoras dependem de licenciamento prévio.",
-  "imagem": "imagens/BOM-q40119.png"
+  "imagem": "imagens/BOM-q40119.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40120",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Ambiental",
   "concursos": [
    "cbm"
@@ -4031,11 +4250,12 @@
    "instalação de obra ou atividade potencialmente causadora de significativa degradação do meio ambiente"
   ],
   "correta": 4,
-  "explicacao": "A exigência constitucional recai sobre atividades de significativo impacto ambiental."
+  "explicacao": "A exigência constitucional recai sobre atividades de significativo impacto ambiental.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40121",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Ambiental",
   "concursos": [
    "cbm"
@@ -4049,11 +4269,12 @@
    "o Estado paga sempre pelos danos privados"
   ],
   "correta": 0,
-  "explicacao": "O princípio internaliza os custos ambientais na atividade poluidora."
+  "explicacao": "O princípio internaliza os custos ambientais na atividade poluidora.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40122",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Ambiental",
   "concursos": [
    "cbm"
@@ -4068,11 +4289,12 @@
   ],
   "correta": 1,
   "explicacao": "Precaução trata de riscos incertos; prevenção, de riscos conhecidos.",
-  "imagem": "imagens/BOM-q40122.png"
+  "imagem": "imagens/BOM-q40122.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40123",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Ambiental",
   "concursos": [
    "cbm"
@@ -4086,11 +4308,12 @@
    "exclusiva do Poder Público"
   ],
   "correta": 2,
-  "explicacao": "A PNMA prevê responsabilidade objetiva pela reparação dos danos ambientais."
+  "explicacao": "A PNMA prevê responsabilidade objetiva pela reparação dos danos ambientais.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40124",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Ambiental",
   "concursos": [
    "cbm"
@@ -4104,11 +4327,12 @@
    "nunca respondem por dano ambiental"
   ],
   "correta": 3,
-  "explicacao": "A Constituição e a Lei nº 9.605/1998 admitem a responsabilização da pessoa jurídica."
+  "explicacao": "A Constituição e a Lei nº 9.605/1998 admitem a responsabilização da pessoa jurídica.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40125",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Ambiental",
   "concursos": [
    "cbm"
@@ -4123,11 +4347,12 @@
   ],
   "correta": 4,
   "explicacao": "A fauna silvestre é protegida por lei, com exceções autorizadas pelo órgão competente.",
-  "imagem": "imagens/BOM-q40125.png"
+  "imagem": "imagens/BOM-q40125.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40126",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Ambiental",
   "concursos": [
    "cbm"
@@ -4141,11 +4366,12 @@
    "funcionar como depósito de resíduos"
   ],
   "correta": 0,
-  "explicacao": "APPs, como margens de rios e encostas íngremes, têm funções ambientais essenciais."
+  "explicacao": "APPs, como margens de rios e encostas íngremes, têm funções ambientais essenciais.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40127",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Direito Ambiental",
   "concursos": [
    "cbm"
@@ -4159,12 +4385,13 @@
    "servir de área industrial"
   ],
   "correta": 1,
-  "explicacao": "Proteção integral admite uso indireto; uso sustentável compatibiliza conservação e uso de parcela dos recursos."
+  "explicacao": "Proteção integral admite uso indireto; uso sustentável compatibiliza conservação e uso de parcela dos recursos.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40128",
-  "materia": "Legislação e Direito",
-  "assunto": "Direitos Humanos",
+  "materia": "Legislação Federal",
+  "assunto": "Direitos humanos",
   "concursos": [
    "cbm"
   ],
@@ -4178,12 +4405,13 @@
   ],
   "correta": 2,
   "explicacao": "A DUDH foi proclamada em 10 de dezembro de 1948.",
-  "imagem": "imagens/BOM-q40128.png"
+  "imagem": "imagens/BOM-q40128.png",
+  "termos": "Características dos direitos humanos Direitos Humanos Direitos humanos na CF Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito Teoria dos direitos humanos"
  },
  {
   "id": "q40129",
-  "materia": "Legislação e Direito",
-  "assunto": "Direitos Humanos",
+  "materia": "Legislação Federal",
+  "assunto": "Direitos humanos",
   "concursos": [
    "cbm"
   ],
@@ -4196,12 +4424,13 @@
    "dependem da profissão da pessoa"
   ],
   "correta": 3,
-  "explicacao": "Direitos humanos são universais, indivisíveis e interdependentes."
+  "explicacao": "Direitos humanos são universais, indivisíveis e interdependentes.",
+  "termos": "Características dos direitos humanos Direitos Humanos Direitos humanos na CF Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito Teoria dos direitos humanos"
  },
  {
   "id": "q40130",
-  "materia": "Legislação e Direito",
-  "assunto": "Direitos Humanos",
+  "materia": "Legislação Federal",
+  "assunto": "Direitos humanos",
   "concursos": [
    "cbm"
   ],
@@ -4214,12 +4443,13 @@
    "toda pessoa tem valor intrínseco e deve ser tratada com respeito, não como objeto"
   ],
   "correta": 4,
-  "explicacao": "A dignidade é fundamento dos direitos humanos e da República brasileira."
+  "explicacao": "A dignidade é fundamento dos direitos humanos e da República brasileira.",
+  "termos": "Características dos direitos humanos Direitos Humanos Direitos humanos na CF Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito Teoria dos direitos humanos"
  },
  {
   "id": "q40131",
-  "materia": "Legislação e Direito",
-  "assunto": "Direitos Humanos",
+  "materia": "Legislação Federal",
+  "assunto": "Direitos humanos",
   "concursos": [
    "cbm"
   ],
@@ -4233,12 +4463,13 @@
   ],
   "correta": 0,
   "explicacao": "A proibição da tortura é absoluta no ordenamento brasileiro.",
-  "imagem": "imagens/BOM-q40131.png"
+  "imagem": "imagens/BOM-q40131.png",
+  "termos": "Características dos direitos humanos Direitos Humanos Direitos humanos na CF Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito Teoria dos direitos humanos"
  },
  {
   "id": "q40132",
-  "materia": "Legislação e Direito",
-  "assunto": "Direitos Humanos",
+  "materia": "Legislação Federal",
+  "assunto": "Direitos humanos",
   "concursos": [
    "cbm"
   ],
@@ -4251,12 +4482,13 @@
    "qualquer política pública voltada a grupos vulneráveis"
   ],
   "correta": 1,
-  "explicacao": "A não discriminação é pilar dos direitos humanos."
+  "explicacao": "A não discriminação é pilar dos direitos humanos.",
+  "termos": "Características dos direitos humanos Direitos Humanos Direitos humanos na CF Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito Teoria dos direitos humanos"
  },
  {
   "id": "q40133",
-  "materia": "Legislação e Direito",
-  "assunto": "Direitos Humanos",
+  "materia": "Legislação Federal",
+  "assunto": "Direitos humanos",
   "concursos": [
    "cbm"
   ],
@@ -4269,12 +4501,13 @@
    "dimensão exclusivamente ambiental"
   ],
   "correta": 2,
-  "explicacao": "A primeira dimensão reúne liberdades civis e direitos políticos."
+  "explicacao": "A primeira dimensão reúne liberdades civis e direitos políticos.",
+  "termos": "Características dos direitos humanos Direitos Humanos Direitos humanos na CF Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito Teoria dos direitos humanos"
  },
  {
   "id": "q40134",
-  "materia": "Legislação e Direito",
-  "assunto": "Direitos Humanos",
+  "materia": "Legislação Federal",
+  "assunto": "Direitos humanos",
   "concursos": [
    "cbm"
   ],
@@ -4288,12 +4521,13 @@
   ],
   "correta": 3,
   "explicacao": "O Pacto de São José da Costa Rica foi assinado em 1969 e promulgado no Brasil em 1992.",
-  "imagem": "imagens/BOM-q40134.png"
+  "imagem": "imagens/BOM-q40134.png",
+  "termos": "Características dos direitos humanos Direitos Humanos Direitos humanos na CF Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito Teoria dos direitos humanos"
  },
  {
   "id": "q40135",
-  "materia": "Legislação e Direito",
-  "assunto": "Direitos Humanos",
+  "materia": "Legislação Federal",
+  "assunto": "Direitos humanos",
   "concursos": [
    "cbm"
   ],
@@ -4306,11 +4540,12 @@
    "em caso de guerra declarada, nos termos da lei"
   ],
   "correta": 4,
-  "explicacao": "O art. 5º, XLVII, veda a pena de morte, salvo em caso de guerra declarada."
+  "explicacao": "O art. 5º, XLVII, veda a pena de morte, salvo em caso de guerra declarada.",
+  "termos": "Características dos direitos humanos Direitos Humanos Direitos humanos na CF Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito Teoria dos direitos humanos"
  },
  {
   "id": "q40136",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Legislação Militar",
   "concursos": [
    "cbm"
@@ -4324,11 +4559,12 @@
    "a igualdade absoluta entre todos os postos"
   ],
   "correta": 0,
-  "explicacao": "Hierarquia e disciplina são bases da organização das instituições militares."
+  "explicacao": "Hierarquia e disciplina são bases da organização das instituições militares.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40137",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Legislação Militar",
   "concursos": [
    "cbm"
@@ -4343,11 +4579,12 @@
   ],
   "correta": 1,
   "explicacao": "Disciplina pressupõe cumprimento das normas e das ordens legítimas.",
-  "imagem": "imagens/BOM-q40137.png"
+  "imagem": "imagens/BOM-q40137.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40138",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Legislação Militar",
   "concursos": [
    "cbm"
@@ -4361,11 +4598,12 @@
    "deve cumprir e depois pedir desculpas"
   ],
   "correta": 2,
-  "explicacao": "A obediência devida não protege o cumprimento de ordem manifestamente ilegal."
+  "explicacao": "A obediência devida não protege o cumprimento de ordem manifestamente ilegal.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40139",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Legislação Militar",
   "concursos": [
    "cbm"
@@ -4379,11 +4617,12 @@
    "priorizar interesses particulares sobre o serviço"
   ],
   "correta": 3,
-  "explicacao": "A ética militar exige probidade, lealdade e respeito ao cidadão."
+  "explicacao": "A ética militar exige probidade, lealdade e respeito ao cidadão.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40140",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Legislação Militar",
   "concursos": [
    "cbm"
@@ -4398,11 +4637,12 @@
   ],
   "correta": 4,
   "explicacao": "A continência é forma regulamentar de saudação e respeito hierárquico.",
-  "imagem": "imagens/BOM-q40140.png"
+  "imagem": "imagens/BOM-q40140.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40141",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Legislação Militar",
   "concursos": [
    "cbm"
@@ -4416,11 +4656,12 @@
    "não há diferença de atribuições"
   ],
   "correta": 0,
-  "explicacao": "Postos são dos oficiais; graduações, das praças, com atribuições próprias."
+  "explicacao": "Postos são dos oficiais; graduações, das praças, com atribuições próprias.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40142",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Legislação Militar",
   "concursos": [
    "cbm"
@@ -4434,11 +4675,12 @@
    "substituir os regulamentos internos"
   ],
   "correta": 1,
-  "explicacao": "A cadeia de comando organiza autoridade, comunicação e responsabilidade."
+  "explicacao": "A cadeia de comando organiza autoridade, comunicação e responsabilidade.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40143",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Legislação Militar",
   "concursos": [
    "cbm"
@@ -4453,11 +4695,12 @@
   ],
   "correta": 2,
   "explicacao": "O uso da força deve ser legal, necessário, proporcional e moderado.",
-  "imagem": "imagens/BOM-q40143.png"
+  "imagem": "imagens/BOM-q40143.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40144",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Legislação Militar",
   "concursos": [
    "cbm"
@@ -4471,11 +4714,12 @@
    "esconder crimes praticados por colegas"
   ],
   "correta": 3,
-  "explicacao": "Informações sigilosas do serviço devem ser protegidas, sem acobertar ilícitos."
+  "explicacao": "Informações sigilosas do serviço devem ser protegidas, sem acobertar ilícitos.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40145",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "Legislação Militar",
   "concursos": [
    "cbm"
@@ -4489,11 +4733,12 @@
    "coesão, camaradagem e compromisso coletivo com a missão e com os companheiros"
   ],
   "correta": 4,
-  "explicacao": "Espírito de corpo fortalece a coesão e o cumprimento da missão."
+  "explicacao": "Espírito de corpo fortalece a coesão e o cumprimento da missão.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40146",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "ECA",
   "concursos": [
    "cbm"
@@ -4508,11 +4753,12 @@
   ],
   "correta": 0,
   "explicacao": "O ECA define criança como pessoa até 12 anos incompletos e adolescente entre 12 e 18 anos.",
-  "imagem": "imagens/BOM-q40146.png"
+  "imagem": "imagens/BOM-q40146.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40147",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "ECA",
   "concursos": [
    "cbm"
@@ -4526,11 +4772,12 @@
    "pessoas sem direito à opinião"
   ],
   "correta": 1,
-  "explicacao": "A Constituição e o ECA garantem prioridade absoluta a crianças e adolescentes."
+  "explicacao": "A Constituição e o ECA garantem prioridade absoluta a crianças e adolescentes.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40148",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "ECA",
   "concursos": [
    "cbm"
@@ -4544,11 +4791,12 @@
    "apenas alimentação, sem educação"
   ],
   "correta": 2,
-  "explicacao": "O ECA assegura amplo conjunto de direitos fundamentais."
+  "explicacao": "O ECA assegura amplo conjunto de direitos fundamentais.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40149",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "ECA",
   "concursos": [
    "cbm"
@@ -4563,11 +4811,12 @@
   ],
   "correta": 3,
   "explicacao": "Trabalho noturno, perigoso ou insalubre é proibido a menores de 18 anos.",
-  "imagem": "imagens/BOM-q40149.png"
+  "imagem": "imagens/BOM-q40149.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40150",
-  "materia": "Legislação e Direito",
+  "materia": "Legislação Federal",
   "assunto": "ECA",
   "concursos": [
    "cbm"
@@ -4581,11 +4830,12 @@
    "permanente e autônomo, não jurisdicional, encarregado de zelar pelo cumprimento dos direitos da criança e do adolescente"
   ],
   "correta": 4,
-  "explicacao": "O Conselho Tutelar zela pelos direitos previstos no ECA, sem função jurisdicional."
+  "explicacao": "O Conselho Tutelar zela pelos direitos previstos no ECA, sem função jurisdicional.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q40151",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4599,11 +4849,12 @@
    "1889, com a Proclamação da República"
   ],
   "correta": 0,
-  "explicacao": "A frota de Cabral chegou em abril de 1500."
+  "explicacao": "A frota de Cabral chegou em abril de 1500.",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40152",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4618,11 +4869,12 @@
   ],
   "correta": 1,
   "explicacao": "O pau-brasil, usado como corante, foi o primeiro produto explorado.",
-  "imagem": "imagens/BOM-q40152.png"
+  "imagem": "imagens/BOM-q40152.png",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40153",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4636,11 +4888,12 @@
    "entregar terras apenas a indígenas"
   ],
   "correta": 2,
-  "explicacao": "Os donatários recebiam amplos poderes para colonizar suas capitanias."
+  "explicacao": "Os donatários recebiam amplos poderes para colonizar suas capitanias.",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40154",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4654,11 +4907,12 @@
    "Recife"
   ],
   "correta": 3,
-  "explicacao": "Salvador foi a primeira capital do Brasil colonial."
+  "explicacao": "Salvador foi a primeira capital do Brasil colonial.",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40155",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4673,11 +4927,12 @@
   ],
   "correta": 4,
   "explicacao": "O açúcar era produzido em engenhos com mão de obra escravizada, sobretudo africana.",
-  "imagem": "imagens/BOM-q40155.png"
+  "imagem": "imagens/BOM-q40155.png",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40156",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4691,11 +4946,12 @@
    "a redução do território brasileiro"
   ],
   "correta": 0,
-  "explicacao": "Bandeirantes buscaram indígenas, ouro e pedras preciosas, expandindo as fronteiras."
+  "explicacao": "Bandeirantes buscaram indígenas, ouro e pedras preciosas, expandindo as fronteiras.",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40157",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4709,11 +4965,12 @@
    "a volta do Brasil à condição de colônia"
   ],
   "correta": 1,
-  "explicacao": "Tiradentes foi o inconfidente executado em 1792."
+  "explicacao": "Tiradentes foi o inconfidente executado em 1792.",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40158",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4728,11 +4985,12 @@
   ],
   "correta": 2,
   "explicacao": "D. João abriu os portos em 1808, rompendo o monopólio comercial português.",
-  "imagem": "imagens/BOM-q40158.png"
+  "imagem": "imagens/BOM-q40158.png",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40159",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4746,11 +5004,12 @@
    "Getúlio Vargas, em Porto Alegre"
   ],
   "correta": 3,
-  "explicacao": "O episódio ficou conhecido como Grito do Ipiranga, em 7 de setembro de 1822."
+  "explicacao": "O episódio ficou conhecido como Grito do Ipiranga, em 7 de setembro de 1822.",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40160",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4764,11 +5023,12 @@
    "a abdicação de D. Pedro I em favor de seu filho"
   ],
   "correta": 4,
-  "explicacao": "D. Pedro I abdicou em 7 de abril de 1831."
+  "explicacao": "D. Pedro I abdicou em 7 de abril de 1831.",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40161",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4783,11 +5043,12 @@
   ],
   "correta": 0,
   "explicacao": "Enquanto D. Pedro II era menor, regentes governaram em meio a muitas revoltas.",
-  "imagem": "imagens/BOM-q40161.png"
+  "imagem": "imagens/BOM-q40161.png",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40162",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4801,11 +5062,12 @@
    "1889, com a República"
   ],
   "correta": 1,
-  "explicacao": "A Lei Áurea, de 13 de maio de 1888, extinguiu a escravidão."
+  "explicacao": "A Lei Áurea, de 13 de maio de 1888, extinguiu a escravidão.",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40163",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4819,11 +5081,12 @@
    "Prudente de Morais"
   ],
   "correta": 2,
-  "explicacao": "Deodoro proclamou a República e tornou-se seu primeiro presidente."
+  "explicacao": "Deodoro proclamou a República e tornou-se seu primeiro presidente.",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40164",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4838,11 +5101,12 @@
   ],
   "correta": 3,
   "explicacao": "São Paulo (café) e Minas Gerais (leite) dominavam a política nacional.",
-  "imagem": "imagens/BOM-q40164.png"
+  "imagem": "imagens/BOM-q40164.png",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40165",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4856,11 +5120,12 @@
    "criação da Consolidação das Leis do Trabalho (CLT), em 1943"
   ],
   "correta": 4,
-  "explicacao": "A CLT sistematizou direitos trabalhistas no governo Vargas."
+  "explicacao": "A CLT sistematizou direitos trabalhistas no governo Vargas.",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40166",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4874,11 +5139,12 @@
    "socialista de economia planificada"
   ],
   "correta": 0,
-  "explicacao": "Getúlio Vargas governou de forma autoritária durante o Estado Novo."
+  "explicacao": "Getúlio Vargas governou de forma autoritária durante o Estado Novo.",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40167",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4893,11 +5159,12 @@
   ],
   "correta": 1,
   "explicacao": "A Constituição de 1946 restabeleceu instituições democráticas.",
-  "imagem": "imagens/BOM-q40167.png"
+  "imagem": "imagens/BOM-q40167.png",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40168",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4911,11 +5178,12 @@
    "Getúlio Vargas"
   ],
   "correta": 2,
-  "explicacao": "JK construiu Brasília como parte de seu plano de metas."
+  "explicacao": "JK construiu Brasília como parte de seu plano de metas.",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40169",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4929,11 +5197,12 @@
    "a Constituição de 1946"
   ],
   "correta": 3,
-  "explicacao": "O AI-5 ampliou poderes do Executivo e restringiu direitos e garantias."
+  "explicacao": "O AI-5 ampliou poderes do Executivo e restringiu direitos e garantias.",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40170",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História do Brasil",
   "concursos": [
    "cbm"
@@ -4948,11 +5217,12 @@
   ],
   "correta": 4,
   "explicacao": "Ela resultou da Assembleia Nacional Constituinte e fortaleceu direitos sociais e individuais.",
-  "imagem": "imagens/BOM-q40170.png"
+  "imagem": "imagens/BOM-q40170.png",
+  "termos": "Estudos Sociais Geografia História História do Brasil e geral História, Geografia e Atualidades"
  },
  {
   "id": "q40171",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História Geral",
   "concursos": [
    "cbm"
@@ -4966,11 +5236,12 @@
    "Mississipi"
   ],
   "correta": 0,
-  "explicacao": "O Nilo foi essencial para a agricultura e o transporte no Egito antigo."
+  "explicacao": "O Nilo foi essencial para a agricultura e o transporte no Egito antigo.",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40172",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História Geral",
   "concursos": [
    "cbm"
@@ -4984,11 +5255,12 @@
    "de toda a população, sem exclusões"
   ],
   "correta": 1,
-  "explicacao": "Era uma democracia direta, mas restrita aos cidadãos atenienses."
+  "explicacao": "Era uma democracia direta, mas restrita aos cidadãos atenienses.",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40173",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História Geral",
   "concursos": [
    "cbm"
@@ -5003,11 +5275,12 @@
   ],
   "correta": 2,
   "explicacao": "Augusto concentrou o poder e inaugurou o Império Romano.",
-  "imagem": "imagens/BOM-q40173.png"
+  "imagem": "imagens/BOM-q40173.png",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40174",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História Geral",
   "concursos": [
    "cbm"
@@ -5021,11 +5294,12 @@
    "livre comércio entre cidades industriais"
   ],
   "correta": 3,
-  "explicacao": "O feudo era concedido em troca de fidelidade e ajuda militar."
+  "explicacao": "O feudo era concedido em troca de fidelidade e ajuda militar.",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40175",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História Geral",
   "concursos": [
    "cbm"
@@ -5039,11 +5313,12 @@
    "o humanismo, a razão e a retomada de referências da Antiguidade clássica"
   ],
   "correta": 4,
-  "explicacao": "Artistas e pensadores renascentistas colocaram o ser humano no centro das reflexões."
+  "explicacao": "Artistas e pensadores renascentistas colocaram o ser humano no centro das reflexões.",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40176",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História Geral",
   "concursos": [
    "cbm"
@@ -5058,11 +5333,12 @@
   ],
   "correta": 0,
   "explicacao": "Lutero divulgou suas 95 teses em 1517.",
-  "imagem": "imagens/BOM-q40176.png"
+  "imagem": "imagens/BOM-q40176.png",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40177",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História Geral",
   "concursos": [
    "cbm"
@@ -5076,11 +5352,12 @@
    "a censura como forma de progresso"
   ],
   "correta": 1,
-  "explicacao": "Pensadores iluministas influenciaram revoluções e constituições modernas."
+  "explicacao": "Pensadores iluministas influenciaram revoluções e constituições modernas.",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40178",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História Geral",
   "concursos": [
    "cbm"
@@ -5094,11 +5371,12 @@
    "Deus, pátria e família como lema oficial inicial"
   ],
   "correta": 2,
-  "explicacao": "O lema expressa os ideais revolucionários franceses."
+  "explicacao": "O lema expressa os ideais revolucionários franceses.",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40179",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História Geral",
   "concursos": [
    "cbm"
@@ -5113,11 +5391,12 @@
   ],
   "correta": 3,
   "explicacao": "A mecanização transformou a produção e as cidades.",
-  "imagem": "imagens/BOM-q40179.png"
+  "imagem": "imagens/BOM-q40179.png",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40180",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "História Geral",
   "concursos": [
    "cbm"
@@ -5131,11 +5410,12 @@
    "Estados Unidos e União Soviética, sem confronto direto generalizado entre eles"
   ],
   "correta": 4,
-  "explicacao": "O mundo dividiu-se entre blocos capitalista e socialista até o fim da URSS, em 1991."
+  "explicacao": "O mundo dividiu-se entre blocos capitalista e socialista até o fim da URSS, em 1991.",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40181",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5149,11 +5429,12 @@
    "totalmente no hemisfério norte"
   ],
   "correta": 0,
-  "explicacao": "O Brasil está predominantemente ao sul do Equador e a oeste de Greenwich."
+  "explicacao": "O Brasil está predominantemente ao sul do Equador e a oeste de Greenwich.",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40182",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5168,11 +5449,12 @@
   ],
   "correta": 1,
   "explicacao": "O relevo brasileiro é antigo e desgastado, sem grandes cordilheiras.",
-  "imagem": "imagens/BOM-q40182.png"
+  "imagem": "imagens/BOM-q40182.png",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40183",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5186,11 +5468,12 @@
    "chuvas apenas no inverno"
   ],
   "correta": 2,
-  "explicacao": "É clima quente e úmido, com pequena variação de temperatura."
+  "explicacao": "É clima quente e úmido, com pequena variação de temperatura.",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40184",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5204,11 +5487,12 @@
    "chuvas diárias abundantes"
   ],
   "correta": 3,
-  "explicacao": "A irregularidade das chuvas marca o semiárido brasileiro."
+  "explicacao": "A irregularidade das chuvas marca o semiárido brasileiro.",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40185",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5223,11 +5507,12 @@
   ],
   "correta": 4,
   "explicacao": "O rio Amazonas é o mais extenso e caudaloso do planeta.",
-  "imagem": "imagens/BOM-q40185.png"
+  "imagem": "imagens/BOM-q40185.png",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40186",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5241,11 +5526,12 @@
    "é totalmente subterrâneo"
   ],
   "correta": 0,
-  "explicacao": "Ele percorre Minas Gerais, Bahia, Pernambuco, Alagoas e Sergipe."
+  "explicacao": "Ele percorre Minas Gerais, Bahia, Pernambuco, Alagoas e Sergipe.",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40187",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5259,11 +5545,12 @@
    "mangue europeu e pradaria norte-americana apenas"
   ],
   "correta": 1,
-  "explicacao": "São os seis grandes biomas continentais do Brasil."
+  "explicacao": "São os seis grandes biomas continentais do Brasil.",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40188",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5278,11 +5565,12 @@
   ],
   "correta": 2,
   "explicacao": "O Cerrado é a savana mais biodiversa do mundo.",
-  "imagem": "imagens/BOM-q40188.png"
+  "imagem": "imagens/BOM-q40188.png",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40189",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5296,11 +5584,12 @@
    "de floresta tropical úmida"
   ],
   "correta": 3,
-  "explicacao": "Sua vegetação perde folhas na seca para economizar água."
+  "explicacao": "Sua vegetação perde folhas na seca para economizar água.",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40190",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5314,11 +5603,12 @@
    "à industrialização e ao êxodo rural"
   ],
   "correta": 4,
-  "explicacao": "A busca por empregos e serviços atraiu população para as cidades."
+  "explicacao": "A busca por empregos e serviços atraiu população para as cidades.",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40191",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5333,11 +5623,12 @@
   ],
   "correta": 0,
   "explicacao": "É comum em regiões metropolitanas, como a de São Paulo.",
-  "imagem": "imagens/BOM-q40191.png"
+  "imagem": "imagens/BOM-q40191.png",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40192",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5351,11 +5642,12 @@
    "Norte, Sul, Leste, Oeste e Central"
   ],
   "correta": 1,
-  "explicacao": "É a divisão regional oficial do IBGE."
+  "explicacao": "É a divisão regional oficial do IBGE.",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40193",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5369,11 +5661,12 @@
    "apenas no Centro-Oeste"
   ],
   "correta": 2,
-  "explicacao": "A ocupação colonial e a industrialização concentraram população no litoral e no Sudeste."
+  "explicacao": "A ocupação colonial e a industrialização concentraram população no litoral e no Sudeste.",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40194",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5388,11 +5681,12 @@
   ],
   "correta": 3,
   "explicacao": "A região é grande produtora de grãos e proteína animal.",
-  "imagem": "imagens/BOM-q40194.png"
+  "imagem": "imagens/BOM-q40194.png",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40195",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5406,11 +5700,12 @@
    "no Sudeste, especialmente no estado de São Paulo"
   ],
   "correta": 4,
-  "explicacao": "O Sudeste reúne grande parte das indústrias e do mercado consumidor."
+  "explicacao": "O Sudeste reúne grande parte das indústrias e do mercado consumidor.",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40196",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5424,11 +5719,12 @@
    "a nuclear"
   ],
   "correta": 0,
-  "explicacao": "Usinas hidrelétricas respondem pela maior parcela da matriz elétrica brasileira."
+  "explicacao": "Usinas hidrelétricas respondem pela maior parcela da matriz elétrica brasileira.",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40197",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5443,11 +5739,12 @@
   ],
   "correta": 1,
   "explicacao": "A retirada da floresta afeta o clima regional e global.",
-  "imagem": "imagens/BOM-q40197.png"
+  "imagem": "imagens/BOM-q40197.png",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40198",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5461,11 +5758,12 @@
    "coleta regular de lixo"
   ],
   "correta": 2,
-  "explicacao": "Asfalto e concreto impedem a infiltração da água da chuva."
+  "explicacao": "Asfalto e concreto impedem a infiltração da água da chuva.",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40199",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5479,11 +5777,12 @@
    "ausência de construções na encosta"
   ],
   "correta": 3,
-  "explicacao": "A água encharca o solo e reduz sua estabilidade."
+  "explicacao": "A água encharca o solo e reduz sua estabilidade.",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40200",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "cbm"
@@ -5498,11 +5797,12 @@
   ],
   "correta": 4,
   "explicacao": "O El Niño influencia secas e chuvas intensas em diferentes partes do Brasil.",
-  "imagem": "imagens/BOM-q40200.png"
+  "imagem": "imagens/BOM-q40200.png",
+  "termos": "Estudos Sociais Geografia Geografia do Brasil e geral História História, Geografia e Atualidades"
  },
  {
   "id": "q40201",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Atualidades",
   "concursos": [
    "cbm"
@@ -5516,11 +5816,12 @@
    "o aumento da camada de ozônio apenas"
   ],
   "correta": 0,
-  "explicacao": "A queima de combustíveis fósseis é a principal fonte dessas emissões."
+  "explicacao": "A queima de combustíveis fósseis é a principal fonte dessas emissões.",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40202",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Atualidades",
   "concursos": [
    "cbm"
@@ -5534,11 +5835,12 @@
    "energia nuclear de urânio apenas"
   ],
   "correta": 1,
-  "explicacao": "Fontes renováveis se regeneram naturalmente em escala humana."
+  "explicacao": "Fontes renováveis se regeneram naturalmente em escala humana.",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40203",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Atualidades",
   "concursos": [
    "cbm"
@@ -5553,11 +5855,12 @@
   ],
   "correta": 2,
   "explicacao": "O uso responsável exige transparência, supervisão humana e proteção de dados.",
-  "imagem": "imagens/BOM-q40203.png"
+  "imagem": "imagens/BOM-q40203.png",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40204",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Atualidades",
   "concursos": [
    "cbm"
@@ -5571,11 +5874,12 @@
    "compartilhar imediatamente para alertar todos"
   ],
   "correta": 3,
-  "explicacao": "A checagem de fatos combate a desinformação."
+  "explicacao": "A checagem de fatos combate a desinformação.",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40205",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Atualidades",
   "concursos": [
    "cbm"
@@ -5589,11 +5893,12 @@
    "prevenir doenças de veiculação hídrica e melhorar a saúde pública"
   ],
   "correta": 4,
-  "explicacao": "Saneamento reduz diarreias, verminoses e outras doenças."
+  "explicacao": "Saneamento reduz diarreias, verminoses e outras doenças.",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40206",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Atualidades",
   "concursos": [
    "cbm"
@@ -5608,11 +5913,12 @@
   ],
   "correta": 0,
   "explicacao": "Transporte coletivo eficiente reduz congestionamentos e emissões.",
-  "imagem": "imagens/BOM-q40206.png"
+  "imagem": "imagens/BOM-q40206.png",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40207",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Atualidades",
   "concursos": [
    "cbm"
@@ -5626,11 +5932,12 @@
    "usar água sem tratar"
   ],
   "correta": 1,
-  "explicacao": "Envolve gestão, proteção de mananciais e uso racional."
+  "explicacao": "Envolve gestão, proteção de mananciais e uso racional.",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40208",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Atualidades",
   "concursos": [
    "cbm"
@@ -5644,11 +5951,12 @@
    "o aumento do lixo nas ruas"
   ],
   "correta": 2,
-  "explicacao": "Separar papel, plástico, vidro, metal e orgânicos facilita a reciclagem."
+  "explicacao": "Separar papel, plástico, vidro, metal e orgânicos facilita a reciclagem.",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40209",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Atualidades",
   "concursos": [
    "cbm"
@@ -5663,11 +5971,12 @@
   ],
   "correta": 3,
   "explicacao": "Com menos nascimentos e maior longevidade, cresce a proporção de idosos.",
-  "imagem": "imagens/BOM-q40209.png"
+  "imagem": "imagens/BOM-q40209.png",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40210",
-  "materia": "História, Geografia e Atualidades",
+  "materia": "História e Geografia",
   "assunto": "Atualidades",
   "concursos": [
    "cbm"
@@ -5681,11 +5990,12 @@
    "segurança da informação, ergonomia e limites de jornada"
   ],
   "correta": 4,
-  "explicacao": "Tecnologia permite trabalhar à distância, mas requer organização e proteção de dados."
+  "explicacao": "Tecnologia permite trabalhar à distância, mas requer organização e proteção de dados.",
+  "termos": "Estudos Sociais Geografia História História, Geografia e Atualidades"
  },
  {
   "id": "q40211",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5699,11 +6009,12 @@
    "encerrou o treinamento mais cedo"
   ],
   "correta": 0,
-  "explicacao": "A sequência de ações mostra preparação prévia ao treinamento."
+  "explicacao": "A sequência de ações mostra preparação prévia ao treinamento.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40212",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5718,11 +6029,12 @@
   ],
   "correta": 1,
   "explicacao": "«Embora» introduz uma concessão: apesar do cansaço, ele concluiu a marcha.",
-  "imagem": "imagens/BOM-q40212.png"
+  "imagem": "imagens/BOM-q40212.png",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40213",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5736,11 +6048,12 @@
    "com rapidez"
   ],
   "correta": 2,
-  "explicacao": "Quem pratica a ação de resgatar são os bombeiros."
+  "explicacao": "Quem pratica a ação de resgatar são os bombeiros.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40214",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5754,11 +6067,12 @@
    "imperativo afirmativo"
   ],
   "correta": 3,
-  "explicacao": "«Tocou» indica ação concluída no passado."
+  "explicacao": "«Tocou» indica ação concluída no passado.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40215",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5773,11 +6087,12 @@
   ],
   "correta": 4,
   "explicacao": "«Vermelho» caracteriza o substantivo carro, sendo adjetivo.",
-  "imagem": "imagens/BOM-q40215.png"
+  "imagem": "imagens/BOM-q40215.png",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40216",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5791,11 +6106,12 @@
    "quem fala, na primeira pessoa"
   ],
   "correta": 0,
-  "explicacao": "«Ele» é pronome pessoal da terceira pessoa do singular."
+  "explicacao": "«Ele» é pronome pessoal da terceira pessoa do singular.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40217",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5809,11 +6125,12 @@
    "substantivo"
   ],
   "correta": 1,
-  "explicacao": "«Rapidamente» modifica o verbo agiu, indicando o modo da ação."
+  "explicacao": "«Rapidamente» modifica o verbo agiu, indicando o modo da ação.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40218",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5828,11 +6145,12 @@
   ],
   "correta": 2,
   "explicacao": "O sujeito «dez profissionais» exige o verbo no plural: fazem.",
-  "imagem": "imagens/BOM-q40218.png"
+  "imagem": "imagens/BOM-q40218.png",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40219",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5846,11 +6164,12 @@
    "Referiu-se à todos os presentes."
   ],
   "correta": 3,
-  "explicacao": "Há preposição «a» mais artigo «a» diante de escola determinada."
+  "explicacao": "Há preposição «a» mais artigo «a» diante de escola determinada.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40220",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5864,11 +6183,12 @@
    "saúde"
   ],
   "correta": 4,
-  "explicacao": "A palavra «saúde» recebe acento por conter hiato com u tônico."
+  "explicacao": "A palavra «saúde» recebe acento por conter hiato com u tônico.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40221",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5883,11 +6203,12 @@
   ],
   "correta": 0,
   "explicacao": "«Exceção» escreve-se com x, c e ç.",
-  "imagem": "imagens/BOM-q40221.png"
+  "imagem": "imagens/BOM-q40221.png",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40222",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5901,11 +6222,12 @@
    "distraído"
   ],
   "correta": 1,
-  "explicacao": "Ágil e rápido têm sentido semelhante."
+  "explicacao": "Ágil e rápido têm sentido semelhante.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40223",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5919,11 +6241,12 @@
    "decidido"
   ],
   "correta": 2,
-  "explicacao": "Medroso é o oposto de corajoso."
+  "explicacao": "Medroso é o oposto de corajoso.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40224",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5938,11 +6261,12 @@
   ],
   "correta": 3,
   "explicacao": "Compara-se o tempo a um rio sem usar «como», caracterizando metáfora.",
-  "imagem": "imagens/BOM-q40224.png"
+  "imagem": "imagens/BOM-q40224.png",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40225",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5956,11 +6280,12 @@
    "conclusão"
   ],
   "correta": 4,
-  "explicacao": "«Portanto» é conjunção conclusiva."
+  "explicacao": "«Portanto» é conjunção conclusiva.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40226",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5974,11 +6299,12 @@
    "O, comandante após a reunião, divulgou as novas, orientações."
   ],
   "correta": 0,
-  "explicacao": "A expressão «após a reunião» está corretamente isolada por vírgulas."
+  "explicacao": "A expressão «após a reunião» está corretamente isolada por vírgulas.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40227",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -5993,11 +6319,12 @@
   ],
   "correta": 1,
   "explicacao": "Cidadão faz plural em cidadãos.",
-  "imagem": "imagens/BOM-q40227.png"
+  "imagem": "imagens/BOM-q40227.png",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40228",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -6011,11 +6338,12 @@
    "verbo"
   ],
   "correta": 2,
-  "explicacao": "«Leitura» nomeia uma atividade, sendo substantivo."
+  "explicacao": "«Leitura» nomeia uma atividade, sendo substantivo.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40229",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -6029,11 +6357,12 @@
    "que improvisar é sempre melhor"
   ],
   "correta": 3,
-  "explicacao": "O provérbio valoriza o preparo prévio."
+  "explicacao": "O provérbio valoriza o preparo prévio.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40230",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Português",
   "concursos": [
    "cbm"
@@ -6048,11 +6377,12 @@
   ],
   "correta": 4,
   "explicacao": "Assistir no sentido de presenciar é transitivo indireto: assistiu à aula.",
-  "imagem": "imagens/BOM-q40230.png"
+  "imagem": "imagens/BOM-q40230.png",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40231",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Raciocínio Lógico-Matemático",
   "concursos": [
    "cbm"
@@ -6066,11 +6396,12 @@
    "R$ 700,00"
   ],
   "correta": 0,
-  "explicacao": "15% de 800 é 120; 800 − 120 = 680."
+  "explicacao": "15% de 800 é 120; 800 − 120 = 680.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40232",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Raciocínio Lógico-Matemático",
   "concursos": [
    "cbm"
@@ -6084,11 +6415,12 @@
    "8 alunos"
   ],
   "correta": 1,
-  "explicacao": "25% de 40 = 0,25 × 40 = 10."
+  "explicacao": "25% de 40 = 0,25 × 40 = 10.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40233",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Raciocínio Lógico-Matemático",
   "concursos": [
    "cbm"
@@ -6103,11 +6435,12 @@
   ],
   "correta": 2,
   "explicacao": "É regra de três inversa: dobrando os operários, o tempo cai pela metade.",
-  "imagem": "imagens/BOM-q40233.png"
+  "imagem": "imagens/BOM-q40233.png",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40234",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Raciocínio Lógico-Matemático",
   "concursos": [
    "cbm"
@@ -6121,11 +6454,12 @@
    "54 km/h"
   ],
   "correta": 3,
-  "explicacao": "180 ÷ 3 = 60 km/h."
+  "explicacao": "180 ÷ 3 = 60 km/h.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40235",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Raciocínio Lógico-Matemático",
   "concursos": [
    "cbm"
@@ -6139,11 +6473,12 @@
    "2/3"
   ],
   "correta": 4,
-  "explicacao": "Dividindo numerador e denominador por 6, obtém-se 2/3."
+  "explicacao": "Dividindo numerador e denominador por 6, obtém-se 2/3.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40236",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Raciocínio Lógico-Matemático",
   "concursos": [
    "cbm"
@@ -6158,11 +6493,12 @@
   ],
   "correta": 0,
   "explicacao": "A sequência aumenta de 4 em 4; 15 + 4 = 19.",
-  "imagem": "imagens/BOM-q40236.png"
+  "imagem": "imagens/BOM-q40236.png",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40237",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Raciocínio Lógico-Matemático",
   "concursos": [
    "cbm"
@@ -6176,11 +6512,12 @@
    "Todos os candidatos foram reprovados."
   ],
   "correta": 1,
-  "explicacao": "Negar «todos» é afirmar que existe pelo menos um que não satisfaz a condição."
+  "explicacao": "Negar «todos» é afirmar que existe pelo menos um que não satisfaz a condição.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40238",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Raciocínio Lógico-Matemático",
   "concursos": [
    "cbm"
@@ -6194,11 +6531,12 @@
    "10%"
   ],
   "correta": 2,
-  "explicacao": "São 3 casos favoráveis em 10 possíveis: 3/10 = 30%."
+  "explicacao": "São 3 casos favoráveis em 10 possíveis: 3/10 = 30%.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40239",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Raciocínio Lógico-Matemático",
   "concursos": [
    "cbm"
@@ -6213,11 +6551,12 @@
   ],
   "correta": 3,
   "explicacao": "(6 + 8 + 10) ÷ 3 = 24 ÷ 3 = 8.",
-  "imagem": "imagens/BOM-q40239.png"
+  "imagem": "imagens/BOM-q40239.png",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40240",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Raciocínio Lógico-Matemático",
   "concursos": [
    "cbm"
@@ -6231,11 +6570,12 @@
    "R$ 100,00 de juros"
   ],
   "correta": 4,
-  "explicacao": "Juros = 1000 × 0,02 × 5 = 100."
+  "explicacao": "Juros = 1000 × 0,02 × 5 = 100.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40241",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Raciocínio Lógico-Matemático",
   "concursos": [
    "cbm"
@@ -6249,11 +6589,12 @@
    "10"
   ],
   "correta": 0,
-  "explicacao": "2x = 14, logo x = 7."
+  "explicacao": "2x = 14, logo x = 7.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40242",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Raciocínio Lógico-Matemático",
   "concursos": [
    "cbm"
@@ -6268,11 +6609,12 @@
   ],
   "correta": 1,
   "explicacao": "1/2 = 2/4; 3/4 + 2/4 = 5/4.",
-  "imagem": "imagens/BOM-q40242.png"
+  "imagem": "imagens/BOM-q40242.png",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40243",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Raciocínio Lógico-Matemático",
   "concursos": [
    "cbm"
@@ -6286,11 +6628,12 @@
    "30%"
   ],
   "correta": 2,
-  "explicacao": "Aumento de 10 sobre 50: 10/50 = 20%."
+  "explicacao": "Aumento de 10 sobre 50: 10/50 = 20%.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40244",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Raciocínio Lógico-Matemático",
   "concursos": [
    "cbm"
@@ -6304,11 +6647,12 @@
    "sexta-feira"
   ],
   "correta": 3,
-  "explicacao": "10 dias equivalem a uma semana mais 3 dias; quarta mais 3 dias é sábado."
+  "explicacao": "10 dias equivalem a uma semana mais 3 dias; quarta mais 3 dias é sábado.",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40245",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Raciocínio Lógico-Matemático",
   "concursos": [
    "cbm"
@@ -6323,11 +6667,12 @@
   ],
   "correta": 4,
   "explicacao": "5 cm × 100.000 = 500.000 cm = 5 km.",
-  "imagem": "imagens/BOM-q40245.png"
+  "imagem": "imagens/BOM-q40245.png",
+  "termos": "Informática Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40246",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Informática",
   "concursos": [
    "cbm"
@@ -6341,11 +6686,12 @@
    "a impressora"
   ],
   "correta": 0,
-  "explicacao": "A CPU executa instruções e coordena o funcionamento do sistema."
+  "explicacao": "A CPU executa instruções e coordena o funcionamento do sistema.",
+  "termos": "Informática Informática básica Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40247",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Informática",
   "concursos": [
    "cbm"
@@ -6359,11 +6705,12 @@
    "substituir o sistema operacional"
   ],
   "correta": 1,
-  "explicacao": "A RAM guarda dados temporários dos programas em execução."
+  "explicacao": "A RAM guarda dados temporários dos programas em execução.",
+  "termos": "Informática Informática básica Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40248",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Informática",
   "concursos": [
    "cbm"
@@ -6378,11 +6725,12 @@
   ],
   "correta": 2,
   "explicacao": "Exemplos são Windows, Linux e macOS.",
-  "imagem": "imagens/BOM-q40248.png"
+  "imagem": "imagens/BOM-q40248.png",
+  "termos": "Informática Informática básica Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40249",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Informática",
   "concursos": [
    "cbm"
@@ -6396,11 +6744,12 @@
    "executável de instalação"
   ],
   "correta": 3,
-  "explicacao": "PDF é usado para documentos com layout fixo."
+  "explicacao": "PDF é usado para documentos com layout fixo.",
+  "termos": "Informática Informática básica Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40250",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Informática",
   "concursos": [
    "cbm"
@@ -6414,11 +6763,12 @@
    "o endereço de um recurso na web, como uma página"
   ],
   "correta": 4,
-  "explicacao": "A URL identifica o endereço acessado no navegador."
+  "explicacao": "A URL identifica o endereço acessado no navegador.",
+  "termos": "Informática Informática básica Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40251",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Informática",
   "concursos": [
    "cbm"
@@ -6433,11 +6783,12 @@
   ],
   "correta": 0,
   "explicacao": "Mensagens de phishing imitam empresas e instituições confiáveis.",
-  "imagem": "imagens/BOM-q40251.png"
+  "imagem": "imagens/BOM-q40251.png",
+  "termos": "Informática Informática básica Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40252",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Informática",
   "concursos": [
    "cbm"
@@ -6451,11 +6802,12 @@
    "ser a data de nascimento do usuário"
   ],
   "correta": 1,
-  "explicacao": "Senhas únicas e a verificação em duas etapas aumentam a segurança."
+  "explicacao": "Senhas únicas e a verificação em duas etapas aumentam a segurança.",
+  "termos": "Informática Informática básica Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40253",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Informática",
   "concursos": [
    "cbm"
@@ -6469,11 +6821,12 @@
    "um programa de edição de imagens"
   ],
   "correta": 2,
-  "explicacao": "Backups regulares protegem contra falhas, vírus e exclusões acidentais."
+  "explicacao": "Backups regulares protegem contra falhas, vírus e exclusões acidentais.",
+  "termos": "Informática Informática básica Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40254",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Informática",
   "concursos": [
    "cbm"
@@ -6488,11 +6841,12 @@
   ],
   "correta": 3,
   "explicacao": "Serviços em nuvem são acessados pela internet a partir de servidores remotos.",
-  "imagem": "imagens/BOM-q40254.png"
+  "imagem": "imagens/BOM-q40254.png",
+  "termos": "Informática Informática básica Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40255",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Informática",
   "concursos": [
    "cbm"
@@ -6506,11 +6860,12 @@
    "somar os valores das células de A1 até A5"
   ],
   "correta": 4,
-  "explicacao": "A função SOMA adiciona os valores do intervalo indicado."
+  "explicacao": "A função SOMA adiciona os valores do intervalo indicado.",
+  "termos": "Informática Informática básica Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40256",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Informática",
   "concursos": [
    "cbm"
@@ -6524,11 +6879,12 @@
    "colar o conteúdo da área de transferência"
   ],
   "correta": 0,
-  "explicacao": "Ctrl+C copia, Ctrl+X recorta e Ctrl+V cola."
+  "explicacao": "Ctrl+C copia, Ctrl+X recorta e Ctrl+V cola.",
+  "termos": "Informática Informática básica Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40257",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Informática",
   "concursos": [
    "cbm"
@@ -6543,11 +6899,12 @@
   ],
   "correta": 1,
   "explicacao": "Wi-Fi permite acesso sem fio a redes locais e à internet.",
-  "imagem": "imagens/BOM-q40257.png"
+  "imagem": "imagens/BOM-q40257.png",
+  "termos": "Informática Informática básica Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40258",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Informática",
   "concursos": [
    "cbm"
@@ -6561,11 +6918,12 @@
    "criar senhas automaticamente para todos os sites"
   ],
   "correta": 2,
-  "explicacao": "Ele protege contra vírus, trojans e outras ameaças, devendo estar atualizado."
+  "explicacao": "Ele protege contra vírus, trojans e outras ameaças, devendo estar atualizado.",
+  "termos": "Informática Informática básica Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40259",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Informática",
   "concursos": [
    "cbm"
@@ -6579,11 +6937,12 @@
    "a senha de acesso"
   ],
   "correta": 3,
-  "explicacao": "Software é a parte lógica; hardware, a parte física."
+  "explicacao": "Software é a parte lógica; hardware, a parte física.",
+  "termos": "Informática Informática básica Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  },
  {
   "id": "q40260",
-  "materia": "Português, RLM e Informática",
+  "materia": "Português, Raciocínio Lógico-Matemático e Informática",
   "assunto": "Informática",
   "concursos": [
    "cbm"
@@ -6597,6 +6956,7 @@
    "não abrir o anexo e verificar a procedência da mensagem"
   ],
   "correta": 4,
-  "explicacao": "Anexos desconhecidos podem conter malware."
+  "explicacao": "Anexos desconhecidos podem conter malware.",
+  "termos": "Informática Informática básica Português Português, RLM e Informática RLM Raciocínio Lógico-Matemático"
  }
 ]

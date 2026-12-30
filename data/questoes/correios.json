@@ -1,8 +1,8 @@
 [
  {
   "id": "q27601",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "correios"
   ],
@@ -16,12 +16,13 @@
   ],
   "correta": 1,
   "explicacao": "O texto indica o atendimento de envios antes do feriado.",
-  "imagem": "imagens/ADM-q27601.png"
+  "imagem": "imagens/ADM-q27601.png",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q27602",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "correios"
   ],
@@ -34,12 +35,13 @@
    "condição"
   ],
   "correta": 1,
-  "explicacao": "Embora introduz fato contrário ao esperado: concessão."
+  "explicacao": "Embora introduz fato contrário ao esperado: concessão.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q27603",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "correios"
   ],
@@ -52,12 +54,13 @@
    "os moradores escreveram o aviso"
   ],
   "correta": 0,
-  "explicacao": "Poucos leram, logo a leitura foi pequena."
+  "explicacao": "Poucos leram, logo a leitura foi pequena.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q27604",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "correios"
   ],
@@ -71,12 +74,13 @@
   ],
   "correta": 2,
   "explicacao": "Conferir antes agiliza e evita filas.",
-  "imagem": "imagens/ADM-q27604.png"
+  "imagem": "imagens/ADM-q27604.png",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q27605",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "correios"
   ],
@@ -89,12 +93,13 @@
    "hipótese"
   ],
   "correta": 0,
-  "explicacao": "Apesar do amassado, o conteúdo estava intacto."
+  "explicacao": "Apesar do amassado, o conteúdo estava intacto.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q27606",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "correios"
   ],
@@ -107,12 +112,13 @@
    "só serve para crianças"
   ],
   "correta": 3,
-  "explicacao": "É o que afirma o enunciado."
+  "explicacao": "É o que afirma o enunciado.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q27607",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "correios"
   ],
@@ -126,12 +132,13 @@
   ],
   "correta": 4,
   "explicacao": "Se introduz condição para o atraso.",
-  "imagem": "imagens/ADM-q27607.png"
+  "imagem": "imagens/ADM-q27607.png",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q27608",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "correios"
   ],
@@ -144,12 +151,13 @@
    "oposição"
   ],
   "correta": 3,
-  "explicacao": "O crescimento teve como consequência novas ruas."
+  "explicacao": "O crescimento teve como consequência novas ruas.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q27609",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "correios"
   ],
@@ -162,12 +170,13 @@
    "oposição"
   ],
   "correta": 1,
-  "explicacao": "Pois explica o motivo de guardar."
+  "explicacao": "Pois explica o motivo de guardar.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q27610",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "correios"
   ],
@@ -181,11 +190,12 @@
   ],
   "correta": 4,
   "explicacao": "Os três adjetivos são positivos.",
-  "imagem": "imagens/ADM-q27610.png"
+  "imagem": "imagens/ADM-q27610.png",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q27611",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Tipologia textual",
   "concursos": [
    "correios"
@@ -199,11 +209,12 @@
    "argumentativo"
   ],
   "correta": 0,
-  "explicacao": "Enredo e personagens caracterizam narração."
+  "explicacao": "Enredo e personagens caracterizam narração.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27612",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Tipologia textual",
   "concursos": [
    "correios"
@@ -217,11 +228,12 @@
    "descritivos"
   ],
   "correta": 0,
-  "explicacao": "Injunção orienta uma ação."
+  "explicacao": "Injunção orienta uma ação.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27613",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Tipologia textual",
   "concursos": [
    "correios"
@@ -236,11 +248,12 @@
   ],
   "correta": 4,
   "explicacao": "Defesa de tese com argumentos é argumentação.",
-  "imagem": "imagens/ADM-q27613.png"
+  "imagem": "imagens/ADM-q27613.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27614",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Tipologia textual",
   "concursos": [
    "correios"
@@ -254,11 +267,12 @@
    "narrativo"
   ],
   "correta": 0,
-  "explicacao": "Detalhar características é descrever."
+  "explicacao": "Detalhar características é descrever.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27615",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Tipologia textual",
   "concursos": [
    "correios"
@@ -272,11 +286,12 @@
    "expressar sentimentos em versos"
   ],
   "correta": 3,
-  "explicacao": "Notícia informa fatos de interesse público."
+  "explicacao": "Notícia informa fatos de interesse público.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27616",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Tipologia textual",
   "concursos": [
    "correios"
@@ -291,11 +306,12 @@
   ],
   "correta": 2,
   "explicacao": "Expressão de sentimentos e ritmo: lírico.",
-  "imagem": "imagens/ADM-q27616.png"
+  "imagem": "imagens/ADM-q27616.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27617",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia",
   "concursos": [
    "correios"
@@ -309,11 +325,12 @@
    "exeção"
   ],
   "correta": 2,
-  "explicacao": "Exceção escreve-se com xc e ç."
+  "explicacao": "Exceção escreve-se com xc e ç.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27618",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia",
   "concursos": [
    "correios"
@@ -327,11 +344,12 @@
    "privilégio"
   ],
   "correta": 4,
-  "explicacao": "A forma correta é privilégio."
+  "explicacao": "A forma correta é privilégio.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27619",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia",
   "concursos": [
    "correios"
@@ -346,11 +364,12 @@
   ],
   "correta": 1,
   "explicacao": "Análise, síntese e êxito estão corretas.",
-  "imagem": "imagens/ADM-q27619.png"
+  "imagem": "imagens/ADM-q27619.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27620",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia",
   "concursos": [
    "correios"
@@ -364,11 +383,12 @@
    "ascenção"
   ],
   "correta": 3,
-  "explicacao": "Ascensão escreve-se com sc e s."
+  "explicacao": "Ascensão escreve-se com sc e s.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27621",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia",
   "concursos": [
    "correios"
@@ -382,11 +402,12 @@
    "compromiso"
   ],
   "correta": 3,
-  "explicacao": "Compromisso tem ss."
+  "explicacao": "Compromisso tem ss.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27622",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia",
   "concursos": [
    "correios"
@@ -401,11 +422,12 @@
   ],
   "correta": 0,
   "explicacao": "Discrição é qualidade de quem é discreto.",
-  "imagem": "imagens/ADM-q27622.png"
+  "imagem": "imagens/ADM-q27622.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27623",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia",
   "concursos": [
    "correios"
@@ -419,11 +441,12 @@
    "exigênsia"
   ],
   "correta": 0,
-  "explicacao": "Exigência escreve-se com x e g."
+  "explicacao": "Exigência escreve-se com x e g.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27624",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia",
   "concursos": [
    "correios"
@@ -437,11 +460,12 @@
    "trânsito, seção, sessão"
   ],
   "correta": 4,
-  "explicacao": "Trânsito, seção (parte) e sessão (reunião) estão corretas."
+  "explicacao": "Trânsito, seção (parte) e sessão (reunião) estão corretas.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27625",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Acentuação gráfica",
   "concursos": [
    "correios"
@@ -456,11 +480,12 @@
   ],
   "correta": 2,
   "explicacao": "Toda proparoxítona é acentuada.",
-  "imagem": "imagens/ADM-q27625.png"
+  "imagem": "imagens/ADM-q27625.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27626",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Acentuação gráfica",
   "concursos": [
    "correios"
@@ -474,11 +499,12 @@
    "vóce"
   ],
   "correta": 0,
-  "explicacao": "Você é oxítona terminada em e."
+  "explicacao": "Você é oxítona terminada em e.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27627",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Acentuação gráfica",
   "concursos": [
    "correios"
@@ -492,11 +518,12 @@
    "café, jacare, sofá"
   ],
   "correta": 0,
-  "explicacao": "Oxítonas terminadas em a/e/o são acentuadas."
+  "explicacao": "Oxítonas terminadas em a/e/o são acentuadas.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27628",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Acentuação gráfica",
   "concursos": [
    "correios"
@@ -511,11 +538,12 @@
   ],
   "correta": 2,
   "explicacao": "Sa-ú-de: u tônico em hiato é acentuado.",
-  "imagem": "imagens/ADM-q27628.png"
+  "imagem": "imagens/ADM-q27628.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27629",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Acentuação gráfica",
   "concursos": [
    "correios"
@@ -529,11 +557,12 @@
    "lápis"
   ],
   "correta": 2,
-  "explicacao": "Item é paroxítona terminada em m, sem acento."
+  "explicacao": "Item é paroxítona terminada em m, sem acento.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27630",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Acentuação gráfica",
   "concursos": [
    "correios"
@@ -547,11 +576,12 @@
    "substituir a crase"
   ],
   "correta": 2,
-  "explicacao": "Pôde (passado) distingue-se de pode (presente)."
+  "explicacao": "Pôde (passado) distingue-se de pode (presente).",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27631",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "correios"
@@ -566,11 +596,12 @@
   ],
   "correta": 1,
   "explicacao": "Rapidamente modifica o verbo: advérbio de modo.",
-  "imagem": "imagens/ADM-q27631.png"
+  "imagem": "imagens/ADM-q27631.png",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q27632",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "correios"
@@ -584,11 +615,12 @@
    "conjunção"
   ],
   "correta": 0,
-  "explicacao": "Aquelas indica posição: demonstrativo."
+  "explicacao": "Aquelas indica posição: demonstrativo.",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q27633",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "correios"
@@ -602,11 +634,12 @@
    "cardinal"
   ],
   "correta": 4,
-  "explicacao": "Dois indica quantidade exata: cardinal."
+  "explicacao": "Dois indica quantidade exata: cardinal.",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q27634",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "correios"
@@ -621,11 +654,12 @@
   ],
   "correta": 1,
   "explicacao": "Ela é pronome pessoal.",
-  "imagem": "imagens/ADM-q27634.png"
+  "imagem": "imagens/ADM-q27634.png",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q27635",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "correios"
@@ -639,11 +673,12 @@
    "verbo no infinitivo"
   ],
   "correta": 2,
-  "explicacao": "Dedicado caracteriza funcionário."
+  "explicacao": "Dedicado caracteriza funcionário.",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q27636",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "correios"
@@ -657,11 +692,12 @@
    "conjunção adversativa"
   ],
   "correta": 4,
-  "explicacao": "Mas expressa oposição."
+  "explicacao": "Mas expressa oposição.",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q27637",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "correios"
@@ -676,11 +712,12 @@
   ],
   "correta": 4,
   "explicacao": "Amanhã indica tempo.",
-  "imagem": "imagens/ADM-q27637.png"
+  "imagem": "imagens/ADM-q27637.png",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q27638",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "correios"
@@ -694,11 +731,12 @@
    "indefinido"
   ],
   "correta": 2,
-  "explicacao": "Sua indica posse."
+  "explicacao": "Sua indica posse.",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q27639",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Crase",
   "concursos": [
    "correios"
@@ -712,11 +750,12 @@
    "Fui à agência à pé."
   ],
   "correta": 0,
-  "explicacao": "Ir a + a agência = à agência."
+  "explicacao": "Ir a + a agência = à agência.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27640",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Crase",
   "concursos": [
    "correios"
@@ -731,11 +770,12 @@
   ],
   "correta": 4,
   "explicacao": "Referir-se a + a carta exige crase.",
-  "imagem": "imagens/ADM-q27640.png"
+  "imagem": "imagens/ADM-q27640.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27641",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Crase",
   "concursos": [
    "correios"
@@ -749,11 +789,12 @@
    "Entregou o pacote a Maria."
   ],
   "correta": 4,
-  "explicacao": "Antes de nome próprio sem artigo, não há crase."
+  "explicacao": "Antes de nome próprio sem artigo, não há crase.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27642",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Crase",
   "concursos": [
    "correios"
@@ -767,11 +808,12 @@
    "O atendimento é das 8h às 17h."
   ],
   "correta": 4,
-  "explicacao": "De... a + as = às, com paralelismo."
+  "explicacao": "De... a + as = às, com paralelismo.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27643",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Crase",
   "concursos": [
    "correios"
@@ -786,11 +828,12 @@
   ],
   "correta": 2,
   "explicacao": "À medida que expressa proporcionalidade.",
-  "imagem": "imagens/ADM-q27643.png"
+  "imagem": "imagens/ADM-q27643.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27644",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Crase",
   "concursos": [
    "correios"
@@ -804,11 +847,12 @@
    "Ele chegou a conclusão esperada."
   ],
   "correta": 3,
-  "explicacao": "Chegar a + a conclusão = à conclusão."
+  "explicacao": "Chegar a + a conclusão = à conclusão.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27645",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "correios"
@@ -822,11 +866,12 @@
    "encomendas"
   ],
   "correta": 3,
-  "explicacao": "Quem entregou foram os carteiros."
+  "explicacao": "Quem entregou foram os carteiros.",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q27646",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "correios"
@@ -841,11 +886,12 @@
   ],
   "correta": 3,
   "explicacao": "Ontem indica circunstância de tempo.",
-  "imagem": "imagens/ADM-q27646.png"
+  "imagem": "imagens/ADM-q27646.png",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q27647",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "correios"
@@ -859,11 +905,12 @@
    "objeto indireto"
   ],
   "correta": 4,
-  "explicacao": "Entregar algo a alguém: objeto indireto."
+  "explicacao": "Entregar algo a alguém: objeto indireto.",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q27648",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "correios"
@@ -877,11 +924,12 @@
    "sujeito"
   ],
   "correta": 2,
-  "explicacao": "Maria é o interlocutor chamado: vocativo."
+  "explicacao": "Maria é o interlocutor chamado: vocativo.",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q27649",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "correios"
@@ -896,11 +944,12 @@
   ],
   "correta": 2,
   "explicacao": "Explica quem é o diretor: aposto.",
-  "imagem": "imagens/ADM-q27649.png"
+  "imagem": "imagens/ADM-q27649.png",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q27650",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "correios"
@@ -914,11 +963,12 @@
    "oculto determinado"
   ],
   "correta": 1,
-  "explicacao": "Chover, fenômeno da natureza, é impessoal."
+  "explicacao": "Chover, fenômeno da natureza, é impessoal.",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q27651",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "correios"
@@ -932,11 +982,12 @@
    "voz passiva analítica"
   ],
   "correta": 3,
-  "explicacao": "Com verbo transitivo indireto, se indetermina o sujeito."
+  "explicacao": "Com verbo transitivo indireto, se indetermina o sujeito.",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q27652",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "correios"
@@ -951,11 +1002,12 @@
   ],
   "correta": 3,
   "explicacao": "Selos são vendidos: sujeito paciente.",
-  "imagem": "imagens/ADM-q27652.png"
+  "imagem": "imagens/ADM-q27652.png",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q27653",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pontuação",
   "concursos": [
    "correios"
@@ -969,11 +1021,12 @@
    "Maria a carteira nova, chegou cedo."
   ],
   "correta": 2,
-  "explicacao": "O aposto deve ficar entre vírgulas."
+  "explicacao": "O aposto deve ficar entre vírgulas.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27654",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pontuação",
   "concursos": [
    "correios"
@@ -987,11 +1040,12 @@
    "sujeito e verbo"
   ],
   "correta": 4,
-  "explicacao": "Não se separa sujeito do verbo por vírgula."
+  "explicacao": "Não se separa sujeito do verbo por vírgula.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27655",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pontuação",
   "concursos": [
    "correios"
@@ -1006,11 +1060,12 @@
   ],
   "correta": 4,
   "explicacao": "É uma enumeração de objetos.",
-  "imagem": "imagens/ADM-q27655.png"
+  "imagem": "imagens/ADM-q27655.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27656",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pontuação",
   "concursos": [
    "correios"
@@ -1024,11 +1079,12 @@
    "Quando chegou, o carteiro bateu à porta."
   ],
   "correta": 4,
-  "explicacao": "Vírgula após oração adverbial deslocada."
+  "explicacao": "Vírgula após oração adverbial deslocada.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27657",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pontuação",
   "concursos": [
    "correios"
@@ -1042,11 +1098,12 @@
    "indicar plural"
   ],
   "correta": 2,
-  "explicacao": "Dois-pontos introduzem enumeração, fala ou explicação."
+  "explicacao": "Dois-pontos introduzem enumeração, fala ou explicação.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27658",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância",
   "concursos": [
    "correios"
@@ -1061,11 +1118,12 @@
   ],
   "correta": 2,
   "explicacao": "Fazer indicando tempo decorrido é impessoal: faz dois anos.",
-  "imagem": "imagens/ADM-q27658.png"
+  "imagem": "imagens/ADM-q27658.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27659",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância",
   "concursos": [
    "correios"
@@ -1079,11 +1137,12 @@
    "Havia muitos pacotes na agência."
   ],
   "correta": 4,
-  "explicacao": "Haver com sentido de existir é impessoal."
+  "explicacao": "Haver com sentido de existir é impessoal.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27660",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância",
   "concursos": [
    "correios"
@@ -1097,11 +1156,12 @@
    "Os funcionários e as funcionárias foi elogiado."
   ],
   "correta": 2,
-  "explicacao": "Sujeito composto com gêneros distintos: masculino plural."
+  "explicacao": "Sujeito composto com gêneros distintos: masculino plural.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27661",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância",
   "concursos": [
    "correios"
@@ -1116,11 +1176,12 @@
   ],
   "correta": 2,
   "explicacao": "Sem artigo, usa-se proibido invariável; com artigo, proibida.",
-  "imagem": "imagens/ADM-q27661.png"
+  "imagem": "imagens/ADM-q27661.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27662",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância",
   "concursos": [
    "correios"
@@ -1134,11 +1195,12 @@
    "Mais de um carteiro faltou."
   ],
   "correta": 4,
-  "explicacao": "Com mais de um, verbo no singular."
+  "explicacao": "Com mais de um, verbo no singular.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27663",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Regência",
   "concursos": [
    "correios"
@@ -1152,11 +1214,12 @@
    "Ele assistiu o filme ontem."
   ],
   "correta": 2,
-  "explicacao": "Assistir (presenciar) pede a: assistiu ao filme."
+  "explicacao": "Assistir (presenciar) pede a: assistiu ao filme.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27664",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Regência",
   "concursos": [
    "correios"
@@ -1171,11 +1234,12 @@
   ],
   "correta": 0,
   "explicacao": "Preferir pede a, sem mais/do que.",
-  "imagem": "imagens/ADM-q27664.png"
+  "imagem": "imagens/ADM-q27664.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27665",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Regência",
   "concursos": [
    "correios"
@@ -1189,11 +1253,12 @@
    "Ele chegou com a agência cedo."
   ],
   "correta": 3,
-  "explicacao": "Chegar a lugar: chegou à agência."
+  "explicacao": "Chegar a lugar: chegou à agência.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27666",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Regência",
   "concursos": [
    "correios"
@@ -1207,11 +1272,12 @@
    "O funcionário obedeceu às normas."
   ],
   "correta": 4,
-  "explicacao": "Obedecer é transitivo indireto: às normas."
+  "explicacao": "Obedecer é transitivo indireto: às normas.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27667",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Significação das palavras",
   "concursos": [
    "correios"
@@ -1226,11 +1292,12 @@
   ],
   "correta": 2,
   "explicacao": "Podem ter sentido semelhante.",
-  "imagem": "imagens/ADM-q27667.png"
+  "imagem": "imagens/ADM-q27667.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27668",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Significação das palavras",
   "concursos": [
    "correios"
@@ -1244,11 +1311,12 @@
    "sinônimas"
   ],
   "correta": 1,
-  "explicacao": "Grafia e som parecidos, sentidos diferentes: parônimas."
+  "explicacao": "Grafia e som parecidos, sentidos diferentes: parônimas.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27669",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Redação oficial",
   "concursos": [
    "correios"
@@ -1262,11 +1330,12 @@
    "informal e humorístico"
   ],
   "correta": 1,
-  "explicacao": "Redação oficial exige clareza, impessoalidade e objetividade."
+  "explicacao": "Redação oficial exige clareza, impessoalidade e objetividade.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27670",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Redação oficial",
   "concursos": [
    "correios"
@@ -1281,7 +1350,8 @@
   ],
   "correta": 0,
   "explicacao": "Atenciosamente é para igual/inferior hierarquia; respeitosamente, para superior.",
-  "imagem": "imagens/ADM-q27670.png"
+  "imagem": "imagens/ADM-q27670.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q27671",
@@ -1299,7 +1369,8 @@
    "12"
   ],
   "correta": 4,
-  "explicacao": "O maior divisor comum de 48 e 36 é 12."
+  "explicacao": "O maior divisor comum de 48 e 36 é 12.",
+  "termos": ""
  },
  {
   "id": "q27672",
@@ -1317,7 +1388,8 @@
    "13"
   ],
   "correta": 1,
-  "explicacao": "O maior divisor comum de 60 e 45 é 15."
+  "explicacao": "O maior divisor comum de 60 e 45 é 15.",
+  "termos": ""
  },
  {
   "id": "q27673",
@@ -1336,7 +1408,8 @@
   ],
   "correta": 1,
   "explicacao": "O maior divisor comum de 72 e 54 é 18.",
-  "imagem": "imagens/ADM-q27673.png"
+  "imagem": "imagens/ADM-q27673.png",
+  "termos": ""
  },
  {
   "id": "q27674",
@@ -1354,7 +1427,8 @@
    "32"
   ],
   "correta": 1,
-  "explicacao": "O maior divisor comum de 90 e 60 é 30."
+  "explicacao": "O maior divisor comum de 90 e 60 é 30.",
+  "termos": ""
  },
  {
   "id": "q27675",
@@ -1372,7 +1446,8 @@
    "56"
   ],
   "correta": 3,
-  "explicacao": "O maior divisor comum de 84 e 56 é 28."
+  "explicacao": "O maior divisor comum de 84 e 56 é 28.",
+  "termos": ""
  },
  {
   "id": "q27676",
@@ -1391,7 +1466,8 @@
   ],
   "correta": 3,
   "explicacao": "O maior divisor comum de 120 e 80 é 40.",
-  "imagem": "imagens/ADM-q27676.png"
+  "imagem": "imagens/ADM-q27676.png",
+  "termos": ""
  },
  {
   "id": "q27677",
@@ -1409,7 +1485,8 @@
    "170"
   ],
   "correta": 3,
-  "explicacao": "3/4 de 240 = 180."
+  "explicacao": "3/4 de 240 = 180.",
+  "termos": ""
  },
  {
   "id": "q27678",
@@ -1427,7 +1504,8 @@
    "210"
   ],
   "correta": 1,
-  "explicacao": "2/5 de 350 = 140."
+  "explicacao": "2/5 de 350 = 140.",
+  "termos": ""
  },
  {
   "id": "q27679",
@@ -1446,7 +1524,8 @@
   ],
   "correta": 1,
   "explicacao": "5/8 de 400 = 250.",
-  "imagem": "imagens/ADM-q27679.png"
+  "imagem": "imagens/ADM-q27679.png",
+  "termos": ""
  },
  {
   "id": "q27680",
@@ -1464,7 +1543,8 @@
    "180"
   ],
   "correta": 1,
-  "explicacao": "7/10 de 600 = 420."
+  "explicacao": "7/10 de 600 = 420.",
+  "termos": ""
  },
  {
   "id": "q27681",
@@ -1482,7 +1562,8 @@
    "220"
   ],
   "correta": 3,
-  "explicacao": "4/9 de 450 = 200."
+  "explicacao": "4/9 de 450 = 200.",
+  "termos": ""
  },
  {
   "id": "q27682",
@@ -1501,7 +1582,8 @@
   ],
   "correta": 0,
   "explicacao": "5/6 de 720 = 600.",
-  "imagem": "imagens/ADM-q27682.png"
+  "imagem": "imagens/ADM-q27682.png",
+  "termos": ""
  },
  {
   "id": "q27683",
@@ -1519,7 +1601,8 @@
    "1990"
   ],
   "correta": 1,
-  "explicacao": "Proporção direta: 50×40 = 2000."
+  "explicacao": "Proporção direta: 50×40 = 2000.",
+  "termos": "Razão, proporção e porcentagem"
  },
  {
   "id": "q27684",
@@ -1537,7 +1620,8 @@
    "2440"
   ],
   "correta": 2,
-  "explicacao": "Proporção direta: 70×35 = 2450."
+  "explicacao": "Proporção direta: 70×35 = 2450.",
+  "termos": "Razão, proporção e porcentagem"
  },
  {
   "id": "q27685",
@@ -1556,7 +1640,8 @@
   ],
   "correta": 4,
   "explicacao": "Proporção direta: 90×72 = 6480.",
-  "imagem": "imagens/ADM-q27685.png"
+  "imagem": "imagens/ADM-q27685.png",
+  "termos": "Razão, proporção e porcentagem"
  },
  {
   "id": "q27686",
@@ -1574,7 +1659,8 @@
    "4810"
   ],
   "correta": 3,
-  "explicacao": "Proporção direta: 80×60 = 4800."
+  "explicacao": "Proporção direta: 80×60 = 4800.",
+  "termos": "Razão, proporção e porcentagem"
  },
  {
   "id": "q27687",
@@ -1592,7 +1678,8 @@
    "9890"
   ],
   "correta": 0,
-  "explicacao": "Proporção direta: 110×90 = 9900."
+  "explicacao": "Proporção direta: 110×90 = 9900.",
+  "termos": "Razão, proporção e porcentagem"
  },
  {
   "id": "q27688",
@@ -1611,7 +1698,8 @@
   ],
   "correta": 1,
   "explicacao": "Proporção direta: 120×84 = 10080.",
-  "imagem": "imagens/ADM-q27688.png"
+  "imagem": "imagens/ADM-q27688.png",
+  "termos": "Razão, proporção e porcentagem"
  },
  {
   "id": "q27689",
@@ -1629,7 +1717,8 @@
    "35"
   ],
   "correta": 1,
-  "explicacao": "15% de 200 = 30."
+  "explicacao": "15% de 200 = 30.",
+  "termos": ""
  },
  {
   "id": "q27690",
@@ -1647,7 +1736,8 @@
    "75"
   ],
   "correta": 2,
-  "explicacao": "20% de 350 = 70."
+  "explicacao": "20% de 350 = 70.",
+  "termos": ""
  },
  {
   "id": "q27691",
@@ -1666,7 +1756,8 @@
   ],
   "correta": 4,
   "explicacao": "25% de 480 = 120.",
-  "imagem": "imagens/ADM-q27691.png"
+  "imagem": "imagens/ADM-q27691.png",
+  "termos": ""
  },
  {
   "id": "q27692",
@@ -1684,7 +1775,8 @@
    "67"
   ],
   "correta": 1,
-  "explicacao": "12% de 600 = 72."
+  "explicacao": "12% de 600 = 72.",
+  "termos": ""
  },
  {
   "id": "q27693",
@@ -1702,7 +1794,8 @@
    "60"
   ],
   "correta": 4,
-  "explicacao": "8% de 750 = 60."
+  "explicacao": "8% de 750 = 60.",
+  "termos": ""
  },
  {
   "id": "q27694",
@@ -1721,12 +1814,13 @@
   ],
   "correta": 4,
   "explicacao": "30% de 900 = 270.",
-  "imagem": "imagens/ADM-q27694.png"
+  "imagem": "imagens/ADM-q27694.png",
+  "termos": ""
  },
  {
   "id": "q27695",
   "materia": "Matemática",
-  "assunto": "Juros simples",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "correios"
   ],
@@ -1739,12 +1833,13 @@
    "R$ 1120,00"
   ],
   "correta": 0,
-  "explicacao": "J = 1000×2%×6 = R$ 120,00."
+  "explicacao": "J = 1000×2%×6 = R$ 120,00.",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros"
  },
  {
   "id": "q27696",
   "materia": "Matemática",
-  "assunto": "Juros simples",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "correios"
   ],
@@ -1757,12 +1852,13 @@
    "R$ 140,00"
   ],
   "correta": 0,
-  "explicacao": "J = 1500×1,5%×8 = R$ 180,00."
+  "explicacao": "J = 1500×1,5%×8 = R$ 180,00.",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros"
  },
  {
   "id": "q27697",
   "materia": "Matemática",
-  "assunto": "Juros simples",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "correios"
   ],
@@ -1776,12 +1872,13 @@
   ],
   "correta": 2,
   "explicacao": "J = 2000×3%×4 = R$ 240,00.",
-  "imagem": "imagens/ADM-q27697.png"
+  "imagem": "imagens/ADM-q27697.png",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros"
  },
  {
   "id": "q27698",
   "materia": "Matemática",
-  "assunto": "Juros simples",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "correios"
   ],
@@ -1794,12 +1891,13 @@
    "R$ 250,00"
   ],
   "correta": 3,
-  "explicacao": "J = 800×2,5%×10 = R$ 200,00."
+  "explicacao": "J = 800×2,5%×10 = R$ 200,00.",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros"
  },
  {
   "id": "q27699",
   "materia": "Matemática",
-  "assunto": "Juros simples",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "correios"
   ],
@@ -1812,12 +1910,13 @@
    "R$ 104,00"
   ],
   "correta": 0,
-  "explicacao": "J = 1200×1%×12 = R$ 144,00."
+  "explicacao": "J = 1200×1%×12 = R$ 144,00.",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros"
  },
  {
   "id": "q27700",
   "materia": "Matemática",
-  "assunto": "Juros simples",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "correios"
   ],
@@ -1831,7 +1930,8 @@
   ],
   "correta": 3,
   "explicacao": "J = 2500×2%×5 = R$ 250,00.",
-  "imagem": "imagens/ADM-q27700.png"
+  "imagem": "imagens/ADM-q27700.png",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros"
  },
  {
   "id": "q27701",
@@ -1849,7 +1949,8 @@
    "35"
   ],
   "correta": 2,
-  "explicacao": "3,5×1000 = 3500 m."
+  "explicacao": "3,5×1000 = 3500 m.",
+  "termos": ""
  },
  {
   "id": "q27702",
@@ -1867,7 +1968,8 @@
    "24"
   ],
   "correta": 1,
-  "explicacao": "2,4×1000 = 2400 g."
+  "explicacao": "2,4×1000 = 2400 g.",
+  "termos": ""
  },
  {
   "id": "q27703",
@@ -1886,7 +1988,8 @@
   ],
   "correta": 3,
   "explicacao": "60+45 = 105 min.",
-  "imagem": "imagens/ADM-q27703.png"
+  "imagem": "imagens/ADM-q27703.png",
+  "termos": ""
  },
  {
   "id": "q27704",
@@ -1904,7 +2007,8 @@
    "1750"
   ],
   "correta": 2,
-  "explicacao": "1,75×100 = 175 cm."
+  "explicacao": "1,75×100 = 175 cm.",
+  "termos": ""
  },
  {
   "id": "q27705",
@@ -1922,7 +2026,8 @@
    "8"
   ],
   "correta": 3,
-  "explicacao": "0,8×1000 = 800 mL."
+  "explicacao": "0,8×1000 = 800 mL.",
+  "termos": ""
  },
  {
   "id": "q27706",
@@ -1941,12 +2046,13 @@
   ],
   "correta": 3,
   "explicacao": "12000−7500 = 4500 m.",
-  "imagem": "imagens/ADM-q27706.png"
+  "imagem": "imagens/ADM-q27706.png",
+  "termos": ""
  },
  {
   "id": "q27707",
   "materia": "Matemática",
-  "assunto": "Geometria básica",
+  "assunto": "Geometria",
   "concursos": [
    "correios"
   ],
@@ -1959,12 +2065,13 @@
    "12"
   ],
   "correta": 2,
-  "explicacao": "Área do quadrado: 6² = 36 cm²."
+  "explicacao": "Área do quadrado: 6² = 36 cm².",
+  "termos": "Geometria básica"
  },
  {
   "id": "q27708",
   "materia": "Matemática",
-  "assunto": "Geometria básica",
+  "assunto": "Geometria",
   "concursos": [
    "correios"
   ],
@@ -1977,12 +2084,13 @@
    "32"
   ],
   "correta": 2,
-  "explicacao": "Área do quadrado: 8² = 64 cm²."
+  "explicacao": "Área do quadrado: 8² = 64 cm².",
+  "termos": "Geometria básica"
  },
  {
   "id": "q27709",
   "materia": "Matemática",
-  "assunto": "Geometria básica",
+  "assunto": "Geometria",
   "concursos": [
    "correios"
   ],
@@ -1996,12 +2104,13 @@
   ],
   "correta": 4,
   "explicacao": "Área do quadrado: 9² = 81 cm².",
-  "imagem": "imagens/ADM-q27709.png"
+  "imagem": "imagens/ADM-q27709.png",
+  "termos": "Geometria básica"
  },
  {
   "id": "q27710",
   "materia": "Matemática",
-  "assunto": "Geometria básica",
+  "assunto": "Geometria",
   "concursos": [
    "correios"
   ],
@@ -2014,12 +2123,13 @@
    "24"
   ],
   "correta": 2,
-  "explicacao": "Área do quadrado: 12² = 144 cm²."
+  "explicacao": "Área do quadrado: 12² = 144 cm².",
+  "termos": "Geometria básica"
  },
  {
   "id": "q27711",
   "materia": "Matemática",
-  "assunto": "Geometria básica",
+  "assunto": "Geometria",
   "concursos": [
    "correios"
   ],
@@ -2032,12 +2142,13 @@
    "225"
   ],
   "correta": 4,
-  "explicacao": "Área do quadrado: 15² = 225 cm²."
+  "explicacao": "Área do quadrado: 15² = 225 cm².",
+  "termos": "Geometria básica"
  },
  {
   "id": "q27712",
   "materia": "Matemática",
-  "assunto": "Geometria básica",
+  "assunto": "Geometria",
   "concursos": [
    "correios"
   ],
@@ -2051,7 +2162,8 @@
   ],
   "correta": 2,
   "explicacao": "Área do quadrado: 20² = 400 cm².",
-  "imagem": "imagens/ADM-q27712.png"
+  "imagem": "imagens/ADM-q27712.png",
+  "termos": "Geometria básica"
  },
  {
   "id": "q27713",
@@ -2069,7 +2181,8 @@
    "25"
   ],
   "correta": 4,
-  "explicacao": "Soma 100 ÷ 4 = 25."
+  "explicacao": "Soma 100 ÷ 4 = 25.",
+  "termos": ""
  },
  {
   "id": "q27714",
@@ -2087,7 +2200,8 @@
    "19"
   ],
   "correta": 2,
-  "explicacao": "Soma 84 ÷ 4 = 21."
+  "explicacao": "Soma 84 ÷ 4 = 21.",
+  "termos": ""
  },
  {
   "id": "q27715",
@@ -2106,7 +2220,8 @@
   ],
   "correta": 4,
   "explicacao": "Soma 120 ÷ 4 = 30.",
-  "imagem": "imagens/ADM-q27715.png"
+  "imagem": "imagens/ADM-q27715.png",
+  "termos": ""
  },
  {
   "id": "q27716",
@@ -2124,7 +2239,8 @@
    "22"
   ],
   "correta": 2,
-  "explicacao": "Soma 80 ÷ 4 = 20."
+  "explicacao": "Soma 80 ÷ 4 = 20.",
+  "termos": ""
  },
  {
   "id": "q27717",
@@ -2142,7 +2258,8 @@
    "140"
   ],
   "correta": 2,
-  "explicacao": "Soma 140 ÷ 4 = 35."
+  "explicacao": "Soma 140 ÷ 4 = 35.",
+  "termos": ""
  },
  {
   "id": "q27718",
@@ -2161,7 +2278,8 @@
   ],
   "correta": 2,
   "explicacao": "Soma 98 ÷ 4 = 24.",
-  "imagem": "imagens/ADM-q27718.png"
+  "imagem": "imagens/ADM-q27718.png",
+  "termos": ""
  },
  {
   "id": "q27719",
@@ -2179,7 +2297,8 @@
    "126"
   ],
   "correta": 2,
-  "explicacao": "125+48−37 = 136."
+  "explicacao": "125+48−37 = 136.",
+  "termos": ""
  },
  {
   "id": "q27720",
@@ -2197,7 +2316,8 @@
    "268"
   ],
   "correta": 3,
-  "explicacao": "240+96−58 = 278."
+  "explicacao": "240+96−58 = 278.",
+  "termos": ""
  },
  {
   "id": "q27721",
@@ -2216,7 +2336,8 @@
   ],
   "correta": 4,
   "explicacao": "315+127−84 = 358.",
-  "imagem": "imagens/ADM-q27721.png"
+  "imagem": "imagens/ADM-q27721.png",
+  "termos": ""
  },
  {
   "id": "q27722",
@@ -2234,7 +2355,8 @@
    "509"
   ],
   "correta": 4,
-  "explicacao": "420+185−96 = 509."
+  "explicacao": "420+185−96 = 509.",
+  "termos": ""
  },
  {
   "id": "q27723",
@@ -2252,7 +2374,8 @@
    "686"
   ],
   "correta": 1,
-  "explicacao": "560+238−122 = 676."
+  "explicacao": "560+238−122 = 676.",
+  "termos": ""
  },
  {
   "id": "q27724",
@@ -2271,7 +2394,8 @@
   ],
   "correta": 3,
   "explicacao": "730+315−167 = 878.",
-  "imagem": "imagens/ADM-q27724.png"
+  "imagem": "imagens/ADM-q27724.png",
+  "termos": ""
  },
  {
   "id": "q27725",
@@ -2289,7 +2413,8 @@
    "180"
   ],
   "correta": 3,
-  "explicacao": "Velocidade 30 km/h; em 5 h, 150 km."
+  "explicacao": "Velocidade 30 km/h; em 5 h, 150 km.",
+  "termos": "Razão, proporção e porcentagem"
  },
  {
   "id": "q27726",
@@ -2307,7 +2432,8 @@
    "240"
   ],
   "correta": 0,
-  "explicacao": "Velocidade 30 km/h; em 7 h, 210 km."
+  "explicacao": "Velocidade 30 km/h; em 7 h, 210 km.",
+  "termos": "Razão, proporção e porcentagem"
  },
  {
   "id": "q27727",
@@ -2326,7 +2452,8 @@
   ],
   "correta": 0,
   "explicacao": "Velocidade 30 km/h; em 6 h, 180 km.",
-  "imagem": "imagens/ADM-q27727.png"
+  "imagem": "imagens/ADM-q27727.png",
+  "termos": "Razão, proporção e porcentagem"
  },
  {
   "id": "q27728",
@@ -2344,7 +2471,8 @@
    "250"
   ],
   "correta": 3,
-  "explicacao": "Velocidade 30 km/h; em 8 h, 240 km."
+  "explicacao": "Velocidade 30 km/h; em 8 h, 240 km.",
+  "termos": "Razão, proporção e porcentagem"
  },
  {
   "id": "q27729",
@@ -2362,7 +2490,8 @@
    "89"
   ],
   "correta": 0,
-  "explicacao": "Velocidade 40 km/h; em 9 h, 360 km."
+  "explicacao": "Velocidade 40 km/h; em 9 h, 360 km.",
+  "termos": "Razão, proporção e porcentagem"
  },
  {
   "id": "q27730",
@@ -2381,11 +2510,12 @@
   ],
   "correta": 3,
   "explicacao": "Velocidade 40 km/h; em 10 h, 400 km.",
-  "imagem": "imagens/ADM-q27730.png"
+  "imagem": "imagens/ADM-q27730.png",
+  "termos": "Razão, proporção e porcentagem"
  },
  {
   "id": "q27731",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Internet e navegação",
   "concursos": [
    "correios"
@@ -2399,11 +2529,12 @@
    "Tipo de impressora"
   ],
   "correta": 1,
-  "explicacao": "URL é o endereço de páginas e recursos na web."
+  "explicacao": "URL é o endereço de páginas e recursos na web.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27732",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Internet e navegação",
   "concursos": [
    "correios"
@@ -2417,11 +2548,12 @@
    "apagar o histórico"
   ],
   "correta": 1,
-  "explicacao": "Ctrl+T abre nova aba/guia."
+  "explicacao": "Ctrl+T abre nova aba/guia.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27733",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Internet e navegação",
   "concursos": [
    "correios"
@@ -2436,11 +2568,12 @@
   ],
   "correta": 4,
   "explicacao": "HTTPS usa criptografia TLS.",
-  "imagem": "imagens/ADM-q27733.png"
+  "imagem": "imagens/ADM-q27733.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27734",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Internet e navegação",
   "concursos": [
    "correios"
@@ -2454,11 +2587,12 @@
    "a frase sem espaços"
   ],
   "correta": 1,
-  "explicacao": "Aspas buscam a expressão exata."
+  "explicacao": "Aspas buscam a expressão exata.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27735",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Internet e navegação",
   "concursos": [
    "correios"
@@ -2472,11 +2606,12 @@
    "Um vírus de computador"
   ],
   "correta": 3,
-  "explicacao": "Cookies guardam preferências e sessões."
+  "explicacao": "Cookies guardam preferências e sessões.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27736",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Internet e navegação",
   "concursos": [
    "correios"
@@ -2491,11 +2626,12 @@
   ],
   "correta": 0,
   "explicacao": "Histórico lista páginas visitadas.",
-  "imagem": "imagens/ADM-q27736.png"
+  "imagem": "imagens/ADM-q27736.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27737",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Internet e navegação",
   "concursos": [
    "correios"
@@ -2509,11 +2645,12 @@
    "baixar um arquivo para o computador"
   ],
   "correta": 4,
-  "explicacao": "Download é baixar/receber arquivo."
+  "explicacao": "Download é baixar/receber arquivo.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27738",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Internet e navegação",
   "concursos": [
    "correios"
@@ -2527,11 +2664,12 @@
    "limpar a lixeira"
   ],
   "correta": 3,
-  "explicacao": "Upload é enviar arquivo."
+  "explicacao": "Upload é enviar arquivo.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27739",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Correio eletrônico",
   "concursos": [
    "correios"
@@ -2546,11 +2684,12 @@
   ],
   "correta": 0,
   "explicacao": "Cc é cópia para outros destinatários.",
-  "imagem": "imagens/ADM-q27739.png"
+  "imagem": "imagens/ADM-q27739.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27740",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Correio eletrônico",
   "concursos": [
    "correios"
@@ -2564,11 +2703,12 @@
    "aumentar o tamanho do anexo"
   ],
   "correta": 2,
-  "explicacao": "Cco oculta os destinatários em cópia."
+  "explicacao": "Cco oculta os destinatários em cópia.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27741",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Correio eletrônico",
   "concursos": [
    "correios"
@@ -2582,11 +2722,12 @@
    "um arquivo enviado junto com a mensagem"
   ],
   "correta": 4,
-  "explicacao": "Anexo é arquivo junto ao e-mail."
+  "explicacao": "Anexo é arquivo junto ao e-mail.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27742",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Correio eletrônico",
   "concursos": [
    "correios"
@@ -2601,11 +2742,12 @@
   ],
   "correta": 4,
   "explicacao": "Phishing tenta roubar dados com engano.",
-  "imagem": "imagens/ADM-q27742.png"
+  "imagem": "imagens/ADM-q27742.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27743",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Correio eletrônico",
   "concursos": [
    "correios"
@@ -2619,11 +2761,12 @@
    "e-mail importante do chefe"
   ],
   "correta": 1,
-  "explicacao": "Spam é mensagem indesejada em massa."
+  "explicacao": "Spam é mensagem indesejada em massa.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27744",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Segurança da informação",
   "concursos": [
    "correios"
@@ -2637,11 +2780,12 @@
    "aumentar a velocidade da internet"
   ],
   "correta": 1,
-  "explicacao": "Antivírus combate malware."
+  "explicacao": "Antivírus combate malware.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27745",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Segurança da informação",
   "concursos": [
    "correios"
@@ -2656,11 +2800,12 @@
   ],
   "correta": 2,
   "explicacao": "Firewall filtra tráfego de rede.",
-  "imagem": "imagens/ADM-q27745.png"
+  "imagem": "imagens/ADM-q27745.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27746",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Segurança da informação",
   "concursos": [
    "correios"
@@ -2674,11 +2819,12 @@
    "apenas a data de nascimento"
   ],
   "correta": 2,
-  "explicacao": "Senhas longas e variadas são mais fortes."
+  "explicacao": "Senhas longas e variadas são mais fortes.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27747",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Segurança da informação",
   "concursos": [
    "correios"
@@ -2692,11 +2838,12 @@
    "dispensa o antivírus"
   ],
   "correta": 3,
-  "explicacao": "Dois fatores exigem verificação adicional."
+  "explicacao": "Dois fatores exigem verificação adicional.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27748",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Segurança da informação",
   "concursos": [
    "correios"
@@ -2711,11 +2858,12 @@
   ],
   "correta": 1,
   "explicacao": "Backup é cópia para recuperação.",
-  "imagem": "imagens/ADM-q27748.png"
+  "imagem": "imagens/ADM-q27748.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27749",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Segurança da informação",
   "concursos": [
    "correios"
@@ -2729,12 +2877,13 @@
    "software malicioso"
   ],
   "correta": 4,
-  "explicacao": "Malware é software com intenção maliciosa."
+  "explicacao": "Malware é software com intenção maliciosa.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27750",
-  "materia": "Noções de Informática",
-  "assunto": "Sistema operacional e software",
+  "materia": "Informática",
+  "assunto": "Sistemas operacionais",
   "concursos": [
    "correios"
   ],
@@ -2747,12 +2896,13 @@
    "Google Chrome"
   ],
   "correta": 1,
-  "explicacao": "Windows é sistema operacional."
+  "explicacao": "Windows é sistema operacional.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
  {
   "id": "q27751",
-  "materia": "Noções de Informática",
-  "assunto": "Sistema operacional e software",
+  "materia": "Informática",
+  "assunto": "Sistemas operacionais",
   "concursos": [
    "correios"
   ],
@@ -2766,12 +2916,13 @@
   ],
   "correta": 0,
   "explicacao": "Hardware é a parte física.",
-  "imagem": "imagens/ADM-q27751.png"
+  "imagem": "imagens/ADM-q27751.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
  {
   "id": "q27752",
-  "materia": "Noções de Informática",
-  "assunto": "Sistema operacional e software",
+  "materia": "Informática",
+  "assunto": "Sistemas operacionais",
   "concursos": [
    "correios"
   ],
@@ -2784,12 +2935,13 @@
    "programas e aplicativos"
   ],
   "correta": 4,
-  "explicacao": "Software são os programas."
+  "explicacao": "Software são os programas.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
  {
   "id": "q27753",
-  "materia": "Noções de Informática",
-  "assunto": "Sistema operacional e software",
+  "materia": "Informática",
+  "assunto": "Sistemas operacionais",
   "concursos": [
    "correios"
   ],
@@ -2802,12 +2954,13 @@
    "armazenar dados temporários em uso"
   ],
   "correta": 4,
-  "explicacao": "RAM é memória temporária de trabalho."
+  "explicacao": "RAM é memória temporária de trabalho.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
  {
   "id": "q27754",
-  "materia": "Noções de Informática",
-  "assunto": "Sistema operacional e software",
+  "materia": "Informática",
+  "assunto": "Sistemas operacionais",
   "concursos": [
    "correios"
   ],
@@ -2821,12 +2974,13 @@
   ],
   "correta": 0,
   "explicacao": "Pendrive armazena arquivos.",
-  "imagem": "imagens/ADM-q27754.png"
+  "imagem": "imagens/ADM-q27754.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
  {
   "id": "q27755",
-  "materia": "Noções de Informática",
-  "assunto": "Sistema operacional e software",
+  "materia": "Informática",
+  "assunto": "Sistemas operacionais",
   "concursos": [
    "correios"
   ],
@@ -2839,12 +2993,13 @@
    "programa executável"
   ],
   "correta": 1,
-  "explicacao": "PDF é formato de documento."
+  "explicacao": "PDF é formato de documento.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
  {
   "id": "q27756",
-  "materia": "Noções de Informática",
-  "assunto": "Sistema operacional e software",
+  "materia": "Informática",
+  "assunto": "Sistemas operacionais",
   "concursos": [
    "correios"
   ],
@@ -2857,12 +3012,13 @@
    "apresentação de slides"
   ],
   "correta": 3,
-  "explicacao": "XLSX é planilha do Excel."
+  "explicacao": "XLSX é planilha do Excel.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
  {
   "id": "q27757",
-  "materia": "Noções de Informática",
-  "assunto": "Sistema operacional e software",
+  "materia": "Informática",
+  "assunto": "Sistemas operacionais",
   "concursos": [
    "correios"
   ],
@@ -2876,11 +3032,12 @@
   ],
   "correta": 0,
   "explicacao": "DOCX é documento do Word.",
-  "imagem": "imagens/ADM-q27757.png"
+  "imagem": "imagens/ADM-q27757.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
  {
   "id": "q27758",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Editores e Office",
   "concursos": [
    "correios"
@@ -2894,11 +3051,12 @@
    "itálico"
   ],
   "correta": 3,
-  "explicacao": "Ctrl+B = negrito (bold)."
+  "explicacao": "Ctrl+B = negrito (bold).",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27759",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Editores e Office",
   "concursos": [
    "correios"
@@ -2912,11 +3070,12 @@
    ":"
   ],
   "correta": 1,
-  "explicacao": "Fórmulas começam com sinal de igual."
+  "explicacao": "Fórmulas começam com sinal de igual.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27760",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Editores e Office",
   "concursos": [
    "correios"
@@ -2931,11 +3090,12 @@
   ],
   "correta": 4,
   "explicacao": "SOMA adiciona valores.",
-  "imagem": "imagens/ADM-q27760.png"
+  "imagem": "imagens/ADM-q27760.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27761",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Editores e Office",
   "concursos": [
    "correios"
@@ -2949,11 +3109,12 @@
    "planilha"
   ],
   "correta": 1,
-  "explicacao": "Páginas do PowerPoint são slides."
+  "explicacao": "Páginas do PowerPoint são slides.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27762",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Editores e Office",
   "concursos": [
    "correios"
@@ -2967,11 +3128,12 @@
    "desfazer"
   ],
   "correta": 0,
-  "explicacao": "Ctrl+C copia a seleção."
+  "explicacao": "Ctrl+C copia a seleção.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27763",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Editores e Office",
   "concursos": [
    "correios"
@@ -2986,11 +3148,12 @@
   ],
   "correta": 0,
   "explicacao": "Ctrl+V cola o conteúdo copiado.",
-  "imagem": "imagens/ADM-q27763.png"
+  "imagem": "imagens/ADM-q27763.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27764",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Editores e Office",
   "concursos": [
    "correios"
@@ -3004,11 +3167,12 @@
    "salvar o arquivo"
   ],
   "correta": 3,
-  "explicacao": "Ctrl+Z desfaz."
+  "explicacao": "Ctrl+Z desfaz.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27765",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Editores e Office",
   "concursos": [
    "correios"
@@ -3022,11 +3186,12 @@
    "imprimir"
   ],
   "correta": 3,
-  "explicacao": "Ctrl+S salva (save)."
+  "explicacao": "Ctrl+S salva (save).",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27766",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Redes e dispositivos",
   "concursos": [
    "correios"
@@ -3041,11 +3206,12 @@
   ],
   "correta": 2,
   "explicacao": "Wi-Fi conecta sem fio.",
-  "imagem": "imagens/ADM-q27766.png"
+  "imagem": "imagens/ADM-q27766.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27767",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Redes e dispositivos",
   "concursos": [
    "correios"
@@ -3059,11 +3225,12 @@
    "distribuir a conexão de rede entre dispositivos"
   ],
   "correta": 4,
-  "explicacao": "Roteador distribui a rede."
+  "explicacao": "Roteador distribui a rede.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27768",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Redes e dispositivos",
   "concursos": [
    "correios"
@@ -3077,11 +3244,12 @@
    "processamento"
   ],
   "correta": 2,
-  "explicacao": "Mouse e teclado enviam dados ao computador."
+  "explicacao": "Mouse e teclado enviam dados ao computador.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27769",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Redes e dispositivos",
   "concursos": [
    "correios"
@@ -3096,11 +3264,12 @@
   ],
   "correta": 1,
   "explicacao": "Monitor exibe informações: saída.",
-  "imagem": "imagens/ADM-q27769.png"
+  "imagem": "imagens/ADM-q27769.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27770",
-  "materia": "Noções de Informática",
+  "materia": "Informática",
   "assunto": "Redes e dispositivos",
   "concursos": [
    "correios"
@@ -3114,11 +3283,12 @@
    "um programa antivírus"
   ],
   "correta": 1,
-  "explicacao": "Nuvem é serviço via internet."
+  "explicacao": "Nuvem é serviço via internet.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q27771",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Cartografia",
   "concursos": [
    "correios"
@@ -3132,11 +3302,12 @@
    "a escala numérica"
   ],
   "correta": 3,
-  "explicacao": "Rosa dos ventos orienta pelos pontos cardeais."
+  "explicacao": "Rosa dos ventos orienta pelos pontos cardeais.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
   "id": "q27772",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Cartografia",
   "concursos": [
    "correios"
@@ -3151,11 +3322,12 @@
   ],
   "correta": 0,
   "explicacao": "Cardeais: N, S, L (E) e O.",
-  "imagem": "imagens/ADM-q27772.png"
+  "imagem": "imagens/ADM-q27772.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
   "id": "q27773",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Cartografia",
   "concursos": [
    "correios"
@@ -3169,11 +3341,12 @@
    "100 m no terreno"
   ],
   "correta": 3,
-  "explicacao": "100.000 cm = 1.000 m = 1 km."
+  "explicacao": "100.000 cm = 1.000 m = 1 km.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
   "id": "q27774",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Cartografia",
   "concursos": [
    "correios"
@@ -3187,11 +3360,12 @@
    "listar os autores"
   ],
   "correta": 3,
-  "explicacao": "Legenda decodifica símbolos."
+  "explicacao": "Legenda decodifica símbolos.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
   "id": "q27775",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Cartografia",
   "concursos": [
    "correios"
@@ -3206,11 +3380,12 @@
   ],
   "correta": 3,
   "explicacao": "Latitude mede-se a partir do Equador.",
-  "imagem": "imagens/ADM-q27775.png"
+  "imagem": "imagens/ADM-q27775.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
   "id": "q27776",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Cartografia",
   "concursos": [
    "correios"
@@ -3224,11 +3399,12 @@
    "ao polo norte"
   ],
   "correta": 1,
-  "explicacao": "Longitude mede-se a partir de Greenwich."
+  "explicacao": "Longitude mede-se a partir de Greenwich.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
   "id": "q27777",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Cartografia",
   "concursos": [
    "correios"
@@ -3242,11 +3418,12 @@
    "norte e sul"
   ],
   "correta": 3,
-  "explicacao": "Greenwich separa leste e oeste."
+  "explicacao": "Greenwich separa leste e oeste.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
   "id": "q27778",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Cartografia",
   "concursos": [
    "correios"
@@ -3261,11 +3438,12 @@
   ],
   "correta": 3,
   "explicacao": "Equador separa norte e sul.",
-  "imagem": "imagens/ADM-q27778.png"
+  "imagem": "imagens/ADM-q27778.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
   "id": "q27779",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Cartografia",
   "concursos": [
    "correios"
@@ -3279,11 +3457,12 @@
    "totalmente plano"
   ],
   "correta": 0,
-  "explicacao": "Curvas próximas = declive acentuado."
+  "explicacao": "Curvas próximas = declive acentuado.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
   "id": "q27780",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Cartografia",
   "concursos": [
    "correios"
@@ -3297,11 +3476,12 @@
    "um continente"
   ],
   "correta": 1,
-  "explicacao": "Planta detalha área urbana."
+  "explicacao": "Planta detalha área urbana.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
   "id": "q27781",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Cartografia",
   "concursos": [
    "correios"
@@ -3316,11 +3496,12 @@
   ],
   "correta": 1,
   "explicacao": "Com norte para cima, leste é à direita.",
-  "imagem": "imagens/ADM-q27781.png"
+  "imagem": "imagens/ADM-q27781.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
   "id": "q27782",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Cartografia",
   "concursos": [
    "correios"
@@ -3334,11 +3515,12 @@
    "uma tabela de população"
   ],
   "correta": 1,
-  "explicacao": "Escala gráfica é a barra graduada."
+  "explicacao": "Escala gráfica é a barra graduada.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
   "id": "q27783",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Cartografia",
   "concursos": [
    "correios"
@@ -3352,11 +3534,12 @@
    "altitude e temperatura"
   ],
   "correta": 0,
-  "explicacao": "Latitude + longitude localizam um ponto."
+  "explicacao": "Latitude + longitude localizam um ponto.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
   "id": "q27784",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Cartografia",
   "concursos": [
    "correios"
@@ -3371,11 +3554,12 @@
   ],
   "correta": 2,
   "explicacao": "Mapa temático foca um tema.",
-  "imagem": "imagens/ADM-q27784.png"
+  "imagem": "imagens/ADM-q27784.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
   "id": "q27785",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Cartografia",
   "concursos": [
    "correios"
@@ -3389,11 +3573,12 @@
    "mede a população"
   ],
   "correta": 1,
-  "explicacao": "Projetar curva em plano gera distorções."
+  "explicacao": "Projetar curva em plano gera distorções.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
   "id": "q27786",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3407,11 +3592,12 @@
    "São Paulo"
   ],
   "correta": 3,
-  "explicacao": "Brasília é a capital federal."
+  "explicacao": "Brasília é a capital federal.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27787",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3426,11 +3612,12 @@
   ],
   "correta": 0,
   "explicacao": "Amazonas é o maior estado.",
-  "imagem": "imagens/ADM-q27787.png"
+  "imagem": "imagens/ADM-q27787.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27788",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3444,11 +3631,12 @@
    "oceano Pacífico"
   ],
   "correta": 2,
-  "explicacao": "O Amazonas deságua no Atlântico."
+  "explicacao": "O Amazonas deságua no Atlântico.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27789",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3462,11 +3650,12 @@
    "Centro-Oeste"
   ],
   "correta": 1,
-  "explicacao": "Nordeste tem 9 estados."
+  "explicacao": "Nordeste tem 9 estados.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27790",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3481,11 +3670,12 @@
   ],
   "correta": 1,
   "explicacao": "Amazônia: equatorial úmido.",
-  "imagem": "imagens/ADM-q27790.png"
+  "imagem": "imagens/ADM-q27790.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27791",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3499,11 +3689,12 @@
    "Mata Atlântica"
   ],
   "correta": 2,
-  "explicacao": "Caatinga é o bioma do semiárido."
+  "explicacao": "Caatinga é o bioma do semiárido.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27792",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3517,11 +3708,12 @@
    "um arquipélago"
   ],
   "correta": 1,
-  "explicacao": "Pantanal é planície inundável."
+  "explicacao": "Pantanal é planície inundável.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27793",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3536,11 +3728,12 @@
   ],
   "correta": 2,
   "explicacao": "Belém é a capital do Pará.",
-  "imagem": "imagens/ADM-q27793.png"
+  "imagem": "imagens/ADM-q27793.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27794",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3554,11 +3747,12 @@
    "Londrina"
   ],
   "correta": 0,
-  "explicacao": "Curitiba é a capital do Paraná."
+  "explicacao": "Curitiba é a capital do Paraná.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27795",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3572,11 +3766,12 @@
    "Peru e Colômbia"
   ],
   "correta": 3,
-  "explicacao": "Chile e Equador não fazem fronteira com o Brasil."
+  "explicacao": "Chile e Equador não fazem fronteira com o Brasil.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27796",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3591,11 +3786,12 @@
   ],
   "correta": 4,
   "explicacao": "O trópico de Capricórnio corta o Brasil.",
-  "imagem": "imagens/ADM-q27796.png"
+  "imagem": "imagens/ADM-q27796.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27797",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3609,11 +3805,12 @@
    "São Paulo"
   ],
   "correta": 4,
-  "explicacao": "São Paulo é a mais populosa."
+  "explicacao": "São Paulo é a mais populosa.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27798",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3627,11 +3824,12 @@
    "Sergipe"
   ],
   "correta": 1,
-  "explicacao": "A Bahia tem o maior litoral estadual."
+  "explicacao": "A Bahia tem o maior litoral estadual.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27799",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3646,11 +3844,12 @@
   ],
   "correta": 4,
   "explicacao": "Serra do Mar: Sudeste e Sul.",
-  "imagem": "imagens/ADM-q27799.png"
+  "imagem": "imagens/ADM-q27799.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27800",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3664,11 +3863,12 @@
    "o clima polar"
   ],
   "correta": 0,
-  "explicacao": "São Francisco é vital para o Nordeste."
+  "explicacao": "São Francisco é vital para o Nordeste.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27801",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3682,11 +3882,12 @@
    "Paraná, São Paulo e Minas Gerais"
   ],
   "correta": 3,
-  "explicacao": "Sul: PR, SC e RS."
+  "explicacao": "Sul: PR, SC e RS.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27802",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3701,11 +3902,12 @@
   ],
   "correta": 2,
   "explicacao": "DF fica no Centro-Oeste.",
-  "imagem": "imagens/ADM-q27802.png"
+  "imagem": "imagens/ADM-q27802.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27803",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3719,11 +3921,12 @@
    "Nordeste litorâneo"
   ],
   "correta": 1,
-  "explicacao": "Amazônia concentra-se no Norte."
+  "explicacao": "Amazônia concentra-se no Norte.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27804",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3737,11 +3940,12 @@
    "Pico da Neblina"
   ],
   "correta": 4,
-  "explicacao": "Pico da Neblina é o mais alto."
+  "explicacao": "Pico da Neblina é o mais alto.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27805",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Geografia do Brasil",
   "concursos": [
    "correios"
@@ -3756,11 +3960,12 @@
   ],
   "correta": 0,
   "explicacao": "Brasília é UTC−3.",
-  "imagem": "imagens/ADM-q27805.png"
+  "imagem": "imagens/ADM-q27805.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
   "id": "q27806",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Endereçamento, CEP e logística postal",
   "concursos": [
    "correios"
@@ -3774,11 +3979,12 @@
    "Cadastro Eletrônico de Pessoas"
   ],
   "correta": 3,
-  "explicacao": "CEP é Código de Endereçamento Postal."
+  "explicacao": "CEP é Código de Endereçamento Postal.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q27807",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Endereçamento, CEP e logística postal",
   "concursos": [
    "correios"
@@ -3792,11 +3998,12 @@
    "5"
   ],
   "correta": 3,
-  "explicacao": "O CEP tem 8 dígitos."
+  "explicacao": "O CEP tem 8 dígitos.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q27808",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Endereçamento, CEP e logística postal",
   "concursos": [
    "correios"
@@ -3811,11 +4018,12 @@
   ],
   "correta": 0,
   "explicacao": "CEP orienta triagem e distribuição.",
-  "imagem": "imagens/ADM-q27808.png"
+  "imagem": "imagens/ADM-q27808.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q27809",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Endereçamento, CEP e logística postal",
   "concursos": [
    "correios"
@@ -3829,11 +4037,12 @@
    "quem transporta apenas"
   ],
   "correta": 2,
-  "explicacao": "Remetente envia; destinatário recebe."
+  "explicacao": "Remetente envia; destinatário recebe.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q27810",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Endereçamento, CEP e logística postal",
   "concursos": [
    "correios"
@@ -3847,11 +4056,12 @@
    "quem a postou"
   ],
   "correta": 1,
-  "explicacao": "Destinatário recebe a encomenda."
+  "explicacao": "Destinatário recebe a encomenda.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q27811",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Endereçamento, CEP e logística postal",
   "concursos": [
    "correios"
@@ -3866,11 +4076,12 @@
   ],
   "correta": 4,
   "explicacao": "Triagem separa por destino.",
-  "imagem": "imagens/ADM-q27811.png"
+  "imagem": "imagens/ADM-q27811.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q27812",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Endereçamento, CEP e logística postal",
   "concursos": [
    "correios"
@@ -3884,11 +4095,12 @@
    "apenas o CEP"
   ],
   "correta": 1,
-  "explicacao": "Endereço completo facilita a entrega."
+  "explicacao": "Endereço completo facilita a entrega.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q27813",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Endereçamento, CEP e logística postal",
   "concursos": [
    "correios"
@@ -3902,11 +4114,12 @@
    "mudar de destinatário automaticamente"
   ],
   "correta": 2,
-  "explicacao": "Endereço incompleto prejudica a entrega."
+  "explicacao": "Endereço incompleto prejudica a entrega.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q27814",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Endereçamento, CEP e logística postal",
   "concursos": [
    "correios"
@@ -3921,11 +4134,12 @@
   ],
   "correta": 0,
   "explicacao": "Logística reversa trata de devoluções.",
-  "imagem": "imagens/ADM-q27814.png"
+  "imagem": "imagens/ADM-q27814.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q27815",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Endereçamento, CEP e logística postal",
   "concursos": [
    "correios"
@@ -3939,11 +4153,12 @@
    "acompanhar as etapas do transporte e da entrega"
   ],
   "correta": 4,
-  "explicacao": "Rastreamento mostra o andamento."
+  "explicacao": "Rastreamento mostra o andamento.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q27816",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Endereçamento, CEP e logística postal",
   "concursos": [
    "correios"
@@ -3957,11 +4172,12 @@
    "reduz o peso do pacote"
   ],
   "correta": 0,
-  "explicacao": "AR comprova a entrega."
+  "explicacao": "AR comprova a entrega.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q27817",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Endereçamento, CEP e logística postal",
   "concursos": [
    "correios"
@@ -3976,11 +4192,12 @@
   ],
   "correta": 3,
   "explicacao": "Registrada tem código de controle.",
-  "imagem": "imagens/ADM-q27817.png"
+  "imagem": "imagens/ADM-q27817.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q27818",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Endereçamento, CEP e logística postal",
   "concursos": [
    "correios"
@@ -3994,11 +4211,12 @@
    "otimizar o percurso de entregas"
   ],
   "correta": 4,
-  "explicacao": "Rota otimiza tempo e percurso."
+  "explicacao": "Rota otimiza tempo e percurso.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q27819",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Endereçamento, CEP e logística postal",
   "concursos": [
    "correios"
@@ -4012,11 +4230,12 @@
    "veículo de entrega"
   ],
   "correta": 3,
-  "explicacao": "Caixa postal recebe correspondências na agência."
+  "explicacao": "Caixa postal recebe correspondências na agência.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q27820",
-  "materia": "Conhecimentos Gerais",
+  "materia": "Atualidades",
   "assunto": "Endereçamento, CEP e logística postal",
   "concursos": [
    "correios"
@@ -4031,11 +4250,12 @@
   ],
   "correta": 0,
   "explicacao": "Selo comprova pagamento da postagem.",
-  "imagem": "imagens/ADM-q27820.png"
+  "imagem": "imagens/ADM-q27820.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q27821",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Conduta e integridade",
   "concursos": [
    "correios"
@@ -4049,11 +4269,12 @@
    "indiferença às normas internas"
   ],
   "correta": 1,
-  "explicacao": "Integridade exige honestidade e responsabilidade."
+  "explicacao": "Integridade exige honestidade e responsabilidade.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27822",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Conduta e integridade",
   "concursos": [
    "correios"
@@ -4067,11 +4288,12 @@
    "aceitar, pois é uma gorjeta comum"
   ],
   "correta": 2,
-  "explicacao": "Recusar vantagem indevida é dever de integridade."
+  "explicacao": "Recusar vantagem indevida é dever de integridade.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27823",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Conduta e integridade",
   "concursos": [
    "correios"
@@ -4086,11 +4308,12 @@
   ],
   "correta": 4,
   "explicacao": "Transparência exige corrigir o erro.",
-  "imagem": "imagens/ADM-q27823.png"
+  "imagem": "imagens/ADM-q27823.png",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27824",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Conduta e integridade",
   "concursos": [
    "correios"
@@ -4104,11 +4327,12 @@
    "feito sem qualquer cuidado"
   ],
   "correta": 3,
-  "explicacao": "Bens da empresa são para o trabalho, com zelo."
+  "explicacao": "Bens da empresa são para o trabalho, com zelo.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27825",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Conduta e integridade",
   "concursos": [
    "correios"
@@ -4122,11 +4346,12 @@
    "contraria o uso adequado dos bens da empresa"
   ],
   "correta": 4,
-  "explicacao": "Uso particular sem autorização é indevido."
+  "explicacao": "Uso particular sem autorização é indevido.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27826",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Conduta e integridade",
   "concursos": [
    "correios"
@@ -4141,11 +4366,12 @@
   ],
   "correta": 0,
   "explicacao": "Conflito é interesse pessoal afetando a decisão.",
-  "imagem": "imagens/ADM-q27826.png"
+  "imagem": "imagens/ADM-q27826.png",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27827",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Conduta e integridade",
   "concursos": [
    "correios"
@@ -4159,11 +4385,12 @@
    "decidir em favor próprio"
   ],
   "correta": 1,
-  "explicacao": "Comunicar e abster-se preserva a integridade."
+  "explicacao": "Comunicar e abster-se preserva a integridade.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27828",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Conduta e integridade",
   "concursos": [
    "correios"
@@ -4177,11 +4404,12 @@
    "preservado, divulgando apenas quando autorizado ou exigido por lei"
   ],
   "correta": 4,
-  "explicacao": "Sigilo protege clientes e a empresa."
+  "explicacao": "Sigilo protege clientes e a empresa.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27829",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Conduta e integridade",
   "concursos": [
    "correios"
@@ -4196,11 +4424,12 @@
   ],
   "correta": 0,
   "explicacao": "Senha é pessoal e intransferível.",
-  "imagem": "imagens/ADM-q27829.png"
+  "imagem": "imagens/ADM-q27829.png",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27830",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Conduta e integridade",
   "concursos": [
    "correios"
@@ -4214,11 +4443,12 @@
    "prometer o que não pode cumprir"
   ],
   "correta": 3,
-  "explicacao": "Cordialidade e solução dentro das normas."
+  "explicacao": "Cordialidade e solução dentro das normas.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27831",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Relacionamento e respeito",
   "concursos": [
    "correios"
@@ -4232,11 +4462,12 @@
    "excluir quem pensa diferente"
   ],
   "correta": 0,
-  "explicacao": "Respeito à diversidade é tratar sem discriminar."
+  "explicacao": "Respeito à diversidade é tratar sem discriminar.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27832",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Relacionamento e respeito",
   "concursos": [
    "correios"
@@ -4251,11 +4482,12 @@
   ],
   "correta": 2,
   "explicacao": "Assédio moral humilha de forma reiterada.",
-  "imagem": "imagens/ADM-q27832.png"
+  "imagem": "imagens/ADM-q27832.png",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27833",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Relacionamento e respeito",
   "concursos": [
    "correios"
@@ -4269,11 +4501,12 @@
    "ignorar sempre"
   ],
   "correta": 3,
-  "explicacao": "Denúncia pelos canais internos é o caminho."
+  "explicacao": "Denúncia pelos canais internos é o caminho.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27834",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Relacionamento e respeito",
   "concursos": [
    "correios"
@@ -4287,11 +4520,12 @@
    "punida com advertência"
   ],
   "correta": 1,
-  "explicacao": "Quem denuncia de boa-fé deve ser protegido."
+  "explicacao": "Quem denuncia de boa-fé deve ser protegido.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27835",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Relacionamento e respeito",
   "concursos": [
    "correios"
@@ -4306,11 +4540,12 @@
   ],
   "correta": 2,
   "explicacao": "Cooperação fortalece a equipe.",
-  "imagem": "imagens/ADM-q27835.png"
+  "imagem": "imagens/ADM-q27835.png",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27836",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Relacionamento e respeito",
   "concursos": [
    "correios"
@@ -4324,11 +4559,12 @@
    "é recomendado para divulgar o trabalho"
   ],
   "correta": 3,
-  "explicacao": "Dados de clientes não devem ser expostos."
+  "explicacao": "Dados de clientes não devem ser expostos.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27837",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Relacionamento e respeito",
   "concursos": [
    "correios"
@@ -4342,11 +4578,12 @@
    "priorizar quem oferece presentes"
   ],
   "correta": 0,
-  "explicacao": "Igualdade de tratamento sem privilégios."
+  "explicacao": "Igualdade de tratamento sem privilégios.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27838",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Relacionamento e respeito",
   "concursos": [
    "correios"
@@ -4361,11 +4598,12 @@
   ],
   "correta": 4,
   "explicacao": "Presentes que geram conflito devem ser recusados/comunicados.",
-  "imagem": "imagens/ADM-q27838.png"
+  "imagem": "imagens/ADM-q27838.png",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27839",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Relacionamento e respeito",
   "concursos": [
    "correios"
@@ -4379,11 +4617,12 @@
    "vaidade pessoal"
   ],
   "correta": 2,
-  "explicacao": "Cumprir a jornada é compromisso."
+  "explicacao": "Cumprir a jornada é compromisso.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27840",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Relacionamento e respeito",
   "concursos": [
    "correios"
@@ -4397,11 +4636,12 @@
    "abandonar o posto sem comunicar"
   ],
   "correta": 0,
-  "explicacao": "Ordem ilegal não deve ser cumprida; deve ser reportada."
+  "explicacao": "Ordem ilegal não deve ser cumprida; deve ser reportada.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27841",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Integridade e prevenção de irregularidades",
   "concursos": [
    "correios"
@@ -4416,11 +4656,12 @@
   ],
   "correta": 1,
   "explicacao": "Fraude envolve intenção de enganar.",
-  "imagem": "imagens/ADM-q27841.png"
+  "imagem": "imagens/ADM-q27841.png",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27842",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Integridade e prevenção de irregularidades",
   "concursos": [
    "correios"
@@ -4434,11 +4675,12 @@
    "oferecer ou receber vantagem indevida em troca de favorecimento"
   ],
   "correta": 4,
-  "explicacao": "Corrupção é vantagem indevida por favorecimento."
+  "explicacao": "Corrupção é vantagem indevida por favorecimento.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27843",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Integridade e prevenção de irregularidades",
   "concursos": [
    "correios"
@@ -4452,11 +4694,12 @@
    "registrar e comunicar imediatamente conforme o procedimento"
   ],
   "correta": 4,
-  "explicacao": "Extravio deve ser registrado e comunicado."
+  "explicacao": "Extravio deve ser registrado e comunicado.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27844",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Integridade e prevenção de irregularidades",
   "concursos": [
    "correios"
@@ -4471,11 +4714,12 @@
   ],
   "correta": 2,
   "explicacao": "Transparência gera confiança.",
-  "imagem": "imagens/ADM-q27844.png"
+  "imagem": "imagens/ADM-q27844.png",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27845",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Integridade e prevenção de irregularidades",
   "concursos": [
    "correios"
@@ -4489,11 +4733,12 @@
    "conceder férias"
   ],
   "correta": 3,
-  "explicacao": "Ouvidoria recebe manifestações e denúncias."
+  "explicacao": "Ouvidoria recebe manifestações e denúncias.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27846",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Integridade e prevenção de irregularidades",
   "concursos": [
    "correios"
@@ -4507,11 +4752,12 @@
    "emprestar valores a colegas"
   ],
   "correta": 3,
-  "explicacao": "Valores exigem conferência e registro."
+  "explicacao": "Valores exigem conferência e registro.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27847",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Integridade e prevenção de irregularidades",
   "concursos": [
    "correios"
@@ -4526,11 +4772,12 @@
   ],
   "correta": 0,
   "explicacao": "Adulterar relatório é fraude.",
-  "imagem": "imagens/ADM-q27847.png"
+  "imagem": "imagens/ADM-q27847.png",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27848",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Integridade e prevenção de irregularidades",
   "concursos": [
    "correios"
@@ -4544,11 +4791,12 @@
    "responsabilidade só da diretoria"
   ],
   "correta": 0,
-  "explicacao": "Todos devem cumprir leis e normas."
+  "explicacao": "Todos devem cumprir leis e normas.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27849",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Integridade e prevenção de irregularidades",
   "concursos": [
    "correios"
@@ -4562,11 +4810,12 @@
    "atender o cliente"
   ],
   "correta": 0,
-  "explicacao": "Uso pessoal de informação privilegiada é vedado."
+  "explicacao": "Uso pessoal de informação privilegiada é vedado.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27850",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Integridade e prevenção de irregularidades",
   "concursos": [
    "correios"
@@ -4581,11 +4830,12 @@
   ],
   "correta": 0,
   "explicacao": "Zelo pelo patrimônio é dever.",
-  "imagem": "imagens/ADM-q27850.png"
+  "imagem": "imagens/ADM-q27850.png",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27851",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Situações práticas de conduta",
   "concursos": [
    "correios"
@@ -4599,11 +4849,12 @@
    "entregar onde o cliente mandar"
   ],
   "correta": 2,
-  "explicacao": "Entrega segue endereço e procedimento oficiais."
+  "explicacao": "Entrega segue endereço e procedimento oficiais.",
+  "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27852",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Situações práticas de conduta",
   "concursos": [
    "correios"
@@ -4617,11 +4868,12 @@
    "entregá-la conforme o procedimento interno, registrando o achado"
   ],
   "correta": 4,
-  "explicacao": "Achados devem ser registrados e entregues."
+  "explicacao": "Achados devem ser registrados e entregues.",
+  "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27853",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Situações práticas de conduta",
   "concursos": [
    "correios"
@@ -4636,11 +4888,12 @@
   ],
   "correta": 0,
   "explicacao": "Parentesco em licitação gera conflito a declarar.",
-  "imagem": "imagens/ADM-q27853.png"
+  "imagem": "imagens/ADM-q27853.png",
+  "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27854",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Situações práticas de conduta",
   "concursos": [
    "correios"
@@ -4654,11 +4907,12 @@
    "expressar opiniões pessoais lícitas"
   ],
   "correta": 0,
-  "explicacao": "Informação sigilosa não vai para rede social."
+  "explicacao": "Informação sigilosa não vai para rede social.",
+  "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27855",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Situações práticas de conduta",
   "concursos": [
    "correios"
@@ -4672,11 +4926,12 @@
    "ridicularizá-lo perante a equipe"
   ],
   "correta": 0,
-  "explicacao": "Orientar e capacitar é a conduta adequada."
+  "explicacao": "Orientar e capacitar é a conduta adequada.",
+  "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27856",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Situações práticas de conduta",
   "concursos": [
    "correios"
@@ -4691,11 +4946,12 @@
   ],
   "correta": 1,
   "explicacao": "Risco de segurança deve ser comunicado.",
-  "imagem": "imagens/ADM-q27856.png"
+  "imagem": "imagens/ADM-q27856.png",
+  "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27857",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Situações práticas de conduta",
   "concursos": [
    "correios"
@@ -4709,11 +4965,12 @@
    "ignorado em dias de fila"
   ],
   "correta": 2,
-  "explicacao": "Prioridade legal deve ser respeitada."
+  "explicacao": "Prioridade legal deve ser respeitada.",
+  "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27858",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Situações práticas de conduta",
   "concursos": [
    "correios"
@@ -4727,11 +4984,12 @@
    "transparência externa"
   ],
   "correta": 0,
-  "explicacao": "Horário de trabalho é para o serviço."
+  "explicacao": "Horário de trabalho é para o serviço.",
+  "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27859",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Situações práticas de conduta",
   "concursos": [
    "correios"
@@ -4746,11 +5004,12 @@
   ],
   "correta": 1,
   "explicacao": "Buscar orientação é o caminho correto.",
-  "imagem": "imagens/ADM-q27859.png"
+  "imagem": "imagens/ADM-q27859.png",
+  "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q27860",
-  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "materia": "Ética no Serviço Público",
   "assunto": "Situações práticas de conduta",
   "concursos": [
    "correios"
@@ -4764,6 +5023,7 @@
    "somente para a diretoria"
   ],
   "correta": 1,
-  "explicacao": "Conduta ligada à função afeta a reputação."
+  "explicacao": "Conduta ligada à função afeta a reputação.",
+  "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  }
 ]

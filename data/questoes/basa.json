@@ -1,7 +1,7 @@
 [
  {
   "id": "q37101",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Garantias",
   "concursos": [
    "basa"
@@ -15,11 +15,12 @@
    "no depósito de títulos em custódia"
   ],
   "correta": 0,
-  "explicacao": "Aval e fiança são garantias pessoais (fidejussórias); hipoteca e penhor são garantias reais."
+  "explicacao": "Aval e fiança são garantias pessoais (fidejussórias); hipoteca e penhor são garantias reais.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37102",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Garantias",
   "concursos": [
    "basa"
@@ -33,11 +34,12 @@
    "não há garantia vinculada à operação"
   ],
   "correta": 1,
-  "explicacao": "O devedor usa o bem, mas a propriedade fiduciária é do credor até a quitação."
+  "explicacao": "O devedor usa o bem, mas a propriedade fiduciária é do credor até a quitação.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37103",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Garantias",
   "concursos": [
    "basa"
@@ -51,11 +53,12 @@
    "mercadorias em estoque, com entrega ao banco"
   ],
   "correta": 2,
-  "explicacao": "Na hipoteca o imóvel garante a dívida sem transferência de posse ao credor."
+  "explicacao": "Na hipoteca o imóvel garante a dívida sem transferência de posse ao credor.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37104",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Fundo Garantidor de Créditos",
   "concursos": [
    "basa"
@@ -69,11 +72,12 @@
    "R$ 1 milhão"
   ],
   "correta": 3,
-  "explicacao": "O FGC cobre até R$ 250 mil por CPF/CNPJ por instituição ou conglomerado, com teto global de R$ 1 milhão em quatro anos."
+  "explicacao": "O FGC cobre até R$ 250 mil por CPF/CNPJ por instituição ou conglomerado, com teto global de R$ 1 milhão em quatro anos.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37105",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito",
   "concursos": [
    "basa"
@@ -87,11 +91,12 @@
    "o tomador não honrar o pagamento nas condições pactuadas"
   ],
   "correta": 4,
-  "explicacao": "Risco de crédito é o de inadimplência do tomador; os demais são riscos de mercado, liquidez, operacional e cambial."
+  "explicacao": "Risco de crédito é o de inadimplência do tomador; os demais são riscos de mercado, liquidez, operacional e cambial.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37106",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito",
   "concursos": [
    "basa"
@@ -105,11 +110,12 @@
    "paga multa por descumprir uma norma"
   ],
   "correta": 0,
-  "explicacao": "Liquidez é a capacidade de cumprir compromissos imediatos; faltar caixa caracteriza esse risco."
+  "explicacao": "Liquidez é a capacidade de cumprir compromissos imediatos; faltar caixa caracteriza esse risco.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37107",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito",
   "concursos": [
    "basa"
@@ -123,11 +129,12 @@
    "impedir qualquer consulta a bureaus de crédito"
   ],
   "correta": 1,
-  "explicacao": "Cadastro atualizado é base do conhecimento do cliente (KYC) e da avaliação de risco."
+  "explicacao": "Cadastro atualizado é base do conhecimento do cliente (KYC) e da avaliação de risco.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37108",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito",
   "concursos": [
    "basa"
@@ -141,11 +148,12 @@
    "exclusivamente a tarifa de cadastro"
   ],
   "correta": 2,
-  "explicacao": "O CET expressa o custo completo da operação, permitindo comparar propostas."
+  "explicacao": "O CET expressa o custo completo da operação, permitindo comparar propostas.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37109",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito rural",
   "concursos": [
    "basa"
@@ -159,11 +167,12 @@
    "financiar exclusivamente exportações de minério"
   ],
   "correta": 3,
-  "explicacao": "Custeio, investimento, comercialização e industrialização da produção são modalidades típicas do crédito rural."
+  "explicacao": "Custeio, investimento, comercialização e industrialização da produção são modalidades típicas do crédito rural.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37110",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito rural",
   "concursos": [
    "basa"
@@ -177,11 +186,12 @@
    "agricultores familiares e empreendedores familiares rurais"
   ],
   "correta": 4,
-  "explicacao": "O Programa Nacional de Fortalecimento da Agricultura Familiar apoia a produção familiar com condições diferenciadas."
+  "explicacao": "O Programa Nacional de Fortalecimento da Agricultura Familiar apoia a produção familiar com condições diferenciadas.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37111",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Prevenção à lavagem de dinheiro",
   "concursos": [
    "basa"
@@ -195,11 +205,12 @@
    "falência de instituições financeiras"
   ],
   "correta": 0,
-  "explicacao": "A lei tipifica a lavagem de dinheiro e impõe deveres de identificação e comunicação às instituições."
+  "explicacao": "A lei tipifica a lavagem de dinheiro e impõe deveres de identificação e comunicação às instituições.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37112",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Prevenção à lavagem de dinheiro",
   "concursos": [
    "basa"
@@ -213,11 +224,12 @@
    "segmentação comercial de clientes"
   ],
   "correta": 1,
-  "explicacao": "Identificação, cadastro e monitoramento são pilares da PLD/FT nas instituições financeiras."
+  "explicacao": "Identificação, cadastro e monitoramento são pilares da PLD/FT nas instituições financeiras.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37113",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Sigilo bancário",
   "concursos": [
    "basa"
@@ -231,11 +243,12 @@
    "o sigilo vale apenas para contas de poupança"
   ],
   "correta": 2,
-  "explicacao": "O sigilo protege o cliente, mas a lei prevê hipóteses de quebra por ordem judicial e órgãos competentes."
+  "explicacao": "O sigilo protege o cliente, mas a lei prevê hipóteses de quebra por ordem judicial e órgãos competentes.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37114",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Direitos do consumidor",
   "concursos": [
    "basa"
@@ -249,11 +262,12 @@
    "livre quando há meta comercial"
   ],
   "correta": 3,
-  "explicacao": "O CDC veda condicionar o fornecimento de produto ou serviço a outro sem justa causa."
+  "explicacao": "O CDC veda condicionar o fornecimento de produto ou serviço a outro sem justa causa.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37115",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Canais de atendimento",
   "concursos": [
    "basa"
@@ -267,11 +281,12 @@
    "prestar serviços bancários em nome da instituição, como recebimentos e pagamentos"
   ],
   "correta": 4,
-  "explicacao": "Correspondentes ampliam a capilaridade, atuando por conta e ordem da instituição contratante."
+  "explicacao": "Correspondentes ampliam a capilaridade, atuando por conta e ordem da instituição contratante.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37116",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Open Finance",
   "concursos": [
    "basa"
@@ -285,11 +300,12 @@
    "publicar o extrato do cliente em rede social"
   ],
   "correta": 0,
-  "explicacao": "O compartilhamento depende de consentimento expresso e pode ser revogado pelo cliente."
+  "explicacao": "O compartilhamento depende de consentimento expresso e pode ser revogado pelo cliente.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37117",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Taxas de juros",
   "concursos": [
    "basa"
@@ -303,11 +319,12 @@
    "pelo Congresso Nacional, a cada ano"
   ],
   "correta": 1,
-  "explicacao": "O Copom define a meta da Selic, referência básica da política monetária."
+  "explicacao": "O Copom define a meta da Selic, referência básica da política monetária.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37118",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Taxas de juros",
   "concursos": [
    "basa"
@@ -321,11 +338,12 @@
    "multas por atraso no cartão"
   ],
   "correta": 2,
-  "explicacao": "O CDI reflete operações interbancárias e serve de referência para muitos investimentos de renda fixa."
+  "explicacao": "O CDI reflete operações interbancárias e serve de referência para muitos investimentos de renda fixa.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37119",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Cartões",
   "concursos": [
    "basa"
@@ -339,11 +357,12 @@
    "receber desconto sobre o saldo devedor"
   ],
   "correta": 3,
-  "explicacao": "O saldo não pago entra no rotativo, que tem juros elevados; o mínimo não quita a fatura."
+  "explicacao": "O saldo não pago entra no rotativo, que tem juros elevados; o mínimo não quita a fatura.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37120",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Conta corrente",
   "concursos": [
    "basa"
@@ -357,11 +376,12 @@
    "receber salários e proventos, sem cobrança de tarifa pela manutenção básica prevista em norma"
   ],
   "correta": 4,
-  "explicacao": "A conta-salário recebe a remuneração do trabalhador e tem serviços essenciais sem tarifa."
+  "explicacao": "A conta-salário recebe a remuneração do trabalhador e tem serviços essenciais sem tarifa.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37121",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Seguros",
   "concursos": [
    "basa"
@@ -375,11 +395,12 @@
    "a comissão do corretor, necessariamente"
   ],
   "correta": 0,
-  "explicacao": "Prêmio é o preço do seguro; indenização é o que a seguradora paga no sinistro coberto."
+  "explicacao": "Prêmio é o preço do seguro; indenização é o que a seguradora paga no sinistro coberto.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37122",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Previdência",
   "concursos": [
    "basa"
@@ -393,11 +414,12 @@
    "financiar a compra de mercadorias"
   ],
   "correta": 1,
-  "explicacao": "Previdência complementar é poupança de longo prazo para renda futura."
+  "explicacao": "Previdência complementar é poupança de longo prazo para renda futura.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37123",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Mercado de capitais",
   "concursos": [
    "basa"
@@ -411,11 +433,12 @@
    "cooperativa de crédito para seus sócios, apenas"
   ],
   "correta": 2,
-  "explicacao": "Debêntures são valores mobiliários de dívida emitidos por sociedades por ações."
+  "explicacao": "Debêntures são valores mobiliários de dívida emitidos por sociedades por ações.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37124",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Mercado de capitais",
   "concursos": [
    "basa"
@@ -429,11 +452,12 @@
    "funcionário com vínculo empregatício"
   ],
   "correta": 3,
-  "explicacao": "Ação é participação societária; não há promessa de retorno."
+  "explicacao": "Ação é participação societária; não há promessa de retorno.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37125",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Câmbio",
   "concursos": [
    "basa"
@@ -447,11 +471,12 @@
    "o preço de uma moeda estrangeira em termos da moeda nacional (ou vice-versa)"
   ],
   "correta": 4,
-  "explicacao": "A cotação indica quantas unidades de uma moeda equivalem a outra."
+  "explicacao": "A cotação indica quantas unidades de uma moeda equivalem a outra.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37126",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Sistema Financeiro Nacional",
   "concursos": [
    "basa"
@@ -465,11 +490,12 @@
    "Banco Nacional de Desenvolvimento Econômico e Social (BNDES)"
   ],
   "correta": 0,
-  "explicacao": "O BCB executa a política monetária, emite moeda e supervisiona bancos; o CMN formula diretrizes."
+  "explicacao": "O BCB executa a política monetária, emite moeda e supervisiona bancos; o CMN formula diretrizes.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37127",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Sistema Financeiro Nacional",
   "concursos": [
    "basa"
@@ -483,11 +509,12 @@
    "Operar diretamente contas correntes do público"
   ],
   "correta": 1,
-  "explicacao": "O CMN é órgão normativo de cúpula do SFN; a execução cabe sobretudo ao BCB."
+  "explicacao": "O CMN é órgão normativo de cúpula do SFN; a execução cabe sobretudo ao BCB.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37128",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Sistema Financeiro Nacional",
   "concursos": [
    "basa"
@@ -501,11 +528,12 @@
    "as contas de poupança"
   ],
   "correta": 2,
-  "explicacao": "A CVM disciplina o mercado de capitais; seguros/previdência aberta são da SUSEP."
+  "explicacao": "A CVM disciplina o mercado de capitais; seguros/previdência aberta são da SUSEP.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37129",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Sistema Financeiro Nacional",
   "concursos": [
    "basa"
@@ -519,11 +547,12 @@
    "instituições de pagamento"
   ],
   "correta": 3,
-  "explicacao": "Seguros e previdência aberta ficam com a SUSEP; previdência fechada, com a Previc."
+  "explicacao": "Seguros e previdência aberta ficam com a SUSEP; previdência fechada, com a Previc.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37130",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Meios de pagamento",
   "concursos": [
    "basa"
@@ -537,11 +566,12 @@
    "permite transferências e pagamentos instantâneos, 24 horas por dia, todos os dias"
   ],
   "correta": 4,
-  "explicacao": "O Pix, criado pelo BCB, funciona em tempo real, inclusive fins de semana e feriados."
+  "explicacao": "O Pix, criado pelo BCB, funciona em tempo real, inclusive fins de semana e feriados.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37131",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Meios de pagamento",
   "concursos": [
    "basa"
@@ -555,11 +585,12 @@
    "exigir saque em espécie na agência de destino"
   ],
   "correta": 0,
-  "explicacao": "A TED é transferência interbancária com crédito no mesmo dia útil dentro do horário estabelecido."
+  "explicacao": "A TED é transferência interbancária com crédito no mesmo dia útil dentro do horário estabelecido.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37132",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Produtos de captação",
   "concursos": [
    "basa"
@@ -573,11 +604,12 @@
    "semestralmente, em junho e dezembro"
   ],
   "correta": 1,
-  "explicacao": "A poupança rende por período mensal completo, creditado no aniversário do depósito."
+  "explicacao": "A poupança rende por período mensal completo, creditado no aniversário do depósito.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37133",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Produtos de captação",
   "concursos": [
    "basa"
@@ -591,11 +623,12 @@
    "um seguro de vida com cobertura por morte"
   ],
   "correta": 2,
-  "explicacao": "No CDB o investidor empresta ao banco e recebe remuneração pactuada; há cobertura do FGC nos limites legais."
+  "explicacao": "No CDB o investidor empresta ao banco e recebe remuneração pactuada; há cobertura do FGC nos limites legais.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37134",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Produtos de captação",
   "concursos": [
    "basa"
@@ -609,11 +642,12 @@
    "microcrédito e crédito estudantil"
   ],
   "correta": 3,
-  "explicacao": "LCI lastreia-se em crédito imobiliário e LCA em crédito do agronegócio; para pessoa física, o rendimento é isento de IR."
+  "explicacao": "LCI lastreia-se em crédito imobiliário e LCA em crédito do agronegócio; para pessoa física, o rendimento é isento de IR.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37135",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Investimentos",
   "concursos": [
    "basa"
@@ -627,11 +661,12 @@
    "detém cotas e compartilha ganhos e perdas da carteira, sem garantia de rentabilidade"
   ],
   "correta": 4,
-  "explicacao": "Fundos reúnem recursos de vários cotistas; o resultado varia conforme a carteira e não é coberto pelo FGC."
+  "explicacao": "Fundos reúnem recursos de vários cotistas; o resultado varia conforme a carteira e não é coberto pelo FGC.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37136",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Investimentos",
   "concursos": [
    "basa"
@@ -645,11 +680,12 @@
    "operar câmbio sem instituição financeira"
   ],
   "correta": 0,
-  "explicacao": "Pelo Tesouro Direto compram-se títulos da dívida pública federal, com diferentes prazos e indexadores."
+  "explicacao": "Pelo Tesouro Direto compram-se títulos da dívida pública federal, com diferentes prazos e indexadores.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37137",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "FNO",
   "concursos": [
    "basa"
@@ -663,11 +699,12 @@
    "Fundo Garantidor de Créditos (FGC)"
   ],
   "correta": 1,
-  "explicacao": "O FNO financia o desenvolvimento da Região Norte; FNE e FCO atendem Nordeste e Centro-Oeste."
+  "explicacao": "O FNO financia o desenvolvimento da Região Norte; FNE e FCO atendem Nordeste e Centro-Oeste.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37138",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "FNO",
   "concursos": [
    "basa"
@@ -681,11 +718,12 @@
    "5% da arrecadação do IR e do IPI"
   ],
   "correta": 2,
-  "explicacao": "Dos 3% do IR/IPI, 1,8% vão ao FNE e 0,6% a cada um de FNO e FCO."
+  "explicacao": "Dos 3% do IR/IPI, 1,8% vão ao FNE e 0,6% a cada um de FNO e FCO.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37139",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Banco da Amazônia",
   "concursos": [
    "basa"
@@ -699,11 +737,12 @@
    "administrar a dívida pública federal"
   ],
   "correta": 3,
-  "explicacao": "Banco de desenvolvimento regional, o BASA financia atividades produtivas na Amazônia Legal."
+  "explicacao": "Banco de desenvolvimento regional, o BASA financia atividades produtivas na Amazônia Legal.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37140",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Banco da Amazônia",
   "concursos": [
    "basa"
@@ -717,11 +756,12 @@
    "Belém, no Pará"
   ],
   "correta": 4,
-  "explicacao": "A matriz do BASA está localizada em Belém (PA)."
+  "explicacao": "A matriz do BASA está localizada em Belém (PA).",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37141",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Amazônia Legal",
   "concursos": [
    "basa"
@@ -735,11 +775,12 @@
    "Doze estados"
   ],
   "correta": 0,
-  "explicacao": "São Acre, Amapá, Amazonas, Maranhão, Mato Grosso, Pará, Rondônia, Roraima e Tocantins."
+  "explicacao": "São Acre, Amapá, Amazonas, Maranhão, Mato Grosso, Pará, Rondônia, Roraima e Tocantins.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37142",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Amazônia Legal",
   "concursos": [
    "basa"
@@ -753,11 +794,12 @@
    "Rondônia"
   ],
   "correta": 1,
-  "explicacao": "Goiás está no Centro-Oeste e não faz parte da Amazônia Legal; os demais integram a região."
+  "explicacao": "Goiás está no Centro-Oeste e não faz parte da Amazônia Legal; os demais integram a região.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37143",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito rural e fomento",
   "concursos": [
    "basa"
@@ -771,11 +813,12 @@
    "priorizar apenas grandes empreendimentos urbanos"
   ],
   "correta": 2,
-  "explicacao": "Fomento sustentável concilia produção, conservação e conformidade socioambiental."
+  "explicacao": "Fomento sustentável concilia produção, conservação e conformidade socioambiental.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37144",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito rural e fomento",
   "concursos": [
    "basa"
@@ -789,11 +832,12 @@
    "capitalização programada"
   ],
   "correta": 3,
-  "explicacao": "Custeio financia despesas do ciclo produtivo, como insumos e serviços da safra."
+  "explicacao": "Custeio financia despesas do ciclo produtivo, como insumos e serviços da safra.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37145",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito rural e fomento",
   "concursos": [
    "basa"
@@ -807,11 +851,12 @@
    "investimento"
   ],
   "correta": 4,
-  "explicacao": "Investimento financia bens e melhorias de uso duradouro na atividade produtiva."
+  "explicacao": "Investimento financia bens e melhorias de uso duradouro na atividade produtiva.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37146",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Socioambiental",
   "concursos": [
    "basa"
@@ -825,11 +870,12 @@
    "fixar a taxa de juros do mercado"
   ],
   "correta": 0,
-  "explicacao": "Risco socioambiental integra a decisão de crédito, sem substituir as demais análises."
+  "explicacao": "Risco socioambiental integra a decisão de crédito, sem substituir as demais análises.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37147",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Banco da Amazônia",
   "concursos": [
    "basa"
@@ -843,11 +889,12 @@
    "emite títulos da dívida pública"
   ],
   "correta": 1,
-  "explicacao": "O BASA operacionaliza o FNO concedendo crédito conforme as diretrizes do fundo."
+  "explicacao": "O BASA operacionaliza o FNO concedendo crédito conforme as diretrizes do fundo.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37148",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito rural e fomento",
   "concursos": [
    "basa"
@@ -861,11 +908,12 @@
    "ausência de contrato formal"
   ],
   "correta": 2,
-  "explicacao": "Adequar o cronograma ao ciclo produtivo reduz inadimplência e risco."
+  "explicacao": "Adequar o cronograma ao ciclo produtivo reduz inadimplência e risco.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37149",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Amazônia Legal",
   "concursos": [
    "basa"
@@ -879,11 +927,12 @@
    "apenas serviços financeiros digitais"
   ],
   "correta": 3,
-  "explicacao": "A vocação regional combina produção rural, extrativismo, pesca e beneficiamento local."
+  "explicacao": "A vocação regional combina produção rural, extrativismo, pesca e beneficiamento local.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37150",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Socioambiental",
   "concursos": [
    "basa"
@@ -897,11 +946,12 @@
    "retirar produtos da floresta sem destruí-la, mantendo sua capacidade de regeneração"
   ],
   "correta": 4,
-  "explicacao": "Coleta manejada de produtos florestais não madeireiros preserva a floresta em pé."
+  "explicacao": "Coleta manejada de produtos florestais não madeireiros preserva a floresta em pé.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37151",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito e fomento regional",
   "concursos": [
    "basa"
@@ -916,11 +966,12 @@
   ],
   "correta": 0,
   "explicacao": "Pelo gráfico, o maior valor é o de Pesca, com R$ 57 mil (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37151.png"
+  "imagem": "imagens/BAN-q37151.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37152",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito e fomento regional",
   "concursos": [
    "basa"
@@ -935,11 +986,12 @@
   ],
   "correta": 1,
   "explicacao": "Somando os setores: 38 + 51 + 24 + 37 + 50 = 200, ou seja, R$ 200 mil (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37152.png"
+  "imagem": "imagens/BAN-q37152.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37153",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito e fomento regional",
   "concursos": [
    "basa"
@@ -954,11 +1006,12 @@
   ],
   "correta": 2,
   "explicacao": "Maior valor = R$ 58 mil; menor = R$ 31 mil. Diferença = R$ 27 mil (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37153.png"
+  "imagem": "imagens/BAN-q37153.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37154",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito e fomento regional",
   "concursos": [
    "basa"
@@ -973,11 +1026,12 @@
   ],
   "correta": 3,
   "explicacao": "Pelo gráfico, o menor valor é o de Comércio local, com R$ 24 mil (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37154.png"
+  "imagem": "imagens/BAN-q37154.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37155",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito e fomento regional",
   "concursos": [
    "basa"
@@ -992,11 +1046,12 @@
   ],
   "correta": 4,
   "explicacao": "Pelo gráfico, o maior valor é o de Agricultura familiar, com R$ 59 mil (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37155.png"
+  "imagem": "imagens/BAN-q37155.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37156",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito e fomento regional",
   "concursos": [
    "basa"
@@ -1011,11 +1066,12 @@
   ],
   "correta": 0,
   "explicacao": "Somando os setores: 26 + 39 + 52 + 25 + 38 = 180, ou seja, R$ 180 mil (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37156.png"
+  "imagem": "imagens/BAN-q37156.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37157",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito e fomento regional",
   "concursos": [
    "basa"
@@ -1030,11 +1086,12 @@
   ],
   "correta": 1,
   "explicacao": "Maior valor = R$ 59 mil; menor = R$ 32 mil. Diferença = R$ 27 mil (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37157.png"
+  "imagem": "imagens/BAN-q37157.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37158",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito e fomento regional",
   "concursos": [
    "basa"
@@ -1049,11 +1106,12 @@
   ],
   "correta": 2,
   "explicacao": "Pelo gráfico, o menor valor é o de Pesca, com R$ 26 mil (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37158.png"
+  "imagem": "imagens/BAN-q37158.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37159",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito e fomento regional",
   "concursos": [
    "basa"
@@ -1068,11 +1126,12 @@
   ],
   "correta": 3,
   "explicacao": "Pelo gráfico, o maior valor é o de Comércio local, com R$ 59 mil (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37159.png"
+  "imagem": "imagens/BAN-q37159.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37160",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Crédito e fomento regional",
   "concursos": [
    "basa"
@@ -1087,11 +1146,12 @@
   ],
   "correta": 4,
   "explicacao": "Somando os setores: 54 + 27 + 40 + 53 + 26 = 200, ou seja, R$ 200 mil (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37160.png"
+  "imagem": "imagens/BAN-q37160.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37161",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Produtos e serviços bancários",
   "concursos": [
    "basa"
@@ -1106,11 +1166,12 @@
   ],
   "correta": 0,
   "explicacao": "Na tabela, 'depósitos com rendimento no aniversário mensal' é a característica de Poupança.",
-  "imagem": "imagens/BAN-q37161.png"
+  "imagem": "imagens/BAN-q37161.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB Produtos Bancários"
  },
  {
   "id": "q37162",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Produtos e serviços bancários",
   "concursos": [
    "basa"
@@ -1125,11 +1186,12 @@
   ],
   "correta": 1,
   "explicacao": "Na tabela, 'lastro em crédito imobiliário' é a característica de LCI.",
-  "imagem": "imagens/BAN-q37162.png"
+  "imagem": "imagens/BAN-q37162.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB Produtos Bancários"
  },
  {
   "id": "q37163",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Produtos e serviços bancários",
   "concursos": [
    "basa"
@@ -1144,11 +1206,12 @@
   ],
   "correta": 2,
   "explicacao": "Na tabela, 'transferência instantânea, 24 horas por dia' é a característica de Pix.",
-  "imagem": "imagens/BAN-q37163.png"
+  "imagem": "imagens/BAN-q37163.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB Produtos Bancários"
  },
  {
   "id": "q37164",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Produtos e serviços bancários",
   "concursos": [
    "basa"
@@ -1163,11 +1226,12 @@
   ],
   "correta": 3,
   "explicacao": "Na tabela, 'pagamento posterior, com fatura mensal' é a característica de Cartão de crédito.",
-  "imagem": "imagens/BAN-q37164.png"
+  "imagem": "imagens/BAN-q37164.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB Produtos Bancários"
  },
  {
   "id": "q37165",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Produtos e serviços bancários",
   "concursos": [
    "basa"
@@ -1182,11 +1246,12 @@
   ],
   "correta": 4,
   "explicacao": "Na tabela, 'depósitos com rendimento no aniversário mensal' é a característica de Poupança.",
-  "imagem": "imagens/BAN-q37165.png"
+  "imagem": "imagens/BAN-q37165.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB Produtos Bancários"
  },
  {
   "id": "q37166",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Produtos e serviços bancários",
   "concursos": [
    "basa"
@@ -1201,11 +1266,12 @@
   ],
   "correta": 0,
   "explicacao": "Na tabela, 'transferência interbancária no mesmo dia útil' é a característica de TED.",
-  "imagem": "imagens/BAN-q37166.png"
+  "imagem": "imagens/BAN-q37166.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB Produtos Bancários"
  },
  {
   "id": "q37167",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Produtos e serviços bancários",
   "concursos": [
    "basa"
@@ -1220,11 +1286,12 @@
   ],
   "correta": 1,
   "explicacao": "Na tabela, 'cobertura contra riscos mediante prêmio' é a característica de Seguro.",
-  "imagem": "imagens/BAN-q37167.png"
+  "imagem": "imagens/BAN-q37167.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB Produtos Bancários"
  },
  {
   "id": "q37168",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Produtos e serviços bancários",
   "concursos": [
    "basa"
@@ -1239,11 +1306,12 @@
   ],
   "correta": 2,
   "explicacao": "Na tabela, 'título de renda fixa emitido por banco' é a característica de CDB.",
-  "imagem": "imagens/BAN-q37168.png"
+  "imagem": "imagens/BAN-q37168.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB Produtos Bancários"
  },
  {
   "id": "q37169",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Produtos e serviços bancários",
   "concursos": [
    "basa"
@@ -1258,11 +1326,12 @@
   ],
   "correta": 3,
   "explicacao": "Na tabela, 'lastro em crédito do agronegócio' é a característica de LCA.",
-  "imagem": "imagens/BAN-q37169.png"
+  "imagem": "imagens/BAN-q37169.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB Produtos Bancários"
  },
  {
   "id": "q37170",
-  "materia": "Conhecimentos Bancários e o BASA",
+  "materia": "Conhecimentos Bancários",
   "assunto": "Produtos e serviços bancários",
   "concursos": [
    "basa"
@@ -1277,11 +1346,12 @@
   ],
   "correta": 4,
   "explicacao": "Na tabela, 'transferência interbancária no mesmo dia útil' é a característica de TED.",
-  "imagem": "imagens/BAN-q37170.png"
+  "imagem": "imagens/BAN-q37170.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB Produtos Bancários"
  },
  {
   "id": "q37171",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância verbal",
   "concursos": [
    "basa"
@@ -1295,11 +1365,12 @@
    "Os documentos entregou pelos clientes na agência."
   ],
   "correta": 0,
-  "explicacao": "Sujeito plural 'documentos' exige verbo e particípio no plural: foram entregues."
+  "explicacao": "Sujeito plural 'documentos' exige verbo e particípio no plural: foram entregues.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37172",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância verbal",
   "concursos": [
    "basa"
@@ -1313,11 +1384,12 @@
    "Fazem dois anos que a agência atendem neste endereço."
   ],
   "correta": 1,
-  "explicacao": "O verbo 'fazer' indicando tempo decorrido é impessoal: faz dois anos."
+  "explicacao": "O verbo 'fazer' indicando tempo decorrido é impessoal: faz dois anos.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37173",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância nominal",
   "concursos": [
    "basa"
@@ -1331,11 +1403,12 @@
    "Seguem anexa as cópias dos contratos assinados."
   ],
   "correta": 2,
-  "explicacao": "'Anexas' concorda com 'cópias' (feminino plural) e o verbo com o sujeito plural."
+  "explicacao": "'Anexas' concorda com 'cópias' (feminino plural) e o verbo com o sujeito plural.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37174",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Crase",
   "concursos": [
    "basa"
@@ -1349,11 +1422,12 @@
    "Rafael entregou o formulário à ele."
   ],
   "correta": 3,
-  "explicacao": "Há preposição 'a' + artigo 'a' antes de 'agência'; não há crase antes de artigo indefinido, palavra masculina ou pronome pessoal."
+  "explicacao": "Há preposição 'a' + artigo 'a' antes de 'agência'; não há crase antes de artigo indefinido, palavra masculina ou pronome pessoal.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37175",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Crase",
   "concursos": [
    "basa"
@@ -1367,11 +1441,12 @@
    "O atendimento começa às nove horas em Santarém (PA)."
   ],
   "correta": 4,
-  "explicacao": "Indicação de hora determinada pede crase: às nove horas; 'a partir de' não leva crase."
+  "explicacao": "Indicação de hora determinada pede crase: às nove horas; 'a partir de' não leva crase.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37176",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia",
   "concursos": [
    "basa"
@@ -1385,11 +1460,12 @@
    "financiamemto"
   ],
   "correta": 0,
-  "explicacao": "A grafia correta é 'financiamento', com c e sem duplicações indevidas."
+  "explicacao": "A grafia correta é 'financiamento', com c e sem duplicações indevidas.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37177",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia",
   "concursos": [
    "basa"
@@ -1403,11 +1479,12 @@
    "crèdito"
   ],
   "correta": 1,
-  "explicacao": " 'Crédito' é proparoxítona e, portanto, acentuada na antepenúltima sílaba."
+  "explicacao": " 'Crédito' é proparoxítona e, portanto, acentuada na antepenúltima sílaba.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37178",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Acentuação",
   "concursos": [
    "basa"
@@ -1421,11 +1498,12 @@
    "análize, índice, agência"
   ],
   "correta": 2,
-  "explicacao": "Análise e índice são proparoxítonas; agência é paroxítona com ditongo aberto acentuado."
+  "explicacao": "Análise e índice são proparoxítonas; agência é paroxítona com ditongo aberto acentuado.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37179",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pontuação",
   "concursos": [
    "basa"
@@ -1439,11 +1517,12 @@
    "Carla, gerente, da agência, atendeu os clientes."
   ],
   "correta": 3,
-  "explicacao": "O aposto explicativo 'gerente da agência' fica entre vírgulas."
+  "explicacao": "O aposto explicativo 'gerente da agência' fica entre vírgulas.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37180",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pontuação",
   "concursos": [
    "basa"
@@ -1457,11 +1536,12 @@
    "Se o cliente trouxer os documentos, a conta será aberta hoje."
   ],
   "correta": 4,
-  "explicacao": "A oração condicional anteposta é separada por vírgula da oração principal."
+  "explicacao": "A oração condicional anteposta é separada por vírgula da oração principal.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37181",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Regência verbal",
   "concursos": [
    "basa"
@@ -1475,11 +1555,12 @@
    "Elisa assistiu com a palestra sobre crédito rural em Rio Branco (AC)."
   ],
   "correta": 0,
-  "explicacao": "Assistir no sentido de presenciar é transitivo indireto: assistiu à palestra."
+  "explicacao": "Assistir no sentido de presenciar é transitivo indireto: assistiu à palestra.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37182",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Regência verbal",
   "concursos": [
    "basa"
@@ -1493,11 +1574,12 @@
    "Os clientes preferem atendimento digital ante filas longas."
   ],
   "correta": 1,
-  "explicacao": "Preferir constrói-se com 'a': prefere X a Y, sem 'mais' nem 'do que'."
+  "explicacao": "Preferir constrói-se com 'a': prefere X a Y, sem 'mais' nem 'do que'.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37183",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Colocação pronominal",
   "concursos": [
    "basa"
@@ -1511,11 +1593,12 @@
    "Não esqueça se de assinar o contrato, Gisele."
   ],
   "correta": 2,
-  "explicacao": "Palavra negativa atrai o pronome para antes do verbo: não se esqueça."
+  "explicacao": "Palavra negativa atrai o pronome para antes do verbo: não se esqueça.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37184",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pronomes",
   "concursos": [
    "basa"
@@ -1529,11 +1612,12 @@
    "à agência"
   ],
   "correta": 3,
-  "explicacao": " 'Lhe' substitui 'ao gerente', objeto indireto de 'pediu'."
+  "explicacao": " 'Lhe' substitui 'ao gerente', objeto indireto de 'pediu'.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37185",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "basa"
@@ -1547,11 +1631,12 @@
    "adjetivo"
   ],
   "correta": 4,
-  "explicacao": " 'Rápido' qualifica 'atendimento', logo é adjetivo."
+  "explicacao": " 'Rápido' qualifica 'atendimento', logo é adjetivo.",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q37186",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "basa"
@@ -1565,11 +1650,12 @@
    "artigo"
   ],
   "correta": 0,
-  "explicacao": " 'Cedo' modifica o verbo 'abriu', indicando tempo: advérbio."
+  "explicacao": " 'Cedo' modifica o verbo 'abriu', indicando tempo: advérbio.",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q37187",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "basa"
@@ -1583,11 +1669,12 @@
    "inexistente"
   ],
   "correta": 1,
-  "explicacao": "Quem pratica a ação de aprovar são 'os clientes', sujeito simples."
+  "explicacao": "Quem pratica a ação de aprovar são 'os clientes', sujeito simples.",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q37188",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "basa"
@@ -1601,11 +1688,12 @@
    "nós"
   ],
   "correta": 2,
-  "explicacao": "Verbo na terceira pessoa do plural sem referente expresso indica sujeito indeterminado."
+  "explicacao": "Verbo na terceira pessoa do plural sem referente expresso indica sujeito indeterminado.",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q37189",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Voz verbal",
   "concursos": [
    "basa"
@@ -1619,11 +1707,12 @@
    "impessoal"
   ],
   "correta": 3,
-  "explicacao": "Há verbo ser + particípio e agente da passiva: voz passiva analítica."
+  "explicacao": "Há verbo ser + particípio e agente da passiva: voz passiva analítica.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37190",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Voz verbal",
   "concursos": [
    "basa"
@@ -1637,11 +1726,12 @@
    "O crédito foi aprovado pela gerente."
   ],
   "correta": 4,
-  "explicacao": "O objeto direto vira sujeito e o sujeito vira agente da passiva."
+  "explicacao": "O objeto direto vira sujeito e o sujeito vira agente da passiva.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37191",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Semântica",
   "concursos": [
    "basa"
@@ -1655,11 +1745,12 @@
    "condição"
   ],
   "correta": 0,
-  "explicacao": " 'Mas' é conjunção adversativa, de oposição."
+  "explicacao": " 'Mas' é conjunção adversativa, de oposição.",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q37192",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Semântica",
   "concursos": [
    "basa"
@@ -1673,11 +1764,12 @@
    "Ela tem um banco de paciência inesgotável."
   ],
   "correta": 1,
-  "explicacao": "Denotativo é o sentido literal: instituição financeira. Nas demais há sentido figurado ou outro referente."
+  "explicacao": "Denotativo é o sentido literal: instituição financeira. Nas demais há sentido figurado ou outro referente.",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q37193",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sinonímia",
   "concursos": [
    "basa"
@@ -1691,11 +1783,12 @@
    "anular"
   ],
   "correta": 2,
-  "explicacao": "Deferir significa conceder, aprovar o pedido."
+  "explicacao": "Deferir significa conceder, aprovar o pedido.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37194",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Antonímia",
   "concursos": [
    "basa"
@@ -1709,12 +1802,13 @@
    "caloteiro"
   ],
   "correta": 3,
-  "explicacao": "Adimplente é quem cumpre as obrigações; inadimplente, quem não cumpre."
+  "explicacao": "Adimplente é quem cumpre as obrigações; inadimplente, quem não cumpre.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37195",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "basa"
   ],
@@ -1727,12 +1821,13 @@
    "o digital cresceu sem eliminar a preferência pela agência em casos complexos"
   ],
   "correta": 4,
-  "explicacao": "O 'mas' contrapõe o crescimento digital à permanência da preferência presencial em operações complexas."
+  "explicacao": "O 'mas' contrapõe o crescimento digital à permanência da preferência presencial em operações complexas.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q37196",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "basa"
   ],
@@ -1745,11 +1840,12 @@
    "abandonou a atividade rural"
   ],
   "correta": 0,
-  "explicacao": " 'Embora' introduz concessão: mesmo com boa safra, houve prudência."
+  "explicacao": " 'Embora' introduz concessão: mesmo com boa safra, houve prudência.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q37197",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Tipologia textual",
   "concursos": [
    "basa"
@@ -1763,11 +1859,12 @@
    "poético"
   ],
   "correta": 1,
-  "explicacao": "Textos injuntivos orientam ações, como manuais e tutoriais."
+  "explicacao": "Textos injuntivos orientam ações, como manuais e tutoriais.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37198",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Coesão textual",
   "concursos": [
    "basa"
@@ -1781,11 +1878,12 @@
    "marcar tempo futuro"
   ],
   "correta": 2,
-  "explicacao": "O pronome retoma o termo anterior, evitando repetição e mantendo a coesão referencial."
+  "explicacao": "O pronome retoma o termo anterior, evitando repetição e mantendo a coesão referencial.",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q37199",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Formação de palavras",
   "concursos": [
    "basa"
@@ -1799,11 +1897,12 @@
    "onomatopeia"
   ],
   "correta": 3,
-  "explicacao": "O prefixo des- indica ação contrária, acrescentado ao verbo bloquear."
+  "explicacao": "O prefixo des- indica ação contrária, acrescentado ao verbo bloquear.",
+  "termos": "Classes e formação de palavras Língua Portuguesa Morfologia: formação de palavras"
  },
  {
   "id": "q37200",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Formação de palavras",
   "concursos": [
    "basa"
@@ -1817,11 +1916,12 @@
    "agir / fazer"
   ],
   "correta": 4,
-  "explicacao": "Ambas derivam do latim agere (agir): agente é quem age; agência, onde se age/presta serviço."
+  "explicacao": "Ambas derivam do latim agere (agir): agente é quem age; agência, onde se age/presta serviço.",
+  "termos": "Classes e formação de palavras Língua Portuguesa Morfologia: formação de palavras"
  },
  {
   "id": "q37201",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Verbos",
   "concursos": [
    "basa"
@@ -1835,11 +1935,12 @@
    "traga"
   ],
   "correta": 0,
-  "explicacao": "Futuro do subjuntivo de 'trazer' é 'trouxer', usado após 'se' condicional."
+  "explicacao": "Futuro do subjuntivo de 'trazer' é 'trouxer', usado após 'se' condicional.",
+  "termos": "Língua Portuguesa Verbos e tempos verbais"
  },
  {
   "id": "q37202",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Verbos",
   "concursos": [
    "basa"
@@ -1853,11 +1954,12 @@
    "defectivo sem pretérito"
   ],
   "correta": 1,
-  "explicacao": "Haver existencial é impessoal: houve muitas solicitações."
+  "explicacao": "Haver existencial é impessoal: houve muitas solicitações.",
+  "termos": "Língua Portuguesa Verbos e tempos verbais"
  },
  {
   "id": "q37203",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Plural",
   "concursos": [
    "basa"
@@ -1871,11 +1973,12 @@
    "cidadano"
   ],
   "correta": 2,
-  "explicacao": "Cidadão faz plural em -ãos: cidadãos."
+  "explicacao": "Cidadão faz plural em -ãos: cidadãos.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37204",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Plural",
   "concursos": [
    "basa"
@@ -1889,11 +1992,12 @@
    "contratos-modeloes"
   ],
   "correta": 3,
-  "explicacao": "Em compostos com substantivo + substantivo que especifica, em geral só o primeiro flexiona: contratos-modelo."
+  "explicacao": "Em compostos com substantivo + substantivo que especifica, em geral só o primeiro flexiona: contratos-modelo.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37205",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Uso do hífen",
   "concursos": [
    "basa"
@@ -1907,11 +2011,12 @@
    "microcrédito"
   ],
   "correta": 4,
-  "explicacao": "Prefixo micro- junta-se sem hífen quando a palavra seguinte não começa por h nem pela mesma vogal: microcrédito."
+  "explicacao": "Prefixo micro- junta-se sem hífen quando a palavra seguinte não começa por h nem pela mesma vogal: microcrédito.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37206",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Uso do hífen",
   "concursos": [
    "basa"
@@ -1925,11 +2030,12 @@
    "ben-estar"
   ],
   "correta": 0,
-  "explicacao": " 'Bem-estar' é substantivo composto grafado com hífen."
+  "explicacao": " 'Bem-estar' é substantivo composto grafado com hífen.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37207",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Redação oficial",
   "concursos": [
    "basa"
@@ -1943,11 +2049,12 @@
    "uso de emojis para aproximar o leitor"
   ],
   "correta": 1,
-  "explicacao": "A redação oficial exige padrão culto, claro, conciso e impessoal."
+  "explicacao": "A redação oficial exige padrão culto, claro, conciso e impessoal.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37208",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Redação oficial",
   "concursos": [
    "basa"
@@ -1961,11 +2068,12 @@
    "Até mais,"
   ],
   "correta": 2,
-  "explicacao": " 'Atenciosamente' é o fecho padrão para autoridades de igual ou menor hierarquia; 'Respeitosamente', para hierarquia superior."
+  "explicacao": " 'Atenciosamente' é o fecho padrão para autoridades de igual ou menor hierarquia; 'Respeitosamente', para hierarquia superior.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37209",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ambiguidade",
   "concursos": [
    "basa"
@@ -1979,11 +2087,12 @@
    "quando ocorreu o fato"
   ],
   "correta": 3,
-  "explicacao": "O adjunto 'com o binóculo' pode ligar-se ao gerente ou ao cliente, gerando ambiguidade."
+  "explicacao": "O adjunto 'com o binóculo' pode ligar-se ao gerente ou ao cliente, gerando ambiguidade.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37210",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Paralelismo",
   "concursos": [
    "basa"
@@ -1997,12 +2106,13 @@
    "Nelson gosta de atender, orientar e negociar com clientes."
   ],
   "correta": 4,
-  "explicacao": "Os três verbos no infinitivo mantêm estrutura paralela após 'gosta de'."
+  "explicacao": "Os três verbos no infinitivo mantêm estrutura paralela após 'gosta de'.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37211",
-  "materia": "Matemática Financeira e Matemática",
-  "assunto": "Juros simples",
+  "materia": "Matemática Financeira",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "basa"
   ],
@@ -2016,12 +2126,13 @@
   ],
   "correta": 0,
   "explicacao": "J = C·i·n = R$ 2.110,00 × 1% × 6 = R$ 126,60. Montante = R$ 2.110,00 + R$ 126,60 = R$ 2.236,60.",
-  "imagem": "imagens/BAN-q37211.png"
+  "imagem": "imagens/BAN-q37211.png",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37212",
-  "materia": "Matemática Financeira e Matemática",
-  "assunto": "Juros compostos",
+  "materia": "Matemática Financeira",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "basa"
   ],
@@ -2035,11 +2146,12 @@
   ],
   "correta": 1,
   "explicacao": "M = C(1+i)^n = R$ 2.055,00 × (1+10%)^2 = R$ 2.486,55.",
-  "imagem": "imagens/BAN-q37212.png"
+  "imagem": "imagens/BAN-q37212.png",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37213",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Desconto comercial simples",
   "concursos": [
    "basa"
@@ -2054,11 +2166,12 @@
   ],
   "correta": 2,
   "explicacao": "Desconto = N·d·n = R$ 5.000,00 × 2% × 3 = R$ 300,00. Valor atual = R$ 5.000,00 − R$ 300,00 = R$ 4.700,00.",
-  "imagem": "imagens/BAN-q37213.png"
+  "imagem": "imagens/BAN-q37213.png",
+  "termos": "Desconto simples comercial Matemática Financeira e Matemática"
  },
  {
   "id": "q37214",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Porcentagem",
   "concursos": [
    "basa"
@@ -2073,11 +2186,12 @@
   ],
   "correta": 3,
   "explicacao": "Aumento = 5% de R$ 811,00 = R$ 40,55. Novo preço = R$ 851,55.",
-  "imagem": "imagens/BAN-q37214.png"
+  "imagem": "imagens/BAN-q37214.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37215",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Porcentagem",
   "concursos": [
    "basa"
@@ -2092,12 +2206,13 @@
   ],
   "correta": 4,
   "explicacao": "Desconto = 10% de R$ 1.200,00 = R$ 120,00. Pagou R$ 1.200,00 − R$ 120,00 = R$ 1.080,00.",
-  "imagem": "imagens/BAN-q37215.png"
+  "imagem": "imagens/BAN-q37215.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37216",
-  "materia": "Matemática Financeira e Matemática",
-  "assunto": "Regra de três simples",
+  "materia": "Matemática Financeira",
+  "assunto": "Regra de três",
   "concursos": [
    "basa"
   ],
@@ -2111,11 +2226,12 @@
   ],
   "correta": 0,
   "explicacao": "Proporção direta: x = 60 × 6 / 4 = 90 clientes.",
-  "imagem": "imagens/BAN-q37216.png"
+  "imagem": "imagens/BAN-q37216.png",
+  "termos": "Matemática Financeira e Matemática Regra de três simples"
  },
  {
   "id": "q37217",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Média ponderada",
   "concursos": [
    "basa"
@@ -2130,11 +2246,12 @@
   ],
   "correta": 1,
   "explicacao": "Média = (6×1 + 8×2 + 7×3)/6 = 43/6 = 7,17.",
-  "imagem": "imagens/BAN-q37217.png"
+  "imagem": "imagens/BAN-q37217.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37218",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Probabilidade",
   "concursos": [
    "basa"
@@ -2149,11 +2266,12 @@
   ],
   "correta": 2,
   "explicacao": "P = casos favoráveis/total = 3/8 = 37,5%.",
-  "imagem": "imagens/BAN-q37218.png"
+  "imagem": "imagens/BAN-q37218.png",
+  "termos": "Matemática Financeira e Matemática Probabilidade - cálculo Probabilidade básica"
  },
  {
   "id": "q37219",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Amortização (SAC)",
   "concursos": [
    "basa"
@@ -2168,11 +2286,12 @@
   ],
   "correta": 3,
   "explicacao": "Amortização = R$ 60.000,00/12 = R$ 5.000,00. Juros do 1º mês = 1% de R$ 60.000,00 = R$ 600,00. Prestação = R$ 5.600,00.",
-  "imagem": "imagens/BAN-q37219.png"
+  "imagem": "imagens/BAN-q37219.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37220",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Divisão proporcional",
   "concursos": [
    "basa"
@@ -2187,12 +2306,13 @@
   ],
   "correta": 4,
   "explicacao": "Soma das partes = 5. Parte de Marina = R$ 1.800,00 × 2/5 = R$ 720,00.",
-  "imagem": "imagens/BAN-q37220.png"
+  "imagem": "imagens/BAN-q37220.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37221",
-  "materia": "Matemática Financeira e Matemática",
-  "assunto": "Juros simples",
+  "materia": "Matemática Financeira",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "basa"
   ],
@@ -2206,12 +2326,13 @@
   ],
   "correta": 0,
   "explicacao": "J = C·i·n = R$ 3.110,00 × 2% × 8 = R$ 497,60. Montante = R$ 3.110,00 + R$ 497,60 = R$ 3.607,60.",
-  "imagem": "imagens/BAN-q37221.png"
+  "imagem": "imagens/BAN-q37221.png",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37222",
-  "materia": "Matemática Financeira e Matemática",
-  "assunto": "Juros compostos",
+  "materia": "Matemática Financeira",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "basa"
   ],
@@ -2225,11 +2346,12 @@
   ],
   "correta": 1,
   "explicacao": "M = C(1+i)^n = R$ 3.055,00 × (1+5%)^2 = R$ 3.368,14.",
-  "imagem": "imagens/BAN-q37222.png"
+  "imagem": "imagens/BAN-q37222.png",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37223",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Desconto comercial simples",
   "concursos": [
    "basa"
@@ -2244,11 +2366,12 @@
   ],
   "correta": 2,
   "explicacao": "Desconto = N·d·n = R$ 6.500,00 × 3% × 4 = R$ 780,00. Valor atual = R$ 6.500,00 − R$ 780,00 = R$ 5.720,00.",
-  "imagem": "imagens/BAN-q37223.png"
+  "imagem": "imagens/BAN-q37223.png",
+  "termos": "Desconto simples comercial Matemática Financeira e Matemática"
  },
  {
   "id": "q37224",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Porcentagem",
   "concursos": [
    "basa"
@@ -2263,11 +2386,12 @@
   ],
   "correta": 3,
   "explicacao": "Aumento = 10% de R$ 1.211,00 = R$ 121,10. Novo preço = R$ 1.332,10.",
-  "imagem": "imagens/BAN-q37224.png"
+  "imagem": "imagens/BAN-q37224.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37225",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Porcentagem",
   "concursos": [
    "basa"
@@ -2282,12 +2406,13 @@
   ],
   "correta": 4,
   "explicacao": "Desconto = 15% de R$ 1.800,00 = R$ 270,00. Pagou R$ 1.800,00 − R$ 270,00 = R$ 1.530,00.",
-  "imagem": "imagens/BAN-q37225.png"
+  "imagem": "imagens/BAN-q37225.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37226",
-  "materia": "Matemática Financeira e Matemática",
-  "assunto": "Regra de três simples",
+  "materia": "Matemática Financeira",
+  "assunto": "Regra de três",
   "concursos": [
    "basa"
   ],
@@ -2301,11 +2426,12 @@
   ],
   "correta": 0,
   "explicacao": "Proporção direta: x = 80 × 8 / 6 = 107 clientes.",
-  "imagem": "imagens/BAN-q37226.png"
+  "imagem": "imagens/BAN-q37226.png",
+  "termos": "Matemática Financeira e Matemática Regra de três simples"
  },
  {
   "id": "q37227",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Média ponderada",
   "concursos": [
    "basa"
@@ -2320,11 +2446,12 @@
   ],
   "correta": 1,
   "explicacao": "Média = (7×1 + 8×2 + 8×3)/6 = 47/6 = 7,83.",
-  "imagem": "imagens/BAN-q37227.png"
+  "imagem": "imagens/BAN-q37227.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37228",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Probabilidade",
   "concursos": [
    "basa"
@@ -2339,11 +2466,12 @@
   ],
   "correta": 2,
   "explicacao": "P = casos favoráveis/total = 4/9 = 44,4%.",
-  "imagem": "imagens/BAN-q37228.png"
+  "imagem": "imagens/BAN-q37228.png",
+  "termos": "Matemática Financeira e Matemática Probabilidade - cálculo Probabilidade básica"
  },
  {
   "id": "q37229",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Amortização (SAC)",
   "concursos": [
    "basa"
@@ -2358,11 +2486,12 @@
   ],
   "correta": 3,
   "explicacao": "Amortização = R$ 80.000,00/12 = R$ 6.666,67. Juros do 1º mês = 1% de R$ 80.000,00 = R$ 800,00. Prestação = R$ 7.466,67.",
-  "imagem": "imagens/BAN-q37229.png"
+  "imagem": "imagens/BAN-q37229.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37230",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Divisão proporcional",
   "concursos": [
    "basa"
@@ -2377,12 +2506,13 @@
   ],
   "correta": 4,
   "explicacao": "Soma das partes = 5. Parte de Paulo = R$ 2.700,00 × 2/5 = R$ 1.080,00.",
-  "imagem": "imagens/BAN-q37230.png"
+  "imagem": "imagens/BAN-q37230.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37231",
-  "materia": "Matemática Financeira e Matemática",
-  "assunto": "Juros simples",
+  "materia": "Matemática Financeira",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "basa"
   ],
@@ -2396,12 +2526,13 @@
   ],
   "correta": 0,
   "explicacao": "J = C·i·n = R$ 4.110,00 × 3% × 10 = R$ 1.233,00. Montante = R$ 4.110,00 + R$ 1.233,00 = R$ 5.343,00.",
-  "imagem": "imagens/BAN-q37231.png"
+  "imagem": "imagens/BAN-q37231.png",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37232",
-  "materia": "Matemática Financeira e Matemática",
-  "assunto": "Juros compostos",
+  "materia": "Matemática Financeira",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "basa"
   ],
@@ -2415,11 +2546,12 @@
   ],
   "correta": 1,
   "explicacao": "M = C(1+i)^n = R$ 4.055,00 × (1+20%)^2 = R$ 5.839,20.",
-  "imagem": "imagens/BAN-q37232.png"
+  "imagem": "imagens/BAN-q37232.png",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37233",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Desconto comercial simples",
   "concursos": [
    "basa"
@@ -2434,11 +2566,12 @@
   ],
   "correta": 2,
   "explicacao": "Desconto = N·d·n = R$ 8.000,00 × 4% × 5 = R$ 1.600,00. Valor atual = R$ 8.000,00 − R$ 1.600,00 = R$ 6.400,00.",
-  "imagem": "imagens/BAN-q37233.png"
+  "imagem": "imagens/BAN-q37233.png",
+  "termos": "Desconto simples comercial Matemática Financeira e Matemática"
  },
  {
   "id": "q37234",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Porcentagem",
   "concursos": [
    "basa"
@@ -2453,11 +2586,12 @@
   ],
   "correta": 3,
   "explicacao": "Aumento = 15% de R$ 1.611,00 = R$ 241,65. Novo preço = R$ 1.852,65.",
-  "imagem": "imagens/BAN-q37234.png"
+  "imagem": "imagens/BAN-q37234.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37235",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Porcentagem",
   "concursos": [
    "basa"
@@ -2472,12 +2606,13 @@
   ],
   "correta": 4,
   "explicacao": "Desconto = 20% de R$ 2.400,00 = R$ 480,00. Pagou R$ 2.400,00 − R$ 480,00 = R$ 1.920,00.",
-  "imagem": "imagens/BAN-q37235.png"
+  "imagem": "imagens/BAN-q37235.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37236",
-  "materia": "Matemática Financeira e Matemática",
-  "assunto": "Regra de três simples",
+  "materia": "Matemática Financeira",
+  "assunto": "Regra de três",
   "concursos": [
    "basa"
   ],
@@ -2491,11 +2626,12 @@
   ],
   "correta": 0,
   "explicacao": "Proporção direta: x = 100 × 10 / 8 = 125 clientes.",
-  "imagem": "imagens/BAN-q37236.png"
+  "imagem": "imagens/BAN-q37236.png",
+  "termos": "Matemática Financeira e Matemática Regra de três simples"
  },
  {
   "id": "q37237",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Média ponderada",
   "concursos": [
    "basa"
@@ -2510,11 +2646,12 @@
   ],
   "correta": 1,
   "explicacao": "Média = (8×1 + 8×2 + 9×3)/6 = 51/6 = 8,50.",
-  "imagem": "imagens/BAN-q37237.png"
+  "imagem": "imagens/BAN-q37237.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37238",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Probabilidade",
   "concursos": [
    "basa"
@@ -2529,11 +2666,12 @@
   ],
   "correta": 2,
   "explicacao": "P = casos favoráveis/total = 5/10 = 50,0%.",
-  "imagem": "imagens/BAN-q37238.png"
+  "imagem": "imagens/BAN-q37238.png",
+  "termos": "Matemática Financeira e Matemática Probabilidade - cálculo Probabilidade básica"
  },
  {
   "id": "q37239",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Amortização (SAC)",
   "concursos": [
    "basa"
@@ -2548,11 +2686,12 @@
   ],
   "correta": 3,
   "explicacao": "Amortização = R$ 100.000,00/12 = R$ 8.333,33. Juros do 1º mês = 1% de R$ 100.000,00 = R$ 1.000,00. Prestação = R$ 9.333,33.",
-  "imagem": "imagens/BAN-q37239.png"
+  "imagem": "imagens/BAN-q37239.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37240",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Divisão proporcional",
   "concursos": [
    "basa"
@@ -2567,12 +2706,13 @@
   ],
   "correta": 4,
   "explicacao": "Soma das partes = 5. Parte de Sônia = R$ 3.600,00 × 2/5 = R$ 1.440,00.",
-  "imagem": "imagens/BAN-q37240.png"
+  "imagem": "imagens/BAN-q37240.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37241",
-  "materia": "Matemática Financeira e Matemática",
-  "assunto": "Juros simples",
+  "materia": "Matemática Financeira",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "basa"
   ],
@@ -2586,12 +2726,13 @@
   ],
   "correta": 0,
   "explicacao": "J = C·i·n = R$ 5.110,00 × 4% × 12 = R$ 2.452,80. Montante = R$ 5.110,00 + R$ 2.452,80 = R$ 7.562,80.",
-  "imagem": "imagens/BAN-q37241.png"
+  "imagem": "imagens/BAN-q37241.png",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37242",
-  "materia": "Matemática Financeira e Matemática",
-  "assunto": "Juros compostos",
+  "materia": "Matemática Financeira",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "basa"
   ],
@@ -2605,11 +2746,12 @@
   ],
   "correta": 1,
   "explicacao": "M = C(1+i)^n = R$ 5.055,00 × (1+10%)^3 = R$ 6.728,21.",
-  "imagem": "imagens/BAN-q37242.png"
+  "imagem": "imagens/BAN-q37242.png",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37243",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Desconto comercial simples",
   "concursos": [
    "basa"
@@ -2624,11 +2766,12 @@
   ],
   "correta": 2,
   "explicacao": "Desconto = N·d·n = R$ 9.500,00 × 5% × 6 = R$ 2.850,00. Valor atual = R$ 9.500,00 − R$ 2.850,00 = R$ 6.650,00.",
-  "imagem": "imagens/BAN-q37243.png"
+  "imagem": "imagens/BAN-q37243.png",
+  "termos": "Desconto simples comercial Matemática Financeira e Matemática"
  },
  {
   "id": "q37244",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Porcentagem",
   "concursos": [
    "basa"
@@ -2643,11 +2786,12 @@
   ],
   "correta": 3,
   "explicacao": "Aumento = 20% de R$ 2.011,00 = R$ 402,20. Novo preço = R$ 2.413,20.",
-  "imagem": "imagens/BAN-q37244.png"
+  "imagem": "imagens/BAN-q37244.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37245",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Porcentagem",
   "concursos": [
    "basa"
@@ -2662,12 +2806,13 @@
   ],
   "correta": 4,
   "explicacao": "Desconto = 25% de R$ 3.000,00 = R$ 750,00. Pagou R$ 3.000,00 − R$ 750,00 = R$ 2.250,00.",
-  "imagem": "imagens/BAN-q37245.png"
+  "imagem": "imagens/BAN-q37245.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37246",
-  "materia": "Matemática Financeira e Matemática",
-  "assunto": "Regra de três simples",
+  "materia": "Matemática Financeira",
+  "assunto": "Regra de três",
   "concursos": [
    "basa"
   ],
@@ -2681,11 +2826,12 @@
   ],
   "correta": 0,
   "explicacao": "Proporção direta: x = 120 × 12 / 10 = 144 clientes.",
-  "imagem": "imagens/BAN-q37246.png"
+  "imagem": "imagens/BAN-q37246.png",
+  "termos": "Matemática Financeira e Matemática Regra de três simples"
  },
  {
   "id": "q37247",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Média ponderada",
   "concursos": [
    "basa"
@@ -2700,11 +2846,12 @@
   ],
   "correta": 1,
   "explicacao": "Média = (9×1 + 8×2 + 10×3)/6 = 55/6 = 9,17.",
-  "imagem": "imagens/BAN-q37247.png"
+  "imagem": "imagens/BAN-q37247.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37248",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Probabilidade",
   "concursos": [
    "basa"
@@ -2719,11 +2866,12 @@
   ],
   "correta": 2,
   "explicacao": "P = casos favoráveis/total = 6/11 = 54,5%.",
-  "imagem": "imagens/BAN-q37248.png"
+  "imagem": "imagens/BAN-q37248.png",
+  "termos": "Matemática Financeira e Matemática Probabilidade - cálculo Probabilidade básica"
  },
  {
   "id": "q37249",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Amortização (SAC)",
   "concursos": [
    "basa"
@@ -2738,11 +2886,12 @@
   ],
   "correta": 3,
   "explicacao": "Amortização = R$ 120.000,00/12 = R$ 10.000,00. Juros do 1º mês = 1% de R$ 120.000,00 = R$ 1.200,00. Prestação = R$ 11.200,00.",
-  "imagem": "imagens/BAN-q37249.png"
+  "imagem": "imagens/BAN-q37249.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37250",
-  "materia": "Matemática Financeira e Matemática",
+  "materia": "Matemática Financeira",
   "assunto": "Divisão proporcional",
   "concursos": [
    "basa"
@@ -2757,11 +2906,12 @@
   ],
   "correta": 4,
   "explicacao": "Soma das partes = 5. Parte de Bruno = R$ 4.500,00 × 2/5 = R$ 1.800,00.",
-  "imagem": "imagens/BAN-q37250.png"
+  "imagem": "imagens/BAN-q37250.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37251",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Acessibilidade",
   "concursos": [
    "basa"
@@ -2775,11 +2925,12 @@
    "eliminar o atendimento presencial"
   ],
   "correta": 0,
-  "explicacao": "Acessibilidade é direito e requisito de inclusão nos serviços."
+  "explicacao": "Acessibilidade é direito e requisito de inclusão nos serviços.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37252",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Qualidade",
   "concursos": [
    "basa"
@@ -2793,11 +2944,12 @@
    "o número de contas abertas"
   ],
   "correta": 1,
-  "explicacao": "NPS classifica promotores, neutros e detratores a partir da intenção de recomendação."
+  "explicacao": "NPS classifica promotores, neutros e detratores a partir da intenção de recomendação.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37253",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Fidelização",
   "concursos": [
    "basa"
@@ -2811,11 +2963,12 @@
    "produtos por cliente"
   ],
   "correta": 2,
-  "explicacao": "Churn mede evasão de clientes; reduzi-lo é objetivo de retenção."
+  "explicacao": "Churn mede evasão de clientes; reduzi-lo é objetivo de retenção.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37254",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Vendas",
   "concursos": [
    "basa"
@@ -2829,11 +2982,12 @@
    "cancelar produtos do cliente"
   ],
   "correta": 3,
-  "explicacao": "Venda cruzada oferece complementos pertinentes, respeitada a necessidade do cliente."
+  "explicacao": "Venda cruzada oferece complementos pertinentes, respeitada a necessidade do cliente.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37255",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Vendas",
   "concursos": [
    "basa"
@@ -2847,11 +3001,12 @@
    "sugerir versão superior ou mais completa do produto, com benefício claro ao cliente"
   ],
   "correta": 4,
-  "explicacao": "Up-selling propõe upgrade vantajoso e transparente."
+  "explicacao": "Up-selling propõe upgrade vantajoso e transparente.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37256",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Negociação",
   "concursos": [
    "basa"
@@ -2865,11 +3020,12 @@
    "adiar indefinidamente a decisão"
   ],
   "correta": 0,
-  "explicacao": "Negociação integrativa cria valor e preserva o relacionamento."
+  "explicacao": "Negociação integrativa cria valor e preserva o relacionamento.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37257",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Comunicação",
   "concursos": [
    "basa"
@@ -2883,11 +3039,12 @@
    "entregar o contrato só após a assinatura"
   ],
   "correta": 1,
-  "explicacao": "Clareza e transparência são deveres na oferta de crédito."
+  "explicacao": "Clareza e transparência são deveres na oferta de crédito.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37258",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Reclamações",
   "concursos": [
    "basa"
@@ -2901,11 +3058,12 @@
    "oferecer produto para compensar sem apurar"
   ],
   "correta": 2,
-  "explicacao": "Escuta, registro e solução com retorno são o fluxo correto de tratamento."
+  "explicacao": "Escuta, registro e solução com retorno são o fluxo correto de tratamento.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37259",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Ouvidoria",
   "concursos": [
    "basa"
@@ -2919,11 +3077,12 @@
    "cartório de protestos"
   ],
   "correta": 3,
-  "explicacao": "A ouvidoria revisa casos não solucionados no atendimento comum."
+  "explicacao": "A ouvidoria revisa casos não solucionados no atendimento comum.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37260",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Experiência do cliente",
   "concursos": [
    "basa"
@@ -2937,11 +3096,12 @@
    "identificar pontos de contato e atritos, melhorando a experiência"
   ],
   "correta": 4,
-  "explicacao": "A jornada revela onde o cliente encontra dificuldades e oportunidades de melhoria."
+  "explicacao": "A jornada revela onde o cliente encontra dificuldades e oportunidades de melhoria.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37261",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Valor percebido",
   "concursos": [
    "basa"
@@ -2955,11 +3115,12 @@
    "da quantidade de tarifas"
   ],
   "correta": 0,
-  "explicacao": "Valor é a relação entre benefícios recebidos e sacrifícios feitos."
+  "explicacao": "Valor é a relação entre benefícios recebidos e sacrifícios feitos.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37262",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Prospecção",
   "concursos": [
    "basa"
@@ -2973,11 +3134,12 @@
    "a ocultação da identidade da empresa"
   ],
   "correta": 1,
-  "explicacao": "Prospecção deve observar privacidade, consentimento e boas práticas."
+  "explicacao": "Prospecção deve observar privacidade, consentimento e boas práticas.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37263",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Metas",
   "concursos": [
    "basa"
@@ -2991,12 +3153,13 @@
    "baseadas só em quantidade, sem qualidade"
   ],
   "correta": 2,
-  "explicacao": "Meta sem ética gera venda indevida e risco reputacional e regulatório."
+  "explicacao": "Meta sem ética gera venda indevida e risco reputacional e regulatório.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37264",
-  "materia": "Vendas e Atendimento",
-  "assunto": "Atendimento digital",
+  "materia": "Vendas e Negociação",
+  "assunto": "Atendimento Digital",
   "concursos": [
    "basa"
   ],
@@ -3009,11 +3172,12 @@
    "enviar contratos sem registro"
   ],
   "correta": 3,
-  "explicacao": "Segurança e autenticação protegem cliente e instituição no digital."
+  "explicacao": "Segurança e autenticação protegem cliente e instituição no digital.",
+  "termos": "Atendimento digital Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37265",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Gestão de carteira",
   "concursos": [
    "basa"
@@ -3027,11 +3191,12 @@
    "identificar necessidades, riscos e oportunidades de relacionamento"
   ],
   "correta": 4,
-  "explicacao": "Gestão ativa da carteira sustenta relacionamento e resultado."
+  "explicacao": "Gestão ativa da carteira sustenta relacionamento e resultado.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37266",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Argumentação",
   "concursos": [
    "basa"
@@ -3045,11 +3210,12 @@
    "promessas de retorno garantido em investimento de risco"
   ],
   "correta": 0,
-  "explicacao": "Argumentar é traduzir atributos em benefícios reais e comprováveis."
+  "explicacao": "Argumentar é traduzir atributos em benefícios reais e comprováveis.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37267",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Precificação",
   "concursos": [
    "basa"
@@ -3063,11 +3229,12 @@
    "a taxa sem os demais encargos"
   ],
   "correta": 1,
-  "explicacao": "Transparência exige CET e montante total da operação."
+  "explicacao": "Transparência exige CET e montante total da operação.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37268",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Diversidade",
   "concursos": [
    "basa"
@@ -3081,11 +3248,12 @@
    "impor crenças pessoais ao cliente"
   ],
   "correta": 2,
-  "explicacao": "Respeito e não discriminação são bases do atendimento e da ética."
+  "explicacao": "Respeito e não discriminação são bases do atendimento e da ética.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37269",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Trabalho em equipe",
   "concursos": [
    "basa"
@@ -3099,11 +3267,12 @@
    "substituir a responsabilidade individual"
   ],
   "correta": 3,
-  "explicacao": "Colaboração interna, com sigilo, melhora a experiência do cliente."
+  "explicacao": "Colaboração interna, com sigilo, melhora a experiência do cliente.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37270",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Gestão do tempo",
   "concursos": [
    "basa"
@@ -3117,11 +3286,12 @@
    "cumprir prazos e focar ações de maior impacto no cliente e no resultado"
   ],
   "correta": 4,
-  "explicacao": "Gestão de prioridades organiza a rotina comercial."
+  "explicacao": "Gestão de prioridades organiza a rotina comercial.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37271",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Indicadores",
   "concursos": [
    "basa"
@@ -3135,11 +3305,12 @@
    "receita multiplicada pelo número de produtos"
   ],
   "correta": 0,
-  "explicacao": "Ticket médio = receita / quantidade de transações ou clientes."
+  "explicacao": "Ticket médio = receita / quantidade de transações ou clientes.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37272",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Funil de vendas",
   "concursos": [
    "basa"
@@ -3153,11 +3324,12 @@
    "treinar a equipe de caixa"
   ],
   "correta": 1,
-  "explicacao": "Prospecção é a busca ativa de novos clientes potenciais."
+  "explicacao": "Prospecção é a busca ativa de novos clientes potenciais.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37273",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Segmentação",
   "concursos": [
    "basa"
@@ -3171,11 +3343,12 @@
    "reduzir o horário de atendimento"
   ],
   "correta": 2,
-  "explicacao": "Segmentação permite ofertas e comunicação mais relevantes por perfil."
+  "explicacao": "Segmentação permite ofertas e comunicação mais relevantes por perfil.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37274",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Marketing",
   "concursos": [
    "basa"
@@ -3189,11 +3362,12 @@
    "praça, público, propaganda e parcela"
   ],
   "correta": 3,
-  "explicacao": "Produto, preço, praça e promoção formam o composto clássico de marketing."
+  "explicacao": "Produto, preço, praça e promoção formam o composto clássico de marketing.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37275",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Atendimento",
   "concursos": [
    "basa"
@@ -3207,11 +3381,12 @@
    "ouvir com atenção, confirmar entendimento e responder às necessidades do cliente"
   ],
   "correta": 4,
-  "explicacao": "Escutar, parafrasear e confirmar gera confiança e soluções adequadas."
+  "explicacao": "Escutar, parafrasear e confirmar gera confiança e soluções adequadas.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37276",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Objeções",
   "concursos": [
    "basa"
@@ -3225,11 +3400,12 @@
    "encerrar o atendimento imediatamente"
   ],
   "correta": 0,
-  "explicacao": "Tratar objeções com transparência e informação preserva a relação e a ética."
+  "explicacao": "Tratar objeções com transparência e informação preserva a relação e a ética.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37277",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "CRM",
   "concursos": [
    "basa"
@@ -3243,11 +3419,12 @@
    "definir a taxa Selic"
   ],
   "correta": 1,
-  "explicacao": "CRM organiza dados e histórico do cliente para gestão do relacionamento."
+  "explicacao": "CRM organiza dados e histórico do cliente para gestão do relacionamento.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37278",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Pós-venda",
   "concursos": [
    "basa"
@@ -3261,11 +3438,12 @@
    "dispensar o cumprimento do contrato"
   ],
   "correta": 2,
-  "explicacao": "Acompanhar após a venda fortalece o vínculo e a recompra."
+  "explicacao": "Acompanhar após a venda fortalece o vínculo e a recompra.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37279",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Adequação do produto",
   "concursos": [
    "basa"
@@ -3279,11 +3457,12 @@
    "gestão de estoque"
   ],
   "correta": 3,
-  "explicacao": "Suitability garante que a recomendação combina com o perfil do investidor."
+  "explicacao": "Suitability garante que a recomendação combina com o perfil do investidor.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37280",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Ética em vendas",
   "concursos": [
    "basa"
@@ -3297,11 +3476,12 @@
    "a ética profissional e o dever de transparência com o consumidor"
   ],
   "correta": 4,
-  "explicacao": "Vender sem necessidade do cliente é conduta antiética e pode gerar sanções."
+  "explicacao": "Vender sem necessidade do cliente é conduta antiética e pode gerar sanções.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37281",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Direitos do consumidor",
   "concursos": [
    "basa"
@@ -3315,11 +3495,12 @@
    "reembolso somente em mercadorias"
   ],
   "correta": 0,
-  "explicacao": "O art. 49 do CDC prevê desistência em 7 dias nas contratações fora do estabelecimento."
+  "explicacao": "O art. 49 do CDC prevê desistência em 7 dias nas contratações fora do estabelecimento.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37282",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Atendimento prioritário",
   "concursos": [
    "basa"
@@ -3333,11 +3514,12 @@
    "somente correntistas antigos"
   ],
   "correta": 1,
-  "explicacao": "A legislação garante prioridade a grupos específicos no atendimento."
+  "explicacao": "A legislação garante prioridade a grupos específicos no atendimento.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37283",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Funil de vendas e indicadores",
   "concursos": [
    "basa"
@@ -3352,11 +3534,12 @@
   ],
   "correta": 2,
   "explicacao": "Vendas = 211 × 10% = 21 (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37283.png"
+  "imagem": "imagens/BAN-q37283.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37284",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Funil de vendas e indicadores",
   "concursos": [
    "basa"
@@ -3371,11 +3554,12 @@
   ],
   "correta": 3,
   "explicacao": "Vendas = 261 × 15% = 39. Receita = 39 × R$ 400,00 = R$ 15.600,00 (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37284.png"
+  "imagem": "imagens/BAN-q37284.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37285",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Funil de vendas e indicadores",
   "concursos": [
    "basa"
@@ -3390,11 +3574,12 @@
   ],
   "correta": 4,
   "explicacao": "Vendas = 311 × 20% = 62 (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37285.png"
+  "imagem": "imagens/BAN-q37285.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37286",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Funil de vendas e indicadores",
   "concursos": [
    "basa"
@@ -3409,11 +3594,12 @@
   ],
   "correta": 0,
   "explicacao": "Vendas = 361 × 25% = 90. Receita = 90 × R$ 600,00 = R$ 54.000,00 (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37286.png"
+  "imagem": "imagens/BAN-q37286.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37287",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Funil de vendas e indicadores",
   "concursos": [
    "basa"
@@ -3428,11 +3614,12 @@
   ],
   "correta": 1,
   "explicacao": "Vendas = 411 × 10% = 41 (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37287.png"
+  "imagem": "imagens/BAN-q37287.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37288",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Funil de vendas e indicadores",
   "concursos": [
    "basa"
@@ -3447,11 +3634,12 @@
   ],
   "correta": 2,
   "explicacao": "Vendas = 461 × 15% = 69. Receita = 69 × R$ 800,00 = R$ 55.200,00 (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37288.png"
+  "imagem": "imagens/BAN-q37288.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37289",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Funil de vendas e indicadores",
   "concursos": [
    "basa"
@@ -3466,11 +3654,12 @@
   ],
   "correta": 3,
   "explicacao": "Vendas = 511 × 20% = 102 (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37289.png"
+  "imagem": "imagens/BAN-q37289.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37290",
-  "materia": "Vendas e Atendimento",
+  "materia": "Vendas e Negociação",
   "assunto": "Funil de vendas e indicadores",
   "concursos": [
    "basa"
@@ -3485,7 +3674,8 @@
   ],
   "correta": 4,
   "explicacao": "Vendas = 561 × 25% = 140. Receita = 140 × R$ 1.000,00 = R$ 140.000,00 (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37290.png"
+  "imagem": "imagens/BAN-q37290.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37291",
@@ -3503,7 +3693,8 @@
    "imprimir a página"
   ],
   "correta": 0,
-  "explicacao": "Ctrl+C copia; Ctrl+V cola; Ctrl+Z desfaz; Ctrl+S salva (em muitos programas)."
+  "explicacao": "Ctrl+C copia; Ctrl+V cola; Ctrl+Z desfaz; Ctrl+S salva (em muitos programas).",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37292",
@@ -3521,7 +3712,8 @@
    "substituem bancos de dados"
   ],
   "correta": 1,
-  "explicacao": "PDF mantém layout fiel e é padrão para documentos e comprovantes."
+  "explicacao": "PDF mantém layout fiel e é padrão para documentos e comprovantes.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37293",
@@ -3539,7 +3731,8 @@
    "cabos de conexão de rede"
   ],
   "correta": 2,
-  "explicacao": "Cookies guardam informações de sessão e preferências do usuário."
+  "explicacao": "Cookies guardam informações de sessão e preferências do usuário.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37294",
@@ -3557,7 +3750,8 @@
    "usar somente computadores locais"
   ],
   "correta": 3,
-  "explicacao": "Nuvem oferece armazenamento e processamento remotos escaláveis."
+  "explicacao": "Nuvem oferece armazenamento e processamento remotos escaláveis.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Computação em nuvem e dispositivos Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37295",
@@ -3575,7 +3769,8 @@
    "armazena temporariamente dados em uso, perdendo o conteúdo ao desligar"
   ],
   "correta": 4,
-  "explicacao": "RAM é memória volátil de trabalho; armazenamento permanente fica em SSD/HD."
+  "explicacao": "RAM é memória volátil de trabalho; armazenamento permanente fica em SSD/HD.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37296",
@@ -3593,7 +3788,8 @@
    "dispensar sistema operacional"
   ],
   "correta": 0,
-  "explicacao": "SSD usa memória flash, sem discos giratórios, com acesso mais veloz."
+  "explicacao": "SSD usa memória flash, sem discos giratórios, com acesso mais veloz.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37297",
@@ -3611,7 +3807,8 @@
    "ligar para o número indicado na mensagem suspeita"
   ],
   "correta": 1,
-  "explicacao": "Bancos não pedem senha por e-mail; confirme sempre nos canais oficiais."
+  "explicacao": "Bancos não pedem senha por e-mail; confirme sempre nos canais oficiais.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37298",
@@ -3629,7 +3826,8 @@
    "tradução do documento para outros idiomas"
   ],
   "correta": 2,
-  "explicacao": "Certificado digital vincula a assinatura ao titular e detecta alterações."
+  "explicacao": "Certificado digital vincula a assinatura ao titular e detecta alterações.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37299",
@@ -3647,7 +3845,8 @@
    "funcionar sem computador"
   ],
   "correta": 3,
-  "explicacao": "Liberdades de uso e modificação definem o software livre, respeitada a licença."
+  "explicacao": "Liberdades de uso e modificação definem o software livre, respeitada a licença.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37300",
@@ -3665,7 +3864,8 @@
    "longa, única para cada serviço e difícil de adivinhar"
   ],
   "correta": 4,
-  "explicacao": "Senhas longas e exclusivas, com gerenciador, reduzem risco de invasão."
+  "explicacao": "Senhas longas e exclusivas, com gerenciador, reduzem risco de invasão.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37301",
@@ -3683,7 +3883,8 @@
    "fazer pagamentos sem conta"
   ],
   "correta": 0,
-  "explicacao": "IP é o identificador lógico do dispositivo na rede."
+  "explicacao": "IP é o identificador lógico do dispositivo na rede.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37302",
@@ -3701,7 +3902,8 @@
    "documentos de texto livre"
   ],
   "correta": 1,
-  "explicacao": "Tabelas relacionadas por chaves são a base do modelo relacional."
+  "explicacao": "Tabelas relacionadas por chaves são a base do modelo relacional.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Banco de dados e SQL Banco de dados — SQL Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37303",
@@ -3719,7 +3921,8 @@
    "criptografa legitimamente as senhas do usuário"
   ],
   "correta": 2,
-  "explicacao": "Phishing imita remetentes confiáveis para roubar credenciais e dados."
+  "explicacao": "Phishing imita remetentes confiáveis para roubar credenciais e dados.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37304",
@@ -3737,7 +3940,8 @@
    "permite acesso sem identificação"
   ],
   "correta": 3,
-  "explicacao": "Um segundo fator dificulta o acesso mesmo se a senha vazar."
+  "explicacao": "Um segundo fator dificulta o acesso mesmo se a senha vazar.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37305",
@@ -3755,7 +3959,8 @@
    "criptografa arquivos da vítima e exige pagamento pelo resgate"
   ],
   "correta": 4,
-  "explicacao": "Ransomware sequestra dados mediante criptografia e extorsão."
+  "explicacao": "Ransomware sequestra dados mediante criptografia e extorsão.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37306",
@@ -3773,7 +3978,8 @@
    "três usuários com a mesma senha"
   ],
   "correta": 0,
-  "explicacao": "Cópias múltiplas e uma externa protegem contra falhas e ataques."
+  "explicacao": "Cópias múltiplas e uma externa protegem contra falhas e ataques.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37307",
@@ -3791,7 +3997,8 @@
    "o funcionamento das bolsas de valores"
   ],
   "correta": 1,
-  "explicacao": "A LGPD estabelece direitos dos titulares e deveres de quem trata dados pessoais."
+  "explicacao": "A LGPD estabelece direitos dos titulares e deveres de quem trata dados pessoais.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37308",
@@ -3809,7 +4016,8 @@
    "publicidade personalizada"
   ],
   "correta": 2,
-  "explicacao": "O 'S' indica camada de segurança (TLS) que cifra os dados em trânsito."
+  "explicacao": "O 'S' indica camada de segurança (TLS) que cifra os dados em trânsito.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37309",
@@ -3827,7 +4035,8 @@
    "fazer backup de sites"
   ],
   "correta": 3,
-  "explicacao": "DNS converte nomes legíveis, como o de um banco, no IP correspondente."
+  "explicacao": "DNS converte nomes legíveis, como o de um banco, no IP correspondente.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37310",
@@ -3845,7 +4054,8 @@
    "conectar dispositivos em área geograficamente limitada, como um escritório"
   ],
   "correta": 4,
-  "explicacao": "LAN é rede de curta distância, típica de empresas e residências."
+  "explicacao": "LAN é rede de curta distância, típica de empresas e residências.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37311",
@@ -3863,7 +4073,8 @@
    "imprimir documentos sem impressora"
   ],
   "correta": 0,
-  "explicacao": "Windows e Linux são exemplos de sistemas operacionais que gerenciam os recursos da máquina."
+  "explicacao": "Windows e Linux são exemplos de sistemas operacionais que gerenciam os recursos da máquina.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
  {
   "id": "q37312",
@@ -3881,7 +4092,8 @@
    "criar gráficos automaticamente"
   ],
   "correta": 1,
-  "explicacao": "SOMA(A1:A10), por exemplo, totaliza os valores do intervalo."
+  "explicacao": "SOMA(A1:A10), por exemplo, totaliza os valores do intervalo.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37313",
@@ -3899,7 +4111,8 @@
    "=SE(B2:B11)"
   ],
   "correta": 2,
-  "explicacao": "A função MÉDIA retorna a média aritmética do intervalo indicado."
+  "explicacao": "A função MÉDIA retorna a média aritmética do intervalo indicado.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37314",
@@ -3918,7 +4131,8 @@
   ],
   "correta": 3,
   "explicacao": "Na tabela, Ctrl+C corresponde a copiar.",
-  "imagem": "imagens/BAN-q37314.png"
+  "imagem": "imagens/BAN-q37314.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37315",
@@ -3937,7 +4151,8 @@
   ],
   "correta": 4,
   "explicacao": "Na tabela, Ctrl+Z corresponde a desfazer.",
-  "imagem": "imagens/BAN-q37315.png"
+  "imagem": "imagens/BAN-q37315.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37316",
@@ -3956,7 +4171,8 @@
   ],
   "correta": 0,
   "explicacao": "Na tabela, Ctrl+P corresponde a imprimir.",
-  "imagem": "imagens/BAN-q37316.png"
+  "imagem": "imagens/BAN-q37316.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37317",
@@ -3975,7 +4191,8 @@
   ],
   "correta": 1,
   "explicacao": "Na tabela, Ctrl+X corresponde a recortar.",
-  "imagem": "imagens/BAN-q37317.png"
+  "imagem": "imagens/BAN-q37317.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37318",
@@ -3994,7 +4211,8 @@
   ],
   "correta": 2,
   "explicacao": "Na tabela, Ctrl+C corresponde a copiar.",
-  "imagem": "imagens/BAN-q37318.png"
+  "imagem": "imagens/BAN-q37318.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37319",
@@ -4013,7 +4231,8 @@
   ],
   "correta": 3,
   "explicacao": "Na tabela, Ctrl+F corresponde a localizar/buscar.",
-  "imagem": "imagens/BAN-q37319.png"
+  "imagem": "imagens/BAN-q37319.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37320",
@@ -4032,11 +4251,12 @@
   ],
   "correta": 4,
   "explicacao": "Na tabela, Ctrl+A corresponde a selecionar tudo.",
-  "imagem": "imagens/BAN-q37320.png"
+  "imagem": "imagens/BAN-q37320.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37321",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Capitais regionais",
   "concursos": [
    "basa"
@@ -4050,11 +4270,12 @@
    "Cuiabá"
   ],
   "correta": 0,
-  "explicacao": "A capital de Acre é Rio Branco."
+  "explicacao": "A capital de Acre é Rio Branco.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37322",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Capitais regionais",
   "concursos": [
    "basa"
@@ -4068,11 +4289,12 @@
    "Belém"
   ],
   "correta": 1,
-  "explicacao": "A capital de Amapá é Macapá."
+  "explicacao": "A capital de Amapá é Macapá.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37323",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Capitais regionais",
   "concursos": [
    "basa"
@@ -4086,11 +4308,12 @@
    "Porto Velho"
   ],
   "correta": 2,
-  "explicacao": "A capital de Amazonas é Manaus."
+  "explicacao": "A capital de Amazonas é Manaus.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37324",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Capitais regionais",
   "concursos": [
    "basa"
@@ -4104,11 +4327,12 @@
    "Boa Vista"
   ],
   "correta": 3,
-  "explicacao": "A capital de Maranhão é São Luís."
+  "explicacao": "A capital de Maranhão é São Luís.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37325",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Capitais regionais",
   "concursos": [
    "basa"
@@ -4122,11 +4346,12 @@
    "Cuiabá"
   ],
   "correta": 4,
-  "explicacao": "A capital de Mato Grosso é Cuiabá."
+  "explicacao": "A capital de Mato Grosso é Cuiabá.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37326",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Capitais regionais",
   "concursos": [
    "basa"
@@ -4140,11 +4365,12 @@
    "Rio Branco"
   ],
   "correta": 0,
-  "explicacao": "A capital de Pará é Belém."
+  "explicacao": "A capital de Pará é Belém.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37327",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Capitais regionais",
   "concursos": [
    "basa"
@@ -4158,11 +4384,12 @@
    "Macapá"
   ],
   "correta": 1,
-  "explicacao": "A capital de Rondônia é Porto Velho."
+  "explicacao": "A capital de Rondônia é Porto Velho.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37328",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Capitais regionais",
   "concursos": [
    "basa"
@@ -4176,11 +4403,12 @@
    "Manaus"
   ],
   "correta": 2,
-  "explicacao": "A capital de Roraima é Boa Vista."
+  "explicacao": "A capital de Roraima é Boa Vista.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37329",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Capitais regionais",
   "concursos": [
    "basa"
@@ -4194,11 +4422,12 @@
    "São Luís"
   ],
   "correta": 3,
-  "explicacao": "A capital de Tocantins é Palmas."
+  "explicacao": "A capital de Tocantins é Palmas.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37330",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Geografia da Amazônia",
   "concursos": [
    "basa"
@@ -4212,11 +4441,12 @@
    "Amazonas"
   ],
   "correta": 4,
-  "explicacao": "O Amazonas é o maior estado do país em área."
+  "explicacao": "O Amazonas é o maior estado do país em área.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37331",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Geografia da Amazônia",
   "concursos": [
    "basa"
@@ -4230,11 +4460,12 @@
    "Palmas (TO)"
   ],
   "correta": 0,
-  "explicacao": "O fenômeno ocorre na confluência do Negro com o Solimões, perto de Manaus."
+  "explicacao": "O fenômeno ocorre na confluência do Negro com o Solimões, perto de Manaus.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37332",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Geografia da Amazônia",
   "concursos": [
    "basa"
@@ -4248,11 +4479,12 @@
    "agricultura de clima temperado"
   ],
   "correta": 1,
-  "explicacao": "A Zona Franca atrai indústrias com incentivos fiscais na Amazônia Ocidental."
+  "explicacao": "A Zona Franca atrai indústrias com incentivos fiscais na Amazônia Ocidental.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37333",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Meio ambiente",
   "concursos": [
    "basa"
@@ -4266,11 +4498,12 @@
    "Restinga"
   ],
   "correta": 2,
-  "explicacao": "A floresta equatorial densa e úmida domina a região, com áreas de cerrado e pantanal nas bordas."
+  "explicacao": "A floresta equatorial densa e úmida domina a região, com áreas de cerrado e pantanal nas bordas.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia e meio ambiente Conhecimentos Gerais Meio ambiente e energia Meio ambiente e sustentabilidade"
  },
  {
   "id": "q37334",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Meio ambiente",
   "concursos": [
    "basa"
@@ -4284,11 +4517,12 @@
    "tipos de pastagem plantada"
   ],
   "correta": 3,
-  "explicacao": "Várzea e igapó são florestas inundáveis; terra firme não sofre inundação regular."
+  "explicacao": "Várzea e igapó são florestas inundáveis; terra firme não sofre inundação regular.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia e meio ambiente Conhecimentos Gerais Meio ambiente e energia Meio ambiente e sustentabilidade"
  },
  {
   "id": "q37335",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Economia regional",
   "concursos": [
    "basa"
@@ -4302,11 +4536,12 @@
    "principal produtor nacional"
   ],
   "correta": 4,
-  "explicacao": "O Pará lidera a produção brasileira de açaí, com destaque para o estuário amazônico."
+  "explicacao": "O Pará lidera a produção brasileira de açaí, com destaque para o estuário amazônico.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37336",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Economia regional",
   "concursos": [
    "basa"
@@ -4320,11 +4555,12 @@
    "cerrado mineiro, exclusivamente"
   ],
   "correta": 0,
-  "explicacao": "A castanha é coletada de castanheiras nativas da floresta amazônica."
+  "explicacao": "A castanha é coletada de castanheiras nativas da floresta amazônica.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37337",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "História regional",
   "concursos": [
    "basa"
@@ -4338,11 +4574,12 @@
    "Salvador e Recife"
   ],
   "correta": 1,
-  "explicacao": "A exportação do látex financiou o apogeu de Manaus e Belém no período."
+  "explicacao": "A exportação do látex financiou o apogeu de Manaus e Belém no período.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37338",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Geografia da Amazônia",
   "concursos": [
    "basa"
@@ -4356,11 +4593,12 @@
    "Tocantins"
   ],
   "correta": 2,
-  "explicacao": "Marajó está na foz do Amazonas, no litoral paraense."
+  "explicacao": "Marajó está na foz do Amazonas, no litoral paraense.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37339",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Geografia da Amazônia",
   "concursos": [
    "basa"
@@ -4374,11 +4612,12 @@
    "Amapá"
   ],
   "correta": 3,
-  "explicacao": "Os Lençóis Maranhenses estão no litoral do Maranhão."
+  "explicacao": "Os Lençóis Maranhenses estão no litoral do Maranhão.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37340",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Geografia da Amazônia",
   "concursos": [
    "basa"
@@ -4392,11 +4631,12 @@
    "Tocantins"
   ],
   "correta": 4,
-  "explicacao": "O Jalapão fica no leste do Tocantins."
+  "explicacao": "O Jalapão fica no leste do Tocantins.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37341",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Geografia da Amazônia",
   "concursos": [
    "basa"
@@ -4410,11 +4650,12 @@
    "Acre"
   ],
   "correta": 0,
-  "explicacao": "O Amapá faz fronteira com a Guiana Francesa e é atravessado pelo Equador."
+  "explicacao": "O Amapá faz fronteira com a Guiana Francesa e é atravessado pelo Equador.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37342",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Geografia da Amazônia",
   "concursos": [
    "basa"
@@ -4428,11 +4669,12 @@
    "Uruguai e Bolívia"
   ],
   "correta": 1,
-  "explicacao": "O Acre limita-se com Peru e Bolívia, além de Amazonas e Rondônia."
+  "explicacao": "O Acre limita-se com Peru e Bolívia, além de Amazonas e Rondônia.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37343",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Energia",
   "concursos": [
    "basa"
@@ -4446,11 +4688,12 @@
    "Amazonas"
   ],
   "correta": 2,
-  "explicacao": "Belo Monte está no rio Xingu, próximo a Altamira (PA)."
+  "explicacao": "Belo Monte está no rio Xingu, próximo a Altamira (PA).",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37344",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Energia",
   "concursos": [
    "basa"
@@ -4464,11 +4707,12 @@
    "Amapá"
   ],
   "correta": 3,
-  "explicacao": "Tucuruí (PA) é uma das grandes hidrelétricas da Amazônia."
+  "explicacao": "Tucuruí (PA) é uma das grandes hidrelétricas da Amazônia.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37345",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Economia regional",
   "concursos": [
    "basa"
@@ -4482,11 +4726,12 @@
    "soja e outros grãos do agronegócio"
   ],
   "correta": 4,
-  "explicacao": "MT lidera a produção brasileira de soja, milho e algodão."
+  "explicacao": "MT lidera a produção brasileira de soja, milho e algodão.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37346",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Meio ambiente",
   "concursos": [
    "basa"
@@ -4500,11 +4745,12 @@
    "importar produtos florestais de outros continentes"
   ],
   "correta": 0,
-  "explicacao": "Bioeconomia combina conservação, ciência e renda para populações locais."
+  "explicacao": "Bioeconomia combina conservação, ciência e renda para populações locais.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia e meio ambiente Conhecimentos Gerais Meio ambiente e energia Meio ambiente e sustentabilidade"
  },
  {
   "id": "q37347",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Geografia da Amazônia",
   "concursos": [
    "basa"
@@ -4518,11 +4764,12 @@
    "ao sudeste, rumo ao rio Paraná"
   ],
   "correta": 1,
-  "explicacao": "Tocantins e Araguaia correm para o norte e formam grande bacia hidrográfica."
+  "explicacao": "Tocantins e Araguaia correm para o norte e formam grande bacia hidrográfica.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37348",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Populações tradicionais",
   "concursos": [
    "basa"
@@ -4536,11 +4783,12 @@
    "praticar somente pecuária extensiva em campos secos"
   ],
   "correta": 2,
-  "explicacao": "O rio é via de transporte, fonte de alimento e eixo da vida ribeirinha."
+  "explicacao": "O rio é via de transporte, fonte de alimento e eixo da vida ribeirinha.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37349",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Leitura de dados regionais",
   "concursos": [
    "basa"
@@ -4555,11 +4803,12 @@
   ],
   "correta": 3,
   "explicacao": "Pelo gráfico, Rio Branco teve o maior valor, 92 atendimentos (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37349.png"
+  "imagem": "imagens/BAN-q37349.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37350",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Leitura de dados regionais",
   "concursos": [
    "basa"
@@ -4574,11 +4823,12 @@
   ],
   "correta": 4,
   "explicacao": "Somando as cidades: 52 + 69 + 86 + 33 + 50 = 290 atendimentos (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37350.png"
+  "imagem": "imagens/BAN-q37350.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37351",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Leitura de dados regionais",
   "concursos": [
    "basa"
@@ -4593,11 +4843,12 @@
   ],
   "correta": 0,
   "explicacao": "Média = (63 + 80 + 97 + 44 + 61)/5 = 345/5 = 69,0 (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37351.png"
+  "imagem": "imagens/BAN-q37351.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37352",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Leitura de dados regionais",
   "concursos": [
    "basa"
@@ -4612,11 +4863,12 @@
   ],
   "correta": 1,
   "explicacao": "Maior = 91; menor = 38. Diferença = 53 atendimentos (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37352.png"
+  "imagem": "imagens/BAN-q37352.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37353",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Leitura de dados regionais",
   "concursos": [
    "basa"
@@ -4631,11 +4883,12 @@
   ],
   "correta": 2,
   "explicacao": "Pelo gráfico, Belém teve o maior valor, 85 atendimentos (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37353.png"
+  "imagem": "imagens/BAN-q37353.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37354",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Leitura de dados regionais",
   "concursos": [
    "basa"
@@ -4650,11 +4903,12 @@
   ],
   "correta": 3,
   "explicacao": "Somando as cidades: 96 + 43 + 60 + 77 + 94 = 370 atendimentos (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37354.png"
+  "imagem": "imagens/BAN-q37354.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37355",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Leitura de dados regionais",
   "concursos": [
    "basa"
@@ -4669,11 +4923,12 @@
   ],
   "correta": 4,
   "explicacao": "Média = (37 + 54 + 71 + 88 + 35)/5 = 285/5 = 57,0 (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37355.png"
+  "imagem": "imagens/BAN-q37355.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37356",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Leitura de dados regionais",
   "concursos": [
    "basa"
@@ -4688,11 +4943,12 @@
   ],
   "correta": 0,
   "explicacao": "Maior = 99; menor = 46. Diferença = 53 atendimentos (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37356.png"
+  "imagem": "imagens/BAN-q37356.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37357",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Leitura de dados regionais",
   "concursos": [
    "basa"
@@ -4707,11 +4963,12 @@
   ],
   "correta": 1,
   "explicacao": "Pelo gráfico, Porto Velho teve o maior valor, 93 atendimentos (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37357.png"
+  "imagem": "imagens/BAN-q37357.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37358",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Leitura de dados regionais",
   "concursos": [
    "basa"
@@ -4726,11 +4983,12 @@
   ],
   "correta": 2,
   "explicacao": "Somando as cidades: 70 + 87 + 34 + 51 + 68 = 310 atendimentos (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37358.png"
+  "imagem": "imagens/BAN-q37358.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37359",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Leitura de dados regionais",
   "concursos": [
    "basa"
@@ -4745,11 +5003,12 @@
   ],
   "correta": 3,
   "explicacao": "Média = (81 + 98 + 45 + 62 + 79)/5 = 365/5 = 73,0 (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37359.png"
+  "imagem": "imagens/BAN-q37359.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37360",
-  "materia": "Atualidades e conhecimentos da Amazônia",
+  "materia": "Atualidades",
   "assunto": "Leitura de dados regionais",
   "concursos": [
    "basa"
@@ -4764,6 +5023,7 @@
   ],
   "correta": 4,
   "explicacao": "Maior = 92; menor = 39. Diferença = 53 atendimentos (dados hipotéticos).",
-  "imagem": "imagens/BAN-q37360.png"
+  "imagem": "imagens/BAN-q37360.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  }
 ]

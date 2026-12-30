@@ -16,7 +16,8 @@
   ],
   "correta": 0,
   "explicacao": "2 cm × 50.000 = 100000 cm = 1 km.",
-  "imagem": "imagens/ADM-q27901.png"
+  "imagem": "imagens/ADM-q27901.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27902",
@@ -34,7 +35,8 @@
    "30 km"
   ],
   "correta": 1,
-  "explicacao": "3 cm × 100.000 = 300000 cm = 3 km."
+  "explicacao": "3 cm × 100.000 = 300000 cm = 3 km.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27903",
@@ -53,7 +55,8 @@
   ],
   "correta": 2,
   "explicacao": "4 cm × 25.000 = 100000 cm = 1 km.",
-  "imagem": "imagens/ADM-q27903.png"
+  "imagem": "imagens/ADM-q27903.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27904",
@@ -71,7 +74,8 @@
    "31 km"
   ],
   "correta": 3,
-  "explicacao": "5 cm × 200.000 = 1e+06 cm = 10 km."
+  "explicacao": "5 cm × 200.000 = 1e+06 cm = 10 km.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27905",
@@ -90,7 +94,8 @@
   ],
   "correta": 4,
   "explicacao": "6 cm × 50.000 = 300000 cm = 3 km.",
-  "imagem": "imagens/ADM-q27905.png"
+  "imagem": "imagens/ADM-q27905.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27906",
@@ -108,7 +113,8 @@
    "10 km"
   ],
   "correta": 0,
-  "explicacao": "2.5 cm × 40.000 = 100000 cm = 1 km."
+  "explicacao": "2.5 cm × 40.000 = 100000 cm = 1 km.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27907",
@@ -127,7 +133,8 @@
   ],
   "correta": 1,
   "explicacao": "7 cm × 10.000 = 70000 cm = 0.7 km.",
-  "imagem": "imagens/ADM-q27907.png"
+  "imagem": "imagens/ADM-q27907.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27908",
@@ -145,7 +152,8 @@
    "61 km"
   ],
   "correta": 2,
-  "explicacao": "8 cm × 250.000 = 2e+06 cm = 20 km."
+  "explicacao": "8 cm × 250.000 = 2e+06 cm = 20 km.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27909",
@@ -164,7 +172,8 @@
   ],
   "correta": 3,
   "explicacao": "1.5 cm × 100.000 = 150000 cm = 1.5 km.",
-  "imagem": "imagens/ADM-q27909.png"
+  "imagem": "imagens/ADM-q27909.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27910",
@@ -182,7 +191,8 @@
    "4,5 km"
   ],
   "correta": 4,
-  "explicacao": "9 cm × 50.000 = 450000 cm = 4.5 km."
+  "explicacao": "9 cm × 50.000 = 450000 cm = 4.5 km.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27911",
@@ -201,7 +211,8 @@
   ],
   "correta": 0,
   "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich.",
-  "imagem": "imagens/ADM-q27911.png"
+  "imagem": "imagens/ADM-q27911.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27912",
@@ -219,7 +230,8 @@
    "sobre a linha do Equador"
   ],
   "correta": 1,
-  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich."
+  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27913",
@@ -238,7 +250,8 @@
   ],
   "correta": 2,
   "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich.",
-  "imagem": "imagens/ADM-q27913.png"
+  "imagem": "imagens/ADM-q27913.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27914",
@@ -256,7 +269,8 @@
    "no hemisfério norte e oriental"
   ],
   "correta": 3,
-  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich."
+  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27915",
@@ -275,7 +289,8 @@
   ],
   "correta": 4,
   "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich.",
-  "imagem": "imagens/ADM-q27915.png"
+  "imagem": "imagens/ADM-q27915.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27916",
@@ -293,7 +308,8 @@
    "sobre a linha do Equador"
   ],
   "correta": 0,
-  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich."
+  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27917",
@@ -311,7 +327,8 @@
    "sobre o meridiano de Greenwich"
   ],
   "correta": 1,
-  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich."
+  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27918",
@@ -330,12 +347,13 @@
   ],
   "correta": 2,
   "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich.",
-  "imagem": "imagens/ADM-q27918.png"
+  "imagem": "imagens/ADM-q27918.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27919",
   "materia": "Geografia",
-  "assunto": "Cartografia — orientação",
+  "assunto": "Cartografia e orientação",
   "concursos": [
    "ibge"
   ],
@@ -348,12 +366,13 @@
    "sudoeste"
   ],
   "correta": 3,
-  "explicacao": "Os pontos colaterais ficam entre dois pontos cardeais adjacentes."
+  "explicacao": "Os pontos colaterais ficam entre dois pontos cardeais adjacentes.",
+  "termos": "Cartografia — orientação Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27920",
   "materia": "Geografia",
-  "assunto": "Cartografia — orientação",
+  "assunto": "Cartografia e orientação",
   "concursos": [
    "ibge"
   ],
@@ -367,12 +386,13 @@
   ],
   "correta": 4,
   "explicacao": "Os pontos colaterais ficam entre dois pontos cardeais adjacentes.",
-  "imagem": "imagens/ADM-q27920.png"
+  "imagem": "imagens/ADM-q27920.png",
+  "termos": "Cartografia — orientação Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27921",
   "materia": "Geografia",
-  "assunto": "Cartografia — orientação",
+  "assunto": "Cartografia e orientação",
   "concursos": [
    "ibge"
   ],
@@ -385,12 +405,13 @@
    "norte"
   ],
   "correta": 0,
-  "explicacao": "Os pontos colaterais ficam entre dois pontos cardeais adjacentes."
+  "explicacao": "Os pontos colaterais ficam entre dois pontos cardeais adjacentes.",
+  "termos": "Cartografia — orientação Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27922",
   "materia": "Geografia",
-  "assunto": "Cartografia — orientação",
+  "assunto": "Cartografia e orientação",
   "concursos": [
    "ibge"
   ],
@@ -404,12 +425,13 @@
   ],
   "correta": 1,
   "explicacao": "Os pontos colaterais ficam entre dois pontos cardeais adjacentes.",
-  "imagem": "imagens/ADM-q27922.png"
+  "imagem": "imagens/ADM-q27922.png",
+  "termos": "Cartografia — orientação Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27923",
   "materia": "Geografia",
-  "assunto": "Cartografia — orientação",
+  "assunto": "Cartografia e orientação",
   "concursos": [
    "ibge"
   ],
@@ -422,12 +444,13 @@
    "sudoeste"
   ],
   "correta": 2,
-  "explicacao": "Os pontos colaterais ficam entre dois pontos cardeais adjacentes."
+  "explicacao": "Os pontos colaterais ficam entre dois pontos cardeais adjacentes.",
+  "termos": "Cartografia — orientação Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27924",
   "materia": "Geografia",
-  "assunto": "Cartografia — orientação",
+  "assunto": "Cartografia e orientação",
   "concursos": [
    "ibge"
   ],
@@ -441,7 +464,8 @@
   ],
   "correta": 3,
   "explicacao": "Os pontos colaterais ficam entre dois pontos cardeais adjacentes.",
-  "imagem": "imagens/ADM-q27924.png"
+  "imagem": "imagens/ADM-q27924.png",
+  "termos": "Cartografia — orientação Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27925",
@@ -459,7 +483,8 @@
    "explicar o significado dos símbolos e cores utilizados"
   ],
   "correta": 4,
-  "explicacao": "A legenda decodifica a simbologia do mapa."
+  "explicacao": "A legenda decodifica a simbologia do mapa.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27926",
@@ -478,7 +503,8 @@
   ],
   "correta": 0,
   "explicacao": "Projeções conformes preservam ângulos; Mercator distorce áreas em altas latitudes.",
-  "imagem": "imagens/ADM-q27926.png"
+  "imagem": "imagens/ADM-q27926.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27927",
@@ -496,7 +522,8 @@
    "letras de tamanhos iguais"
   ],
   "correta": 1,
-  "explicacao": "Mapas coropléticos usam gradação de cor por unidade de área."
+  "explicacao": "Mapas coropléticos usam gradação de cor por unidade de área.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27928",
@@ -515,7 +542,8 @@
   ],
   "correta": 2,
   "explicacao": "Quanto menor o espaçamento horizontal entre curvas, maior a declividade.",
-  "imagem": "imagens/ADM-q27928.png"
+  "imagem": "imagens/ADM-q27928.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27929",
@@ -533,7 +561,8 @@
    "o preço de impressão"
   ],
   "correta": 3,
-  "explicacao": "Título informa tema, recorte espacial e temporal."
+  "explicacao": "Título informa tema, recorte espacial e temporal.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27930",
@@ -552,7 +581,8 @@
   ],
   "correta": 4,
   "explicacao": "A barra gráfica é redimensionada junto com o mapa, mantendo a relação.",
-  "imagem": "imagens/ADM-q27930.png"
+  "imagem": "imagens/ADM-q27930.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27931",
@@ -570,7 +600,8 @@
    "subtropical, com geadas frequentes"
   ],
   "correta": 0,
-  "explicacao": "A Amazônia tem clima equatorial úmido."
+  "explicacao": "A Amazônia tem clima equatorial úmido.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27932",
@@ -589,7 +620,8 @@
   ],
   "correta": 1,
   "explicacao": "A Caatinga ocorre no semiárido nordestino.",
-  "imagem": "imagens/ADM-q27932.png"
+  "imagem": "imagens/ADM-q27932.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27933",
@@ -607,7 +639,8 @@
    "floresta de coníferas homogênea"
   ],
   "correta": 2,
-  "explicacao": "O Cerrado tem estação seca e vegetação savânica."
+  "explicacao": "O Cerrado tem estação seca e vegetação savânica.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27934",
@@ -625,7 +658,8 @@
    "apenas no interior do Centro-Oeste"
   ],
   "correta": 3,
-  "explicacao": "A Mata Atlântica acompanhava o litoral atlântico."
+  "explicacao": "A Mata Atlântica acompanhava o litoral atlântico.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27935",
@@ -644,7 +678,8 @@
   ],
   "correta": 4,
   "explicacao": "É a maior bacia hidrográfica do planeta.",
-  "imagem": "imagens/ADM-q27935.png"
+  "imagem": "imagens/ADM-q27935.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27936",
@@ -662,7 +697,8 @@
    "nos pampas sempre úmidos"
   ],
   "correta": 0,
-  "explicacao": "A intermitência decorre do regime semiárido."
+  "explicacao": "A intermitência decorre do regime semiárido.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27937",
@@ -681,7 +717,8 @@
   ],
   "correta": 1,
   "explicacao": "O Pantanal alaga sazonalmente com as cheias.",
-  "imagem": "imagens/ADM-q27937.png"
+  "imagem": "imagens/ADM-q27937.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27938",
@@ -699,7 +736,8 @@
    "no extremo norte amazônico"
   ],
   "correta": 2,
-  "explicacao": "São alinhamentos montanhosos do Sudeste/Sul litorâneo."
+  "explicacao": "São alinhamentos montanhosos do Sudeste/Sul litorâneo.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27939",
@@ -718,7 +756,8 @@
   ],
   "correta": 3,
   "explicacao": "O Planalto Central está no Centro-Oeste.",
-  "imagem": "imagens/ADM-q27939.png"
+  "imagem": "imagens/ADM-q27939.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27940",
@@ -736,7 +775,8 @@
    "queda de temperatura e possibilidade de geada"
   ],
   "correta": 4,
-  "explicacao": "A massa polar atlântica resfria o Sul."
+  "explicacao": "A massa polar atlântica resfria o Sul.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27941",
@@ -755,7 +795,8 @@
   ],
   "correta": 0,
   "explicacao": "A ZCIT traz instabilidade e chuva.",
-  "imagem": "imagens/ADM-q27941.png"
+  "imagem": "imagens/ADM-q27941.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27942",
@@ -773,7 +814,8 @@
    "nascer e desaguar no Pacífico"
   ],
   "correta": 1,
-  "explicacao": "O São Francisco corta o semiárido nordestino."
+  "explicacao": "O São Francisco corta o semiárido nordestino.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27943",
@@ -792,7 +834,8 @@
   ],
   "correta": 2,
   "explicacao": "Grandes usinas como Itaipu estão nessa bacia.",
-  "imagem": "imagens/ADM-q27943.png"
+  "imagem": "imagens/ADM-q27943.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27944",
@@ -810,7 +853,8 @@
    "no sertão da Bahia"
   ],
   "correta": 3,
-  "explicacao": "Os pampas são campos do sul gaúcho."
+  "explicacao": "Os pampas são campos do sul gaúcho.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27945",
@@ -829,7 +873,8 @@
   ],
   "correta": 4,
   "explicacao": "Araucárias ocorrem em clima subtropical de altitude.",
-  "imagem": "imagens/ADM-q27945.png"
+  "imagem": "imagens/ADM-q27945.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27946",
@@ -847,7 +892,8 @@
    "deserto e floresta"
   ],
   "correta": 0,
-  "explicacao": "Mangues ficam na zona costeira de marés."
+  "explicacao": "Mangues ficam na zona costeira de marés.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27947",
@@ -866,7 +912,8 @@
   ],
   "correta": 1,
   "explicacao": "O Brasil não tem cordilheiras jovens nem vulcanismo ativo.",
-  "imagem": "imagens/ADM-q27947.png"
+  "imagem": "imagens/ADM-q27947.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27948",
@@ -884,7 +931,8 @@
    "no norte do Amapá"
   ],
   "correta": 2,
-  "explicacao": "É um planalto/chapada baiano."
+  "explicacao": "É um planalto/chapada baiano.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27949",
@@ -903,7 +951,8 @@
   ],
   "correta": 3,
   "explicacao": "O Sul tem clima subtropical.",
-  "imagem": "imagens/ADM-q27949.png"
+  "imagem": "imagens/ADM-q27949.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27950",
@@ -921,7 +970,8 @@
    "áreas rebaixadas do Nordeste, em parte semiáridas"
   ],
   "correta": 4,
-  "explicacao": "É unidade de relevo do Nordeste interior."
+  "explicacao": "É unidade de relevo do Nordeste interior.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27951",
@@ -939,7 +989,8 @@
    "somente o Chile"
   ],
   "correta": 0,
-  "explicacao": "É um grande aquífero transfronteiriço do Cone Sul."
+  "explicacao": "É um grande aquífero transfronteiriço do Cone Sul.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27952",
@@ -958,7 +1009,8 @@
   ],
   "correta": 1,
   "explicacao": "Na foz há ilhas como Marajó.",
-  "imagem": "imagens/ADM-q27952.png"
+  "imagem": "imagens/ADM-q27952.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27953",
@@ -976,7 +1028,8 @@
    "florestas de altitude"
   ],
   "correta": 2,
-  "explicacao": "Restinga é vegetação/terreno arenoso litorâneo."
+  "explicacao": "Restinga é vegetação/terreno arenoso litorâneo.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27954",
@@ -995,7 +1048,8 @@
   ],
   "correta": 3,
   "explicacao": "É o padrão típico associado ao El Niño.",
-  "imagem": "imagens/ADM-q27954.png"
+  "imagem": "imagens/ADM-q27954.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27955",
@@ -1013,7 +1067,8 @@
    "na região da foz do Amazonas/estuário, próximo a Belém"
   ],
   "correta": 4,
-  "explicacao": "O Tocantins chega ao estuário amazônico."
+  "explicacao": "O Tocantins chega ao estuário amazônico.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27956",
@@ -1032,7 +1087,8 @@
   ],
   "correta": 0,
   "explicacao": "A fronteira avançou pelo Centro-Oeste/Norte e MATOPIBA.",
-  "imagem": "imagens/ADM-q27956.png"
+  "imagem": "imagens/ADM-q27956.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27957",
@@ -1050,7 +1106,8 @@
    "Maranhão, Tocantins, Piauí e Amazonas"
   ],
   "correta": 1,
-  "explicacao": "Sigla dos quatro estados."
+  "explicacao": "Sigla dos quatro estados.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27958",
@@ -1069,7 +1126,8 @@
   ],
   "correta": 2,
   "explicacao": "Definição legal e social da agricultura familiar.",
-  "imagem": "imagens/ADM-q27958.png"
+  "imagem": "imagens/ADM-q27958.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27959",
@@ -1087,7 +1145,8 @@
    "somente artesanato"
   ],
   "correta": 3,
-  "explicacao": "São commodities centrais da pauta exportadora."
+  "explicacao": "São commodities centrais da pauta exportadora.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27960",
@@ -1106,7 +1165,8 @@
   ],
   "correta": 4,
   "explicacao": "Concentração = desigualdade na posse da terra.",
-  "imagem": "imagens/ADM-q27960.png"
+  "imagem": "imagens/ADM-q27960.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27961",
@@ -1124,7 +1184,8 @@
    "somente capitais estaduais"
   ],
   "correta": 0,
-  "explicacao": "Integração funcional entre municípios."
+  "explicacao": "Integração funcional entre municípios.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27962",
@@ -1143,7 +1204,8 @@
   ],
   "correta": 1,
   "explicacao": "Crescimento urbano contínuo entre municípios.",
-  "imagem": "imagens/ADM-q27962.png"
+  "imagem": "imagens/ADM-q27962.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27963",
@@ -1161,7 +1223,8 @@
    "áreas exclusivamente industriais"
   ],
   "correta": 2,
-  "explicacao": "Marcados por informalidade e déficit de serviços."
+  "explicacao": "Marcados por informalidade e déficit de serviços.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27964",
@@ -1180,7 +1243,8 @@
   ],
   "correta": 3,
   "explicacao": "São Paulo e Rio lideram a rede urbana.",
-  "imagem": "imagens/ADM-q27964.png"
+  "imagem": "imagens/ADM-q27964.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27965",
@@ -1198,7 +1262,8 @@
    "diário entre moradia e trabalho/estudo, geralmente entre municípios"
   ],
   "correta": 4,
-  "explicacao": "É o vai-e-vem diário casa–trabalho."
+  "explicacao": "É o vai-e-vem diário casa–trabalho.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27966",
@@ -1217,7 +1282,8 @@
   ],
   "correta": 0,
   "explicacao": "Industrialização atraiu população às cidades.",
-  "imagem": "imagens/ADM-q27966.png"
+  "imagem": "imagens/ADM-q27966.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27967",
@@ -1235,7 +1301,8 @@
    "nenhuma tecnologia"
   ],
   "correta": 1,
-  "explicacao": "Precisão usa geotecnologias e sensores."
+  "explicacao": "Precisão usa geotecnologias e sensores.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27968",
@@ -1253,7 +1320,8 @@
    "o turismo rural"
   ],
   "correta": 2,
-  "explicacao": "Êxodo rural = campo → cidade."
+  "explicacao": "Êxodo rural = campo → cidade.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27969",
@@ -1272,7 +1340,8 @@
   ],
   "correta": 3,
   "explicacao": "São problemas urbanos recorrentes.",
-  "imagem": "imagens/ADM-q27969.png"
+  "imagem": "imagens/ADM-q27969.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27970",
@@ -1290,7 +1359,8 @@
    "desconcentração industrial e oferta de serviços regionais"
   ],
   "correta": 4,
-  "explicacao": "Interiorização de indústria e serviços."
+  "explicacao": "Interiorização de indústria e serviços.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27971",
@@ -1309,7 +1379,8 @@
   ],
   "correta": 0,
   "explicacao": "Transição: mortalidade cai, depois natalidade.",
-  "imagem": "imagens/ADM-q27971.png"
+  "imagem": "imagens/ADM-q27971.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27972",
@@ -1327,7 +1398,8 @@
    "majoritariamente idosa"
   ],
   "correta": 1,
-  "explicacao": "Base larga = muitos jovens."
+  "explicacao": "Base larga = muitos jovens.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27973",
@@ -1346,7 +1418,8 @@
   ],
   "correta": 2,
   "explicacao": "Menos filhos e vida mais longa.",
-  "imagem": "imagens/ADM-q27973.png"
+  "imagem": "imagens/ADM-q27973.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27974",
@@ -1364,7 +1437,8 @@
    "área dividida pela população"
   ],
   "correta": 3,
-  "explicacao": "Densidade = hab/km²."
+  "explicacao": "Densidade = hab/km².",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27975",
@@ -1383,7 +1457,8 @@
   ],
   "correta": 4,
   "explicacao": "Sudeste > Nordeste > Sul > Norte/Centro-Oeste em população total.",
-  "imagem": "imagens/ADM-q27975.png"
+  "imagem": "imagens/ADM-q27975.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27976",
@@ -1401,7 +1476,8 @@
    "crianças matriculadas"
   ],
   "correta": 0,
-  "explicacao": "Fecundidade = filhos por mulher."
+  "explicacao": "Fecundidade = filhos por mulher.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27977",
@@ -1420,7 +1496,8 @@
   ],
   "correta": 1,
   "explicacao": "É indicador de mortalidade/longevidade.",
-  "imagem": "imagens/ADM-q27977.png"
+  "imagem": "imagens/ADM-q27977.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27978",
@@ -1438,7 +1515,8 @@
    "do Sudeste para a Amazônia apenas"
   ],
   "correta": 2,
-  "explicacao": "Fluxo clássico nordestino para o Sudeste industrial."
+  "explicacao": "Fluxo clássico nordestino para o Sudeste industrial.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27979",
@@ -1457,7 +1535,8 @@
   ],
   "correta": 3,
   "explicacao": "PEA = força de trabalho.",
-  "imagem": "imagens/ADM-q27979.png"
+  "imagem": "imagens/ADM-q27979.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27980",
@@ -1475,7 +1554,8 @@
    "população dependente (jovens e idosos) à população em idade ativa"
   ],
   "correta": 4,
-  "explicacao": "Mede peso de dependentes sobre ativos."
+  "explicacao": "Mede peso de dependentes sobre ativos.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27981",
@@ -1494,7 +1574,8 @@
   ],
   "correta": 0,
   "explicacao": "Janela de maior proporção de ativos.",
-  "imagem": "imagens/ADM-q27981.png"
+  "imagem": "imagens/ADM-q27981.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27982",
@@ -1512,7 +1593,8 @@
    "quantidade de indústrias"
   ],
   "correta": 1,
-  "explicacao": "Taxa de urbanização = % urbana."
+  "explicacao": "Taxa de urbanização = % urbana.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27983",
@@ -1531,7 +1613,8 @@
   ],
   "correta": 2,
   "explicacao": "Indicador clássico por mil nascidos vivos.",
-  "imagem": "imagens/ADM-q27983.png"
+  "imagem": "imagens/ADM-q27983.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27984",
@@ -1549,7 +1632,8 @@
    "ausência de migração"
   ],
   "correta": 3,
-  "explicacao": "Entradas − saídas > 0."
+  "explicacao": "Entradas − saídas > 0.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27985",
@@ -1567,7 +1651,8 @@
    "203 milhões de habitantes"
   ],
   "correta": 4,
-  "explicacao": "Censo 2022: cerca de 203,1 milhões."
+  "explicacao": "Censo 2022: cerca de 203,1 milhões.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27986",
@@ -1586,7 +1671,8 @@
   ],
   "correta": 0,
   "explicacao": "26 estados + DF = 27 UF.",
-  "imagem": "imagens/ADM-q27986.png"
+  "imagem": "imagens/ADM-q27986.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27987",
@@ -1604,7 +1690,8 @@
    "no litoral do Sudeste"
   ],
   "correta": 1,
-  "explicacao": "Brasília fica no DF."
+  "explicacao": "Brasília fica no DF.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27988",
@@ -1623,7 +1710,8 @@
   ],
   "correta": 2,
   "explicacao": "Tocantins surgiu de Goiás em 1988.",
-  "imagem": "imagens/ADM-q27988.png"
+  "imagem": "imagens/ADM-q27988.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27989",
@@ -1641,7 +1729,8 @@
    "Rondônia"
   ],
   "correta": 3,
-  "explicacao": "Desmembrado de Mato Grosso (1977/1979)."
+  "explicacao": "Desmembrado de Mato Grosso (1977/1979).",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27990",
@@ -1660,7 +1749,8 @@
   ],
   "correta": 4,
   "explicacao": "Amazonas é o maior estado em área.",
-  "imagem": "imagens/ADM-q27990.png"
+  "imagem": "imagens/ADM-q27990.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27991",
@@ -1678,7 +1768,8 @@
    "Rio de Janeiro"
   ],
   "correta": 0,
-  "explicacao": "Sergipe é o menor estado."
+  "explicacao": "Sergipe é o menor estado.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27992",
@@ -1697,7 +1788,8 @@
   ],
   "correta": 1,
   "explicacao": "Divisão regional oficial do IBGE.",
-  "imagem": "imagens/ADM-q27992.png"
+  "imagem": "imagens/ADM-q27992.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27993",
@@ -1715,7 +1807,8 @@
    "exclusivamente terras indígenas"
   ],
   "correta": 2,
-  "explicacao": "Inclui Norte + MT e parte do MA."
+  "explicacao": "Inclui Norte + MT e parte do MA.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27994",
@@ -1734,7 +1827,8 @@
   ],
   "correta": 3,
   "explicacao": "Acordo luso-espanhol de 1494.",
-  "imagem": "imagens/ADM-q27994.png"
+  "imagem": "imagens/ADM-q27994.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27995",
@@ -1752,7 +1846,8 @@
    "integrar o interior e estimular a ocupação do Centro-Oeste"
   ],
   "correta": 4,
-  "explicacao": "Meta de integração nacional."
+  "explicacao": "Meta de integração nacional.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27996",
@@ -1771,7 +1866,8 @@
   ],
   "correta": 0,
   "explicacao": "IBGE produz estatísticas e geociências oficiais.",
-  "imagem": "imagens/ADM-q27996.png"
+  "imagem": "imagens/ADM-q27996.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27997",
@@ -1789,7 +1885,8 @@
    "20 anos"
   ],
   "correta": 1,
-  "explicacao": "Periodicidade decenal (2022 o mais recente)."
+  "explicacao": "Periodicidade decenal (2022 o mais recente).",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27998",
@@ -1808,7 +1905,8 @@
   ],
   "correta": 2,
   "explicacao": "Pesquisa domiciliar contínua do IBGE.",
-  "imagem": "imagens/ADM-q27998.png"
+  "imagem": "imagens/ADM-q27998.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q27999",
@@ -1826,7 +1924,8 @@
    "o desemprego"
   ],
   "correta": 3,
-  "explicacao": "IPCA é o índice oficial de inflação."
+  "explicacao": "IPCA é o índice oficial de inflação.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q28000",
@@ -1845,7 +1944,8 @@
   ],
   "correta": 4,
   "explicacao": "Censo do setor agropecuário.",
-  "imagem": "imagens/ADM-q28000.png"
+  "imagem": "imagens/ADM-q28000.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q28001",
@@ -1863,7 +1963,8 @@
    "mapear solos apenas"
   ],
   "correta": 0,
-  "explicacao": "Atualização populacional intercensitária."
+  "explicacao": "Atualização populacional intercensitária.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q28002",
@@ -1881,7 +1982,8 @@
    "definir o salário mínimo sozinhas"
   ],
   "correta": 1,
-  "explicacao": "Usadas em repasses como o FPM."
+  "explicacao": "Usadas em repasses como o FPM.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q28003",
@@ -1900,7 +2002,8 @@
   ],
   "correta": 2,
   "explicacao": "Base cartográfica dos limites municipais.",
-  "imagem": "imagens/ADM-q28003.png"
+  "imagem": "imagens/ADM-q28003.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q28004",
@@ -1918,7 +2021,8 @@
    "um bairro nobre"
   ],
   "correta": 3,
-  "explicacao": "Unidade operacional de coleta censitária."
+  "explicacao": "Unidade operacional de coleta censitária.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q28005",
@@ -1937,7 +2041,8 @@
   ],
   "correta": 4,
   "explicacao": "Amostra recebe questionário expandido.",
-  "imagem": "imagens/ADM-q28005.png"
+  "imagem": "imagens/ADM-q28005.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q28006",
@@ -1955,7 +2060,8 @@
    "Banco Central apenas"
   ],
   "correta": 0,
-  "explicacao": "Contas nacionais são do IBGE."
+  "explicacao": "Contas nacionais são do IBGE.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q28007",
@@ -1974,7 +2080,8 @@
   ],
   "correta": 1,
   "explicacao": "Área de geografia/cartografia/geodésia.",
-  "imagem": "imagens/ADM-q28007.png"
+  "imagem": "imagens/ADM-q28007.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q28008",
@@ -1992,7 +2099,8 @@
    "tráfego urbano"
   ],
   "correta": 2,
-  "explicacao": "Estações GNSS de referência geodésica."
+  "explicacao": "Estações GNSS de referência geodésica.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q28009",
@@ -2011,7 +2119,8 @@
   ],
   "correta": 3,
   "explicacao": "Incerteza inerente à amostra.",
-  "imagem": "imagens/ADM-q28009.png"
+  "imagem": "imagens/ADM-q28009.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q28010",
@@ -2029,12 +2138,13 @@
    "dados individuais são protegidos e divulgados apenas de forma agregada"
   ],
   "correta": 4,
-  "explicacao": "Proteção legal dos dados individuais."
+  "explicacao": "Proteção legal dos dados individuais.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q28011",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "ibge"
   ],
@@ -2047,12 +2157,13 @@
    "dispensar a ida a campo"
   ],
   "correta": 0,
-  "explicacao": "Revisar antes evita erros em campo."
+  "explicacao": "Revisar antes evita erros em campo.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q28012",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "ibge"
   ],
@@ -2065,12 +2176,13 @@
    "condição"
   ],
   "correta": 1,
-  "explicacao": "“Embora” introduz concessão."
+  "explicacao": "“Embora” introduz concessão.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q28013",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "ibge"
   ],
@@ -2083,12 +2195,13 @@
    "definições técnicas"
   ],
   "correta": 2,
-  "explicacao": "Verbos em sequência temporal."
+  "explicacao": "Verbos em sequência temporal.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q28014",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "ibge"
   ],
@@ -2101,12 +2214,13 @@
    "a quantidade de dados"
   ],
   "correta": 3,
-  "explicacao": "Contraste “não... mas”."
+  "explicacao": "Contraste “não... mas”.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q28015",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "ibge"
   ],
@@ -2119,12 +2233,13 @@
    "expansão urbana sobre área antes vegetada"
   ],
   "correta": 4,
-  "explicacao": "Crescimento urbano ocupou a mata."
+  "explicacao": "Crescimento urbano ocupou a mata.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q28016",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "ibge"
   ],
@@ -2137,12 +2252,13 @@
    "a troca da equipe"
   ],
   "correta": 0,
-  "explicacao": "“Se” introduz condição."
+  "explicacao": "“Se” introduz condição.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q28017",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "ibge"
   ],
@@ -2155,12 +2271,13 @@
    "dúvida"
   ],
   "correta": 1,
-  "explicacao": "Consequência do mapa desatualizado."
+  "explicacao": "Consequência do mapa desatualizado.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q28018",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "ibge"
   ],
@@ -2173,12 +2290,13 @@
    "exclusão dos idosos"
   ],
   "correta": 2,
-  "explicacao": "Todas as idades foram ouvidas."
+  "explicacao": "Todas as idades foram ouvidas.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q28019",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "ibge"
   ],
@@ -2191,12 +2309,13 @@
    "pressa"
   ],
   "correta": 3,
-  "explicacao": "Falar baixo por receio."
+  "explicacao": "Falar baixo por receio.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q28020",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "ibge"
   ],
@@ -2209,12 +2328,13 @@
    "uma explicação do fato surpreendente"
   ],
   "correta": 4,
-  "explicacao": "Dois-pontos explicativos."
+  "explicacao": "Dois-pontos explicativos.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q28021",
-  "materia": "Língua Portuguesa",
-  "assunto": "Coesão e coerência",
+  "materia": "Português",
+  "assunto": "Coesão textual",
   "concursos": [
    "ibge"
   ],
@@ -2227,12 +2347,13 @@
    "como se"
   ],
   "correta": 0,
-  "explicacao": "Consequência: portanto."
+  "explicacao": "Consequência: portanto.",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q28022",
-  "materia": "Língua Portuguesa",
-  "assunto": "Coesão e coerência",
+  "materia": "Português",
+  "assunto": "Coesão textual",
   "concursos": [
    "ibge"
   ],
@@ -2245,12 +2366,13 @@
    "logo"
   ],
   "correta": 1,
-  "explicacao": "Oposição: mas."
+  "explicacao": "Oposição: mas.",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q28023",
-  "materia": "Língua Portuguesa",
-  "assunto": "Coesão e coerência",
+  "materia": "Português",
+  "assunto": "Coesão textual",
   "concursos": [
    "ibge"
   ],
@@ -2263,12 +2385,13 @@
    "Logo"
   ],
   "correta": 2,
-  "explicacao": "Concessão: embora (com subjuntivo)."
+  "explicacao": "Concessão: embora (com subjuntivo).",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q28024",
-  "materia": "Língua Portuguesa",
-  "assunto": "Coesão e coerência",
+  "materia": "Português",
+  "assunto": "Coesão textual",
   "concursos": [
    "ibge"
   ],
@@ -2281,12 +2404,13 @@
    "logo"
   ],
   "correta": 3,
-  "explicacao": "Finalidade: para."
+  "explicacao": "Finalidade: para.",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q28025",
-  "materia": "Língua Portuguesa",
-  "assunto": "Coesão e coerência",
+  "materia": "Português",
+  "assunto": "Coesão textual",
   "concursos": [
    "ibge"
   ],
@@ -2299,12 +2423,13 @@
    "portanto"
   ],
   "correta": 4,
-  "explicacao": "Conclusão: portanto."
+  "explicacao": "Conclusão: portanto.",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q28026",
-  "materia": "Língua Portuguesa",
-  "assunto": "Coesão e coerência",
+  "materia": "Português",
+  "assunto": "Coesão textual",
   "concursos": [
    "ibge"
   ],
@@ -2317,12 +2442,13 @@
    "nem"
   ],
   "correta": 0,
-  "explicacao": "Correlação “não só... mas também”."
+  "explicacao": "Correlação “não só... mas também”.",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q28027",
-  "materia": "Língua Portuguesa",
-  "assunto": "Coesão e coerência",
+  "materia": "Português",
+  "assunto": "Coesão textual",
   "concursos": [
    "ibge"
   ],
@@ -2335,12 +2461,13 @@
    "Portanto"
   ],
   "correta": 1,
-  "explicacao": "Tempo: quando."
+  "explicacao": "Tempo: quando.",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q28028",
-  "materia": "Língua Portuguesa",
-  "assunto": "Coesão e coerência",
+  "materia": "Português",
+  "assunto": "Coesão textual",
   "concursos": [
    "ibge"
   ],
@@ -2353,11 +2480,12 @@
    "todavia"
   ],
   "correta": 2,
-  "explicacao": "Consequência: por isso."
+  "explicacao": "Consequência: por isso.",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q28029",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Tipos textuais",
   "concursos": [
    "ibge"
@@ -2371,11 +2499,12 @@
    "publicitário"
   ],
   "correta": 3,
-  "explicacao": "Texto informativo relata fatos."
+  "explicacao": "Texto informativo relata fatos.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28030",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Tipos textuais",
   "concursos": [
    "ibge"
@@ -2389,11 +2518,12 @@
    "injuntivos (orientam ações)"
   ],
   "correta": 4,
-  "explicacao": "Injuntivo orienta o fazer."
+  "explicacao": "Injuntivo orienta o fazer.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28031",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Tipos textuais",
   "concursos": [
    "ibge"
@@ -2407,11 +2537,12 @@
    "narrativo"
   ],
   "correta": 0,
-  "explicacao": "Editorial argumenta."
+  "explicacao": "Editorial argumenta.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28032",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Tipos textuais",
   "concursos": [
    "ibge"
@@ -2425,11 +2556,12 @@
    "dramático"
   ],
   "correta": 1,
-  "explicacao": "Descrever características."
+  "explicacao": "Descrever características.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28033",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Tipos textuais",
   "concursos": [
    "ibge"
@@ -2443,11 +2575,12 @@
    "normativo"
   ],
   "correta": 2,
-  "explicacao": "Narrativa conta uma história."
+  "explicacao": "Narrativa conta uma história.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28034",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2461,11 +2594,12 @@
    "Fazem-se necessário novas visitas."
   ],
   "correta": 3,
-  "explicacao": "“Fazem-se necessárias” concorda; “haver” impessoal não vai ao plural."
+  "explicacao": "“Fazem-se necessárias” concorda; “haver” impessoal não vai ao plural.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28035",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2479,11 +2613,12 @@
    "O agente assistiu à reunião da equipe."
   ],
   "correta": 4,
-  "explicacao": "Assistir (presenciar) é transitivo indireto: assistiu à reunião."
+  "explicacao": "Assistir (presenciar) é transitivo indireto: assistiu à reunião.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28036",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2497,11 +2632,12 @@
    "O mapa, antigo foi atualizado."
   ],
   "correta": 0,
-  "explicacao": "Adjunto adverbial deslocado entre vírgulas."
+  "explicacao": "Adjunto adverbial deslocado entre vírgulas.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28037",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2515,11 +2651,12 @@
    "sujeito inexistente"
   ],
   "correta": 1,
-  "explicacao": "Sujeito paciente “os dados”."
+  "explicacao": "Sujeito paciente “os dados”.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28038",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2533,11 +2670,12 @@
    "objeto direto"
   ],
   "correta": 2,
-  "explicacao": "Entregar algo a alguém: objeto indireto."
+  "explicacao": "Entregar algo a alguém: objeto indireto.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28039",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2551,11 +2689,12 @@
    "substantivos"
   ],
   "correta": 3,
-  "explicacao": "Advérbio de modo."
+  "explicacao": "Advérbio de modo.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28040",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2569,11 +2708,12 @@
    "adjetivo (qualifica o substantivo)"
   ],
   "correta": 4,
-  "explicacao": "Qualifica “mapa”."
+  "explicacao": "Qualifica “mapa”.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28041",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2587,11 +2727,12 @@
    "comum"
   ],
   "correta": 0,
-  "explicacao": "Escasso = pouco, raro."
+  "explicacao": "Escasso = pouco, raro.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28042",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2605,11 +2746,12 @@
    "ampliar"
   ],
   "correta": 1,
-  "explicacao": "Antônimo de expandir."
+  "explicacao": "Antônimo de expandir.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28043",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2623,11 +2765,12 @@
    "antonímia"
   ],
   "correta": 2,
-  "explicacao": "Polissemia: vários sentidos relacionados."
+  "explicacao": "Polissemia: vários sentidos relacionados.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28044",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2641,11 +2784,12 @@
    "exceçao"
   ],
   "correta": 3,
-  "explicacao": "Grafia correta: exceção."
+  "explicacao": "Grafia correta: exceção.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28045",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2659,11 +2803,12 @@
    "pesquisa"
   ],
   "correta": 4,
-  "explicacao": "Grafia correta: pesquisa."
+  "explicacao": "Grafia correta: pesquisa.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28046",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2677,11 +2822,12 @@
    "municipio"
   ],
   "correta": 0,
-  "explicacao": "Município é proparoxítona acentuada."
+  "explicacao": "Município é proparoxítona acentuada.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28047",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2695,11 +2841,12 @@
    "estátistica"
   ],
   "correta": 1,
-  "explicacao": "Proparoxítona: estatística."
+  "explicacao": "Proparoxítona: estatística.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28048",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2713,11 +2860,12 @@
    "“pôde” advérbio"
   ],
   "correta": 2,
-  "explicacao": "Acento diferencial pôde/pode."
+  "explicacao": "Acento diferencial pôde/pode.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28049",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2731,11 +2879,12 @@
    "Referiu-se à mapas antigos."
   ],
   "correta": 3,
-  "explicacao": "Ir a + a escola = à escola; antes de pronome pessoal e palavra masculina não há crase."
+  "explicacao": "Ir a + a escola = à escola; antes de pronome pessoal e palavra masculina não há crase.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28050",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2749,11 +2898,12 @@
    "Ele foi a pé até o setor."
   ],
   "correta": 4,
-  "explicacao": "“A pé” não leva crase."
+  "explicacao": "“A pé” não leva crase.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28051",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2767,11 +2917,12 @@
    "ação dos moradores"
   ],
   "correta": 0,
-  "explicacao": "Haver existencial é impessoal."
+  "explicacao": "Haver existencial é impessoal.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28052",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2785,11 +2936,12 @@
    "Moradores respondam ao, questionário, por favor."
   ],
   "correta": 1,
-  "explicacao": "Vocativo isolado por vírgula."
+  "explicacao": "Vocativo isolado por vírgula.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28053",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2803,11 +2955,12 @@
    "verificar"
   ],
   "correta": 2,
-  "explicacao": "Se eu vir = se eu enxergar (ver)."
+  "explicacao": "Se eu vir = se eu enxergar (ver).",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28054",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2821,11 +2974,12 @@
    "Quando ele vir ao escritório (sentido de deslocar-se)."
   ],
   "correta": 3,
-  "explicacao": "Vier = futuro do subjuntivo de vir; “para eu fazer”."
+  "explicacao": "Vier = futuro do subjuntivo de vir; “para eu fazer”.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28055",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2839,11 +2993,12 @@
    "homófonas (mesmo som, sentidos e grafias diferentes)"
   ],
   "correta": 4,
-  "explicacao": "Censo (recenseamento) × senso (juízo)."
+  "explicacao": "Censo (recenseamento) × senso (juízo).",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28056",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2857,11 +3012,12 @@
    "vocativo"
   ],
   "correta": 0,
-  "explicacao": "Completa o sentido de “coleta”."
+  "explicacao": "Completa o sentido de “coleta”.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28057",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2875,11 +3031,12 @@
    "a ninguém"
   ],
   "correta": 1,
-  "explicacao": "“Lhe” = a ele/ela."
+  "explicacao": "“Lhe” = a ele/ela.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28058",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2893,11 +3050,12 @@
    "A análize dos dados foi concluída."
   ],
   "correta": 2,
-  "explicacao": "Análise e concluída acentuadas."
+  "explicacao": "Análise e concluída acentuadas.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28059",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2911,11 +3069,12 @@
    "São proibida as entradas."
   ],
   "correta": 3,
-  "explicacao": "“É proibida a entrada” concorda com o substantivo determinado."
+  "explicacao": "“É proibida a entrada” concorda com o substantivo determinado.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28060",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
   "concursos": [
    "ibge"
@@ -2929,7 +3088,8 @@
    "quantidade (cardinal)"
   ],
   "correta": 4,
-  "explicacao": "Numeral cardinal."
+  "explicacao": "Numeral cardinal.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q28061",
@@ -2948,7 +3108,8 @@
   ],
   "correta": 0,
   "explicacao": "20% de 200 = 40.",
-  "imagem": "imagens/ADM-q28061.png"
+  "imagem": "imagens/ADM-q28061.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28062",
@@ -2966,7 +3127,8 @@
    "85"
   ],
   "correta": 1,
-  "explicacao": "30% de 250 = 75."
+  "explicacao": "30% de 250 = 75.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28063",
@@ -2985,7 +3147,8 @@
   ],
   "correta": 2,
   "explicacao": "40% de 300 = 120.",
-  "imagem": "imagens/ADM-q28063.png"
+  "imagem": "imagens/ADM-q28063.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28064",
@@ -3003,7 +3166,8 @@
    "195"
   ],
   "correta": 3,
-  "explicacao": "50% de 350 = 175."
+  "explicacao": "50% de 350 = 175.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28065",
@@ -3022,12 +3186,13 @@
   ],
   "correta": 4,
   "explicacao": "60% de 400 = 240.",
-  "imagem": "imagens/ADM-q28065.png"
+  "imagem": "imagens/ADM-q28065.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28066",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Juros simples",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "ibge"
   ],
@@ -3040,12 +3205,13 @@
    "R$ 160"
   ],
   "correta": 0,
-  "explicacao": "J = C·i·t = 1000×2%×3 = 60."
+  "explicacao": "J = C·i·t = 1000×2%×3 = 60.",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28067",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Juros simples",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "ibge"
   ],
@@ -3059,12 +3225,13 @@
   ],
   "correta": 1,
   "explicacao": "J = C·i·t = 2000×3%×4 = 240.",
-  "imagem": "imagens/ADM-q28067.png"
+  "imagem": "imagens/ADM-q28067.png",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28068",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Juros simples",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "ibge"
   ],
@@ -3077,12 +3244,13 @@
    "R$ 300"
   ],
   "correta": 2,
-  "explicacao": "J = C·i·t = 3000×4%×5 = 600."
+  "explicacao": "J = C·i·t = 3000×4%×5 = 600.",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28069",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Juros simples",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "ibge"
   ],
@@ -3095,12 +3263,13 @@
    "R$ 2400"
   ],
   "correta": 3,
-  "explicacao": "J = C·i·t = 4000×5%×6 = 1200."
+  "explicacao": "J = C·i·t = 4000×5%×6 = 1200.",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28070",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Juros simples",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "ibge"
   ],
@@ -3114,7 +3283,8 @@
   ],
   "correta": 4,
   "explicacao": "J = C·i·t = 5000×6%×7 = 2100.",
-  "imagem": "imagens/ADM-q28070.png"
+  "imagem": "imagens/ADM-q28070.png",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28071",
@@ -3132,7 +3302,8 @@
    "17 horas"
   ],
   "correta": 0,
-  "explicacao": "Produto constante: 2×20 = 3×t, logo t = 13,3333 horas,"
+  "explicacao": "Produto constante: 2×20 = 3×t, logo t = 13,3333 horas,",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28072",
@@ -3151,7 +3322,8 @@
   ],
   "correta": 1,
   "explicacao": "Produto constante: 3×30 = 4×t, logo t = 22,5 horas,",
-  "imagem": "imagens/ADM-q28072.png"
+  "imagem": "imagens/ADM-q28072.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28073",
@@ -3169,7 +3341,8 @@
    "40 horas"
   ],
   "correta": 2,
-  "explicacao": "Produto constante: 4×40 = 5×t, logo t = 32 horas,"
+  "explicacao": "Produto constante: 4×40 = 5×t, logo t = 32 horas,",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28074",
@@ -3188,7 +3361,8 @@
   ],
   "correta": 3,
   "explicacao": "Produto constante: 5×50 = 6×t, logo t = 41,6667 horas,",
-  "imagem": "imagens/ADM-q28074.png"
+  "imagem": "imagens/ADM-q28074.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28075",
@@ -3206,12 +3380,13 @@
    "51,4 horas"
   ],
   "correta": 4,
-  "explicacao": "Produto constante: 6×60 = 7×t, logo t = 51,4286 horas,"
+  "explicacao": "Produto constante: 6×60 = 7×t, logo t = 51,4286 horas,",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28076",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Geometria básica",
+  "assunto": "Geometria",
   "concursos": [
    "ibge"
   ],
@@ -3225,12 +3400,13 @@
   ],
   "correta": 0,
   "explicacao": "Área do quadrado = 4² = 16 m².",
-  "imagem": "imagens/ADM-q28076.png"
+  "imagem": "imagens/ADM-q28076.png",
+  "termos": "Geometria básica RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28077",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Geometria básica",
+  "assunto": "Geometria",
   "concursos": [
    "ibge"
   ],
@@ -3243,12 +3419,13 @@
    "50 m²"
   ],
   "correta": 1,
-  "explicacao": "Área do quadrado = 5² = 25 m²."
+  "explicacao": "Área do quadrado = 5² = 25 m².",
+  "termos": "Geometria básica RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28078",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Geometria básica",
+  "assunto": "Geometria",
   "concursos": [
    "ibge"
   ],
@@ -3262,12 +3439,13 @@
   ],
   "correta": 2,
   "explicacao": "Área do quadrado = 6² = 36 m².",
-  "imagem": "imagens/ADM-q28078.png"
+  "imagem": "imagens/ADM-q28078.png",
+  "termos": "Geometria básica RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28079",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Geometria básica",
+  "assunto": "Geometria",
   "concursos": [
    "ibge"
   ],
@@ -3280,12 +3458,13 @@
    "56 m²"
   ],
   "correta": 3,
-  "explicacao": "Área do quadrado = 7² = 49 m²."
+  "explicacao": "Área do quadrado = 7² = 49 m².",
+  "termos": "Geometria básica RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28080",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Geometria básica",
+  "assunto": "Geometria",
   "concursos": [
    "ibge"
   ],
@@ -3299,7 +3478,8 @@
   ],
   "correta": 4,
   "explicacao": "Área do quadrado = 8² = 64 m².",
-  "imagem": "imagens/ADM-q28080.png"
+  "imagem": "imagens/ADM-q28080.png",
+  "termos": "Geometria básica RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28081",
@@ -3317,7 +3497,8 @@
    "8/10"
   ],
   "correta": 0,
-  "explicacao": "P = 2/10 = 1/5."
+  "explicacao": "P = 2/10 = 1/5.",
+  "termos": "Probabilidade - cálculo Probabilidade básica RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28082",
@@ -3336,7 +3517,8 @@
   ],
   "correta": 1,
   "explicacao": "P = 3/12 = 1/4.",
-  "imagem": "imagens/ADM-q28082.png"
+  "imagem": "imagens/ADM-q28082.png",
+  "termos": "Probabilidade - cálculo Probabilidade básica RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28083",
@@ -3354,7 +3536,8 @@
    "4/18"
   ],
   "correta": 2,
-  "explicacao": "P = 4/14 = 2/7."
+  "explicacao": "P = 4/14 = 2/7.",
+  "termos": "Probabilidade - cálculo Probabilidade básica RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28084",
@@ -3373,7 +3556,8 @@
   ],
   "correta": 3,
   "explicacao": "P = 5/16 = 5/16.",
-  "imagem": "imagens/ADM-q28084.png"
+  "imagem": "imagens/ADM-q28084.png",
+  "termos": "Probabilidade - cálculo Probabilidade básica RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28085",
@@ -3391,7 +3575,8 @@
    "1/3"
   ],
   "correta": 4,
-  "explicacao": "P = 6/18 = 1/3."
+  "explicacao": "P = 6/18 = 1/3.",
+  "termos": "Probabilidade - cálculo Probabilidade básica RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28086",
@@ -3409,7 +3594,8 @@
    "16"
   ],
   "correta": 0,
-  "explicacao": "Permutação de 4: 4! = 24."
+  "explicacao": "Permutação de 4: 4! = 24.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28087",
@@ -3428,7 +3614,8 @@
   ],
   "correta": 1,
   "explicacao": "Permutação de 5: 5! = 120.",
-  "imagem": "imagens/ADM-q28087.png"
+  "imagem": "imagens/ADM-q28087.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28088",
@@ -3446,7 +3633,8 @@
    "716"
   ],
   "correta": 2,
-  "explicacao": "Permutação de 6: 6! = 720."
+  "explicacao": "Permutação de 6: 6! = 720.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28089",
@@ -3465,7 +3653,8 @@
   ],
   "correta": 3,
   "explicacao": "Permutação de 7: 7! = 5040.",
-  "imagem": "imagens/ADM-q28089.png"
+  "imagem": "imagens/ADM-q28089.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28090",
@@ -3483,7 +3672,8 @@
    "40320"
   ],
   "correta": 4,
-  "explicacao": "Permutação de 8: 8! = 40320."
+  "explicacao": "Permutação de 8: 8! = 40320.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28091",
@@ -3502,7 +3692,8 @@
   ],
   "correta": 0,
   "explicacao": "|A∪B| = 10+20−5 = 25.",
-  "imagem": "imagens/ADM-q28091.png"
+  "imagem": "imagens/ADM-q28091.png",
+  "termos": "Conjuntos e diagramas Conjuntos e diagramas lógicos Conjuntos e relações Noções de Conjuntos RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Teoria de conjuntos Teoria elementar dos conjuntos"
  },
  {
   "id": "q28092",
@@ -3520,7 +3711,8 @@
    "10"
   ],
   "correta": 1,
-  "explicacao": "|A∪B| = 15+25−6 = 34."
+  "explicacao": "|A∪B| = 15+25−6 = 34.",
+  "termos": "Conjuntos e diagramas Conjuntos e diagramas lógicos Conjuntos e relações Noções de Conjuntos RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Teoria de conjuntos Teoria elementar dos conjuntos"
  },
  {
   "id": "q28093",
@@ -3539,7 +3731,8 @@
   ],
   "correta": 2,
   "explicacao": "|A∪B| = 20+30−7 = 43.",
-  "imagem": "imagens/ADM-q28093.png"
+  "imagem": "imagens/ADM-q28093.png",
+  "termos": "Conjuntos e diagramas Conjuntos e diagramas lógicos Conjuntos e relações Noções de Conjuntos RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Teoria de conjuntos Teoria elementar dos conjuntos"
  },
  {
   "id": "q28094",
@@ -3557,7 +3750,8 @@
    "60"
   ],
   "correta": 3,
-  "explicacao": "|A∪B| = 25+35−8 = 52."
+  "explicacao": "|A∪B| = 25+35−8 = 52.",
+  "termos": "Conjuntos e diagramas Conjuntos e diagramas lógicos Conjuntos e relações Noções de Conjuntos RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Teoria de conjuntos Teoria elementar dos conjuntos"
  },
  {
   "id": "q28095",
@@ -3576,7 +3770,8 @@
   ],
   "correta": 4,
   "explicacao": "|A∪B| = 30+40−9 = 61.",
-  "imagem": "imagens/ADM-q28095.png"
+  "imagem": "imagens/ADM-q28095.png",
+  "termos": "Conjuntos e diagramas Conjuntos e diagramas lógicos Conjuntos e relações Noções de Conjuntos RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Teoria de conjuntos Teoria elementar dos conjuntos"
  },
  {
   "id": "q28096",
@@ -3594,7 +3789,8 @@
    "Chove e a coleta não é adiada"
   ],
   "correta": 0,
-  "explicacao": "Contrapositiva: nega e inverte."
+  "explicacao": "Contrapositiva: nega e inverte.",
+  "termos": "Lógica proposicional e argumentação RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28097",
@@ -3613,7 +3809,8 @@
   ],
   "correta": 1,
   "explicacao": "Negação de “todos” é “algum não”.",
-  "imagem": "imagens/ADM-q28097.png"
+  "imagem": "imagens/ADM-q28097.png",
+  "termos": "Lógica proposicional e argumentação RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28098",
@@ -3631,7 +3828,8 @@
    "p é verdadeira e q falsa"
   ],
   "correta": 2,
-  "explicacao": "Conjunção exige ambas verdadeiras."
+  "explicacao": "Conjunção exige ambas verdadeiras.",
+  "termos": "Lógica proposicional e argumentação RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28099",
@@ -3650,7 +3848,8 @@
   ],
   "correta": 3,
   "explicacao": "Disjunção só é falsa com ambas falsas.",
-  "imagem": "imagens/ADM-q28099.png"
+  "imagem": "imagens/ADM-q28099.png",
+  "termos": "Lógica proposicional e argumentação RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28100",
@@ -3668,7 +3867,8 @@
    "João usa colete"
   ],
   "correta": 4,
-  "explicacao": "Silogismo válido."
+  "explicacao": "Silogismo válido.",
+  "termos": "Lógica proposicional e argumentação RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28101",
@@ -3687,7 +3887,8 @@
   ],
   "correta": 0,
   "explicacao": "2 km × 1.000 = 2000 m.",
-  "imagem": "imagens/ADM-q28101.png"
+  "imagem": "imagens/ADM-q28101.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28102",
@@ -3705,7 +3906,8 @@
    "300 m"
   ],
   "correta": 1,
-  "explicacao": "3 km × 1.000 = 3000 m."
+  "explicacao": "3 km × 1.000 = 3000 m.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28103",
@@ -3723,7 +3925,8 @@
    "40000 m"
   ],
   "correta": 2,
-  "explicacao": "4 km × 1.000 = 4000 m."
+  "explicacao": "4 km × 1.000 = 4000 m.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28104",
@@ -3742,7 +3945,8 @@
   ],
   "correta": 3,
   "explicacao": "5 km × 1.000 = 5000 m.",
-  "imagem": "imagens/ADM-q28104.png"
+  "imagem": "imagens/ADM-q28104.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28105",
@@ -3760,7 +3964,8 @@
    "6.000 m"
   ],
   "correta": 4,
-  "explicacao": "6 km × 1.000 = 6000 m."
+  "explicacao": "6 km × 1.000 = 6000 m.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28106",
@@ -3779,7 +3984,8 @@
   ],
   "correta": 0,
   "explicacao": "Par ordenado (x, y) = (abscissa, ordenada).",
-  "imagem": "imagens/ADM-q28106.png"
+  "imagem": "imagens/ADM-q28106.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28107",
@@ -3797,7 +4003,8 @@
    "(-1, 2)"
   ],
   "correta": 1,
-  "explicacao": "Par ordenado (x, y) = (abscissa, ordenada)."
+  "explicacao": "Par ordenado (x, y) = (abscissa, ordenada).",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28108",
@@ -3816,7 +4023,8 @@
   ],
   "correta": 2,
   "explicacao": "Par ordenado (x, y) = (abscissa, ordenada).",
-  "imagem": "imagens/ADM-q28108.png"
+  "imagem": "imagens/ADM-q28108.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28109",
@@ -3834,7 +4042,8 @@
    "(1, 4)"
   ],
   "correta": 3,
-  "explicacao": "Par ordenado (x, y) = (abscissa, ordenada)."
+  "explicacao": "Par ordenado (x, y) = (abscissa, ordenada).",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28110",
@@ -3853,11 +4062,12 @@
   ],
   "correta": 4,
   "explicacao": "Par ordenado (x, y) = (abscissa, ordenada).",
-  "imagem": "imagens/ADM-q28110.png"
+  "imagem": "imagens/ADM-q28110.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q28111",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -3871,11 +4081,12 @@
    "F5"
   ],
   "correta": 0,
-  "explicacao": "F2 renomeia item selecionado."
+  "explicacao": "F2 renomeia item selecionado.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28112",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -3890,11 +4101,12 @@
   ],
   "correta": 1,
   "explicacao": "XLSX é planilha do Excel.",
-  "imagem": "imagens/ADM-q28112.png"
+  "imagem": "imagens/ADM-q28112.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28113",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -3908,11 +4120,12 @@
    "fechar sem salvar"
   ],
   "correta": 2,
-  "explicacao": "Ctrl+P abre a impressão (print)."
+  "explicacao": "Ctrl+P abre a impressão (print).",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28114",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -3927,11 +4140,12 @@
   ],
   "correta": 3,
   "explicacao": "SOMA do intervalo A1:A5.",
-  "imagem": "imagens/ADM-q28114.png"
+  "imagem": "imagens/ADM-q28114.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28115",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -3945,11 +4159,12 @@
    "engenharia social para roubar dados por meio de mensagens/páginas falsas"
   ],
   "correta": 4,
-  "explicacao": "Phishing engana o usuário para obter dados."
+  "explicacao": "Phishing engana o usuário para obter dados.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28116",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -3964,11 +4179,12 @@
   ],
   "correta": 0,
   "explicacao": "Senhas longas e únicas são mais seguras.",
-  "imagem": "imagens/ADM-q28116.png"
+  "imagem": "imagens/ADM-q28116.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28117",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -3982,11 +4198,12 @@
    "compartilhar a senha"
   ],
   "correta": 1,
-  "explicacao": "Segundo fator além da senha."
+  "explicacao": "Segundo fator além da senha.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28118",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4001,11 +4218,12 @@
   ],
   "correta": 2,
   "explicacao": "Backup permite restaurar dados.",
-  "imagem": "imagens/ADM-q28118.png"
+  "imagem": "imagens/ADM-q28118.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28119",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4019,11 +4237,12 @@
    "somente enviar e-mails"
   ],
   "correta": 3,
-  "explicacao": "SIG trabalha com dados espaciais."
+  "explicacao": "SIG trabalha com dados espaciais.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28120",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4037,11 +4256,12 @@
    "pontos, linhas e polígonos"
   ],
   "correta": 4,
-  "explicacao": "Vetor = ponto, linha, polígono."
+  "explicacao": "Vetor = ponto, linha, polígono.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28121",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4056,11 +4276,12 @@
   ],
   "correta": 0,
   "explicacao": "Raster é grade de pixels.",
-  "imagem": "imagens/ADM-q28121.png"
+  "imagem": "imagens/ADM-q28121.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28122",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4074,11 +4295,12 @@
    "vetor de pontos apenas"
   ],
   "correta": 1,
-  "explicacao": "Imagem é raster."
+  "explicacao": "Imagem é raster.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28123",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4093,11 +4315,12 @@
   ],
   "correta": 2,
   "explicacao": "Polígono é feição vetorial.",
-  "imagem": "imagens/ADM-q28123.png"
+  "imagem": "imagens/ADM-q28123.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28124",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4111,11 +4334,12 @@
    "tradução de textos"
   ],
   "correta": 3,
-  "explicacao": "GNSS posiciona por satélites."
+  "explicacao": "GNSS posiciona por satélites.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28125",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4130,11 +4354,12 @@
   ],
   "correta": 4,
   "explicacao": "Coordenadas geográficas são angulares.",
-  "imagem": "imagens/ADM-q28125.png"
+  "imagem": "imagens/ADM-q28125.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28126",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4148,11 +4373,12 @@
    "1° de longitude"
   ],
   "correta": 0,
-  "explicacao": "Fusos UTM têm 6°."
+  "explicacao": "Fusos UTM têm 6°.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28127",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4167,11 +4393,12 @@
   ],
   "correta": 1,
   "explicacao": "Georreferenciamento posiciona a imagem no espaço.",
-  "imagem": "imagens/ADM-q28127.png"
+  "imagem": "imagens/ADM-q28127.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28128",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4185,11 +4412,12 @@
    "exclusivamente a cor"
   ],
   "correta": 2,
-  "explicacao": "Metadados documentam o dado."
+  "explicacao": "Metadados documentam o dado.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28129",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4204,11 +4432,12 @@
   ],
   "correta": 3,
   "explicacao": "Itens excluídos podem ser restaurados da Lixeira.",
-  "imagem": "imagens/ADM-q28129.png"
+  "imagem": "imagens/ADM-q28129.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28130",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4222,11 +4451,12 @@
    "documentos com layout preservado para leitura/compartilhamento"
   ],
   "correta": 4,
-  "explicacao": "PDF preserva a apresentação do documento."
+  "explicacao": "PDF preserva a apresentação do documento.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28131",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4241,11 +4471,12 @@
   ],
   "correta": 0,
   "explicacao": "Malware = software malicioso.",
-  "imagem": "imagens/ADM-q28131.png"
+  "imagem": "imagens/ADM-q28131.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28132",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4259,11 +4490,12 @@
    "atualiza o sistema"
   ],
   "correta": 1,
-  "explicacao": "Ransomware sequestra dados por criptografia."
+  "explicacao": "Ransomware sequestra dados por criptografia.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28133",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4278,11 +4510,12 @@
   ],
   "correta": 2,
   "explicacao": "Slide mestre padroniza o design.",
-  "imagem": "imagens/ADM-q28133.png"
+  "imagem": "imagens/ADM-q28133.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28134",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4296,11 +4529,12 @@
    "cortar e colar"
   ],
   "correta": 3,
-  "explicacao": "Ctrl+C copia; Ctrl+V cola."
+  "explicacao": "Ctrl+C copia; Ctrl+V cola.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28135",
-  "materia": "Noções de Informática e Geoinformação",
+  "materia": "Informática",
   "assunto": "Informática e geoinformação",
   "concursos": [
    "ibge"
@@ -4314,7 +4548,8 @@
    "o tamanho do pixel no terreno (detalhe espacial)"
   ],
   "correta": 4,
-  "explicacao": "Resolução espacial = tamanho do pixel no solo."
+  "explicacao": "Resolução espacial = tamanho do pixel no solo.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q28136",
@@ -4332,7 +4567,8 @@
    "ausentar-se sem justificativa"
   ],
   "correta": 0,
-  "explicacao": "Art. 116, I, da Lei 8.112/1990."
+  "explicacao": "Art. 116, I, da Lei 8.112/1990.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28137",
@@ -4350,7 +4586,8 @@
    "manter conduta compatível com a moralidade"
   ],
   "correta": 1,
-  "explicacao": "Art. 117, XII."
+  "explicacao": "Art. 117, XII.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28138",
@@ -4368,7 +4605,8 @@
    "crime contra a administração"
   ],
   "correta": 2,
-  "explicacao": "Art. 129: advertência por inobservância de dever/proibição leve."
+  "explicacao": "Art. 129: advertência por inobservância de dever/proibição leve.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28139",
@@ -4386,7 +4624,8 @@
    "10 dias"
   ],
   "correta": 3,
-  "explicacao": "Art. 138: mais de 30 dias consecutivos."
+  "explicacao": "Art. 138: mais de 30 dias consecutivos.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28140",
@@ -4404,7 +4643,8 @@
    "60 dias, interpoladamente, durante 12 meses"
   ],
   "correta": 4,
-  "explicacao": "Art. 139 da Lei 8.112/1990."
+  "explicacao": "Art. 139 da Lei 8.112/1990.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28141",
@@ -4422,7 +4662,8 @@
    "participação em treinamento"
   ],
   "correta": 0,
-  "explicacao": "Art. 132: casos graves ensejam demissão."
+  "explicacao": "Art. 132: casos graves ensejam demissão.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28142",
@@ -4440,7 +4681,8 @@
    "com descaso"
   ],
   "correta": 1,
-  "explicacao": "Art. 116, XI: tratar com urbanidade."
+  "explicacao": "Art. 116, XI: tratar com urbanidade.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28143",
@@ -4458,7 +4700,8 @@
    "uma penalidade"
   ],
   "correta": 2,
-  "explicacao": "Art. 116, VIII."
+  "explicacao": "Art. 116, VIII.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28144",
@@ -4476,7 +4719,8 @@
    "obrigatório"
   ],
   "correta": 3,
-  "explicacao": "Art. 117, XVI."
+  "explicacao": "Art. 117, XVI.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28145",
@@ -4494,7 +4738,8 @@
    "90 dias"
   ],
   "correta": 4,
-  "explicacao": "Art. 130: suspensão até 90 dias."
+  "explicacao": "Art. 130: suspensão até 90 dias.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28146",
@@ -4512,7 +4757,8 @@
    "favorecimento pessoal"
   ],
   "correta": 0,
-  "explicacao": "Princípios éticos do serviço público/IBGE."
+  "explicacao": "Princípios éticos do serviço público/IBGE.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28147",
@@ -4530,7 +4776,8 @@
    "divulgação dos dados individuais"
   ],
   "correta": 1,
-  "explicacao": "Sigilo estatístico e respeito ao informante."
+  "explicacao": "Sigilo estatístico e respeito ao informante.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28148",
@@ -4548,7 +4795,8 @@
    "o órgão publica dados agregados"
   ],
   "correta": 2,
-  "explicacao": "Interesse privado × público."
+  "explicacao": "Interesse privado × público.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28149",
@@ -4566,7 +4814,8 @@
    "premiada"
   ],
   "correta": 3,
-  "explicacao": "Vantagem indevida é vedada."
+  "explicacao": "Vantagem indevida é vedada.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28150",
@@ -4584,7 +4833,8 @@
    "o sigilo legal de dados individuais e informações protegidas"
   ],
   "correta": 4,
-  "explicacao": "Publicidade com proteção de dados sigilosos."
+  "explicacao": "Publicidade com proteção de dados sigilosos.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28151",
@@ -4602,7 +4852,8 @@
    "penalidade"
   ],
   "correta": 0,
-  "explicacao": "Art. 116, VII."
+  "explicacao": "Art. 116, VII.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28152",
@@ -4620,7 +4871,8 @@
    "direito a faltar"
   ],
   "correta": 1,
-  "explicacao": "Art. 116, X."
+  "explicacao": "Art. 116, X.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28153",
@@ -4638,7 +4890,8 @@
    "indiferente"
   ],
   "correta": 2,
-  "explicacao": "Art. 117, VII."
+  "explicacao": "Art. 117, VII.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28154",
@@ -4656,7 +4909,8 @@
    "dever"
   ],
   "correta": 3,
-  "explicacao": "Art. 117, XVIII."
+  "explicacao": "Art. 117, XVIII.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28155",
@@ -4674,7 +4928,8 @@
    "praticou, na atividade, falta punível com demissão"
   ],
   "correta": 4,
-  "explicacao": "Art. 134 da Lei 8.112/1990."
+  "explicacao": "Art. 134 da Lei 8.112/1990.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28156",
@@ -4692,7 +4947,8 @@
    "julgamento por informantes"
   ],
   "correta": 0,
-  "explicacao": "Garantias constitucionais no PAD."
+  "explicacao": "Garantias constitucionais no PAD.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28157",
@@ -4710,7 +4966,8 @@
    "gratificação"
   ],
   "correta": 1,
-  "explicacao": "Art. 116, IX."
+  "explicacao": "Art. 116, IX.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28158",
@@ -4728,7 +4985,8 @@
    "proibido"
   ],
   "correta": 2,
-  "explicacao": "Art. 116, V."
+  "explicacao": "Art. 116, V.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28159",
@@ -4746,7 +5004,8 @@
    "com parcialidade política"
   ],
   "correta": 3,
-  "explicacao": "Finalidade pública e integridade."
+  "explicacao": "Finalidade pública e integridade.",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
   "id": "q28160",
@@ -4764,6 +5023,7 @@
    "dever do servidor, levando o fato à autoridade superior"
   ],
   "correta": 4,
-  "explicacao": "Art. 116, VI (representar contra ilegalidade/omissão/abuso)."
+  "explicacao": "Art. 116, VI (representar contra ilegalidade/omissão/abuso).",
+  "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  }
 ]

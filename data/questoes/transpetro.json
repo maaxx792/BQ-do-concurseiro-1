@@ -16,7 +16,8 @@
   ],
   "correta": 0,
   "explicacao": "O atrito reduz a pressão ao longo do duto; as estações intermediárias restauram a energia para manter o escoamento.",
-  "imagem": "imagens/PET-q47501.png"
+  "imagem": "imagens/PET-q47501.png",
+  "termos": ""
  },
  {
   "id": "q47502",
@@ -34,7 +35,8 @@
    "É incompressível em qualquer condição"
   ],
   "correta": 1,
-  "explicacao": "Gases são compressíveis; por isso usam-se estações de compressão e o controle de pressão é central no gasoduto."
+  "explicacao": "Gases são compressíveis; por isso usam-se estações de compressão e o controle de pressão é central no gasoduto.",
+  "termos": ""
  },
  {
   "id": "q47503",
@@ -52,7 +54,8 @@
    "Construção de moradias sobre a tubulação"
   ],
   "correta": 2,
-  "explicacao": "A faixa garante acesso operacional e segurança, restringindo construções e escavações não autorizadas."
+  "explicacao": "A faixa garante acesso operacional e segurança, restringindo construções e escavações não autorizadas.",
+  "termos": ""
  },
  {
   "id": "q47504",
@@ -71,7 +74,8 @@
   ],
   "correta": 3,
   "explicacao": "Pigs de limpeza removem depósitos e pigs instrumentados detectam perda de espessura, trincas e deformações.",
-  "imagem": "imagens/PET-q47504.png"
+  "imagem": "imagens/PET-q47504.png",
+  "termos": ""
  },
  {
   "id": "q47505",
@@ -89,7 +93,8 @@
    "Isolar trechos para manutenção ou em emergência, interrompendo o fluxo"
   ],
   "correta": 4,
-  "explicacao": "Válvulas de bloqueio (ex.: esfera) isolam segmentos; a regulagem fina é função de válvulas de controle."
+  "explicacao": "Válvulas de bloqueio (ex.: esfera) isolam segmentos; a regulagem fina é função de válvulas de controle.",
+  "termos": ""
  },
  {
   "id": "q47506",
@@ -107,7 +112,8 @@
    "Diminui o comprimento do trecho"
   ],
   "correta": 0,
-  "explicacao": "A perda de carga cresce com a velocidade/vazão e com comprimento e rugosidade, e cai com maior diâmetro."
+  "explicacao": "A perda de carga cresce com a velocidade/vazão e com comprimento e rugosidade, e cai com maior diâmetro.",
+  "termos": ""
  },
  {
   "id": "q47507",
@@ -126,7 +132,8 @@
   ],
   "correta": 1,
   "explicacao": "No regime turbulento há flutuações e mistura; no laminar, as camadas escoam de forma ordenada.",
-  "imagem": "imagens/PET-q47507.png"
+  "imagem": "imagens/PET-q47507.png",
+  "termos": ""
  },
  {
   "id": "q47508",
@@ -144,7 +151,8 @@
    "Calor e trabalho no sistema"
   ],
   "correta": 2,
-  "explicacao": "Re = ρvD/μ compara inércia e viscosidade e indica o regime de escoamento."
+  "explicacao": "Re = ρvD/μ compara inércia e viscosidade e indica o regime de escoamento.",
+  "termos": ""
  },
  {
   "id": "q47509",
@@ -162,7 +170,8 @@
    "Substituir o revestimento anticorrosivo em todos os casos"
   ],
   "correta": 3,
-  "explicacao": "A proteção catódica complementa o revestimento, fornecendo corrente que suprime a corrosão do aço."
+  "explicacao": "A proteção catódica complementa o revestimento, fornecendo corrente que suprime a corrosão do aço.",
+  "termos": ""
  },
  {
   "id": "q47510",
@@ -181,7 +190,8 @@
   ],
   "correta": 4,
   "explicacao": "O revestimento é a primeira barreira contra a corrosão externa; defeitos nele concentram a proteção catódica.",
-  "imagem": "imagens/PET-q47510.png"
+  "imagem": "imagens/PET-q47510.png",
+  "termos": ""
  },
  {
   "id": "q47511",
@@ -199,7 +209,8 @@
    "A pressão atmosférica varia ligeiramente"
   ],
   "correta": 0,
-  "explicacao": "Diferenças persistentes entre entrada, saída e variação de inventário indicam perda no trecho monitorado."
+  "explicacao": "Diferenças persistentes entre entrada, saída e variação de inventário indicam perda no trecho monitorado.",
+  "termos": ""
  },
  {
   "id": "q47512",
@@ -217,7 +228,8 @@
    "Nome comercial do produto"
   ],
   "correta": 1,
-  "explicacao": "A pressão admissível decorre do projeto mecânico (material, espessura, diâmetro) e da integridade do trecho."
+  "explicacao": "A pressão admissível decorre do projeto mecânico (material, espessura, diâmetro) e da integridade do trecho.",
+  "termos": ""
  },
  {
   "id": "q47513",
@@ -236,7 +248,8 @@
   ],
   "correta": 2,
   "explicacao": "No poliduto, a zona de mistura entre bateladas é a interface, normalmente segregada ao chegar ao destino.",
-  "imagem": "imagens/PET-q47513.png"
+  "imagem": "imagens/PET-q47513.png",
+  "termos": ""
  },
  {
   "id": "q47514",
@@ -254,7 +267,8 @@
    "O conjunto de válvulas de uma estação"
   ],
   "correta": 3,
-  "explicacao": "Bateladas permitem transportar produtos distintos no mesmo duto, em volumes programados."
+  "explicacao": "Bateladas permitem transportar produtos distintos no mesmo duto, em volumes programados.",
+  "termos": ""
  },
  {
   "id": "q47515",
@@ -272,7 +286,8 @@
    "Reduzir a viscosidade e facilitar o escoamento"
   ],
   "correta": 4,
-  "explicacao": "Óleos pesados escoam melhor aquecidos, pois a viscosidade cai com a temperatura."
+  "explicacao": "Óleos pesados escoam melhor aquecidos, pois a viscosidade cai com a temperatura.",
+  "termos": ""
  },
  {
   "id": "q47516",
@@ -291,7 +306,8 @@
   ],
   "correta": 0,
   "explicacao": "Fechamentos rápidos de válvula geram transientes de pressão (golpe de aríete) que podem danificar o duto.",
-  "imagem": "imagens/PET-q47516.png"
+  "imagem": "imagens/PET-q47516.png",
+  "termos": ""
  },
  {
   "id": "q47517",
@@ -309,7 +325,8 @@
    "Desligamento da proteção catódica"
   ],
   "correta": 1,
-  "explicacao": "Tempos de fechamento adequados limitam a sobrepressão do transiente."
+  "explicacao": "Tempos de fechamento adequados limitam a sobrepressão do transiente.",
+  "termos": ""
  },
  {
   "id": "q47518",
@@ -327,7 +344,8 @@
    "Cor das boias de sinalização apenas"
   ],
   "correta": 2,
-  "explicacao": "Travessias hídricas sofrem erosão e empuxo; monitoram-se cobertura, lastro e integridade."
+  "explicacao": "Travessias hídricas sofrem erosão e empuxo; monitoram-se cobertura, lastro e integridade.",
+  "termos": ""
  },
  {
   "id": "q47519",
@@ -346,7 +364,8 @@
   ],
   "correta": 3,
   "explicacao": "O MFL magnetiza a parede e sensores captam anomalias associadas à perda de metal.",
-  "imagem": "imagens/PET-q47519.png"
+  "imagem": "imagens/PET-q47519.png",
+  "termos": ""
  },
  {
   "id": "q47520",
@@ -364,7 +383,8 @@
    "Câmaras que permitem inserir e retirar o pig sem despressurizar todo o duto"
   ],
   "correta": 4,
-  "explicacao": "Câmaras lançadoras/recebedoras viabilizam a passagem de pigs com o duto em operação controlada."
+  "explicacao": "Câmaras lançadoras/recebedoras viabilizam a passagem de pigs com o duto em operação controlada.",
+  "termos": ""
  },
  {
   "id": "q47521",
@@ -382,7 +402,8 @@
    "O pig chega ao recebedor"
   ],
   "correta": 0,
-  "explicacao": "Válvulas de alívio protegem contra sobrepressão, abrindo no setpoint definido em projeto."
+  "explicacao": "Válvulas de alívio protegem contra sobrepressão, abrindo no setpoint definido em projeto.",
+  "termos": ""
  },
  {
   "id": "q47522",
@@ -401,7 +422,8 @@
   ],
   "correta": 1,
   "explicacao": "O SCADA integra telemetria e telecomando, apoiando a operação centralizada e a resposta a alarmes.",
-  "imagem": "imagens/PET-q47522.png"
+  "imagem": "imagens/PET-q47522.png",
+  "termos": ""
  },
  {
   "id": "q47523",
@@ -419,7 +441,8 @@
    "Melhora do revestimento externo"
   ],
   "correta": 2,
-  "explicacao": "Queda anormal de pressão exige investigação imediata, pois pode sinalizar perda de contenção."
+  "explicacao": "Queda anormal de pressão exige investigação imediata, pois pode sinalizar perda de contenção.",
+  "termos": ""
  },
  {
   "id": "q47524",
@@ -437,7 +460,8 @@
    "Eliminar o regime laminar"
   ],
   "correta": 3,
-  "explicacao": "Fluidos mais viscosos geram maior resistência ao escoamento."
+  "explicacao": "Fluidos mais viscosos geram maior resistência ao escoamento.",
+  "termos": ""
  },
  {
   "id": "q47525",
@@ -456,7 +480,8 @@
   ],
   "correta": 4,
   "explicacao": "Compressores repõem a pressão do gás, como as bombas fazem com líquidos.",
-  "imagem": "imagens/PET-q47525.png"
+  "imagem": "imagens/PET-q47525.png",
+  "termos": ""
  },
  {
   "id": "q47526",
@@ -474,7 +499,8 @@
    "Aumentar o poder calorífico do gás"
   ],
   "correta": 0,
-  "explicacao": "A odorização é medida de segurança para percepção de vazamentos."
+  "explicacao": "A odorização é medida de segurança para percepção de vazamentos.",
+  "termos": ""
  },
  {
   "id": "q47527",
@@ -492,7 +518,8 @@
    "Manter o fluxo durante todo o serviço"
   ],
   "correta": 1,
-  "explicacao": "Isolamento e preparação segura (bloqueio, drenagem, purga) precedem qualquer abertura de linha."
+  "explicacao": "Isolamento e preparação segura (bloqueio, drenagem, purga) precedem qualquer abertura de linha.",
+  "termos": ""
  },
  {
   "id": "q47528",
@@ -511,7 +538,8 @@
   ],
   "correta": 2,
   "explicacao": "Marcos e placas previnem danos de terceiros, causa relevante de acidentes em dutos.",
-  "imagem": "imagens/PET-q47528.png"
+  "imagem": "imagens/PET-q47528.png",
+  "termos": ""
  },
  {
   "id": "q47529",
@@ -529,7 +557,8 @@
    "Reduzir a pressão até vaporizar na linha"
   ],
   "correta": 3,
-  "explicacao": "O GLP é transportado liquefeito sob pressão; queda de pressão pode vaporizá-lo no duto."
+  "explicacao": "O GLP é transportado liquefeito sob pressão; queda de pressão pode vaporizá-lo no duto.",
+  "termos": ""
  },
  {
   "id": "q47530",
@@ -547,7 +576,8 @@
    "Pressurizar o trecho com água para verificar resistência e estanqueidade"
   ],
   "correta": 4,
-  "explicacao": "O teste hidrostático valida a integridade mecânica antes da operação ou após reparos relevantes."
+  "explicacao": "O teste hidrostático valida a integridade mecânica antes da operação ou após reparos relevantes.",
+  "termos": ""
  },
  {
   "id": "q47531",
@@ -566,7 +596,8 @@
   ],
   "correta": 0,
   "explicacao": "Q = v·A = 1,2 × 0,05 = 0,06 m³/s.",
-  "imagem": "imagens/PET-q47531.png"
+  "imagem": "imagens/PET-q47531.png",
+  "termos": ""
  },
  {
   "id": "q47532",
@@ -584,7 +615,8 @@
    "2,5 h"
   ],
   "correta": 1,
-  "explicacao": "t = V/Q = 3.600/0,5 = 7.200 s = 2 h."
+  "explicacao": "t = V/Q = 3.600/0,5 = 7.200 s = 2 h.",
+  "termos": ""
  },
  {
   "id": "q47533",
@@ -602,7 +634,8 @@
    "392,5 m³"
   ],
   "correta": 2,
-  "explicacao": "V = πr²L = 3,14 × 0,25² × 1.000 = 196,25 m³."
+  "explicacao": "V = πr²L = 3,14 × 0,25² × 1.000 = 196,25 m³.",
+  "termos": ""
  },
  {
   "id": "q47534",
@@ -621,7 +654,8 @@
   ],
   "correta": 3,
   "explicacao": "v = Q/A = 0,3/0,15 = 2 m/s.",
-  "imagem": "imagens/PET-q47534.png"
+  "imagem": "imagens/PET-q47534.png",
+  "termos": ""
  },
  {
   "id": "q47535",
@@ -639,7 +673,8 @@
    "85 kPa"
   ],
   "correta": 4,
-  "explicacao": "p = ρgh = 850 × 10 × 10 = 85.000 Pa = 85 kPa."
+  "explicacao": "p = ρgh = 850 × 10 × 10 = 85.000 Pa = 85 kPa.",
+  "termos": ""
  },
  {
   "id": "q47536",
@@ -657,7 +692,8 @@
    "106.250"
   ],
   "correta": 0,
-  "explicacao": "Re = ρvD/μ = 850×2×0,5/0,01 = 85.000."
+  "explicacao": "Re = ρvD/μ = 850×2×0,5/0,01 = 85.000.",
+  "termos": ""
  },
  {
   "id": "q47537",
@@ -676,7 +712,8 @@
   ],
   "correta": 1,
   "explicacao": "Δp = 12 × 50 = 600 kPa.",
-  "imagem": "imagens/PET-q47537.png"
+  "imagem": "imagens/PET-q47537.png",
+  "termos": ""
  },
  {
   "id": "q47538",
@@ -694,7 +731,8 @@
    "85 t"
   ],
   "correta": 2,
-  "explicacao": "m = ρV = 850 × 200 = 170.000 kg = 170 t."
+  "explicacao": "m = ρV = 850 × 200 = 170.000 kg = 170 t.",
+  "termos": ""
  },
  {
   "id": "q47539",
@@ -712,7 +750,8 @@
    "80 L/s"
   ],
   "correta": 3,
-  "explicacao": "360 m³/h = 360.000 L/h ÷ 3.600 = 100 L/s."
+  "explicacao": "360 m³/h = 360.000 L/h ÷ 3.600 = 100 L/s.",
+  "termos": ""
  },
  {
   "id": "q47540",
@@ -731,7 +770,8 @@
   ],
   "correta": 4,
   "explicacao": "ṁ = ρQ = 850 × 0,4 = 340 kg/s.",
-  "imagem": "imagens/PET-q47540.png"
+  "imagem": "imagens/PET-q47540.png",
+  "termos": ""
  },
  {
   "id": "q47541",
@@ -749,7 +789,8 @@
    "0,2512 m²"
   ],
   "correta": 0,
-  "explicacao": "A = πD²/4 = 3,14 × 0,4²/4 = 0,13 m²."
+  "explicacao": "A = πD²/4 = 3,14 × 0,4²/4 = 0,13 m².",
+  "termos": ""
  },
  {
   "id": "q47542",
@@ -767,7 +808,8 @@
    "85 kPa"
   ],
   "correta": 1,
-  "explicacao": "Δp = ρgΔh = 850 × 10 × 20 = 170 kPa."
+  "explicacao": "Δp = ρgΔh = 850 × 10 × 20 = 170 kPa.",
+  "termos": ""
  },
  {
   "id": "q47543",
@@ -786,7 +828,8 @@
   ],
   "correta": 2,
   "explicacao": "Q = v·A = 1,5 × 0,08 = 0,12 m³/s.",
-  "imagem": "imagens/PET-q47543.png"
+  "imagem": "imagens/PET-q47543.png",
+  "termos": ""
  },
  {
   "id": "q47544",
@@ -804,7 +847,8 @@
    "3,12 h"
   ],
   "correta": 3,
-  "explicacao": "t = V/Q = 7.200/0,8 = 9.000 s = 2,5 h."
+  "explicacao": "t = V/Q = 7.200/0,8 = 9.000 s = 2,5 h.",
+  "termos": ""
  },
  {
   "id": "q47545",
@@ -822,7 +866,8 @@
    "565,2 m³"
   ],
   "correta": 4,
-  "explicacao": "V = πr²L = 3,14 × 0,3² × 2.000 = 565,2 m³."
+  "explicacao": "V = πr²L = 3,14 × 0,3² × 2.000 = 565,2 m³.",
+  "termos": ""
  },
  {
   "id": "q47546",
@@ -841,7 +886,8 @@
   ],
   "correta": 0,
   "explicacao": "v = Q/A = 0,48/0,16 = 3 m/s.",
-  "imagem": "imagens/PET-q47546.png"
+  "imagem": "imagens/PET-q47546.png",
+  "termos": ""
  },
  {
   "id": "q47547",
@@ -859,7 +905,8 @@
    "128 kPa"
   ],
   "correta": 1,
-  "explicacao": "p = ρgh = 800 × 10 × 20 = 160.000 Pa = 160 kPa."
+  "explicacao": "p = ρgh = 800 × 10 × 20 = 160.000 Pa = 160 kPa.",
+  "termos": ""
  },
  {
   "id": "q47548",
@@ -877,7 +924,8 @@
    "120.000"
   ],
   "correta": 2,
-  "explicacao": "Re = ρvD/μ = 800×1,5×0,4/0,005 = 96.000."
+  "explicacao": "Re = ρvD/μ = 800×1,5×0,4/0,005 = 96.000.",
+  "termos": ""
  },
  {
   "id": "q47549",
@@ -896,7 +944,8 @@
   ],
   "correta": 3,
   "explicacao": "Δp = 8 × 80 = 640 kPa.",
-  "imagem": "imagens/PET-q47549.png"
+  "imagem": "imagens/PET-q47549.png",
+  "termos": ""
  },
  {
   "id": "q47550",
@@ -914,7 +963,8 @@
    "400 t"
   ],
   "correta": 4,
-  "explicacao": "m = ρV = 800 × 500 = 400.000 kg = 400 t."
+  "explicacao": "m = ρV = 800 × 500 = 400.000 kg = 400 t.",
+  "termos": ""
  },
  {
   "id": "q47551",
@@ -932,7 +982,8 @@
    "160 L/s"
   ],
   "correta": 0,
-  "explicacao": "720 m³/h = 720.000 L/h ÷ 3.600 = 200 L/s."
+  "explicacao": "720 m³/h = 720.000 L/h ÷ 3.600 = 200 L/s.",
+  "termos": ""
  },
  {
   "id": "q47552",
@@ -951,7 +1002,8 @@
   ],
   "correta": 1,
   "explicacao": "ṁ = ρQ = 800 × 0,6 = 480 kg/s.",
-  "imagem": "imagens/PET-q47552.png"
+  "imagem": "imagens/PET-q47552.png",
+  "termos": ""
  },
  {
   "id": "q47553",
@@ -969,7 +1021,8 @@
    "0,5652 m²"
   ],
   "correta": 2,
-  "explicacao": "A = πD²/4 = 3,14 × 0,6²/4 = 0,28 m²."
+  "explicacao": "A = πD²/4 = 3,14 × 0,6²/4 = 0,28 m².",
+  "termos": ""
  },
  {
   "id": "q47554",
@@ -987,7 +1040,8 @@
    "45 kPa"
   ],
   "correta": 3,
-  "explicacao": "Δp = ρgΔh = 900 × 10 × 10 = 90 kPa."
+  "explicacao": "Δp = ρgΔh = 900 × 10 × 10 = 90 kPa.",
+  "termos": ""
  },
  {
   "id": "q47555",
@@ -1006,7 +1060,8 @@
   ],
   "correta": 4,
   "explicacao": "Q = v·A = 2 × 0,1 = 0,2 m³/s.",
-  "imagem": "imagens/PET-q47555.png"
+  "imagem": "imagens/PET-q47555.png",
+  "termos": ""
  },
  {
   "id": "q47556",
@@ -1024,7 +1079,8 @@
    "3,12 h"
   ],
   "correta": 0,
-  "explicacao": "t = V/Q = 5.400/0,6 = 9.000 s = 2,5 h."
+  "explicacao": "t = V/Q = 5.400/0,6 = 9.000 s = 2,5 h.",
+  "termos": ""
  },
  {
   "id": "q47557",
@@ -1042,7 +1098,8 @@
    "1.256 m³"
   ],
   "correta": 1,
-  "explicacao": "V = πr²L = 3,14 × 0,2² × 5.000 = 628 m³."
+  "explicacao": "V = πr²L = 3,14 × 0,2² × 5.000 = 628 m³.",
+  "termos": ""
  },
  {
   "id": "q47558",
@@ -1061,7 +1118,8 @@
   ],
   "correta": 2,
   "explicacao": "v = Q/A = 0,2/0,1 = 2 m/s.",
-  "imagem": "imagens/PET-q47558.png"
+  "imagem": "imagens/PET-q47558.png",
+  "termos": ""
  },
  {
   "id": "q47559",
@@ -1079,7 +1137,8 @@
    "108 kPa"
   ],
   "correta": 3,
-  "explicacao": "p = ρgh = 900 × 10 × 15 = 135.000 Pa = 135 kPa."
+  "explicacao": "p = ρgh = 900 × 10 × 15 = 135.000 Pa = 135 kPa.",
+  "termos": ""
  },
  {
   "id": "q47560",
@@ -1097,7 +1156,8 @@
    "27.000"
   ],
   "correta": 4,
-  "explicacao": "Re = ρvD/μ = 900×1×0,6/0,02 = 27.000."
+  "explicacao": "Re = ρvD/μ = 900×1×0,6/0,02 = 27.000.",
+  "termos": ""
  },
  {
   "id": "q47561",
@@ -1116,7 +1176,8 @@
   ],
   "correta": 0,
   "explicacao": "Δp = 15 × 40 = 600 kPa.",
-  "imagem": "imagens/PET-q47561.png"
+  "imagem": "imagens/PET-q47561.png",
+  "termos": ""
  },
  {
   "id": "q47562",
@@ -1134,7 +1195,8 @@
    "54 t"
   ],
   "correta": 1,
-  "explicacao": "m = ρV = 900 × 120 = 108.000 kg = 108 t."
+  "explicacao": "m = ρV = 900 × 120 = 108.000 kg = 108 t.",
+  "termos": ""
  },
  {
   "id": "q47563",
@@ -1152,7 +1214,8 @@
    "40 L/s"
   ],
   "correta": 2,
-  "explicacao": "180 m³/h = 180.000 L/h ÷ 3.600 = 50 L/s."
+  "explicacao": "180 m³/h = 180.000 L/h ÷ 3.600 = 50 L/s.",
+  "termos": ""
  },
  {
   "id": "q47564",
@@ -1171,7 +1234,8 @@
   ],
   "correta": 3,
   "explicacao": "ṁ = ρQ = 900 × 0,2 = 180 kg/s.",
-  "imagem": "imagens/PET-q47564.png"
+  "imagem": "imagens/PET-q47564.png",
+  "termos": ""
  },
  {
   "id": "q47565",
@@ -1189,7 +1253,8 @@
    "0,5024 m²"
   ],
   "correta": 4,
-  "explicacao": "A = πD²/4 = 3,14 × 0,8²/4 = 0,5 m²."
+  "explicacao": "A = πD²/4 = 3,14 × 0,8²/4 = 0,5 m².",
+  "termos": ""
  },
  {
   "id": "q47566",
@@ -1207,7 +1272,8 @@
    "120 kPa"
   ],
   "correta": 0,
-  "explicacao": "Δp = ρgΔh = 800 × 10 × 30 = 240 kPa."
+  "explicacao": "Δp = ρgΔh = 800 × 10 × 30 = 240 kPa.",
+  "termos": ""
  },
  {
   "id": "q47567",
@@ -1226,7 +1292,8 @@
   ],
   "correta": 1,
   "explicacao": "Q = v·A = 0,8 × 0,12 = 0,1 m³/s.",
-  "imagem": "imagens/PET-q47567.png"
+  "imagem": "imagens/PET-q47567.png",
+  "termos": ""
  },
  {
   "id": "q47568",
@@ -1244,7 +1311,8 @@
    "3,12 h"
   ],
   "correta": 2,
-  "explicacao": "t = V/Q = 9.000/1 = 9.000 s = 2,5 h."
+  "explicacao": "t = V/Q = 9.000/1 = 9.000 s = 2,5 h.",
+  "termos": ""
  },
  {
   "id": "q47569",
@@ -1262,7 +1330,8 @@
    "803,84 m³"
   ],
   "correta": 3,
-  "explicacao": "V = πr²L = 3,14 × 0,4² × 800 = 401,92 m³."
+  "explicacao": "V = πr²L = 3,14 × 0,4² × 800 = 401,92 m³.",
+  "termos": ""
  },
  {
   "id": "q47570",
@@ -1281,7 +1350,8 @@
   ],
   "correta": 4,
   "explicacao": "v = Q/A = 0,72/0,24 = 3 m/s.",
-  "imagem": "imagens/PET-q47570.png"
+  "imagem": "imagens/PET-q47570.png",
+  "termos": ""
  },
  {
   "id": "q47571",
@@ -1299,7 +1369,8 @@
    "64 kPa"
   ],
   "correta": 0,
-  "explicacao": "p = ρgh = 1.000 × 10 × 8 = 80.000 Pa = 80 kPa."
+  "explicacao": "p = ρgh = 1.000 × 10 × 8 = 80.000 Pa = 80 kPa.",
+  "termos": ""
  },
  {
   "id": "q47572",
@@ -1317,7 +1388,8 @@
    "937.500"
   ],
   "correta": 1,
-  "explicacao": "Re = ρvD/μ = 1.000×2,5×0,3/0,001 = 750.000."
+  "explicacao": "Re = ρvD/μ = 1.000×2,5×0,3/0,001 = 750.000.",
+  "termos": ""
  },
  {
   "id": "q47573",
@@ -1336,7 +1408,8 @@
   ],
   "correta": 2,
   "explicacao": "Δp = 10 × 120 = 1.200 kPa.",
-  "imagem": "imagens/PET-q47573.png"
+  "imagem": "imagens/PET-q47573.png",
+  "termos": ""
  },
  {
   "id": "q47574",
@@ -1354,7 +1427,8 @@
    "150 t"
   ],
   "correta": 3,
-  "explicacao": "m = ρV = 750 × 400 = 300.000 kg = 300 t."
+  "explicacao": "m = ρV = 750 × 400 = 300.000 kg = 300 t.",
+  "termos": ""
  },
  {
   "id": "q47575",
@@ -1372,7 +1446,8 @@
    "150 L/s"
   ],
   "correta": 4,
-  "explicacao": "540 m³/h = 540.000 L/h ÷ 3.600 = 150 L/s."
+  "explicacao": "540 m³/h = 540.000 L/h ÷ 3.600 = 150 L/s.",
+  "termos": ""
  },
  {
   "id": "q47576",
@@ -1391,7 +1466,8 @@
   ],
   "correta": 0,
   "explicacao": "ṁ = ρQ = 750 × 0,8 = 600 kg/s.",
-  "imagem": "imagens/PET-q47576.png"
+  "imagem": "imagens/PET-q47576.png",
+  "termos": ""
  },
  {
   "id": "q47577",
@@ -1409,7 +1485,8 @@
    "0,3925 m²"
   ],
   "correta": 1,
-  "explicacao": "A = πD²/4 = 3,14 × 0,5²/4 = 0,2 m²."
+  "explicacao": "A = πD²/4 = 3,14 × 0,5²/4 = 0,2 m².",
+  "termos": ""
  },
  {
   "id": "q47578",
@@ -1427,7 +1504,8 @@
    "25 kPa"
   ],
   "correta": 2,
-  "explicacao": "Δp = ρgΔh = 1.000 × 10 × 5 = 50 kPa."
+  "explicacao": "Δp = ρgΔh = 1.000 × 10 × 5 = 50 kPa.",
+  "termos": ""
  },
  {
   "id": "q47579",
@@ -1446,7 +1524,8 @@
   ],
   "correta": 3,
   "explicacao": "Q = v·A = 2,5 × 0,04 = 0,1 m³/s.",
-  "imagem": "imagens/PET-q47579.png"
+  "imagem": "imagens/PET-q47579.png",
+  "termos": ""
  },
  {
   "id": "q47580",
@@ -1464,7 +1543,8 @@
    "2 h"
   ],
   "correta": 4,
-  "explicacao": "t = V/Q = 1.800/0,25 = 7.200 s = 2 h."
+  "explicacao": "t = V/Q = 1.800/0,25 = 7.200 s = 2 h.",
+  "termos": ""
  },
  {
   "id": "q47581",
@@ -1482,7 +1562,8 @@
    "565,2 m³"
   ],
   "correta": 0,
-  "explicacao": "V = πr²L = 3,14 × 0,15² × 4.000 = 282,6 m³."
+  "explicacao": "V = πr²L = 3,14 × 0,15² × 4.000 = 282,6 m³.",
+  "termos": ""
  },
  {
   "id": "q47582",
@@ -1501,7 +1582,8 @@
   ],
   "correta": 1,
   "explicacao": "v = Q/A = 0,15/0,05 = 3 m/s.",
-  "imagem": "imagens/PET-q47582.png"
+  "imagem": "imagens/PET-q47582.png",
+  "termos": ""
  },
  {
   "id": "q47583",
@@ -1519,7 +1601,8 @@
    "72 kPa"
   ],
   "correta": 2,
-  "explicacao": "p = ρgh = 750 × 10 × 12 = 90.000 Pa = 90 kPa."
+  "explicacao": "p = ρgh = 750 × 10 × 12 = 90.000 Pa = 90 kPa.",
+  "termos": ""
  },
  {
   "id": "q47584",
@@ -1537,7 +1620,8 @@
    "375.000"
   ],
   "correta": 3,
-  "explicacao": "Re = ρvD/μ = 750×2×0,8/0,004 = 300.000."
+  "explicacao": "Re = ρvD/μ = 750×2×0,8/0,004 = 300.000.",
+  "termos": ""
  },
  {
   "id": "q47585",
@@ -1556,7 +1640,8 @@
   ],
   "correta": 4,
   "explicacao": "Δp = 20 × 30 = 600 kPa.",
-  "imagem": "imagens/PET-q47585.png"
+  "imagem": "imagens/PET-q47585.png",
+  "termos": ""
  },
  {
   "id": "q47586",
@@ -1574,7 +1659,8 @@
    "40 t"
   ],
   "correta": 0,
-  "explicacao": "m = ρV = 1.000 × 80 = 80.000 kg = 80 t."
+  "explicacao": "m = ρV = 1.000 × 80 = 80.000 kg = 80 t.",
+  "termos": ""
  },
  {
   "id": "q47587",
@@ -1592,7 +1678,8 @@
    "200 L/s"
   ],
   "correta": 1,
-  "explicacao": "900 m³/h = 900.000 L/h ÷ 3.600 = 250 L/s."
+  "explicacao": "900 m³/h = 900.000 L/h ÷ 3.600 = 250 L/s.",
+  "termos": ""
  },
  {
   "id": "q47588",
@@ -1611,7 +1698,8 @@
   ],
   "correta": 2,
   "explicacao": "ṁ = ρQ = 1.000 × 0,3 = 300 kg/s.",
-  "imagem": "imagens/PET-q47588.png"
+  "imagem": "imagens/PET-q47588.png",
+  "termos": ""
  },
  {
   "id": "q47589",
@@ -1629,7 +1717,8 @@
    "1,57 m²"
   ],
   "correta": 3,
-  "explicacao": "A = πD²/4 = 3,14 × 1²/4 = 0,79 m²."
+  "explicacao": "A = πD²/4 = 3,14 × 1²/4 = 0,79 m².",
+  "termos": ""
  },
  {
   "id": "q47590",
@@ -1647,7 +1736,8 @@
    "300 kPa"
   ],
   "correta": 4,
-  "explicacao": "Δp = ρgΔh = 750 × 10 × 40 = 300 kPa."
+  "explicacao": "Δp = ρgΔh = 750 × 10 × 40 = 300 kPa.",
+  "termos": ""
  },
  {
   "id": "q47591",
@@ -1666,7 +1756,8 @@
   ],
   "correta": 0,
   "explicacao": "No píer o navio atraca e se conecta aos braços/mangotes de carregamento do terminal.",
-  "imagem": "imagens/PET-q47591.png"
+  "imagem": "imagens/PET-q47591.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47592",
@@ -1684,7 +1775,8 @@
    "Medir a profundidade do canal"
   ],
   "correta": 1,
-  "explicacao": "Braços articulados acompanham os movimentos do navio durante a transferência."
+  "explicacao": "Braços articulados acompanham os movimentos do navio durante a transferência.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47593",
@@ -1702,7 +1794,8 @@
    "Dispensar a conferência de documentos"
   ],
   "correta": 2,
-  "explicacao": "A conferência prévia (checklist navio/terra) reduz riscos de vazamento e de sobrepressão."
+  "explicacao": "A conferência prévia (checklist navio/terra) reduz riscos de vazamento e de sobrepressão.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47594",
@@ -1721,7 +1814,8 @@
   ],
   "correta": 3,
   "explicacao": "O calado limita a navegação em canais e berços de profundidade restrita.",
-  "imagem": "imagens/PET-q47594.png"
+  "imagem": "imagens/PET-q47594.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47595",
@@ -1739,7 +1833,8 @@
    "A linha d'água e o convés principal"
   ],
   "correta": 4,
-  "explicacao": "A borda livre relaciona-se à reserva de flutuabilidade e à segurança da navegação."
+  "explicacao": "A borda livre relaciona-se à reserva de flutuabilidade e à segurança da navegação.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47596",
@@ -1757,7 +1852,8 @@
    "Resfriar os motores principais"
   ],
   "correta": 0,
-  "explicacao": "O lastro ajusta estabilidade, trim e imersão da hélice; seu descarte é controlado ambientalmente."
+  "explicacao": "O lastro ajusta estabilidade, trim e imersão da hélice; seu descarte é controlado ambientalmente.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47597",
@@ -1776,7 +1872,8 @@
   ],
   "correta": 1,
   "explicacao": "Água de lastro pode transportar espécies invasoras; por isso há regras de gestão e tratamento.",
-  "imagem": "imagens/PET-q47597.png"
+  "imagem": "imagens/PET-q47597.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47598",
@@ -1794,7 +1891,8 @@
    "Aumentar a capacidade de armazenamento"
   ],
   "correta": 2,
-  "explicacao": "A contenção secundária limita o impacto ambiental de vazamentos de tanque."
+  "explicacao": "A contenção secundária limita o impacto ambiental de vazamentos de tanque.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47599",
@@ -1812,7 +1910,8 @@
    "Aquecer produtos viscosos"
   ],
   "correta": 3,
-  "explicacao": "O teto flutua sobre o líquido, minimizando o espaço de vapor e as emissões."
+  "explicacao": "O teto flutua sobre o líquido, minimizando o espaço de vapor e as emissões.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47600",
@@ -1831,7 +1930,8 @@
   ],
   "correta": 4,
   "explicacao": "Sem respiro, encher ou esvaziar o tanque geraria pressão ou vácuo capazes de danificá-lo.",
-  "imagem": "imagens/PET-q47600.png"
+  "imagem": "imagens/PET-q47600.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47601",
@@ -1849,7 +1949,8 @@
    "Ruído da bomba de transferência"
   ],
   "correta": 0,
-  "explicacao": "O radar mede a distância até a superfície e, conhecida a altura do tanque, obtém o nível."
+  "explicacao": "O radar mede a distância até a superfície e, conhecida a altura do tanque, obtém o nível.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47602",
@@ -1867,7 +1968,8 @@
    "O volume total do tanque"
   ],
   "correta": 1,
-  "explicacao": "O ullage indica quanto ainda cabe no tanque e é usado no controle de recebimento."
+  "explicacao": "O ullage indica quanto ainda cabe no tanque e é usado no controle de recebimento.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47603",
@@ -1886,7 +1988,8 @@
   ],
   "correta": 2,
   "explicacao": "Água livre no fundo favorece corrosão e contamina o produto; sua drenagem é operação controlada.",
-  "imagem": "imagens/PET-q47603.png"
+  "imagem": "imagens/PET-q47603.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47604",
@@ -1904,7 +2007,8 @@
    "Testar a sirene do navio"
   ],
   "correta": 3,
-  "explicacao": "Iniciar devagar permite detectar vazamentos e confirmar o caminho do produto com segurança."
+  "explicacao": "Iniciar devagar permite detectar vazamentos e confirmar o caminho do produto com segurança.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47605",
@@ -1922,7 +2026,8 @@
    "Interromper rapidamente a transferência e fechar válvulas em situação anormal"
   ],
   "correta": 4,
-  "explicacao": "O ESD é barreira de segurança para conter vazamentos e sobrepressões."
+  "explicacao": "O ESD é barreira de segurança para conter vazamentos e sobrepressões.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47606",
@@ -1941,7 +2046,8 @@
   ],
   "correta": 0,
   "explicacao": "Barreiras flutuantes limitam o espalhamento de óleo na superfície da água.",
-  "imagem": "imagens/PET-q47606.png"
+  "imagem": "imagens/PET-q47606.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47607",
@@ -1959,7 +2065,8 @@
    "Medir a espessura do casco"
   ],
   "correta": 1,
-  "explicacao": "Skimmers separam e recolhem o óleo flutuante em operações de limpeza."
+  "explicacao": "Skimmers separam e recolhem o óleo flutuante em operações de limpeza.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47608",
@@ -1977,7 +2084,8 @@
    "Nome do porto de origem"
   ],
   "correta": 2,
-  "explicacao": "Cabos de amarração devem suportar os esforços ambientais e manter o navio posicionado."
+  "explicacao": "Cabos de amarração devem suportar os esforços ambientais e manter o navio posicionado.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47609",
@@ -1996,7 +2104,8 @@
   ],
   "correta": 3,
   "explicacao": "Rebocadores fornecem força e controle lateral em manobras portuárias.",
-  "imagem": "imagens/PET-q47609.png"
+  "imagem": "imagens/PET-q47609.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47610",
@@ -2014,7 +2123,8 @@
    "Assessoria à navegação por profissional conhecedor das águas locais"
   ],
   "correta": 4,
-  "explicacao": "O prático orienta o comandante nas particularidades do canal e do porto."
+  "explicacao": "O prático orienta o comandante nas particularidades do canal e do porto.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47611",
@@ -2032,7 +2142,8 @@
    "Oficinas de veículos leves"
   ],
   "correta": 0,
-  "explicacao": "A casa/praça de bombas é o coração hidráulico das transferências do terminal."
+  "explicacao": "A casa/praça de bombas é o coração hidráulico das transferências do terminal.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47612",
@@ -2051,7 +2162,8 @@
   ],
   "correta": 1,
   "explicacao": "Pelo manifold escolhe-se a rota produto-tanque-duto-navio por alinhamento de válvulas.",
-  "imagem": "imagens/PET-q47612.png"
+  "imagem": "imagens/PET-q47612.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47613",
@@ -2069,7 +2181,8 @@
    "Eliminar o risco de vazamento"
   ],
   "correta": 2,
-  "explicacao": "Misturas indevidas comprometem qualidade e podem gerar riscos operacionais."
+  "explicacao": "Misturas indevidas comprometem qualidade e podem gerar riscos operacionais.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47614",
@@ -2087,7 +2200,8 @@
    "Reduzir o volume armazenado"
   ],
   "correta": 3,
-  "explicacao": "Amostras representativas sustentam o controle de qualidade e a medição fiscal/comercial."
+  "explicacao": "Amostras representativas sustentam o controle de qualidade e a medição fiscal/comercial.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47615",
@@ -2106,7 +2220,8 @@
   ],
   "correta": 4,
   "explicacao": "Alarme de nível alto é barreira contra transbordamento; a resposta deve ser imediata.",
-  "imagem": "imagens/PET-q47615.png"
+  "imagem": "imagens/PET-q47615.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47616",
@@ -2124,7 +2239,8 @@
    "Aumentar o calado do navio"
   ],
   "correta": 0,
-  "explicacao": "Conexões incompatíveis geram vazamentos e falhas durante a transferência."
+  "explicacao": "Conexões incompatíveis geram vazamentos e falhas durante a transferência.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47617",
@@ -2142,7 +2258,8 @@
    "Iluminação improvisada sem certificação"
   ],
   "correta": 1,
-  "explicacao": "Em áreas classificadas, controlam-se ignição e especificam-se equipamentos apropriados."
+  "explicacao": "Em áreas classificadas, controlam-se ignição e especificam-se equipamentos apropriados.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47618",
@@ -2161,7 +2278,8 @@
   ],
   "correta": 2,
   "explicacao": "Planos de emergência organizam resposta, recursos e comunicação em cenários críticos.",
-  "imagem": "imagens/PET-q47618.png"
+  "imagem": "imagens/PET-q47618.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47619",
@@ -2179,7 +2297,8 @@
    "3.014,4 m³"
   ],
   "correta": 3,
-  "explicacao": "V = πr²h = 3,14 × 10² × 12 = 3.768 m³."
+  "explicacao": "V = πr²h = 3,14 × 10² × 12 = 3.768 m³.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47620",
@@ -2197,7 +2316,8 @@
    "12 h"
   ],
   "correta": 4,
-  "explicacao": "t = V/Q = 24.000/2.000 = 12 h."
+  "explicacao": "t = V/Q = 24.000/2.000 = 12 h.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47621",
@@ -2216,7 +2336,8 @@
   ],
   "correta": 0,
   "explicacao": "m = ρV = 850 × 10.000 kg = 8.500 t.",
-  "imagem": "imagens/PET-q47621.png"
+  "imagem": "imagens/PET-q47621.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47622",
@@ -2234,7 +2355,8 @@
    "1.500 m³"
   ],
   "correta": 1,
-  "explicacao": "60% de 5.000 = 3.000 m³."
+  "explicacao": "60% de 5.000 = 3.000 m³.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47623",
@@ -2252,7 +2374,8 @@
    "1.200 m³"
   ],
   "correta": 2,
-  "explicacao": "Ullage = 6.000 − 4.500 = 1.500 m³."
+  "explicacao": "Ullage = 6.000 − 4.500 = 1.500 m³.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47624",
@@ -2271,7 +2394,8 @@
   ],
   "correta": 3,
   "explicacao": "Q = V/t = 18.000/9 = 2.000 m³/h.",
-  "imagem": "imagens/PET-q47624.png"
+  "imagem": "imagens/PET-q47624.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47625",
@@ -2289,7 +2413,8 @@
    "850 kg/m³"
   ],
   "correta": 4,
-  "explicacao": "ρ = m/V = 4.250.000/5.000 = 850 kg/m³."
+  "explicacao": "ρ = m/V = 4.250.000/5.000 = 850 kg/m³.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47626",
@@ -2307,7 +2432,8 @@
    "5 m"
   ],
   "correta": 0,
-  "explicacao": "h = V/(πr²) = 3.140/(3,14 × 10²) = 10 m."
+  "explicacao": "h = V/(πr²) = 3.140/(3,14 × 10²) = 10 m.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47627",
@@ -2326,7 +2452,8 @@
   ],
   "correta": 1,
   "explicacao": "1 m³ = 1.000 L; logo, 1.000 m³ = 1.000.000 L.",
-  "imagem": "imagens/PET-q47627.png"
+  "imagem": "imagens/PET-q47627.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47628",
@@ -2344,7 +2471,8 @@
    "7.500 m³"
   ],
   "correta": 2,
-  "explicacao": "V = Q·t = 1.200 × 5 = 6.000 m³."
+  "explicacao": "V = Q·t = 1.200 × 5 = 6.000 m³.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47629",
@@ -2362,7 +2490,8 @@
    "30 %"
   ],
   "correta": 3,
-  "explicacao": "5.000/20.000 × 100 = 25%."
+  "explicacao": "5.000/20.000 × 100 = 25%.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47630",
@@ -2381,7 +2510,8 @@
   ],
   "correta": 4,
   "explicacao": "m = ρV = 1.025 × 8.000 kg = 8.200 t.",
-  "imagem": "imagens/PET-q47630.png"
+  "imagem": "imagens/PET-q47630.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47631",
@@ -2399,7 +2529,8 @@
    "251,2 m²"
   ],
   "correta": 0,
-  "explicacao": "A = π(D/2)² = 3,14 × 10² = 314 m²."
+  "explicacao": "A = π(D/2)² = 3,14 × 10² = 314 m².",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47632",
@@ -2417,7 +2548,8 @@
    "8.831,25 m³"
   ],
   "correta": 1,
-  "explicacao": "V = πr²h = 3,14 × 15² × 10 = 7.065 m³."
+  "explicacao": "V = πr²h = 3,14 × 15² × 10 = 7.065 m³.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47633",
@@ -2436,7 +2568,8 @@
   ],
   "correta": 2,
   "explicacao": "t = V/Q = 36.000/3.000 = 12 h.",
-  "imagem": "imagens/PET-q47633.png"
+  "imagem": "imagens/PET-q47633.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47634",
@@ -2454,7 +2587,8 @@
    "8.000 t"
   ],
   "correta": 3,
-  "explicacao": "m = ρV = 800 × 20.000 kg = 16.000 t."
+  "explicacao": "m = ρV = 800 × 20.000 kg = 16.000 t.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47635",
@@ -2472,7 +2606,8 @@
    "6.000 m³"
   ],
   "correta": 4,
-  "explicacao": "75% de 8.000 = 6.000 m³."
+  "explicacao": "75% de 8.000 = 6.000 m³.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47636",
@@ -2491,7 +2626,8 @@
   ],
   "correta": 0,
   "explicacao": "Ullage = 9.000 − 6.000 = 3.000 m³.",
-  "imagem": "imagens/PET-q47636.png"
+  "imagem": "imagens/PET-q47636.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47637",
@@ -2509,7 +2645,8 @@
    "4.000 m³/h"
   ],
   "correta": 1,
-  "explicacao": "Q = V/t = 24.000/12 = 2.000 m³/h."
+  "explicacao": "Q = V/t = 24.000/12 = 2.000 m³/h.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47638",
@@ -2527,7 +2664,8 @@
    "400 kg/m³"
   ],
   "correta": 2,
-  "explicacao": "ρ = m/V = 6.400.000/8.000 = 800 kg/m³."
+  "explicacao": "ρ = m/V = 6.400.000/8.000 = 800 kg/m³.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47639",
@@ -2546,7 +2684,8 @@
   ],
   "correta": 3,
   "explicacao": "h = V/(πr²) = 785/(3,14 × 5²) = 10 m.",
-  "imagem": "imagens/PET-q47639.png"
+  "imagem": "imagens/PET-q47639.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47640",
@@ -2564,7 +2703,8 @@
    "2.500.000 L"
   ],
   "correta": 4,
-  "explicacao": "1 m³ = 1.000 L; logo, 2.500 m³ = 2.500.000 L."
+  "explicacao": "1 m³ = 1.000 L; logo, 2.500 m³ = 2.500.000 L.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47641",
@@ -2582,7 +2722,8 @@
    "24.000 m³"
   ],
   "correta": 0,
-  "explicacao": "V = Q·t = 2.000 × 6 = 12.000 m³."
+  "explicacao": "V = Q·t = 2.000 × 6 = 12.000 m³.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47642",
@@ -2601,7 +2742,8 @@
   ],
   "correta": 1,
   "explicacao": "9.000/15.000 × 100 = 60%.",
-  "imagem": "imagens/PET-q47642.png"
+  "imagem": "imagens/PET-q47642.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47643",
@@ -2619,7 +2761,8 @@
    "9.600 t"
   ],
   "correta": 2,
-  "explicacao": "m = ρV = 1.000 × 12.000 kg = 12.000 t."
+  "explicacao": "m = ρV = 1.000 × 12.000 kg = 12.000 t.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47644",
@@ -2637,7 +2780,8 @@
    "883,12 m²"
   ],
   "correta": 3,
-  "explicacao": "A = π(D/2)² = 3,14 × 15² = 706,5 m²."
+  "explicacao": "A = π(D/2)² = 3,14 × 15² = 706,5 m².",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47645",
@@ -2656,7 +2800,8 @@
   ],
   "correta": 4,
   "explicacao": "V = πr²h = 3,14 × 8² × 9 = 1.808,64 m³.",
-  "imagem": "imagens/PET-q47645.png"
+  "imagem": "imagens/PET-q47645.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47646",
@@ -2674,7 +2819,8 @@
    "4 h"
   ],
   "correta": 0,
-  "explicacao": "t = V/Q = 12.000/1.500 = 8 h."
+  "explicacao": "t = V/Q = 12.000/1.500 = 8 h.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47647",
@@ -2692,7 +2838,8 @@
    "3.600 t"
   ],
   "correta": 1,
-  "explicacao": "m = ρV = 900 × 5.000 kg = 4.500 t."
+  "explicacao": "m = ρV = 900 × 5.000 kg = 4.500 t.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47648",
@@ -2711,7 +2858,8 @@
   ],
   "correta": 2,
   "explicacao": "40% de 3.000 = 1.200 m³.",
-  "imagem": "imagens/PET-q47648.png"
+  "imagem": "imagens/PET-q47648.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47649",
@@ -2729,7 +2877,8 @@
    "6.000 m³"
   ],
   "correta": 3,
-  "explicacao": "Ullage = 4.000 − 1.000 = 3.000 m³."
+  "explicacao": "Ullage = 4.000 − 1.000 = 3.000 m³.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47650",
@@ -2747,7 +2896,8 @@
    "1.500 m³/h"
   ],
   "correta": 4,
-  "explicacao": "Q = V/t = 9.000/6 = 1.500 m³/h."
+  "explicacao": "Q = V/t = 9.000/6 = 1.500 m³/h.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47651",
@@ -2766,7 +2916,8 @@
   ],
   "correta": 0,
   "explicacao": "ρ = m/V = 2.700.000/3.000 = 900 kg/m³.",
-  "imagem": "imagens/PET-q47651.png"
+  "imagem": "imagens/PET-q47651.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47652",
@@ -2784,7 +2935,8 @@
    "6,25 m"
   ],
   "correta": 1,
-  "explicacao": "h = V/(πr²) = 6.280/(3,14 × 20²) = 5 m."
+  "explicacao": "h = V/(πr²) = 6.280/(3,14 × 20²) = 5 m.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47653",
@@ -2802,7 +2954,8 @@
    "1.000.000 L"
   ],
   "correta": 2,
-  "explicacao": "1 m³ = 1.000 L; logo, 500 m³ = 500.000 L."
+  "explicacao": "1 m³ = 1.000 L; logo, 500 m³ = 500.000 L.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47654",
@@ -2821,7 +2974,8 @@
   ],
   "correta": 3,
   "explicacao": "V = Q·t = 800 × 4 = 3.200 m³.",
-  "imagem": "imagens/PET-q47654.png"
+  "imagem": "imagens/PET-q47654.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47655",
@@ -2839,7 +2993,8 @@
    "25 %"
   ],
   "correta": 4,
-  "explicacao": "2.000/8.000 × 100 = 25%."
+  "explicacao": "2.000/8.000 × 100 = 25%.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47656",
@@ -2857,7 +3012,8 @@
    "6.375 t"
   ],
   "correta": 0,
-  "explicacao": "m = ρV = 850 × 6.000 kg = 5.100 t."
+  "explicacao": "m = ρV = 850 × 6.000 kg = 5.100 t.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47657",
@@ -2876,7 +3032,8 @@
   ],
   "correta": 1,
   "explicacao": "A = π(D/2)² = 3,14 × 8² = 200,96 m².",
-  "imagem": "imagens/PET-q47657.png"
+  "imagem": "imagens/PET-q47657.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47658",
@@ -2894,7 +3051,8 @@
    "5.024 m³"
   ],
   "correta": 2,
-  "explicacao": "V = πr²h = 3,14 × 20² × 8 = 10.048 m³."
+  "explicacao": "V = πr²h = 3,14 × 20² × 8 = 10.048 m³.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47659",
@@ -2912,7 +3070,8 @@
    "10 h"
   ],
   "correta": 3,
-  "explicacao": "t = V/Q = 48.000/4.000 = 12 h."
+  "explicacao": "t = V/Q = 48.000/4.000 = 12 h.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47660",
@@ -2931,7 +3090,8 @@
   ],
   "correta": 4,
   "explicacao": "m = ρV = 1.000 × 15.000 kg = 15.000 t.",
-  "imagem": "imagens/PET-q47660.png"
+  "imagem": "imagens/PET-q47660.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47661",
@@ -2949,7 +3109,8 @@
    "16.000 m³"
   ],
   "correta": 0,
-  "explicacao": "80% de 10.000 = 8.000 m³."
+  "explicacao": "80% de 10.000 = 8.000 m³.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47662",
@@ -2967,7 +3128,8 @@
    "1.500 m³"
   ],
   "correta": 1,
-  "explicacao": "Ullage = 12.000 − 9.000 = 3.000 m³."
+  "explicacao": "Ullage = 12.000 − 9.000 = 3.000 m³.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47663",
@@ -2986,7 +3148,8 @@
   ],
   "correta": 2,
   "explicacao": "Q = V/t = 30.000/10 = 3.000 m³/h.",
-  "imagem": "imagens/PET-q47663.png"
+  "imagem": "imagens/PET-q47663.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47664",
@@ -3004,7 +3167,8 @@
    "938 kg/m³"
   ],
   "correta": 3,
-  "explicacao": "ρ = m/V = 7.500.000/10.000 = 750 kg/m³."
+  "explicacao": "ρ = m/V = 7.500.000/10.000 = 750 kg/m³.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47665",
@@ -3022,7 +3186,8 @@
    "8 m"
   ],
   "correta": 4,
-  "explicacao": "h = V/(πr²) = 1.607,68/(3,14 × 8²) = 8 m."
+  "explicacao": "h = V/(πr²) = 1.607,68/(3,14 × 8²) = 8 m.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47666",
@@ -3041,7 +3206,8 @@
   ],
   "correta": 0,
   "explicacao": "1 m³ = 1.000 L; logo, 4.000 m³ = 4.000.000 L.",
-  "imagem": "imagens/PET-q47666.png"
+  "imagem": "imagens/PET-q47666.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47667",
@@ -3059,7 +3225,8 @@
    "16.000 m³"
   ],
   "correta": 1,
-  "explicacao": "V = Q·t = 2.500 × 8 = 20.000 m³."
+  "explicacao": "V = Q·t = 2.500 × 8 = 20.000 m³.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47668",
@@ -3077,7 +3244,8 @@
    "50 %"
   ],
   "correta": 2,
-  "explicacao": "10.000/25.000 × 100 = 40%."
+  "explicacao": "10.000/25.000 × 100 = 40%.",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47669",
@@ -3096,7 +3264,8 @@
   ],
   "correta": 3,
   "explicacao": "m = ρV = 900 × 10.000 kg = 9.000 t.",
-  "imagem": "imagens/PET-q47669.png"
+  "imagem": "imagens/PET-q47669.png",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47670",
@@ -3114,11 +3283,12 @@
    "1.256 m²"
   ],
   "correta": 4,
-  "explicacao": "A = π(D/2)² = 3,14 × 20² = 1.256 m²."
+  "explicacao": "A = π(D/2)² = 3,14 × 20² = 1.256 m².",
+  "termos": "Terminais Transporte Marítimo"
  },
  {
   "id": "q47671",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3132,11 +3302,12 @@
    "Engrenagens que aprisionam volumes fixos"
   ],
   "correta": 0,
-  "explicacao": "Na centrífuga, o rotor imprime energia cinética, convertida em pressão na voluta/difusor."
+  "explicacao": "Na centrífuga, o rotor imprime energia cinética, convertida em pressão na voluta/difusor.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47672",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3151,11 +3322,12 @@
   ],
   "correta": 1,
   "explicacao": "Bolhas de vapor colapsam no rotor, causando ruído, vibração e erosão.",
-  "imagem": "imagens/PET-q47672.png"
+  "imagem": "imagens/PET-q47672.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47673",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3169,11 +3341,12 @@
    "Sempre negativo"
   ],
   "correta": 2,
-  "explicacao": "Se o NPSH disponível for menor que o requerido, haverá cavitação."
+  "explicacao": "Se o NPSH disponível for menor que o requerido, haverá cavitação.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47674",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3187,11 +3360,12 @@
    "Não gerar pressão em nenhuma condição"
   ],
   "correta": 3,
-  "explicacao": "Por deslocarem volume fixo, exigem alívio: fechar a descarga eleva a pressão perigosamente."
+  "explicacao": "Por deslocarem volume fixo, exigem alívio: fechar a descarga eleva a pressão perigosamente.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47675",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3206,11 +3380,12 @@
   ],
   "correta": 4,
   "explicacao": "Compressores centrífugos atendem grandes vazões gasosas em múltiplos estágios.",
-  "imagem": "imagens/PET-q47675.png"
+  "imagem": "imagens/PET-q47675.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47676",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3224,11 +3399,12 @@
    "Apenas dentro de um único tubo"
   ],
   "correta": 0,
-  "explicacao": "Casco-tubo é o permutador clássico de processo, com fluidos separados pela parede dos tubos."
+  "explicacao": "Casco-tubo é o permutador clássico de processo, com fluidos separados pela parede dos tubos.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47677",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3242,11 +3418,12 @@
    "Gás natural de processo"
   ],
   "correta": 1,
-  "explicacao": "Atuadores pneumáticos usam ar de instrumento; o posicionador garante a abertura comandada."
+  "explicacao": "Atuadores pneumáticos usam ar de instrumento; o posicionador garante a abertura comandada.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47678",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3261,11 +3438,12 @@
   ],
   "correta": 2,
   "explicacao": "Transmissores convertem a variável medida em sinal (ex.: 4-20 mA) para o sistema de controle.",
-  "imagem": "imagens/PET-q47678.png"
+  "imagem": "imagens/PET-q47678.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47679",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3279,11 +3457,12 @@
    "O atuador nunca se move"
   ],
   "correta": 3,
-  "explicacao": "Realimentação é a essência da malha fechada: medir, comparar e corrigir."
+  "explicacao": "Realimentação é a essência da malha fechada: medir, comparar e corrigir.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47680",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3297,11 +3476,12 @@
    "O 4 mA vivo permite distinguir zero de medição de falha/circuito aberto"
   ],
   "correta": 4,
-  "explicacao": "Com zero vivo em 4 mA, 0 mA indica falha, não medição mínima."
+  "explicacao": "Com zero vivo em 4 mA, 0 mA indica falha, não medição mínima.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47681",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3316,11 +3496,12 @@
   ],
   "correta": 0,
   "explicacao": "O tubo de Bourdon converte pressão em deslocamento mecânico do ponteiro.",
-  "imagem": "imagens/PET-q47681.png"
+  "imagem": "imagens/PET-q47681.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47682",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3334,11 +3515,12 @@
    "Contagem de gotas por minuto"
   ],
   "correta": 1,
-  "explicacao": "Elementos de pressão diferencial inferem a vazão a partir do ΔP na restrição."
+  "explicacao": "Elementos de pressão diferencial inferem a vazão a partir do ΔP na restrição.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47683",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3352,11 +3534,12 @@
    "A pressão estática do tanque"
   ],
   "correta": 2,
-  "explicacao": "O tempo de trânsito ultrassônico varia com a velocidade do fluido."
+  "explicacao": "O tempo de trânsito ultrassônico varia com a velocidade do fluido.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47684",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3371,11 +3554,12 @@
   ],
   "correta": 3,
   "explicacao": "Calibrar garante confiabilidade metrológica das medições.",
-  "imagem": "imagens/PET-q47684.png"
+  "imagem": "imagens/PET-q47684.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47685",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3389,11 +3573,12 @@
    "Padrões reconhecidos por cadeia ininterrupta de comparações documentadas"
   ],
   "correta": 4,
-  "explicacao": "Rastreabilidade liga o resultado a padrões nacionais/internacionais com incertezas conhecidas."
+  "explicacao": "Rastreabilidade liga o resultado a padrões nacionais/internacionais com incertezas conhecidas.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47686",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3407,11 +3592,12 @@
    "O erro grosseiro do operador"
   ],
   "correta": 0,
-  "explicacao": "Nenhuma medição é exata; a incerteza quantifica a dispersão esperada dos valores."
+  "explicacao": "Nenhuma medição é exata; a incerteza quantifica a dispersão esperada dos valores.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47687",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3426,11 +3612,12 @@
   ],
   "correta": 1,
   "explicacao": "O SIS é camada de proteção independente, atuando em demanda para evitar acidentes.",
-  "imagem": "imagens/PET-q47687.png"
+  "imagem": "imagens/PET-q47687.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47688",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3444,11 +3631,12 @@
    "Válvulas borboleta apenas"
   ],
   "correta": 2,
-  "explicacao": "A posição de falha é definida pela análise de risco do processo."
+  "explicacao": "A posição de falha é definida pela análise de risco do processo.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47689",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3462,11 +3650,12 @@
    "Sem qualquer perda de carga"
   ],
   "correta": 3,
-  "explicacao": "Retenções protegem bombas e evitam refluxo e golpes associados."
+  "explicacao": "Retenções protegem bombas e evitam refluxo e golpes associados.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47690",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3481,11 +3670,12 @@
   ],
   "correta": 4,
   "explicacao": "Filtros protegem o equipamento; seu entupimento eleva a perda de carga na sucção.",
-  "imagem": "imagens/PET-q47690.png"
+  "imagem": "imagens/PET-q47690.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47691",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3499,11 +3689,12 @@
    "Filtrar o fluido bombeado"
   ],
   "correta": 0,
-  "explicacao": "Selos mecânicos contêm o fluido no eixo; sua falha é causa comum de vazamentos."
+  "explicacao": "Selos mecânicos contêm o fluido no eixo; sua falha é causa comum de vazamentos.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47692",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3517,11 +3708,12 @@
    "Boa calibração dos instrumentos"
   ],
   "correta": 1,
-  "explicacao": "Análise de vibração é ferramenta clássica de manutenção preditiva."
+  "explicacao": "Análise de vibração é ferramenta clássica de manutenção preditiva.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47693",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3536,11 +3728,12 @@
   ],
   "correta": 2,
   "explicacao": "Preditiva usa indicadores de condição para planejar intervenções.",
-  "imagem": "imagens/PET-q47693.png"
+  "imagem": "imagens/PET-q47693.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47694",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3554,11 +3747,12 @@
    "Menor que a corrente em vazio"
   ],
   "correta": 3,
-  "explicacao": "Partidas diretas geram correntes elevadas; por isso usam-se métodos de partida suave quando necessário."
+  "explicacao": "Partidas diretas geram correntes elevadas; por isso usam-se métodos de partida suave quando necessário.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47695",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3572,11 +3766,12 @@
    "Dissipar cargas eletrostáticas e reduzir risco de faísca"
   ],
   "correta": 4,
-  "explicacao": "Eletricidade estática é fonte de ignição relevante em transferência de inflamáveis."
+  "explicacao": "Eletricidade estática é fonte de ignição relevante em transferência de inflamáveis.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47696",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3591,11 +3786,12 @@
   ],
   "correta": 0,
   "explicacao": "Termopares usam o efeito Seebeck; já a termorresistência (RTD) usa variação de resistência.",
-  "imagem": "imagens/PET-q47696.png"
+  "imagem": "imagens/PET-q47696.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47697",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3609,11 +3805,12 @@
    "É feita apenas por terceiros"
   ],
   "correta": 1,
-  "explicacao": "Preventiva segue planos e periodicidades; corretiva responde à falha já ocorrida."
+  "explicacao": "Preventiva segue planos e periodicidades; corretiva responde à falha já ocorrida.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47698",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Equipamentos e instrumentação",
   "concursos": [
    "transpetro"
@@ -3627,11 +3824,12 @@
    "Apenas a cor das tubulações"
   ],
   "correta": 2,
-  "explicacao": "Erro de alinhamento causa mistura de produtos, transbordamento e vazamentos."
+  "explicacao": "Erro de alinhamento causa mistura de produtos, transbordamento e vazamentos.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47699",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Potência hidráulica",
   "concursos": [
    "transpetro"
@@ -3646,11 +3844,12 @@
   ],
   "correta": 3,
   "explicacao": "P = ρgQH = 850 × 10 × 0,2 × 50 = 85.000 W = 85 kW.",
-  "imagem": "imagens/PET-q47699.png"
+  "imagem": "imagens/PET-q47699.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47700",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Conversão de temperatura",
   "concursos": [
    "transpetro"
@@ -3664,11 +3863,12 @@
    "293 K"
   ],
   "correta": 4,
-  "explicacao": "T(K) = 20 + 273 = 293 K."
+  "explicacao": "T(K) = 20 + 273 = 293 K.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47701",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Lei de Ohm",
   "concursos": [
    "transpetro"
@@ -3682,11 +3882,12 @@
    "40 V"
   ],
   "correta": 0,
-  "explicacao": "V = R·I = 10 × 2 = 20 V."
+  "explicacao": "V = R·I = 10 × 2 = 20 V.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47702",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Potência elétrica",
   "concursos": [
    "transpetro"
@@ -3701,11 +3902,12 @@
   ],
   "correta": 1,
   "explicacao": "P = V·I = 220 × 10 = 2.200 W = 2,2 kW.",
-  "imagem": "imagens/PET-q47702.png"
+  "imagem": "imagens/PET-q47702.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47703",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Energia consumida",
   "concursos": [
    "transpetro"
@@ -3719,11 +3921,12 @@
    "320 kWh"
   ],
   "correta": 2,
-  "explicacao": "E = P·t = 50 × 8 = 400 kWh."
+  "explicacao": "E = P·t = 50 × 8 = 400 kWh.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47704",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Eficiência",
   "concursos": [
    "transpetro"
@@ -3737,11 +3940,12 @@
    "90 %"
   ],
   "correta": 3,
-  "explicacao": "η = 80/100 × 100 = 80%."
+  "explicacao": "η = 80/100 × 100 = 80%.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47705",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Pressão absoluta",
   "concursos": [
    "transpetro"
@@ -3756,11 +3960,12 @@
   ],
   "correta": 4,
   "explicacao": "p_abs = p_man + p_atm = 300 + 100 = 400 kPa.",
-  "imagem": "imagens/PET-q47705.png"
+  "imagem": "imagens/PET-q47705.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47706",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Transmissão por engrenagens",
   "concursos": [
    "transpetro"
@@ -3774,11 +3979,12 @@
    "450 rpm"
   ],
   "correta": 0,
-  "explicacao": "n2 = n1·z1/z2 = 1.800 × 20/40 = 900 rpm."
+  "explicacao": "n2 = n1·z1/z2 = 1.800 × 20/40 = 900 rpm.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47707",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Conversão de vazão",
   "concursos": [
    "transpetro"
@@ -3792,11 +3998,12 @@
    "8 L/s"
   ],
   "correta": 1,
-  "explicacao": "36 m³/h = 36.000 L/h ÷ 3.600 = 10 L/s."
+  "explicacao": "36 m³/h = 36.000 L/h ÷ 3.600 = 10 L/s.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47708",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Tempo de enchimento",
   "concursos": [
    "transpetro"
@@ -3811,11 +4018,12 @@
   ],
   "correta": 2,
   "explicacao": "t = V/Q = 120/20 = 6 h.",
-  "imagem": "imagens/PET-q47708.png"
+  "imagem": "imagens/PET-q47708.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47709",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Sinal 4-20 mA",
   "concursos": [
    "transpetro"
@@ -3829,11 +4037,12 @@
    "20 bar"
   ],
   "correta": 3,
-  "explicacao": "Valor = (12−4)/16 × 20 = 10 bar."
+  "explicacao": "Valor = (12−4)/16 × 20 = 10 bar.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47710",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Tensão mecânica",
   "concursos": [
    "transpetro"
@@ -3847,11 +4056,12 @@
    "100 kPa"
   ],
   "correta": 4,
-  "explicacao": "σ = F/A = 5.000/0,05 = 100.000 Pa = 100 kPa."
+  "explicacao": "σ = F/A = 5.000/0,05 = 100.000 Pa = 100 kPa.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47711",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Calor sensível",
   "concursos": [
    "transpetro"
@@ -3866,11 +4076,12 @@
   ],
   "correta": 0,
   "explicacao": "Q = m·c·ΔT = 100 × 2 × 30 = 6.000 kJ.",
-  "imagem": "imagens/PET-q47711.png"
+  "imagem": "imagens/PET-q47711.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47712",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Potência hidráulica",
   "concursos": [
    "transpetro"
@@ -3884,11 +4095,12 @@
    "100 kW"
   ],
   "correta": 1,
-  "explicacao": "P = ρgQH = 1.000 × 10 × 0,1 × 80 = 80.000 W = 80 kW."
+  "explicacao": "P = ρgQH = 1.000 × 10 × 0,1 × 80 = 80.000 W = 80 kW.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47713",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Conversão de temperatura",
   "concursos": [
    "transpetro"
@@ -3902,11 +4114,12 @@
    "616 K"
   ],
   "correta": 2,
-  "explicacao": "T(K) = 35 + 273 = 308 K."
+  "explicacao": "T(K) = 35 + 273 = 308 K.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47714",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Lei de Ohm",
   "concursos": [
    "transpetro"
@@ -3921,11 +4134,12 @@
   ],
   "correta": 3,
   "explicacao": "V = R·I = 20 × 3 = 60 V.",
-  "imagem": "imagens/PET-q47714.png"
+  "imagem": "imagens/PET-q47714.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47715",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Potência elétrica",
   "concursos": [
    "transpetro"
@@ -3939,11 +4153,12 @@
    "7,6 kW"
   ],
   "correta": 4,
-  "explicacao": "P = V·I = 380 × 20 = 7.600 W = 7,6 kW."
+  "explicacao": "P = V·I = 380 × 20 = 7.600 W = 7,6 kW.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47716",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Energia consumida",
   "concursos": [
    "transpetro"
@@ -3957,11 +4172,12 @@
    "1.250 kWh"
   ],
   "correta": 0,
-  "explicacao": "E = P·t = 100 × 10 = 1.000 kWh."
+  "explicacao": "E = P·t = 100 × 10 = 1.000 kWh.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47717",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Eficiência",
   "concursos": [
    "transpetro"
@@ -3976,11 +4192,12 @@
   ],
   "correta": 1,
   "explicacao": "η = 90/120 × 100 = 75%.",
-  "imagem": "imagens/PET-q47717.png"
+  "imagem": "imagens/PET-q47717.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47718",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Pressão absoluta",
   "concursos": [
    "transpetro"
@@ -3994,11 +4211,12 @@
    "275 kPa"
   ],
   "correta": 2,
-  "explicacao": "p_abs = p_man + p_atm = 450 + 100 = 550 kPa."
+  "explicacao": "p_abs = p_man + p_atm = 450 + 100 = 550 kPa.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47719",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Transmissão por engrenagens",
   "concursos": [
    "transpetro"
@@ -4012,11 +4230,12 @@
    "480 rpm"
   ],
   "correta": 3,
-  "explicacao": "n2 = n1·z1/z2 = 1.200 × 15/30 = 600 rpm."
+  "explicacao": "n2 = n1·z1/z2 = 1.200 × 15/30 = 600 rpm.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47720",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Conversão de vazão",
   "concursos": [
    "transpetro"
@@ -4031,11 +4250,12 @@
   ],
   "correta": 4,
   "explicacao": "72 m³/h = 72.000 L/h ÷ 3.600 = 20 L/s.",
-  "imagem": "imagens/PET-q47720.png"
+  "imagem": "imagens/PET-q47720.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47721",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Tempo de enchimento",
   "concursos": [
    "transpetro"
@@ -4049,11 +4269,12 @@
    "12 h"
   ],
   "correta": 0,
-  "explicacao": "t = V/Q = 300/50 = 6 h."
+  "explicacao": "t = V/Q = 300/50 = 6 h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47722",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Sinal 4-20 mA",
   "concursos": [
    "transpetro"
@@ -4067,11 +4288,12 @@
    "2,5 bar"
   ],
   "correta": 1,
-  "explicacao": "Valor = (8−4)/16 × 20 = 5 bar."
+  "explicacao": "Valor = (8−4)/16 × 20 = 5 bar.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47723",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Tensão mecânica",
   "concursos": [
    "transpetro"
@@ -4086,11 +4308,12 @@
   ],
   "correta": 2,
   "explicacao": "σ = F/A = 12.000/0,1 = 120.000 Pa = 120 kPa.",
-  "imagem": "imagens/PET-q47723.png"
+  "imagem": "imagens/PET-q47723.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47724",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Calor sensível",
   "concursos": [
    "transpetro"
@@ -4104,11 +4327,12 @@
    "5.000 kJ"
   ],
   "correta": 3,
-  "explicacao": "Q = m·c·ΔT = 50 × 4 × 20 = 4.000 kJ."
+  "explicacao": "Q = m·c·ΔT = 50 × 4 × 20 = 4.000 kJ.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47725",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Potência hidráulica",
   "concursos": [
    "transpetro"
@@ -4122,11 +4346,12 @@
    "96 kW"
   ],
   "correta": 4,
-  "explicacao": "P = ρgQH = 800 × 10 × 0,3 × 40 = 96.000 W = 96 kW."
+  "explicacao": "P = ρgQH = 800 × 10 × 0,3 × 40 = 96.000 W = 96 kW.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47726",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Conversão de temperatura",
   "concursos": [
    "transpetro"
@@ -4141,11 +4366,12 @@
   ],
   "correta": 0,
   "explicacao": "T(K) = 60 + 273 = 333 K.",
-  "imagem": "imagens/PET-q47726.png"
+  "imagem": "imagens/PET-q47726.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47727",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Lei de Ohm",
   "concursos": [
    "transpetro"
@@ -4159,11 +4385,12 @@
    "16 V"
   ],
   "correta": 1,
-  "explicacao": "V = R·I = 5 × 4 = 20 V."
+  "explicacao": "V = R·I = 5 × 4 = 20 V.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47728",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Potência elétrica",
   "concursos": [
    "transpetro"
@@ -4177,11 +4404,12 @@
    "0,69 kW"
   ],
   "correta": 2,
-  "explicacao": "P = V·I = 110 × 5 = 550 W = 0,55 kW."
+  "explicacao": "P = V·I = 110 × 5 = 550 W = 0,55 kW.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47729",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Energia consumida",
   "concursos": [
    "transpetro"
@@ -4196,11 +4424,12 @@
   ],
   "correta": 3,
   "explicacao": "E = P·t = 75 × 6 = 450 kWh.",
-  "imagem": "imagens/PET-q47729.png"
+  "imagem": "imagens/PET-q47729.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47730",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Eficiência",
   "concursos": [
    "transpetro"
@@ -4214,11 +4443,12 @@
    "75 %"
   ],
   "correta": 4,
-  "explicacao": "η = 75/100 × 100 = 75%."
+  "explicacao": "η = 75/100 × 100 = 75%.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47731",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Pressão absoluta",
   "concursos": [
    "transpetro"
@@ -4232,11 +4462,12 @@
    "240 kPa"
   ],
   "correta": 0,
-  "explicacao": "p_abs = p_man + p_atm = 200 + 100 = 300 kPa."
+  "explicacao": "p_abs = p_man + p_atm = 200 + 100 = 300 kPa.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47732",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Transmissão por engrenagens",
   "concursos": [
    "transpetro"
@@ -4251,11 +4482,12 @@
   ],
   "correta": 1,
   "explicacao": "n2 = n1·z1/z2 = 3.600 × 10/50 = 720 rpm.",
-  "imagem": "imagens/PET-q47732.png"
+  "imagem": "imagens/PET-q47732.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47733",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Conversão de vazão",
   "concursos": [
    "transpetro"
@@ -4269,11 +4501,12 @@
    "10 L/s"
   ],
   "correta": 2,
-  "explicacao": "18 m³/h = 18.000 L/h ÷ 3.600 = 5 L/s."
+  "explicacao": "18 m³/h = 18.000 L/h ÷ 3.600 = 5 L/s.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47734",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Tempo de enchimento",
   "concursos": [
    "transpetro"
@@ -4287,11 +4520,12 @@
    "2,5 h"
   ],
   "correta": 3,
-  "explicacao": "t = V/Q = 80/16 = 5 h."
+  "explicacao": "t = V/Q = 80/16 = 5 h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47735",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Sinal 4-20 mA",
   "concursos": [
    "transpetro"
@@ -4306,11 +4540,12 @@
   ],
   "correta": 4,
   "explicacao": "Valor = (16−4)/16 × 20 = 15 bar.",
-  "imagem": "imagens/PET-q47735.png"
+  "imagem": "imagens/PET-q47735.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47736",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Tensão mecânica",
   "concursos": [
    "transpetro"
@@ -4324,11 +4559,12 @@
    "125 kPa"
   ],
   "correta": 0,
-  "explicacao": "σ = F/A = 3.000/0,03 = 100.000 Pa = 100 kPa."
+  "explicacao": "σ = F/A = 3.000/0,03 = 100.000 Pa = 100 kPa.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47737",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Calor sensível",
   "concursos": [
    "transpetro"
@@ -4342,11 +4578,12 @@
    "20.000 kJ"
   ],
   "correta": 1,
-  "explicacao": "Q = m·c·ΔT = 200 × 1 × 50 = 10.000 kJ."
+  "explicacao": "Q = m·c·ΔT = 200 × 1 × 50 = 10.000 kJ.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47738",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Potência hidráulica",
   "concursos": [
    "transpetro"
@@ -4361,11 +4598,12 @@
   ],
   "correta": 2,
   "explicacao": "P = ρgQH = 900 × 10 × 0,15 × 60 = 81.000 W = 81 kW.",
-  "imagem": "imagens/PET-q47738.png"
+  "imagem": "imagens/PET-q47738.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47739",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Conversão de temperatura",
   "concursos": [
    "transpetro"
@@ -4379,11 +4617,12 @@
    "298 K"
   ],
   "correta": 3,
-  "explicacao": "T(K) = 100 + 273 = 373 K."
+  "explicacao": "T(K) = 100 + 273 = 373 K.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47740",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Lei de Ohm",
   "concursos": [
    "transpetro"
@@ -4397,11 +4636,12 @@
    "60 V"
   ],
   "correta": 4,
-  "explicacao": "V = R·I = 40 × 1,5 = 60 V."
+  "explicacao": "V = R·I = 40 × 1,5 = 60 V.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47741",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Potência elétrica",
   "concursos": [
    "transpetro"
@@ -4416,11 +4656,12 @@
   ],
   "correta": 0,
   "explicacao": "P = V·I = 440 × 15 = 6.600 W = 6,6 kW.",
-  "imagem": "imagens/PET-q47741.png"
+  "imagem": "imagens/PET-q47741.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47742",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Energia consumida",
   "concursos": [
    "transpetro"
@@ -4434,11 +4675,12 @@
    "500 kWh"
   ],
   "correta": 1,
-  "explicacao": "E = P·t = 200 × 5 = 1.000 kWh."
+  "explicacao": "E = P·t = 200 × 5 = 1.000 kWh.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47743",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Eficiência",
   "concursos": [
    "transpetro"
@@ -4452,11 +4694,12 @@
    "65 %"
   ],
   "correta": 2,
-  "explicacao": "η = 60/80 × 100 = 75%."
+  "explicacao": "η = 60/80 × 100 = 75%.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47744",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Pressão absoluta",
   "concursos": [
    "transpetro"
@@ -4471,11 +4714,12 @@
   ],
   "correta": 3,
   "explicacao": "p_abs = p_man + p_atm = 600 + 100 = 700 kPa.",
-  "imagem": "imagens/PET-q47744.png"
+  "imagem": "imagens/PET-q47744.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47745",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Transmissão por engrenagens",
   "concursos": [
    "transpetro"
@@ -4489,11 +4733,12 @@
    "600 rpm"
   ],
   "correta": 4,
-  "explicacao": "n2 = n1·z1/z2 = 900 × 24/36 = 600 rpm."
+  "explicacao": "n2 = n1·z1/z2 = 900 × 24/36 = 600 rpm.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47746",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Conversão de vazão",
   "concursos": [
    "transpetro"
@@ -4507,11 +4752,12 @@
    "12,5 L/s"
   ],
   "correta": 0,
-  "explicacao": "90 m³/h = 90.000 L/h ÷ 3.600 = 25 L/s."
+  "explicacao": "90 m³/h = 90.000 L/h ÷ 3.600 = 25 L/s.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47747",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Tempo de enchimento",
   "concursos": [
    "transpetro"
@@ -4526,11 +4772,12 @@
   ],
   "correta": 1,
   "explicacao": "t = V/Q = 500/100 = 5 h.",
-  "imagem": "imagens/PET-q47747.png"
+  "imagem": "imagens/PET-q47747.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47748",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Sinal 4-20 mA",
   "concursos": [
    "transpetro"
@@ -4544,11 +4791,12 @@
    "3,12 bar"
   ],
   "correta": 2,
-  "explicacao": "Valor = (6−4)/16 × 20 = 2,5 bar."
+  "explicacao": "Valor = (6−4)/16 × 20 = 2,5 bar.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47749",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Tensão mecânica",
   "concursos": [
    "transpetro"
@@ -4562,11 +4810,12 @@
    "200 kPa"
   ],
   "correta": 3,
-  "explicacao": "σ = F/A = 20.000/0,2 = 100.000 Pa = 100 kPa."
+  "explicacao": "σ = F/A = 20.000/0,2 = 100.000 Pa = 100 kPa.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47750",
-  "materia": "Operação e Equipamentos",
+  "materia": "Operação de Processos",
   "assunto": "Calor sensível",
   "concursos": [
    "transpetro"
@@ -4581,11 +4830,12 @@
   ],
   "correta": 4,
   "explicacao": "Q = m·c·ΔT = 80 × 2,5 × 40 = 8.000 kJ.",
-  "imagem": "imagens/PET-q47750.png"
+  "imagem": "imagens/PET-q47750.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47751",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4599,11 +4849,12 @@
    "Colocar placa de aviso"
   ],
   "correta": 0,
-  "explicacao": "Eliminar/substituir vem antes de controles de engenharia, administrativos e EPI."
+  "explicacao": "Eliminar/substituir vem antes de controles de engenharia, administrativos e EPI.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47752",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4617,11 +4868,12 @@
    "Dispensa de treinamento"
   ],
   "correta": 1,
-  "explicacao": "EPI protege o indivíduo, mas não elimina o perigo; por isso é a última linha."
+  "explicacao": "EPI protege o indivíduo, mas não elimina o perigo; por isso é a última linha.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47753",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4636,11 +4888,12 @@
   ],
   "correta": 2,
   "explicacao": "A PT formaliza análise de risco, isolamentos, validade e responsáveis pela tarefa.",
-  "imagem": "imagens/PET-q47753.png"
+  "imagem": "imagens/PET-q47753.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47754",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4654,11 +4907,12 @@
    "Apenas óculos de sol"
   ],
   "correta": 3,
-  "explicacao": "Fontes de ignição em área classificada demandam controles rigorosos e liberação formal."
+  "explicacao": "Fontes de ignição em área classificada demandam controles rigorosos e liberação formal.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47755",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4672,11 +4926,12 @@
    "Acesso limitado e ventilação desfavorável, com risco de atmosfera perigosa"
   ],
   "correta": 4,
-  "explicacao": "Tanques e vasos são exemplos típicos; entrada exige permissão, teste e resgate planejado."
+  "explicacao": "Tanques e vasos são exemplos típicos; entrada exige permissão, teste e resgate planejado.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47756",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4691,11 +4946,12 @@
   ],
   "correta": 0,
   "explicacao": "O teste atmosférico verifica O2, inflamáveis e tóxicos antes e durante a entrada.",
-  "imagem": "imagens/PET-q47756.png"
+  "imagem": "imagens/PET-q47756.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47757",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4709,11 +4965,12 @@
    "Reduzir o consumo de energia em operação"
   ],
   "correta": 1,
-  "explicacao": "Bloqueio de fontes de energia protege quem mantém o equipamento."
+  "explicacao": "Bloqueio de fontes de energia protege quem mantém o equipamento.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47758",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4727,11 +4984,12 @@
    "Preço de venda do produto"
   ],
   "correta": 2,
-  "explicacao": "A ficha de segurança orienta manuseio, armazenamento, emergência e descarte."
+  "explicacao": "A ficha de segurança orienta manuseio, armazenamento, emergência e descarte.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47759",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4746,11 +5004,12 @@
   ],
   "correta": 3,
   "explicacao": "Ponto de fulgor classifica inflamabilidade e orienta controles de ignição.",
-  "imagem": "imagens/PET-q47759.png"
+  "imagem": "imagens/PET-q47759.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47760",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4764,11 +5023,12 @@
    "Entre o limite inferior e o limite superior de inflamabilidade, com oxigênio e ignição possíveis"
   ],
   "correta": 4,
-  "explicacao": "Entre LIE e LSE a mistura pode inflamar; fora dessa faixa, não propaga chama."
+  "explicacao": "Entre LIE e LSE a mistura pode inflamar; fora dessa faixa, não propaga chama.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47761",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4782,11 +5042,12 @@
    "Aguardar sem comunicar ninguém"
   ],
   "correta": 0,
-  "explicacao": "Controlar ignição, isolar e comunicar são respostas imediatas a vazamentos."
+  "explicacao": "Controlar ignição, isolar e comunicar são respostas imediatas a vazamentos.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47762",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4801,11 +5062,12 @@
   ],
   "correta": 1,
   "explicacao": "Simulados e atualização mantêm o plano eficaz quando a emergência ocorre.",
-  "imagem": "imagens/PET-q47762.png"
+  "imagem": "imagens/PET-q47762.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47763",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4819,11 +5081,12 @@
    "Queimados a céu aberto no pátio"
   ],
   "correta": 2,
-  "explicacao": "Resíduos perigosos exigem segregação, identificação e destinação ambientalmente adequada."
+  "explicacao": "Resíduos perigosos exigem segregação, identificação e destinação ambientalmente adequada.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47764",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4837,11 +5100,12 @@
    "Cor dos uniformes da equipe"
   ],
   "correta": 3,
-  "explicacao": "O licenciamento fixa condições para prevenir e controlar impactos ambientais."
+  "explicacao": "O licenciamento fixa condições para prevenir e controlar impactos ambientais.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47765",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4856,11 +5120,12 @@
   ],
   "correta": 4,
   "explicacao": "Separadores água-óleo e tratamento garantem conformidade do efluente.",
-  "imagem": "imagens/PET-q47765.png"
+  "imagem": "imagens/PET-q47765.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47766",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4874,11 +5139,12 @@
    "Combustão do óleo na água"
   ],
   "correta": 0,
-  "explicacao": "No SAO, o óleo menos denso sobe e é escumado; a água tratada segue para descarte controlado."
+  "explicacao": "No SAO, o óleo menos denso sobe e é escumado; a água tratada segue para descarte controlado.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47767",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4892,11 +5158,12 @@
    "Apenas desconforto sem efeito à saúde"
   ],
   "correta": 1,
-  "explicacao": "Exposição a ruído acima dos limites exige programa de conservação auditiva."
+  "explicacao": "Exposição a ruído acima dos limites exige programa de conservação auditiva.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47768",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4911,11 +5178,12 @@
   ],
   "correta": 2,
   "explicacao": "A APR antecipa cenários e barreiras para execução segura.",
-  "imagem": "imagens/PET-q47768.png"
+  "imagem": "imagens/PET-q47768.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47769",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4929,11 +5197,12 @@
    "Não têm relação com acidentes futuros"
   ],
   "correta": 3,
-  "explicacao": "Aprender com quase-acidentes é base da prevenção proativa."
+  "explicacao": "Aprender com quase-acidentes é base da prevenção proativa.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47770",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4947,11 +5216,12 @@
    "Alertar sobre perigos, obrigações e rotas/equipamentos de emergência"
   ],
   "correta": 4,
-  "explicacao": "Sinalização complementa treinamento e procedimentos, não os substitui."
+  "explicacao": "Sinalização complementa treinamento e procedimentos, não os substitui.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47771",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4966,11 +5236,12 @@
   ],
   "correta": 0,
   "explicacao": "Proteção contra quedas exige planejamento, ancoragem e equipamentos inspecionados.",
-  "imagem": "imagens/PET-q47771.png"
+  "imagem": "imagens/PET-q47771.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47772",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -4984,11 +5255,12 @@
    "Sem identificação nos recipientes"
   ],
   "correta": 1,
-  "explicacao": "Segregação evita reações perigosas em caso de vazamento ou incêndio."
+  "explicacao": "Segregação evita reações perigosas em caso de vazamento ou incêndio.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47773",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -5002,11 +5274,12 @@
    "Nenhum agente, apenas aguardar"
   ],
   "correta": 2,
-  "explicacao": "Espuma forma manta sobre o líquido; água em jato pode espalhar o incêndio classe B."
+  "explicacao": "Espuma forma manta sobre o líquido; água em jato pode espalhar o incêndio classe B.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47774",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -5021,11 +5294,12 @@
   ],
   "correta": 3,
   "explicacao": "A brigada é a primeira resposta interna, integrada ao PAE e a órgãos externos.",
-  "imagem": "imagens/PET-q47774.png"
+  "imagem": "imagens/PET-q47774.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47775",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -5039,11 +5313,12 @@
    "Monitorar efeitos da exposição e aptidão para as atividades exercidas"
   ],
   "correta": 4,
-  "explicacao": "Vigilância médica complementa, mas não substitui, o controle das exposições."
+  "explicacao": "Vigilância médica complementa, mas não substitui, o controle das exposições.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47776",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -5057,11 +5332,12 @@
    "Exclusivamente da ergonomia de cadeiras"
   ],
   "correta": 0,
-  "explicacao": "Higiene ocupacional antecipa e controla exposições no ambiente de trabalho."
+  "explicacao": "Higiene ocupacional antecipa e controla exposições no ambiente de trabalho.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47777",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -5076,11 +5352,12 @@
   ],
   "correta": 1,
   "explicacao": "Resposta rápida com barreiras e recolhimento reduz dano ambiental.",
-  "imagem": "imagens/PET-q47777.png"
+  "imagem": "imagens/PET-q47777.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47778",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -5094,11 +5371,12 @@
    "Autorizar mudanças sem análise para ganhar tempo"
   ],
   "correta": 2,
-  "explicacao": "Mudanças não avaliadas são causa conhecida de acidentes de processo."
+  "explicacao": "Mudanças não avaliadas são causa conhecida de acidentes de processo.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47779",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -5112,11 +5390,12 @@
    "Apenas EPI reforçado"
   ],
   "correta": 3,
-  "explicacao": "Camadas independentes (projeto, controle, alarme, SIS, alívio, contenção) reduzem o risco residual."
+  "explicacao": "Camadas independentes (projeto, controle, alarme, SIS, alívio, contenção) reduzem o risco residual.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47780",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Segurança do trabalho e meio ambiente",
   "concursos": [
    "transpetro"
@@ -5131,11 +5410,12 @@
   ],
   "correta": 4,
   "explicacao": "Águas oleosas exigem tratamento antes de qualquer lançamento.",
-  "imagem": "imagens/PET-q47780.png"
+  "imagem": "imagens/PET-q47780.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47781",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Contenção secundária",
   "concursos": [
    "transpetro"
@@ -5149,11 +5429,12 @@
    "10.000 m³"
   ],
   "correta": 0,
-  "explicacao": "100% de 5.000 = 5.000 m³."
+  "explicacao": "100% de 5.000 = 5.000 m³.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47782",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ventilação de ambiente",
   "concursos": [
    "transpetro"
@@ -5167,11 +5448,12 @@
    "600 m³/h"
   ],
   "correta": 1,
-  "explicacao": "Q = 200 × 6 = 1.200 m³/h."
+  "explicacao": "Q = 200 × 6 = 1.200 m³/h.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47783",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Concentração",
   "concursos": [
    "transpetro"
@@ -5186,11 +5468,12 @@
   ],
   "correta": 2,
   "explicacao": "C = 500.000 mg/50 m³ = 10.000 mg/m³.",
-  "imagem": "imagens/PET-q47783.png"
+  "imagem": "imagens/PET-q47783.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47784",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Massa derramada",
   "concursos": [
    "transpetro"
@@ -5204,11 +5487,12 @@
    "2.125 kg"
   ],
   "correta": 3,
-  "explicacao": "m = ρV = 850 × 2 = 1.700 kg."
+  "explicacao": "m = ρV = 850 × 2 = 1.700 kg.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47785",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Área de contenção",
   "concursos": [
    "transpetro"
@@ -5222,11 +5506,12 @@
    "1.000 m²"
   ],
   "correta": 4,
-  "explicacao": "A = 40 × 25 = 1.000 m²."
+  "explicacao": "A = 40 × 25 = 1.000 m².",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47786",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Percentual do limite de inflamabilidade",
   "concursos": [
    "transpetro"
@@ -5241,11 +5526,12 @@
   ],
   "correta": 0,
   "explicacao": "10% de 100 = 10 unidades.",
-  "imagem": "imagens/PET-q47786.png"
+  "imagem": "imagens/PET-q47786.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47787",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Taxa de frequência de acidentes",
   "concursos": [
    "transpetro"
@@ -5259,11 +5545,12 @@
    "24 acidentes por milhão de HHT"
   ],
   "correta": 1,
-  "explicacao": "Taxa = 3/100.000 × 1.000.000 = 30."
+  "explicacao": "Taxa = 3/100.000 × 1.000.000 = 30.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47788",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Volume vazado",
   "concursos": [
    "transpetro"
@@ -5277,11 +5564,12 @@
    "12,5 m³"
   ],
   "correta": 2,
-  "explicacao": "V = Q·t = 0,5 × 20 = 10 m³."
+  "explicacao": "V = Q·t = 0,5 × 20 = 10 m³.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47789",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Cobertura de treinamento",
   "concursos": [
    "transpetro"
@@ -5296,11 +5584,12 @@
   ],
   "correta": 3,
   "explicacao": "90/120 × 100 = 75%.",
-  "imagem": "imagens/PET-q47789.png"
+  "imagem": "imagens/PET-q47789.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47790",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Tempo de exposição",
   "concursos": [
    "transpetro"
@@ -5314,11 +5603,12 @@
    "6 h"
   ],
   "correta": 4,
-  "explicacao": "4 + 2 = 6 h."
+  "explicacao": "4 + 2 = 6 h.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47791",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Contenção secundária",
   "concursos": [
    "transpetro"
@@ -5332,11 +5622,12 @@
    "7.040 m³"
   ],
   "correta": 0,
-  "explicacao": "110% de 8.000 = 8.800 m³."
+  "explicacao": "110% de 8.000 = 8.800 m³.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47792",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ventilação de ambiente",
   "concursos": [
    "transpetro"
@@ -5351,11 +5642,12 @@
   ],
   "correta": 1,
   "explicacao": "Q = 500 × 4 = 2.000 m³/h.",
-  "imagem": "imagens/PET-q47792.png"
+  "imagem": "imagens/PET-q47792.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47793",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Concentração",
   "concursos": [
    "transpetro"
@@ -5369,11 +5661,12 @@
    "24.000 mg/m³"
   ],
   "correta": 2,
-  "explicacao": "C = 1.200.000 mg/100 m³ = 12.000 mg/m³."
+  "explicacao": "C = 1.200.000 mg/100 m³ = 12.000 mg/m³.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47794",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Massa derramada",
   "concursos": [
    "transpetro"
@@ -5387,11 +5680,12 @@
    "2.250 kg"
   ],
   "correta": 3,
-  "explicacao": "m = ρV = 900 × 5 = 4.500 kg."
+  "explicacao": "m = ρV = 900 × 5 = 4.500 kg.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47795",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Área de contenção",
   "concursos": [
    "transpetro"
@@ -5406,11 +5700,12 @@
   ],
   "correta": 4,
   "explicacao": "A = 60 × 20 = 1.200 m².",
-  "imagem": "imagens/PET-q47795.png"
+  "imagem": "imagens/PET-q47795.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47796",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Percentual do limite de inflamabilidade",
   "concursos": [
    "transpetro"
@@ -5424,11 +5719,12 @@
    "31 unidades"
   ],
   "correta": 0,
-  "explicacao": "25% de 100 = 25 unidades."
+  "explicacao": "25% de 100 = 25 unidades.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47797",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Taxa de frequência de acidentes",
   "concursos": [
    "transpetro"
@@ -5442,11 +5738,12 @@
    "50 acidentes por milhão de HHT"
   ],
   "correta": 1,
-  "explicacao": "Taxa = 5/200.000 × 1.000.000 = 25."
+  "explicacao": "Taxa = 5/200.000 × 1.000.000 = 25.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47798",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Volume vazado",
   "concursos": [
    "transpetro"
@@ -5461,11 +5758,12 @@
   ],
   "correta": 2,
   "explicacao": "V = Q·t = 1,2 × 10 = 12 m³.",
-  "imagem": "imagens/PET-q47798.png"
+  "imagem": "imagens/PET-q47798.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47799",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Cobertura de treinamento",
   "concursos": [
    "transpetro"
@@ -5479,11 +5777,12 @@
    "65 %"
   ],
   "correta": 3,
-  "explicacao": "60/80 × 100 = 75%."
+  "explicacao": "60/80 × 100 = 75%.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47800",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Tempo de exposição",
   "concursos": [
    "transpetro"
@@ -5497,11 +5796,12 @@
    "12 h"
   ],
   "correta": 4,
-  "explicacao": "8 + 4 = 12 h."
+  "explicacao": "8 + 4 = 12 h.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47801",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Contenção secundária",
   "concursos": [
    "transpetro"
@@ -5516,11 +5816,12 @@
   ],
   "correta": 0,
   "explicacao": "100% de 3.000 = 3.000 m³.",
-  "imagem": "imagens/PET-q47801.png"
+  "imagem": "imagens/PET-q47801.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47802",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ventilação de ambiente",
   "concursos": [
    "transpetro"
@@ -5534,11 +5835,12 @@
    "600 m³/h"
   ],
   "correta": 1,
-  "explicacao": "Q = 120 × 10 = 1.200 m³/h."
+  "explicacao": "Q = 120 × 10 = 1.200 m³/h.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47803",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Concentração",
   "concursos": [
    "transpetro"
@@ -5552,11 +5854,12 @@
    "9.600 mg/m³"
   ],
   "correta": 2,
-  "explicacao": "C = 300.000 mg/25 m³ = 12.000 mg/m³."
+  "explicacao": "C = 300.000 mg/25 m³ = 12.000 mg/m³.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47804",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Massa derramada",
   "concursos": [
    "transpetro"
@@ -5571,11 +5874,12 @@
   ],
   "correta": 3,
   "explicacao": "m = ρV = 800 × 1,5 = 1.200 kg.",
-  "imagem": "imagens/PET-q47804.png"
+  "imagem": "imagens/PET-q47804.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47805",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Área de contenção",
   "concursos": [
    "transpetro"
@@ -5589,11 +5893,12 @@
    "600 m²"
   ],
   "correta": 4,
-  "explicacao": "A = 30 × 20 = 600 m²."
+  "explicacao": "A = 30 × 20 = 600 m².",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47806",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Percentual do limite de inflamabilidade",
   "concursos": [
    "transpetro"
@@ -5607,11 +5912,12 @@
    "25 unidades"
   ],
   "correta": 0,
-  "explicacao": "50% de 100 = 50 unidades."
+  "explicacao": "50% de 100 = 50 unidades.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47807",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Taxa de frequência de acidentes",
   "concursos": [
    "transpetro"
@@ -5626,11 +5932,12 @@
   ],
   "correta": 1,
   "explicacao": "Taxa = 2/50.000 × 1.000.000 = 40.",
-  "imagem": "imagens/PET-q47807.png"
+  "imagem": "imagens/PET-q47807.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47808",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Volume vazado",
   "concursos": [
    "transpetro"
@@ -5644,11 +5951,12 @@
    "12,5 m³"
   ],
   "correta": 2,
-  "explicacao": "V = Q·t = 0,25 × 40 = 10 m³."
+  "explicacao": "V = Q·t = 0,25 × 40 = 10 m³.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47809",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Cobertura de treinamento",
   "concursos": [
    "transpetro"
@@ -5662,11 +5970,12 @@
    "80 %"
   ],
   "correta": 3,
-  "explicacao": "150/200 × 100 = 75%."
+  "explicacao": "150/200 × 100 = 75%.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47810",
-  "materia": "Segurança, SMS e Meio Ambiente",
+  "materia": "Segurança do Trabalho",
   "assunto": "Tempo de exposição",
   "concursos": [
    "transpetro"
@@ -5681,11 +5990,12 @@
   ],
   "correta": 4,
   "explicacao": "2 + 1 = 3 h.",
-  "imagem": "imagens/PET-q47810.png"
+  "imagem": "imagens/PET-q47810.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47811",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5699,11 +6009,12 @@
    "Extrair petróleo de reservatórios"
   ],
   "correta": 0,
-  "explicacao": "Terminais são elos logísticos entre refinarias/portos e o mercado consumidor."
+  "explicacao": "Terminais são elos logísticos entre refinarias/portos e o mercado consumidor.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47812",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5717,11 +6028,12 @@
    "Eliminar a necessidade de transporte"
   ],
   "correta": 1,
-  "explicacao": "Estoque de segurança protege o nível de serviço contra incertezas."
+  "explicacao": "Estoque de segurança protege o nível de serviço contra incertezas.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47813",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5736,11 +6048,12 @@
   ],
   "correta": 2,
   "explicacao": "Ao atingir o ponto de pedido, dispara-se a reposição para não faltar produto.",
-  "imagem": "imagens/PET-q47813.png"
+  "imagem": "imagens/PET-q47813.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47814",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5754,11 +6067,12 @@
    "Tempo de almoço da equipe"
   ],
   "correta": 3,
-  "explicacao": "Lead time inclui processamento, transporte e recebimento/conferência."
+  "explicacao": "Lead time inclui processamento, transporte e recebimento/conferência.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47815",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5772,11 +6086,12 @@
    "Atender demandas de produtos minimizando interfaces e custos de movimentação"
   ],
   "correta": 4,
-  "explicacao": "Sequenciar bateladas reduz contaminação entre produtos e otimiza o uso do duto e dos tanques."
+  "explicacao": "Sequenciar bateladas reduz contaminação entre produtos e otimiza o uso do duto e dos tanques.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47816",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5791,11 +6106,12 @@
   ],
   "correta": 0,
   "explicacao": "Dutos têm alto investimento inicial e baixo custo variável para fluxos contínuos.",
-  "imagem": "imagens/PET-q47816.png"
+  "imagem": "imagens/PET-q47816.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47817",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5809,11 +6125,12 @@
    "Menor capacidade que o rodoviário"
   ],
   "correta": 1,
-  "explicacao": "Navios movem grandes volumes com custo unitário baixo, mas exigem infraestrutura portuária."
+  "explicacao": "Navios movem grandes volumes com custo unitário baixo, mas exigem infraestrutura portuária.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47818",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5827,11 +6144,12 @@
    "Preço de venda ao custo de compra apenas"
   ],
   "correta": 2,
-  "explicacao": "Giro alto indica estoque que se renova rapidamente; giro baixo pode sinalizar excesso."
+  "explicacao": "Giro alto indica estoque que se renova rapidamente; giro baixo pode sinalizar excesso.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47819",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5846,11 +6164,12 @@
   ],
   "correta": 3,
   "explicacao": "Divergências de inventário afetam planejamento, medição e controle de perdas.",
-  "imagem": "imagens/PET-q47819.png"
+  "imagem": "imagens/PET-q47819.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47820",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5864,11 +6183,12 @@
    "Vazamento, erro de medição, evaporação anormal ou desvio de produto"
   ],
   "correta": 4,
-  "explicacao": "Controle de perdas é ferramenta de segurança, meio ambiente e resultado financeiro."
+  "explicacao": "Controle de perdas é ferramenta de segurança, meio ambiente e resultado financeiro.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47821",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5882,11 +6202,12 @@
    "Dispensa de documentos de transferência"
   ],
   "correta": 0,
-  "explicacao": "Medição confiável sustenta faturamento, impostos e balanço de estoque."
+  "explicacao": "Medição confiável sustenta faturamento, impostos e balanço de estoque.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47822",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5901,11 +6222,12 @@
   ],
   "correta": 1,
   "explicacao": "Volumes são referidos a temperatura padrão para comparabilidade comercial.",
-  "imagem": "imagens/PET-q47822.png"
+  "imagem": "imagens/PET-q47822.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47823",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5919,11 +6241,12 @@
    "Calcular o salário da equipe"
   ],
   "correta": 2,
-  "explicacao": "Densidade liga volume e massa e é parâmetro de especificação."
+  "explicacao": "Densidade liga volume e massa e é parâmetro de especificação.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47824",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5937,11 +6260,12 @@
    "Cancelar o controle de qualidade"
   ],
   "correta": 3,
-  "explicacao": "Contingência mantém abastecimento essencial durante indisponibilidades."
+  "explicacao": "Contingência mantém abastecimento essencial durante indisponibilidades.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47825",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5956,11 +6280,12 @@
   ],
   "correta": 4,
   "explicacao": "Exceder o laytime gera demurrage (sobre-estadia) ao afretador.",
-  "imagem": "imagens/PET-q47825.png"
+  "imagem": "imagens/PET-q47825.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47826",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5974,11 +6299,12 @@
    "Combustível economizado na viagem"
   ],
   "correta": 0,
-  "explicacao": "Sobre-estadia penaliza atrasos na carga/descarga; rapidez pode gerar prêmio (despatch) conforme contrato."
+  "explicacao": "Sobre-estadia penaliza atrasos na carga/descarga; rapidez pode gerar prêmio (despatch) conforme contrato.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47827",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -5992,11 +6318,12 @@
    "Somente o número de escadas de acesso"
   ],
   "correta": 1,
-  "explicacao": "Tancagem bem planejada evita mistura, transbordamento e ruptura de abastecimento."
+  "explicacao": "Tancagem bem planejada evita mistura, transbordamento e ruptura de abastecimento.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47828",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -6011,11 +6338,12 @@
   ],
   "correta": 2,
   "explicacao": "Decisões logísticas comparam custo total, não apenas o frete.",
-  "imagem": "imagens/PET-q47828.png"
+  "imagem": "imagens/PET-q47828.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47829",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -6029,11 +6357,12 @@
    "Ignorar divergências de inventário"
   ],
   "correta": 3,
-  "explicacao": "Visibilidade de dados melhora planejamento e resposta a desvios."
+  "explicacao": "Visibilidade de dados melhora planejamento e resposta a desvios.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47830",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -6047,11 +6376,12 @@
    "Sequenciar paradas e rotas minimizando distância/tempo respeitando janelas e capacidade"
   ],
   "correta": 4,
-  "explicacao": "Roteirização reduz custo e melhora nível de serviço nas entregas."
+  "explicacao": "Roteirização reduz custo e melhora nível de serviço nas entregas.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47831",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -6066,11 +6396,12 @@
   ],
   "correta": 0,
   "explicacao": "Itens A merecem controle mais rigoroso que itens C.",
-  "imagem": "imagens/PET-q47831.png"
+  "imagem": "imagens/PET-q47831.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47832",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -6084,11 +6415,12 @@
    "Apenas a preferência do almoxarife"
   ],
   "correta": 1,
-  "explicacao": "Faltar sobressalente crítico pode parar a operação por longo período."
+  "explicacao": "Faltar sobressalente crítico pode parar a operação por longo período.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47833",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -6102,11 +6434,12 @@
    "Altura dos tanques do terminal"
   ],
   "correta": 2,
-  "explicacao": "OTIF (on time in full) é exemplo clássico de nível de serviço."
+  "explicacao": "OTIF (on time in full) é exemplo clássico de nível de serviço.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47834",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Logística e gestão de operações",
   "concursos": [
    "transpetro"
@@ -6121,11 +6454,12 @@
   ],
   "correta": 3,
   "explicacao": "Gestão integrada evita conflitos entre produção, integridade e segurança.",
-  "imagem": "imagens/PET-q47834.png"
+  "imagem": "imagens/PET-q47834.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47835",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Estoque de segurança",
   "concursos": [
    "transpetro"
@@ -6139,11 +6473,12 @@
    "3.000 m³"
   ],
   "correta": 4,
-  "explicacao": "500 × 6 = 3.000 m³."
+  "explicacao": "500 × 6 = 3.000 m³.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47836",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Ponto de pedido",
   "concursos": [
    "transpetro"
@@ -6157,11 +6492,12 @@
    "3.500 m³"
   ],
   "correta": 0,
-  "explicacao": "PP = 400 × 5 + 800 = 2.800 m³."
+  "explicacao": "PP = 400 × 5 + 800 = 2.800 m³.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47837",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Giro de estoque",
   "concursos": [
    "transpetro"
@@ -6176,11 +6512,12 @@
   ],
   "correta": 1,
   "explicacao": "Giro = 12.000/3.000 = 4 vezes.",
-  "imagem": "imagens/PET-q47837.png"
+  "imagem": "imagens/PET-q47837.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47838",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Custo de transporte",
   "concursos": [
    "transpetro"
@@ -6194,11 +6531,12 @@
    "30.000 reais"
   ],
   "correta": 2,
-  "explicacao": "Custo = 1.000 × 300 × 0,2 = R$ 60.000."
+  "explicacao": "Custo = 1.000 × 300 × 0,2 = R$ 60.000.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47839",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Número de viagens",
   "concursos": [
    "transpetro"
@@ -6212,11 +6550,12 @@
    "24 viagens"
   ],
   "correta": 3,
-  "explicacao": "900/30 = 30 viagens."
+  "explicacao": "900/30 = 30 viagens.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47840",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Nível de serviço",
   "concursos": [
    "transpetro"
@@ -6231,11 +6570,12 @@
   ],
   "correta": 4,
   "explicacao": "190/200 × 100 = 95%.",
-  "imagem": "imagens/PET-q47840.png"
+  "imagem": "imagens/PET-q47840.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47841",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Acuracidade de inventário",
   "concursos": [
    "transpetro"
@@ -6249,11 +6589,12 @@
    "84 %"
   ],
   "correta": 0,
-  "explicacao": "4.950/5.000 × 100 = 99%."
+  "explicacao": "4.950/5.000 × 100 = 99%.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47842",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Custo logístico unitário",
   "concursos": [
    "transpetro"
@@ -6267,11 +6608,12 @@
    "10 reais por m³"
   ],
   "correta": 1,
-  "explicacao": "60.000/3.000 = R$ 20 por m³."
+  "explicacao": "60.000/3.000 = R$ 20 por m³.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47843",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Cobertura de estoque",
   "concursos": [
    "transpetro"
@@ -6286,11 +6628,12 @@
   ],
   "correta": 2,
   "explicacao": "6.000/500 = 12 dias.",
-  "imagem": "imagens/PET-q47843.png"
+  "imagem": "imagens/PET-q47843.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47844",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Tempo de viagem",
   "concursos": [
    "transpetro"
@@ -6304,11 +6647,12 @@
    "15 h"
   ],
   "correta": 3,
-  "explicacao": "t = 600/50 = 12 h."
+  "explicacao": "t = 600/50 = 12 h.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47845",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Valor do estoque",
   "concursos": [
    "transpetro"
@@ -6322,11 +6666,12 @@
    "10.000 reais"
   ],
   "correta": 4,
-  "explicacao": "2.000 × R$ 5 = R$ 10.000."
+  "explicacao": "2.000 × R$ 5 = R$ 10.000.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47846",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Ocupação de tancagem",
   "concursos": [
    "transpetro"
@@ -6341,11 +6686,12 @@
   ],
   "correta": 0,
   "explicacao": "7.000/10.000 × 100 = 70%.",
-  "imagem": "imagens/PET-q47846.png"
+  "imagem": "imagens/PET-q47846.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47847",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Utilização de capacidade",
   "concursos": [
    "transpetro"
@@ -6359,11 +6705,12 @@
    "70 %"
   ],
   "correta": 1,
-  "explicacao": "800/1.000 × 100 = 80%."
+  "explicacao": "800/1.000 × 100 = 80%.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47848",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Estoque de segurança",
   "concursos": [
    "transpetro"
@@ -6377,11 +6724,12 @@
    "7.500 m³"
   ],
   "correta": 2,
-  "explicacao": "1.200 × 5 = 6.000 m³."
+  "explicacao": "1.200 × 5 = 6.000 m³.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47849",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Ponto de pedido",
   "concursos": [
    "transpetro"
@@ -6396,11 +6744,12 @@
   ],
   "correta": 3,
   "explicacao": "PP = 900 × 4 + 1.500 = 5.100 m³.",
-  "imagem": "imagens/PET-q47849.png"
+  "imagem": "imagens/PET-q47849.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47850",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Giro de estoque",
   "concursos": [
    "transpetro"
@@ -6414,11 +6763,12 @@
    "6 vezes"
   ],
   "correta": 4,
-  "explicacao": "Giro = 30.000/5.000 = 6 vezes."
+  "explicacao": "Giro = 30.000/5.000 = 6 vezes.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47851",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Custo de transporte",
   "concursos": [
    "transpetro"
@@ -6432,11 +6782,12 @@
    "60.000 reais"
   ],
   "correta": 0,
-  "explicacao": "Custo = 2.500 × 200 × 0,15 = R$ 75.000."
+  "explicacao": "Custo = 2.500 × 200 × 0,15 = R$ 75.000.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47852",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Número de viagens",
   "concursos": [
    "transpetro"
@@ -6451,11 +6802,12 @@
   ],
   "correta": 1,
   "explicacao": "2.000/40 = 50 viagens.",
-  "imagem": "imagens/PET-q47852.png"
+  "imagem": "imagens/PET-q47852.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47853",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Nível de serviço",
   "concursos": [
    "transpetro"
@@ -6469,11 +6821,12 @@
    "87 %"
   ],
   "correta": 2,
-  "explicacao": "460/500 × 100 = 92%."
+  "explicacao": "460/500 × 100 = 92%.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47854",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Acuracidade de inventário",
   "concursos": [
    "transpetro"
@@ -6487,11 +6840,12 @@
    "78 %"
   ],
   "correta": 3,
-  "explicacao": "9.800/10.000 × 100 = 98%."
+  "explicacao": "9.800/10.000 × 100 = 98%.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47855",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Custo logístico unitário",
   "concursos": [
    "transpetro"
@@ -6506,11 +6860,12 @@
   ],
   "correta": 4,
   "explicacao": "150.000/5.000 = R$ 30 por m³.",
-  "imagem": "imagens/PET-q47855.png"
+  "imagem": "imagens/PET-q47855.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47856",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Cobertura de estoque",
   "concursos": [
    "transpetro"
@@ -6524,11 +6879,12 @@
    "15 dias"
   ],
   "correta": 0,
-  "explicacao": "9.000/750 = 12 dias."
+  "explicacao": "9.000/750 = 12 dias.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47857",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Tempo de viagem",
   "concursos": [
    "transpetro"
@@ -6542,11 +6898,12 @@
    "20 h"
   ],
   "correta": 1,
-  "explicacao": "t = 450/45 = 10 h."
+  "explicacao": "t = 450/45 = 10 h.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47858",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Valor do estoque",
   "concursos": [
    "transpetro"
@@ -6561,11 +6918,12 @@
   ],
   "correta": 2,
   "explicacao": "3.500 × R$ 4 = R$ 14.000.",
-  "imagem": "imagens/PET-q47858.png"
+  "imagem": "imagens/PET-q47858.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47859",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Ocupação de tancagem",
   "concursos": [
    "transpetro"
@@ -6579,11 +6937,12 @@
    "65 %"
   ],
   "correta": 3,
-  "explicacao": "12.000/16.000 × 100 = 75%."
+  "explicacao": "12.000/16.000 × 100 = 75%.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47860",
-  "materia": "Conhecimentos Específicos e Logística",
+  "materia": "Conhecimentos Específicos",
   "assunto": "Utilização de capacidade",
   "concursos": [
    "transpetro"
@@ -6597,6 +6956,7 @@
    "75 %"
   ],
   "correta": 4,
-  "explicacao": "1.500/2.000 × 100 = 75%."
+  "explicacao": "1.500/2.000 × 100 = 75%.",
+  "termos": "Conhecimentos Específicos e Logística"
  }
 ]

@@ -16,7 +16,8 @@
   ],
   "correta": 4,
   "explicacao": "Balanço de massa: contabilidade das massas que entram, saem e se acumulam num volume de controle.",
-  "imagem": "imagens/PET-q47001.png"
+  "imagem": "imagens/PET-q47001.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47002",
@@ -34,7 +35,8 @@
    "Contabilidade das energias que entram, saem e se acumulam num sistema"
   ],
   "correta": 4,
-  "explicacao": "Balanço de energia: contabilidade das energias que entram, saem e se acumulam num sistema."
+  "explicacao": "Balanço de energia: contabilidade das energias que entram, saem e se acumulam num sistema.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47003",
@@ -52,7 +54,8 @@
    "Transferência de um componente gasoso para um líquido solvente"
   ],
   "correta": 0,
-  "explicacao": "Estado estacionário: regime em que as variáveis do processo não variam com o tempo."
+  "explicacao": "Estado estacionário: regime em que as variáveis do processo não variam com o tempo.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47004",
@@ -71,7 +74,8 @@
   ],
   "correta": 4,
   "explicacao": "Regime transiente: regime em que as variáveis do processo variam com o tempo, como em partidas e paradas.",
-  "imagem": "imagens/PET-q47004.png"
+  "imagem": "imagens/PET-q47004.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47005",
@@ -89,7 +93,8 @@
    "Volume de fluido que atravessa uma seção por unidade de tempo"
   ],
   "correta": 4,
-  "explicacao": "Vazão volumétrica: volume de fluido que atravessa uma seção por unidade de tempo."
+  "explicacao": "Vazão volumétrica: volume de fluido que atravessa uma seção por unidade de tempo.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47006",
@@ -107,7 +112,8 @@
    "Separação por distribuição de um soluto entre dois líquidos imiscíveis"
   ],
   "correta": 0,
-  "explicacao": "Vazão mássica: massa de fluido que atravessa uma seção por unidade de tempo."
+  "explicacao": "Vazão mássica: massa de fluido que atravessa uma seção por unidade de tempo.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47007",
@@ -126,7 +132,8 @@
   ],
   "correta": 1,
   "explicacao": "Densidade: relação entre a massa de uma substância e o volume que ela ocupa.",
-  "imagem": "imagens/PET-q47007.png"
+  "imagem": "imagens/PET-q47007.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47008",
@@ -144,7 +151,8 @@
    "Separação de sólidos de um fluido por passagem através de um meio poroso"
   ],
   "correta": 2,
-  "explicacao": "Viscosidade: resistência interna de um fluido ao escoamento e ao cisalhamento."
+  "explicacao": "Viscosidade: resistência interna de um fluido ao escoamento e ao cisalhamento.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47009",
@@ -162,7 +170,8 @@
    "Separação de fases por diferença de densidade sob ação da gravidade"
   ],
   "correta": 3,
-  "explicacao": "Pressão manométrica: pressão medida em relação à pressão atmosférica local."
+  "explicacao": "Pressão manométrica: pressão medida em relação à pressão atmosférica local.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47010",
@@ -181,7 +190,8 @@
   ],
   "correta": 0,
   "explicacao": "Pressão absoluta: pressão medida em relação ao vácuo absoluto.",
-  "imagem": "imagens/PET-q47010.png"
+  "imagem": "imagens/PET-q47010.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47011",
@@ -199,7 +209,8 @@
    "Passagem de líquido a vapor com fornecimento de calor"
   ],
   "correta": 2,
-  "explicacao": "Temperatura de ebulição: temperatura em que a pressão de vapor do líquido iguala a pressão externa."
+  "explicacao": "Temperatura de ebulição: temperatura em que a pressão de vapor do líquido iguala a pressão externa.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47012",
@@ -217,7 +228,8 @@
    "Passagem de vapor a líquido com retirada de calor"
   ],
   "correta": 0,
-  "explicacao": "Pressão de vapor: pressão exercida pelo vapor em equilíbrio com seu líquido a dada temperatura."
+  "explicacao": "Pressão de vapor: pressão exercida pelo vapor em equilíbrio com seu líquido a dada temperatura.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47013",
@@ -236,7 +248,8 @@
   ],
   "correta": 0,
   "explicacao": "Refluxo: parcela do condensado de topo devolvida à coluna para melhorar a separação.",
-  "imagem": "imagens/PET-q47013.png"
+  "imagem": "imagens/PET-q47013.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47014",
@@ -254,7 +267,8 @@
    "Reação que libera calor para o meio ao ocorrer"
   ],
   "correta": 2,
-  "explicacao": "Prato teórico: estágio ideal em que líquido e vapor que saem estão em equilíbrio."
+  "explicacao": "Prato teórico: estágio ideal em que líquido e vapor que saem estão em equilíbrio.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47015",
@@ -272,7 +286,8 @@
    "Substância que acelera uma reação sem ser consumida no processo"
   ],
   "correta": 3,
-  "explicacao": "Eficiência de prato: relação entre o desempenho real de um prato e o de um estágio ideal."
+  "explicacao": "Eficiência de prato: relação entre o desempenho real de um prato e o de um estágio ideal.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47016",
@@ -291,7 +306,8 @@
   ],
   "correta": 3,
   "explicacao": "Inundação da coluna: acúmulo excessivo de líquido na coluna por vapor ascendente muito intenso.",
-  "imagem": "imagens/PET-q47016.png"
+  "imagem": "imagens/PET-q47016.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47017",
@@ -309,7 +325,8 @@
    "Fração do reagente convertido que forma o produto desejado"
   ],
   "correta": 2,
-  "explicacao": "Gotejamento em prato: passagem de líquido pelos orifícios do prato por vapor insuficiente para sustentá-lo."
+  "explicacao": "Gotejamento em prato: passagem de líquido pelos orifícios do prato por vapor insuficiente para sustentá-lo.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47018",
@@ -327,7 +344,8 @@
    "Relação entre a quantidade de produto obtida e a máxima teórica"
   ],
   "correta": 1,
-  "explicacao": "Arraste: transporte de gotículas de líquido pelo vapor para o prato superior."
+  "explicacao": "Arraste: transporte de gotículas de líquido pelo vapor para o prato superior.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47019",
@@ -346,7 +364,8 @@
   ],
   "correta": 2,
   "explicacao": "Volatilidade relativa: razão entre as volatilidades de dois componentes de uma mistura.",
-  "imagem": "imagens/PET-q47019.png"
+  "imagem": "imagens/PET-q47019.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47020",
@@ -364,7 +383,8 @@
    "Retorno de parte da corrente de saída à entrada do processo"
   ],
   "correta": 1,
-  "explicacao": "Azeótropo: mistura que ferve a temperatura constante mantendo a composição do vapor igual à do líquido."
+  "explicacao": "Azeótropo: mistura que ferve a temperatura constante mantendo a composição do vapor igual à do líquido.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47021",
@@ -382,7 +402,8 @@
    "Retirada controlada de parte de uma corrente para evitar acúmulo de impurezas"
   ],
   "correta": 0,
-  "explicacao": "Equilíbrio líquido-vapor: estado em que as taxas de evaporação e condensação se igualam."
+  "explicacao": "Equilíbrio líquido-vapor: estado em que as taxas de evaporação e condensação se igualam.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47022",
@@ -401,7 +422,8 @@
   ],
   "correta": 0,
   "explicacao": "Absorção: transferência de um componente gasoso para um líquido solvente.",
-  "imagem": "imagens/PET-q47022.png"
+  "imagem": "imagens/PET-q47022.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47023",
@@ -419,7 +441,8 @@
    "Contabilidade das energias que entram, saem e se acumulam num sistema"
   ],
   "correta": 3,
-  "explicacao": "Esgotamento (stripping): remoção de componentes voláteis de um líquido por contato com gás ou vapor."
+  "explicacao": "Esgotamento (stripping): remoção de componentes voláteis de um líquido por contato com gás ou vapor.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47024",
@@ -437,7 +460,8 @@
    "Retenção de moléculas na superfície de um sólido"
   ],
   "correta": 4,
-  "explicacao": "Adsorção: retenção de moléculas na superfície de um sólido."
+  "explicacao": "Adsorção: retenção de moléculas na superfície de um sólido.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47025",
@@ -456,7 +480,8 @@
   ],
   "correta": 1,
   "explicacao": "Extração líquido-líquido: separação por distribuição de um soluto entre dois líquidos imiscíveis.",
-  "imagem": "imagens/PET-q47025.png"
+  "imagem": "imagens/PET-q47025.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47026",
@@ -474,7 +499,8 @@
    "Volume de fluido que atravessa uma seção por unidade de tempo"
   ],
   "correta": 1,
-  "explicacao": "Cristalização: formação de cristais sólidos a partir de uma solução supersaturada."
+  "explicacao": "Cristalização: formação de cristais sólidos a partir de uma solução supersaturada.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47027",
@@ -492,7 +518,8 @@
    "Separação de sólidos de um fluido por passagem através de um meio poroso"
   ],
   "correta": 4,
-  "explicacao": "Filtração: separação de sólidos de um fluido por passagem através de um meio poroso."
+  "explicacao": "Filtração: separação de sólidos de um fluido por passagem através de um meio poroso.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47028",
@@ -511,7 +538,8 @@
   ],
   "correta": 4,
   "explicacao": "Decantação: separação de fases por diferença de densidade sob ação da gravidade.",
-  "imagem": "imagens/PET-q47028.png"
+  "imagem": "imagens/PET-q47028.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47029",
@@ -529,7 +557,8 @@
    "Resistência interna de um fluido ao escoamento e ao cisalhamento"
   ],
   "correta": 0,
-  "explicacao": "Centrifugação: separação de fases por força centrífuga gerada em rotação."
+  "explicacao": "Centrifugação: separação de fases por força centrífuga gerada em rotação.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47030",
@@ -547,7 +576,8 @@
    "Pressão medida em relação à pressão atmosférica local"
   ],
   "correta": 3,
-  "explicacao": "Evaporação: passagem de líquido a vapor com fornecimento de calor."
+  "explicacao": "Evaporação: passagem de líquido a vapor com fornecimento de calor.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47031",
@@ -566,7 +596,8 @@
   ],
   "correta": 4,
   "explicacao": "Condensação: passagem de vapor a líquido com retirada de calor.",
-  "imagem": "imagens/PET-q47031.png"
+  "imagem": "imagens/PET-q47031.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47032",
@@ -584,7 +615,8 @@
    "Temperatura em que a pressão de vapor do líquido iguala a pressão externa"
   ],
   "correta": 2,
-  "explicacao": "Reação endotérmica: reação que absorve calor do meio para ocorrer."
+  "explicacao": "Reação endotérmica: reação que absorve calor do meio para ocorrer.",
+  "termos": "Operação e Equipamentos Química: reações"
  },
  {
   "id": "q47033",
@@ -602,7 +634,8 @@
    "Pressão exercida pelo vapor em equilíbrio com seu líquido a dada temperatura"
   ],
   "correta": 3,
-  "explicacao": "Reação exotérmica: reação que libera calor para o meio ao ocorrer."
+  "explicacao": "Reação exotérmica: reação que libera calor para o meio ao ocorrer.",
+  "termos": "Operação e Equipamentos Química: reações"
  },
  {
   "id": "q47034",
@@ -621,7 +654,8 @@
   ],
   "correta": 3,
   "explicacao": "Catalisador: substância que acelera uma reação sem ser consumida no processo.",
-  "imagem": "imagens/PET-q47034.png"
+  "imagem": "imagens/PET-q47034.png",
+  "termos": "Operação e Equipamentos Química: reações"
  },
  {
   "id": "q47035",
@@ -639,7 +673,8 @@
    "Estágio ideal em que líquido e vapor que saem estão em equilíbrio"
   ],
   "correta": 3,
-  "explicacao": "Conversão: fração do reagente limitante transformada em produtos."
+  "explicacao": "Conversão: fração do reagente limitante transformada em produtos.",
+  "termos": "Operação e Equipamentos Química: reações"
  },
  {
   "id": "q47036",
@@ -657,7 +692,8 @@
    "Relação entre o desempenho real de um prato e o de um estágio ideal"
   ],
   "correta": 2,
-  "explicacao": "Seletividade: fração do reagente convertido que forma o produto desejado."
+  "explicacao": "Seletividade: fração do reagente convertido que forma o produto desejado.",
+  "termos": "Operação e Equipamentos Química: reações"
  },
  {
   "id": "q47037",
@@ -676,7 +712,8 @@
   ],
   "correta": 0,
   "explicacao": "Rendimento de reação: relação entre a quantidade de produto obtida e a máxima teórica.",
-  "imagem": "imagens/PET-q47037.png"
+  "imagem": "imagens/PET-q47037.png",
+  "termos": "Operação e Equipamentos Química: reações"
  },
  {
   "id": "q47038",
@@ -694,7 +731,8 @@
    "Passagem de líquido pelos orifícios do prato por vapor insuficiente para sustentá-lo"
   ],
   "correta": 1,
-  "explicacao": "Tempo de residência: tempo médio que o fluido permanece dentro de um equipamento."
+  "explicacao": "Tempo de residência: tempo médio que o fluido permanece dentro de um equipamento.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47039",
@@ -712,7 +750,8 @@
    "Transporte de gotículas de líquido pelo vapor para o prato superior"
   ],
   "correta": 2,
-  "explicacao": "Reciclo: retorno de parte da corrente de saída à entrada do processo."
+  "explicacao": "Reciclo: retorno de parte da corrente de saída à entrada do processo.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47040",
@@ -731,7 +770,8 @@
   ],
   "correta": 2,
   "explicacao": "Purga: retirada controlada de parte de uma corrente para evitar acúmulo de impurezas.",
-  "imagem": "imagens/PET-q47040.png"
+  "imagem": "imagens/PET-q47040.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47041",
@@ -749,7 +789,8 @@
    "60 m³/h"
   ],
   "correta": 4,
-  "explicacao": "Q = V/t = 120/2 = 60 m³/h."
+  "explicacao": "Q = V/t = 120/2 = 60 m³/h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47042",
@@ -767,7 +808,8 @@
    "120 m³/h"
   ],
   "correta": 1,
-  "explicacao": "Q = V/t = 90/1,5 = 60 m³/h."
+  "explicacao": "Q = V/t = 90/1,5 = 60 m³/h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47043",
@@ -786,7 +828,8 @@
   ],
   "correta": 0,
   "explicacao": "Q = V/t = 200/4 = 50 m³/h.",
-  "imagem": "imagens/PET-q47043.png"
+  "imagem": "imagens/PET-q47043.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47044",
@@ -804,7 +847,8 @@
    "300 m³/h"
   ],
   "correta": 1,
-  "explicacao": "Q = V/t = 75/0,5 = 150 m³/h."
+  "explicacao": "Q = V/t = 75/0,5 = 150 m³/h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47045",
@@ -822,7 +866,8 @@
    "100 m³/h"
   ],
   "correta": 1,
-  "explicacao": "Q = V/t = 300/6 = 50 m³/h."
+  "explicacao": "Q = V/t = 300/6 = 50 m³/h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47046",
@@ -841,7 +886,8 @@
   ],
   "correta": 4,
   "explicacao": "Q = V/t = 48/0,8 = 60 m³/h.",
-  "imagem": "imagens/PET-q47046.png"
+  "imagem": "imagens/PET-q47046.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47047",
@@ -859,7 +905,8 @@
    "100 m³/h"
   ],
   "correta": 1,
-  "explicacao": "Q = V/t = 150/3 = 50 m³/h."
+  "explicacao": "Q = V/t = 150/3 = 50 m³/h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47048",
@@ -877,7 +924,8 @@
    "64 m³/h"
   ],
   "correta": 0,
-  "explicacao": "Q = V/t = 64/2 = 32 m³/h."
+  "explicacao": "Q = V/t = 64/2 = 32 m³/h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47049",
@@ -896,7 +944,8 @@
   ],
   "correta": 1,
   "explicacao": "m = ρ·V = 850 × 10 = 8500 kg.",
-  "imagem": "imagens/PET-q47049.png"
+  "imagem": "imagens/PET-q47049.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47050",
@@ -914,7 +963,8 @@
    "36000 kg"
   ],
   "correta": 1,
-  "explicacao": "m = ρ·V = 720 × 25 = 18000 kg."
+  "explicacao": "m = ρ·V = 720 × 25 = 18000 kg.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47051",
@@ -932,7 +982,8 @@
    "7200 kg"
   ],
   "correta": 3,
-  "explicacao": "m = ρ·V = 900 × 4 = 3600 kg."
+  "explicacao": "m = ρ·V = 900 × 4 = 3600 kg.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47052",
@@ -951,7 +1002,8 @@
   ],
   "correta": 2,
   "explicacao": "m = ρ·V = 780 × 12,5 = 9750 kg.",
-  "imagem": "imagens/PET-q47052.png"
+  "imagem": "imagens/PET-q47052.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47053",
@@ -969,7 +1021,8 @@
    "6400 kg"
   ],
   "correta": 0,
-  "explicacao": "m = ρ·V = 1000 × 3,2 = 3200 kg."
+  "explicacao": "m = ρ·V = 1000 × 3,2 = 3200 kg.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47054",
@@ -987,7 +1040,8 @@
    "34400 kg"
   ],
   "correta": 1,
-  "explicacao": "m = ρ·V = 860 × 20 = 17200 kg."
+  "explicacao": "m = ρ·V = 860 × 20 = 17200 kg.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47055",
@@ -1006,7 +1060,8 @@
   ],
   "correta": 4,
   "explicacao": "m = ρ·V = 740 × 15 = 11100 kg.",
-  "imagem": "imagens/PET-q47055.png"
+  "imagem": "imagens/PET-q47055.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47056",
@@ -1024,7 +1079,8 @@
    "68000 kg/h"
   ],
   "correta": 0,
-  "explicacao": "ṁ = ρ·Q = 850 × 40 = 34000 kg/h."
+  "explicacao": "ṁ = ρ·Q = 850 × 40 = 34000 kg/h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47057",
@@ -1042,7 +1098,8 @@
    "43200 kg/h"
   ],
   "correta": 4,
-  "explicacao": "ṁ = ρ·Q = 720 × 60 = 43200 kg/h."
+  "explicacao": "ṁ = ρ·Q = 720 × 60 = 43200 kg/h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47058",
@@ -1061,7 +1118,8 @@
   ],
   "correta": 1,
   "explicacao": "ṁ = ρ·Q = 900 × 25 = 22500 kg/h.",
-  "imagem": "imagens/PET-q47058.png"
+  "imagem": "imagens/PET-q47058.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47059",
@@ -1079,7 +1137,8 @@
    "124800 kg/h"
   ],
   "correta": 2,
-  "explicacao": "ṁ = ρ·Q = 780 × 80 = 62400 kg/h."
+  "explicacao": "ṁ = ρ·Q = 780 × 80 = 62400 kg/h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47060",
@@ -1097,7 +1156,8 @@
    "24000 kg/h"
   ],
   "correta": 3,
-  "explicacao": "ṁ = ρ·Q = 1000 × 12 = 12000 kg/h."
+  "explicacao": "ṁ = ρ·Q = 1000 × 12 = 12000 kg/h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47061",
@@ -1116,7 +1176,8 @@
   ],
   "correta": 2,
   "explicacao": "ṁ = ρ·Q = 860 × 50 = 43000 kg/h.",
-  "imagem": "imagens/PET-q47061.png"
+  "imagem": "imagens/PET-q47061.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47062",
@@ -1134,7 +1195,8 @@
    "148000 kg/h"
   ],
   "correta": 0,
-  "explicacao": "ṁ = ρ·Q = 740 × 100 = 74000 kg/h."
+  "explicacao": "ṁ = ρ·Q = 740 × 100 = 74000 kg/h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47063",
@@ -1152,7 +1214,8 @@
    "196,2 kPa"
   ],
   "correta": 0,
-  "explicacao": "p = ρ·g·h = 1000 × 9,81 × 10 ÷ 1000 ≈ 98,1 kPa."
+  "explicacao": "p = ρ·g·h = 1000 × 9,81 × 10 ÷ 1000 ≈ 98,1 kPa.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47064",
@@ -1171,7 +1234,8 @@
   ],
   "correta": 3,
   "explicacao": "p = ρ·g·h = 850 × 9,81 × 12 ÷ 1000 ≈ 100,06 kPa.",
-  "imagem": "imagens/PET-q47064.png"
+  "imagem": "imagens/PET-q47064.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47065",
@@ -1189,7 +1253,8 @@
    "141,26 kPa"
   ],
   "correta": 1,
-  "explicacao": "p = ρ·g·h = 900 × 9,81 × 8 ÷ 1000 ≈ 70,63 kPa."
+  "explicacao": "p = ρ·g·h = 900 × 9,81 × 8 ÷ 1000 ≈ 70,63 kPa.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47066",
@@ -1207,7 +1272,8 @@
    "105,95 kPa"
   ],
   "correta": 4,
-  "explicacao": "p = ρ·g·h = 720 × 9,81 × 15 ÷ 1000 ≈ 105,95 kPa."
+  "explicacao": "p = ρ·g·h = 720 × 9,81 × 15 ÷ 1000 ≈ 105,95 kPa.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47067",
@@ -1226,7 +1292,8 @@
   ],
   "correta": 2,
   "explicacao": "p = ρ·g·h = 1000 × 9,81 × 5 ÷ 1000 ≈ 49,05 kPa.",
-  "imagem": "imagens/PET-q47067.png"
+  "imagem": "imagens/PET-q47067.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47068",
@@ -1244,7 +1311,8 @@
    "168,73 kPa"
   ],
   "correta": 4,
-  "explicacao": "p = ρ·g·h = 860 × 9,81 × 20 ÷ 1000 ≈ 168,73 kPa."
+  "explicacao": "p = ρ·g·h = 860 × 9,81 × 20 ÷ 1000 ≈ 168,73 kPa.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47069",
@@ -1262,7 +1330,8 @@
    "137,73 kPa"
   ],
   "correta": 1,
-  "explicacao": "p = ρ·g·h = 780 × 9,81 × 9 ÷ 1000 ≈ 68,87 kPa."
+  "explicacao": "p = ρ·g·h = 780 × 9,81 × 9 ÷ 1000 ≈ 68,87 kPa.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47070",
@@ -1281,7 +1350,8 @@
   ],
   "correta": 3,
   "explicacao": "Q = m·c·ΔT = 500 × 2,1 × 40 = 42000 kJ.",
-  "imagem": "imagens/PET-q47070.png"
+  "imagem": "imagens/PET-q47070.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47071",
@@ -1299,7 +1369,8 @@
    "209000 kJ"
   ],
   "correta": 3,
-  "explicacao": "Q = m·c·ΔT = 1000 × 4,18 × 25 = 104500 kJ."
+  "explicacao": "Q = m·c·ΔT = 1000 × 4,18 × 25 = 104500 kJ.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47072",
@@ -1317,7 +1388,8 @@
    "45600 kJ"
   ],
   "correta": 2,
-  "explicacao": "Q = m·c·ΔT = 200 × 1,9 × 60 = 22800 kJ."
+  "explicacao": "Q = m·c·ΔT = 200 × 1,9 × 60 = 22800 kJ.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47073",
@@ -1336,7 +1408,8 @@
   ],
   "correta": 0,
   "explicacao": "Q = m·c·ΔT = 800 × 2 × 35 = 56000 kJ.",
-  "imagem": "imagens/PET-q47073.png"
+  "imagem": "imagens/PET-q47073.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47074",
@@ -1354,7 +1427,8 @@
    "125400 kJ"
   ],
   "correta": 3,
-  "explicacao": "Q = m·c·ΔT = 1500 × 4,18 × 10 = 62700 kJ."
+  "explicacao": "Q = m·c·ΔT = 1500 × 4,18 × 10 = 62700 kJ.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47075",
@@ -1372,7 +1446,8 @@
    "33000 kJ"
   ],
   "correta": 4,
-  "explicacao": "Q = m·c·ΔT = 300 × 2,2 × 50 = 33000 kJ."
+  "explicacao": "Q = m·c·ΔT = 300 × 2,2 × 50 = 33000 kJ.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47076",
@@ -1391,7 +1466,8 @@
   ],
   "correta": 4,
   "explicacao": "Q = m·c·ΔT = 600 × 1,8 × 45 = 48600 kJ.",
-  "imagem": "imagens/PET-q47076.png"
+  "imagem": "imagens/PET-q47076.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47077",
@@ -1409,7 +1485,8 @@
    "600 kPa"
   ],
   "correta": 2,
-  "explicacao": "P₂ = P₁·T₂/T₁ = 200 × 450/300 = 300 kPa."
+  "explicacao": "P₂ = P₁·T₂/T₁ = 200 × 450/300 = 300 kPa.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47078",
@@ -1427,7 +1504,8 @@
    "375 kPa"
   ],
   "correta": 1,
-  "explicacao": "P₂ = P₁·T₂/T₁ = 150 × 350/280 = 187,5 kPa."
+  "explicacao": "P₂ = P₁·T₂/T₁ = 150 × 350/280 = 187,5 kPa.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47079",
@@ -1446,7 +1524,8 @@
   ],
   "correta": 2,
   "explicacao": "P₂ = P₁·T₂/T₁ = 300 × 480/320 = 450 kPa.",
-  "imagem": "imagens/PET-q47079.png"
+  "imagem": "imagens/PET-q47079.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47080",
@@ -1464,7 +1543,8 @@
    "400 kPa"
   ],
   "correta": 2,
-  "explicacao": "P₂ = P₁·T₂/T₁ = 100 × 546/273 = 200 kPa."
+  "explicacao": "P₂ = P₁·T₂/T₁ = 100 × 546/273 = 200 kPa.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47081",
@@ -1482,7 +1562,8 @@
    "300 kPa"
   ],
   "correta": 4,
-  "explicacao": "P₂ = P₁·T₂/T₁ = 250 × 360/300 = 300 kPa."
+  "explicacao": "P₂ = P₁·T₂/T₁ = 250 × 360/300 = 300 kPa.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47082",
@@ -1501,7 +1582,8 @@
   ],
   "correta": 2,
   "explicacao": "P₂ = P₁·T₂/T₁ = 400 × 525/350 = 600 kPa.",
-  "imagem": "imagens/PET-q47082.png"
+  "imagem": "imagens/PET-q47082.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47083",
@@ -1519,7 +1601,8 @@
    "40 g/L"
   ],
   "correta": 3,
-  "explicacao": "C₂ = C₁·V₁/V₂ = 80 × 5/20 = 20 g/L."
+  "explicacao": "C₂ = C₁·V₁/V₂ = 80 × 5/20 = 20 g/L.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47084",
@@ -1537,7 +1620,8 @@
    "40 g/L"
   ],
   "correta": 2,
-  "explicacao": "C₂ = C₁·V₁/V₂ = 60 × 10/30 = 20 g/L."
+  "explicacao": "C₂ = C₁·V₁/V₂ = 60 × 10/30 = 20 g/L.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47085",
@@ -1556,7 +1640,8 @@
   ],
   "correta": 2,
   "explicacao": "C₂ = C₁·V₁/V₂ = 100 × 4/25 = 16 g/L.",
-  "imagem": "imagens/PET-q47085.png"
+  "imagem": "imagens/PET-q47085.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47086",
@@ -1574,7 +1659,8 @@
    "40 g/L"
   ],
   "correta": 3,
-  "explicacao": "C₂ = C₁·V₁/V₂ = 50 × 8/20 = 20 g/L."
+  "explicacao": "C₂ = C₁·V₁/V₂ = 50 × 8/20 = 20 g/L.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47087",
@@ -1592,7 +1678,8 @@
    "30 g/L"
   ],
   "correta": 4,
-  "explicacao": "C₂ = C₁·V₁/V₂ = 90 × 6/18 = 30 g/L."
+  "explicacao": "C₂ = C₁·V₁/V₂ = 90 × 6/18 = 30 g/L.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47088",
@@ -1611,7 +1698,8 @@
   ],
   "correta": 0,
   "explicacao": "C₂ = C₁·V₁/V₂ = 120 × 5/30 = 20 g/L.",
-  "imagem": "imagens/PET-q47088.png"
+  "imagem": "imagens/PET-q47088.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47089",
@@ -1629,7 +1717,8 @@
    "6 h"
   ],
   "correta": 0,
-  "explicacao": "τ = V/Q = 60/20 = 3 h."
+  "explicacao": "τ = V/Q = 60/20 = 3 h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47090",
@@ -1647,7 +1736,8 @@
    "8 h"
   ],
   "correta": 3,
-  "explicacao": "τ = V/Q = 120/30 = 4 h."
+  "explicacao": "τ = V/Q = 120/30 = 4 h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47091",
@@ -1666,7 +1756,8 @@
   ],
   "correta": 4,
   "explicacao": "τ = V/Q = 45/15 = 3 h.",
-  "imagem": "imagens/PET-q47091.png"
+  "imagem": "imagens/PET-q47091.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47092",
@@ -1684,7 +1775,8 @@
    "10 h"
   ],
   "correta": 1,
-  "explicacao": "τ = V/Q = 200/40 = 5 h."
+  "explicacao": "τ = V/Q = 200/40 = 5 h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47093",
@@ -1702,7 +1794,8 @@
    "3 h"
   ],
   "correta": 1,
-  "explicacao": "τ = V/Q = 90/60 = 1,5 h."
+  "explicacao": "τ = V/Q = 90/60 = 1,5 h.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47094",
@@ -1721,7 +1814,8 @@
   ],
   "correta": 1,
   "explicacao": "τ = V/Q = 150/25 = 6 h.",
-  "imagem": "imagens/PET-q47094.png"
+  "imagem": "imagens/PET-q47094.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47095",
@@ -1739,7 +1833,8 @@
    "1 m/s"
   ],
   "correta": 4,
-  "explicacao": "v = Q/A = (72/3600)/0,02 = 1 m/s."
+  "explicacao": "v = Q/A = (72/3600)/0,02 = 1 m/s.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47096",
@@ -1757,7 +1852,8 @@
    "2 m/s"
   ],
   "correta": 1,
-  "explicacao": "v = Q/A = (36/3600)/0,01 = 1 m/s."
+  "explicacao": "v = Q/A = (36/3600)/0,01 = 1 m/s.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47097",
@@ -1776,7 +1872,8 @@
   ],
   "correta": 2,
   "explicacao": "v = Q/A = (180/3600)/0,05 = 1 m/s.",
-  "imagem": "imagens/PET-q47097.png"
+  "imagem": "imagens/PET-q47097.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47098",
@@ -1794,7 +1891,8 @@
    "2 m/s"
   ],
   "correta": 3,
-  "explicacao": "v = Q/A = (90/3600)/0,025 = 1 m/s."
+  "explicacao": "v = Q/A = (90/3600)/0,025 = 1 m/s.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47099",
@@ -1812,7 +1910,8 @@
    "2 m/s"
   ],
   "correta": 2,
-  "explicacao": "v = Q/A = (54/3600)/0,015 = 1 m/s."
+  "explicacao": "v = Q/A = (54/3600)/0,015 = 1 m/s.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47100",
@@ -1831,7 +1930,8 @@
   ],
   "correta": 3,
   "explicacao": "v = Q/A = (144/3600)/0,04 = 1 m/s.",
-  "imagem": "imagens/PET-q47100.png"
+  "imagem": "imagens/PET-q47100.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47101",
@@ -1849,7 +1949,8 @@
    "20 g/L"
   ],
   "correta": 4,
-  "explicacao": "C = m/V = 500/25 = 20 g/L."
+  "explicacao": "C = m/V = 500/25 = 20 g/L.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47102",
@@ -1867,7 +1968,8 @@
    "40 g/L"
   ],
   "correta": 3,
-  "explicacao": "C = m/V = 240/12 = 20 g/L."
+  "explicacao": "C = m/V = 240/12 = 20 g/L.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47103",
@@ -1886,7 +1988,8 @@
   ],
   "correta": 3,
   "explicacao": "C = m/V = 900/30 = 30 g/L.",
-  "imagem": "imagens/PET-q47103.png"
+  "imagem": "imagens/PET-q47103.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47104",
@@ -1904,7 +2007,8 @@
    "60 g/L"
   ],
   "correta": 2,
-  "explicacao": "C = m/V = 150/5 = 30 g/L."
+  "explicacao": "C = m/V = 150/5 = 30 g/L.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47105",
@@ -1922,7 +2026,8 @@
    "40 g/L"
   ],
   "correta": 4,
-  "explicacao": "C = m/V = 640/16 = 40 g/L."
+  "explicacao": "C = m/V = 640/16 = 40 g/L.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47106",
@@ -1941,7 +2046,8 @@
   ],
   "correta": 4,
   "explicacao": "η = 72/90 × 100 = 80%.",
-  "imagem": "imagens/PET-q47106.png"
+  "imagem": "imagens/PET-q47106.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47107",
@@ -1959,7 +2065,8 @@
    "150 %"
   ],
   "correta": 2,
-  "explicacao": "η = 45/60 × 100 = 75%."
+  "explicacao": "η = 45/60 × 100 = 75%.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47108",
@@ -1977,7 +2084,8 @@
    "160 %"
   ],
   "correta": 2,
-  "explicacao": "η = 160/200 × 100 = 80%."
+  "explicacao": "η = 160/200 × 100 = 80%.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47109",
@@ -1996,7 +2104,8 @@
   ],
   "correta": 0,
   "explicacao": "η = 63/70 × 100 = 90%.",
-  "imagem": "imagens/PET-q47109.png"
+  "imagem": "imagens/PET-q47109.png",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47110",
@@ -2014,7 +2123,8 @@
    "76 %"
   ],
   "correta": 4,
-  "explicacao": "η = 38/50 × 100 = 76%."
+  "explicacao": "η = 38/50 × 100 = 76%.",
+  "termos": "Operação e Equipamentos"
  },
  {
   "id": "q47111",
@@ -2032,7 +2142,8 @@
    "bomba centrífuga"
   ],
   "correta": 4,
-  "explicacao": "Bomba centrífuga: máquina que transfere energia ao líquido por um rotor girante que o acelera radialmente."
+  "explicacao": "Bomba centrífuga: máquina que transfere energia ao líquido por um rotor girante que o acelera radialmente.",
+  "termos": ""
  },
  {
   "id": "q47112",
@@ -2051,7 +2162,8 @@
   ],
   "correta": 2,
   "explicacao": "Bomba de deslocamento positivo: máquina que desloca volumes definidos de líquido a cada ciclo ou rotação.",
-  "imagem": "imagens/PET-q47112.png"
+  "imagem": "imagens/PET-q47112.png",
+  "termos": ""
  },
  {
   "id": "q47113",
@@ -2069,7 +2181,8 @@
    "Válvula com disco girante em torno de eixo diametral, compacta para grandes diâmetros"
   ],
   "correta": 2,
-  "explicacao": "Cavitação: formação e colapso de bolhas de vapor por queda local de pressão na sucção."
+  "explicacao": "Cavitação: formação e colapso de bolhas de vapor por queda local de pressão na sucção.",
+  "termos": ""
  },
  {
   "id": "q47114",
@@ -2087,7 +2200,8 @@
    "válvula de retenção"
   ],
   "correta": 0,
-  "explicacao": "Npsh disponível: energia líquida de sucção que o sistema oferece à bomba acima da pressão de vapor."
+  "explicacao": "Npsh disponível: energia líquida de sucção que o sistema oferece à bomba acima da pressão de vapor.",
+  "termos": ""
  },
  {
   "id": "q47115",
@@ -2106,7 +2220,8 @@
   ],
   "correta": 4,
   "explicacao": "Npsh requerido: energia líquida mínima de sucção exigida pela bomba para não cavitar.",
-  "imagem": "imagens/PET-q47115.png"
+  "imagem": "imagens/PET-q47115.png",
+  "termos": ""
  },
  {
   "id": "q47116",
@@ -2124,7 +2239,8 @@
    "Enchimento da bomba e da linha de sucção com líquido antes da partida"
   ],
   "correta": 4,
-  "explicacao": "Escorva: enchimento da bomba e da linha de sucção com líquido antes da partida."
+  "explicacao": "Escorva: enchimento da bomba e da linha de sucção com líquido antes da partida.",
+  "termos": ""
  },
  {
   "id": "q47117",
@@ -2142,7 +2258,8 @@
    "junta de vedação"
   ],
   "correta": 2,
-  "explicacao": "Selo mecânico: vedação de eixo por faces planas em contato sob pressão de mola e do fluido."
+  "explicacao": "Selo mecânico: vedação de eixo por faces planas em contato sob pressão de mola e do fluido.",
+  "termos": ""
  },
  {
   "id": "q47118",
@@ -2161,7 +2278,8 @@
   ],
   "correta": 4,
   "explicacao": "Gaxeta: vedação de eixo por anéis compressíveis apertados por uma prensa-gaxeta.",
-  "imagem": "imagens/PET-q47118.png"
+  "imagem": "imagens/PET-q47118.png",
+  "termos": ""
  },
  {
   "id": "q47119",
@@ -2179,7 +2297,8 @@
    "Onda de pressão gerada por variação brusca da velocidade do líquido na tubulação"
   ],
   "correta": 0,
-  "explicacao": "Mancal de rolamento: apoio de eixo que reduz atrito por elementos rolantes entre pistas."
+  "explicacao": "Mancal de rolamento: apoio de eixo que reduz atrito por elementos rolantes entre pistas.",
+  "termos": ""
  },
  {
   "id": "q47120",
@@ -2197,7 +2316,8 @@
    "acoplamento"
   ],
   "correta": 4,
-  "explicacao": "Acoplamento: elemento que liga dois eixos transmitindo torque entre motor e máquina."
+  "explicacao": "Acoplamento: elemento que liga dois eixos transmitindo torque entre motor e máquina.",
+  "termos": ""
  },
  {
   "id": "q47121",
@@ -2216,7 +2336,8 @@
   ],
   "correta": 4,
   "explicacao": "Compressor centrífugo: máquina dinâmica que eleva a pressão do gás por rotor e difusor.",
-  "imagem": "imagens/PET-q47121.png"
+  "imagem": "imagens/PET-q47121.png",
+  "termos": ""
  },
  {
   "id": "q47122",
@@ -2234,7 +2355,8 @@
    "Máquina de deslocamento positivo que comprime gás por pistão em cilindro"
   ],
   "correta": 4,
-  "explicacao": "Compressor alternativo: máquina de deslocamento positivo que comprime gás por pistão em cilindro."
+  "explicacao": "Compressor alternativo: máquina de deslocamento positivo que comprime gás por pistão em cilindro.",
+  "termos": ""
  },
  {
   "id": "q47123",
@@ -2252,7 +2374,8 @@
    "tanque de teto flutuante"
   ],
   "correta": 3,
-  "explicacao": "Compressor parafuso: máquina de deslocamento positivo com dois rotores helicoidais engrenados."
+  "explicacao": "Compressor parafuso: máquina de deslocamento positivo com dois rotores helicoidais engrenados.",
+  "termos": ""
  },
  {
   "id": "q47124",
@@ -2271,7 +2394,8 @@
   ],
   "correta": 0,
   "explicacao": "Surge: instabilidade com reversão oscilatória do fluxo em compressor dinâmico a baixa vazão.",
-  "imagem": "imagens/PET-q47124.png"
+  "imagem": "imagens/PET-q47124.png",
+  "termos": ""
  },
  {
   "id": "q47125",
@@ -2289,7 +2413,8 @@
    "Trocador que resfria o gás entre estágios de compressão"
   ],
   "correta": 4,
-  "explicacao": "Resfriador intermediário: trocador que resfria o gás entre estágios de compressão."
+  "explicacao": "Resfriador intermediário: trocador que resfria o gás entre estágios de compressão.",
+  "termos": ""
  },
  {
   "id": "q47126",
@@ -2307,7 +2432,8 @@
    "demister"
   ],
   "correta": 0,
-  "explicacao": "Trocador casco e tubos: trocador em que um fluido escoa por dentro de tubos e outro pelo casco que os envolve."
+  "explicacao": "Trocador casco e tubos: trocador em que um fluido escoa por dentro de tubos e outro pelo casco que os envolve.",
+  "termos": ""
  },
  {
   "id": "q47127",
@@ -2326,7 +2452,8 @@
   ],
   "correta": 4,
   "explicacao": "Trocador de placas: trocador formado por placas corrugadas que criam canais alternados para os fluidos.",
-  "imagem": "imagens/PET-q47127.png"
+  "imagem": "imagens/PET-q47127.png",
+  "termos": ""
  },
  {
   "id": "q47128",
@@ -2344,7 +2471,8 @@
    "Máquina que movimenta gás a baixa pressão por rotor em voluta"
   ],
   "correta": 2,
-  "explicacao": "Incrustação (fouling): depósito de sujeira nas superfícies que reduz a troca térmica."
+  "explicacao": "Incrustação (fouling): depósito de sujeira nas superfícies que reduz a troca térmica.",
+  "termos": ""
  },
  {
   "id": "q47129",
@@ -2362,7 +2490,8 @@
    "redutor de engrenagens"
   ],
   "correta": 2,
-  "explicacao": "Válvula globo: válvula de bloqueio e regulagem com obturador perpendicular ao escoamento e alta perda de carga."
+  "explicacao": "Válvula globo: válvula de bloqueio e regulagem com obturador perpendicular ao escoamento e alta perda de carga.",
+  "termos": ""
  },
  {
   "id": "q47130",
@@ -2381,7 +2510,8 @@
   ],
   "correta": 1,
   "explicacao": "Válvula gaveta: válvula de bloqueio com cunha que sobe e desce, indicada aberta ou fechada.",
-  "imagem": "imagens/PET-q47130.png"
+  "imagem": "imagens/PET-q47130.png",
+  "termos": ""
  },
  {
   "id": "q47131",
@@ -2399,7 +2529,8 @@
    "Interposição de filme de óleo ou graxa entre superfícies para reduzir atrito e desgaste"
   ],
   "correta": 0,
-  "explicacao": "Válvula esfera: válvula de bloqueio rápido com esfera perfurada que gira um quarto de volta."
+  "explicacao": "Válvula esfera: válvula de bloqueio rápido com esfera perfurada que gira um quarto de volta.",
+  "termos": ""
  },
  {
   "id": "q47132",
@@ -2417,7 +2548,8 @@
    "análise de vibração"
   ],
   "correta": 1,
-  "explicacao": "Válvula borboleta: válvula com disco girante em torno de eixo diametral, compacta para grandes diâmetros."
+  "explicacao": "Válvula borboleta: válvula com disco girante em torno de eixo diametral, compacta para grandes diâmetros.",
+  "termos": ""
  },
  {
   "id": "q47133",
@@ -2436,7 +2568,8 @@
   ],
   "correta": 3,
   "explicacao": "Válvula de retenção: válvula automática que permite fluxo num só sentido e impede o retorno.",
-  "imagem": "imagens/PET-q47133.png"
+  "imagem": "imagens/PET-q47133.png",
+  "termos": ""
  },
  {
   "id": "q47134",
@@ -2454,7 +2587,8 @@
    "Máquina que converte a energia do vapor em rotação de eixo por pás ou palhetas"
   ],
   "correta": 1,
-  "explicacao": "Válvula de alívio: válvula automática que abre ao atingir pressão ajustada para proteger o equipamento."
+  "explicacao": "Válvula de alívio: válvula automática que abre ao atingir pressão ajustada para proteger o equipamento.",
+  "termos": ""
  },
  {
   "id": "q47135",
@@ -2472,7 +2606,8 @@
    "motor elétrico de indução"
   ],
   "correta": 3,
-  "explicacao": "Flange: elemento de ligação desmontável entre trechos de tubulação, unido por parafusos."
+  "explicacao": "Flange: elemento de ligação desmontável entre trechos de tubulação, unido por parafusos.",
+  "termos": ""
  },
  {
   "id": "q47136",
@@ -2491,7 +2626,8 @@
   ],
   "correta": 3,
   "explicacao": "Junta de vedação: elemento compressível entre flanges que garante estanqueidade da união.",
-  "imagem": "imagens/PET-q47136.png"
+  "imagem": "imagens/PET-q47136.png",
+  "termos": ""
  },
  {
   "id": "q47137",
@@ -2509,7 +2645,8 @@
    "Designação padronizada da espessura de parede de um tubo para dado diâmetro nominal"
   ],
   "correta": 4,
-  "explicacao": "Schedule: designação padronizada da espessura de parede de um tubo para dado diâmetro nominal."
+  "explicacao": "Schedule: designação padronizada da espessura de parede de um tubo para dado diâmetro nominal.",
+  "termos": ""
  },
  {
   "id": "q47138",
@@ -2527,7 +2664,8 @@
    "cavitação"
   ],
   "correta": 0,
-  "explicacao": "Golpe de aríete: onda de pressão gerada por variação brusca da velocidade do líquido na tubulação."
+  "explicacao": "Golpe de aríete: onda de pressão gerada por variação brusca da velocidade do líquido na tubulação.",
+  "termos": ""
  },
  {
   "id": "q47139",
@@ -2546,7 +2684,8 @@
   ],
   "correta": 1,
   "explicacao": "Purgador de vapor: dispositivo que descarrega condensado e gases sem deixar escapar vapor vivo.",
-  "imagem": "imagens/PET-q47139.png"
+  "imagem": "imagens/PET-q47139.png",
+  "termos": ""
  },
  {
   "id": "q47140",
@@ -2564,7 +2703,8 @@
    "Energia líquida mínima de sucção exigida pela bomba para não cavitar"
   ],
   "correta": 2,
-  "explicacao": "Filtro em y: filtro com corpo em forma de Y e tela removível para reter sólidos da linha."
+  "explicacao": "Filtro em y: filtro com corpo em forma de Y e tela removível para reter sólidos da linha.",
+  "termos": ""
  },
  {
   "id": "q47141",
@@ -2582,7 +2722,8 @@
    "vaso de pressão"
   ],
   "correta": 4,
-  "explicacao": "Vaso de pressão: recipiente projetado para conter fluido sob pressão diferente da atmosférica."
+  "explicacao": "Vaso de pressão: recipiente projetado para conter fluido sob pressão diferente da atmosférica.",
+  "termos": ""
  },
  {
   "id": "q47142",
@@ -2601,7 +2742,8 @@
   ],
   "correta": 1,
   "explicacao": "Tanque de teto flutuante: tanque cujo teto repousa sobre o líquido reduzindo perdas por evaporação.",
-  "imagem": "imagens/PET-q47142.png"
+  "imagem": "imagens/PET-q47142.png",
+  "termos": ""
  },
  {
   "id": "q47143",
@@ -2619,7 +2761,8 @@
    "Vedação de eixo por anéis compressíveis apertados por uma prensa-gaxeta"
   ],
   "correta": 0,
-  "explicacao": "Recheio de coluna: material que promove contato entre fases no interior de uma coluna."
+  "explicacao": "Recheio de coluna: material que promove contato entre fases no interior de uma coluna.",
+  "termos": ""
  },
  {
   "id": "q47144",
@@ -2637,7 +2780,8 @@
    "mancal de rolamento"
   ],
   "correta": 2,
-  "explicacao": "Prato de coluna: bandeja perfurada ou com válvulas onde vapor e líquido entram em contato."
+  "explicacao": "Prato de coluna: bandeja perfurada ou com válvulas onde vapor e líquido entram em contato.",
+  "termos": ""
  },
  {
   "id": "q47145",
@@ -2656,7 +2800,8 @@
   ],
   "correta": 1,
   "explicacao": "Demister: malha que retém gotículas arrastadas pelo gás na saída de um separador.",
-  "imagem": "imagens/PET-q47145.png"
+  "imagem": "imagens/PET-q47145.png",
+  "termos": ""
  },
  {
   "id": "q47146",
@@ -2674,7 +2819,8 @@
    "Máquina dinâmica que eleva a pressão do gás por rotor e difusor"
   ],
   "correta": 3,
-  "explicacao": "Ciclone: separador que usa força centrífuga para retirar sólidos ou gotas de um gás."
+  "explicacao": "Ciclone: separador que usa força centrífuga para retirar sólidos ou gotas de um gás.",
+  "termos": ""
  },
  {
   "id": "q47147",
@@ -2692,7 +2838,8 @@
    "compressor alternativo"
   ],
   "correta": 1,
-  "explicacao": "Ventilador centrífugo: máquina que movimenta gás a baixa pressão por rotor em voluta."
+  "explicacao": "Ventilador centrífugo: máquina que movimenta gás a baixa pressão por rotor em voluta.",
+  "termos": ""
  },
  {
   "id": "q47148",
@@ -2711,7 +2858,8 @@
   ],
   "correta": 0,
   "explicacao": "Redutor de engrenagens: conjunto que reduz a rotação e aumenta o torque transmitido.",
-  "imagem": "imagens/PET-q47148.png"
+  "imagem": "imagens/PET-q47148.png",
+  "termos": ""
  },
  {
   "id": "q47149",
@@ -2729,7 +2877,8 @@
    "Instabilidade com reversão oscilatória do fluxo em compressor dinâmico a baixa vazão"
   ],
   "correta": 3,
-  "explicacao": "Correia de transmissão: elemento flexível que transmite movimento entre polias por atrito."
+  "explicacao": "Correia de transmissão: elemento flexível que transmite movimento entre polias por atrito.",
+  "termos": ""
  },
  {
   "id": "q47150",
@@ -2747,7 +2896,8 @@
    "lubrificação"
   ],
   "correta": 4,
-  "explicacao": "Lubrificação: interposição de filme de óleo ou graxa entre superfícies para reduzir atrito e desgaste."
+  "explicacao": "Lubrificação: interposição de filme de óleo ou graxa entre superfícies para reduzir atrito e desgaste.",
+  "termos": ""
  },
  {
   "id": "q47151",
@@ -2766,7 +2916,8 @@
   ],
   "correta": 3,
   "explicacao": "Análise de vibração: técnica preditiva que detecta defeitos mecânicos pelo espectro vibratório da máquina.",
-  "imagem": "imagens/PET-q47151.png"
+  "imagem": "imagens/PET-q47151.png",
+  "termos": ""
  },
  {
   "id": "q47152",
@@ -2784,7 +2935,8 @@
    "Trocador formado por placas corrugadas que criam canais alternados para os fluidos"
   ],
   "correta": 3,
-  "explicacao": "Termografia: inspeção por imagem infravermelha que revela pontos quentes anormais."
+  "explicacao": "Termografia: inspeção por imagem infravermelha que revela pontos quentes anormais.",
+  "termos": ""
  },
  {
   "id": "q47153",
@@ -2802,7 +2954,8 @@
    "incrustação (fouling)"
   ],
   "correta": 1,
-  "explicacao": "Turbina a vapor: máquina que converte a energia do vapor em rotação de eixo por pás ou palhetas."
+  "explicacao": "Turbina a vapor: máquina que converte a energia do vapor em rotação de eixo por pás ou palhetas.",
+  "termos": ""
  },
  {
   "id": "q47154",
@@ -2821,7 +2974,8 @@
   ],
   "correta": 4,
   "explicacao": "Motor elétrico de indução: motor em que o campo girante do estator induz corrente e torque no rotor.",
-  "imagem": "imagens/PET-q47154.png"
+  "imagem": "imagens/PET-q47154.png",
+  "termos": ""
  },
  {
   "id": "q47155",
@@ -2839,7 +2993,8 @@
    "15,7 kW"
   ],
   "correta": 1,
-  "explicacao": "P = ρ·g·Q·H/η = 1000×9,81×(72/3600)×30/0,75 ÷ 1000 ≈ 7,85 kW."
+  "explicacao": "P = ρ·g·Q·H/η = 1000×9,81×(72/3600)×30/0,75 ÷ 1000 ≈ 7,85 kW.",
+  "termos": ""
  },
  {
   "id": "q47156",
@@ -2857,7 +3012,8 @@
    "13,24 kW"
   ],
   "correta": 2,
-  "explicacao": "P = ρ·g·Q·H/η = 850×9,81×(50/3600)×40/0,7 ÷ 1000 ≈ 6,62 kW."
+  "explicacao": "P = ρ·g·Q·H/η = 850×9,81×(50/3600)×40/0,7 ÷ 1000 ≈ 6,62 kW.",
+  "termos": ""
  },
  {
   "id": "q47157",
@@ -2876,7 +3032,8 @@
   ],
   "correta": 2,
   "explicacao": "P = ρ·g·Q·H/η = 900×9,81×(36/3600)×25/0,8 ÷ 1000 ≈ 2,76 kW.",
-  "imagem": "imagens/PET-q47157.png"
+  "imagem": "imagens/PET-q47157.png",
+  "termos": ""
  },
  {
   "id": "q47158",
@@ -2894,7 +3051,8 @@
    "16,35 kW"
   ],
   "correta": 1,
-  "explicacao": "P = ρ·g·Q·H/η = 1000×9,81×(108/3600)×20/0,72 ÷ 1000 ≈ 8,18 kW."
+  "explicacao": "P = ρ·g·Q·H/η = 1000×9,81×(108/3600)×20/0,72 ÷ 1000 ≈ 8,18 kW.",
+  "termos": ""
  },
  {
   "id": "q47159",
@@ -2912,7 +3070,8 @@
    "6,56 kW"
   ],
   "correta": 4,
-  "explicacao": "P = ρ·g·Q·H/η = 780×9,81×(60/3600)×35/0,68 ÷ 1000 ≈ 6,56 kW."
+  "explicacao": "P = ρ·g·Q·H/η = 780×9,81×(60/3600)×35/0,68 ÷ 1000 ≈ 6,56 kW.",
+  "termos": ""
  },
  {
   "id": "q47160",
@@ -2931,7 +3090,8 @@
   ],
   "correta": 1,
   "explicacao": "P = ρ·g·Q·H/η = 860×9,81×(90/3600)×28/0,75 ÷ 1000 ≈ 7,87 kW.",
-  "imagem": "imagens/PET-q47160.png"
+  "imagem": "imagens/PET-q47160.png",
+  "termos": ""
  },
  {
   "id": "q47161",
@@ -2949,7 +3109,8 @@
    "15,33 kW"
   ],
   "correta": 3,
-  "explicacao": "P = ρ·g·Q·H/η = 1000×9,81×(45/3600)×50/0,8 ÷ 1000 ≈ 7,66 kW."
+  "explicacao": "P = ρ·g·Q·H/η = 1000×9,81×(45/3600)×50/0,8 ÷ 1000 ≈ 7,66 kW.",
+  "termos": ""
  },
  {
   "id": "q47162",
@@ -2967,7 +3128,8 @@
    "9,87 kW"
   ],
   "correta": 3,
-  "explicacao": "P = ρ·g·Q·H/η = 720×9,81×(80/3600)×22/0,7 ÷ 1000 ≈ 4,93 kW."
+  "explicacao": "P = ρ·g·Q·H/η = 720×9,81×(80/3600)×22/0,7 ÷ 1000 ≈ 4,93 kW.",
+  "termos": ""
  },
  {
   "id": "q47163",
@@ -2986,7 +3148,8 @@
   ],
   "correta": 4,
   "explicacao": "F = p·A = 500 kPa × 0,02 m² = 10 kN.",
-  "imagem": "imagens/PET-q47163.png"
+  "imagem": "imagens/PET-q47163.png",
+  "termos": ""
  },
  {
   "id": "q47164",
@@ -3004,7 +3167,8 @@
    "24 kN"
   ],
   "correta": 0,
-  "explicacao": "F = p·A = 800 kPa × 0,015 m² = 12 kN."
+  "explicacao": "F = p·A = 800 kPa × 0,015 m² = 12 kN.",
+  "termos": ""
  },
  {
   "id": "q47165",
@@ -3022,7 +3186,8 @@
    "30 kN"
   ],
   "correta": 0,
-  "explicacao": "F = p·A = 300 kPa × 0,05 m² = 15 kN."
+  "explicacao": "F = p·A = 300 kPa × 0,05 m² = 15 kN.",
+  "termos": ""
  },
  {
   "id": "q47166",
@@ -3041,7 +3206,8 @@
   ],
   "correta": 4,
   "explicacao": "F = p·A = 1200 kPa × 0,01 m² = 12 kN.",
-  "imagem": "imagens/PET-q47166.png"
+  "imagem": "imagens/PET-q47166.png",
+  "termos": ""
  },
  {
   "id": "q47167",
@@ -3059,7 +3225,8 @@
    "36 kN"
   ],
   "correta": 1,
-  "explicacao": "F = p·A = 600 kPa × 0,03 m² = 18 kN."
+  "explicacao": "F = p·A = 600 kPa × 0,03 m² = 18 kN.",
+  "termos": ""
  },
  {
   "id": "q47168",
@@ -3077,7 +3244,8 @@
    "40 kN"
   ],
   "correta": 2,
-  "explicacao": "F = p·A = 250 kPa × 0,08 m² = 20 kN."
+  "explicacao": "F = p·A = 250 kPa × 0,08 m² = 20 kN.",
+  "termos": ""
  },
  {
   "id": "q47169",
@@ -3096,7 +3264,8 @@
   ],
   "correta": 4,
   "explicacao": "T = 9550·P/n = 9550 × 55/1750 ≈ 300 N·m.",
-  "imagem": "imagens/PET-q47169.png"
+  "imagem": "imagens/PET-q47169.png",
+  "termos": ""
  },
  {
   "id": "q47170",
@@ -3114,7 +3283,8 @@
    "164 N·m"
   ],
   "correta": 3,
-  "explicacao": "T = 9550·P/n = 9550 × 30/3500 ≈ 82 N·m."
+  "explicacao": "T = 9550·P/n = 9550 × 30/3500 ≈ 82 N·m.",
+  "termos": ""
  },
  {
   "id": "q47171",
@@ -3132,7 +3302,8 @@
    "1201 N·m"
   ],
   "correta": 2,
-  "explicacao": "T = 9550·P/n = 9550 × 110/1750 ≈ 600 N·m."
+  "explicacao": "T = 9550·P/n = 9550 × 110/1750 ≈ 600 N·m.",
+  "termos": ""
  },
  {
   "id": "q47172",
@@ -3151,7 +3322,8 @@
   ],
   "correta": 4,
   "explicacao": "T = 9550·P/n = 9550 × 75/1160 ≈ 617 N·m.",
-  "imagem": "imagens/PET-q47172.png"
+  "imagem": "imagens/PET-q47172.png",
+  "termos": ""
  },
  {
   "id": "q47173",
@@ -3169,7 +3341,8 @@
    "82 N·m"
   ],
   "correta": 4,
-  "explicacao": "T = 9550·P/n = 9550 × 15/1750 ≈ 82 N·m."
+  "explicacao": "T = 9550·P/n = 9550 × 15/1750 ≈ 82 N·m.",
+  "termos": ""
  },
  {
   "id": "q47174",
@@ -3187,7 +3360,8 @@
    "491 N·m"
   ],
   "correta": 0,
-  "explicacao": "T = 9550·P/n = 9550 × 90/3500 ≈ 246 N·m."
+  "explicacao": "T = 9550·P/n = 9550 × 90/3500 ≈ 246 N·m.",
+  "termos": ""
  },
  {
   "id": "q47175",
@@ -3206,7 +3380,8 @@
   ],
   "correta": 3,
   "explicacao": "n₂ = n₁·D₁/D₂ = 1750 × 100/200 ≈ 875 rpm.",
-  "imagem": "imagens/PET-q47175.png"
+  "imagem": "imagens/PET-q47175.png",
+  "termos": ""
  },
  {
   "id": "q47176",
@@ -3224,7 +3399,8 @@
    "3500 rpm"
   ],
   "correta": 1,
-  "explicacao": "n₂ = n₁·D₁/D₂ = 3500 × 80/160 ≈ 1750 rpm."
+  "explicacao": "n₂ = n₁·D₁/D₂ = 3500 × 80/160 ≈ 1750 rpm.",
+  "termos": ""
  },
  {
   "id": "q47177",
@@ -3242,7 +3418,8 @@
    "3480 rpm"
   ],
   "correta": 0,
-  "explicacao": "n₂ = n₁·D₁/D₂ = 1160 × 150/100 ≈ 1740 rpm."
+  "explicacao": "n₂ = n₁·D₁/D₂ = 1160 × 150/100 ≈ 1740 rpm.",
+  "termos": ""
  },
  {
   "id": "q47178",
@@ -3261,7 +3438,8 @@
   ],
   "correta": 4,
   "explicacao": "n₂ = n₁·D₁/D₂ = 1750 × 120/180 ≈ 1167 rpm.",
-  "imagem": "imagens/PET-q47178.png"
+  "imagem": "imagens/PET-q47178.png",
+  "termos": ""
  },
  {
   "id": "q47179",
@@ -3279,7 +3457,8 @@
    "2400 rpm"
   ],
   "correta": 0,
-  "explicacao": "n₂ = n₁·D₁/D₂ = 900 × 200/150 ≈ 1200 rpm."
+  "explicacao": "n₂ = n₁·D₁/D₂ = 900 × 200/150 ≈ 1200 rpm.",
+  "termos": ""
  },
  {
   "id": "q47180",
@@ -3297,7 +3476,8 @@
    "1933 rpm"
   ],
   "correta": 1,
-  "explicacao": "n₂ = n₁·D₁/D₂ = 1450 × 90/135 ≈ 967 rpm."
+  "explicacao": "n₂ = n₁·D₁/D₂ = 1450 × 90/135 ≈ 967 rpm.",
+  "termos": ""
  },
  {
   "id": "q47181",
@@ -3316,7 +3496,8 @@
   ],
   "correta": 1,
   "explicacao": "Q = U·A·ΔT = 500 × 20 × 30 ÷ 1000 = 300 kW.",
-  "imagem": "imagens/PET-q47181.png"
+  "imagem": "imagens/PET-q47181.png",
+  "termos": ""
  },
  {
   "id": "q47182",
@@ -3334,7 +3515,8 @@
    "700 kW"
   ],
   "correta": 0,
-  "explicacao": "Q = U·A·ΔT = 350 × 40 × 25 ÷ 1000 = 350 kW."
+  "explicacao": "Q = U·A·ΔT = 350 × 40 × 25 ÷ 1000 = 350 kW.",
+  "termos": ""
  },
  {
   "id": "q47183",
@@ -3352,7 +3534,8 @@
    "640 kW"
   ],
   "correta": 2,
-  "explicacao": "Q = U·A·ΔT = 800 × 10 × 40 ÷ 1000 = 320 kW."
+  "explicacao": "Q = U·A·ΔT = 800 × 10 × 40 ÷ 1000 = 320 kW.",
+  "termos": ""
  },
  {
   "id": "q47184",
@@ -3371,7 +3554,8 @@
   ],
   "correta": 0,
   "explicacao": "Q = U·A·ΔT = 250 × 60 × 20 ÷ 1000 = 300 kW.",
-  "imagem": "imagens/PET-q47184.png"
+  "imagem": "imagens/PET-q47184.png",
+  "termos": ""
  },
  {
   "id": "q47185",
@@ -3389,7 +3573,8 @@
    "630 kW"
   ],
   "correta": 0,
-  "explicacao": "Q = U·A·ΔT = 600 × 15 × 35 ÷ 1000 = 315 kW."
+  "explicacao": "Q = U·A·ΔT = 600 × 15 × 35 ÷ 1000 = 315 kW.",
+  "termos": ""
  },
  {
   "id": "q47186",
@@ -3407,7 +3592,8 @@
    "378 kW"
   ],
   "correta": 4,
-  "explicacao": "Q = U·A·ΔT = 450 × 30 × 28 ÷ 1000 = 378 kW."
+  "explicacao": "Q = U·A·ΔT = 450 × 30 × 28 ÷ 1000 = 378 kW.",
+  "termos": ""
  },
  {
   "id": "q47187",
@@ -3426,7 +3612,8 @@
   ],
   "correta": 4,
   "explicacao": "Q = U·A·ΔT = 300 × 50 × 22 ÷ 1000 = 330 kW.",
-  "imagem": "imagens/PET-q47187.png"
+  "imagem": "imagens/PET-q47187.png",
+  "termos": ""
  },
  {
   "id": "q47188",
@@ -3444,7 +3631,8 @@
    "400000"
   ],
   "correta": 2,
-  "explicacao": "Re = ρ·v·D/μ = 1000×2×0,1/0,001 = 200000."
+  "explicacao": "Re = ρ·v·D/μ = 1000×2×0,1/0,001 = 200000.",
+  "termos": ""
  },
  {
   "id": "q47189",
@@ -3462,7 +3650,8 @@
    "76500"
   ],
   "correta": 3,
-  "explicacao": "Re = ρ·v·D/μ = 850×1,5×0,15/0,005 = 38250."
+  "explicacao": "Re = ρ·v·D/μ = 850×1,5×0,15/0,005 = 38250.",
+  "termos": ""
  },
  {
   "id": "q47190",
@@ -3481,7 +3670,8 @@
   ],
   "correta": 1,
   "explicacao": "Re = ρ·v·D/μ = 900×3×0,08/0,002 = 108000.",
-  "imagem": "imagens/PET-q47190.png"
+  "imagem": "imagens/PET-q47190.png",
+  "termos": ""
  },
  {
   "id": "q47191",
@@ -3499,7 +3689,8 @@
    "400000"
   ],
   "correta": 3,
-  "explicacao": "Re = ρ·v·D/μ = 1000×1×0,2/0,001 = 200000."
+  "explicacao": "Re = ρ·v·D/μ = 1000×1×0,2/0,001 = 200000.",
+  "termos": ""
  },
  {
   "id": "q47192",
@@ -3517,7 +3708,8 @@
    "97500"
   ],
   "correta": 1,
-  "explicacao": "Re = ρ·v·D/μ = 780×2,5×0,1/0,004 = 48750."
+  "explicacao": "Re = ρ·v·D/μ = 780×2,5×0,1/0,004 = 48750.",
+  "termos": ""
  },
  {
   "id": "q47193",
@@ -3536,7 +3728,8 @@
   ],
   "correta": 2,
   "explicacao": "Re = ρ·v·D/μ = 860×0,8×0,25/0,01 = 17200.",
-  "imagem": "imagens/PET-q47193.png"
+  "imagem": "imagens/PET-q47193.png",
+  "termos": ""
  },
  {
   "id": "q47194",
@@ -3554,7 +3747,8 @@
    "8"
   ],
   "correta": 2,
-  "explicacao": "r = p₂/p₁ = 400/100 = 4."
+  "explicacao": "r = p₂/p₁ = 400/100 = 4.",
+  "termos": ""
  },
  {
   "id": "q47195",
@@ -3572,7 +3766,8 @@
    "10"
   ],
   "correta": 3,
-  "explicacao": "r = p₂/p₁ = 600/120 = 5."
+  "explicacao": "r = p₂/p₁ = 600/120 = 5.",
+  "termos": ""
  },
  {
   "id": "q47196",
@@ -3591,7 +3786,8 @@
   ],
   "correta": 3,
   "explicacao": "r = p₂/p₁ = 450/90 = 5.",
-  "imagem": "imagens/PET-q47196.png"
+  "imagem": "imagens/PET-q47196.png",
+  "termos": ""
  },
  {
   "id": "q47197",
@@ -3609,7 +3805,8 @@
    "12"
   ],
   "correta": 1,
-  "explicacao": "r = p₂/p₁ = 900/150 = 6."
+  "explicacao": "r = p₂/p₁ = 900/150 = 6.",
+  "termos": ""
  },
  {
   "id": "q47198",
@@ -3627,7 +3824,8 @@
    "8"
   ],
   "correta": 0,
-  "explicacao": "r = p₂/p₁ = 320/80 = 4."
+  "explicacao": "r = p₂/p₁ = 320/80 = 4.",
+  "termos": ""
  },
  {
   "id": "q47199",
@@ -3646,7 +3844,8 @@
   ],
   "correta": 1,
   "explicacao": "Δp₂ = Δp₁·(v₂/v₁)² = 20 × (2/1)² = 80 kPa.",
-  "imagem": "imagens/PET-q47199.png"
+  "imagem": "imagens/PET-q47199.png",
+  "termos": ""
  },
  {
   "id": "q47200",
@@ -3664,7 +3863,8 @@
    "67,5 kPa"
   ],
   "correta": 2,
-  "explicacao": "Δp₂ = Δp₁·(v₂/v₁)² = 15 × (3/2)² = 33,75 kPa."
+  "explicacao": "Δp₂ = Δp₁·(v₂/v₁)² = 15 × (3/2)² = 33,75 kPa.",
+  "termos": ""
  },
  {
   "id": "q47201",
@@ -3682,7 +3882,8 @@
    "240 kPa"
   ],
   "correta": 0,
-  "explicacao": "Δp₂ = Δp₁·(v₂/v₁)² = 30 × (3/1,5)² = 120 kPa."
+  "explicacao": "Δp₂ = Δp₁·(v₂/v₁)² = 30 × (3/1,5)² = 120 kPa.",
+  "termos": ""
  },
  {
   "id": "q47202",
@@ -3701,7 +3902,8 @@
   ],
   "correta": 3,
   "explicacao": "Δp₂ = Δp₁·(v₂/v₁)² = 12 × (2,5/1)² = 75 kPa.",
-  "imagem": "imagens/PET-q47202.png"
+  "imagem": "imagens/PET-q47202.png",
+  "termos": ""
  },
  {
   "id": "q47203",
@@ -3719,7 +3921,8 @@
    "200 kPa"
   ],
   "correta": 0,
-  "explicacao": "Δp₂ = Δp₁·(v₂/v₁)² = 25 × (4/2)² = 100 kPa."
+  "explicacao": "Δp₂ = Δp₁·(v₂/v₁)² = 25 × (4/2)² = 100 kPa.",
+  "termos": ""
  },
  {
   "id": "q47204",
@@ -3737,7 +3940,8 @@
    "72 kPa"
   ],
   "correta": 4,
-  "explicacao": "Δp₂ = Δp₁·(v₂/v₁)² = 18 × (2,4/1,2)² = 72 kPa."
+  "explicacao": "Δp₂ = Δp₁·(v₂/v₁)² = 18 × (2,4/1,2)² = 72 kPa.",
+  "termos": ""
  },
  {
   "id": "q47205",
@@ -3756,7 +3960,8 @@
   ],
   "correta": 0,
   "explicacao": "t = 2 × 500/(2 × 100) = 5 mm.",
-  "imagem": "imagens/PET-q47205.png"
+  "imagem": "imagens/PET-q47205.png",
+  "termos": ""
  },
  {
   "id": "q47206",
@@ -3774,7 +3979,8 @@
    "5 mm"
   ],
   "correta": 0,
-  "explicacao": "t = 1,5 × 400/(2 × 120) = 2,5 mm."
+  "explicacao": "t = 1,5 × 400/(2 × 120) = 2,5 mm.",
+  "termos": ""
  },
  {
   "id": "q47207",
@@ -3792,7 +3998,8 @@
    "12 mm"
   ],
   "correta": 3,
-  "explicacao": "t = 3 × 600/(2 × 150) = 6 mm."
+  "explicacao": "t = 3 × 600/(2 × 150) = 6 mm.",
+  "termos": ""
  },
  {
   "id": "q47208",
@@ -3811,7 +4018,8 @@
   ],
   "correta": 2,
   "explicacao": "t = 1 × 300/(2 × 100) = 1,5 mm.",
-  "imagem": "imagens/PET-q47208.png"
+  "imagem": "imagens/PET-q47208.png",
+  "termos": ""
  },
  {
   "id": "q47209",
@@ -3829,7 +4037,8 @@
    "16 mm"
   ],
   "correta": 0,
-  "explicacao": "t = 2,5 × 800/(2 × 125) = 8 mm."
+  "explicacao": "t = 2,5 × 800/(2 × 125) = 8 mm.",
+  "termos": ""
  },
  {
   "id": "q47210",
@@ -3847,11 +4056,12 @@
    "5 mm"
   ],
   "correta": 4,
-  "explicacao": "t = 4 × 350/(2 × 140) = 5 mm."
+  "explicacao": "t = 4 × 350/(2 × 140) = 5 mm.",
+  "termos": ""
  },
  {
   "id": "q47211",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Proteção",
   "concursos": [
    "petrobras"
@@ -3866,11 +4076,12 @@
   ],
   "correta": 1,
   "explicacao": "Equipamento de proteção individual (epi): dispositivo de uso pessoal destinado a proteger o trabalhador de riscos ocupacionais.",
-  "imagem": "imagens/PET-q47211.png"
+  "imagem": "imagens/PET-q47211.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47212",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Proteção",
   "concursos": [
    "petrobras"
@@ -3884,11 +4095,12 @@
    "Fogo em materiais sólidos comuns, como madeira, papel e tecido"
   ],
   "correta": 2,
-  "explicacao": "Equipamento de proteção coletiva (epc): medida ou dispositivo que protege simultaneamente todos os trabalhadores expostos."
+  "explicacao": "Equipamento de proteção coletiva (epc): medida ou dispositivo que protege simultaneamente todos os trabalhadores expostos.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47213",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Análise de risco",
   "concursos": [
    "petrobras"
@@ -3902,11 +4114,12 @@
    "Estudo prévio que identifica perigos, causas, consequências e medidas de controle de uma tarefa"
   ],
   "correta": 4,
-  "explicacao": "Análise preliminar de riscos (apr): estudo prévio que identifica perigos, causas, consequências e medidas de controle de uma tarefa."
+  "explicacao": "Análise preliminar de riscos (apr): estudo prévio que identifica perigos, causas, consequências e medidas de controle de uma tarefa.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47214",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Permissões",
   "concursos": [
    "petrobras"
@@ -3921,11 +4134,12 @@
   ],
   "correta": 3,
   "explicacao": "Permissão de trabalho (pt): autorização formal, com condições e prazos, para executar serviço de risco controlado.",
-  "imagem": "imagens/PET-q47214.png"
+  "imagem": "imagens/PET-q47214.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47215",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Bloqueio",
   "concursos": [
    "petrobras"
@@ -3939,11 +4153,12 @@
    "Fogo em metais combustíveis, como magnésio e titânio"
   ],
   "correta": 1,
-  "explicacao": "Bloqueio e etiquetagem (loto): isolamento de fontes de energia com trava e etiqueta antes de intervir no equipamento."
+  "explicacao": "Bloqueio e etiquetagem (loto): isolamento de fontes de energia com trava e etiqueta antes de intervir no equipamento.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47216",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Trabalhos especiais",
   "concursos": [
    "petrobras"
@@ -3957,11 +4172,12 @@
    "Área não projetada para ocupação contínua, com entrada e saída limitadas e risco atmosférico"
   ],
   "correta": 4,
-  "explicacao": "Espaço confinado: área não projetada para ocupação contínua, com entrada e saída limitadas e risco atmosférico."
+  "explicacao": "Espaço confinado: área não projetada para ocupação contínua, com entrada e saída limitadas e risco atmosférico.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47217",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Trabalhos especiais",
   "concursos": [
    "petrobras"
@@ -3976,11 +4192,12 @@
   ],
   "correta": 2,
   "explicacao": "Trabalho em altura: atividade executada acima do nível de referência com risco de queda.",
-  "imagem": "imagens/PET-q47217.png"
+  "imagem": "imagens/PET-q47217.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47218",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Normas",
   "concursos": [
    "petrobras"
@@ -3994,11 +4211,12 @@
    "Agente que forma manta sobre líquido inflamável, abafando e resfriando"
   ],
   "correta": 3,
-  "explicacao": "Nr-20: norma regulamentadora sobre segurança com líquidos combustíveis e inflamáveis."
+  "explicacao": "Nr-20: norma regulamentadora sobre segurança com líquidos combustíveis e inflamáveis.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47219",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Normas",
   "concursos": [
    "petrobras"
@@ -4012,11 +4230,12 @@
    "Gás tóxico de odor de ovo podre que pode paralisar o olfato em altas concentrações"
   ],
   "correta": 1,
-  "explicacao": "Nr-13: norma regulamentadora sobre caldeiras, vasos de pressão, tubulações e tanques metálicos."
+  "explicacao": "Nr-13: norma regulamentadora sobre caldeiras, vasos de pressão, tubulações e tanques metálicos.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47220",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Normas",
   "concursos": [
    "petrobras"
@@ -4031,11 +4250,12 @@
   ],
   "correta": 2,
   "explicacao": "Nr-10: norma regulamentadora sobre segurança em instalações e serviços em eletricidade.",
-  "imagem": "imagens/PET-q47220.png"
+  "imagem": "imagens/PET-q47220.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47221",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Normas",
   "concursos": [
    "petrobras"
@@ -4049,11 +4269,12 @@
    "Som indesejado capaz de causar perda auditiva conforme intensidade e tempo de exposição"
   ],
   "correta": 2,
-  "explicacao": "Nr-33: norma regulamentadora sobre segurança e saúde em espaços confinados."
+  "explicacao": "Nr-33: norma regulamentadora sobre segurança e saúde em espaços confinados.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47222",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Normas",
   "concursos": [
    "petrobras"
@@ -4067,11 +4288,12 @@
    "Norma regulamentadora sobre trabalho em altura"
   ],
   "correta": 4,
-  "explicacao": "Nr-35: norma regulamentadora sobre trabalho em altura."
+  "explicacao": "Nr-35: norma regulamentadora sobre trabalho em altura.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47223",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Normas",
   "concursos": [
    "petrobras"
@@ -4086,11 +4308,12 @@
   ],
   "correta": 4,
   "explicacao": "Nr-6: norma regulamentadora sobre equipamentos de proteção individual.",
-  "imagem": "imagens/PET-q47223.png"
+  "imagem": "imagens/PET-q47223.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47224",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Organização",
   "concursos": [
    "petrobras"
@@ -4104,11 +4327,12 @@
    "Conjunto de cores, placas e símbolos que alertam e orientam sobre riscos"
   ],
   "correta": 0,
-  "explicacao": "Cipa: comissão interna de prevenção de acidentes e de assédio, com representantes de empregados e empregador."
+  "explicacao": "Cipa: comissão interna de prevenção de acidentes e de assédio, com representantes de empregados e empregador.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47225",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Gestão",
   "concursos": [
    "petrobras"
@@ -4122,11 +4346,12 @@
    "Documento com perigos, manuseio, armazenamento e emergência de um produto químico"
   ],
   "correta": 3,
-  "explicacao": "Programa de gerenciamento de riscos (pgr): programa que inventaria riscos ocupacionais e define plano de ação de controle."
+  "explicacao": "Programa de gerenciamento de riscos (pgr): programa que inventaria riscos ocupacionais e define plano de ação de controle.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47226",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Saúde",
   "concursos": [
    "petrobras"
@@ -4141,11 +4366,12 @@
   ],
   "correta": 3,
   "explicacao": "Pcmso: programa de controle médico de saúde ocupacional, com exames e monitoramento dos trabalhadores.",
-  "imagem": "imagens/PET-q47226.png"
+  "imagem": "imagens/PET-q47226.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47227",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Inflamáveis",
   "concursos": [
    "petrobras"
@@ -4159,11 +4385,12 @@
    "Ligação intencional à terra para escoar correntes e cargas com segurança"
   ],
   "correta": 1,
-  "explicacao": "Limite inferior de explosividade (lie): menor concentração de vapor inflamável no ar capaz de propagar chama."
+  "explicacao": "Limite inferior de explosividade (lie): menor concentração de vapor inflamável no ar capaz de propagar chama.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47228",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Inflamáveis",
   "concursos": [
    "petrobras"
@@ -4177,11 +4404,12 @@
    "Acúmulo de cargas elétricas por atrito ou fluxo, capaz de gerar faísca"
   ],
   "correta": 3,
-  "explicacao": "Limite superior de explosividade (lse): maior concentração de vapor inflamável no ar capaz de propagar chama."
+  "explicacao": "Limite superior de explosividade (lse): maior concentração de vapor inflamável no ar capaz de propagar chama.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47229",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Inflamáveis",
   "concursos": [
    "petrobras"
@@ -4196,11 +4424,12 @@
   ],
   "correta": 3,
   "explicacao": "Ponto de fulgor: menor temperatura em que um líquido libera vapor suficiente para inflamar com fonte de ignição.",
-  "imagem": "imagens/PET-q47229.png"
+  "imagem": "imagens/PET-q47229.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47230",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Inflamáveis",
   "concursos": [
    "petrobras"
@@ -4214,11 +4443,12 @@
    "Mureta ao redor de tanques que confina o produto em caso de vazamento"
   ],
   "correta": 2,
-  "explicacao": "Temperatura de autoignição: menor temperatura em que uma substância inflama espontaneamente sem fonte externa."
+  "explicacao": "Temperatura de autoignição: menor temperatura em que uma substância inflama espontaneamente sem fonte externa.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47231",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Incêndio",
   "concursos": [
    "petrobras"
@@ -4232,11 +4462,12 @@
    "Sistema que queima com segurança gases excedentes ou de alívio da planta"
   ],
   "correta": 0,
-  "explicacao": "Incêndio classe a: fogo em materiais sólidos comuns, como madeira, papel e tecido."
+  "explicacao": "Incêndio classe a: fogo em materiais sólidos comuns, como madeira, papel e tecido.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47232",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Incêndio",
   "concursos": [
    "petrobras"
@@ -4251,11 +4482,12 @@
   ],
   "correta": 0,
   "explicacao": "Incêndio classe b: fogo em líquidos e gases inflamáveis, como gasolina e GLP.",
-  "imagem": "imagens/PET-q47232.png"
+  "imagem": "imagens/PET-q47232.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47233",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Incêndio",
   "concursos": [
    "petrobras"
@@ -4269,11 +4501,12 @@
    "Lógica automática que impede operação fora de condições seguras"
   ],
   "correta": 1,
-  "explicacao": "Incêndio classe c: fogo em equipamentos elétricos energizados."
+  "explicacao": "Incêndio classe c: fogo em equipamentos elétricos energizados.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47234",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Incêndio",
   "concursos": [
    "petrobras"
@@ -4287,11 +4520,12 @@
    "Fogo em metais combustíveis, como magnésio e titânio"
   ],
   "correta": 4,
-  "explicacao": "Incêndio classe d: fogo em metais combustíveis, como magnésio e titânio."
+  "explicacao": "Incêndio classe d: fogo em metais combustíveis, como magnésio e titânio.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47235",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Incêndio",
   "concursos": [
    "petrobras"
@@ -4306,11 +4540,12 @@
   ],
   "correta": 4,
   "explicacao": "Extintor de co₂: extintor que abafa o fogo deslocando o oxigênio, sem deixar resíduo.",
-  "imagem": "imagens/PET-q47235.png"
+  "imagem": "imagens/PET-q47235.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47236",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Incêndio",
   "concursos": [
    "petrobras"
@@ -4324,11 +4559,12 @@
    "Extintor que interrompe a reação em cadeia da chama com pó fino"
   ],
   "correta": 4,
-  "explicacao": "Extintor de pó químico seco: extintor que interrompe a reação em cadeia da chama com pó fino."
+  "explicacao": "Extintor de pó químico seco: extintor que interrompe a reação em cadeia da chama com pó fino.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47237",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Incêndio",
   "concursos": [
    "petrobras"
@@ -4342,11 +4578,12 @@
    "Análise estruturada para encontrar causas e evitar recorrência de um evento"
   ],
   "correta": 1,
-  "explicacao": "Espuma mecânica: agente que forma manta sobre líquido inflamável, abafando e resfriando."
+  "explicacao": "Espuma mecânica: agente que forma manta sobre líquido inflamável, abafando e resfriando.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47238",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Agentes químicos",
   "concursos": [
    "petrobras"
@@ -4361,11 +4598,12 @@
   ],
   "correta": 3,
   "explicacao": "Sulfeto de hidrogênio (h₂s): gás tóxico de odor de ovo podre que pode paralisar o olfato em altas concentrações.",
-  "imagem": "imagens/PET-q47238.png"
+  "imagem": "imagens/PET-q47238.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47239",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Agentes químicos",
   "concursos": [
    "petrobras"
@@ -4379,11 +4617,12 @@
    "Atmosfera que ameaça a vida ou causa dano irreversível em curta exposição"
   ],
   "correta": 3,
-  "explicacao": "Benzeno: hidrocarboneto aromático cancerígeno presente em correntes de refino e gasolina."
+  "explicacao": "Benzeno: hidrocarboneto aromático cancerígeno presente em correntes de refino e gasolina.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47240",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Agentes físicos",
   "concursos": [
    "petrobras"
@@ -4397,11 +4636,12 @@
    "Instrumento que mede concentração de gases e alarma em níveis perigosos"
   ],
   "correta": 0,
-  "explicacao": "Ruído ocupacional: som indesejado capaz de causar perda auditiva conforme intensidade e tempo de exposição."
+  "explicacao": "Ruído ocupacional: som indesejado capaz de causar perda auditiva conforme intensidade e tempo de exposição.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47241",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Agentes físicos",
   "concursos": [
    "petrobras"
@@ -4416,11 +4656,12 @@
   ],
   "correta": 2,
   "explicacao": "Estresse térmico: carga de calor sobre o corpo vinda do ambiente e do esforço físico.",
-  "imagem": "imagens/PET-q47241.png"
+  "imagem": "imagens/PET-q47241.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47242",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ergonomia",
   "concursos": [
    "petrobras"
@@ -4434,11 +4675,12 @@
    "Direito de interromper tarefa com risco grave e iminente sem punição"
   ],
   "correta": 3,
-  "explicacao": "Ergonomia: adaptação das condições de trabalho às características físicas e mentais do trabalhador."
+  "explicacao": "Ergonomia: adaptação das condições de trabalho às características físicas e mentais do trabalhador.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47243",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Sinalização",
   "concursos": [
    "petrobras"
@@ -4452,11 +4694,12 @@
    "Conversa breve antes do trabalho sobre riscos e cuidados da tarefa"
   ],
   "correta": 2,
-  "explicacao": "Sinalização de segurança: conjunto de cores, placas e símbolos que alertam e orientam sobre riscos."
+  "explicacao": "Sinalização de segurança: conjunto de cores, placas e símbolos que alertam e orientam sobre riscos.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47244",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Produtos químicos",
   "concursos": [
    "petrobras"
@@ -4471,11 +4714,12 @@
   ],
   "correta": 1,
   "explicacao": "Ficha de dados de segurança (fds): documento com perigos, manuseio, armazenamento e emergência de um produto químico.",
-  "imagem": "imagens/PET-q47244.png"
+  "imagem": "imagens/PET-q47244.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47245",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Áreas classificadas",
   "concursos": [
    "petrobras"
@@ -4489,11 +4733,12 @@
    "Local com probabilidade de atmosfera explosiva que exige equipamentos adequados"
   ],
   "correta": 4,
-  "explicacao": "Área classificada: local com probabilidade de atmosfera explosiva que exige equipamentos adequados."
+  "explicacao": "Área classificada: local com probabilidade de atmosfera explosiva que exige equipamentos adequados.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47246",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Eletricidade",
   "concursos": [
    "petrobras"
@@ -4507,11 +4752,12 @@
    "Medição de oxigênio e gases antes e durante trabalho em espaço confinado"
   ],
   "correta": 1,
-  "explicacao": "Aterramento: ligação intencional à terra para escoar correntes e cargas com segurança."
+  "explicacao": "Aterramento: ligação intencional à terra para escoar correntes e cargas com segurança.",
+  "termos": "Eletricidade básica Física: eletricidade NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47247",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Eletricidade",
   "concursos": [
    "petrobras"
@@ -4526,11 +4772,12 @@
   ],
   "correta": 2,
   "explicacao": "Eletricidade estática: acúmulo de cargas elétricas por atrito ou fluxo, capaz de gerar faísca.",
-  "imagem": "imagens/PET-q47247.png"
+  "imagem": "imagens/PET-q47247.png",
+  "termos": "Eletricidade básica Física: eletricidade NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47248",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Contenção",
   "concursos": [
    "petrobras"
@@ -4544,11 +4791,12 @@
    "Medida ou dispositivo que protege simultaneamente todos os trabalhadores expostos"
   ],
   "correta": 0,
-  "explicacao": "Contenção secundária: barreira ou bacia que retém vazamento de tanque ou equipamento."
+  "explicacao": "Contenção secundária: barreira ou bacia que retém vazamento de tanque ou equipamento.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47249",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Contenção",
   "concursos": [
    "petrobras"
@@ -4562,11 +4810,12 @@
    "Estudo prévio que identifica perigos, causas, consequências e medidas de controle de uma tarefa"
   ],
   "correta": 3,
-  "explicacao": "Dique de contenção: mureta ao redor de tanques que confina o produto em caso de vazamento."
+  "explicacao": "Dique de contenção: mureta ao redor de tanques que confina o produto em caso de vazamento.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47250",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Sistemas de segurança",
   "concursos": [
    "petrobras"
@@ -4581,11 +4830,12 @@
   ],
   "correta": 0,
   "explicacao": "Flare: sistema que queima com segurança gases excedentes ou de alívio da planta.",
-  "imagem": "imagens/PET-q47250.png"
+  "imagem": "imagens/PET-q47250.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47251",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Sistemas de segurança",
   "concursos": [
    "petrobras"
@@ -4599,11 +4849,12 @@
    "Isolamento de fontes de energia com trava e etiqueta antes de intervir no equipamento"
   ],
   "correta": 1,
-  "explicacao": "Parada de emergência (esd): sistema que desliga a planta ou parte dela ao detectar condição perigosa."
+  "explicacao": "Parada de emergência (esd): sistema que desliga a planta ou parte dela ao detectar condição perigosa.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47252",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Sistemas de segurança",
   "concursos": [
    "petrobras"
@@ -4617,11 +4868,12 @@
    "Área não projetada para ocupação contínua, com entrada e saída limitadas e risco atmosférico"
   ],
   "correta": 2,
-  "explicacao": "Intertravamento: lógica automática que impede operação fora de condições seguras."
+  "explicacao": "Intertravamento: lógica automática que impede operação fora de condições seguras.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47253",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Análise de risco",
   "concursos": [
    "petrobras"
@@ -4636,11 +4888,12 @@
   ],
   "correta": 4,
   "explicacao": "Hazop: estudo sistemático de desvios de processo por palavras-guia e suas consequências.",
-  "imagem": "imagens/PET-q47253.png"
+  "imagem": "imagens/PET-q47253.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47254",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Análise de risco",
   "concursos": [
    "petrobras"
@@ -4654,11 +4907,12 @@
    "Norma regulamentadora sobre segurança com líquidos combustíveis e inflamáveis"
   ],
   "correta": 2,
-  "explicacao": "Gestão de mudança (moc): processo formal de avaliar riscos antes de alterar processo, equipamento ou procedimento."
+  "explicacao": "Gestão de mudança (moc): processo formal de avaliar riscos antes de alterar processo, equipamento ou procedimento.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47255",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Incidentes",
   "concursos": [
    "petrobras"
@@ -4672,11 +4926,12 @@
    "Norma regulamentadora sobre caldeiras, vasos de pressão, tubulações e tanques metálicos"
   ],
   "correta": 1,
-  "explicacao": "Quase acidente: evento que poderia ter causado dano, mas não causou, e serve de alerta."
+  "explicacao": "Quase acidente: evento que poderia ter causado dano, mas não causou, e serve de alerta.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47256",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Incidentes",
   "concursos": [
    "petrobras"
@@ -4691,11 +4946,12 @@
   ],
   "correta": 2,
   "explicacao": "Investigação de incidente: análise estruturada para encontrar causas e evitar recorrência de um evento.",
-  "imagem": "imagens/PET-q47256.png"
+  "imagem": "imagens/PET-q47256.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47257",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Permissões",
   "concursos": [
    "petrobras"
@@ -4709,11 +4965,12 @@
    "Norma regulamentadora sobre segurança e saúde em espaços confinados"
   ],
   "correta": 2,
-  "explicacao": "Trabalho a quente: serviço com chama, faísca ou calor capaz de inflamar materiais próximos."
+  "explicacao": "Trabalho a quente: serviço com chama, faísca ou calor capaz de inflamar materiais próximos.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47258",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Atmosferas",
   "concursos": [
    "petrobras"
@@ -4727,11 +4984,12 @@
    "Norma regulamentadora sobre trabalho em altura"
   ],
   "correta": 1,
-  "explicacao": "Atmosfera imediatamente perigosa à vida ou à saúde (ipvs): atmosfera que ameaça a vida ou causa dano irreversível em curta exposição."
+  "explicacao": "Atmosfera imediatamente perigosa à vida ou à saúde (ipvs): atmosfera que ameaça a vida ou causa dano irreversível em curta exposição.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47259",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Monitoramento",
   "concursos": [
    "petrobras"
@@ -4746,11 +5004,12 @@
   ],
   "correta": 4,
   "explicacao": "Detector de gás: instrumento que mede concentração de gases e alarma em níveis perigosos.",
-  "imagem": "imagens/PET-q47259.png"
+  "imagem": "imagens/PET-q47259.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47260",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ventilação",
   "concursos": [
    "petrobras"
@@ -4764,11 +5023,12 @@
    "Remoção mecânica do ar contaminado para diluir ou capturar poluentes"
   ],
   "correta": 4,
-  "explicacao": "Ventilação exaustora: remoção mecânica do ar contaminado para diluir ou capturar poluentes."
+  "explicacao": "Ventilação exaustora: remoção mecânica do ar contaminado para diluir ou capturar poluentes.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47261",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Direitos",
   "concursos": [
    "petrobras"
@@ -4782,11 +5042,12 @@
    "Programa que inventaria riscos ocupacionais e define plano de ação de controle"
   ],
   "correta": 3,
-  "explicacao": "Direito de recusa: direito de interromper tarefa com risco grave e iminente sem punição."
+  "explicacao": "Direito de recusa: direito de interromper tarefa com risco grave e iminente sem punição.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47262",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Prevenção",
   "concursos": [
    "petrobras"
@@ -4801,11 +5062,12 @@
   ],
   "correta": 4,
   "explicacao": "Diálogo diário de segurança (dds): conversa breve antes do trabalho sobre riscos e cuidados da tarefa.",
-  "imagem": "imagens/PET-q47262.png"
+  "imagem": "imagens/PET-q47262.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47263",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Prevenção",
   "concursos": [
    "petrobras"
@@ -4819,11 +5081,12 @@
    "Menor concentração de vapor inflamável no ar capaz de propagar chama"
   ],
   "correta": 1,
-  "explicacao": "Mapa de riscos: representação gráfica dos riscos de cada setor sobre a planta do local."
+  "explicacao": "Mapa de riscos: representação gráfica dos riscos de cada setor sobre a planta do local.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47264",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Isolamento",
   "concursos": [
    "petrobras"
@@ -4837,11 +5100,12 @@
    "Maior concentração de vapor inflamável no ar capaz de propagar chama"
   ],
   "correta": 1,
-  "explicacao": "Isolamento de energia: separação física das fontes de energia de um equipamento para intervenção segura."
+  "explicacao": "Isolamento de energia: separação física das fontes de energia de um equipamento para intervenção segura.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47265",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Atmosferas",
   "concursos": [
    "petrobras"
@@ -4856,11 +5120,12 @@
   ],
   "correta": 3,
   "explicacao": "Teste de atmosfera: medição de oxigênio e gases antes e durante trabalho em espaço confinado.",
-  "imagem": "imagens/PET-q47265.png"
+  "imagem": "imagens/PET-q47265.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47266",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Inflamáveis",
   "concursos": [
    "petrobras"
@@ -4874,11 +5139,12 @@
    "100 % do LIE"
   ],
   "correta": 1,
-  "explicacao": "%LIE = 0,5/1 × 100 = 50% do LIE."
+  "explicacao": "%LIE = 0,5/1 × 100 = 50% do LIE.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47267",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Inflamáveis",
   "concursos": [
    "petrobras"
@@ -4892,11 +5158,12 @@
    "50 % do LIE"
   ],
   "correta": 1,
-  "explicacao": "%LIE = 0,3/1,2 × 100 = 25% do LIE."
+  "explicacao": "%LIE = 0,3/1,2 × 100 = 25% do LIE.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47268",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Inflamáveis",
   "concursos": [
    "petrobras"
@@ -4911,11 +5178,12 @@
   ],
   "correta": 2,
   "explicacao": "%LIE = 0,8/2 × 100 = 40% do LIE.",
-  "imagem": "imagens/PET-q47268.png"
+  "imagem": "imagens/PET-q47268.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47269",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Inflamáveis",
   "concursos": [
    "petrobras"
@@ -4929,11 +5197,12 @@
    "25 % do LIE"
   ],
   "correta": 4,
-  "explicacao": "%LIE = 0,25/1 × 100 = 25% do LIE."
+  "explicacao": "%LIE = 0,25/1 × 100 = 25% do LIE.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47270",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Inflamáveis",
   "concursos": [
    "petrobras"
@@ -4947,11 +5216,12 @@
    "80 % do LIE"
   ],
   "correta": 3,
-  "explicacao": "%LIE = 0,6/1,5 × 100 = 40% do LIE."
+  "explicacao": "%LIE = 0,6/1,5 × 100 = 40% do LIE.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47271",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Inflamáveis",
   "concursos": [
    "petrobras"
@@ -4966,11 +5236,12 @@
   ],
   "correta": 3,
   "explicacao": "%LIE = 1/2,5 × 100 = 40% do LIE.",
-  "imagem": "imagens/PET-q47271.png"
+  "imagem": "imagens/PET-q47271.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47272",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Inflamáveis",
   "concursos": [
    "petrobras"
@@ -4984,11 +5255,12 @@
    "50 % do LIE"
   ],
   "correta": 2,
-  "explicacao": "%LIE = 0,4/1,6 × 100 = 25% do LIE."
+  "explicacao": "%LIE = 0,4/1,6 × 100 = 25% do LIE.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47273",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ventilação",
   "concursos": [
    "petrobras"
@@ -5002,11 +5274,12 @@
    "12 renovações/h"
   ],
   "correta": 2,
-  "explicacao": "N = Q/V = 6000/1000 = 6 renovações/h."
+  "explicacao": "N = Q/V = 6000/1000 = 6 renovações/h.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47274",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ventilação",
   "concursos": [
    "petrobras"
@@ -5021,11 +5294,12 @@
   ],
   "correta": 0,
   "explicacao": "N = Q/V = 9000/1500 = 6 renovações/h.",
-  "imagem": "imagens/PET-q47274.png"
+  "imagem": "imagens/PET-q47274.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47275",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ventilação",
   "concursos": [
    "petrobras"
@@ -5039,11 +5313,12 @@
    "10 renovações/h"
   ],
   "correta": 3,
-  "explicacao": "N = Q/V = 4000/800 = 5 renovações/h."
+  "explicacao": "N = Q/V = 4000/800 = 5 renovações/h.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47276",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ventilação",
   "concursos": [
    "petrobras"
@@ -5057,11 +5332,12 @@
    "12 renovações/h"
   ],
   "correta": 2,
-  "explicacao": "N = Q/V = 12000/2000 = 6 renovações/h."
+  "explicacao": "N = Q/V = 12000/2000 = 6 renovações/h.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47277",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ventilação",
   "concursos": [
    "petrobras"
@@ -5076,11 +5352,12 @@
   ],
   "correta": 1,
   "explicacao": "N = Q/V = 5000/500 = 10 renovações/h.",
-  "imagem": "imagens/PET-q47277.png"
+  "imagem": "imagens/PET-q47277.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47278",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ventilação",
   "concursos": [
    "petrobras"
@@ -5094,11 +5371,12 @@
    "12 renovações/h"
   ],
   "correta": 3,
-  "explicacao": "N = Q/V = 7500/1250 = 6 renovações/h."
+  "explicacao": "N = Q/V = 7500/1250 = 6 renovações/h.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47279",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Concentrações",
   "concursos": [
    "petrobras"
@@ -5112,11 +5390,12 @@
    "1 % em volume"
   ],
   "correta": 0,
-  "explicacao": "1% = 10.000 ppm; 5000/10.000 = 0,5%."
+  "explicacao": "1% = 10.000 ppm; 5000/10.000 = 0,5%.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47280",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Concentrações",
   "concursos": [
    "petrobras"
@@ -5131,11 +5410,12 @@
   ],
   "correta": 1,
   "explicacao": "1% = 10.000 ppm; 10000/10.000 = 1%.",
-  "imagem": "imagens/PET-q47280.png"
+  "imagem": "imagens/PET-q47280.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47281",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Concentrações",
   "concursos": [
    "petrobras"
@@ -5149,11 +5429,12 @@
    "0,5 % em volume"
   ],
   "correta": 1,
-  "explicacao": "1% = 10.000 ppm; 2500/10.000 = 0,25%."
+  "explicacao": "1% = 10.000 ppm; 2500/10.000 = 0,25%.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47282",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Concentrações",
   "concursos": [
    "petrobras"
@@ -5167,11 +5448,12 @@
    "4 % em volume"
   ],
   "correta": 1,
-  "explicacao": "1% = 10.000 ppm; 20000/10.000 = 2%."
+  "explicacao": "1% = 10.000 ppm; 20000/10.000 = 2%.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47283",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Concentrações",
   "concursos": [
    "petrobras"
@@ -5186,11 +5468,12 @@
   ],
   "correta": 4,
   "explicacao": "1% = 10.000 ppm; 1000/10.000 = 0,1%.",
-  "imagem": "imagens/PET-q47283.png"
+  "imagem": "imagens/PET-q47283.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47284",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Concentrações",
   "concursos": [
    "petrobras"
@@ -5204,11 +5487,12 @@
    "8 % em volume"
   ],
   "correta": 1,
-  "explicacao": "1% = 10.000 ppm; 40000/10.000 = 4%."
+  "explicacao": "1% = 10.000 ppm; 40000/10.000 = 4%.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47285",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ruído",
   "concursos": [
    "petrobras"
@@ -5222,11 +5506,12 @@
    "83 dB"
   ],
   "correta": 4,
-  "explicacao": "Duas fontes iguais somam ≈3 dB: 80 + 3 ≈ 83 dB."
+  "explicacao": "Duas fontes iguais somam ≈3 dB: 80 + 3 ≈ 83 dB.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47286",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ruído",
   "concursos": [
    "petrobras"
@@ -5241,11 +5526,12 @@
   ],
   "correta": 2,
   "explicacao": "Duas fontes iguais somam ≈3 dB: 85 + 3 ≈ 88 dB.",
-  "imagem": "imagens/PET-q47286.png"
+  "imagem": "imagens/PET-q47286.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47287",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ruído",
   "concursos": [
    "petrobras"
@@ -5259,11 +5545,12 @@
    "87 dB"
   ],
   "correta": 3,
-  "explicacao": "Duas fontes iguais somam ≈3 dB: 90 + 3 ≈ 93 dB."
+  "explicacao": "Duas fontes iguais somam ≈3 dB: 90 + 3 ≈ 93 dB.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47288",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ruído",
   "concursos": [
    "petrobras"
@@ -5277,11 +5564,12 @@
    "72 dB"
   ],
   "correta": 1,
-  "explicacao": "Duas fontes iguais somam ≈3 dB: 75 + 3 ≈ 78 dB."
+  "explicacao": "Duas fontes iguais somam ≈3 dB: 75 + 3 ≈ 78 dB.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47289",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ruído",
   "concursos": [
    "petrobras"
@@ -5296,11 +5584,12 @@
   ],
   "correta": 3,
   "explicacao": "Duas fontes iguais somam ≈3 dB: 95 + 3 ≈ 98 dB.",
-  "imagem": "imagens/PET-q47289.png"
+  "imagem": "imagens/PET-q47289.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47290",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Concentrações",
   "concursos": [
    "petrobras"
@@ -5314,11 +5603,12 @@
    "100 mg/m³"
   ],
   "correta": 0,
-  "explicacao": "C = 50 g = 50000 mg em 1000 m³ → 50 mg/m³."
+  "explicacao": "C = 50 g = 50000 mg em 1000 m³ → 50 mg/m³.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47291",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Concentrações",
   "concursos": [
    "petrobras"
@@ -5332,11 +5622,12 @@
    "120 mg/m³"
   ],
   "correta": 3,
-  "explicacao": "C = 120 g = 120000 mg em 2000 m³ → 60 mg/m³."
+  "explicacao": "C = 120 g = 120000 mg em 2000 m³ → 60 mg/m³.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47292",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Concentrações",
   "concursos": [
    "petrobras"
@@ -5351,11 +5642,12 @@
   ],
   "correta": 3,
   "explicacao": "C = 30 g = 30000 mg em 500 m³ → 60 mg/m³.",
-  "imagem": "imagens/PET-q47292.png"
+  "imagem": "imagens/PET-q47292.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47293",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Concentrações",
   "concursos": [
    "petrobras"
@@ -5369,11 +5661,12 @@
    "100 mg/m³"
   ],
   "correta": 2,
-  "explicacao": "C = 200 g = 200000 mg em 4000 m³ → 50 mg/m³."
+  "explicacao": "C = 200 g = 200000 mg em 4000 m³ → 50 mg/m³.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47294",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Concentrações",
   "concursos": [
    "petrobras"
@@ -5387,11 +5680,12 @@
    "100 mg/m³"
   ],
   "correta": 1,
-  "explicacao": "C = 75 g = 75000 mg em 1500 m³ → 50 mg/m³."
+  "explicacao": "C = 75 g = 75000 mg em 1500 m³ → 50 mg/m³.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47295",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Concentrações",
   "concursos": [
    "petrobras"
@@ -5406,11 +5700,12 @@
   ],
   "correta": 1,
   "explicacao": "C = 90 g = 90000 mg em 3000 m³ → 30 mg/m³.",
-  "imagem": "imagens/PET-q47295.png"
+  "imagem": "imagens/PET-q47295.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47296",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Indicadores",
   "concursos": [
    "petrobras"
@@ -5424,11 +5719,12 @@
    "4 acidentes/10⁶ h"
   ],
   "correta": 2,
-  "explicacao": "TF = 3 × 1.000.000/1500000 = 2."
+  "explicacao": "TF = 3 × 1.000.000/1500000 = 2.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47297",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Indicadores",
   "concursos": [
    "petrobras"
@@ -5442,11 +5738,12 @@
    "4 acidentes/10⁶ h"
   ],
   "correta": 3,
-  "explicacao": "TF = 5 × 1.000.000/2500000 = 2."
+  "explicacao": "TF = 5 × 1.000.000/2500000 = 2.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47298",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Indicadores",
   "concursos": [
    "petrobras"
@@ -5461,11 +5758,12 @@
   ],
   "correta": 4,
   "explicacao": "TF = 2 × 1.000.000/1000000 = 2.",
-  "imagem": "imagens/PET-q47298.png"
+  "imagem": "imagens/PET-q47298.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47299",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Indicadores",
   "concursos": [
    "petrobras"
@@ -5479,11 +5777,12 @@
    "4 acidentes/10⁶ h"
   ],
   "correta": 2,
-  "explicacao": "TF = 8 × 1.000.000/4000000 = 2."
+  "explicacao": "TF = 8 × 1.000.000/4000000 = 2.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47300",
-  "materia": "Segurança de Processo e SMS",
+  "materia": "Segurança do Trabalho",
   "assunto": "Indicadores",
   "concursos": [
    "petrobras"
@@ -5497,7 +5796,8 @@
    "4 acidentes/10⁶ h"
   ],
   "correta": 1,
-  "explicacao": "TF = 4 × 1.000.000/2000000 = 2."
+  "explicacao": "TF = 4 × 1.000.000/2000000 = 2.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q47301",
@@ -5516,7 +5816,8 @@
   ],
   "correta": 3,
   "explicacao": "Destilação atmosférica: primeira separação do petróleo em frações por faixa de ebulição à pressão atmosférica.",
-  "imagem": "imagens/PET-q47301.png"
+  "imagem": "imagens/PET-q47301.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47302",
@@ -5534,7 +5835,8 @@
    "Rocha impermeável que impede a fuga dos hidrocarbonetos do reservatório"
   ],
   "correta": 3,
-  "explicacao": "Destilação a vácuo: separação do resíduo atmosférico sob pressão reduzida para evitar craqueamento térmico."
+  "explicacao": "Destilação a vácuo: separação do resíduo atmosférico sob pressão reduzida para evitar craqueamento térmico.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47303",
@@ -5552,7 +5854,8 @@
    "Quebra de moléculas pesadas em frações leves sobre catalisador fluidizado"
   ],
   "correta": 4,
-  "explicacao": "Craqueamento catalítico (fcc): quebra de moléculas pesadas em frações leves sobre catalisador fluidizado."
+  "explicacao": "Craqueamento catalítico (fcc): quebra de moléculas pesadas em frações leves sobre catalisador fluidizado.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47304",
@@ -5571,7 +5874,8 @@
   ],
   "correta": 4,
   "explicacao": "Hidrocraqueamento: quebra de moléculas pesadas com hidrogênio sob alta pressão e catalisador.",
-  "imagem": "imagens/PET-q47304.png"
+  "imagem": "imagens/PET-q47304.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47305",
@@ -5589,7 +5893,8 @@
    "Fluido que resfria a broca, remove cascalhos e controla a pressão do poço"
   ],
   "correta": 2,
-  "explicacao": "Reforma catalítica: conversão de nafta em componentes de alta octanagem e hidrogênio."
+  "explicacao": "Reforma catalítica: conversão de nafta em componentes de alta octanagem e hidrogênio.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47306",
@@ -5607,7 +5912,8 @@
    "Tubos de aço cimentados que sustentam as paredes do poço"
   ],
   "correta": 0,
-  "explicacao": "Alquilação: união de isobutano com olefinas leves formando componente de gasolina de alta octanagem."
+  "explicacao": "Alquilação: união de isobutano com olefinas leves formando componente de gasolina de alta octanagem.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47307",
@@ -5626,7 +5932,8 @@
   ],
   "correta": 0,
   "explicacao": "Isomerização: rearranjo molecular que eleva a octanagem de frações leves sem mudar a fórmula.",
-  "imagem": "imagens/PET-q47307.png"
+  "imagem": "imagens/PET-q47307.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47308",
@@ -5644,7 +5951,8 @@
    "Craqueamento térmico severo do resíduo gerando coque sólido e frações leves"
   ],
   "correta": 4,
-  "explicacao": "Coqueamento retardado: craqueamento térmico severo do resíduo gerando coque sólido e frações leves."
+  "explicacao": "Coqueamento retardado: craqueamento térmico severo do resíduo gerando coque sólido e frações leves.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47309",
@@ -5662,7 +5970,8 @@
    "Conjunto de válvulas submarinas que controla o fluxo de um poço no fundo do mar"
   ],
   "correta": 2,
-  "explicacao": "Hidrotratamento: remoção de enxofre e outros contaminantes com hidrogênio e catalisador."
+  "explicacao": "Hidrotratamento: remoção de enxofre e outros contaminantes com hidrogênio e catalisador.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47310",
@@ -5681,7 +5990,8 @@
   ],
   "correta": 4,
   "explicacao": "Dessalgação: remoção de sais e água do petróleo antes da destilação.",
-  "imagem": "imagens/PET-q47310.png"
+  "imagem": "imagens/PET-q47310.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47311",
@@ -5699,7 +6009,8 @@
    "Elevação artificial por bomba centrífuga instalada dentro do poço"
   ],
   "correta": 2,
-  "explicacao": "Glp: mistura de propano e butano liquefeita sob pressão, usada como gás de cozinha."
+  "explicacao": "Glp: mistura de propano e butano liquefeita sob pressão, usada como gás de cozinha.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47312",
@@ -5717,7 +6028,8 @@
    "Vaso que separa a produção em óleo, gás e água"
   ],
   "correta": 3,
-  "explicacao": "Nafta: fração leve do petróleo usada como gasolina ou matéria-prima petroquímica."
+  "explicacao": "Nafta: fração leve do petróleo usada como gasolina ou matéria-prima petroquímica.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47313",
@@ -5736,7 +6048,8 @@
   ],
   "correta": 3,
   "explicacao": "Querosene: fração intermediária usada principalmente como combustível de aviação.",
-  "imagem": "imagens/PET-q47313.png"
+  "imagem": "imagens/PET-q47313.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47314",
@@ -5754,7 +6067,8 @@
    "Métodos que aumentam a fração recuperável do óleo do reservatório"
   ],
   "correta": 3,
-  "explicacao": "Óleo diesel: fração média usada como combustível em motores de ignição por compressão."
+  "explicacao": "Óleo diesel: fração média usada como combustível em motores de ignição por compressão.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47315",
@@ -5772,7 +6086,8 @@
    "Navio-plataforma que produz, processa, armazena e transfere petróleo no mar"
   ],
   "correta": 3,
-  "explicacao": "Óleo combustível: fração pesada e viscosa usada em fornos e caldeiras industriais."
+  "explicacao": "Óleo combustível: fração pesada e viscosa usada em fornos e caldeiras industriais.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47316",
@@ -5791,7 +6106,8 @@
   ],
   "correta": 0,
   "explicacao": "Asfalto: resíduo pesadíssimo do refino usado em pavimentação e impermeabilização.",
-  "imagem": "imagens/PET-q47316.png"
+  "imagem": "imagens/PET-q47316.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47317",
@@ -5809,7 +6125,8 @@
    "Conjunto de válvulas que reúne a produção de vários poços submarinos"
   ],
   "correta": 2,
-  "explicacao": "Octanagem: medida da resistência da gasolina à detonação em motor de ignição por centelha."
+  "explicacao": "Octanagem: medida da resistência da gasolina à detonação em motor de ignição por centelha.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47318",
@@ -5827,7 +6144,8 @@
    "Medida da facilidade de ignição do diesel em motor de compressão"
   ],
   "correta": 4,
-  "explicacao": "Número de cetano: medida da facilidade de ignição do diesel em motor de compressão."
+  "explicacao": "Número de cetano: medida da facilidade de ignição do diesel em motor de compressão.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47319",
@@ -5846,7 +6164,8 @@
   ],
   "correta": 0,
   "explicacao": "Grau api: escala que classifica a densidade do petróleo, maior para óleos mais leves.",
-  "imagem": "imagens/PET-q47319.png"
+  "imagem": "imagens/PET-q47319.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47320",
@@ -5864,7 +6183,8 @@
    "Água formada pela condensação do vapor, reaproveitável nas caldeiras"
   ],
   "correta": 0,
-  "explicacao": "Rocha reservatório: rocha porosa e permeável que armazena óleo, gás e água."
+  "explicacao": "Rocha reservatório: rocha porosa e permeável que armazena óleo, gás e água.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47321",
@@ -5882,7 +6202,8 @@
    "Ar comprimido limpo e seco que aciona válvulas e instrumentos pneumáticos"
   ],
   "correta": 0,
-  "explicacao": "Rocha selante: rocha impermeável que impede a fuga dos hidrocarbonetos do reservatório."
+  "explicacao": "Rocha selante: rocha impermeável que impede a fuga dos hidrocarbonetos do reservatório.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47322",
@@ -5901,7 +6222,8 @@
   ],
   "correta": 0,
   "explicacao": "Sísmica: método que usa ondas sonoras para mapear estruturas geológicas do subsolo.",
-  "imagem": "imagens/PET-q47322.png"
+  "imagem": "imagens/PET-q47322.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47323",
@@ -5919,7 +6241,8 @@
    "Equipamento que resfria água por contato direto com o ar ambiente"
   ],
   "correta": 2,
-  "explicacao": "Poço exploratório: poço perfurado para confirmar a existência de hidrocarbonetos numa área."
+  "explicacao": "Poço exploratório: poço perfurado para confirmar a existência de hidrocarbonetos numa área.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47324",
@@ -5937,7 +6260,8 @@
    "Equipamento que gera vapor aquecendo água com queima de combustível ou calor residual"
   ],
   "correta": 3,
-  "explicacao": "Lama de perfuração: fluido que resfria a broca, remove cascalhos e controla a pressão do poço."
+  "explicacao": "Lama de perfuração: fluido que resfria a broca, remove cascalhos e controla a pressão do poço.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47325",
@@ -5956,7 +6280,8 @@
   ],
   "correta": 0,
   "explicacao": "Revestimento do poço: tubos de aço cimentados que sustentam as paredes do poço.",
-  "imagem": "imagens/PET-q47325.png"
+  "imagem": "imagens/PET-q47325.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47326",
@@ -5974,7 +6299,8 @@
    "Preenchimento do espaço anular entre revestimento e formação com cimento"
   ],
   "correta": 4,
-  "explicacao": "Cimentação: preenchimento do espaço anular entre revestimento e formação com cimento."
+  "explicacao": "Cimentação: preenchimento do espaço anular entre revestimento e formação com cimento.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47327",
@@ -5992,7 +6318,8 @@
    "Vazamento difuso de gases por válvulas, flanges e selos"
   ],
   "correta": 0,
-  "explicacao": "Completação: conjunto de operações que deixa o poço pronto para produzir."
+  "explicacao": "Completação: conjunto de operações que deixa o poço pronto para produzir.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47328",
@@ -6011,7 +6338,8 @@
   ],
   "correta": 4,
   "explicacao": "Árvore de natal molhada: conjunto de válvulas submarinas que controla o fluxo de um poço no fundo do mar.",
-  "imagem": "imagens/PET-q47328.png"
+  "imagem": "imagens/PET-q47328.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47329",
@@ -6029,7 +6357,8 @@
    "Gás natural resfriado a líquido para transporte e armazenamento"
   ],
   "correta": 1,
-  "explicacao": "Gas lift: elevação artificial que injeta gás no poço para aliviar a coluna de fluido."
+  "explicacao": "Gas lift: elevação artificial que injeta gás no poço para aliviar a coluna de fluido.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47330",
@@ -6047,7 +6376,8 @@
    "Adição de substância de odor forte para facilitar a detecção de vazamentos"
   ],
   "correta": 1,
-  "explicacao": "Bombeio centrífugo submerso (bcs): elevação artificial por bomba centrífuga instalada dentro do poço."
+  "explicacao": "Bombeio centrífugo submerso (bcs): elevação artificial por bomba centrífuga instalada dentro do poço.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47331",
@@ -6066,7 +6396,8 @@
   ],
   "correta": 3,
   "explicacao": "Separador trifásico: vaso que separa a produção em óleo, gás e água.",
-  "imagem": "imagens/PET-q47331.png"
+  "imagem": "imagens/PET-q47331.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47332",
@@ -6084,7 +6415,8 @@
    "Água que vem junto com óleo e gás e precisa de tratamento e destino adequados"
   ],
   "correta": 4,
-  "explicacao": "Água produzida: água que vem junto com óleo e gás e precisa de tratamento e destino adequados."
+  "explicacao": "Água produzida: água que vem junto com óleo e gás e precisa de tratamento e destino adequados.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47333",
@@ -6102,7 +6434,8 @@
    "Equipamento que aquece correntes por queima de combustível antes de reatores ou colunas"
   ],
   "correta": 2,
-  "explicacao": "Recuperação avançada (eor): métodos que aumentam a fração recuperável do óleo do reservatório."
+  "explicacao": "Recuperação avançada (eor): métodos que aumentam a fração recuperável do óleo do reservatório.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47334",
@@ -6121,7 +6454,8 @@
   ],
   "correta": 4,
   "explicacao": "Fpso: navio-plataforma que produz, processa, armazena e transfere petróleo no mar.",
-  "imagem": "imagens/PET-q47334.png"
+  "imagem": "imagens/PET-q47334.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47335",
@@ -6139,7 +6473,8 @@
    "Operação que avalia vazão e pressão de um poço recém-perfurado"
   ],
   "correta": 0,
-  "explicacao": "Riser: tubulação que liga equipamentos submarinos à plataforma na superfície."
+  "explicacao": "Riser: tubulação que liga equipamentos submarinos à plataforma na superfície.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47336",
@@ -6157,7 +6492,8 @@
    "Depressão geológica preenchida por sedimentos onde pode haver petróleo"
   ],
   "correta": 1,
-  "explicacao": "Manifold submarino: conjunto de válvulas que reúne a produção de vários poços submarinos."
+  "explicacao": "Manifold submarino: conjunto de válvulas que reúne a produção de vários poços submarinos.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47337",
@@ -6176,7 +6512,8 @@
   ],
   "correta": 3,
   "explicacao": "Vapor saturado: vapor em equilíbrio com a água líquida na mesma temperatura e pressão.",
-  "imagem": "imagens/PET-q47337.png"
+  "imagem": "imagens/PET-q47337.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47338",
@@ -6194,7 +6531,8 @@
    "Separação do resíduo atmosférico sob pressão reduzida para evitar craqueamento térmico"
   ],
   "correta": 2,
-  "explicacao": "Vapor superaquecido: vapor aquecido acima da temperatura de saturação à sua pressão."
+  "explicacao": "Vapor superaquecido: vapor aquecido acima da temperatura de saturação à sua pressão.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47339",
@@ -6212,7 +6550,8 @@
    "Quebra de moléculas pesadas em frações leves sobre catalisador fluidizado"
   ],
   "correta": 0,
-  "explicacao": "Condensado: água formada pela condensação do vapor, reaproveitável nas caldeiras."
+  "explicacao": "Condensado: água formada pela condensação do vapor, reaproveitável nas caldeiras.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47340",
@@ -6231,7 +6570,8 @@
   ],
   "correta": 0,
   "explicacao": "Ar de instrumento: ar comprimido limpo e seco que aciona válvulas e instrumentos pneumáticos.",
-  "imagem": "imagens/PET-q47340.png"
+  "imagem": "imagens/PET-q47340.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47341",
@@ -6249,7 +6589,8 @@
    "Conversão de nafta em componentes de alta octanagem e hidrogênio"
   ],
   "correta": 3,
-  "explicacao": "Nitrogênio industrial: gás inerte usado para inertizar equipamentos e evitar atmosferas inflamáveis."
+  "explicacao": "Nitrogênio industrial: gás inerte usado para inertizar equipamentos e evitar atmosferas inflamáveis.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47342",
@@ -6267,7 +6608,8 @@
    "União de isobutano com olefinas leves formando componente de gasolina de alta octanagem"
   ],
   "correta": 1,
-  "explicacao": "Torre de resfriamento: equipamento que resfria água por contato direto com o ar ambiente."
+  "explicacao": "Torre de resfriamento: equipamento que resfria água por contato direto com o ar ambiente.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47343",
@@ -6286,7 +6628,8 @@
   ],
   "correta": 4,
   "explicacao": "Caldeira: equipamento que gera vapor aquecendo água com queima de combustível ou calor residual.",
-  "imagem": "imagens/PET-q47343.png"
+  "imagem": "imagens/PET-q47343.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47344",
@@ -6304,7 +6647,8 @@
    "Craqueamento térmico severo do resíduo gerando coque sólido e frações leves"
   ],
   "correta": 0,
-  "explicacao": "Desaerador: equipamento que remove oxigênio dissolvido da água de alimentação de caldeiras."
+  "explicacao": "Desaerador: equipamento que remove oxigênio dissolvido da água de alimentação de caldeiras.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47345",
@@ -6322,7 +6666,8 @@
    "Remoção de enxofre e outros contaminantes com hidrogênio e catalisador"
   ],
   "correta": 2,
-  "explicacao": "Efluente: corrente líquida descartada após uso, que exige tratamento antes do lançamento."
+  "explicacao": "Efluente: corrente líquida descartada após uso, que exige tratamento antes do lançamento.",
+  "termos": "Cartografia e meio ambiente Conhecimentos Específicos e Logística Meio ambiente e energia Meio ambiente e sustentabilidade"
  },
  {
   "id": "q47346",
@@ -6341,7 +6686,8 @@
   ],
   "correta": 3,
   "explicacao": "Emissão fugitiva: vazamento difuso de gases por válvulas, flanges e selos.",
-  "imagem": "imagens/PET-q47346.png"
+  "imagem": "imagens/PET-q47346.png",
+  "termos": "Cartografia e meio ambiente Conhecimentos Específicos e Logística Meio ambiente e energia Meio ambiente e sustentabilidade"
  },
  {
   "id": "q47347",
@@ -6359,7 +6705,8 @@
    "Mistura de propano e butano liquefeita sob pressão, usada como gás de cozinha"
   ],
   "correta": 0,
-  "explicacao": "Metano: principal componente do gás natural e potente gás de efeito estufa."
+  "explicacao": "Metano: principal componente do gás natural e potente gás de efeito estufa.",
+  "termos": "Cartografia e meio ambiente Conhecimentos Específicos e Logística Meio ambiente e energia Meio ambiente e sustentabilidade"
  },
  {
   "id": "q47348",
@@ -6377,7 +6724,8 @@
    "Gás natural resfriado a líquido para transporte e armazenamento"
   ],
   "correta": 4,
-  "explicacao": "Gás natural liquefeito (gnl): gás natural resfriado a líquido para transporte e armazenamento."
+  "explicacao": "Gás natural liquefeito (gnl): gás natural resfriado a líquido para transporte e armazenamento.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47349",
@@ -6396,7 +6744,8 @@
   ],
   "correta": 2,
   "explicacao": "Odorização do gás: adição de substância de odor forte para facilitar a detecção de vazamentos.",
-  "imagem": "imagens/PET-q47349.png"
+  "imagem": "imagens/PET-q47349.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47350",
@@ -6414,7 +6763,8 @@
    "Fração média usada como combustível em motores de ignição por compressão"
   ],
   "correta": 2,
-  "explicacao": "Oleoduto: tubulação de longa distância para transporte de petróleo e derivados."
+  "explicacao": "Oleoduto: tubulação de longa distância para transporte de petróleo e derivados.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47351",
@@ -6432,7 +6782,8 @@
    "Fração pesada e viscosa usada em fornos e caldeiras industriais"
   ],
   "correta": 1,
-  "explicacao": "Terminal aquaviário: instalação portuária de armazenamento e transferência de petróleo e derivados."
+  "explicacao": "Terminal aquaviário: instalação portuária de armazenamento e transferência de petróleo e derivados.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47352",
@@ -6451,7 +6802,8 @@
   ],
   "correta": 1,
   "explicacao": "Forno de processo: equipamento que aquece correntes por queima de combustível antes de reatores ou colunas.",
-  "imagem": "imagens/PET-q47352.png"
+  "imagem": "imagens/PET-q47352.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47353",
@@ -6469,7 +6821,8 @@
    "Medida da resistência da gasolina à detonação em motor de ignição por centelha"
   ],
   "correta": 3,
-  "explicacao": "Unidade de recuperação de enxofre: unidade que converte H₂S em enxofre elementar aproveitável."
+  "explicacao": "Unidade de recuperação de enxofre: unidade que converte H₂S em enxofre elementar aproveitável.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47354",
@@ -6487,7 +6840,8 @@
    "Medida da facilidade de ignição do diesel em motor de compressão"
   ],
   "correta": 3,
-  "explicacao": "Teste de formação: operação que avalia vazão e pressão de um poço recém-perfurado."
+  "explicacao": "Teste de formação: operação que avalia vazão e pressão de um poço recém-perfurado.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47355",
@@ -6506,7 +6860,8 @@
   ],
   "correta": 0,
   "explicacao": "Bacia sedimentar: depressão geológica preenchida por sedimentos onde pode haver petróleo.",
-  "imagem": "imagens/PET-q47355.png"
+  "imagem": "imagens/PET-q47355.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47356",
@@ -6524,7 +6879,8 @@
    "35 °API"
   ],
   "correta": 4,
-  "explicacao": "°API = 141,5/0,85 − 131,5 ≈ 35 °API."
+  "explicacao": "°API = 141,5/0,85 − 131,5 ≈ 35 °API.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47357",
@@ -6542,7 +6898,8 @@
    "51,4 °API"
   ],
   "correta": 2,
-  "explicacao": "°API = 141,5/0,9 − 131,5 ≈ 25,7 °API."
+  "explicacao": "°API = 141,5/0,9 − 131,5 ≈ 25,7 °API.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47358",
@@ -6561,7 +6918,8 @@
   ],
   "correta": 0,
   "explicacao": "°API = 141,5/0,8 − 131,5 ≈ 45,4 °API.",
-  "imagem": "imagens/PET-q47358.png"
+  "imagem": "imagens/PET-q47358.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47359",
@@ -6579,7 +6937,8 @@
    "34,9 °API"
   ],
   "correta": 3,
-  "explicacao": "°API = 141,5/0,95 − 131,5 ≈ 17,4 °API."
+  "explicacao": "°API = 141,5/0,95 − 131,5 ≈ 17,4 °API.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47360",
@@ -6597,7 +6956,8 @@
    "62,3 °API"
   ],
   "correta": 0,
-  "explicacao": "°API = 141,5/0,87 − 131,5 ≈ 31,1 °API."
+  "explicacao": "°API = 141,5/0,87 − 131,5 ≈ 31,1 °API.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47361",
@@ -6616,7 +6976,8 @@
   ],
   "correta": 0,
   "explicacao": "°API = 141,5/0,92 − 131,5 ≈ 22,3 °API.",
-  "imagem": "imagens/PET-q47361.png"
+  "imagem": "imagens/PET-q47361.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47362",
@@ -6634,7 +6995,8 @@
    "78 °API"
   ],
   "correta": 1,
-  "explicacao": "°API = 141,5/0,83 − 131,5 ≈ 39 °API."
+  "explicacao": "°API = 141,5/0,83 − 131,5 ≈ 39 °API.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47363",
@@ -6652,7 +7014,8 @@
    "30 %"
   ],
   "correta": 4,
-  "explicacao": "Rendimento = 300/1000 × 100 = 30%."
+  "explicacao": "Rendimento = 300/1000 × 100 = 30%.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47364",
@@ -6671,7 +7034,8 @@
   ],
   "correta": 1,
   "explicacao": "Rendimento = 450/1500 × 100 = 30%.",
-  "imagem": "imagens/PET-q47364.png"
+  "imagem": "imagens/PET-q47364.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47365",
@@ -6689,7 +7053,8 @@
    "30 %"
   ],
   "correta": 3,
-  "explicacao": "Rendimento = 120/800 × 100 = 15%."
+  "explicacao": "Rendimento = 120/800 × 100 = 15%.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47366",
@@ -6707,7 +7072,8 @@
    "60 %"
   ],
   "correta": 2,
-  "explicacao": "Rendimento = 600/2000 × 100 = 30%."
+  "explicacao": "Rendimento = 600/2000 × 100 = 30%.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47367",
@@ -6726,7 +7092,8 @@
   ],
   "correta": 3,
   "explicacao": "Rendimento = 90/600 × 100 = 15%.",
-  "imagem": "imagens/PET-q47367.png"
+  "imagem": "imagens/PET-q47367.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47368",
@@ -6744,7 +7111,8 @@
    "40 %"
   ],
   "correta": 0,
-  "explicacao": "Rendimento = 250/1250 × 100 = 20%."
+  "explicacao": "Rendimento = 250/1250 × 100 = 20%.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47369",
@@ -6762,7 +7130,8 @@
    "80 %"
   ],
   "correta": 2,
-  "explicacao": "Rendimento = 700/1750 × 100 = 40%."
+  "explicacao": "Rendimento = 700/1750 × 100 = 40%.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47370",
@@ -6781,7 +7150,8 @@
   ],
   "correta": 0,
   "explicacao": "m = 1000 t × 500 ppm = 500 kg de enxofre.",
-  "imagem": "imagens/PET-q47370.png"
+  "imagem": "imagens/PET-q47370.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47371",
@@ -6799,7 +7169,8 @@
    "1000 kg"
   ],
   "correta": 1,
-  "explicacao": "m = 2000 t × 250 ppm = 500 kg de enxofre."
+  "explicacao": "m = 2000 t × 250 ppm = 500 kg de enxofre.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47372",
@@ -6817,7 +7188,8 @@
    "1000 kg"
   ],
   "correta": 1,
-  "explicacao": "m = 500 t × 1000 ppm = 500 kg de enxofre."
+  "explicacao": "m = 500 t × 1000 ppm = 500 kg de enxofre.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47373",
@@ -6836,7 +7208,8 @@
   ],
   "correta": 1,
   "explicacao": "m = 4000 t × 100 ppm = 400 kg de enxofre.",
-  "imagem": "imagens/PET-q47373.png"
+  "imagem": "imagens/PET-q47373.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47374",
@@ -6854,7 +7227,8 @@
    "1200 kg"
   ],
   "correta": 3,
-  "explicacao": "m = 800 t × 750 ppm = 600 kg de enxofre."
+  "explicacao": "m = 800 t × 750 ppm = 600 kg de enxofre.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47375",
@@ -6872,7 +7246,8 @@
    "1200 kg"
   ],
   "correta": 0,
-  "explicacao": "m = 1500 t × 400 ppm = 600 kg de enxofre."
+  "explicacao": "m = 1500 t × 400 ppm = 600 kg de enxofre.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47376",
@@ -6891,7 +7266,8 @@
   ],
   "correta": 2,
   "explicacao": "m = 300 t × 2000 ppm = 600 kg de enxofre.",
-  "imagem": "imagens/PET-q47376.png"
+  "imagem": "imagens/PET-q47376.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47377",
@@ -6909,7 +7285,8 @@
    "300000 barris"
   ],
   "correta": 0,
-  "explicacao": "Produção = 5000 × 30 = 150000 barris."
+  "explicacao": "Produção = 5000 × 30 = 150000 barris.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47378",
@@ -6927,7 +7304,8 @@
    "240000 barris"
   ],
   "correta": 0,
-  "explicacao": "Produção = 12000 × 10 = 120000 barris."
+  "explicacao": "Produção = 12000 × 10 = 120000 barris.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47379",
@@ -6946,7 +7324,8 @@
   ],
   "correta": 2,
   "explicacao": "Produção = 8000 × 25 = 200000 barris.",
-  "imagem": "imagens/PET-q47379.png"
+  "imagem": "imagens/PET-q47379.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47380",
@@ -6964,7 +7343,8 @@
    "280000 barris"
   ],
   "correta": 2,
-  "explicacao": "Produção = 20000 × 7 = 140000 barris."
+  "explicacao": "Produção = 20000 × 7 = 140000 barris.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47381",
@@ -6982,7 +7362,8 @@
    "420000 barris"
   ],
   "correta": 1,
-  "explicacao": "Produção = 3500 × 60 = 210000 barris."
+  "explicacao": "Produção = 3500 × 60 = 210000 barris.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47382",
@@ -7001,7 +7382,8 @@
   ],
   "correta": 2,
   "explicacao": "Produção = 15000 × 14 = 210000 barris.",
-  "imagem": "imagens/PET-q47382.png"
+  "imagem": "imagens/PET-q47382.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47383",
@@ -7019,7 +7401,8 @@
    "360000 barris"
   ],
   "correta": 2,
-  "explicacao": "Produção = 9000 × 20 = 180000 barris."
+  "explicacao": "Produção = 9000 × 20 = 180000 barris.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47384",
@@ -7037,7 +7420,8 @@
    "120 m³/m³"
   ],
   "correta": 1,
-  "explicacao": "RGO = 60000/1000 = 60 m³ de gás por m³ de óleo."
+  "explicacao": "RGO = 60000/1000 = 60 m³ de gás por m³ de óleo.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47385",
@@ -7056,7 +7440,8 @@
   ],
   "correta": 1,
   "explicacao": "RGO = 90000/1500 = 60 m³ de gás por m³ de óleo.",
-  "imagem": "imagens/PET-q47385.png"
+  "imagem": "imagens/PET-q47385.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47386",
@@ -7074,7 +7459,8 @@
    "100 m³/m³"
   ],
   "correta": 1,
-  "explicacao": "RGO = 40000/800 = 50 m³ de gás por m³ de óleo."
+  "explicacao": "RGO = 40000/800 = 50 m³ de gás por m³ de óleo.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47387",
@@ -7092,7 +7478,8 @@
    "120 m³/m³"
   ],
   "correta": 2,
-  "explicacao": "RGO = 120000/2000 = 60 m³ de gás por m³ de óleo."
+  "explicacao": "RGO = 120000/2000 = 60 m³ de gás por m³ de óleo.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47388",
@@ -7111,7 +7498,8 @@
   ],
   "correta": 2,
   "explicacao": "RGO = 25000/500 = 50 m³ de gás por m³ de óleo.",
-  "imagem": "imagens/PET-q47388.png"
+  "imagem": "imagens/PET-q47388.png",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47389",
@@ -7129,7 +7517,8 @@
    "120 m³/m³"
   ],
   "correta": 1,
-  "explicacao": "RGO = 75000/1250 = 60 m³ de gás por m³ de óleo."
+  "explicacao": "RGO = 75000/1250 = 60 m³ de gás por m³ de óleo.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47390",
@@ -7147,7 +7536,8 @@
    "120 m³/m³"
   ],
   "correta": 3,
-  "explicacao": "RGO = 54000/900 = 60 m³ de gás por m³ de óleo."
+  "explicacao": "RGO = 54000/900 = 60 m³ de gás por m³ de óleo.",
+  "termos": "Conhecimentos Específicos e Logística"
  },
  {
   "id": "q47391",
@@ -7166,7 +7556,8 @@
   ],
   "correta": 1,
   "explicacao": "Calibração: comparação de um instrumento com padrão de referência, registrando seus erros.",
-  "imagem": "imagens/PET-q47391.png"
+  "imagem": "imagens/PET-q47391.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47392",
@@ -7184,7 +7575,8 @@
    "Elemento primário que cria queda de pressão proporcional ao quadrado da vazão"
   ],
   "correta": 3,
-  "explicacao": "Ajuste: operação que corrige o instrumento para reduzir seu erro de indicação."
+  "explicacao": "Ajuste: operação que corrige o instrumento para reduzir seu erro de indicação.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47393",
@@ -7202,7 +7594,8 @@
    "Conferência de que o instrumento atende a requisitos especificados"
   ],
   "correta": 4,
-  "explicacao": "Verificação: conferência de que o instrumento atende a requisitos especificados."
+  "explicacao": "Verificação: conferência de que o instrumento atende a requisitos especificados.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47394",
@@ -7221,7 +7614,8 @@
   ],
   "correta": 0,
   "explicacao": "Rastreabilidade: ligação documentada da medição a padrões nacionais ou internacionais por cadeia de calibrações.",
-  "imagem": "imagens/PET-q47394.png"
+  "imagem": "imagens/PET-q47394.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47395",
@@ -7239,7 +7633,8 @@
    "Parâmetro que caracteriza a dispersão dos valores atribuíveis ao mensurando"
   ],
   "correta": 4,
-  "explicacao": "Incerteza de medição: parâmetro que caracteriza a dispersão dos valores atribuíveis ao mensurando."
+  "explicacao": "Incerteza de medição: parâmetro que caracteriza a dispersão dos valores atribuíveis ao mensurando.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47396",
@@ -7257,7 +7652,8 @@
    "Instrumento que mede nível pelo tempo de retorno de micro-ondas refletidas"
   ],
   "correta": 2,
-  "explicacao": "Erro sistemático: erro que se repete de forma previsível nas medições, como desvio de zero."
+  "explicacao": "Erro sistemático: erro que se repete de forma previsível nas medições, como desvio de zero.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47397",
@@ -7276,7 +7672,8 @@
   ],
   "correta": 0,
   "explicacao": "Erro aleatório: variação imprevisível entre medições repetidas nas mesmas condições.",
-  "imagem": "imagens/PET-q47397.png"
+  "imagem": "imagens/PET-q47397.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47398",
@@ -7294,7 +7691,8 @@
    "Dispositivo que move a válvula usando ar comprimido sobre um diafragma ou pistão"
   ],
   "correta": 0,
-  "explicacao": "Resolução: menor variação da grandeza que o instrumento consegue indicar."
+  "explicacao": "Resolução: menor variação da grandeza que o instrumento consegue indicar.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47399",
@@ -7312,7 +7710,8 @@
    "Acessório que garante que a abertura da válvula siga o sinal de comando"
   ],
   "correta": 1,
-  "explicacao": "Sensibilidade: razão entre a variação da indicação e a variação da grandeza medida."
+  "explicacao": "Sensibilidade: razão entre a variação da indicação e a variação da grandeza medida.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47400",
@@ -7331,7 +7730,8 @@
   ],
   "correta": 3,
   "explicacao": "Repetibilidade: concordância entre medições repetidas nas mesmas condições e pelo mesmo operador.",
-  "imagem": "imagens/PET-q47400.png"
+  "imagem": "imagens/PET-q47400.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47401",
@@ -7349,7 +7749,8 @@
    "Concordância entre medições feitas em condições variadas, como operadores diferentes"
   ],
   "correta": 4,
-  "explicacao": "Reprodutibilidade: concordância entre medições feitas em condições variadas, como operadores diferentes."
+  "explicacao": "Reprodutibilidade: concordância entre medições feitas em condições variadas, como operadores diferentes.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47402",
@@ -7367,7 +7768,8 @@
    "Ação de controle que reage à velocidade de variação da variável medida"
   ],
   "correta": 1,
-  "explicacao": "Histerese: diferença de indicação para o mesmo valor conforme o sentido crescente ou decrescente."
+  "explicacao": "Histerese: diferença de indicação para o mesmo valor conforme o sentido crescente ou decrescente.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47403",
@@ -7386,7 +7788,8 @@
   ],
   "correta": 1,
   "explicacao": "Faixa de medição: intervalo entre os limites inferior e superior que o instrumento mede.",
-  "imagem": "imagens/PET-q47403.png"
+  "imagem": "imagens/PET-q47403.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47404",
@@ -7404,7 +7807,8 @@
    "Comparação de um instrumento com padrão de referência, registrando seus erros"
   ],
   "correta": 0,
-  "explicacao": "Span: diferença entre os limites superior e inferior da faixa de medição."
+  "explicacao": "Span: diferença entre os limites superior e inferior da faixa de medição.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47405",
@@ -7422,7 +7826,8 @@
    "Operação que corrige o instrumento para reduzir seu erro de indicação"
   ],
   "correta": 0,
-  "explicacao": "Transmissor: dispositivo que converte a medição em sinal padronizado para o sistema de controle."
+  "explicacao": "Transmissor: dispositivo que converte a medição em sinal padronizado para o sistema de controle.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47406",
@@ -7441,7 +7846,8 @@
   ],
   "correta": 3,
   "explicacao": "Sensor: elemento que responde diretamente à grandeza medida gerando um sinal.",
-  "imagem": "imagens/PET-q47406.png"
+  "imagem": "imagens/PET-q47406.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47407",
@@ -7459,7 +7865,8 @@
    "Ligação documentada da medição a padrões nacionais ou internacionais por cadeia de calibrações"
   ],
   "correta": 0,
-  "explicacao": "Termopar: sensor de temperatura formado por dois metais diferentes cuja junção gera tensão."
+  "explicacao": "Termopar: sensor de temperatura formado por dois metais diferentes cuja junção gera tensão.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47408",
@@ -7477,7 +7884,8 @@
    "Parâmetro que caracteriza a dispersão dos valores atribuíveis ao mensurando"
   ],
   "correta": 1,
-  "explicacao": "Termorresistência (pt100): sensor cuja resistência elétrica varia com a temperatura, 100 Ω a 0 °C."
+  "explicacao": "Termorresistência (pt100): sensor cuja resistência elétrica varia com a temperatura, 100 Ω a 0 °C.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47409",
@@ -7496,7 +7904,8 @@
   ],
   "correta": 2,
   "explicacao": "Manômetro de bourdon: medidor de pressão por tubo curvo que se deforma com a pressão interna.",
-  "imagem": "imagens/PET-q47409.png"
+  "imagem": "imagens/PET-q47409.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47410",
@@ -7514,7 +7923,8 @@
    "Variação imprevisível entre medições repetidas nas mesmas condições"
   ],
   "correta": 0,
-  "explicacao": "Manômetro de coluna em u: medidor que indica pressão pela diferença de altura de um líquido em tubo em U."
+  "explicacao": "Manômetro de coluna em u: medidor que indica pressão pela diferença de altura de um líquido em tubo em U.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47411",
@@ -7532,7 +7942,8 @@
    "Menor variação da grandeza que o instrumento consegue indicar"
   ],
   "correta": 0,
-  "explicacao": "Placa de orifício: elemento primário que cria queda de pressão proporcional ao quadrado da vazão."
+  "explicacao": "Placa de orifício: elemento primário que cria queda de pressão proporcional ao quadrado da vazão.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47412",
@@ -7551,7 +7962,8 @@
   ],
   "correta": 1,
   "explicacao": "Medidor magnético: medidor de vazão de líquidos condutivos pelo princípio da indução eletromagnética.",
-  "imagem": "imagens/PET-q47412.png"
+  "imagem": "imagens/PET-q47412.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47413",
@@ -7569,7 +7981,8 @@
    "Concordância entre medições repetidas nas mesmas condições e pelo mesmo operador"
   ],
   "correta": 3,
-  "explicacao": "Medidor ultrassônico: medidor que usa tempo de trânsito de ondas sonoras para inferir a vazão."
+  "explicacao": "Medidor ultrassônico: medidor que usa tempo de trânsito de ondas sonoras para inferir a vazão.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47414",
@@ -7587,7 +8000,8 @@
    "Medidor mássico que usa a deflexão de tubos vibrantes pelo fluido"
   ],
   "correta": 4,
-  "explicacao": "Medidor coriolis: medidor mássico que usa a deflexão de tubos vibrantes pelo fluido."
+  "explicacao": "Medidor coriolis: medidor mássico que usa a deflexão de tubos vibrantes pelo fluido.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47415",
@@ -7606,7 +8020,8 @@
   ],
   "correta": 4,
   "explicacao": "Medidor de nível por radar: instrumento que mede nível pelo tempo de retorno de micro-ondas refletidas.",
-  "imagem": "imagens/PET-q47415.png"
+  "imagem": "imagens/PET-q47415.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47416",
@@ -7624,7 +8039,8 @@
    "Elemento final que regula a vazão conforme o sinal do controlador"
   ],
   "correta": 4,
-  "explicacao": "Válvula de controle: elemento final que regula a vazão conforme o sinal do controlador."
+  "explicacao": "Válvula de controle: elemento final que regula a vazão conforme o sinal do controlador.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47417",
@@ -7642,7 +8058,8 @@
    "Diferença entre os limites superior e inferior da faixa de medição"
   ],
   "correta": 2,
-  "explicacao": "Atuador pneumático: dispositivo que move a válvula usando ar comprimido sobre um diafragma ou pistão."
+  "explicacao": "Atuador pneumático: dispositivo que move a válvula usando ar comprimido sobre um diafragma ou pistão.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47418",
@@ -7661,7 +8078,8 @@
   ],
   "correta": 3,
   "explicacao": "Posicionador: acessório que garante que a abertura da válvula siga o sinal de comando.",
-  "imagem": "imagens/PET-q47418.png"
+  "imagem": "imagens/PET-q47418.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47419",
@@ -7679,7 +8097,8 @@
    "Elemento que responde diretamente à grandeza medida gerando um sinal"
   ],
   "correta": 1,
-  "explicacao": "Controlador pid: controlador que combina ações proporcional, integral e derivativa sobre o erro."
+  "explicacao": "Controlador pid: controlador que combina ações proporcional, integral e derivativa sobre o erro.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47420",
@@ -7697,7 +8116,8 @@
    "Sensor de temperatura formado por dois metais diferentes cuja junção gera tensão"
   ],
   "correta": 3,
-  "explicacao": "Ação integral: ação de controle que elimina o erro permanente acumulando o erro ao longo do tempo."
+  "explicacao": "Ação integral: ação de controle que elimina o erro permanente acumulando o erro ao longo do tempo.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47421",
@@ -7716,7 +8136,8 @@
   ],
   "correta": 0,
   "explicacao": "Ação derivativa: ação de controle que reage à velocidade de variação da variável medida.",
-  "imagem": "imagens/PET-q47421.png"
+  "imagem": "imagens/PET-q47421.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47422",
@@ -7734,7 +8155,8 @@
    "Medidor de pressão por tubo curvo que se deforma com a pressão interna"
   ],
   "correta": 1,
-  "explicacao": "Posição de falha segura: posição que a válvula assume na falta de ar ou sinal para proteger o processo."
+  "explicacao": "Posição de falha segura: posição que a válvula assume na falta de ar ou sinal para proteger o processo.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47423",
@@ -7752,7 +8174,8 @@
    "24 mA"
   ],
   "correta": 2,
-  "explicacao": "I = 4 + 16×(50−0)/(100−0) = 12 mA."
+  "explicacao": "I = 4 + 16×(50−0)/(100−0) = 12 mA.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47424",
@@ -7771,7 +8194,8 @@
   ],
   "correta": 4,
   "explicacao": "I = 4 + 16×(6−0)/(10−0) = 13,6 mA.",
-  "imagem": "imagens/PET-q47424.png"
+  "imagem": "imagens/PET-q47424.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47425",
@@ -7789,7 +8213,8 @@
    "12 mA"
   ],
   "correta": 4,
-  "explicacao": "I = 4 + 16×(75−0)/(150−0) = 12 mA."
+  "explicacao": "I = 4 + 16×(75−0)/(150−0) = 12 mA.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47426",
@@ -7807,7 +8232,8 @@
    "24 mA"
   ],
   "correta": 2,
-  "explicacao": "I = 4 + 16×(30−0)/(60−0) = 12 mA."
+  "explicacao": "I = 4 + 16×(30−0)/(60−0) = 12 mA.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47427",
@@ -7826,7 +8252,8 @@
   ],
   "correta": 4,
   "explicacao": "I = 4 + 16×(4−0)/(16−0) = 8 mA.",
-  "imagem": "imagens/PET-q47427.png"
+  "imagem": "imagens/PET-q47427.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47428",
@@ -7844,7 +8271,8 @@
    "27,2 mA"
   ],
   "correta": 0,
-  "explicacao": "I = 4 + 16×(120−0)/(200−0) = 13,6 mA."
+  "explicacao": "I = 4 + 16×(120−0)/(200−0) = 13,6 mA.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47429",
@@ -7862,7 +8290,8 @@
    "32 mA"
   ],
   "correta": 3,
-  "explicacao": "I = 4 + 16×(9−0)/(12−0) = 16 mA."
+  "explicacao": "I = 4 + 16×(9−0)/(12−0) = 16 mA.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47430",
@@ -7881,7 +8310,8 @@
   ],
   "correta": 0,
   "explicacao": "I = 4 + 16×(45−0)/(90−0) = 12 mA.",
-  "imagem": "imagens/PET-q47430.png"
+  "imagem": "imagens/PET-q47430.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47431",
@@ -7899,7 +8329,8 @@
    "100 °C"
   ],
   "correta": 3,
-  "explicacao": "x = 0 + (12−4)/16 × (100−0) = 50 °C."
+  "explicacao": "x = 0 + (12−4)/16 × (100−0) = 50 °C.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47432",
@@ -7917,7 +8348,8 @@
    "2,5 bar"
   ],
   "correta": 4,
-  "explicacao": "x = 0 + (8−4)/16 × (10−0) = 2,5 bar."
+  "explicacao": "x = 0 + (8−4)/16 × (10−0) = 2,5 bar.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47433",
@@ -7936,7 +8368,8 @@
   ],
   "correta": 2,
   "explicacao": "x = 0 + (16−4)/16 × (80−0) = 60 m³/h.",
-  "imagem": "imagens/PET-q47433.png"
+  "imagem": "imagens/PET-q47433.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47434",
@@ -7954,7 +8387,8 @@
    "120 °C"
   ],
   "correta": 0,
-  "explicacao": "x = 0 + (20−4)/16 × (60−0) = 60 °C."
+  "explicacao": "x = 0 + (20−4)/16 × (60−0) = 60 °C.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47435",
@@ -7972,7 +8406,8 @@
    "2 bar"
   ],
   "correta": 0,
-  "explicacao": "x = 0 + (5−4)/16 × (16−0) = 1 bar."
+  "explicacao": "x = 0 + (5−4)/16 × (16−0) = 1 bar.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47436",
@@ -7991,7 +8426,8 @@
   ],
   "correta": 3,
   "explicacao": "x = 0 + (10−4)/16 × (200−0) = 75 °C.",
-  "imagem": "imagens/PET-q47436.png"
+  "imagem": "imagens/PET-q47436.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47437",
@@ -8009,7 +8445,8 @@
    "15 m"
   ],
   "correta": 3,
-  "explicacao": "x = 0 + (14−4)/16 × (12−0) = 7,5 m."
+  "explicacao": "x = 0 + (14−4)/16 × (12−0) = 7,5 m.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47438",
@@ -8027,7 +8464,8 @@
    "22,5 kPa"
   ],
   "correta": 2,
-  "explicacao": "x = 0 + (6−4)/16 × (90−0) = 11,25 kPa."
+  "explicacao": "x = 0 + (6−4)/16 × (90−0) = 11,25 kPa.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47439",
@@ -8046,7 +8484,8 @@
   ],
   "correta": 0,
   "explicacao": "Erro relativo = |102−100|/100 × 100 = 2%.",
-  "imagem": "imagens/PET-q47439.png"
+  "imagem": "imagens/PET-q47439.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47440",
@@ -8064,7 +8503,8 @@
    "2 %"
   ],
   "correta": 4,
-  "explicacao": "Erro relativo = |49−50|/50 × 100 = 2%."
+  "explicacao": "Erro relativo = |49−50|/50 × 100 = 2%.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47441",
@@ -8082,7 +8522,8 @@
    "5 %"
   ],
   "correta": 0,
-  "explicacao": "Erro relativo = |205−200|/200 × 100 = 2,5%."
+  "explicacao": "Erro relativo = |205−200|/200 × 100 = 2,5%.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47442",
@@ -8101,7 +8542,8 @@
   ],
   "correta": 3,
   "explicacao": "Erro relativo = |9,8−10|/10 × 100 = 2%.",
-  "imagem": "imagens/PET-q47442.png"
+  "imagem": "imagens/PET-q47442.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47443",
@@ -8119,7 +8561,8 @@
    "5 %"
   ],
   "correta": 0,
-  "explicacao": "Erro relativo = |78−80|/80 × 100 = 2,5%."
+  "explicacao": "Erro relativo = |78−80|/80 × 100 = 2,5%.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47444",
@@ -8137,7 +8580,8 @@
    "10 %"
   ],
   "correta": 1,
-  "explicacao": "Erro relativo = |315−300|/300 × 100 = 5%."
+  "explicacao": "Erro relativo = |315−300|/300 × 100 = 5%.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47445",
@@ -8156,7 +8600,8 @@
   ],
   "correta": 4,
   "explicacao": "Erro relativo = |24,5−25|/25 × 100 = 2%.",
-  "imagem": "imagens/PET-q47445.png"
+  "imagem": "imagens/PET-q47445.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47446",
@@ -8174,7 +8619,8 @@
    "−2 °C"
   ],
   "correta": 4,
-  "explicacao": "Correção = referência − indicação = 100 − 102 = −2 °C."
+  "explicacao": "Correção = referência − indicação = 100 − 102 = −2 °C.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47447",
@@ -8192,7 +8638,8 @@
    "−5 bar"
   ],
   "correta": 1,
-  "explicacao": "Correção = referência − indicação = 50 − 49 = 1 bar."
+  "explicacao": "Correção = referência − indicação = 50 − 49 = 1 bar.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47448",
@@ -8211,7 +8658,8 @@
   ],
   "correta": 0,
   "explicacao": "Correção = referência − indicação = 200 − 205 = −5 kPa.",
-  "imagem": "imagens/PET-q47448.png"
+  "imagem": "imagens/PET-q47448.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47449",
@@ -8229,7 +8677,8 @@
    "−5,8 m"
   ],
   "correta": 2,
-  "explicacao": "Correção = referência − indicação = 10 − 9,8 = 0,2 m."
+  "explicacao": "Correção = referência − indicação = 10 − 9,8 = 0,2 m.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47450",
@@ -8247,7 +8696,8 @@
    "−4 °C"
   ],
   "correta": 0,
-  "explicacao": "Correção = referência − indicação = 80 − 78 = 2 °C."
+  "explicacao": "Correção = referência − indicação = 80 − 78 = 2 °C.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47451",
@@ -8266,7 +8716,8 @@
   ],
   "correta": 4,
   "explicacao": "Correção = referência − indicação = 300 − 315 = −15 m³/h.",
-  "imagem": "imagens/PET-q47451.png"
+  "imagem": "imagens/PET-q47451.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47452",
@@ -8284,7 +8735,8 @@
    "−5,5 bar"
   ],
   "correta": 2,
-  "explicacao": "Correção = referência − indicação = 25 − 24,5 = 0,5 bar."
+  "explicacao": "Correção = referência − indicação = 25 − 24,5 = 0,5 bar.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47453",
@@ -8302,7 +8754,8 @@
    "150 % do span"
   ],
   "correta": 1,
-  "explicacao": "%span = (75−0)/(100−0) × 100 = 75%."
+  "explicacao": "%span = (75−0)/(100−0) × 100 = 75%.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47454",
@@ -8321,7 +8774,8 @@
   ],
   "correta": 3,
   "explicacao": "%span = (6−0)/(10−0) × 100 = 60%.",
-  "imagem": "imagens/PET-q47454.png"
+  "imagem": "imagens/PET-q47454.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47455",
@@ -8339,7 +8793,8 @@
    "160 % do span"
   ],
   "correta": 2,
-  "explicacao": "%span = (120−0)/(150−0) × 100 = 80%."
+  "explicacao": "%span = (120−0)/(150−0) × 100 = 80%.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47456",
@@ -8357,7 +8812,8 @@
    "50 % do span"
   ],
   "correta": 3,
-  "explicacao": "%span = (15−0)/(60−0) × 100 = 25%."
+  "explicacao": "%span = (15−0)/(60−0) × 100 = 25%.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47457",
@@ -8376,7 +8832,8 @@
   ],
   "correta": 1,
   "explicacao": "%span = (12−0)/(16−0) × 100 = 75%.",
-  "imagem": "imagens/PET-q47457.png"
+  "imagem": "imagens/PET-q47457.png",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47458",
@@ -8394,7 +8851,8 @@
    "25 % do span"
   ],
   "correta": 4,
-  "explicacao": "%span = (50−0)/(200−0) × 100 = 25%."
+  "explicacao": "%span = (50−0)/(200−0) × 100 = 25%.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47459",
@@ -8412,7 +8870,8 @@
    "150 % do span"
   ],
   "correta": 0,
-  "explicacao": "%span = (9−0)/(12−0) × 100 = 75%."
+  "explicacao": "%span = (9−0)/(12−0) × 100 = 75%.",
+  "termos": "Instrumentação Metrologia"
  },
  {
   "id": "q47460",
@@ -8431,6 +8890,7 @@
   ],
   "correta": 3,
   "explicacao": "%span = (72−0)/(90−0) × 100 = 80%.",
-  "imagem": "imagens/PET-q47460.png"
+  "imagem": "imagens/PET-q47460.png",
+  "termos": "Instrumentação Metrologia"
  }
 ]

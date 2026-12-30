@@ -1,7 +1,7 @@
 [
  {
   "id": "q34201",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Competência originária",
   "concursos": [
    "stj"
@@ -16,11 +16,12 @@
   ],
   "correta": 2,
   "explicacao": "Art. 105, I, a, da CF; parlamentares federais e Presidente são julgados pelo STF.",
-  "imagem": "imagens/JUR-q34201.png"
+  "imagem": "imagens/JUR-q34201.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34202",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Competência originária",
   "concursos": [
    "stj"
@@ -34,11 +35,12 @@
    "vereadores"
   ],
   "correta": 0,
-  "explicacao": "Art. 105, I, a, da CF."
+  "explicacao": "Art. 105, I, a, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34203",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Competência originária",
   "concursos": [
    "stj"
@@ -52,11 +54,12 @@
    "Ministro de Estado"
   ],
   "correta": 4,
-  "explicacao": "Art. 105, I, b, da CF (ressalvada a competência da Justiça Eleitoral)."
+  "explicacao": "Art. 105, I, b, da CF (ressalvada a competência da Justiça Eleitoral).",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34204",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Competência originária",
   "concursos": [
    "stj"
@@ -71,11 +74,12 @@
   ],
   "correta": 1,
   "explicacao": "Art. 105, I, c, da CF.",
-  "imagem": "imagens/JUR-q34204.png"
+  "imagem": "imagens/JUR-q34204.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34205",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Competência originária",
   "concursos": [
    "stj"
@@ -89,11 +93,12 @@
    "ao Conselho da Justiça Federal"
   ],
   "correta": 3,
-  "explicacao": "Art. 105, I, e, da CF."
+  "explicacao": "Art. 105, I, e, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34206",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Reclamação",
   "concursos": [
    "stj"
@@ -107,11 +112,12 @@
    "julgar crime de responsabilidade do Presidente"
   ],
   "correta": 2,
-  "explicacao": "É a finalidade expressa do art. 105, I, f."
+  "explicacao": "É a finalidade expressa do art. 105, I, f.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34207",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Conflito de competência",
   "concursos": [
    "stj"
@@ -126,11 +132,12 @@
   ],
   "correta": 0,
   "explicacao": "Art. 105, I, d, da CF.",
-  "imagem": "imagens/JUR-q34207.png"
+  "imagem": "imagens/JUR-q34207.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34208",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Conflito de competência",
   "concursos": [
    "stj"
@@ -144,11 +151,12 @@
    "art. 102, I, o, da CF, de competência do STF"
   ],
   "correta": 4,
-  "explicacao": "Art. 105, I, d, da CF."
+  "explicacao": "Art. 105, I, d, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34209",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Competência originária",
   "concursos": [
    "stj"
@@ -162,11 +170,12 @@
    "ao CNJ"
   ],
   "correta": 1,
-  "explicacao": "Art. 105, I, i, da CF, incluído pela EC 45/2004."
+  "explicacao": "Art. 105, I, i, da CF, incluído pela EC 45/2004.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34210",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Competência originária",
   "concursos": [
    "stj"
@@ -181,11 +190,12 @@
   ],
   "correta": 3,
   "explicacao": "Art. 105, I, h, da CF.",
-  "imagem": "imagens/JUR-q34210.png"
+  "imagem": "imagens/JUR-q34210.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34211",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Competência originária",
   "concursos": [
    "stj"
@@ -199,11 +209,12 @@
    "delegado municipal"
   ],
   "correta": 2,
-  "explicacao": "Art. 105, I, b, da CF."
+  "explicacao": "Art. 105, I, b, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34212",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Competência originária",
   "concursos": [
    "stj"
@@ -217,11 +228,12 @@
    "dos tribunais do júri"
   ],
   "correta": 0,
-  "explicacao": "Art. 105, I, a, da CF."
+  "explicacao": "Art. 105, I, a, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34213",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Competência originária",
   "concursos": [
    "stj"
@@ -236,11 +248,12 @@
   ],
   "correta": 4,
   "explicacao": "Art. 105, I, a, da CF.",
-  "imagem": "imagens/JUR-q34213.png"
+  "imagem": "imagens/JUR-q34213.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34214",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recurso especial",
   "concursos": [
    "stj"
@@ -254,11 +267,12 @@
    "Turma Recursal apenas"
   ],
   "correta": 1,
-  "explicacao": "Art. 105, III, da CF."
+  "explicacao": "Art. 105, III, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34215",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recurso especial",
   "concursos": [
    "stj"
@@ -272,11 +286,12 @@
    "versar só sobre fato e prova"
   ],
   "correta": 3,
-  "explicacao": "Art. 105, III, a, da CF."
+  "explicacao": "Art. 105, III, a, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34216",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recurso especial",
   "concursos": [
    "stj"
@@ -291,11 +306,12 @@
   ],
   "correta": 2,
   "explicacao": "Art. 105, III, b, da CF.",
-  "imagem": "imagens/JUR-q34216.png"
+  "imagem": "imagens/JUR-q34216.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34217",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recurso especial",
   "concursos": [
    "stj"
@@ -309,11 +325,12 @@
    "lei estadual apenas"
   ],
   "correta": 0,
-  "explicacao": "Art. 105, III, c, da CF."
+  "explicacao": "Art. 105, III, c, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34218",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recurso especial",
   "concursos": [
    "stj"
@@ -327,11 +344,12 @@
    "não enseja recurso especial"
   ],
   "correta": 4,
-  "explicacao": "Súmula 7/STJ."
+  "explicacao": "Súmula 7/STJ.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34219",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recurso especial",
   "concursos": [
    "stj"
@@ -346,11 +364,12 @@
   ],
   "correta": 1,
   "explicacao": "A matéria deve constar da decisão recorrida; ver Súmula 211/STJ.",
-  "imagem": "imagens/JUR-q34219.png"
+  "imagem": "imagens/JUR-q34219.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34220",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recurso especial",
   "concursos": [
    "stj"
@@ -364,11 +383,12 @@
    "ajuizar reclamação contra o juiz"
   ],
   "correta": 3,
-  "explicacao": "Embargos de declaração integram o acórdão e provocam pronunciamento."
+  "explicacao": "Embargos de declaração integram o acórdão e provocam pronunciamento.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34221",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recurso especial",
   "concursos": [
    "stj"
@@ -382,11 +402,12 @@
    "48 horas"
   ],
   "correta": 2,
-  "explicacao": "Arts. 219 e 1.003, §5º, do CPC."
+  "explicacao": "Arts. 219 e 1.003, §5º, do CPC.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34222",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recurso especial",
   "concursos": [
    "stj"
@@ -401,11 +422,12 @@
   ],
   "correta": 0,
   "explicacao": "Art. 1.042 do CPC.",
-  "imagem": "imagens/JUR-q34222.png"
+  "imagem": "imagens/JUR-q34222.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34223",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recurso especial",
   "concursos": [
    "stj"
@@ -419,11 +441,12 @@
    "15 dias úteis"
   ],
   "correta": 4,
-  "explicacao": "Arts. 219 e 1.003, §5º, do CPC."
+  "explicacao": "Arts. 219 e 1.003, §5º, do CPC.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34224",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recurso ordinário",
   "concursos": [
    "stj"
@@ -437,11 +460,12 @@
    "sobre custas apenas"
   ],
   "correta": 1,
-  "explicacao": "Art. 105, II, a, da CF."
+  "explicacao": "Art. 105, II, a, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34225",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recurso ordinário",
   "concursos": [
    "stj"
@@ -456,11 +480,12 @@
   ],
   "correta": 3,
   "explicacao": "Art. 105, II, b, da CF.",
-  "imagem": "imagens/JUR-q34225.png"
+  "imagem": "imagens/JUR-q34225.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34226",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Composição",
   "concursos": [
    "stj"
@@ -474,11 +499,12 @@
    "40 Ministros"
   ],
   "correta": 2,
-  "explicacao": "Art. 104, caput, da CF."
+  "explicacao": "Art. 104, caput, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34227",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Composição",
   "concursos": [
    "stj"
@@ -492,11 +518,12 @@
    "por eleição entre desembargadores"
   ],
   "correta": 0,
-  "explicacao": "Art. 104, parágrafo único, da CF."
+  "explicacao": "Art. 104, parágrafo único, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34228",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Composição",
   "concursos": [
    "stj"
@@ -511,11 +538,12 @@
   ],
   "correta": 4,
   "explicacao": "Art. 104, parágrafo único, da CF.",
-  "imagem": "imagens/JUR-q34228.png"
+  "imagem": "imagens/JUR-q34228.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34229",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Composição",
   "concursos": [
    "stj"
@@ -529,11 +557,12 @@
    "ser brasileiro nato"
   ],
   "correta": 1,
-  "explicacao": "Art. 104, parágrafo único, da CF."
+  "explicacao": "Art. 104, parágrafo único, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34230",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Composição",
   "concursos": [
    "stj"
@@ -547,11 +576,12 @@
    "procuradores municipais"
   ],
   "correta": 3,
-  "explicacao": "Art. 104, parágrafo único, I, da CF."
+  "explicacao": "Art. 104, parágrafo único, I, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34231",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Composição",
   "concursos": [
    "stj"
@@ -566,11 +596,12 @@
   ],
   "correta": 2,
   "explicacao": "Art. 104, parágrafo único, II, da CF.",
-  "imagem": "imagens/JUR-q34231.png"
+  "imagem": "imagens/JUR-q34231.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34232",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Composição",
   "concursos": [
    "stj"
@@ -584,11 +615,12 @@
    "membros do MP e da Defensoria"
   ],
   "correta": 0,
-  "explicacao": "Art. 104, parágrafo único, III, da CF."
+  "explicacao": "Art. 104, parágrafo único, III, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34233",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Regimento Interno",
   "concursos": [
    "stj"
@@ -602,11 +634,12 @@
    "15 Ministros mais antigos"
   ],
   "correta": 4,
-  "explicacao": "Regimento Interno do STJ, art. 2º, §2º."
+  "explicacao": "Regimento Interno do STJ, art. 2º, §2º.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34234",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Regimento Interno",
   "concursos": [
    "stj"
@@ -621,11 +654,12 @@
   ],
   "correta": 1,
   "explicacao": "Regimento Interno do STJ.",
-  "imagem": "imagens/JUR-q34234.png"
+  "imagem": "imagens/JUR-q34234.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34235",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Regimento Interno",
   "concursos": [
    "stj"
@@ -639,11 +673,12 @@
    "11 Ministros"
   ],
   "correta": 3,
-  "explicacao": "Regimento Interno do STJ."
+  "explicacao": "Regimento Interno do STJ.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34236",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Regimento Interno",
   "concursos": [
    "stj"
@@ -657,11 +692,12 @@
    "Direito do Trabalho"
   ],
   "correta": 2,
-  "explicacao": "Regimento Interno do STJ."
+  "explicacao": "Regimento Interno do STJ.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34237",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Regimento Interno",
   "concursos": [
    "stj"
@@ -676,11 +712,12 @@
   ],
   "correta": 0,
   "explicacao": "Regimento Interno do STJ.",
-  "imagem": "imagens/JUR-q34237.png"
+  "imagem": "imagens/JUR-q34237.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34238",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Regimento Interno",
   "concursos": [
    "stj"
@@ -694,11 +731,12 @@
    "Direito Penal"
   ],
   "correta": 4,
-  "explicacao": "Regimento Interno do STJ."
+  "explicacao": "Regimento Interno do STJ.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34239",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Regimento Interno",
   "concursos": [
    "stj"
@@ -712,11 +750,12 @@
    "a Segunda e a Terceira"
   ],
   "correta": 1,
-  "explicacao": "Regimento Interno do STJ."
+  "explicacao": "Regimento Interno do STJ.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34240",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Regimento Interno",
   "concursos": [
    "stj"
@@ -731,11 +770,12 @@
   ],
   "correta": 3,
   "explicacao": "Regimento Interno do STJ.",
-  "imagem": "imagens/JUR-q34240.png"
+  "imagem": "imagens/JUR-q34240.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34241",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Órgãos junto ao STJ",
   "concursos": [
    "stj"
@@ -749,11 +789,12 @@
    "TCU"
   ],
   "correta": 2,
-  "explicacao": "Art. 105, parágrafo único, II, da CF."
+  "explicacao": "Art. 105, parágrafo único, II, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34242",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Órgãos junto ao STJ",
   "concursos": [
    "stj"
@@ -767,11 +808,12 @@
    "a correição dos Tribunais de Justiça estaduais"
   ],
   "correta": 0,
-  "explicacao": "Art. 105, parágrafo único, II, da CF."
+  "explicacao": "Art. 105, parágrafo único, II, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34243",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Órgãos junto ao STJ",
   "concursos": [
    "stj"
@@ -786,11 +828,12 @@
   ],
   "correta": 4,
   "explicacao": "Art. 105, parágrafo único, I, da CF.",
-  "imagem": "imagens/JUR-q34243.png"
+  "imagem": "imagens/JUR-q34243.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34244",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Órgãos junto ao STJ",
   "concursos": [
    "stj"
@@ -804,11 +847,12 @@
    "editar súmulas vinculantes"
   ],
   "correta": 1,
-  "explicacao": "Art. 105, parágrafo único, I, da CF."
+  "explicacao": "Art. 105, parágrafo único, I, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34245",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "CNJ",
   "concursos": [
    "stj"
@@ -822,11 +866,12 @@
    "o Advogado-Geral da União"
   ],
   "correta": 3,
-  "explicacao": "Art. 103-B, §5º, da CF."
+  "explicacao": "Art. 103-B, §5º, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34246",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Uniformização",
   "concursos": [
    "stj"
@@ -841,11 +886,12 @@
   ],
   "correta": 2,
   "explicacao": "Art. 1.043 do CPC.",
-  "imagem": "imagens/JUR-q34246.png"
+  "imagem": "imagens/JUR-q34246.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34247",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Uniformização",
   "concursos": [
    "stj"
@@ -859,11 +905,12 @@
    "48 horas"
   ],
   "correta": 0,
-  "explicacao": "Arts. 219 e 1.003, §5º, do CPC."
+  "explicacao": "Arts. 219 e 1.003, §5º, do CPC.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34248",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Uniformização",
   "concursos": [
    "stj"
@@ -877,11 +924,12 @@
    "houver grande repercussão social, sem repetição em múltiplos processos"
   ],
   "correta": 4,
-  "explicacao": "Art. 947, caput, do CPC."
+  "explicacao": "Art. 947, caput, do CPC.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34249",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recursos repetitivos",
   "concursos": [
    "stj"
@@ -896,11 +944,12 @@
   ],
   "correta": 1,
   "explicacao": "Art. 1.036 do CPC.",
-  "imagem": "imagens/JUR-q34249.png"
+  "imagem": "imagens/JUR-q34249.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34250",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recursos repetitivos",
   "concursos": [
    "stj"
@@ -914,11 +963,12 @@
    "somente em processos futuros criminais"
   ],
   "correta": 3,
-  "explicacao": "Art. 927, III, do CPC."
+  "explicacao": "Art. 927, III, do CPC.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34251",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Reclamação",
   "concursos": [
    "stj"
@@ -932,11 +982,12 @@
    "juizado especial apenas"
   ],
   "correta": 2,
-  "explicacao": "Art. 988, II, do CPC."
+  "explicacao": "Art. 988, II, do CPC.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34252",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Reclamação",
   "concursos": [
    "stj"
@@ -951,11 +1002,12 @@
   ],
   "correta": 0,
   "explicacao": "Art. 988, §5º, I, do CPC.",
-  "imagem": "imagens/JUR-q34252.png"
+  "imagem": "imagens/JUR-q34252.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34253",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Competência",
   "concursos": [
    "stj"
@@ -969,11 +1021,12 @@
    "todo o território nacional"
   ],
   "correta": 4,
-  "explicacao": "Art. 92, §2º, da CF."
+  "explicacao": "Art. 92, §2º, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34254",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Competência",
   "concursos": [
    "stj"
@@ -987,11 +1040,12 @@
    "VII"
   ],
   "correta": 1,
-  "explicacao": "Art. 92, II, da CF; o I é o STF."
+  "explicacao": "Art. 92, II, da CF; o I é o STF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34255",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recurso especial",
   "concursos": [
    "stj"
@@ -1006,11 +1060,12 @@
   ],
   "correta": 3,
   "explicacao": "Art. 102, III, da CF.",
-  "imagem": "imagens/JUR-q34255.png"
+  "imagem": "imagens/JUR-q34255.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34256",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Uniformização",
   "concursos": [
    "stj"
@@ -1024,11 +1079,12 @@
    "têm força de emenda constitucional"
   ],
   "correta": 2,
-  "explicacao": "O efeito vinculante do art. 103-A é das súmulas do STF."
+  "explicacao": "O efeito vinculante do art. 103-A é das súmulas do STF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34257",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Deslocamento de competência",
   "concursos": [
    "stj"
@@ -1042,11 +1098,12 @@
    "Senado"
   ],
   "correta": 0,
-  "explicacao": "Art. 109, §5º, da CF."
+  "explicacao": "Art. 109, §5º, da CF.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34258",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Competência originária",
   "concursos": [
    "stj"
@@ -1061,11 +1118,12 @@
   ],
   "correta": 4,
   "explicacao": "Art. 105, I, a, da CF.",
-  "imagem": "imagens/JUR-q34258.png"
+  "imagem": "imagens/JUR-q34258.png",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34259",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Regimento Interno",
   "concursos": [
    "stj"
@@ -1079,11 +1137,12 @@
    "Vice-Presidente em todos os casos"
   ],
   "correta": 1,
-  "explicacao": "Regimento Interno do STJ."
+  "explicacao": "Regimento Interno do STJ.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34260",
-  "materia": "STJ: Competência e Regimento Interno",
+  "materia": "Competência e Regimento Interno",
   "assunto": "Recurso especial",
   "concursos": [
    "stj"
@@ -1097,7 +1156,8 @@
    "certidão de trânsito em julgado apenas"
   ],
   "correta": 3,
-  "explicacao": "Art. 1.029, §1º, do CPC."
+  "explicacao": "Art. 1.029, §1º, do CPC.",
+  "termos": "Competência Regimento Interno STF: Competência e Regimento Interno STJ: Competência e Regimento Interno"
  },
  {
   "id": "q34261",
@@ -1116,7 +1176,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 2º do Código Civil.",
-  "imagem": "imagens/JUR-q34261.png"
+  "imagem": "imagens/JUR-q34261.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34262",
@@ -1134,7 +1195,8 @@
    "os maiores de 70 anos"
   ],
   "correta": 0,
-  "explicacao": "Art. 3º do CC, com redação da Lei 13.146/2015."
+  "explicacao": "Art. 3º do CC, com redação da Lei 13.146/2015.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34263",
@@ -1152,7 +1214,8 @@
    "18 anos completos"
   ],
   "correta": 4,
-  "explicacao": "Art. 5º do CC."
+  "explicacao": "Art. 5º do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34264",
@@ -1171,7 +1234,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 5º, parágrafo único, I, do CC.",
-  "imagem": "imagens/JUR-q34264.png"
+  "imagem": "imagens/JUR-q34264.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34265",
@@ -1189,7 +1253,8 @@
    "local de votação"
   ],
   "correta": 3,
-  "explicacao": "Art. 70 do CC."
+  "explicacao": "Art. 70 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34266",
@@ -1207,7 +1272,8 @@
    "somente bens da União"
   ],
   "correta": 2,
-  "explicacao": "Art. 79 do CC."
+  "explicacao": "Art. 79 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34267",
@@ -1226,7 +1292,8 @@
   ],
   "correta": 0,
   "explicacao": "Art. 99, I, do CC.",
-  "imagem": "imagens/JUR-q34267.png"
+  "imagem": "imagens/JUR-q34267.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34268",
@@ -1244,7 +1311,8 @@
    "observadas as exigências da lei"
   ],
   "correta": 4,
-  "explicacao": "Art. 101 do CC."
+  "explicacao": "Art. 101 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34269",
@@ -1262,7 +1330,8 @@
    "homologação judicial sempre"
   ],
   "correta": 1,
-  "explicacao": "Art. 104 do CC."
+  "explicacao": "Art. 104 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34270",
@@ -1281,7 +1350,8 @@
   ],
   "correta": 3,
   "explicacao": "Arts. 138 e 171, II, do CC.",
-  "imagem": "imagens/JUR-q34270.png"
+  "imagem": "imagens/JUR-q34270.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34271",
@@ -1299,7 +1369,8 @@
    "a capacidade civil"
   ],
   "correta": 2,
-  "explicacao": "Art. 189 do CC."
+  "explicacao": "Art. 189 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34272",
@@ -1317,7 +1388,8 @@
    "1 ano"
   ],
   "correta": 0,
-  "explicacao": "Art. 205 do CC."
+  "explicacao": "Art. 205 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34273",
@@ -1336,7 +1408,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 206, §3º, V, do CC; art. 27 do CDC.",
-  "imagem": "imagens/JUR-q34273.png"
+  "imagem": "imagens/JUR-q34273.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34274",
@@ -1354,7 +1427,8 @@
    "o contrato vira doação"
   ],
   "correta": 1,
-  "explicacao": "Art. 234 do CC."
+  "explicacao": "Art. 234 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34275",
@@ -1372,7 +1446,8 @@
    "é proibida"
   ],
   "correta": 3,
-  "explicacao": "Art. 265 do CC."
+  "explicacao": "Art. 265 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34276",
@@ -1391,7 +1466,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 309 do CC.",
-  "imagem": "imagens/JUR-q34276.png"
+  "imagem": "imagens/JUR-q34276.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34277",
@@ -1409,7 +1485,8 @@
    "tributárias apenas"
   ],
   "correta": 0,
-  "explicacao": "Art. 369 do CC."
+  "explicacao": "Art. 369 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34278",
@@ -1427,7 +1504,8 @@
    "criação de nova obrigação que a substitui"
   ],
   "correta": 4,
-  "explicacao": "Art. 360 do CC."
+  "explicacao": "Art. 360 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34279",
@@ -1446,7 +1524,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 482 do CC.",
-  "imagem": "imagens/JUR-q34279.png"
+  "imagem": "imagens/JUR-q34279.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34280",
@@ -1464,7 +1543,8 @@
    "com a escritura sem registro"
   ],
   "correta": 3,
-  "explicacao": "Art. 1.245 do CC."
+  "explicacao": "Art. 1.245 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34281",
@@ -1482,7 +1562,8 @@
    "objeto de crime"
   ],
   "correta": 2,
-  "explicacao": "Art. 441 do CC."
+  "explicacao": "Art. 441 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34282",
@@ -1501,7 +1582,8 @@
   ],
   "correta": 0,
   "explicacao": "Art. 447 do CC.",
-  "imagem": "imagens/JUR-q34282.png"
+  "imagem": "imagens/JUR-q34282.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34283",
@@ -1519,7 +1601,8 @@
    "escritura pública"
   ],
   "correta": 4,
-  "explicacao": "Art. 541 do CC."
+  "explicacao": "Art. 541 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34284",
@@ -1537,7 +1620,8 @@
    "ato do credor"
   ],
   "correta": 1,
-  "explicacao": "Art. 819 do CC."
+  "explicacao": "Art. 819 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34285",
@@ -1556,7 +1640,8 @@
   ],
   "correta": 3,
   "explicacao": "Art. 586 do CC.",
-  "imagem": "imagens/JUR-q34285.png"
+  "imagem": "imagens/JUR-q34285.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34286",
@@ -1574,7 +1659,8 @@
    "penhorada"
   ],
   "correta": 2,
-  "explicacao": "Art. 579 do CC."
+  "explicacao": "Art. 579 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34287",
@@ -1592,7 +1678,8 @@
    "negócio jurídico nulo"
   ],
   "correta": 0,
-  "explicacao": "Art. 186 do CC."
+  "explicacao": "Art. 186 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34288",
@@ -1611,7 +1698,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 927, parágrafo único, do CC.",
-  "imagem": "imagens/JUR-q34288.png"
+  "imagem": "imagens/JUR-q34288.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34289",
@@ -1629,7 +1717,8 @@
    "eleitoral"
   ],
   "correta": 1,
-  "explicacao": "Art. 5º, V e X, da CF."
+  "explicacao": "Art. 5º, V e X, da CF.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34290",
@@ -1647,7 +1736,8 @@
    "limitada a dano moral"
   ],
   "correta": 3,
-  "explicacao": "Arts. 932, I, e 933 do CC."
+  "explicacao": "Arts. 932, I, e 933 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34291",
@@ -1666,7 +1756,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 226, §6º, da CF.",
-  "imagem": "imagens/JUR-q34291.png"
+  "imagem": "imagens/JUR-q34291.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34292",
@@ -1684,7 +1775,8 @@
    "doados com cláusula de incomunicabilidade"
   ],
   "correta": 0,
-  "explicacao": "Art. 1.658 do CC."
+  "explicacao": "Art. 1.658 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34293",
@@ -1702,7 +1794,8 @@
    "não houver acordo e ambos os genitores estiverem aptos, ressalvadas exceções"
   ],
   "correta": 4,
-  "explicacao": "Art. 1.584, §2º, do CC."
+  "explicacao": "Art. 1.584, §2º, do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34294",
@@ -1721,7 +1814,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 1.694, §1º, do CC.",
-  "imagem": "imagens/JUR-q34294.png"
+  "imagem": "imagens/JUR-q34294.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34295",
@@ -1739,7 +1833,8 @@
    "ao cônjuge sobrevivente exclusivamente"
   ],
   "correta": 3,
-  "explicacao": "Art. 1.784 do CC (princípio da saisine)."
+  "explicacao": "Art. 1.784 do CC (princípio da saisine).",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34296",
@@ -1757,7 +1852,8 @@
    "apenas cônjuge"
   ],
   "correta": 2,
-  "explicacao": "Art. 1.845 do CC."
+  "explicacao": "Art. 1.845 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34297",
@@ -1776,7 +1872,8 @@
   ],
   "correta": 0,
   "explicacao": "Art. 1.846 do CC.",
-  "imagem": "imagens/JUR-q34297.png"
+  "imagem": "imagens/JUR-q34297.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34298",
@@ -1794,7 +1891,8 @@
    "usar, gozar e dispor da coisa, e reavê-la de quem injustamente a possua"
   ],
   "correta": 4,
-  "explicacao": "Art. 1.228 do CC."
+  "explicacao": "Art. 1.228 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34299",
@@ -1812,7 +1910,8 @@
    "1 ano"
   ],
   "correta": 1,
-  "explicacao": "Art. 1.238 do CC."
+  "explicacao": "Art. 1.238 do CC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34300",
@@ -1831,7 +1930,8 @@
   ],
   "correta": 3,
   "explicacao": "Art. 2º do CPC.",
-  "imagem": "imagens/JUR-q34300.png"
+  "imagem": "imagens/JUR-q34300.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34301",
@@ -1849,7 +1949,8 @@
    "lei municipal"
   ],
   "correta": 2,
-  "explicacao": "Art. 16 do CPC."
+  "explicacao": "Art. 16 do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34302",
@@ -1867,7 +1968,8 @@
    "audiência prévia obrigatória em todos os casos"
   ],
   "correta": 0,
-  "explicacao": "Art. 17 e seguintes do CPC tratam de condições e pressupostos."
+  "explicacao": "Art. 17 e seguintes do CPC tratam de condições e pressupostos.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34303",
@@ -1886,7 +1988,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 17 do CPC.",
-  "imagem": "imagens/JUR-q34303.png"
+  "imagem": "imagens/JUR-q34303.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34304",
@@ -1904,7 +2007,8 @@
    "transfere a propriedade"
   ],
   "correta": 1,
-  "explicacao": "Art. 240 do CPC."
+  "explicacao": "Art. 240 do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34305",
@@ -1922,7 +2026,8 @@
    "48 horas"
   ],
   "correta": 3,
-  "explicacao": "Art. 335 do CPC."
+  "explicacao": "Art. 335 do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34306",
@@ -1941,7 +2046,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 300 do CPC.",
-  "imagem": "imagens/JUR-q34306.png"
+  "imagem": "imagens/JUR-q34306.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34307",
@@ -1959,7 +2065,8 @@
    "Regimento do STJ apenas"
   ],
   "correta": 0,
-  "explicacao": "Art. 311 do CPC."
+  "explicacao": "Art. 311 do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34308",
@@ -1977,7 +2084,8 @@
    "estável, nos termos do art. 304 do CPC"
   ],
   "correta": 4,
-  "explicacao": "Art. 304 do CPC."
+  "explicacao": "Art. 304 do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34309",
@@ -1996,7 +2104,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 485, VI, do CPC; decadência resolve o mérito (art. 487, II).",
-  "imagem": "imagens/JUR-q34309.png"
+  "imagem": "imagens/JUR-q34309.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34310",
@@ -2014,7 +2123,8 @@
    "determina arquivamento provisório"
   ],
   "correta": 3,
-  "explicacao": "Art. 487, I, do CPC."
+  "explicacao": "Art. 487, I, do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34311",
@@ -2032,7 +2142,8 @@
    "administrativa"
   ],
   "correta": 2,
-  "explicacao": "Art. 502 do CPC."
+  "explicacao": "Art. 502 do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34312",
@@ -2051,7 +2162,8 @@
   ],
   "correta": 0,
   "explicacao": "Art. 1.003, §5º, do CPC.",
-  "imagem": "imagens/JUR-q34312.png"
+  "imagem": "imagens/JUR-q34312.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34313",
@@ -2069,7 +2181,8 @@
    "5 dias úteis"
   ],
   "correta": 4,
-  "explicacao": "Art. 1.023 do CPC."
+  "explicacao": "Art. 1.023 do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34314",
@@ -2087,7 +2200,8 @@
    "anular lei"
   ],
   "correta": 1,
-  "explicacao": "Art. 1.022 do CPC."
+  "explicacao": "Art. 1.022 do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34315",
@@ -2106,7 +2220,8 @@
   ],
   "correta": 3,
   "explicacao": "Art. 1.009 do CPC.",
-  "imagem": "imagens/JUR-q34315.png"
+  "imagem": "imagens/JUR-q34315.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34316",
@@ -2124,7 +2239,8 @@
    "contra ato administrativo"
   ],
   "correta": 2,
-  "explicacao": "Art. 1.015 do CPC."
+  "explicacao": "Art. 1.015 do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34317",
@@ -2142,7 +2258,8 @@
    "reclamação necessariamente"
   ],
   "correta": 0,
-  "explicacao": "Art. 1.015, I, do CPC."
+  "explicacao": "Art. 1.015, I, do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34318",
@@ -2161,7 +2278,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 997, §2º, do CPC.",
-  "imagem": "imagens/JUR-q34318.png"
+  "imagem": "imagens/JUR-q34318.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34319",
@@ -2179,7 +2297,8 @@
    "48 horas"
   ],
   "correta": 1,
-  "explicacao": "Art. 523 do CPC."
+  "explicacao": "Art. 523 do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34320",
@@ -2197,7 +2316,8 @@
    "juros de 12% ao mês"
   ],
   "correta": 3,
-  "explicacao": "Art. 523, §1º, do CPC."
+  "explicacao": "Art. 523, §1º, do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34321",
@@ -2216,7 +2336,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 525 do CPC.",
-  "imagem": "imagens/JUR-q34321.png"
+  "imagem": "imagens/JUR-q34321.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34322",
@@ -2234,7 +2355,8 @@
    "despacho inicial"
   ],
   "correta": 0,
-  "explicacao": "Art. 784 do CPC."
+  "explicacao": "Art. 784 do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34323",
@@ -2252,7 +2374,8 @@
    "3 dias úteis"
   ],
   "correta": 4,
-  "explicacao": "Art. 829 do CPC."
+  "explicacao": "Art. 829 do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34324",
@@ -2271,7 +2394,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 833, IV, do CPC.",
-  "imagem": "imagens/JUR-q34324.png"
+  "imagem": "imagens/JUR-q34324.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34325",
@@ -2289,7 +2413,8 @@
    "propriedade do Estado"
   ],
   "correta": 3,
-  "explicacao": "Lei 8.009/1990."
+  "explicacao": "Lei 8.009/1990.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34326",
@@ -2307,7 +2432,8 @@
    "houver advogado"
   ],
   "correta": 2,
-  "explicacao": "Art. 334, §4º, do CPC."
+  "explicacao": "Art. 334, §4º, do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34327",
@@ -2326,7 +2452,8 @@
   ],
   "correta": 0,
   "explicacao": "Art. 3º, §3º, do CPC.",
-  "imagem": "imagens/JUR-q34327.png"
+  "imagem": "imagens/JUR-q34327.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34328",
@@ -2344,7 +2471,8 @@
    "art. 98 do CPC"
   ],
   "correta": 4,
-  "explicacao": "Art. 98 do CPC."
+  "explicacao": "Art. 98 do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34329",
@@ -2362,7 +2490,8 @@
    "nunca de ofício"
   ],
   "correta": 1,
-  "explicacao": "Art. 64, §1º, do CPC."
+  "explicacao": "Art. 64, §1º, do CPC.",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34330",
@@ -2381,7 +2510,8 @@
   ],
   "correta": 3,
   "explicacao": "Art. 64 do CPC.",
-  "imagem": "imagens/JUR-q34330.png"
+  "imagem": "imagens/JUR-q34330.png",
+  "termos": "Direito Civil Direito Civil e Processual Civil Aplicados Processual Civil"
  },
  {
   "id": "q34331",
@@ -2399,7 +2529,8 @@
    "individualização da pena"
   ],
   "correta": 2,
-  "explicacao": "Art. 5º, XXXIX, da CF e art. 1º do CP."
+  "explicacao": "Art. 5º, XXXIX, da CF e art. 1º do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34332",
@@ -2417,7 +2548,8 @@
    "depende de decreto presidencial"
   ],
   "correta": 0,
-  "explicacao": "Art. 5º, XL, da CF e art. 2º do CP."
+  "explicacao": "Art. 5º, XL, da CF e art. 2º do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34333",
@@ -2436,7 +2568,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 4º do CP (teoria da atividade).",
-  "imagem": "imagens/JUR-q34333.png"
+  "imagem": "imagens/JUR-q34333.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34334",
@@ -2454,7 +2587,8 @@
    "agiu em legítima defesa"
   ],
   "correta": 1,
-  "explicacao": "Art. 18, I, do CP."
+  "explicacao": "Art. 18, I, do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34335",
@@ -2472,7 +2606,8 @@
    "coação moral irresistível"
   ],
   "correta": 3,
-  "explicacao": "Art. 18, II, e parágrafo único, do CP."
+  "explicacao": "Art. 18, II, e parágrafo único, do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34336",
@@ -2491,7 +2626,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 14, II, do CP.",
-  "imagem": "imagens/JUR-q34336.png"
+  "imagem": "imagens/JUR-q34336.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34337",
@@ -2509,7 +2645,8 @@
    "por contravenção apenas"
   ],
   "correta": 0,
-  "explicacao": "Art. 15 do CP."
+  "explicacao": "Art. 15 do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34338",
@@ -2527,7 +2664,8 @@
    "legítima defesa, estado de necessidade, estrito cumprimento do dever legal e exercício regular de direito"
   ],
   "correta": 4,
-  "explicacao": "Art. 23 do CP."
+  "explicacao": "Art. 23 do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34339",
@@ -2546,7 +2684,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 25 do CP.",
-  "imagem": "imagens/JUR-q34339.png"
+  "imagem": "imagens/JUR-q34339.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34340",
@@ -2564,7 +2703,8 @@
    "12 anos"
   ],
   "correta": 3,
-  "explicacao": "Art. 27 do CP e art. 228 da CF."
+  "explicacao": "Art. 27 do CP e art. 228 da CF.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34341",
@@ -2582,7 +2722,8 @@
    "menor de 21 anos"
   ],
   "correta": 2,
-  "explicacao": "Art. 26 do CP."
+  "explicacao": "Art. 26 do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34342",
@@ -2601,7 +2742,8 @@
   ],
   "correta": 0,
   "explicacao": "Art. 20 do CP.",
-  "imagem": "imagens/JUR-q34342.png"
+  "imagem": "imagens/JUR-q34342.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34343",
@@ -2619,7 +2761,8 @@
    "reclusão e detenção"
   ],
   "correta": 4,
-  "explicacao": "Art. 33 do CP; art. 5º, XLVII, da CF veda várias penas."
+  "explicacao": "Art. 33 do CP; art. 5º, XLVII, da CF veda várias penas.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34344",
@@ -2637,7 +2780,8 @@
    "de livramento imediato"
   ],
   "correta": 1,
-  "explicacao": "Art. 33 do CP."
+  "explicacao": "Art. 33 do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34345",
@@ -2656,7 +2800,8 @@
   ],
   "correta": 3,
   "explicacao": "Art. 43 do CP.",
-  "imagem": "imagens/JUR-q34345.png"
+  "imagem": "imagens/JUR-q34345.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34346",
@@ -2674,7 +2819,8 @@
    "cestas básicas obrigatórias"
   ],
   "correta": 2,
-  "explicacao": "Art. 49 do CP."
+  "explicacao": "Art. 49 do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34347",
@@ -2692,7 +2838,8 @@
    "art. 5º do CPC"
   ],
   "correta": 0,
-  "explicacao": "Art. 59 do CP."
+  "explicacao": "Art. 59 do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34348",
@@ -2711,7 +2858,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 61 do CP.",
-  "imagem": "imagens/JUR-q34348.png"
+  "imagem": "imagens/JUR-q34348.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34349",
@@ -2729,7 +2877,8 @@
    "usar veneno"
   ],
   "correta": 1,
-  "explicacao": "Art. 65, III, d, do CP."
+  "explicacao": "Art. 65, III, d, do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34350",
@@ -2747,7 +2896,8 @@
    "extintas"
   ],
   "correta": 3,
-  "explicacao": "Art. 69 do CP."
+  "explicacao": "Art. 69 do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34351",
@@ -2766,7 +2916,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 71 do CP.",
-  "imagem": "imagens/JUR-q34351.png"
+  "imagem": "imagens/JUR-q34351.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34352",
@@ -2784,7 +2935,8 @@
    "tempo de prisão preventiva apenas"
   ],
   "correta": 0,
-  "explicacao": "Art. 109 do CP."
+  "explicacao": "Art. 109 do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34353",
@@ -2802,7 +2954,8 @@
    "o recebimento da denúncia ou queixa e a publicação da sentença condenatória recorrível"
   ],
   "correta": 4,
-  "explicacao": "Art. 117 do CP."
+  "explicacao": "Art. 117 do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34354",
@@ -2821,7 +2974,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 107 do CP.",
-  "imagem": "imagens/JUR-q34354.png"
+  "imagem": "imagens/JUR-q34354.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34355",
@@ -2839,7 +2993,8 @@
    "defensor público"
   ],
   "correta": 3,
-  "explicacao": "Art. 100 do CP e art. 129, I, da CF."
+  "explicacao": "Art. 100 do CP e art. 129, I, da CF.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34356",
@@ -2857,7 +3012,8 @@
    "reclamação ao STJ"
   ],
   "correta": 2,
-  "explicacao": "Art. 100, §2º, do CP."
+  "explicacao": "Art. 100, §2º, do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34357",
@@ -2876,7 +3032,8 @@
   ],
   "correta": 0,
   "explicacao": "Art. 100, §1º, do CP.",
-  "imagem": "imagens/JUR-q34357.png"
+  "imagem": "imagens/JUR-q34357.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34358",
@@ -2894,7 +3051,8 @@
    "administrativo, inquisitivo e preparatório da ação penal"
   ],
   "correta": 4,
-  "explicacao": "Arts. 4º a 23 do CPP."
+  "explicacao": "Arts. 4º a 23 do CPP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34359",
@@ -2912,7 +3070,8 @@
    "autorização do prefeito"
   ],
   "correta": 1,
-  "explicacao": "Art. 17 e art. 28 do CPP."
+  "explicacao": "Art. 17 e art. 28 do CPP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34360",
@@ -2931,7 +3090,8 @@
   ],
   "correta": 3,
   "explicacao": "Art. 5º, LXI, da CF.",
-  "imagem": "imagens/JUR-q34360.png"
+  "imagem": "imagens/JUR-q34360.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34361",
@@ -2949,7 +3109,8 @@
    "forçar confissão"
   ],
   "correta": 2,
-  "explicacao": "Art. 312 do CPP."
+  "explicacao": "Art. 312 do CPP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34362",
@@ -2967,7 +3128,8 @@
    "tempo indeterminado"
   ],
   "correta": 0,
-  "explicacao": "Lei 7.960/1989, art. 2º."
+  "explicacao": "Lei 7.960/1989, art. 2º.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34363",
@@ -2986,7 +3148,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 310 do CPP.",
-  "imagem": "imagens/JUR-q34363.png"
+  "imagem": "imagens/JUR-q34363.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34364",
@@ -3004,7 +3167,8 @@
    "banimento"
   ],
   "correta": 1,
-  "explicacao": "Art. 319 do CPP."
+  "explicacao": "Art. 319 do CPP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34365",
@@ -3022,7 +3186,8 @@
    "posse de bem imóvel"
   ],
   "correta": 3,
-  "explicacao": "Art. 5º, LXVIII, da CF."
+  "explicacao": "Art. 5º, LXVIII, da CF.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34366",
@@ -3041,7 +3206,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 654 do CPP.",
-  "imagem": "imagens/JUR-q34366.png"
+  "imagem": "imagens/JUR-q34366.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34367",
@@ -3059,7 +3225,8 @@
    "agravo em execução"
   ],
   "correta": 0,
-  "explicacao": "Art. 5º, LXIX, da CF."
+  "explicacao": "Art. 5º, LXIX, da CF.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34368",
@@ -3077,7 +3244,8 @@
    "obtidas por meios ilícitos"
   ],
   "correta": 4,
-  "explicacao": "Art. 5º, LVI, da CF."
+  "explicacao": "Art. 5º, LVI, da CF.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34369",
@@ -3096,7 +3264,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 155 do CPP.",
-  "imagem": "imagens/JUR-q34369.png"
+  "imagem": "imagens/JUR-q34369.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34370",
@@ -3114,7 +3283,8 @@
    "contra a administração"
   ],
   "correta": 3,
-  "explicacao": "Art. 5º, XXXVIII, d, da CF."
+  "explicacao": "Art. 5º, XXXVIII, d, da CF.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34371",
@@ -3132,7 +3302,8 @@
    "ausência de defesa"
   ],
   "correta": 2,
-  "explicacao": "Art. 5º, XXXVIII, da CF."
+  "explicacao": "Art. 5º, XXXVIII, da CF.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34372",
@@ -3151,7 +3322,8 @@
   ],
   "correta": 0,
   "explicacao": "Art. 381 do CPP.",
-  "imagem": "imagens/JUR-q34372.png"
+  "imagem": "imagens/JUR-q34372.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34373",
@@ -3169,7 +3341,8 @@
    "não houver prova suficiente para a condenação"
   ],
   "correta": 4,
-  "explicacao": "Art. 386, VII, do CPP."
+  "explicacao": "Art. 386, VII, do CPP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34374",
@@ -3187,7 +3360,8 @@
    "30 dias"
   ],
   "correta": 1,
-  "explicacao": "Art. 593 do CPP."
+  "explicacao": "Art. 593 do CPP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34375",
@@ -3206,7 +3380,8 @@
   ],
   "correta": 3,
   "explicacao": "Art. 581, IV, do CPP.",
-  "imagem": "imagens/JUR-q34375.png"
+  "imagem": "imagens/JUR-q34375.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34376",
@@ -3224,7 +3399,8 @@
    "30 dias"
   ],
   "correta": 2,
-  "explicacao": "Art. 382 do CPP."
+  "explicacao": "Art. 382 do CPP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34377",
@@ -3242,7 +3418,8 @@
    "por terceiro sem interesse"
   ],
   "correta": 0,
-  "explicacao": "Art. 622 do CPP."
+  "explicacao": "Art. 622 do CPP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34378",
@@ -3261,7 +3438,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 1º da LEP.",
-  "imagem": "imagens/JUR-q34378.png"
+  "imagem": "imagens/JUR-q34378.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34379",
@@ -3279,7 +3457,8 @@
    "pagamento de multa apenas"
   ],
   "correta": 1,
-  "explicacao": "Art. 112 da LEP, com redação da Lei 13.964/2019."
+  "explicacao": "Art. 112 da LEP, com redação da Lei 13.964/2019.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34380",
@@ -3297,7 +3476,8 @@
    "autorização do Congresso"
   ],
   "correta": 3,
-  "explicacao": "Art. 83 do CP."
+  "explicacao": "Art. 83 do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34381",
@@ -3316,7 +3496,8 @@
   ],
   "correta": 2,
   "explicacao": "Lei 8.072/1990, art. 1º.",
-  "imagem": "imagens/JUR-q34381.png"
+  "imagem": "imagens/JUR-q34381.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34382",
@@ -3334,12 +3515,13 @@
    "habeas corpus"
   ],
   "correta": 0,
-  "explicacao": "Art. 5º, XLIII, da CF e Lei 8.072/1990."
+  "explicacao": "Art. 5º, XLIII, da CF e Lei 8.072/1990.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34383",
   "materia": "Direito Penal e Processual Penal",
-  "assunto": "Lei de drogas",
+  "assunto": "Lei de Drogas",
   "concursos": [
    "stj"
   ],
@@ -3352,7 +3534,8 @@
    "natureza e quantidade da substância, local e condições da ação, circunstâncias sociais e pessoais"
   ],
   "correta": 4,
-  "explicacao": "Art. 28, §2º, da Lei 11.343/2006."
+  "explicacao": "Art. 28, §2º, da Lei 11.343/2006.",
+  "termos": "Direito Penal Lei de drogas Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34384",
@@ -3371,7 +3554,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 18 da Lei 11.340/2006.",
-  "imagem": "imagens/JUR-q34384.png"
+  "imagem": "imagens/JUR-q34384.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34385",
@@ -3389,7 +3573,8 @@
    "da prisão em flagrante"
   ],
   "correta": 3,
-  "explicacao": "Art. 112 do CP."
+  "explicacao": "Art. 112 do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34386",
@@ -3407,7 +3592,8 @@
    "8 anos"
   ],
   "correta": 2,
-  "explicacao": "Art. 77 do CP."
+  "explicacao": "Art. 77 do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34387",
@@ -3426,7 +3612,8 @@
   ],
   "correta": 0,
   "explicacao": "Art. 44 do CP.",
-  "imagem": "imagens/JUR-q34387.png"
+  "imagem": "imagens/JUR-q34387.png",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34388",
@@ -3444,12 +3631,13 @@
    "culpabilidade"
   ],
   "correta": 4,
-  "explicacao": "Art. 29 do CP."
+  "explicacao": "Art. 29 do CP.",
+  "termos": "Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34389",
   "materia": "Direito Penal e Processual Penal",
-  "assunto": "Crimes contra a administração",
+  "assunto": "Crimes contra a administração pública",
   "concursos": [
    "stj"
   ],
@@ -3462,12 +3650,13 @@
    "tráfico de influência apenas"
   ],
   "correta": 1,
-  "explicacao": "Art. 317 do CP."
+  "explicacao": "Art. 317 do CP.",
+  "termos": "Crimes contra a Administração Crimes contra a administração Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34390",
   "materia": "Direito Penal e Processual Penal",
-  "assunto": "Crimes contra a administração",
+  "assunto": "Crimes contra a administração pública",
   "concursos": [
    "stj"
   ],
@@ -3481,11 +3670,12 @@
   ],
   "correta": 3,
   "explicacao": "Art. 312 do CP.",
-  "imagem": "imagens/JUR-q34390.png"
+  "imagem": "imagens/JUR-q34390.png",
+  "termos": "Crimes contra a Administração Crimes contra a administração Direito Penal Noções de Direito Penal e Processual Penal Processual Penal"
  },
  {
   "id": "q34391",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Tributos",
   "concursos": [
    "stj"
@@ -3499,11 +3689,12 @@
    "possa ser criada por portaria sem lei"
   ],
   "correta": 2,
-  "explicacao": "Art. 3º do CTN."
+  "explicacao": "Art. 3º do CTN.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34392",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Tributos",
   "concursos": [
    "stj"
@@ -3517,11 +3708,12 @@
    "doações e legados"
   ],
   "correta": 0,
-  "explicacao": "Art. 5º do CTN e arts. 145, 148 e 149 da CF."
+  "explicacao": "Art. 5º do CTN e arts. 145, 148 e 149 da CF.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34393",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Impostos",
   "concursos": [
    "stj"
@@ -3536,11 +3728,12 @@
   ],
   "correta": 4,
   "explicacao": "Art. 16 do CTN.",
-  "imagem": "imagens/JUR-q34393.png"
+  "imagem": "imagens/JUR-q34393.png",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34394",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Taxas",
   "concursos": [
    "stj"
@@ -3554,11 +3747,12 @@
    "circulação de mercadoria"
   ],
   "correta": 1,
-  "explicacao": "Art. 145, II, da CF e art. 77 do CTN."
+  "explicacao": "Art. 145, II, da CF e art. 77 do CTN.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34395",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Contribuição de melhoria",
   "concursos": [
    "stj"
@@ -3572,11 +3766,12 @@
    "importação de produtos"
   ],
   "correta": 3,
-  "explicacao": "Art. 145, III, da CF."
+  "explicacao": "Art. 145, III, da CF.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34396",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Competência tributária",
   "concursos": [
    "stj"
@@ -3591,11 +3786,12 @@
   ],
   "correta": 2,
   "explicacao": "Art. 153 da CF.",
-  "imagem": "imagens/JUR-q34396.png"
+  "imagem": "imagens/JUR-q34396.png",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34397",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Competência tributária",
   "concursos": [
    "stj"
@@ -3609,11 +3805,12 @@
    "do Banco Central"
   ],
   "correta": 0,
-  "explicacao": "Art. 155, II, da CF."
+  "explicacao": "Art. 155, II, da CF.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34398",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Competência tributária",
   "concursos": [
    "stj"
@@ -3627,11 +3824,12 @@
    "dos Municípios"
   ],
   "correta": 4,
-  "explicacao": "Art. 156, I, da CF."
+  "explicacao": "Art. 156, I, da CF.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34399",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Competência tributária",
   "concursos": [
    "stj"
@@ -3646,11 +3844,12 @@
   ],
   "correta": 1,
   "explicacao": "Art. 156, III, da CF.",
-  "imagem": "imagens/JUR-q34399.png"
+  "imagem": "imagens/JUR-q34399.png",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34400",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Princípios tributários",
   "concursos": [
    "stj"
@@ -3664,11 +3863,12 @@
    "não cumulatividade"
   ],
   "correta": 3,
-  "explicacao": "Art. 150, I, da CF."
+  "explicacao": "Art. 150, I, da CF.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34401",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Princípios tributários",
   "concursos": [
    "stj"
@@ -3682,11 +3882,12 @@
    "sem lançamento"
   ],
   "correta": 2,
-  "explicacao": "Art. 150, III, b, da CF."
+  "explicacao": "Art. 150, III, b, da CF.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34402",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Princípios tributários",
   "concursos": [
    "stj"
@@ -3701,11 +3902,12 @@
   ],
   "correta": 0,
   "explicacao": "Art. 150, III, c, da CF.",
-  "imagem": "imagens/JUR-q34402.png"
+  "imagem": "imagens/JUR-q34402.png",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34403",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Princípios tributários",
   "concursos": [
    "stj"
@@ -3719,11 +3921,12 @@
    "patrimônio, renda ou serviços uns dos outros, entre União, Estados, DF e Municípios"
   ],
   "correta": 4,
-  "explicacao": "Art. 150, VI, a, da CF."
+  "explicacao": "Art. 150, VI, a, da CF.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34404",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Crédito tributário",
   "concursos": [
    "stj"
@@ -3737,11 +3940,12 @@
    "registro em cartório"
   ],
   "correta": 1,
-  "explicacao": "Art. 142 do CTN."
+  "explicacao": "Art. 142 do CTN.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34405",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Crédito tributário",
   "concursos": [
    "stj"
@@ -3756,11 +3960,12 @@
   ],
   "correta": 3,
   "explicacao": "Art. 150 do CTN.",
-  "imagem": "imagens/JUR-q34405.png"
+  "imagem": "imagens/JUR-q34405.png",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34406",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Crédito tributário",
   "concursos": [
    "stj"
@@ -3774,11 +3979,12 @@
    "transação extintiva"
   ],
   "correta": 2,
-  "explicacao": "Art. 151 do CTN."
+  "explicacao": "Art. 151 do CTN.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34407",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Crédito tributário",
   "concursos": [
    "stj"
@@ -3792,11 +3998,12 @@
    "reclamação administrativa"
   ],
   "correta": 0,
-  "explicacao": "Art. 156 do CTN."
+  "explicacao": "Art. 156 do CTN.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34408",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Crédito tributário",
   "concursos": [
    "stj"
@@ -3811,11 +4018,12 @@
   ],
   "correta": 4,
   "explicacao": "Art. 173 do CTN.",
-  "imagem": "imagens/JUR-q34408.png"
+  "imagem": "imagens/JUR-q34408.png",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34409",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Crédito tributário",
   "concursos": [
    "stj"
@@ -3829,11 +4037,12 @@
    "2 anos"
   ],
   "correta": 1,
-  "explicacao": "Art. 174 do CTN."
+  "explicacao": "Art. 174 do CTN.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34410",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Crédito tributário",
   "concursos": [
    "stj"
@@ -3847,11 +4056,12 @@
    "imunidade"
   ],
   "correta": 3,
-  "explicacao": "Art. 201 do CTN e Lei 6.830/1980."
+  "explicacao": "Art. 201 do CTN e Lei 6.830/1980.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34411",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Responsabilidade tributária",
   "concursos": [
    "stj"
@@ -3866,11 +4076,12 @@
   ],
   "correta": 2,
   "explicacao": "Art. 136 do CTN.",
-  "imagem": "imagens/JUR-q34411.png"
+  "imagem": "imagens/JUR-q34411.png",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34412",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Garantias",
   "concursos": [
    "stj"
@@ -3884,11 +4095,12 @@
    "locação"
   ],
   "correta": 0,
-  "explicacao": "Art. 186 do CTN."
+  "explicacao": "Art. 186 do CTN.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34413",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Previdência",
   "concursos": [
    "stj"
@@ -3902,11 +4114,12 @@
    "saúde, previdência e assistência social"
   ],
   "correta": 4,
-  "explicacao": "Art. 194 da CF."
+  "explicacao": "Art. 194 da CF.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34414",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Previdência",
   "concursos": [
    "stj"
@@ -3921,11 +4134,12 @@
   ],
   "correta": 1,
   "explicacao": "Art. 11 da Lei 8.213/1991.",
-  "imagem": "imagens/JUR-q34414.png"
+  "imagem": "imagens/JUR-q34414.png",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34415",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Previdência",
   "concursos": [
    "stj"
@@ -3939,11 +4153,12 @@
    "inscrição eleitoral"
   ],
   "correta": 3,
-  "explicacao": "Art. 13 da Lei 8.213/1991."
+  "explicacao": "Art. 13 da Lei 8.213/1991.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34416",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Previdência",
   "concursos": [
    "stj"
@@ -3957,11 +4172,12 @@
    "tempo indeterminado"
   ],
   "correta": 2,
-  "explicacao": "Art. 15 da Lei 8.213/1991."
+  "explicacao": "Art. 15 da Lei 8.213/1991.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34417",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Benefícios",
   "concursos": [
    "stj"
@@ -3976,11 +4192,12 @@
   ],
   "correta": 0,
   "explicacao": "Art. 201, §7º, I, da CF, com EC 103/2019.",
-  "imagem": "imagens/JUR-q34417.png"
+  "imagem": "imagens/JUR-q34417.png",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34418",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Benefícios",
   "concursos": [
    "stj"
@@ -3994,11 +4211,12 @@
    "15 dias consecutivos, preenchidos os requisitos"
   ],
   "correta": 4,
-  "explicacao": "Art. 59 da Lei 8.213/1991."
+  "explicacao": "Art. 59 da Lei 8.213/1991.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34419",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Benefícios",
   "concursos": [
    "stj"
@@ -4012,11 +4230,12 @@
    "nenhuma em qualquer caso"
   ],
   "correta": 1,
-  "explicacao": "Art. 25, I, da Lei 8.213/1991."
+  "explicacao": "Art. 25, I, da Lei 8.213/1991.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34420",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Benefícios",
   "concursos": [
    "stj"
@@ -4031,11 +4250,12 @@
   ],
   "correta": 3,
   "explicacao": "Art. 71 da Lei 8.213/1991.",
-  "imagem": "imagens/JUR-q34420.png"
+  "imagem": "imagens/JUR-q34420.png",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34421",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Benefícios",
   "concursos": [
    "stj"
@@ -4049,11 +4269,12 @@
    "do inventário"
   ],
   "correta": 2,
-  "explicacao": "Art. 74 da Lei 8.213/1991."
+  "explicacao": "Art. 74 da Lei 8.213/1991.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34422",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Benefícios",
   "concursos": [
    "stj"
@@ -4067,11 +4288,12 @@
    "empregador"
   ],
   "correta": 0,
-  "explicacao": "Art. 16, I, da Lei 8.213/1991."
+  "explicacao": "Art. 16, I, da Lei 8.213/1991.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34423",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Benefícios",
   "concursos": [
    "stj"
@@ -4086,11 +4308,12 @@
   ],
   "correta": 4,
   "explicacao": "Art. 203, V, da CF e Lei 8.742/1993.",
-  "imagem": "imagens/JUR-q34423.png"
+  "imagem": "imagens/JUR-q34423.png",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34424",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Benefícios",
   "concursos": [
    "stj"
@@ -4104,11 +4327,12 @@
    "desemprego"
   ],
   "correta": 1,
-  "explicacao": "Art. 86 da Lei 8.213/1991."
+  "explicacao": "Art. 86 da Lei 8.213/1991.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34425",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Benefícios",
   "concursos": [
    "stj"
@@ -4122,11 +4346,12 @@
    "companheiro desempregado"
   ],
   "correta": 3,
-  "explicacao": "Art. 65 da Lei 8.213/1991."
+  "explicacao": "Art. 65 da Lei 8.213/1991.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34426",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Custeio",
   "concursos": [
    "stj"
@@ -4141,11 +4366,12 @@
   ],
   "correta": 2,
   "explicacao": "Lei 8.212/1991.",
-  "imagem": "imagens/JUR-q34426.png"
+  "imagem": "imagens/JUR-q34426.png",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34427",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Custeio",
   "concursos": [
    "stj"
@@ -4159,11 +4385,12 @@
    "dívida externa"
   ],
   "correta": 0,
-  "explicacao": "Art. 195, I, a, da CF."
+  "explicacao": "Art. 195, I, a, da CF.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34428",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Previdência",
   "concursos": [
    "stj"
@@ -4177,11 +4404,12 @@
    "servidores públicos titulares de cargo efetivo"
   ],
   "correta": 4,
-  "explicacao": "Art. 40 da CF."
+  "explicacao": "Art. 40 da CF.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34429",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Previdência",
   "concursos": [
    "stj"
@@ -4196,11 +4424,12 @@
   ],
   "correta": 1,
   "explicacao": "Art. 202 da CF.",
-  "imagem": "imagens/JUR-q34429.png"
+  "imagem": "imagens/JUR-q34429.png",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34430",
-  "materia": "Direito Tributário e Previdenciário",
+  "materia": "Direito Tributário",
   "assunto": "Benefícios",
   "concursos": [
    "stj"
@@ -4214,11 +4443,12 @@
    "somente laudo do empregador sem exposição"
   ],
   "correta": 3,
-  "explicacao": "Art. 201, §1º, II, da CF e Lei 8.213/1991."
+  "explicacao": "Art. 201, §1º, II, da CF e Lei 8.213/1991.",
+  "termos": "Direito Tributário e Previdenciário Legislação Tributária e Direito Tributário"
  },
  {
   "id": "q34431",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Carreiras do Judiciário",
   "concursos": [
    "stj"
@@ -4232,11 +4462,12 @@
    "das Forças Armadas"
   ],
   "correta": 2,
-  "explicacao": "Lei 11.416/2006, art. 1º."
+  "explicacao": "Lei 11.416/2006, art. 1º.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34432",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Carreiras do Judiciário",
   "concursos": [
    "stj"
@@ -4251,11 +4482,12 @@
   ],
   "correta": 0,
   "explicacao": "Lei 11.416/2006, art. 2º.",
-  "imagem": "imagens/JUR-q34432.png"
+  "imagem": "imagens/JUR-q34432.png",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34433",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Carreiras do Judiciário",
   "concursos": [
    "stj"
@@ -4269,11 +4501,12 @@
    "curso de ensino superior completo"
   ],
   "correta": 4,
-  "explicacao": "Lei 11.416/2006, art. 8º."
+  "explicacao": "Lei 11.416/2006, art. 8º.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34434",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Carreiras do Judiciário",
   "concursos": [
    "stj"
@@ -4287,11 +4520,12 @@
    "experiência de 10 anos"
   ],
   "correta": 1,
-  "explicacao": "Lei 11.416/2006, art. 8º."
+  "explicacao": "Lei 11.416/2006, art. 8º.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34435",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Carreiras do Judiciário",
   "concursos": [
    "stj"
@@ -4306,11 +4540,12 @@
   ],
   "correta": 3,
   "explicacao": "Lei 11.416/2006.",
-  "imagem": "imagens/JUR-q34435.png"
+  "imagem": "imagens/JUR-q34435.png",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34436",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Carreiras do Judiciário",
   "concursos": [
    "stj"
@@ -4324,11 +4559,12 @@
    "para outro Poder"
   ],
   "correta": 2,
-  "explicacao": "Lei 11.416/2006, art. 9º."
+  "explicacao": "Lei 11.416/2006, art. 9º.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34437",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Carreiras do Judiciário",
   "concursos": [
    "stj"
@@ -4342,11 +4578,12 @@
    "entre tribunais por permuta automática"
   ],
   "correta": 0,
-  "explicacao": "Lei 11.416/2006, art. 9º."
+  "explicacao": "Lei 11.416/2006, art. 9º.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34438",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Carreiras do Judiciário",
   "concursos": [
    "stj"
@@ -4361,11 +4598,12 @@
   ],
   "correta": 4,
   "explicacao": "Lei 11.416/2006, art. 14.",
-  "imagem": "imagens/JUR-q34438.png"
+  "imagem": "imagens/JUR-q34438.png",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34439",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Carreiras do Judiciário",
   "concursos": [
    "stj"
@@ -4379,11 +4617,12 @@
    "o auxílio-alimentação"
   ],
   "correta": 1,
-  "explicacao": "Lei 11.416/2006, art. 13."
+  "explicacao": "Lei 11.416/2006, art. 13.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34440",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Servidores públicos",
   "concursos": [
    "stj"
@@ -4397,11 +4636,12 @@
    "Lei 14.133/2021"
   ],
   "correta": 3,
-  "explicacao": "Lei 8.112/1990."
+  "explicacao": "Lei 8.112/1990.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34441",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Servidores públicos",
   "concursos": [
    "stj"
@@ -4416,11 +4656,12 @@
   ],
   "correta": 2,
   "explicacao": "Art. 41 da CF.",
-  "imagem": "imagens/JUR-q34441.png"
+  "imagem": "imagens/JUR-q34441.png",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34442",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Servidores públicos",
   "concursos": [
    "stj"
@@ -4434,11 +4675,12 @@
    "por falta justificada"
   ],
   "correta": 0,
-  "explicacao": "Art. 41, §1º, da CF."
+  "explicacao": "Art. 41, §1º, da CF.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34443",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Ética",
   "concursos": [
    "stj"
@@ -4452,11 +4694,12 @@
    "legalidade, impessoalidade, moralidade, publicidade e eficiência"
   ],
   "correta": 4,
-  "explicacao": "Art. 37, caput, da CF (LIMPE)."
+  "explicacao": "Art. 37, caput, da CF (LIMPE).",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34444",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Ética",
   "concursos": [
    "stj"
@@ -4471,11 +4714,12 @@
   ],
   "correta": 1,
   "explicacao": "Art. 37, §1º, da CF.",
-  "imagem": "imagens/JUR-q34444.png"
+  "imagem": "imagens/JUR-q34444.png",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34445",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Ética",
   "concursos": [
    "stj"
@@ -4489,11 +4733,12 @@
    "dano presumido em todos os casos"
   ],
   "correta": 3,
-  "explicacao": "Art. 1º, §1º, da Lei 8.429/1992, com redação de 2021."
+  "explicacao": "Art. 1º, §1º, da Lei 8.429/1992, com redação de 2021.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34446",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Ética",
   "concursos": [
    "stj"
@@ -4507,11 +4752,12 @@
    "tributos federais"
   ],
   "correta": 2,
-  "explicacao": "Lei 12.527/2011."
+  "explicacao": "Lei 12.527/2011.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34447",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Ética",
   "concursos": [
    "stj"
@@ -4526,11 +4772,12 @@
   ],
   "correta": 0,
   "explicacao": "Lei 12.527/2011, art. 3º, I.",
-  "imagem": "imagens/JUR-q34447.png"
+  "imagem": "imagens/JUR-q34447.png",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34448",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Gestão judiciária",
   "concursos": [
    "stj"
@@ -4544,11 +4791,12 @@
    "administrativo, financeiro e disciplinar do Poder Judiciário, sem função jurisdicional"
   ],
   "correta": 4,
-  "explicacao": "Art. 103-B da CF."
+  "explicacao": "Art. 103-B da CF.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34449",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Gestão judiciária",
   "concursos": [
    "stj"
@@ -4562,11 +4810,12 @@
    "homologar sentenças estrangeiras"
   ],
   "correta": 1,
-  "explicacao": "Art. 103-B, §4º, da CF."
+  "explicacao": "Art. 103-B, §4º, da CF.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34450",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Gestão judiciária",
   "concursos": [
    "stj"
@@ -4581,11 +4830,12 @@
   ],
   "correta": 3,
   "explicacao": "Resoluções do CNJ sobre gestão estratégica.",
-  "imagem": "imagens/JUR-q34450.png"
+  "imagem": "imagens/JUR-q34450.png",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34451",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Sustentabilidade",
   "concursos": [
    "stj"
@@ -4599,11 +4849,12 @@
    "sigilo de dados ambientais"
   ],
   "correta": 2,
-  "explicacao": "Resolução CNJ 400/2021."
+  "explicacao": "Resolução CNJ 400/2021.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34452",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Sustentabilidade",
   "concursos": [
    "stj"
@@ -4617,11 +4868,12 @@
    "controlar constitucionalidade"
   ],
   "correta": 0,
-  "explicacao": "Resolução CNJ 400/2021."
+  "explicacao": "Resolução CNJ 400/2021.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34453",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Gestão judiciária",
   "concursos": [
    "stj"
@@ -4636,11 +4888,12 @@
   ],
   "correta": 4,
   "explicacao": "Lei 11.419/2006.",
-  "imagem": "imagens/JUR-q34453.png"
+  "imagem": "imagens/JUR-q34453.png",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34454",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Gestão judiciária",
   "concursos": [
    "stj"
@@ -4654,11 +4907,12 @@
    "Lei 14.133/2021"
   ],
   "correta": 1,
-  "explicacao": "Lei 13.709/2018."
+  "explicacao": "Lei 13.709/2018.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34455",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Ética",
   "concursos": [
    "stj"
@@ -4672,11 +4926,12 @@
    "venda de dados"
   ],
   "correta": 3,
-  "explicacao": "Art. 6º da LGPD."
+  "explicacao": "Art. 6º da LGPD.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34456",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Licitações",
   "concursos": [
    "stj"
@@ -4691,11 +4946,12 @@
   ],
   "correta": 2,
   "explicacao": "Lei 14.133/2021.",
-  "imagem": "imagens/JUR-q34456.png"
+  "imagem": "imagens/JUR-q34456.png",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34457",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Licitações",
   "concursos": [
    "stj"
@@ -4709,11 +4965,12 @@
    "leilão e tomada de preços apenas"
   ],
   "correta": 0,
-  "explicacao": "Art. 28 da Lei 14.133/2021."
+  "explicacao": "Art. 28 da Lei 14.133/2021.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34458",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Gestão judiciária",
   "concursos": [
    "stj"
@@ -4727,11 +4984,12 @@
    "CNJ"
   ],
   "correta": 4,
-  "explicacao": "Gestão estratégica do CNJ."
+  "explicacao": "Gestão estratégica do CNJ.",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34459",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Código de conduta",
   "concursos": [
    "stj"
@@ -4746,11 +5004,12 @@
   ],
   "correta": 1,
   "explicacao": "Código de Ética da Magistratura, CNJ, 2008.",
-  "imagem": "imagens/JUR-q34459.png"
+  "imagem": "imagens/JUR-q34459.png",
+  "termos": "Administração Judiciária e Normativos"
  },
  {
   "id": "q34460",
-  "materia": "Administração Judiciária e Normativos",
+  "materia": "Administração Judiciária",
   "assunto": "Ética",
   "concursos": [
    "stj"
@@ -4764,6 +5023,7 @@
    "manifestação política partidária em juízo"
   ],
   "correta": 3,
-  "explicacao": "Código de Ética da Magistratura Nacional."
+  "explicacao": "Código de Ética da Magistratura Nacional.",
+  "termos": "Administração Judiciária e Normativos"
  }
 ]

@@ -16,7 +16,8 @@
   ],
   "correta": 0,
   "explicacao": "Isolamento do local: delimitação e proteção da área para impedir alteração, remoção ou contaminação de vestígios. Deve ser estabelecido o quanto antes, com controle de acesso e registro de quem entra.",
-  "imagem": "imagens/POL-q42401.png"
+  "imagem": "imagens/POL-q42401.png",
+  "termos": ""
  },
  {
   "id": "q42402",
@@ -34,7 +35,8 @@
    "indício"
   ],
   "correta": 1,
-  "explicacao": "Vestígio: todo material, objeto ou marca encontrado e recolhido que pode ter relação com o fato. Ainda não passou, necessariamente, por análise que o relacione ao fato investigado."
+  "explicacao": "Vestígio: todo material, objeto ou marca encontrado e recolhido que pode ter relação com o fato. Ainda não passou, necessariamente, por análise que o relacione ao fato investigado.",
+  "termos": ""
  },
  {
   "id": "q42403",
@@ -52,7 +54,8 @@
    "cada transferência deve ser registrada com responsável, data, hora e condições do lacre"
   ],
   "correta": 2,
-  "explicacao": "Evidência: vestígio já analisado e relacionado, por exame, ao fato investigado. Resulta da interpretação técnica do vestígio, e não apenas de sua coleta."
+  "explicacao": "Evidência: vestígio já analisado e relacionado, por exame, ao fato investigado. Resulta da interpretação técnica do vestígio, e não apenas de sua coleta.",
+  "termos": ""
  },
  {
   "id": "q42404",
@@ -71,7 +74,8 @@
   ],
   "correta": 3,
   "explicacao": "Indício: circunstância conhecida e provada que, por indução, permite concluir outra circunstância. Não se confunde com o material coletado, pois é uma inferência a partir de fato conhecido.",
-  "imagem": "imagens/POL-q42404.png"
+  "imagem": "imagens/POL-q42404.png",
+  "termos": ""
  },
  {
   "id": "q42405",
@@ -89,7 +93,8 @@
    "conjunto de procedimentos que documenta a posse e o manuseio do vestígio desde a coleta até o descarte"
   ],
   "correta": 4,
-  "explicacao": "Cadeia de custódia: conjunto de procedimentos que documenta a posse e o manuseio do vestígio desde a coleta até o descarte. Cada transferência deve ser registrada com responsável, data, hora e condições do lacre."
+  "explicacao": "Cadeia de custódia: conjunto de procedimentos que documenta a posse e o manuseio do vestígio desde a coleta até o descarte. Cada transferência deve ser registrada com responsável, data, hora e condições do lacre.",
+  "termos": ""
  },
  {
   "id": "q42406",
@@ -107,7 +112,8 @@
    "balística terminal"
   ],
   "correta": 0,
-  "explicacao": "Lacre de segurança: dispositivo numerado que sela o invólucro e evidencia eventual abertura indevida. Sua integridade e numeração devem ser conferidas a cada recebimento."
+  "explicacao": "Lacre de segurança: dispositivo numerado que sela o invólucro e evidencia eventual abertura indevida. Sua integridade e numeração devem ser conferidas a cada recebimento.",
+  "termos": ""
  },
  {
   "id": "q42407",
@@ -126,7 +132,8 @@
   ],
   "correta": 1,
   "explicacao": "Coleta de vestígios biológicos úmidos: recolhimento de material biológico que exige secagem prévia antes do acondicionamento definitivo. A umidade favorece proliferação microbiana e degradação do dna.",
-  "imagem": "imagens/POL-q42407.png"
+  "imagem": "imagens/POL-q42407.png",
+  "termos": ""
  },
  {
   "id": "q42408",
@@ -144,7 +151,8 @@
    "conferir número e integridade do lacre antes de abrir e registrar qualquer divergência"
   ],
   "correta": 2,
-  "explicacao": "Acondicionamento individualizado: embalagem separada de cada vestígio, com identificação própria. Evita contaminação cruzada e mistura de materiais de origens distintas."
+  "explicacao": "Acondicionamento individualizado: embalagem separada de cada vestígio, com identificação própria. Evita contaminação cruzada e mistura de materiais de origens distintas.",
+  "termos": ""
  },
  {
   "id": "q42409",
@@ -162,7 +170,8 @@
    "análise da forma, tamanho e distribuição de manchas para inferir o mecanismo que as produziu"
   ],
   "correta": 3,
-  "explicacao": "Balística interna: estudo dos fenômenos que ocorrem dentro da arma, do acionamento até a saída do projétil pelo cano. Abrange pressão dos gases, deslocamento do projétil e marcação pelo raiamento."
+  "explicacao": "Balística interna: estudo dos fenômenos que ocorrem dentro da arma, do acionamento até a saída do projétil pelo cano. Abrange pressão dos gases, deslocamento do projétil e marcação pelo raiamento.",
+  "termos": ""
  },
  {
   "id": "q42410",
@@ -181,7 +190,8 @@
   ],
   "correta": 4,
   "explicacao": "Balística externa: estudo da trajetória do projétil após deixar o cano até atingir o alvo. É influenciada por gravidade, resistência do ar e velocidade inicial.",
-  "imagem": "imagens/POL-q42410.png"
+  "imagem": "imagens/POL-q42410.png",
+  "termos": ""
  },
  {
   "id": "q42411",
@@ -199,7 +209,8 @@
    "é influenciada por gravidade, resistência do ar e velocidade inicial"
   ],
   "correta": 0,
-  "explicacao": "Balística terminal: estudo dos efeitos do projétil ao atingir o alvo ou o corpo. Considera deformação, fragmentação, penetração e transferência de energia."
+  "explicacao": "Balística terminal: estudo dos efeitos do projétil ao atingir o alvo ou o corpo. Considera deformação, fragmentação, penetração e transferência de energia.",
+  "termos": ""
  },
  {
   "id": "q42412",
@@ -217,7 +228,8 @@
    "preservar os fragmentos na posição e examinar as bordas para determinar o lado do impacto"
   ],
   "correta": 1,
-  "explicacao": "Raiamento do cano: sulcos helicoidais internos que imprimem rotação ao projétil. Produz estrias no projétil úteis ao confronto com arma suspeita."
+  "explicacao": "Raiamento do cano: sulcos helicoidais internos que imprimem rotação ao projétil. Produz estrias no projétil úteis ao confronto com arma suspeita.",
+  "termos": ""
  },
  {
   "id": "q42413",
@@ -236,7 +248,8 @@
   ],
   "correta": 2,
   "explicacao": "Calibre da arma: diâmetro nominal do projétil ou do cano, expresso em milímetros ou fração de polegada. O calibre nominal nem sempre coincide exatamente com a medida real do projétil.",
-  "imagem": "imagens/POL-q42413.png"
+  "imagem": "imagens/POL-q42413.png",
+  "termos": ""
  },
  {
   "id": "q42414",
@@ -254,7 +267,8 @@
    "vestígio"
   ],
   "correta": 3,
-  "explicacao": "Resíduos de disparo (gsr): partículas expelidas ao disparar, contendo tipicamente chumbo, bário e antimônio. Sua presença indica proximidade com disparo, mas a ausência não o exclui."
+  "explicacao": "Resíduos de disparo (gsr): partículas expelidas ao disparar, contendo tipicamente chumbo, bário e antimônio. Sua presença indica proximidade com disparo, mas a ausência não o exclui.",
+  "termos": ""
  },
  {
   "id": "q42415",
@@ -272,7 +286,8 @@
    "deve incluir vistas gerais, particulares e de detalhe, com escala nos detalhes"
   ],
   "correta": 4,
-  "explicacao": "Fotografia forense: registro fotográfico sistemático do local e dos vestígios, do geral ao detalhe. Deve incluir vistas gerais, particulares e de detalhe, com escala nos detalhes."
+  "explicacao": "Fotografia forense: registro fotográfico sistemático do local e dos vestígios, do geral ao detalhe. Deve incluir vistas gerais, particulares e de detalhe, com escala nos detalhes.",
+  "termos": ""
  },
  {
   "id": "q42416",
@@ -291,7 +306,8 @@
   ],
   "correta": 0,
   "explicacao": "Escala fotográfica: régua ou referência métrica colocada no mesmo plano do vestígio fotografado. Permite estimar dimensões reais a partir da imagem.",
-  "imagem": "imagens/POL-q42416.png"
+  "imagem": "imagens/POL-q42416.png",
+  "termos": ""
  },
  {
   "id": "q42417",
@@ -309,7 +325,8 @@
    "circunstância conhecida e provada que, por indução, permite concluir outra circunstância"
   ],
   "correta": 1,
-  "explicacao": "Croqui do local: desenho esquemático com medidas e posição relativa de corpos, objetos e vestígios. Complementa a fotografia ao fixar distâncias e orientações."
+  "explicacao": "Croqui do local: desenho esquemático com medidas e posição relativa de corpos, objetos e vestígios. Complementa a fotografia ao fixar distâncias e orientações.",
+  "termos": ""
  },
  {
   "id": "q42418",
@@ -327,7 +344,8 @@
    "orifício de saída de projétil"
   ],
   "correta": 2,
-  "explicacao": "Luminol: reagente que emite quimioluminescência ao reagir com o ferro da hemoglobina. Revela manchas de sangue latentes, mas pode reagir com outras substâncias oxidantes."
+  "explicacao": "Luminol: reagente que emite quimioluminescência ao reagir com o ferro da hemoglobina. Revela manchas de sangue latentes, mas pode reagir com outras substâncias oxidantes.",
+  "termos": ""
  },
  {
   "id": "q42419",
@@ -346,7 +364,8 @@
   ],
   "correta": 3,
   "explicacao": "Padrões de manchas de sangue: análise da forma, tamanho e distribuição de manchas para inferir o mecanismo que as produziu. Manchas de impacto, transferência e escorrimento têm morfologias distintas.",
-  "imagem": "imagens/POL-q42419.png"
+  "imagem": "imagens/POL-q42419.png",
+  "termos": ""
  },
  {
   "id": "q42420",
@@ -364,7 +383,8 @@
    "descrever bordas, orlas e dimensões sem sondar a trajetória com instrumento rígido"
   ],
   "correta": 4,
-  "explicacao": "Orifício de entrada de projétil: orifício geralmente menor e regular, podendo apresentar orla de enxugo e de contusão. A orla de enxugo resulta da limpeza do projétil ao atravessar a pele ou superfície."
+  "explicacao": "Orifício de entrada de projétil: orifício geralmente menor e regular, podendo apresentar orla de enxugo e de contusão. A orla de enxugo resulta da limpeza do projétil ao atravessar a pele ou superfície.",
+  "termos": ""
  },
  {
   "id": "q42421",
@@ -382,7 +402,8 @@
    "delimitação e proteção da área para impedir alteração, remoção ou contaminação de vestígios"
   ],
   "correta": 0,
-  "explicacao": "Orifício de saída de projétil: orifício geralmente maior e irregular, sem orla de enxugo típica. Suas bordas tendem a se everter, voltando-se para fora."
+  "explicacao": "Orifício de saída de projétil: orifício geralmente maior e irregular, sem orla de enxugo típica. Suas bordas tendem a se everter, voltando-se para fora.",
+  "termos": ""
  },
  {
   "id": "q42422",
@@ -401,7 +422,8 @@
   ],
   "correta": 1,
   "explicacao": "Fratura de vidro por impacto: formação de linhas radiais e concêntricas a partir do ponto de impacto. A sequência de fraturas pode indicar a ordem de impactos sucessivos.",
-  "imagem": "imagens/POL-q42422.png"
+  "imagem": "imagens/POL-q42422.png",
+  "termos": ""
  },
  {
   "id": "q42423",
@@ -419,7 +441,8 @@
    "usa microscópio de comparação para alinhar estrias e marcas de percussão"
   ],
   "correta": 2,
-  "explicacao": "Princípio de locard: princípio segundo o qual todo contato deixa um vestígio, por troca de materiais. Fundamenta a busca por fibras, pelos e partículas transferidos entre pessoas e superfícies."
+  "explicacao": "Princípio de locard: princípio segundo o qual todo contato deixa um vestígio, por troca de materiais. Fundamenta a busca por fibras, pelos e partículas transferidos entre pessoas e superfícies.",
+  "termos": ""
  },
  {
   "id": "q42424",
@@ -437,7 +460,8 @@
    "procurar material transferido nas roupas e superfícies de contato entre vítima, autor e local"
   ],
   "correta": 3,
-  "explicacao": "Impressão de calçado: marca deixada pela sola, útil para comparar desenho, tamanho e desgaste. Características de desgaste individualizam mais do que o desenho genérico da sola."
+  "explicacao": "Impressão de calçado: marca deixada pela sola, útil para comparar desenho, tamanho e desgaste. Características de desgaste individualizam mais do que o desenho genérico da sola.",
+  "termos": ""
  },
  {
   "id": "q42425",
@@ -456,7 +480,8 @@
   ],
   "correta": 4,
   "explicacao": "Confronto balístico: comparação microscópica de marcas em projéteis ou estojos questionados e padrões. Usa microscópio de comparação para alinhar estrias e marcas de percussão.",
-  "imagem": "imagens/POL-q42425.png"
+  "imagem": "imagens/POL-q42425.png",
+  "termos": ""
  },
  {
   "id": "q42426",
@@ -474,7 +499,8 @@
    "sua presença indica proximidade com disparo, mas a ausência não o exclui"
   ],
   "correta": 0,
-  "explicacao": "Isolamento do local: delimitação e proteção da área para impedir alteração, remoção ou contaminação de vestígios. Deve ser estabelecido o quanto antes, com controle de acesso e registro de quem entra."
+  "explicacao": "Isolamento do local: delimitação e proteção da área para impedir alteração, remoção ou contaminação de vestígios. Deve ser estabelecido o quanto antes, com controle de acesso e registro de quem entra.",
+  "termos": ""
  },
  {
   "id": "q42427",
@@ -492,7 +518,8 @@
    "examinar cano, câmara e mecanismo para avaliar funcionamento e segurança da arma"
   ],
   "correta": 1,
-  "explicacao": "Vestígio: todo material, objeto ou marca encontrado e recolhido que pode ter relação com o fato. Ainda não passou, necessariamente, por análise que o relacione ao fato investigado."
+  "explicacao": "Vestígio: todo material, objeto ou marca encontrado e recolhido que pode ter relação com o fato. Ainda não passou, necessariamente, por análise que o relacione ao fato investigado.",
+  "termos": ""
  },
  {
   "id": "q42428",
@@ -511,7 +538,8 @@
   ],
   "correta": 2,
   "explicacao": "Evidência: vestígio já analisado e relacionado, por exame, ao fato investigado. Resulta da interpretação técnica do vestígio, e não apenas de sua coleta.",
-  "imagem": "imagens/POL-q42428.png"
+  "imagem": "imagens/POL-q42428.png",
+  "termos": ""
  },
  {
   "id": "q42429",
@@ -529,7 +557,8 @@
    "confronto balístico"
   ],
   "correta": 3,
-  "explicacao": "Indício: circunstância conhecida e provada que, por indução, permite concluir outra circunstância. Não se confunde com o material coletado, pois é uma inferência a partir de fato conhecido."
+  "explicacao": "Indício: circunstância conhecida e provada que, por indução, permite concluir outra circunstância. Não se confunde com o material coletado, pois é uma inferência a partir de fato conhecido.",
+  "termos": ""
  },
  {
   "id": "q42430",
@@ -547,7 +576,8 @@
    "cada transferência deve ser registrada com responsável, data, hora e condições do lacre"
   ],
   "correta": 4,
-  "explicacao": "Cadeia de custódia: conjunto de procedimentos que documenta a posse e o manuseio do vestígio desde a coleta até o descarte. Cada transferência deve ser registrada com responsável, data, hora e condições do lacre."
+  "explicacao": "Cadeia de custódia: conjunto de procedimentos que documenta a posse e o manuseio do vestígio desde a coleta até o descarte. Cada transferência deve ser registrada com responsável, data, hora e condições do lacre.",
+  "termos": ""
  },
  {
   "id": "q42431",
@@ -566,7 +596,8 @@
   ],
   "correta": 0,
   "explicacao": "Lacre de segurança: dispositivo numerado que sela o invólucro e evidencia eventual abertura indevida. Sua integridade e numeração devem ser conferidas a cada recebimento.",
-  "imagem": "imagens/POL-q42431.png"
+  "imagem": "imagens/POL-q42431.png",
+  "termos": ""
  },
  {
   "id": "q42432",
@@ -584,7 +615,8 @@
    "reagente que emite quimioluminescência ao reagir com o ferro da hemoglobina"
   ],
   "correta": 1,
-  "explicacao": "Coleta de vestígios biológicos úmidos: recolhimento de material biológico que exige secagem prévia antes do acondicionamento definitivo. A umidade favorece proliferação microbiana e degradação do dna."
+  "explicacao": "Coleta de vestígios biológicos úmidos: recolhimento de material biológico que exige secagem prévia antes do acondicionamento definitivo. A umidade favorece proliferação microbiana e degradação do dna.",
+  "termos": ""
  },
  {
   "id": "q42433",
@@ -602,7 +634,8 @@
    "balística terminal"
   ],
   "correta": 2,
-  "explicacao": "Acondicionamento individualizado: embalagem separada de cada vestígio, com identificação própria. Evita contaminação cruzada e mistura de materiais de origens distintas."
+  "explicacao": "Acondicionamento individualizado: embalagem separada de cada vestígio, com identificação própria. Evita contaminação cruzada e mistura de materiais de origens distintas.",
+  "termos": ""
  },
  {
   "id": "q42434",
@@ -621,7 +654,8 @@
   ],
   "correta": 3,
   "explicacao": "Balística interna: estudo dos fenômenos que ocorrem dentro da arma, do acionamento até a saída do projétil pelo cano. Abrange pressão dos gases, deslocamento do projétil e marcação pelo raiamento.",
-  "imagem": "imagens/POL-q42434.png"
+  "imagem": "imagens/POL-q42434.png",
+  "termos": ""
  },
  {
   "id": "q42435",
@@ -639,7 +673,8 @@
    "reconstruir trajetória a partir de orifícios, ângulos e posição estimada do atirador"
   ],
   "correta": 4,
-  "explicacao": "Balística externa: estudo da trajetória do projétil após deixar o cano até atingir o alvo. É influenciada por gravidade, resistência do ar e velocidade inicial."
+  "explicacao": "Balística externa: estudo da trajetória do projétil após deixar o cano até atingir o alvo. É influenciada por gravidade, resistência do ar e velocidade inicial.",
+  "termos": ""
  },
  {
   "id": "q42436",
@@ -657,7 +692,8 @@
    "estudo da trajetória do projétil após deixar o cano até atingir o alvo"
   ],
   "correta": 0,
-  "explicacao": "Balística terminal: estudo dos efeitos do projétil ao atingir o alvo ou o corpo. Considera deformação, fragmentação, penetração e transferência de energia."
+  "explicacao": "Balística terminal: estudo dos efeitos do projétil ao atingir o alvo ou o corpo. Considera deformação, fragmentação, penetração e transferência de energia.",
+  "termos": ""
  },
  {
   "id": "q42437",
@@ -676,7 +712,8 @@
   ],
   "correta": 1,
   "explicacao": "Raiamento do cano: sulcos helicoidais internos que imprimem rotação ao projétil. Produz estrias no projétil úteis ao confronto com arma suspeita.",
-  "imagem": "imagens/POL-q42437.png"
+  "imagem": "imagens/POL-q42437.png",
+  "termos": ""
  },
  {
   "id": "q42438",
@@ -694,7 +731,8 @@
    "cada transferência deve ser registrada com responsável, data, hora e condições do lacre"
   ],
   "correta": 2,
-  "explicacao": "Calibre da arma: diâmetro nominal do projétil ou do cano, expresso em milímetros ou fração de polegada. O calibre nominal nem sempre coincide exatamente com a medida real do projétil."
+  "explicacao": "Calibre da arma: diâmetro nominal do projétil ou do cano, expresso em milímetros ou fração de polegada. O calibre nominal nem sempre coincide exatamente com a medida real do projétil.",
+  "termos": ""
  },
  {
   "id": "q42439",
@@ -712,7 +750,8 @@
    "descrever bordas, orlas e dimensões sem sondar a trajetória com instrumento rígido"
   ],
   "correta": 3,
-  "explicacao": "Resíduos de disparo (gsr): partículas expelidas ao disparar, contendo tipicamente chumbo, bário e antimônio. Sua presença indica proximidade com disparo, mas a ausência não o exclui."
+  "explicacao": "Resíduos de disparo (gsr): partículas expelidas ao disparar, contendo tipicamente chumbo, bário e antimônio. Sua presença indica proximidade com disparo, mas a ausência não o exclui.",
+  "termos": ""
  },
  {
   "id": "q42440",
@@ -731,7 +770,8 @@
   ],
   "correta": 4,
   "explicacao": "Fotografia forense: registro fotográfico sistemático do local e dos vestígios, do geral ao detalhe. Deve incluir vistas gerais, particulares e de detalhe, com escala nos detalhes.",
-  "imagem": "imagens/POL-q42440.png"
+  "imagem": "imagens/POL-q42440.png",
+  "termos": ""
  },
  {
   "id": "q42441",
@@ -749,7 +789,8 @@
    "padrões de manchas de sangue"
   ],
   "correta": 0,
-  "explicacao": "Escala fotográfica: régua ou referência métrica colocada no mesmo plano do vestígio fotografado. Permite estimar dimensões reais a partir da imagem."
+  "explicacao": "Escala fotográfica: régua ou referência métrica colocada no mesmo plano do vestígio fotografado. Permite estimar dimensões reais a partir da imagem.",
+  "termos": ""
  },
  {
   "id": "q42442",
@@ -767,7 +808,8 @@
    "usa microscópio de comparação para alinhar estrias e marcas de percussão"
   ],
   "correta": 1,
-  "explicacao": "Croqui do local: desenho esquemático com medidas e posição relativa de corpos, objetos e vestígios. Complementa a fotografia ao fixar distâncias e orientações."
+  "explicacao": "Croqui do local: desenho esquemático com medidas e posição relativa de corpos, objetos e vestígios. Complementa a fotografia ao fixar distâncias e orientações.",
+  "termos": ""
  },
  {
   "id": "q42443",
@@ -786,7 +828,8 @@
   ],
   "correta": 2,
   "explicacao": "Luminol: reagente que emite quimioluminescência ao reagir com o ferro da hemoglobina. Revela manchas de sangue latentes, mas pode reagir com outras substâncias oxidantes.",
-  "imagem": "imagens/POL-q42443.png"
+  "imagem": "imagens/POL-q42443.png",
+  "termos": ""
  },
  {
   "id": "q42444",
@@ -804,7 +847,8 @@
    "recolhimento de material biológico que exige secagem prévia antes do acondicionamento definitivo"
   ],
   "correta": 3,
-  "explicacao": "Padrões de manchas de sangue: análise da forma, tamanho e distribuição de manchas para inferir o mecanismo que as produziu. Manchas de impacto, transferência e escorrimento têm morfologias distintas."
+  "explicacao": "Padrões de manchas de sangue: análise da forma, tamanho e distribuição de manchas para inferir o mecanismo que as produziu. Manchas de impacto, transferência e escorrimento têm morfologias distintas.",
+  "termos": ""
  },
  {
   "id": "q42445",
@@ -822,7 +866,8 @@
    "orifício de entrada de projétil"
   ],
   "correta": 4,
-  "explicacao": "Orifício de entrada de projétil: orifício geralmente menor e regular, podendo apresentar orla de enxugo e de contusão. A orla de enxugo resulta da limpeza do projétil ao atravessar a pele ou superfície."
+  "explicacao": "Orifício de entrada de projétil: orifício geralmente menor e regular, podendo apresentar orla de enxugo e de contusão. A orla de enxugo resulta da limpeza do projétil ao atravessar a pele ou superfície.",
+  "termos": ""
  },
  {
   "id": "q42446",
@@ -841,7 +886,8 @@
   ],
   "correta": 0,
   "explicacao": "Orifício de saída de projétil: orifício geralmente maior e irregular, sem orla de enxugo típica. Suas bordas tendem a se everter, voltando-se para fora.",
-  "imagem": "imagens/POL-q42446.png"
+  "imagem": "imagens/POL-q42446.png",
+  "termos": ""
  },
  {
   "id": "q42447",
@@ -859,7 +905,8 @@
    "26,57 m/s"
   ],
   "correta": 1,
-  "explicacao": "v = √(2×0,7×9,8×20) ≈ 16,57 m/s."
+  "explicacao": "v = √(2×0,7×9,8×20) ≈ 16,57 m/s.",
+  "termos": ""
  },
  {
   "id": "q42448",
@@ -877,7 +924,8 @@
    "dispositivo numerado que sela o invólucro e evidencia eventual abertura indevida"
   ],
   "correta": 2,
-  "explicacao": "Princípio de locard: princípio segundo o qual todo contato deixa um vestígio, por troca de materiais. Fundamenta a busca por fibras, pelos e partículas transferidos entre pessoas e superfícies."
+  "explicacao": "Princípio de locard: princípio segundo o qual todo contato deixa um vestígio, por troca de materiais. Fundamenta a busca por fibras, pelos e partículas transferidos entre pessoas e superfícies.",
+  "termos": ""
  },
  {
   "id": "q42449",
@@ -896,7 +944,8 @@
   ],
   "correta": 3,
   "explicacao": "Impressão de calçado: marca deixada pela sola, útil para comparar desenho, tamanho e desgaste. Características de desgaste individualizam mais do que o desenho genérico da sola.",
-  "imagem": "imagens/POL-q42449.png"
+  "imagem": "imagens/POL-q42449.png",
+  "termos": ""
  },
  {
   "id": "q42450",
@@ -914,7 +963,8 @@
    "usa microscópio de comparação para alinhar estrias e marcas de percussão"
   ],
   "correta": 4,
-  "explicacao": "Confronto balístico: comparação microscópica de marcas em projéteis ou estojos questionados e padrões. Usa microscópio de comparação para alinhar estrias e marcas de percussão."
+  "explicacao": "Confronto balístico: comparação microscópica de marcas em projéteis ou estojos questionados e padrões. Usa microscópio de comparação para alinhar estrias e marcas de percussão.",
+  "termos": ""
  },
  {
   "id": "q42451",
@@ -932,7 +982,8 @@
    "princípio segundo o qual todo contato deixa um vestígio, por troca de materiais"
   ],
   "correta": 0,
-  "explicacao": "Isolamento do local: delimitação e proteção da área para impedir alteração, remoção ou contaminação de vestígios. Deve ser estabelecido o quanto antes, com controle de acesso e registro de quem entra."
+  "explicacao": "Isolamento do local: delimitação e proteção da área para impedir alteração, remoção ou contaminação de vestígios. Deve ser estabelecido o quanto antes, com controle de acesso e registro de quem entra.",
+  "termos": ""
  },
  {
   "id": "q42452",
@@ -951,7 +1002,8 @@
   ],
   "correta": 1,
   "explicacao": "Vestígio: todo material, objeto ou marca encontrado e recolhido que pode ter relação com o fato. Ainda não passou, necessariamente, por análise que o relacione ao fato investigado.",
-  "imagem": "imagens/POL-q42452.png"
+  "imagem": "imagens/POL-q42452.png",
+  "termos": ""
  },
  {
   "id": "q42453",
@@ -969,7 +1021,8 @@
    "evita contaminação cruzada e mistura de materiais de origens distintas"
   ],
   "correta": 2,
-  "explicacao": "Evidência: vestígio já analisado e relacionado, por exame, ao fato investigado. Resulta da interpretação técnica do vestígio, e não apenas de sua coleta."
+  "explicacao": "Evidência: vestígio já analisado e relacionado, por exame, ao fato investigado. Resulta da interpretação técnica do vestígio, e não apenas de sua coleta.",
+  "termos": ""
  },
  {
   "id": "q42454",
@@ -987,7 +1040,8 @@
    "descrever orifícios, trajetória interna e projétil recuperado para correlacionar com a lesão"
   ],
   "correta": 3,
-  "explicacao": "Indício: circunstância conhecida e provada que, por indução, permite concluir outra circunstância. Não se confunde com o material coletado, pois é uma inferência a partir de fato conhecido."
+  "explicacao": "Indício: circunstância conhecida e provada que, por indução, permite concluir outra circunstância. Não se confunde com o material coletado, pois é uma inferência a partir de fato conhecido.",
+  "termos": ""
  },
  {
   "id": "q42455",
@@ -1006,7 +1060,8 @@
   ],
   "correta": 4,
   "explicacao": "Cadeia de custódia: conjunto de procedimentos que documenta a posse e o manuseio do vestígio desde a coleta até o descarte. Cada transferência deve ser registrada com responsável, data, hora e condições do lacre.",
-  "imagem": "imagens/POL-q42455.png"
+  "imagem": "imagens/POL-q42455.png",
+  "termos": ""
  },
  {
   "id": "q42456",
@@ -1024,7 +1079,8 @@
    "isolamento do local"
   ],
   "correta": 0,
-  "explicacao": "Lacre de segurança: dispositivo numerado que sela o invólucro e evidencia eventual abertura indevida. Sua integridade e numeração devem ser conferidas a cada recebimento."
+  "explicacao": "Lacre de segurança: dispositivo numerado que sela o invólucro e evidencia eventual abertura indevida. Sua integridade e numeração devem ser conferidas a cada recebimento.",
+  "termos": ""
  },
  {
   "id": "q42457",
@@ -1042,7 +1098,8 @@
    "complementa a fotografia ao fixar distâncias e orientações"
   ],
   "correta": 1,
-  "explicacao": "Coleta de vestígios biológicos úmidos: recolhimento de material biológico que exige secagem prévia antes do acondicionamento definitivo. A umidade favorece proliferação microbiana e degradação do dna."
+  "explicacao": "Coleta de vestígios biológicos úmidos: recolhimento de material biológico que exige secagem prévia antes do acondicionamento definitivo. A umidade favorece proliferação microbiana e degradação do dna.",
+  "termos": ""
  },
  {
   "id": "q42458",
@@ -1061,7 +1118,8 @@
   ],
   "correta": 2,
   "explicacao": "Acondicionamento individualizado: embalagem separada de cada vestígio, com identificação própria. Evita contaminação cruzada e mistura de materiais de origens distintas.",
-  "imagem": "imagens/POL-q42458.png"
+  "imagem": "imagens/POL-q42458.png",
+  "termos": ""
  },
  {
   "id": "q42459",
@@ -1079,7 +1137,8 @@
    "estudo da trajetória do projétil após deixar o cano até atingir o alvo"
   ],
   "correta": 3,
-  "explicacao": "Balística interna: estudo dos fenômenos que ocorrem dentro da arma, do acionamento até a saída do projétil pelo cano. Abrange pressão dos gases, deslocamento do projétil e marcação pelo raiamento."
+  "explicacao": "Balística interna: estudo dos fenômenos que ocorrem dentro da arma, do acionamento até a saída do projétil pelo cano. Abrange pressão dos gases, deslocamento do projétil e marcação pelo raiamento.",
+  "termos": ""
  },
  {
   "id": "q42460",
@@ -1097,7 +1156,8 @@
    "balística externa"
   ],
   "correta": 4,
-  "explicacao": "Balística externa: estudo da trajetória do projétil após deixar o cano até atingir o alvo. É influenciada por gravidade, resistência do ar e velocidade inicial."
+  "explicacao": "Balística externa: estudo da trajetória do projétil após deixar o cano até atingir o alvo. É influenciada por gravidade, resistência do ar e velocidade inicial.",
+  "termos": ""
  },
  {
   "id": "q42461",
@@ -1116,7 +1176,8 @@
   ],
   "correta": 0,
   "explicacao": "Balística terminal: estudo dos efeitos do projétil ao atingir o alvo ou o corpo. Considera deformação, fragmentação, penetração e transferência de energia.",
-  "imagem": "imagens/POL-q42461.png"
+  "imagem": "imagens/POL-q42461.png",
+  "termos": ""
  },
  {
   "id": "q42462",
@@ -1134,7 +1195,8 @@
    "secar à sombra em ambiente controlado e embalar em papel, evitando plástico hermético"
   ],
   "correta": 1,
-  "explicacao": "Raiamento do cano: sulcos helicoidais internos que imprimem rotação ao projétil. Produz estrias no projétil úteis ao confronto com arma suspeita."
+  "explicacao": "Raiamento do cano: sulcos helicoidais internos que imprimem rotação ao projétil. Produz estrias no projétil úteis ao confronto com arma suspeita.",
+  "termos": ""
  },
  {
   "id": "q42463",
@@ -1152,7 +1214,8 @@
    "vestígio já analisado e relacionado, por exame, ao fato investigado"
   ],
   "correta": 2,
-  "explicacao": "Calibre da arma: diâmetro nominal do projétil ou do cano, expresso em milímetros ou fração de polegada. O calibre nominal nem sempre coincide exatamente com a medida real do projétil."
+  "explicacao": "Calibre da arma: diâmetro nominal do projétil ou do cano, expresso em milímetros ou fração de polegada. O calibre nominal nem sempre coincide exatamente com a medida real do projétil.",
+  "termos": ""
  },
  {
   "id": "q42464",
@@ -1171,7 +1234,8 @@
   ],
   "correta": 3,
   "explicacao": "Resíduos de disparo (gsr): partículas expelidas ao disparar, contendo tipicamente chumbo, bário e antimônio. Sua presença indica proximidade com disparo, mas a ausência não o exclui.",
-  "imagem": "imagens/POL-q42464.png"
+  "imagem": "imagens/POL-q42464.png",
+  "termos": ""
  },
  {
   "id": "q42465",
@@ -1189,7 +1253,8 @@
    "deve incluir vistas gerais, particulares e de detalhe, com escala nos detalhes"
   ],
   "correta": 4,
-  "explicacao": "Fotografia forense: registro fotográfico sistemático do local e dos vestígios, do geral ao detalhe. Deve incluir vistas gerais, particulares e de detalhe, com escala nos detalhes."
+  "explicacao": "Fotografia forense: registro fotográfico sistemático do local e dos vestígios, do geral ao detalhe. Deve incluir vistas gerais, particulares e de detalhe, com escala nos detalhes.",
+  "termos": ""
  },
  {
   "id": "q42466",
@@ -1207,7 +1272,8 @@
    "coletar das mãos com suporte adesivo específico, o quanto antes e sem lavar as mãos"
   ],
   "correta": 0,
-  "explicacao": "Escala fotográfica: régua ou referência métrica colocada no mesmo plano do vestígio fotografado. Permite estimar dimensões reais a partir da imagem."
+  "explicacao": "Escala fotográfica: régua ou referência métrica colocada no mesmo plano do vestígio fotografado. Permite estimar dimensões reais a partir da imagem.",
+  "termos": ""
  },
  {
   "id": "q42467",
@@ -1226,7 +1292,8 @@
   ],
   "correta": 1,
   "explicacao": "Croqui do local: desenho esquemático com medidas e posição relativa de corpos, objetos e vestígios. Complementa a fotografia ao fixar distâncias e orientações.",
-  "imagem": "imagens/POL-q42467.png"
+  "imagem": "imagens/POL-q42467.png",
+  "termos": ""
  },
  {
   "id": "q42468",
@@ -1244,7 +1311,8 @@
    "lacre de segurança"
   ],
   "correta": 2,
-  "explicacao": "Luminol: reagente que emite quimioluminescência ao reagir com o ferro da hemoglobina. Revela manchas de sangue latentes, mas pode reagir com outras substâncias oxidantes."
+  "explicacao": "Luminol: reagente que emite quimioluminescência ao reagir com o ferro da hemoglobina. Revela manchas de sangue latentes, mas pode reagir com outras substâncias oxidantes.",
+  "termos": ""
  },
  {
   "id": "q42469",
@@ -1262,7 +1330,8 @@
    "sua presença indica proximidade com disparo, mas a ausência não o exclui"
   ],
   "correta": 3,
-  "explicacao": "Padrões de manchas de sangue: análise da forma, tamanho e distribuição de manchas para inferir o mecanismo que as produziu. Manchas de impacto, transferência e escorrimento têm morfologias distintas."
+  "explicacao": "Padrões de manchas de sangue: análise da forma, tamanho e distribuição de manchas para inferir o mecanismo que as produziu. Manchas de impacto, transferência e escorrimento têm morfologias distintas.",
+  "termos": ""
  },
  {
   "id": "q42470",
@@ -1281,7 +1350,8 @@
   ],
   "correta": 4,
   "explicacao": "Orifício de entrada de projétil: orifício geralmente menor e regular, podendo apresentar orla de enxugo e de contusão. A orla de enxugo resulta da limpeza do projétil ao atravessar a pele ou superfície.",
-  "imagem": "imagens/POL-q42470.png"
+  "imagem": "imagens/POL-q42470.png",
+  "termos": ""
  },
  {
   "id": "q42471",
@@ -1299,7 +1369,8 @@
    "delimitação e proteção da área para impedir alteração, remoção ou contaminação de vestígios"
   ],
   "correta": 0,
-  "explicacao": "Orifício de saída de projétil: orifício geralmente maior e irregular, sem orla de enxugo típica. Suas bordas tendem a se everter, voltando-se para fora."
+  "explicacao": "Orifício de saída de projétil: orifício geralmente maior e irregular, sem orla de enxugo típica. Suas bordas tendem a se everter, voltando-se para fora.",
+  "termos": ""
  },
  {
   "id": "q42472",
@@ -1317,7 +1388,8 @@
    "lacre de segurança"
   ],
   "correta": 1,
-  "explicacao": "Fratura de vidro por impacto: formação de linhas radiais e concêntricas a partir do ponto de impacto. A sequência de fraturas pode indicar a ordem de impactos sucessivos."
+  "explicacao": "Fratura de vidro por impacto: formação de linhas radiais e concêntricas a partir do ponto de impacto. A sequência de fraturas pode indicar a ordem de impactos sucessivos.",
+  "termos": ""
  },
  {
   "id": "q42473",
@@ -1336,7 +1408,8 @@
   ],
   "correta": 2,
   "explicacao": "Princípio de locard: princípio segundo o qual todo contato deixa um vestígio, por troca de materiais. Fundamenta a busca por fibras, pelos e partículas transferidos entre pessoas e superfícies.",
-  "imagem": "imagens/POL-q42473.png"
+  "imagem": "imagens/POL-q42473.png",
+  "termos": ""
  },
  {
   "id": "q42474",
@@ -1354,7 +1427,8 @@
    "descrever bordas, orlas e dimensões sem sondar a trajetória com instrumento rígido"
   ],
   "correta": 3,
-  "explicacao": "Impressão de calçado: marca deixada pela sola, útil para comparar desenho, tamanho e desgaste. Características de desgaste individualizam mais do que o desenho genérico da sola."
+  "explicacao": "Impressão de calçado: marca deixada pela sola, útil para comparar desenho, tamanho e desgaste. Características de desgaste individualizam mais do que o desenho genérico da sola.",
+  "termos": ""
  },
  {
   "id": "q42475",
@@ -1372,7 +1446,8 @@
    "comparação microscópica de marcas em projéteis ou estojos questionados e padrões"
   ],
   "correta": 4,
-  "explicacao": "Confronto balístico: comparação microscópica de marcas em projéteis ou estojos questionados e padrões. Usa microscópio de comparação para alinhar estrias e marcas de percussão."
+  "explicacao": "Confronto balístico: comparação microscópica de marcas em projéteis ou estojos questionados e padrões. Usa microscópio de comparação para alinhar estrias e marcas de percussão.",
+  "termos": ""
  },
  {
   "id": "q42476",
@@ -1391,7 +1466,8 @@
   ],
   "correta": 0,
   "explicacao": "Isolamento do local: delimitação e proteção da área para impedir alteração, remoção ou contaminação de vestígios. Deve ser estabelecido o quanto antes, com controle de acesso e registro de quem entra.",
-  "imagem": "imagens/POL-q42476.png"
+  "imagem": "imagens/POL-q42476.png",
+  "termos": ""
  },
  {
   "id": "q42477",
@@ -1409,7 +1485,8 @@
    "coletar das mãos com suporte adesivo específico, o quanto antes e sem lavar as mãos"
   ],
   "correta": 1,
-  "explicacao": "Vestígio: todo material, objeto ou marca encontrado e recolhido que pode ter relação com o fato. Ainda não passou, necessariamente, por análise que o relacione ao fato investigado."
+  "explicacao": "Vestígio: todo material, objeto ou marca encontrado e recolhido que pode ter relação com o fato. Ainda não passou, necessariamente, por análise que o relacione ao fato investigado.",
+  "termos": ""
  },
  {
   "id": "q42478",
@@ -1427,7 +1504,8 @@
    "formação de linhas radiais e concêntricas a partir do ponto de impacto"
   ],
   "correta": 2,
-  "explicacao": "Evidência: vestígio já analisado e relacionado, por exame, ao fato investigado. Resulta da interpretação técnica do vestígio, e não apenas de sua coleta."
+  "explicacao": "Evidência: vestígio já analisado e relacionado, por exame, ao fato investigado. Resulta da interpretação técnica do vestígio, e não apenas de sua coleta.",
+  "termos": ""
  },
  {
   "id": "q42479",
@@ -1446,7 +1524,8 @@
   ],
   "correta": 3,
   "explicacao": "Indício: circunstância conhecida e provada que, por indução, permite concluir outra circunstância. Não se confunde com o material coletado, pois é uma inferência a partir de fato conhecido.",
-  "imagem": "imagens/POL-q42479.png"
+  "imagem": "imagens/POL-q42479.png",
+  "termos": ""
  },
  {
   "id": "q42480",
@@ -1464,7 +1543,8 @@
    "cada transferência deve ser registrada com responsável, data, hora e condições do lacre"
   ],
   "correta": 4,
-  "explicacao": "Cadeia de custódia: conjunto de procedimentos que documenta a posse e o manuseio do vestígio desde a coleta até o descarte. Cada transferência deve ser registrada com responsável, data, hora e condições do lacre."
+  "explicacao": "Cadeia de custódia: conjunto de procedimentos que documenta a posse e o manuseio do vestígio desde a coleta até o descarte. Cada transferência deve ser registrada com responsável, data, hora e condições do lacre.",
+  "termos": ""
  },
  {
   "id": "q42481",
@@ -1482,7 +1562,8 @@
    "preservar os fragmentos na posição e examinar as bordas para determinar o lado do impacto"
   ],
   "correta": 0,
-  "explicacao": "Lacre de segurança: dispositivo numerado que sela o invólucro e evidencia eventual abertura indevida. Sua integridade e numeração devem ser conferidas a cada recebimento."
+  "explicacao": "Lacre de segurança: dispositivo numerado que sela o invólucro e evidencia eventual abertura indevida. Sua integridade e numeração devem ser conferidas a cada recebimento.",
+  "termos": ""
  },
  {
   "id": "q42482",
@@ -1501,7 +1582,8 @@
   ],
   "correta": 1,
   "explicacao": "Coleta de vestígios biológicos úmidos: recolhimento de material biológico que exige secagem prévia antes do acondicionamento definitivo. A umidade favorece proliferação microbiana e degradação do dna.",
-  "imagem": "imagens/POL-q42482.png"
+  "imagem": "imagens/POL-q42482.png",
+  "termos": ""
  },
  {
   "id": "q42483",
@@ -1519,7 +1601,8 @@
    "croqui do local"
   ],
   "correta": 2,
-  "explicacao": "Acondicionamento individualizado: embalagem separada de cada vestígio, com identificação própria. Evita contaminação cruzada e mistura de materiais de origens distintas."
+  "explicacao": "Acondicionamento individualizado: embalagem separada de cada vestígio, com identificação própria. Evita contaminação cruzada e mistura de materiais de origens distintas.",
+  "termos": ""
  },
  {
   "id": "q42484",
@@ -1537,7 +1620,8 @@
    "cada transferência deve ser registrada com responsável, data, hora e condições do lacre"
   ],
   "correta": 3,
-  "explicacao": "Balística interna: estudo dos fenômenos que ocorrem dentro da arma, do acionamento até a saída do projétil pelo cano. Abrange pressão dos gases, deslocamento do projétil e marcação pelo raiamento."
+  "explicacao": "Balística interna: estudo dos fenômenos que ocorrem dentro da arma, do acionamento até a saída do projétil pelo cano. Abrange pressão dos gases, deslocamento do projétil e marcação pelo raiamento.",
+  "termos": ""
  },
  {
   "id": "q42485",
@@ -1556,7 +1640,8 @@
   ],
   "correta": 4,
   "explicacao": "Balística externa: estudo da trajetória do projétil após deixar o cano até atingir o alvo. É influenciada por gravidade, resistência do ar e velocidade inicial.",
-  "imagem": "imagens/POL-q42485.png"
+  "imagem": "imagens/POL-q42485.png",
+  "termos": ""
  },
  {
   "id": "q42486",
@@ -1574,7 +1659,8 @@
    "régua ou referência métrica colocada no mesmo plano do vestígio fotografado"
   ],
   "correta": 0,
-  "explicacao": "Balística terminal: estudo dos efeitos do projétil ao atingir o alvo ou o corpo. Considera deformação, fragmentação, penetração e transferência de energia."
+  "explicacao": "Balística terminal: estudo dos efeitos do projétil ao atingir o alvo ou o corpo. Considera deformação, fragmentação, penetração e transferência de energia.",
+  "termos": ""
  },
  {
   "id": "q42487",
@@ -1592,7 +1678,8 @@
    "orifício de entrada de projétil"
   ],
   "correta": 1,
-  "explicacao": "Raiamento do cano: sulcos helicoidais internos que imprimem rotação ao projétil. Produz estrias no projétil úteis ao confronto com arma suspeita."
+  "explicacao": "Raiamento do cano: sulcos helicoidais internos que imprimem rotação ao projétil. Produz estrias no projétil úteis ao confronto com arma suspeita.",
+  "termos": ""
  },
  {
   "id": "q42488",
@@ -1611,7 +1698,8 @@
   ],
   "correta": 2,
   "explicacao": "Calibre da arma: diâmetro nominal do projétil ou do cano, expresso em milímetros ou fração de polegada. O calibre nominal nem sempre coincide exatamente com a medida real do projétil.",
-  "imagem": "imagens/POL-q42488.png"
+  "imagem": "imagens/POL-q42488.png",
+  "termos": ""
  },
  {
   "id": "q42489",
@@ -1629,7 +1717,8 @@
    "fotografar antes de mover qualquer item e repetir o detalhe com escala métrica"
   ],
   "correta": 3,
-  "explicacao": "Resíduos de disparo (gsr): partículas expelidas ao disparar, contendo tipicamente chumbo, bário e antimônio. Sua presença indica proximidade com disparo, mas a ausência não o exclui."
+  "explicacao": "Resíduos de disparo (gsr): partículas expelidas ao disparar, contendo tipicamente chumbo, bário e antimônio. Sua presença indica proximidade com disparo, mas a ausência não o exclui.",
+  "termos": ""
  },
  {
   "id": "q42490",
@@ -1647,7 +1736,8 @@
    "registro fotográfico sistemático do local e dos vestígios, do geral ao detalhe"
   ],
   "correta": 4,
-  "explicacao": "Fotografia forense: registro fotográfico sistemático do local e dos vestígios, do geral ao detalhe. Deve incluir vistas gerais, particulares e de detalhe, com escala nos detalhes."
+  "explicacao": "Fotografia forense: registro fotográfico sistemático do local e dos vestígios, do geral ao detalhe. Deve incluir vistas gerais, particulares e de detalhe, com escala nos detalhes.",
+  "termos": ""
  },
  {
   "id": "q42491",
@@ -1666,7 +1756,8 @@
   ],
   "correta": 0,
   "explicacao": "Escala fotográfica: régua ou referência métrica colocada no mesmo plano do vestígio fotografado. Permite estimar dimensões reais a partir da imagem.",
-  "imagem": "imagens/POL-q42491.png"
+  "imagem": "imagens/POL-q42491.png",
+  "termos": ""
  },
  {
   "id": "q42492",
@@ -1684,7 +1775,8 @@
    "deve ser estabelecido o quanto antes, com controle de acesso e registro de quem entra"
   ],
   "correta": 1,
-  "explicacao": "Croqui do local: desenho esquemático com medidas e posição relativa de corpos, objetos e vestígios. Complementa a fotografia ao fixar distâncias e orientações."
+  "explicacao": "Croqui do local: desenho esquemático com medidas e posição relativa de corpos, objetos e vestígios. Complementa a fotografia ao fixar distâncias e orientações.",
+  "termos": ""
  },
  {
   "id": "q42493",
@@ -1702,7 +1794,8 @@
    "relacionar o resultado laboratorial ao fato no laudo, indicando o método empregado"
   ],
   "correta": 2,
-  "explicacao": "Luminol: reagente que emite quimioluminescência ao reagir com o ferro da hemoglobina. Revela manchas de sangue latentes, mas pode reagir com outras substâncias oxidantes."
+  "explicacao": "Luminol: reagente que emite quimioluminescência ao reagir com o ferro da hemoglobina. Revela manchas de sangue latentes, mas pode reagir com outras substâncias oxidantes.",
+  "termos": ""
  },
  {
   "id": "q42494",
@@ -1721,7 +1814,8 @@
   ],
   "correta": 3,
   "explicacao": "Padrões de manchas de sangue: análise da forma, tamanho e distribuição de manchas para inferir o mecanismo que as produziu. Manchas de impacto, transferência e escorrimento têm morfologias distintas.",
-  "imagem": "imagens/POL-q42494.png"
+  "imagem": "imagens/POL-q42494.png",
+  "termos": ""
  },
  {
   "id": "q42495",
@@ -1739,7 +1833,8 @@
    "orifício de entrada de projétil"
   ],
   "correta": 4,
-  "explicacao": "Orifício de entrada de projétil: orifício geralmente menor e regular, podendo apresentar orla de enxugo e de contusão. A orla de enxugo resulta da limpeza do projétil ao atravessar a pele ou superfície."
+  "explicacao": "Orifício de entrada de projétil: orifício geralmente menor e regular, podendo apresentar orla de enxugo e de contusão. A orla de enxugo resulta da limpeza do projétil ao atravessar a pele ou superfície.",
+  "termos": ""
  },
  {
   "id": "q42496",
@@ -1757,7 +1852,8 @@
    "a umidade favorece proliferação microbiana e degradação do DNA"
   ],
   "correta": 0,
-  "explicacao": "Orifício de saída de projétil: orifício geralmente maior e irregular, sem orla de enxugo típica. Suas bordas tendem a se everter, voltando-se para fora."
+  "explicacao": "Orifício de saída de projétil: orifício geralmente maior e irregular, sem orla de enxugo típica. Suas bordas tendem a se everter, voltando-se para fora.",
+  "termos": ""
  },
  {
   "id": "q42497",
@@ -1776,7 +1872,8 @@
   ],
   "correta": 1,
   "explicacao": "Fratura de vidro por impacto: formação de linhas radiais e concêntricas a partir do ponto de impacto. A sequência de fraturas pode indicar a ordem de impactos sucessivos.",
-  "imagem": "imagens/POL-q42497.png"
+  "imagem": "imagens/POL-q42497.png",
+  "termos": ""
  },
  {
   "id": "q42498",
@@ -1794,7 +1891,8 @@
    "diâmetro nominal do projétil ou do cano, expresso em milímetros ou fração de polegada"
   ],
   "correta": 2,
-  "explicacao": "Princípio de locard: princípio segundo o qual todo contato deixa um vestígio, por troca de materiais. Fundamenta a busca por fibras, pelos e partículas transferidos entre pessoas e superfícies."
+  "explicacao": "Princípio de locard: princípio segundo o qual todo contato deixa um vestígio, por troca de materiais. Fundamenta a busca por fibras, pelos e partículas transferidos entre pessoas e superfícies.",
+  "termos": ""
  },
  {
   "id": "q42499",
@@ -1812,7 +1910,8 @@
    "croqui do local"
   ],
   "correta": 3,
-  "explicacao": "Impressão de calçado: marca deixada pela sola, útil para comparar desenho, tamanho e desgaste. Características de desgaste individualizam mais do que o desenho genérico da sola."
+  "explicacao": "Impressão de calçado: marca deixada pela sola, útil para comparar desenho, tamanho e desgaste. Características de desgaste individualizam mais do que o desenho genérico da sola.",
+  "termos": ""
  },
  {
   "id": "q42500",
@@ -1831,7 +1930,8 @@
   ],
   "correta": 4,
   "explicacao": "Confronto balístico: comparação microscópica de marcas em projéteis ou estojos questionados e padrões. Usa microscópio de comparação para alinhar estrias e marcas de percussão.",
-  "imagem": "imagens/POL-q42500.png"
+  "imagem": "imagens/POL-q42500.png",
+  "termos": ""
  },
  {
   "id": "q42501",
@@ -1849,7 +1949,8 @@
    "lesão produzida tipicamente por projétil de arma de fogo, com perfuração e contusão"
   ],
   "correta": 0,
-  "explicacao": "Rigidez cadavérica (rigor mortis): enrijecimento muscular pós-morte por esgotamento de ATP nas fibras musculares. Instala-se progressivamente, atinge o máximo e depois desaparece com a putrefação."
+  "explicacao": "Rigidez cadavérica (rigor mortis): enrijecimento muscular pós-morte por esgotamento de ATP nas fibras musculares. Instala-se progressivamente, atinge o máximo e depois desaparece com a putrefação.",
+  "termos": ""
  },
  {
   "id": "q42502",
@@ -1867,7 +1968,8 @@
    "cronotanatognose"
   ],
   "correta": 1,
-  "explicacao": "Livores hipostáticos: manchas violáceas pelo acúmulo gravitacional de sangue nas partes declives do corpo. Tornam-se fixos após algumas horas, indicando a posição em que o corpo permaneceu."
+  "explicacao": "Livores hipostáticos: manchas violáceas pelo acúmulo gravitacional de sangue nas partes declives do corpo. Tornam-se fixos após algumas horas, indicando a posição em que o corpo permaneceu.",
+  "termos": ""
  },
  {
   "id": "q42503",
@@ -1886,7 +1988,8 @@
   ],
   "correta": 2,
   "explicacao": "Resfriamento cadavérico (algor mortis): perda progressiva de calor corporal após a morte até equilibrar com o ambiente. Sua velocidade varia com temperatura ambiente, vestes, massa corporal e causa da morte.",
-  "imagem": "imagens/POL-q42503.png"
+  "imagem": "imagens/POL-q42503.png",
+  "termos": ""
  },
  {
   "id": "q42504",
@@ -1904,7 +2007,8 @@
    "palpar e medir o volume aparente, correlacionando com o mecanismo do trauma"
   ],
   "correta": 3,
-  "explicacao": "Putrefação cadavérica: decomposição por ação bacteriana, com fases de coloração, gasosa, coliquativa e esqueletização. A mancha verde abdominal costuma ser um dos primeiros sinais externos."
+  "explicacao": "Putrefação cadavérica: decomposição por ação bacteriana, com fases de coloração, gasosa, coliquativa e esqueletização. A mancha verde abdominal costuma ser um dos primeiros sinais externos.",
+  "termos": ""
  },
  {
   "id": "q42505",
@@ -1922,7 +2026,8 @@
    "dessecação do cadáver em ambiente seco e ventilado, com preservação de tecidos"
   ],
   "correta": 4,
-  "explicacao": "Mumificação: dessecação do cadáver em ambiente seco e ventilado, com preservação de tecidos. Retarda a putrefação pela perda rápida de água dos tecidos."
+  "explicacao": "Mumificação: dessecação do cadáver em ambiente seco e ventilado, com preservação de tecidos. Retarda a putrefação pela perda rápida de água dos tecidos.",
+  "termos": ""
  },
  {
   "id": "q42506",
@@ -1941,7 +2046,8 @@
   ],
   "correta": 0,
   "explicacao": "Saponificação (adipocera): transformação da gordura corporal em substância cerosa em ambiente úmido. Ocorre tipicamente em corpos imersos ou em solo úmido, preservando formas.",
-  "imagem": "imagens/POL-q42506.png"
+  "imagem": "imagens/POL-q42506.png",
+  "termos": ""
  },
  {
   "id": "q42507",
@@ -1959,7 +2065,8 @@
    "indica contato tangencial com superfície áspera e costuma formar crosta"
   ],
   "correta": 1,
-  "explicacao": "Cronotanatognose: estimativa do tempo decorrido desde a morte a partir dos fenômenos cadavéricos. Não fornece hora exata, apenas intervalo provável sujeito a variáveis."
+  "explicacao": "Cronotanatognose: estimativa do tempo decorrido desde a morte a partir dos fenômenos cadavéricos. Não fornece hora exata, apenas intervalo provável sujeito a variáveis.",
+  "termos": ""
  },
  {
   "id": "q42508",
@@ -1977,7 +2084,8 @@
    "procurar sinais de luta, fraturas do hioide e marcas de unhas no pescoço"
   ],
   "correta": 2,
-  "explicacao": "Lesão contusa: lesão produzida por instrumento de superfície romba, por impacto, compressão ou atrito. Pode gerar escoriação, equimose, hematoma ou fratura conforme a energia."
+  "explicacao": "Lesão contusa: lesão produzida por instrumento de superfície romba, por impacto, compressão ou atrito. Pode gerar escoriação, equimose, hematoma ou fratura conforme a energia.",
+  "termos": ""
  },
  {
   "id": "q42509",
@@ -1996,7 +2104,8 @@
   ],
   "correta": 3,
   "explicacao": "Equimose: infiltração de sangue nos tecidos por ruptura de pequenos vasos, sem coleção volumosa. Sua coloração muda com o tempo, de vermelho-violácea a amarelada.",
-  "imagem": "imagens/POL-q42509.png"
+  "imagem": "imagens/POL-q42509.png",
+  "termos": ""
  },
  {
   "id": "q42510",
@@ -2014,7 +2123,8 @@
    "hematoma"
   ],
   "correta": 4,
-  "explicacao": "Hematoma: coleção de sangue em cavidade neoformada nos tecidos, com relevo palpável. Difere da equimose por formar volume e poder deslocar planos teciduais."
+  "explicacao": "Hematoma: coleção de sangue em cavidade neoformada nos tecidos, com relevo palpável. Difere da equimose por formar volume e poder deslocar planos teciduais.",
+  "termos": ""
  },
  {
   "id": "q42511",
@@ -2032,7 +2142,8 @@
    "pode apresentar cogumelo de espuma na boca e nas narinas"
   ],
   "correta": 0,
-  "explicacao": "Escoriação: lesão superficial por atrito, com remoção da epiderme e exposição da derme. Indica contato tangencial com superfície áspera e costuma formar crosta."
+  "explicacao": "Escoriação: lesão superficial por atrito, com remoção da epiderme e exposição da derme. Indica contato tangencial com superfície áspera e costuma formar crosta.",
+  "termos": ""
  },
  {
   "id": "q42512",
@@ -2051,7 +2162,8 @@
   ],
   "correta": 1,
   "explicacao": "Lesão cortante: lesão por instrumento de gume afiado, com bordas regulares e predomínio do comprimento. Apresenta cauda de escoriação no ponto em que o gume deixa a pele.",
-  "imagem": "imagens/POL-q42512.png"
+  "imagem": "imagens/POL-q42512.png",
+  "termos": ""
  },
  {
   "id": "q42513",
@@ -2069,7 +2181,8 @@
    "infiltração de sangue nos tecidos por ruptura de pequenos vasos, sem coleção volumosa"
   ],
   "correta": 2,
-  "explicacao": "Lesão perfurocontusa: lesão produzida tipicamente por projétil de arma de fogo, com perfuração e contusão. Combina orifício de entrada, trajeto e eventual orifício de saída."
+  "explicacao": "Lesão perfurocontusa: lesão produzida tipicamente por projétil de arma de fogo, com perfuração e contusão. Combina orifício de entrada, trajeto e eventual orifício de saída.",
+  "termos": ""
  },
  {
   "id": "q42514",
@@ -2087,7 +2200,8 @@
    "enforcamento"
   ],
   "correta": 3,
-  "explicacao": "Queimadura de segundo grau: lesão térmica que atinge epiderme e derme, com formação de bolhas (flictenas). É dolorosa e pode deixar cicatriz, diferindo da de primeiro grau, que só causa eritema."
+  "explicacao": "Queimadura de segundo grau: lesão térmica que atinge epiderme e derme, com formação de bolhas (flictenas). É dolorosa e pode deixar cicatriz, diferindo da de primeiro grau, que só causa eritema.",
+  "termos": ""
  },
  {
   "id": "q42515",
@@ -2106,7 +2220,8 @@
   ],
   "correta": 4,
   "explicacao": "Enforcamento: asfixia mecânica por constrição do pescoço pelo peso do próprio corpo suspenso. O sulco cervical tende a ser oblíquo e incompleto, ascendendo ao nó.",
-  "imagem": "imagens/POL-q42515.png"
+  "imagem": "imagens/POL-q42515.png",
+  "termos": ""
  },
  {
   "id": "q42516",
@@ -2124,7 +2239,8 @@
    "confirmar o rastreio presuntivo por método cromatográfico com espectrometria de massa"
   ],
   "correta": 0,
-  "explicacao": "Estrangulamento: asfixia por constrição do pescoço por força externa, sem suspensão do corpo. O sulco tende a ser horizontal, completo e de profundidade uniforme."
+  "explicacao": "Estrangulamento: asfixia por constrição do pescoço por força externa, sem suspensão do corpo. O sulco tende a ser horizontal, completo e de profundidade uniforme.",
+  "termos": ""
  },
  {
   "id": "q42517",
@@ -2142,7 +2258,8 @@
    "asfixia mecânica por constrição do pescoço pelo peso do próprio corpo suspenso"
   ],
   "correta": 1,
-  "explicacao": "Afogamento: asfixia por imersão em meio líquido, com aspiração de líquido para as vias aéreas. Pode apresentar cogumelo de espuma na boca e nas narinas."
+  "explicacao": "Afogamento: asfixia por imersão em meio líquido, com aspiração de líquido para as vias aéreas. Pode apresentar cogumelo de espuma na boca e nas narinas.",
+  "termos": ""
  },
  {
   "id": "q42518",
@@ -2161,7 +2278,8 @@
   ],
   "correta": 2,
   "explicacao": "Rotura himenal: solução de continuidade do hímen, cuja interpretação depende de forma, cicatrização e contexto. Nem toda rotura prova violência, e hímen complacente pode não romper.",
-  "imagem": "imagens/POL-q42518.png"
+  "imagem": "imagens/POL-q42518.png",
+  "termos": ""
  },
  {
   "id": "q42519",
@@ -2179,7 +2297,8 @@
    "indica contato tangencial com superfície áspera e costuma formar crosta"
   ],
   "correta": 3,
-  "explicacao": "Carboxi-hemoglobina: hemoglobina ligada ao monóxido de carbono, que impede o transporte de oxigênio. Confere coloração vermelho-cereja ao sangue e aos livores em intoxicações por co."
+  "explicacao": "Carboxi-hemoglobina: hemoglobina ligada ao monóxido de carbono, que impede o transporte de oxigênio. Confere coloração vermelho-cereja ao sangue e aos livores em intoxicações por co.",
+  "termos": ""
  },
  {
   "id": "q42520",
@@ -2197,7 +2316,8 @@
    "confirmar o rastreio presuntivo por método cromatográfico com espectrometria de massa"
   ],
   "correta": 4,
-  "explicacao": "Benzoilecgonina: principal metabólito da cocaína, detectável por mais tempo que a droga-mãe. Sua presença em urina indica uso prévio de cocaína, sem precisar o momento exato."
+  "explicacao": "Benzoilecgonina: principal metabólito da cocaína, detectável por mais tempo que a droga-mãe. Sua presença em urina indica uso prévio de cocaína, sem precisar o momento exato.",
+  "termos": ""
  },
  {
   "id": "q42521",
@@ -2216,7 +2336,8 @@
   ],
   "correta": 0,
   "explicacao": "Rigidez cadavérica (rigor mortis): enrijecimento muscular pós-morte por esgotamento de ATP nas fibras musculares. Instala-se progressivamente, atinge o máximo e depois desaparece com a putrefação.",
-  "imagem": "imagens/POL-q42521.png"
+  "imagem": "imagens/POL-q42521.png",
+  "termos": ""
  },
  {
   "id": "q42522",
@@ -2234,7 +2355,8 @@
    "nem toda rotura prova violência, e hímen complacente pode não romper"
   ],
   "correta": 1,
-  "explicacao": "Livores hipostáticos: manchas violáceas pelo acúmulo gravitacional de sangue nas partes declives do corpo. Tornam-se fixos após algumas horas, indicando a posição em que o corpo permaneceu."
+  "explicacao": "Livores hipostáticos: manchas violáceas pelo acúmulo gravitacional de sangue nas partes declives do corpo. Tornam-se fixos após algumas horas, indicando a posição em que o corpo permaneceu.",
+  "termos": ""
  },
  {
   "id": "q42523",
@@ -2252,7 +2374,8 @@
    "medir comprimento e profundidade e examinar as extremidades para inferir a direção do corte"
   ],
   "correta": 2,
-  "explicacao": "Resfriamento cadavérico (algor mortis): perda progressiva de calor corporal após a morte até equilibrar com o ambiente. Sua velocidade varia com temperatura ambiente, vestes, massa corporal e causa da morte."
+  "explicacao": "Resfriamento cadavérico (algor mortis): perda progressiva de calor corporal após a morte até equilibrar com o ambiente. Sua velocidade varia com temperatura ambiente, vestes, massa corporal e causa da morte.",
+  "termos": ""
  },
  {
   "id": "q42524",
@@ -2271,7 +2394,8 @@
   ],
   "correta": 3,
   "explicacao": "Putrefação cadavérica: decomposição por ação bacteriana, com fases de coloração, gasosa, coliquativa e esqueletização. A mancha verde abdominal costuma ser um dos primeiros sinais externos.",
-  "imagem": "imagens/POL-q42524.png"
+  "imagem": "imagens/POL-q42524.png",
+  "termos": ""
  },
  {
   "id": "q42525",
@@ -2289,7 +2413,8 @@
    "mumificação"
   ],
   "correta": 4,
-  "explicacao": "Mumificação: dessecação do cadáver em ambiente seco e ventilado, com preservação de tecidos. Retarda a putrefação pela perda rápida de água dos tecidos."
+  "explicacao": "Mumificação: dessecação do cadáver em ambiente seco e ventilado, com preservação de tecidos. Retarda a putrefação pela perda rápida de água dos tecidos.",
+  "termos": ""
  },
  {
   "id": "q42526",
@@ -2307,7 +2432,8 @@
    "difere da equimose por formar volume e poder deslocar planos teciduais"
   ],
   "correta": 0,
-  "explicacao": "Saponificação (adipocera): transformação da gordura corporal em substância cerosa em ambiente úmido. Ocorre tipicamente em corpos imersos ou em solo úmido, preservando formas."
+  "explicacao": "Saponificação (adipocera): transformação da gordura corporal em substância cerosa em ambiente úmido. Ocorre tipicamente em corpos imersos ou em solo úmido, preservando formas.",
+  "termos": ""
  },
  {
   "id": "q42527",
@@ -2326,7 +2452,8 @@
   ],
   "correta": 1,
   "explicacao": "Cronotanatognose: estimativa do tempo decorrido desde a morte a partir dos fenômenos cadavéricos. Não fornece hora exata, apenas intervalo provável sujeito a variáveis.",
-  "imagem": "imagens/POL-q42527.png"
+  "imagem": "imagens/POL-q42527.png",
+  "termos": ""
  },
  {
   "id": "q42528",
@@ -2344,7 +2471,8 @@
    "hemoglobina ligada ao monóxido de carbono, que impede o transporte de oxigênio"
   ],
   "correta": 2,
-  "explicacao": "Lesão contusa: lesão produzida por instrumento de superfície romba, por impacto, compressão ou atrito. Pode gerar escoriação, equimose, hematoma ou fratura conforme a energia."
+  "explicacao": "Lesão contusa: lesão produzida por instrumento de superfície romba, por impacto, compressão ou atrito. Pode gerar escoriação, equimose, hematoma ou fratura conforme a energia.",
+  "termos": ""
  },
  {
   "id": "q42529",
@@ -2362,7 +2490,8 @@
    "lesão cortante"
   ],
   "correta": 3,
-  "explicacao": "Equimose: infiltração de sangue nos tecidos por ruptura de pequenos vasos, sem coleção volumosa. Sua coloração muda com o tempo, de vermelho-violácea a amarelada."
+  "explicacao": "Equimose: infiltração de sangue nos tecidos por ruptura de pequenos vasos, sem coleção volumosa. Sua coloração muda com o tempo, de vermelho-violácea a amarelada.",
+  "termos": ""
  },
  {
   "id": "q42530",
@@ -2381,7 +2510,8 @@
   ],
   "correta": 4,
   "explicacao": "Hematoma: coleção de sangue em cavidade neoformada nos tecidos, com relevo palpável. Difere da equimose por formar volume e poder deslocar planos teciduais.",
-  "imagem": "imagens/POL-q42530.png"
+  "imagem": "imagens/POL-q42530.png",
+  "termos": ""
  },
  {
   "id": "q42531",
@@ -2399,7 +2529,8 @@
    "observar distribuição e fixidez dos livores para verificar se o corpo foi movido"
   ],
   "correta": 0,
-  "explicacao": "Escoriação: lesão superficial por atrito, com remoção da epiderme e exposição da derme. Indica contato tangencial com superfície áspera e costuma formar crosta."
+  "explicacao": "Escoriação: lesão superficial por atrito, com remoção da epiderme e exposição da derme. Indica contato tangencial com superfície áspera e costuma formar crosta.",
+  "termos": ""
  },
  {
   "id": "q42532",
@@ -2417,7 +2548,8 @@
    "asfixia mecânica por constrição do pescoço pelo peso do próprio corpo suspenso"
   ],
   "correta": 1,
-  "explicacao": "Lesão cortante: lesão por instrumento de gume afiado, com bordas regulares e predomínio do comprimento. Apresenta cauda de escoriação no ponto em que o gume deixa a pele."
+  "explicacao": "Lesão cortante: lesão por instrumento de gume afiado, com bordas regulares e predomínio do comprimento. Apresenta cauda de escoriação no ponto em que o gume deixa a pele.",
+  "termos": ""
  },
  {
   "id": "q42533",
@@ -2436,7 +2568,8 @@
   ],
   "correta": 2,
   "explicacao": "Lesão perfurocontusa: lesão produzida tipicamente por projétil de arma de fogo, com perfuração e contusão. Combina orifício de entrada, trajeto e eventual orifício de saída.",
-  "imagem": "imagens/POL-q42533.png"
+  "imagem": "imagens/POL-q42533.png",
+  "termos": ""
  },
  {
   "id": "q42534",
@@ -2454,7 +2587,8 @@
    "sua presença em urina indica uso prévio de cocaína, sem precisar o momento exato"
   ],
   "correta": 3,
-  "explicacao": "Queimadura de segundo grau: lesão térmica que atinge epiderme e derme, com formação de bolhas (flictenas). É dolorosa e pode deixar cicatriz, diferindo da de primeiro grau, que só causa eritema."
+  "explicacao": "Queimadura de segundo grau: lesão térmica que atinge epiderme e derme, com formação de bolhas (flictenas). É dolorosa e pode deixar cicatriz, diferindo da de primeiro grau, que só causa eritema.",
+  "termos": ""
  },
  {
   "id": "q42535",
@@ -2472,7 +2606,8 @@
    "examinar o sulco, o laço e o ponto de suspensão antes de remover o corpo"
   ],
   "correta": 4,
-  "explicacao": "Enforcamento: asfixia mecânica por constrição do pescoço pelo peso do próprio corpo suspenso. O sulco cervical tende a ser oblíquo e incompleto, ascendendo ao nó."
+  "explicacao": "Enforcamento: asfixia mecânica por constrição do pescoço pelo peso do próprio corpo suspenso. O sulco cervical tende a ser oblíquo e incompleto, ascendendo ao nó.",
+  "termos": ""
  },
  {
   "id": "q42536",
@@ -2491,7 +2626,8 @@
   ],
   "correta": 0,
   "explicacao": "Estrangulamento: asfixia por constrição do pescoço por força externa, sem suspensão do corpo. O sulco tende a ser horizontal, completo e de profundidade uniforme.",
-  "imagem": "imagens/POL-q42536.png"
+  "imagem": "imagens/POL-q42536.png",
+  "termos": ""
  },
  {
   "id": "q42537",
@@ -2509,7 +2645,8 @@
    "hematoma"
   ],
   "correta": 1,
-  "explicacao": "Afogamento: asfixia por imersão em meio líquido, com aspiração de líquido para as vias aéreas. Pode apresentar cogumelo de espuma na boca e nas narinas."
+  "explicacao": "Afogamento: asfixia por imersão em meio líquido, com aspiração de líquido para as vias aéreas. Pode apresentar cogumelo de espuma na boca e nas narinas.",
+  "termos": ""
  },
  {
   "id": "q42538",
@@ -2527,7 +2664,8 @@
    "sua coloração muda com o tempo, de vermelho-violácea a amarelada"
   ],
   "correta": 2,
-  "explicacao": "Rotura himenal: solução de continuidade do hímen, cuja interpretação depende de forma, cicatrização e contexto. Nem toda rotura prova violência, e hímen complacente pode não romper."
+  "explicacao": "Rotura himenal: solução de continuidade do hímen, cuja interpretação depende de forma, cicatrização e contexto. Nem toda rotura prova violência, e hímen complacente pode não romper.",
+  "termos": ""
  },
  {
   "id": "q42539",
@@ -2546,7 +2684,8 @@
   ],
   "correta": 3,
   "explicacao": "Carboxi-hemoglobina: hemoglobina ligada ao monóxido de carbono, que impede o transporte de oxigênio. Confere coloração vermelho-cereja ao sangue e aos livores em intoxicações por co.",
-  "imagem": "imagens/POL-q42539.png"
+  "imagem": "imagens/POL-q42539.png",
+  "termos": ""
  },
  {
   "id": "q42540",
@@ -2564,7 +2703,8 @@
    "principal metabólito da cocaína, detectável por mais tempo que a droga-mãe"
   ],
   "correta": 4,
-  "explicacao": "Benzoilecgonina: principal metabólito da cocaína, detectável por mais tempo que a droga-mãe. Sua presença em urina indica uso prévio de cocaína, sem precisar o momento exato."
+  "explicacao": "Benzoilecgonina: principal metabólito da cocaína, detectável por mais tempo que a droga-mãe. Sua presença em urina indica uso prévio de cocaína, sem precisar o momento exato.",
+  "termos": ""
  },
  {
   "id": "q42541",
@@ -2582,7 +2722,8 @@
    "sua presença em urina indica uso prévio de cocaína, sem precisar o momento exato"
   ],
   "correta": 0,
-  "explicacao": "Rigidez cadavérica (rigor mortis): enrijecimento muscular pós-morte por esgotamento de ATP nas fibras musculares. Instala-se progressivamente, atinge o máximo e depois desaparece com a putrefação."
+  "explicacao": "Rigidez cadavérica (rigor mortis): enrijecimento muscular pós-morte por esgotamento de ATP nas fibras musculares. Instala-se progressivamente, atinge o máximo e depois desaparece com a putrefação.",
+  "termos": ""
  },
  {
   "id": "q42542",
@@ -2601,7 +2742,8 @@
   ],
   "correta": 1,
   "explicacao": "Livores hipostáticos: manchas violáceas pelo acúmulo gravitacional de sangue nas partes declives do corpo. Tornam-se fixos após algumas horas, indicando a posição em que o corpo permaneceu.",
-  "imagem": "imagens/POL-q42542.png"
+  "imagem": "imagens/POL-q42542.png",
+  "termos": ""
  },
  {
   "id": "q42543",
@@ -2619,7 +2761,8 @@
    "lesão térmica que atinge epiderme e derme, com formação de bolhas (flictenas)"
   ],
   "correta": 2,
-  "explicacao": "Resfriamento cadavérico (algor mortis): perda progressiva de calor corporal após a morte até equilibrar com o ambiente. Sua velocidade varia com temperatura ambiente, vestes, massa corporal e causa da morte."
+  "explicacao": "Resfriamento cadavérico (algor mortis): perda progressiva de calor corporal após a morte até equilibrar com o ambiente. Sua velocidade varia com temperatura ambiente, vestes, massa corporal e causa da morte.",
+  "termos": ""
  },
  {
   "id": "q42544",
@@ -2637,7 +2780,8 @@
    "saponificação (adipocera)"
   ],
   "correta": 3,
-  "explicacao": "Putrefação cadavérica: decomposição por ação bacteriana, com fases de coloração, gasosa, coliquativa e esqueletização. A mancha verde abdominal costuma ser um dos primeiros sinais externos."
+  "explicacao": "Putrefação cadavérica: decomposição por ação bacteriana, com fases de coloração, gasosa, coliquativa e esqueletização. A mancha verde abdominal costuma ser um dos primeiros sinais externos.",
+  "termos": ""
  },
  {
   "id": "q42545",
@@ -2656,7 +2800,8 @@
   ],
   "correta": 4,
   "explicacao": "Mumificação: dessecação do cadáver em ambiente seco e ventilado, com preservação de tecidos. Retarda a putrefação pela perda rápida de água dos tecidos.",
-  "imagem": "imagens/POL-q42545.png"
+  "imagem": "imagens/POL-q42545.png",
+  "termos": ""
  },
  {
   "id": "q42546",
@@ -2674,7 +2819,8 @@
    "descrever orifícios e trajeto sem sondagem cega, recuperando o projétil sem marcá-lo com instrumento metálico"
   ],
   "correta": 0,
-  "explicacao": "Saponificação (adipocera): transformação da gordura corporal em substância cerosa em ambiente úmido. Ocorre tipicamente em corpos imersos ou em solo úmido, preservando formas."
+  "explicacao": "Saponificação (adipocera): transformação da gordura corporal em substância cerosa em ambiente úmido. Ocorre tipicamente em corpos imersos ou em solo úmido, preservando formas.",
+  "termos": ""
  },
  {
   "id": "q42547",
@@ -2692,7 +2838,8 @@
    "100,00 mg/mL"
   ],
   "correta": 1,
-  "explicacao": "700 mg / 10 mL = 70,00 mg/mL."
+  "explicacao": "700 mg / 10 mL = 70,00 mg/mL.",
+  "termos": ""
  },
  {
   "id": "q42548",
@@ -2711,7 +2858,8 @@
   ],
   "correta": 2,
   "explicacao": "Lesão contusa: lesão produzida por instrumento de superfície romba, por impacto, compressão ou atrito. Pode gerar escoriação, equimose, hematoma ou fratura conforme a energia.",
-  "imagem": "imagens/POL-q42548.png"
+  "imagem": "imagens/POL-q42548.png",
+  "termos": ""
  },
  {
   "id": "q42549",
@@ -2729,7 +2877,8 @@
    "apresenta cauda de escoriação no ponto em que o gume deixa a pele"
   ],
   "correta": 3,
-  "explicacao": "Equimose: infiltração de sangue nos tecidos por ruptura de pequenos vasos, sem coleção volumosa. Sua coloração muda com o tempo, de vermelho-violácea a amarelada."
+  "explicacao": "Equimose: infiltração de sangue nos tecidos por ruptura de pequenos vasos, sem coleção volumosa. Sua coloração muda com o tempo, de vermelho-violácea a amarelada.",
+  "termos": ""
  },
  {
   "id": "q42550",
@@ -2747,7 +2896,8 @@
    "palpar e medir o volume aparente, correlacionando com o mecanismo do trauma"
   ],
   "correta": 4,
-  "explicacao": "Hematoma: coleção de sangue em cavidade neoformada nos tecidos, com relevo palpável. Difere da equimose por formar volume e poder deslocar planos teciduais."
+  "explicacao": "Hematoma: coleção de sangue em cavidade neoformada nos tecidos, com relevo palpável. Difere da equimose por formar volume e poder deslocar planos teciduais.",
+  "termos": ""
  },
  {
   "id": "q42551",
@@ -2766,7 +2916,8 @@
   ],
   "correta": 0,
   "explicacao": "Escoriação: lesão superficial por atrito, com remoção da epiderme e exposição da derme. Indica contato tangencial com superfície áspera e costuma formar crosta.",
-  "imagem": "imagens/POL-q42551.png"
+  "imagem": "imagens/POL-q42551.png",
+  "termos": ""
  },
  {
   "id": "q42552",
@@ -2784,7 +2935,8 @@
    "lesão contusa"
   ],
   "correta": 1,
-  "explicacao": "Lesão cortante: lesão por instrumento de gume afiado, com bordas regulares e predomínio do comprimento. Apresenta cauda de escoriação no ponto em que o gume deixa a pele."
+  "explicacao": "Lesão cortante: lesão por instrumento de gume afiado, com bordas regulares e predomínio do comprimento. Apresenta cauda de escoriação no ponto em que o gume deixa a pele.",
+  "termos": ""
  },
  {
   "id": "q42553",
@@ -2802,7 +2954,8 @@
    "ocorre tipicamente em corpos imersos ou em solo úmido, preservando formas"
   ],
   "correta": 2,
-  "explicacao": "Lesão perfurocontusa: lesão produzida tipicamente por projétil de arma de fogo, com perfuração e contusão. Combina orifício de entrada, trajeto e eventual orifício de saída."
+  "explicacao": "Lesão perfurocontusa: lesão produzida tipicamente por projétil de arma de fogo, com perfuração e contusão. Combina orifício de entrada, trajeto e eventual orifício de saída.",
+  "termos": ""
  },
  {
   "id": "q42554",
@@ -2821,7 +2974,8 @@
   ],
   "correta": 3,
   "explicacao": "Queimadura de segundo grau: lesão térmica que atinge epiderme e derme, com formação de bolhas (flictenas). É dolorosa e pode deixar cicatriz, diferindo da de primeiro grau, que só causa eritema.",
-  "imagem": "imagens/POL-q42554.png"
+  "imagem": "imagens/POL-q42554.png",
+  "termos": ""
  },
  {
   "id": "q42555",
@@ -2839,7 +2993,8 @@
    "asfixia mecânica por constrição do pescoço pelo peso do próprio corpo suspenso"
   ],
   "correta": 4,
-  "explicacao": "Enforcamento: asfixia mecânica por constrição do pescoço pelo peso do próprio corpo suspenso. O sulco cervical tende a ser oblíquo e incompleto, ascendendo ao nó."
+  "explicacao": "Enforcamento: asfixia mecânica por constrição do pescoço pelo peso do próprio corpo suspenso. O sulco cervical tende a ser oblíquo e incompleto, ascendendo ao nó.",
+  "termos": ""
  },
  {
   "id": "q42556",
@@ -2857,7 +3012,8 @@
    "enforcamento"
   ],
   "correta": 0,
-  "explicacao": "Estrangulamento: asfixia por constrição do pescoço por força externa, sem suspensão do corpo. O sulco tende a ser horizontal, completo e de profundidade uniforme."
+  "explicacao": "Estrangulamento: asfixia por constrição do pescoço por força externa, sem suspensão do corpo. O sulco tende a ser horizontal, completo e de profundidade uniforme.",
+  "termos": ""
  },
  {
   "id": "q42557",
@@ -2876,7 +3032,8 @@
   ],
   "correta": 1,
   "explicacao": "Afogamento: asfixia por imersão em meio líquido, com aspiração de líquido para as vias aéreas. Pode apresentar cogumelo de espuma na boca e nas narinas.",
-  "imagem": "imagens/POL-q42557.png"
+  "imagem": "imagens/POL-q42557.png",
+  "termos": ""
  },
  {
   "id": "q42558",
@@ -2894,7 +3051,8 @@
    "estimar a superfície corporal atingida e registrar o agente térmico provável"
   ],
   "correta": 2,
-  "explicacao": "Rotura himenal: solução de continuidade do hímen, cuja interpretação depende de forma, cicatrização e contexto. Nem toda rotura prova violência, e hímen complacente pode não romper."
+  "explicacao": "Rotura himenal: solução de continuidade do hímen, cuja interpretação depende de forma, cicatrização e contexto. Nem toda rotura prova violência, e hímen complacente pode não romper.",
+  "termos": ""
  },
  {
   "id": "q42559",
@@ -2912,7 +3070,8 @@
    "principal metabólito da cocaína, detectável por mais tempo que a droga-mãe"
   ],
   "correta": 3,
-  "explicacao": "Carboxi-hemoglobina: hemoglobina ligada ao monóxido de carbono, que impede o transporte de oxigênio. Confere coloração vermelho-cereja ao sangue e aos livores em intoxicações por co."
+  "explicacao": "Carboxi-hemoglobina: hemoglobina ligada ao monóxido de carbono, que impede o transporte de oxigênio. Confere coloração vermelho-cereja ao sangue e aos livores em intoxicações por co.",
+  "termos": ""
  },
  {
   "id": "q42560",
@@ -2931,7 +3090,8 @@
   ],
   "correta": 4,
   "explicacao": "Benzoilecgonina: principal metabólito da cocaína, detectável por mais tempo que a droga-mãe. Sua presença em urina indica uso prévio de cocaína, sem precisar o momento exato.",
-  "imagem": "imagens/POL-q42560.png"
+  "imagem": "imagens/POL-q42560.png",
+  "termos": ""
  },
  {
   "id": "q42561",
@@ -2949,7 +3109,8 @@
    "registrar a extensão da adipocera e colher amostras para exame histopatológico"
   ],
   "correta": 0,
-  "explicacao": "Rigidez cadavérica (rigor mortis): enrijecimento muscular pós-morte por esgotamento de ATP nas fibras musculares. Instala-se progressivamente, atinge o máximo e depois desaparece com a putrefação."
+  "explicacao": "Rigidez cadavérica (rigor mortis): enrijecimento muscular pós-morte por esgotamento de ATP nas fibras musculares. Instala-se progressivamente, atinge o máximo e depois desaparece com a putrefação.",
+  "termos": ""
  },
  {
   "id": "q42562",
@@ -2967,7 +3128,8 @@
    "hemoglobina ligada ao monóxido de carbono, que impede o transporte de oxigênio"
   ],
   "correta": 1,
-  "explicacao": "Livores hipostáticos: manchas violáceas pelo acúmulo gravitacional de sangue nas partes declives do corpo. Tornam-se fixos após algumas horas, indicando a posição em que o corpo permaneceu."
+  "explicacao": "Livores hipostáticos: manchas violáceas pelo acúmulo gravitacional de sangue nas partes declives do corpo. Tornam-se fixos após algumas horas, indicando a posição em que o corpo permaneceu.",
+  "termos": ""
  },
  {
   "id": "q42563",
@@ -2986,7 +3148,8 @@
   ],
   "correta": 2,
   "explicacao": "Resfriamento cadavérico (algor mortis): perda progressiva de calor corporal após a morte até equilibrar com o ambiente. Sua velocidade varia com temperatura ambiente, vestes, massa corporal e causa da morte.",
-  "imagem": "imagens/POL-q42563.png"
+  "imagem": "imagens/POL-q42563.png",
+  "termos": ""
  },
  {
   "id": "q42564",
@@ -3004,7 +3167,8 @@
    "ocorre tipicamente em corpos imersos ou em solo úmido, preservando formas"
   ],
   "correta": 3,
-  "explicacao": "Putrefação cadavérica: decomposição por ação bacteriana, com fases de coloração, gasosa, coliquativa e esqueletização. A mancha verde abdominal costuma ser um dos primeiros sinais externos."
+  "explicacao": "Putrefação cadavérica: decomposição por ação bacteriana, com fases de coloração, gasosa, coliquativa e esqueletização. A mancha verde abdominal costuma ser um dos primeiros sinais externos.",
+  "termos": ""
  },
  {
   "id": "q42565",
@@ -3022,7 +3186,8 @@
    "documentar o estado de dessecação e preservar tecidos para exames complementares"
   ],
   "correta": 4,
-  "explicacao": "Mumificação: dessecação do cadáver em ambiente seco e ventilado, com preservação de tecidos. Retarda a putrefação pela perda rápida de água dos tecidos."
+  "explicacao": "Mumificação: dessecação do cadáver em ambiente seco e ventilado, com preservação de tecidos. Retarda a putrefação pela perda rápida de água dos tecidos.",
+  "termos": ""
  },
  {
   "id": "q42566",
@@ -3041,7 +3206,8 @@
   ],
   "correta": 0,
   "explicacao": "Saponificação (adipocera): transformação da gordura corporal em substância cerosa em ambiente úmido. Ocorre tipicamente em corpos imersos ou em solo úmido, preservando formas.",
-  "imagem": "imagens/POL-q42566.png"
+  "imagem": "imagens/POL-q42566.png",
+  "termos": ""
  },
  {
   "id": "q42567",
@@ -3059,7 +3225,8 @@
    "lesão cortante"
   ],
   "correta": 1,
-  "explicacao": "Cronotanatognose: estimativa do tempo decorrido desde a morte a partir dos fenômenos cadavéricos. Não fornece hora exata, apenas intervalo provável sujeito a variáveis."
+  "explicacao": "Cronotanatognose: estimativa do tempo decorrido desde a morte a partir dos fenômenos cadavéricos. Não fornece hora exata, apenas intervalo provável sujeito a variáveis.",
+  "termos": ""
  },
  {
   "id": "q42568",
@@ -3077,7 +3244,8 @@
    "indica contato tangencial com superfície áspera e costuma formar crosta"
   ],
   "correta": 2,
-  "explicacao": "Lesão contusa: lesão produzida por instrumento de superfície romba, por impacto, compressão ou atrito. Pode gerar escoriação, equimose, hematoma ou fratura conforme a energia."
+  "explicacao": "Lesão contusa: lesão produzida por instrumento de superfície romba, por impacto, compressão ou atrito. Pode gerar escoriação, equimose, hematoma ou fratura conforme a energia.",
+  "termos": ""
  },
  {
   "id": "q42569",
@@ -3096,7 +3264,8 @@
   ],
   "correta": 3,
   "explicacao": "Equimose: infiltração de sangue nos tecidos por ruptura de pequenos vasos, sem coleção volumosa. Sua coloração muda com o tempo, de vermelho-violácea a amarelada.",
-  "imagem": "imagens/POL-q42569.png"
+  "imagem": "imagens/POL-q42569.png",
+  "termos": ""
  },
  {
   "id": "q42570",
@@ -3114,7 +3283,8 @@
    "coleção de sangue em cavidade neoformada nos tecidos, com relevo palpável"
   ],
   "correta": 4,
-  "explicacao": "Hematoma: coleção de sangue em cavidade neoformada nos tecidos, com relevo palpável. Difere da equimose por formar volume e poder deslocar planos teciduais."
+  "explicacao": "Hematoma: coleção de sangue em cavidade neoformada nos tecidos, com relevo palpável. Difere da equimose por formar volume e poder deslocar planos teciduais.",
+  "termos": ""
  },
  {
   "id": "q42571",
@@ -3132,7 +3302,8 @@
    "rotura himenal"
   ],
   "correta": 0,
-  "explicacao": "Escoriação: lesão superficial por atrito, com remoção da epiderme e exposição da derme. Indica contato tangencial com superfície áspera e costuma formar crosta."
+  "explicacao": "Escoriação: lesão superficial por atrito, com remoção da epiderme e exposição da derme. Indica contato tangencial com superfície áspera e costuma formar crosta.",
+  "termos": ""
  },
  {
   "id": "q42572",
@@ -3151,7 +3322,8 @@
   ],
   "correta": 1,
   "explicacao": "Lesão cortante: lesão por instrumento de gume afiado, com bordas regulares e predomínio do comprimento. Apresenta cauda de escoriação no ponto em que o gume deixa a pele.",
-  "imagem": "imagens/POL-q42572.png"
+  "imagem": "imagens/POL-q42572.png",
+  "termos": ""
  },
  {
   "id": "q42573",
@@ -3169,7 +3341,8 @@
    "registrar cor e extensão, sem datar a lesão apenas pela coloração de forma categórica"
   ],
   "correta": 2,
-  "explicacao": "Lesão perfurocontusa: lesão produzida tipicamente por projétil de arma de fogo, com perfuração e contusão. Combina orifício de entrada, trajeto e eventual orifício de saída."
+  "explicacao": "Lesão perfurocontusa: lesão produzida tipicamente por projétil de arma de fogo, com perfuração e contusão. Combina orifício de entrada, trajeto e eventual orifício de saída.",
+  "termos": ""
  },
  {
   "id": "q42574",
@@ -3187,7 +3360,8 @@
    "decomposição por ação bacteriana, com fases de coloração, gasosa, coliquativa e esqueletização"
   ],
   "correta": 3,
-  "explicacao": "Queimadura de segundo grau: lesão térmica que atinge epiderme e derme, com formação de bolhas (flictenas). É dolorosa e pode deixar cicatriz, diferindo da de primeiro grau, que só causa eritema."
+  "explicacao": "Queimadura de segundo grau: lesão térmica que atinge epiderme e derme, com formação de bolhas (flictenas). É dolorosa e pode deixar cicatriz, diferindo da de primeiro grau, que só causa eritema.",
+  "termos": ""
  },
  {
   "id": "q42575",
@@ -3206,7 +3380,8 @@
   ],
   "correta": 4,
   "explicacao": "Enforcamento: asfixia mecânica por constrição do pescoço pelo peso do próprio corpo suspenso. O sulco cervical tende a ser oblíquo e incompleto, ascendendo ao nó.",
-  "imagem": "imagens/POL-q42575.png"
+  "imagem": "imagens/POL-q42575.png",
+  "termos": ""
  },
  {
   "id": "q42576",
@@ -3224,7 +3399,8 @@
    "sua presença em urina indica uso prévio de cocaína, sem precisar o momento exato"
   ],
   "correta": 0,
-  "explicacao": "Estrangulamento: asfixia por constrição do pescoço por força externa, sem suspensão do corpo. O sulco tende a ser horizontal, completo e de profundidade uniforme."
+  "explicacao": "Estrangulamento: asfixia por constrição do pescoço por força externa, sem suspensão do corpo. O sulco tende a ser horizontal, completo e de profundidade uniforme.",
+  "termos": ""
  },
  {
   "id": "q42577",
@@ -3242,7 +3418,8 @@
    "registrar a extensão da adipocera e colher amostras para exame histopatológico"
   ],
   "correta": 1,
-  "explicacao": "Afogamento: asfixia por imersão em meio líquido, com aspiração de líquido para as vias aéreas. Pode apresentar cogumelo de espuma na boca e nas narinas."
+  "explicacao": "Afogamento: asfixia por imersão em meio líquido, com aspiração de líquido para as vias aéreas. Pode apresentar cogumelo de espuma na boca e nas narinas.",
+  "termos": ""
  },
  {
   "id": "q42578",
@@ -3261,7 +3438,8 @@
   ],
   "correta": 2,
   "explicacao": "Rotura himenal: solução de continuidade do hímen, cuja interpretação depende de forma, cicatrização e contexto. Nem toda rotura prova violência, e hímen complacente pode não romper.",
-  "imagem": "imagens/POL-q42578.png"
+  "imagem": "imagens/POL-q42578.png",
+  "termos": ""
  },
  {
   "id": "q42579",
@@ -3279,7 +3457,8 @@
    "rigidez cadavérica (rigor mortis)"
   ],
   "correta": 3,
-  "explicacao": "Carboxi-hemoglobina: hemoglobina ligada ao monóxido de carbono, que impede o transporte de oxigênio. Confere coloração vermelho-cereja ao sangue e aos livores em intoxicações por co."
+  "explicacao": "Carboxi-hemoglobina: hemoglobina ligada ao monóxido de carbono, que impede o transporte de oxigênio. Confere coloração vermelho-cereja ao sangue e aos livores em intoxicações por co.",
+  "termos": ""
  },
  {
   "id": "q42580",
@@ -3297,7 +3476,8 @@
    "sua presença em urina indica uso prévio de cocaína, sem precisar o momento exato"
   ],
   "correta": 4,
-  "explicacao": "Benzoilecgonina: principal metabólito da cocaína, detectável por mais tempo que a droga-mãe. Sua presença em urina indica uso prévio de cocaína, sem precisar o momento exato."
+  "explicacao": "Benzoilecgonina: principal metabólito da cocaína, detectável por mais tempo que a droga-mãe. Sua presença em urina indica uso prévio de cocaína, sem precisar o momento exato.",
+  "termos": ""
  },
  {
   "id": "q42581",
@@ -3316,7 +3496,8 @@
   ],
   "correta": 0,
   "explicacao": "Dna: molécula que carrega a informação genética, presente no núcleo das células. Seu perfil é, em regra, único para cada indivíduo, exceto gêmeos monozigóticos.",
-  "imagem": "imagens/POL-q42581.png"
+  "imagem": "imagens/POL-q42581.png",
+  "termos": ""
  },
  {
   "id": "q42582",
@@ -3334,7 +3515,8 @@
    "PCR"
   ],
   "correta": 1,
-  "explicacao": "Marcadores str: repetições curtas em tandem do DNA cujo número de repetições varia entre indivíduos. São os marcadores padrão da identificação genética forense."
+  "explicacao": "Marcadores str: repetições curtas em tandem do DNA cujo número de repetições varia entre indivíduos. São os marcadores padrão da identificação genética forense.",
+  "termos": ""
  },
  {
   "id": "q42583",
@@ -3352,7 +3534,8 @@
    "é método confirmatório padrão para drogas e toxicologia"
   ],
   "correta": 2,
-  "explicacao": "Pcr: reação em cadeia da polimerase, que amplifica milhões de cópias de um trecho de DNA. Permite analisar quantidades mínimas de material genético."
+  "explicacao": "Pcr: reação em cadeia da polimerase, que amplifica milhões de cópias de um trecho de DNA. Permite analisar quantidades mínimas de material genético.",
+  "termos": ""
  },
  {
   "id": "q42584",
@@ -3371,7 +3554,8 @@
   ],
   "correta": 3,
   "explicacao": "Eletroforese capilar: separação de fragmentos de DNA por tamanho em capilar sob campo elétrico. Fragmentos menores migram mais rápido, gerando o eletroferograma.",
-  "imagem": "imagens/POL-q42584.png"
+  "imagem": "imagens/POL-q42584.png",
+  "termos": ""
  },
  {
   "id": "q42585",
@@ -3389,7 +3573,8 @@
    "DNA circular das mitocôndrias, herdado exclusivamente da mãe"
   ],
   "correta": 4,
-  "explicacao": "Dna mitocondrial: DNA circular das mitocôndrias, herdado exclusivamente da mãe. É útil em amostras degradadas ou sem núcleo, como fios de cabelo sem raiz."
+  "explicacao": "Dna mitocondrial: DNA circular das mitocôndrias, herdado exclusivamente da mãe. É útil em amostras degradadas ou sem núcleo, como fios de cabelo sem raiz.",
+  "termos": ""
  },
  {
   "id": "q42586",
@@ -3407,7 +3592,8 @@
    "PCR"
   ],
   "correta": 0,
-  "explicacao": "Marcadores do cromossomo y: trechos do cromossomo Y transmitidos de pai para filho. São úteis para isolar o perfil masculino em mistura com dna feminino predominante."
+  "explicacao": "Marcadores do cromossomo y: trechos do cromossomo Y transmitidos de pai para filho. São úteis para isolar o perfil masculino em mistura com dna feminino predominante.",
+  "termos": ""
  },
  {
   "id": "q42587",
@@ -3426,7 +3612,8 @@
   ],
   "correta": 1,
   "explicacao": "Ec = 0,008 × 350² / 2 = 490,00 J.",
-  "imagem": "imagens/POL-q42587.png"
+  "imagem": "imagens/POL-q42587.png",
+  "termos": ""
  },
  {
   "id": "q42588",
@@ -3444,7 +3631,8 @@
    "comparar o espectro da amostra com biblioteca de referência e padrão conhecido"
   ],
   "correta": 2,
-  "explicacao": "Contaminação de amostra de dna: introdução de DNA estranho na amostra durante coleta ou análise. Pode gerar perfil misto ou falso vínculo se não for controlada."
+  "explicacao": "Contaminação de amostra de dna: introdução de DNA estranho na amostra durante coleta ou análise. Pode gerar perfil misto ou falso vínculo se não for controlada.",
+  "termos": ""
  },
  {
   "id": "q42589",
@@ -3462,7 +3650,8 @@
    "introdução de DNA estranho na amostra durante coleta ou análise"
   ],
   "correta": 3,
-  "explicacao": "Alelo: cada uma das variantes de um locus genético herdadas dos pais. Em um locus autossômico, o indivíduo tem dois alelos, um de cada genitor."
+  "explicacao": "Alelo: cada uma das variantes de um locus genético herdadas dos pais. Em um locus autossômico, o indivíduo tem dois alelos, um de cada genitor.",
+  "termos": ""
  },
  {
   "id": "q42590",
@@ -3481,7 +3670,8 @@
   ],
   "correta": 4,
   "explicacao": "Sistema abo: classificação do sangue pelos antígenos A e B nas hemácias. Tem baixo poder discriminatório, pois muitos indivíduos compartilham o mesmo tipo.",
-  "imagem": "imagens/POL-q42590.png"
+  "imagem": "imagens/POL-q42590.png",
+  "termos": ""
  },
  {
   "id": "q42591",
@@ -3499,7 +3689,8 @@
    "seu perfil é, em regra, único para cada indivíduo, exceto gêmeos monozigóticos"
   ],
   "correta": 0,
-  "explicacao": "Cromatografia gasosa acoplada à espectrometria de massa (gc-ms): técnica que separa compostos voláteis e os identifica pelo espectro de massa. É método confirmatório padrão para drogas e toxicologia."
+  "explicacao": "Cromatografia gasosa acoplada à espectrometria de massa (gc-ms): técnica que separa compostos voláteis e os identifica pelo espectro de massa. É método confirmatório padrão para drogas e toxicologia.",
+  "termos": ""
  },
  {
   "id": "q42592",
@@ -3517,7 +3708,8 @@
    "varrer a superfície com UV antes da coleta, fotografando a fluorescência observada"
   ],
   "correta": 1,
-  "explicacao": "Teste colorimétrico presuntivo: reação química que muda de cor na presença provável de determinada substância. É apenas presuntivo, pois outras substâncias podem dar reação semelhante."
+  "explicacao": "Teste colorimétrico presuntivo: reação química que muda de cor na presença provável de determinada substância. É apenas presuntivo, pois outras substâncias podem dar reação semelhante.",
+  "termos": ""
  },
  {
   "id": "q42593",
@@ -3536,7 +3728,8 @@
   ],
   "correta": 2,
   "explicacao": "Espectroscopia no infravermelho (ftir): identificação de substâncias pelo padrão de absorção de radiação infravermelha. Cada substância apresenta espectro característico, como uma impressão digital molecular.",
-  "imagem": "imagens/POL-q42593.png"
+  "imagem": "imagens/POL-q42593.png",
+  "termos": ""
  },
  {
   "id": "q42594",
@@ -3554,7 +3747,8 @@
    "densidade de um material"
   ],
   "correta": 3,
-  "explicacao": "Microscopia eletrônica de varredura com eds: técnica que amplia partículas e determina sua composição elementar. Identifica partículas de gsr pela combinação de chumbo, bário e antimônio."
+  "explicacao": "Microscopia eletrônica de varredura com eds: técnica que amplia partículas e determina sua composição elementar. Identifica partículas de gsr pela combinação de chumbo, bário e antimônio.",
+  "termos": ""
  },
  {
   "id": "q42595",
@@ -3572,7 +3766,8 @@
    "valores abaixo de 7 indicam acidez e acima de 7, alcalinidade"
   ],
   "correta": 4,
-  "explicacao": "Ph: medida da acidez ou alcalinidade de uma solução, em escala de 0 a 14. Valores abaixo de 7 indicam acidez e acima de 7, alcalinidade."
+  "explicacao": "Ph: medida da acidez ou alcalinidade de uma solução, em escala de 0 a 14. Valores abaixo de 7 indicam acidez e acima de 7, alcalinidade.",
+  "termos": ""
  },
  {
   "id": "q42596",
@@ -3591,7 +3786,8 @@
   ],
   "correta": 0,
   "explicacao": "Índice de refração do vidro: razão entre a velocidade da luz no vácuo e no vidro, característica do material. Ajuda a comparar fragmentos de vidro de origens distintas.",
-  "imagem": "imagens/POL-q42596.png"
+  "imagem": "imagens/POL-q42596.png",
+  "termos": ""
  },
  {
   "id": "q42597",
@@ -3609,7 +3805,8 @@
    "150,00 J"
   ],
   "correta": 1,
-  "explicacao": "Ec = 0,010 × 300² / 2 = 450,00 J."
+  "explicacao": "Ec = 0,010 × 300² / 2 = 450,00 J.",
+  "termos": ""
  },
  {
   "id": "q42598",
@@ -3627,7 +3824,8 @@
    "microscopia eletrônica de varredura com EDS"
   ],
   "correta": 2,
-  "explicacao": "Cronógrafo balístico: equipamento que mede a velocidade do projétil ao passar por sensores ópticos. Permite estimar energia e conferir o desempenho da munição."
+  "explicacao": "Cronógrafo balístico: equipamento que mede a velocidade do projétil ao passar por sensores ópticos. Permite estimar energia e conferir o desempenho da munição.",
+  "termos": ""
  },
  {
   "id": "q42599",
@@ -3646,7 +3844,8 @@
   ],
   "correta": 3,
   "explicacao": "Luz ultravioleta na perícia: radiação que faz certas substâncias fluorescerem, revelando vestígios latentes. Fluidos corporais e fibras podem fluorescer sob uv em ambiente escuro.",
-  "imagem": "imagens/POL-q42599.png"
+  "imagem": "imagens/POL-q42599.png",
+  "termos": ""
  },
  {
   "id": "q42600",
@@ -3664,7 +3863,8 @@
    "medir massa e volume e comparar com valores de referência do material suspeito"
   ],
   "correta": 4,
-  "explicacao": "Densidade de um material: razão entre a massa e o volume de uma substância. É propriedade intensiva, independente da quantidade da amostra."
+  "explicacao": "Densidade de um material: razão entre a massa e o volume de uma substância. É propriedade intensiva, independente da quantidade da amostra.",
+  "termos": ""
  },
  {
   "id": "q42601",
@@ -3682,7 +3882,8 @@
    "sistema ABO"
   ],
   "correta": 0,
-  "explicacao": "Dna: molécula que carrega a informação genética, presente no núcleo das células. Seu perfil é, em regra, único para cada indivíduo, exceto gêmeos monozigóticos."
+  "explicacao": "Dna: molécula que carrega a informação genética, presente no núcleo das células. Seu perfil é, em regra, único para cada indivíduo, exceto gêmeos monozigóticos.",
+  "termos": ""
  },
  {
   "id": "q42602",
@@ -3701,7 +3902,8 @@
   ],
   "correta": 1,
   "explicacao": "Marcadores str: repetições curtas em tandem do DNA cujo número de repetições varia entre indivíduos. São os marcadores padrão da identificação genética forense.",
-  "imagem": "imagens/POL-q42602.png"
+  "imagem": "imagens/POL-q42602.png",
+  "termos": ""
  },
  {
   "id": "q42603",
@@ -3719,7 +3921,8 @@
    "comparar os pares de alelos entre amostra questionada e referência em todos os loci"
   ],
   "correta": 2,
-  "explicacao": "Pcr: reação em cadeia da polimerase, que amplifica milhões de cópias de um trecho de DNA. Permite analisar quantidades mínimas de material genético."
+  "explicacao": "Pcr: reação em cadeia da polimerase, que amplifica milhões de cópias de um trecho de DNA. Permite analisar quantidades mínimas de material genético.",
+  "termos": ""
  },
  {
   "id": "q42604",
@@ -3737,7 +3940,8 @@
    "introdução de DNA estranho na amostra durante coleta ou análise"
   ],
   "correta": 3,
-  "explicacao": "Eletroforese capilar: separação de fragmentos de DNA por tamanho em capilar sob campo elétrico. Fragmentos menores migram mais rápido, gerando o eletroferograma."
+  "explicacao": "Eletroforese capilar: separação de fragmentos de DNA por tamanho em capilar sob campo elétrico. Fragmentos menores migram mais rápido, gerando o eletroferograma.",
+  "termos": ""
  },
  {
   "id": "q42605",
@@ -3756,7 +3960,8 @@
   ],
   "correta": 4,
   "explicacao": "Dna mitocondrial: DNA circular das mitocôndrias, herdado exclusivamente da mãe. É útil em amostras degradadas ou sem núcleo, como fios de cabelo sem raiz.",
-  "imagem": "imagens/POL-q42605.png"
+  "imagem": "imagens/POL-q42605.png",
+  "termos": ""
  },
  {
   "id": "q42606",
@@ -3774,7 +3979,8 @@
    "é apenas presuntivo, pois outras substâncias podem dar reação semelhante"
   ],
   "correta": 0,
-  "explicacao": "Marcadores do cromossomo y: trechos do cromossomo Y transmitidos de pai para filho. São úteis para isolar o perfil masculino em mistura com dna feminino predominante."
+  "explicacao": "Marcadores do cromossomo y: trechos do cromossomo Y transmitidos de pai para filho. São úteis para isolar o perfil masculino em mistura com dna feminino predominante.",
+  "termos": ""
  },
  {
   "id": "q42607",
@@ -3792,7 +3998,8 @@
    "70,00 m/s"
   ],
   "correta": 1,
-  "explicacao": "v = Δs/Δt = 120/2 = 60,00 m/s."
+  "explicacao": "v = Δs/Δt = 120/2 = 60,00 m/s.",
+  "termos": ""
  },
  {
   "id": "q42608",
@@ -3811,7 +4018,8 @@
   ],
   "correta": 2,
   "explicacao": "Contaminação de amostra de dna: introdução de DNA estranho na amostra durante coleta ou análise. Pode gerar perfil misto ou falso vínculo se não for controlada.",
-  "imagem": "imagens/POL-q42608.png"
+  "imagem": "imagens/POL-q42608.png",
+  "termos": ""
  },
  {
   "id": "q42609",
@@ -3829,7 +4037,8 @@
    "teste colorimétrico presuntivo"
   ],
   "correta": 3,
-  "explicacao": "Alelo: cada uma das variantes de um locus genético herdadas dos pais. Em um locus autossômico, o indivíduo tem dois alelos, um de cada genitor."
+  "explicacao": "Alelo: cada uma das variantes de um locus genético herdadas dos pais. Em um locus autossômico, o indivíduo tem dois alelos, um de cada genitor.",
+  "termos": ""
  },
  {
   "id": "q42610",
@@ -3847,7 +4056,8 @@
    "tem baixo poder discriminatório, pois muitos indivíduos compartilham o mesmo tipo"
   ],
   "correta": 4,
-  "explicacao": "Sistema abo: classificação do sangue pelos antígenos A e B nas hemácias. Tem baixo poder discriminatório, pois muitos indivíduos compartilham o mesmo tipo."
+  "explicacao": "Sistema abo: classificação do sangue pelos antígenos A e B nas hemácias. Tem baixo poder discriminatório, pois muitos indivíduos compartilham o mesmo tipo.",
+  "termos": ""
  },
  {
   "id": "q42611",
@@ -3866,7 +4076,8 @@
   ],
   "correta": 0,
   "explicacao": "Cromatografia gasosa acoplada à espectrometria de massa (gc-ms): técnica que separa compostos voláteis e os identifica pelo espectro de massa. É método confirmatório padrão para drogas e toxicologia.",
-  "imagem": "imagens/POL-q42611.png"
+  "imagem": "imagens/POL-q42611.png",
+  "termos": ""
  },
  {
   "id": "q42612",
@@ -3884,7 +4095,8 @@
    "radiação que faz certas substâncias fluorescerem, revelando vestígios latentes"
   ],
   "correta": 1,
-  "explicacao": "Teste colorimétrico presuntivo: reação química que muda de cor na presença provável de determinada substância. É apenas presuntivo, pois outras substâncias podem dar reação semelhante."
+  "explicacao": "Teste colorimétrico presuntivo: reação química que muda de cor na presença provável de determinada substância. É apenas presuntivo, pois outras substâncias podem dar reação semelhante.",
+  "termos": ""
  },
  {
   "id": "q42613",
@@ -3902,7 +4114,8 @@
    "índice de refração do vidro"
   ],
   "correta": 2,
-  "explicacao": "Espectroscopia no infravermelho (ftir): identificação de substâncias pelo padrão de absorção de radiação infravermelha. Cada substância apresenta espectro característico, como uma impressão digital molecular."
+  "explicacao": "Espectroscopia no infravermelho (ftir): identificação de substâncias pelo padrão de absorção de radiação infravermelha. Cada substância apresenta espectro característico, como uma impressão digital molecular.",
+  "termos": ""
  },
  {
   "id": "q42614",
@@ -3921,7 +4134,8 @@
   ],
   "correta": 3,
   "explicacao": "Microscopia eletrônica de varredura com eds: técnica que amplia partículas e determina sua composição elementar. Identifica partículas de gsr pela combinação de chumbo, bário e antimônio.",
-  "imagem": "imagens/POL-q42614.png"
+  "imagem": "imagens/POL-q42614.png",
+  "termos": ""
  },
  {
   "id": "q42615",
@@ -3939,7 +4153,8 @@
    "medir com eletrodo calibrado e registrar a temperatura da solução"
   ],
   "correta": 4,
-  "explicacao": "Ph: medida da acidez ou alcalinidade de uma solução, em escala de 0 a 14. Valores abaixo de 7 indicam acidez e acima de 7, alcalinidade."
+  "explicacao": "Ph: medida da acidez ou alcalinidade de uma solução, em escala de 0 a 14. Valores abaixo de 7 indicam acidez e acima de 7, alcalinidade.",
+  "termos": ""
  },
  {
   "id": "q42616",
@@ -3957,7 +4172,8 @@
    "DNA circular das mitocôndrias, herdado exclusivamente da mãe"
   ],
   "correta": 0,
-  "explicacao": "Índice de refração do vidro: razão entre a velocidade da luz no vácuo e no vidro, característica do material. Ajuda a comparar fragmentos de vidro de origens distintas."
+  "explicacao": "Índice de refração do vidro: razão entre a velocidade da luz no vácuo e no vidro, característica do material. Ajuda a comparar fragmentos de vidro de origens distintas.",
+  "termos": ""
  },
  {
   "id": "q42617",
@@ -3976,7 +4192,8 @@
   ],
   "correta": 1,
   "explicacao": "d = m/V = 54/20 = 2,70 g/cm³.",
-  "imagem": "imagens/POL-q42617.png"
+  "imagem": "imagens/POL-q42617.png",
+  "termos": ""
  },
  {
   "id": "q42618",
@@ -3994,7 +4211,8 @@
    "é propriedade intensiva, independente da quantidade da amostra"
   ],
   "correta": 2,
-  "explicacao": "Cronógrafo balístico: equipamento que mede a velocidade do projétil ao passar por sensores ópticos. Permite estimar energia e conferir o desempenho da munição."
+  "explicacao": "Cronógrafo balístico: equipamento que mede a velocidade do projétil ao passar por sensores ópticos. Permite estimar energia e conferir o desempenho da munição.",
+  "termos": ""
  },
  {
   "id": "q42619",
@@ -4012,7 +4230,8 @@
    "usar como triagem em campo e confirmar em laboratório por técnica instrumental"
   ],
   "correta": 3,
-  "explicacao": "Luz ultravioleta na perícia: radiação que faz certas substâncias fluorescerem, revelando vestígios latentes. Fluidos corporais e fibras podem fluorescer sob uv em ambiente escuro."
+  "explicacao": "Luz ultravioleta na perícia: radiação que faz certas substâncias fluorescerem, revelando vestígios latentes. Fluidos corporais e fibras podem fluorescer sob uv em ambiente escuro.",
+  "termos": ""
  },
  {
   "id": "q42620",
@@ -4031,7 +4250,8 @@
   ],
   "correta": 4,
   "explicacao": "Densidade de um material: razão entre a massa e o volume de uma substância. É propriedade intensiva, independente da quantidade da amostra.",
-  "imagem": "imagens/POL-q42620.png"
+  "imagem": "imagens/POL-q42620.png",
+  "termos": ""
  },
  {
   "id": "q42621",
@@ -4049,7 +4269,8 @@
    "é útil em amostras degradadas ou sem núcleo, como fios de cabelo sem raiz"
   ],
   "correta": 0,
-  "explicacao": "Dna: molécula que carrega a informação genética, presente no núcleo das células. Seu perfil é, em regra, único para cada indivíduo, exceto gêmeos monozigóticos."
+  "explicacao": "Dna: molécula que carrega a informação genética, presente no núcleo das células. Seu perfil é, em regra, único para cada indivíduo, exceto gêmeos monozigóticos.",
+  "termos": ""
  },
  {
   "id": "q42622",
@@ -4067,7 +4288,8 @@
    "extrair de sangue, sêmen, pelos com raiz ou células epiteliais coletadas com swab"
   ],
   "correta": 1,
-  "explicacao": "Marcadores str: repetições curtas em tandem do DNA cujo número de repetições varia entre indivíduos. São os marcadores padrão da identificação genética forense."
+  "explicacao": "Marcadores str: repetições curtas em tandem do DNA cujo número de repetições varia entre indivíduos. São os marcadores padrão da identificação genética forense.",
+  "termos": ""
  },
  {
   "id": "q42623",
@@ -4086,7 +4308,8 @@
   ],
   "correta": 2,
   "explicacao": "Pcr: reação em cadeia da polimerase, que amplifica milhões de cópias de um trecho de DNA. Permite analisar quantidades mínimas de material genético.",
-  "imagem": "imagens/POL-q42623.png"
+  "imagem": "imagens/POL-q42623.png",
+  "termos": ""
  },
  {
   "id": "q42624",
@@ -4104,7 +4327,8 @@
    "contaminação de amostra de DNA"
   ],
   "correta": 3,
-  "explicacao": "Eletroforese capilar: separação de fragmentos de DNA por tamanho em capilar sob campo elétrico. Fragmentos menores migram mais rápido, gerando o eletroferograma."
+  "explicacao": "Eletroforese capilar: separação de fragmentos de DNA por tamanho em capilar sob campo elétrico. Fragmentos menores migram mais rápido, gerando o eletroferograma.",
+  "termos": ""
  },
  {
   "id": "q42625",
@@ -4122,7 +4346,8 @@
    "é útil em amostras degradadas ou sem núcleo, como fios de cabelo sem raiz"
   ],
   "correta": 4,
-  "explicacao": "Dna mitocondrial: DNA circular das mitocôndrias, herdado exclusivamente da mãe. É útil em amostras degradadas ou sem núcleo, como fios de cabelo sem raiz."
+  "explicacao": "Dna mitocondrial: DNA circular das mitocôndrias, herdado exclusivamente da mãe. É útil em amostras degradadas ou sem núcleo, como fios de cabelo sem raiz.",
+  "termos": ""
  },
  {
   "id": "q42626",
@@ -4141,7 +4366,8 @@
   ],
   "correta": 0,
   "explicacao": "Marcadores do cromossomo y: trechos do cromossomo Y transmitidos de pai para filho. São úteis para isolar o perfil masculino em mistura com dna feminino predominante.",
-  "imagem": "imagens/POL-q42626.png"
+  "imagem": "imagens/POL-q42626.png",
+  "termos": ""
  },
  {
   "id": "q42627",
@@ -4159,7 +4385,8 @@
    "4,00 mol/L"
   ],
   "correta": 1,
-  "explicacao": "C1V1=C2V2 → C2 = 2,0×50/200 = 0,50 mol/L."
+  "explicacao": "C1V1=C2V2 → C2 = 2,0×50/200 = 0,50 mol/L.",
+  "termos": ""
  },
  {
   "id": "q42628",
@@ -4177,7 +4404,8 @@
    "marcadores STR"
   ],
   "correta": 2,
-  "explicacao": "Contaminação de amostra de dna: introdução de DNA estranho na amostra durante coleta ou análise. Pode gerar perfil misto ou falso vínculo se não for controlada."
+  "explicacao": "Contaminação de amostra de dna: introdução de DNA estranho na amostra durante coleta ou análise. Pode gerar perfil misto ou falso vínculo se não for controlada.",
+  "termos": ""
  },
  {
   "id": "q42629",
@@ -4196,7 +4424,8 @@
   ],
   "correta": 3,
   "explicacao": "Alelo: cada uma das variantes de um locus genético herdadas dos pais. Em um locus autossômico, o indivíduo tem dois alelos, um de cada genitor.",
-  "imagem": "imagens/POL-q42629.png"
+  "imagem": "imagens/POL-q42629.png",
+  "termos": ""
  },
  {
   "id": "q42630",
@@ -4214,7 +4443,8 @@
    "usar como triagem, confirmando a identidade por perfil de DNA"
   ],
   "correta": 4,
-  "explicacao": "Sistema abo: classificação do sangue pelos antígenos A e B nas hemácias. Tem baixo poder discriminatório, pois muitos indivíduos compartilham o mesmo tipo."
+  "explicacao": "Sistema abo: classificação do sangue pelos antígenos A e B nas hemácias. Tem baixo poder discriminatório, pois muitos indivíduos compartilham o mesmo tipo.",
+  "termos": ""
  },
  {
   "id": "q42631",
@@ -4232,7 +4462,8 @@
    "gene usado para determinar o sexo genético da amostra"
   ],
   "correta": 0,
-  "explicacao": "Cromatografia gasosa acoplada à espectrometria de massa (gc-ms): técnica que separa compostos voláteis e os identifica pelo espectro de massa. É método confirmatório padrão para drogas e toxicologia."
+  "explicacao": "Cromatografia gasosa acoplada à espectrometria de massa (gc-ms): técnica que separa compostos voláteis e os identifica pelo espectro de massa. É método confirmatório padrão para drogas e toxicologia.",
+  "termos": ""
  },
  {
   "id": "q42632",
@@ -4251,7 +4482,8 @@
   ],
   "correta": 1,
   "explicacao": "Teste colorimétrico presuntivo: reação química que muda de cor na presença provável de determinada substância. É apenas presuntivo, pois outras substâncias podem dar reação semelhante.",
-  "imagem": "imagens/POL-q42632.png"
+  "imagem": "imagens/POL-q42632.png",
+  "termos": ""
  },
  {
   "id": "q42633",
@@ -4269,7 +4501,8 @@
    "permite estimar energia e conferir o desempenho da munição"
   ],
   "correta": 2,
-  "explicacao": "Espectroscopia no infravermelho (ftir): identificação de substâncias pelo padrão de absorção de radiação infravermelha. Cada substância apresenta espectro característico, como uma impressão digital molecular."
+  "explicacao": "Espectroscopia no infravermelho (ftir): identificação de substâncias pelo padrão de absorção de radiação infravermelha. Cada substância apresenta espectro característico, como uma impressão digital molecular.",
+  "termos": ""
  },
  {
   "id": "q42634",
@@ -4287,7 +4520,8 @@
    "calibrar com padrão interno de tamanho para atribuir os alelos de cada locus"
   ],
   "correta": 3,
-  "explicacao": "Microscopia eletrônica de varredura com eds: técnica que amplia partículas e determina sua composição elementar. Identifica partículas de gsr pela combinação de chumbo, bário e antimônio."
+  "explicacao": "Microscopia eletrônica de varredura com eds: técnica que amplia partículas e determina sua composição elementar. Identifica partículas de gsr pela combinação de chumbo, bário e antimônio.",
+  "termos": ""
  },
  {
   "id": "q42635",
@@ -4306,7 +4540,8 @@
   ],
   "correta": 4,
   "explicacao": "Ph: medida da acidez ou alcalinidade de uma solução, em escala de 0 a 14. Valores abaixo de 7 indicam acidez e acima de 7, alcalinidade.",
-  "imagem": "imagens/POL-q42635.png"
+  "imagem": "imagens/POL-q42635.png",
+  "termos": ""
  },
  {
   "id": "q42636",
@@ -4324,7 +4559,8 @@
    "teste colorimétrico presuntivo"
   ],
   "correta": 0,
-  "explicacao": "Índice de refração do vidro: razão entre a velocidade da luz no vácuo e no vidro, característica do material. Ajuda a comparar fragmentos de vidro de origens distintas."
+  "explicacao": "Índice de refração do vidro: razão entre a velocidade da luz no vácuo e no vidro, característica do material. Ajuda a comparar fragmentos de vidro de origens distintas.",
+  "termos": ""
  },
  {
   "id": "q42637",
@@ -4342,7 +4578,8 @@
    "5,03 s"
   ],
   "correta": 1,
-  "explicacao": "t = √(2h/g) = √(90/9,8) ≈ 3,03 s."
+  "explicacao": "t = √(2h/g) = √(90/9,8) ≈ 3,03 s.",
+  "termos": ""
  },
  {
   "id": "q42638",
@@ -4361,7 +4598,8 @@
   ],
   "correta": 2,
   "explicacao": "Cronógrafo balístico: equipamento que mede a velocidade do projétil ao passar por sensores ópticos. Permite estimar energia e conferir o desempenho da munição.",
-  "imagem": "imagens/POL-q42638.png"
+  "imagem": "imagens/POL-q42638.png",
+  "termos": ""
  },
  {
   "id": "q42639",
@@ -4379,7 +4617,8 @@
    "razão entre a massa e o volume de uma substância"
   ],
   "correta": 3,
-  "explicacao": "Luz ultravioleta na perícia: radiação que faz certas substâncias fluorescerem, revelando vestígios latentes. Fluidos corporais e fibras podem fluorescer sob uv em ambiente escuro."
+  "explicacao": "Luz ultravioleta na perícia: radiação que faz certas substâncias fluorescerem, revelando vestígios latentes. Fluidos corporais e fibras podem fluorescer sob uv em ambiente escuro.",
+  "termos": ""
  },
  {
   "id": "q42640",
@@ -4397,7 +4636,8 @@
    "densidade de um material"
   ],
   "correta": 4,
-  "explicacao": "Densidade de um material: razão entre a massa e o volume de uma substância. É propriedade intensiva, independente da quantidade da amostra."
+  "explicacao": "Densidade de um material: razão entre a massa e o volume de uma substância. É propriedade intensiva, independente da quantidade da amostra.",
+  "termos": ""
  },
  {
   "id": "q42641",
@@ -4416,7 +4656,8 @@
   ],
   "correta": 0,
   "explicacao": "Dna: molécula que carrega a informação genética, presente no núcleo das células. Seu perfil é, em regra, único para cada indivíduo, exceto gêmeos monozigóticos.",
-  "imagem": "imagens/POL-q42641.png"
+  "imagem": "imagens/POL-q42641.png",
+  "termos": ""
  },
  {
   "id": "q42642",
@@ -4434,7 +4675,8 @@
    "trechos do cromossomo Y transmitidos de pai para filho"
   ],
   "correta": 1,
-  "explicacao": "Marcadores str: repetições curtas em tandem do DNA cujo número de repetições varia entre indivíduos. São os marcadores padrão da identificação genética forense."
+  "explicacao": "Marcadores str: repetições curtas em tandem do DNA cujo número de repetições varia entre indivíduos. São os marcadores padrão da identificação genética forense.",
+  "termos": ""
  },
  {
   "id": "q42643",
@@ -4452,7 +4694,8 @@
    "índice de refração do vidro"
   ],
   "correta": 2,
-  "explicacao": "Pcr: reação em cadeia da polimerase, que amplifica milhões de cópias de um trecho de DNA. Permite analisar quantidades mínimas de material genético."
+  "explicacao": "Pcr: reação em cadeia da polimerase, que amplifica milhões de cópias de um trecho de DNA. Permite analisar quantidades mínimas de material genético.",
+  "termos": ""
  },
  {
   "id": "q42644",
@@ -4471,7 +4714,8 @@
   ],
   "correta": 3,
   "explicacao": "Eletroforese capilar: separação de fragmentos de DNA por tamanho em capilar sob campo elétrico. Fragmentos menores migram mais rápido, gerando o eletroferograma.",
-  "imagem": "imagens/POL-q42644.png"
+  "imagem": "imagens/POL-q42644.png",
+  "termos": ""
  },
  {
   "id": "q42645",
@@ -4489,7 +4733,8 @@
    "comparar a sequência com a de parentes maternos, reconhecendo seu menor poder discriminatório"
   ],
   "correta": 4,
-  "explicacao": "Dna mitocondrial: DNA circular das mitocôndrias, herdado exclusivamente da mãe. É útil em amostras degradadas ou sem núcleo, como fios de cabelo sem raiz."
+  "explicacao": "Dna mitocondrial: DNA circular das mitocôndrias, herdado exclusivamente da mãe. É útil em amostras degradadas ou sem núcleo, como fios de cabelo sem raiz.",
+  "termos": ""
  },
  {
   "id": "q42646",
@@ -4507,7 +4752,8 @@
    "introdução de DNA estranho na amostra durante coleta ou análise"
   ],
   "correta": 0,
-  "explicacao": "Marcadores do cromossomo y: trechos do cromossomo Y transmitidos de pai para filho. São úteis para isolar o perfil masculino em mistura com dna feminino predominante."
+  "explicacao": "Marcadores do cromossomo y: trechos do cromossomo Y transmitidos de pai para filho. São úteis para isolar o perfil masculino em mistura com dna feminino predominante.",
+  "termos": ""
  },
  {
   "id": "q42647",
@@ -4526,7 +4772,8 @@
   ],
   "correta": 1,
   "explicacao": "Amelogenina: gene usado para determinar o sexo genético da amostra. Apresenta tamanhos distintos nos cromossomos x e y.",
-  "imagem": "imagens/POL-q42647.png"
+  "imagem": "imagens/POL-q42647.png",
+  "termos": ""
  },
  {
   "id": "q42648",
@@ -4544,7 +4791,8 @@
    "fragmentos menores migram mais rápido, gerando o eletroferograma"
   ],
   "correta": 2,
-  "explicacao": "Contaminação de amostra de dna: introdução de DNA estranho na amostra durante coleta ou análise. Pode gerar perfil misto ou falso vínculo se não for controlada."
+  "explicacao": "Contaminação de amostra de dna: introdução de DNA estranho na amostra durante coleta ou análise. Pode gerar perfil misto ou falso vínculo se não for controlada.",
+  "termos": ""
  },
  {
   "id": "q42649",
@@ -4562,7 +4810,8 @@
    "varrer a superfície com UV antes da coleta, fotografando a fluorescência observada"
   ],
   "correta": 3,
-  "explicacao": "Alelo: cada uma das variantes de um locus genético herdadas dos pais. Em um locus autossômico, o indivíduo tem dois alelos, um de cada genitor."
+  "explicacao": "Alelo: cada uma das variantes de um locus genético herdadas dos pais. Em um locus autossômico, o indivíduo tem dois alelos, um de cada genitor.",
+  "termos": ""
  },
  {
   "id": "q42650",
@@ -4581,7 +4830,8 @@
   ],
   "correta": 4,
   "explicacao": "Sistema abo: classificação do sangue pelos antígenos A e B nas hemácias. Tem baixo poder discriminatório, pois muitos indivíduos compartilham o mesmo tipo.",
-  "imagem": "imagens/POL-q42650.png"
+  "imagem": "imagens/POL-q42650.png",
+  "termos": ""
  },
  {
   "id": "q42651",
@@ -4599,7 +4849,8 @@
    "microscopia eletrônica de varredura com EDS"
   ],
   "correta": 0,
-  "explicacao": "Cromatografia gasosa acoplada à espectrometria de massa (gc-ms): técnica que separa compostos voláteis e os identifica pelo espectro de massa. É método confirmatório padrão para drogas e toxicologia."
+  "explicacao": "Cromatografia gasosa acoplada à espectrometria de massa (gc-ms): técnica que separa compostos voláteis e os identifica pelo espectro de massa. É método confirmatório padrão para drogas e toxicologia.",
+  "termos": ""
  },
  {
   "id": "q42652",
@@ -4617,7 +4868,8 @@
    "tem baixo poder discriminatório, pois muitos indivíduos compartilham o mesmo tipo"
   ],
   "correta": 1,
-  "explicacao": "Teste colorimétrico presuntivo: reação química que muda de cor na presença provável de determinada substância. É apenas presuntivo, pois outras substâncias podem dar reação semelhante."
+  "explicacao": "Teste colorimétrico presuntivo: reação química que muda de cor na presença provável de determinada substância. É apenas presuntivo, pois outras substâncias podem dar reação semelhante.",
+  "termos": ""
  },
  {
   "id": "q42653",
@@ -4636,7 +4888,8 @@
   ],
   "correta": 2,
   "explicacao": "Espectroscopia no infravermelho (ftir): identificação de substâncias pelo padrão de absorção de radiação infravermelha. Cada substância apresenta espectro característico, como uma impressão digital molecular.",
-  "imagem": "imagens/POL-q42653.png"
+  "imagem": "imagens/POL-q42653.png",
+  "termos": ""
  },
  {
   "id": "q42654",
@@ -4654,7 +4907,8 @@
    "reação química que muda de cor na presença provável de determinada substância"
   ],
   "correta": 3,
-  "explicacao": "Microscopia eletrônica de varredura com eds: técnica que amplia partículas e determina sua composição elementar. Identifica partículas de gsr pela combinação de chumbo, bário e antimônio."
+  "explicacao": "Microscopia eletrônica de varredura com eds: técnica que amplia partículas e determina sua composição elementar. Identifica partículas de gsr pela combinação de chumbo, bário e antimônio.",
+  "termos": ""
  },
  {
   "id": "q42655",
@@ -4672,7 +4926,8 @@
    "pH"
   ],
   "correta": 4,
-  "explicacao": "Ph: medida da acidez ou alcalinidade de uma solução, em escala de 0 a 14. Valores abaixo de 7 indicam acidez e acima de 7, alcalinidade."
+  "explicacao": "Ph: medida da acidez ou alcalinidade de uma solução, em escala de 0 a 14. Valores abaixo de 7 indicam acidez e acima de 7, alcalinidade.",
+  "termos": ""
  },
  {
   "id": "q42656",
@@ -4691,7 +4946,8 @@
   ],
   "correta": 0,
   "explicacao": "Índice de refração do vidro: razão entre a velocidade da luz no vácuo e no vidro, característica do material. Ajuda a comparar fragmentos de vidro de origens distintas.",
-  "imagem": "imagens/POL-q42656.png"
+  "imagem": "imagens/POL-q42656.png",
+  "termos": ""
  },
  {
   "id": "q42657",
@@ -4709,7 +4965,8 @@
    "aplicar em casos de violência sexual com grande quantidade de material da vítima"
   ],
   "correta": 1,
-  "explicacao": "Energia cinética do projétil: energia do movimento do projétil, proporcional à massa e ao quadrado da velocidade. Dobrar a velocidade quadruplica a energia cinética."
+  "explicacao": "Energia cinética do projétil: energia do movimento do projétil, proporcional à massa e ao quadrado da velocidade. Dobrar a velocidade quadruplica a energia cinética.",
+  "termos": ""
  },
  {
   "id": "q42658",
@@ -4727,7 +4984,8 @@
    "identificação de substâncias pelo padrão de absorção de radiação infravermelha"
   ],
   "correta": 2,
-  "explicacao": "Cronógrafo balístico: equipamento que mede a velocidade do projétil ao passar por sensores ópticos. Permite estimar energia e conferir o desempenho da munição."
+  "explicacao": "Cronógrafo balístico: equipamento que mede a velocidade do projétil ao passar por sensores ópticos. Permite estimar energia e conferir o desempenho da munição.",
+  "termos": ""
  },
  {
   "id": "q42659",
@@ -4746,7 +5004,8 @@
   ],
   "correta": 3,
   "explicacao": "Luz ultravioleta na perícia: radiação que faz certas substâncias fluorescerem, revelando vestígios latentes. Fluidos corporais e fibras podem fluorescer sob uv em ambiente escuro.",
-  "imagem": "imagens/POL-q42659.png"
+  "imagem": "imagens/POL-q42659.png",
+  "termos": ""
  },
  {
   "id": "q42660",
@@ -4764,7 +5023,8 @@
    "é propriedade intensiva, independente da quantidade da amostra"
   ],
   "correta": 4,
-  "explicacao": "Densidade de um material: razão entre a massa e o volume de uma substância. É propriedade intensiva, independente da quantidade da amostra."
+  "explicacao": "Densidade de um material: razão entre a massa e o volume de uma substância. É propriedade intensiva, independente da quantidade da amostra.",
+  "termos": ""
  },
  {
   "id": "q42661",
@@ -4782,7 +5042,8 @@
    "tipo fundamental com dois deltas e linhas circulares ou espirais no núcleo"
   ],
   "correta": 0,
-  "explicacao": "Impressão digital: desenho formado pelas cristas papilares da polpa dos dedos. É perene, imutável e única para cada dedo."
+  "explicacao": "Impressão digital: desenho formado pelas cristas papilares da polpa dos dedos. É perene, imutável e única para cada dedo.",
+  "termos": ""
  },
  {
   "id": "q42662",
@@ -4801,7 +5062,8 @@
   ],
   "correta": 1,
   "explicacao": "Cristas papilares: elevações da pele da polpa digital que formam o desenho papilar. Separadas por sulcos, depositam suor e gordura ao tocar superfícies.",
-  "imagem": "imagens/POL-q42662.png"
+  "imagem": "imagens/POL-q42662.png",
+  "termos": ""
  },
  {
   "id": "q42663",
@@ -4819,7 +5081,8 @@
    "pode exigir limpeza, hidratação ou remoção da pele em casos de decomposição"
   ],
   "correta": 2,
-  "explicacao": "Delta: ponto triangular onde divergem as linhas do sistema basilar, marginal e nuclear. Sua presença e posição ajudam a classificar o tipo fundamental."
+  "explicacao": "Delta: ponto triangular onde divergem as linhas do sistema basilar, marginal e nuclear. Sua presença e posição ajudam a classificar o tipo fundamental.",
+  "termos": ""
  },
  {
   "id": "q42664",
@@ -4837,7 +5100,8 @@
    "coletar a palma completa, incluindo as regiões tenar e hipotenar"
   ],
   "correta": 3,
-  "explicacao": "Núcleo do desenho digital: região central do desenho papilar, em torno da qual as linhas se organizam. Sua forma varia conforme o tipo fundamental do desenho."
+  "explicacao": "Núcleo do desenho digital: região central do desenho papilar, em torno da qual as linhas se organizam. Sua forma varia conforme o tipo fundamental do desenho.",
+  "termos": ""
  },
  {
   "id": "q42665",
@@ -4856,7 +5120,8 @@
   ],
   "correta": 4,
   "explicacao": "Arco: tipo fundamental sem delta, com linhas que atravessam o dedo em forma de arco. É o tipo menos frequente na classificação de henry.",
-  "imagem": "imagens/POL-q42665.png"
+  "imagem": "imagens/POL-q42665.png",
+  "termos": ""
  },
  {
   "id": "q42666",
@@ -4874,7 +5139,8 @@
    "delta"
   ],
   "correta": 0,
-  "explicacao": "Presilha interna: tipo fundamental com um delta, cujas linhas se voltam para o lado do polegar. Na fórmula datiloscópica de henry, recebe valor distinto conforme o dedo."
+  "explicacao": "Presilha interna: tipo fundamental com um delta, cujas linhas se voltam para o lado do polegar. Na fórmula datiloscópica de henry, recebe valor distinto conforme o dedo.",
+  "termos": ""
  },
  {
   "id": "q42667",
@@ -4892,7 +5158,8 @@
    "aplica os mesmos princípios da datiloscopia às palmas das mãos"
   ],
   "correta": 1,
-  "explicacao": "Presilha externa: tipo fundamental com um delta, cujas linhas se voltam para o lado do dedo mínimo. Difere da interna apenas pela direção de abertura do desenho."
+  "explicacao": "Presilha externa: tipo fundamental com um delta, cujas linhas se voltam para o lado do dedo mínimo. Difere da interna apenas pela direção de abertura do desenho.",
+  "termos": ""
  },
  {
   "id": "q42668",
@@ -4911,7 +5178,8 @@
   ],
   "correta": 2,
   "explicacao": "Verticilo: tipo fundamental com dois deltas e linhas circulares ou espirais no núcleo. Apresenta dois deltas, ao contrário das presilhas, que têm um.",
-  "imagem": "imagens/POL-q42668.png"
+  "imagem": "imagens/POL-q42668.png",
+  "termos": ""
  },
  {
   "id": "q42669",
@@ -4929,7 +5197,8 @@
    "estudo das impressões palmares para identificação"
   ],
   "correta": 3,
-  "explicacao": "Fórmula datiloscópica de henry: código que resume os tipos fundamentais dos dez dedos para arquivamento e busca. Atribui valores aos verticilos conforme a posição do dedo na sequência."
+  "explicacao": "Fórmula datiloscópica de henry: código que resume os tipos fundamentais dos dez dedos para arquivamento e busca. Atribui valores aos verticilos conforme a posição do dedo na sequência.",
+  "termos": ""
  },
  {
   "id": "q42670",
@@ -4947,7 +5216,8 @@
    "bifurcação"
   ],
   "correta": 4,
-  "explicacao": "Bifurcação: ponto característico em que uma crista papilar se divide em duas. É um dos pontos usados na comparação de impressões."
+  "explicacao": "Bifurcação: ponto característico em que uma crista papilar se divide em duas. É um dos pontos usados na comparação de impressões.",
+  "termos": ""
  },
  {
   "id": "q42671",
@@ -4966,7 +5236,8 @@
   ],
   "correta": 0,
   "explicacao": "Ilhota: pequeno segmento isolado de crista papilar entre dois sulcos. Também chamada de fragmento, é ponto característico do desenho.",
-  "imagem": "imagens/POL-q42671.png"
+  "imagem": "imagens/POL-q42671.png",
+  "termos": ""
  },
  {
   "id": "q42672",
@@ -4984,7 +5255,8 @@
    "coletar a palma completa, incluindo as regiões tenar e hipotenar"
   ],
   "correta": 1,
-  "explicacao": "Encerro (ponto final): ponto em que uma crista papilar termina abruptamente. Sua posição em relação às linhas vizinhas é característica individual."
+  "explicacao": "Encerro (ponto final): ponto em que uma crista papilar termina abruptamente. Sua posição em relação às linhas vizinhas é característica individual.",
+  "termos": ""
  },
  {
   "id": "q42673",
@@ -5002,7 +5274,8 @@
    "transferência da impressão revelada com pó para suporte adesivo transparente"
   ],
   "correta": 2,
-  "explicacao": "Pó revelador de impressões latentes: pó fino que adere ao resíduo de suor e gordura deixado pelas cristas. A cor do pó deve contrastar com a superfície examinada."
+  "explicacao": "Pó revelador de impressões latentes: pó fino que adere ao resíduo de suor e gordura deixado pelas cristas. A cor do pó deve contrastar com a superfície examinada.",
+  "termos": ""
  },
  {
   "id": "q42674",
@@ -5021,7 +5294,8 @@
   ],
   "correta": 3,
   "explicacao": "Ninidrina: reagente químico que reage com aminoácidos do suor, revelando impressões em papel. Produz coloração roxa conhecida como púrpura de ruhemann.",
-  "imagem": "imagens/POL-q42674.png"
+  "imagem": "imagens/POL-q42674.png",
+  "termos": ""
  },
  {
   "id": "q42675",
@@ -5039,7 +5313,8 @@
    "é indicado para superfícies não porosas como plástico e metal"
   ],
   "correta": 4,
-  "explicacao": "Cianoacrilato (supercola): vapor que polimeriza sobre o resíduo da impressão, formando depósito branco. É indicado para superfícies não porosas como plástico e metal."
+  "explicacao": "Cianoacrilato (supercola): vapor que polimeriza sobre o resíduo da impressão, formando depósito branco. É indicado para superfícies não porosas como plástico e metal.",
+  "termos": ""
  },
  {
   "id": "q42676",
@@ -5057,7 +5332,8 @@
    "fotografar com luz oblíqua e moldar se o suporte não puder ser transportado"
   ],
   "correta": 0,
-  "explicacao": "Impressão latente: impressão invisível a olho nu, formada pelo resíduo das cristas papilares. Exige revelação física ou química conforme a superfície."
+  "explicacao": "Impressão latente: impressão invisível a olho nu, formada pelo resíduo das cristas papilares. Exige revelação física ou química conforme a superfície.",
+  "termos": ""
  },
  {
   "id": "q42677",
@@ -5076,7 +5352,8 @@
   ],
   "correta": 1,
   "explicacao": "Impressão moldada: impressão em relevo deixada em material macio, como massa ou cera. Preserva profundidade e forma tridimensional das cristas.",
-  "imagem": "imagens/POL-q42677.png"
+  "imagem": "imagens/POL-q42677.png",
+  "termos": ""
  },
  {
   "id": "q42678",
@@ -5094,7 +5371,8 @@
    "impressão latente"
   ],
   "correta": 2,
-  "explicacao": "Datiloscopia: estudo e classificação das impressões digitais para identificação humana. Baseia-se na perenidade, imutabilidade e unicidade dos desenhos papilares."
+  "explicacao": "Datiloscopia: estudo e classificação das impressões digitais para identificação humana. Baseia-se na perenidade, imutabilidade e unicidade dos desenhos papilares.",
+  "termos": ""
  },
  {
   "id": "q42679",
@@ -5112,7 +5390,8 @@
    "complementa a datiloscopia quando há poucos pontos característicos"
   ],
   "correta": 3,
-  "explicacao": "Necrodactilia: coleta de impressões digitais de cadáver para identificação. Pode exigir limpeza, hidratação ou remoção da pele em casos de decomposição."
+  "explicacao": "Necrodactilia: coleta de impressões digitais de cadáver para identificação. Pode exigir limpeza, hidratação ou remoção da pele em casos de decomposição.",
+  "termos": ""
  },
  {
   "id": "q42680",
@@ -5131,7 +5410,8 @@
   ],
   "correta": 4,
   "explicacao": "Confronto papiloscópico: comparação entre impressão questionada e impressão padrão de suspeito ou arquivo. Exige coincidência de pontos característicos sem divergências inexplicáveis.",
-  "imagem": "imagens/POL-q42680.png"
+  "imagem": "imagens/POL-q42680.png",
+  "termos": ""
  },
  {
   "id": "q42681",
@@ -5149,7 +5429,8 @@
    "região central do desenho papilar, em torno da qual as linhas se organizam"
   ],
   "correta": 0,
-  "explicacao": "Poroscopia: estudo dos poros das glândulas sudoríparas ao longo das cristas papilares. Complementa a datiloscopia quando há poucos pontos característicos."
+  "explicacao": "Poroscopia: estudo dos poros das glândulas sudoríparas ao longo das cristas papilares. Complementa a datiloscopia quando há poucos pontos característicos.",
+  "termos": ""
  },
  {
   "id": "q42682",
@@ -5167,7 +5448,8 @@
    "impressão moldada"
   ],
   "correta": 1,
-  "explicacao": "Quiroscopia: estudo das impressões palmares para identificação. Aplica os mesmos princípios da datiloscopia às palmas das mãos."
+  "explicacao": "Quiroscopia: estudo das impressões palmares para identificação. Aplica os mesmos princípios da datiloscopia às palmas das mãos.",
+  "termos": ""
  },
  {
   "id": "q42683",
@@ -5186,7 +5468,8 @@
   ],
   "correta": 2,
   "explicacao": "Pelmatoscopia: estudo das impressões plantares, úteis sobretudo na identificação de recém-nascidos. É empregada em maternidades para vincular mãe e bebê.",
-  "imagem": "imagens/POL-q42683.png"
+  "imagem": "imagens/POL-q42683.png",
+  "termos": ""
  },
  {
   "id": "q42684",
@@ -5204,7 +5487,8 @@
    "registrar o estado dos dedos e a técnica empregada na coleta cadavérica"
   ],
   "correta": 3,
-  "explicacao": "Levantamento com fita adesiva: transferência da impressão revelada com pó para suporte adesivo transparente. Deve ser feito após fotografar a impressão revelada no local."
+  "explicacao": "Levantamento com fita adesiva: transferência da impressão revelada com pó para suporte adesivo transparente. Deve ser feito após fotografar a impressão revelada no local.",
+  "termos": ""
  },
  {
   "id": "q42685",
@@ -5222,7 +5506,8 @@
    "nitidez e completude do desenho papilar obtido na coleta de referência"
   ],
   "correta": 4,
-  "explicacao": "Qualidade da impressão coletada: nitidez e completude do desenho papilar obtido na coleta de referência. Impressão borrada ou parcial compromete o confronto futuro."
+  "explicacao": "Qualidade da impressão coletada: nitidez e completude do desenho papilar obtido na coleta de referência. Impressão borrada ou parcial compromete o confronto futuro.",
+  "termos": ""
  },
  {
   "id": "q42686",
@@ -5241,7 +5526,8 @@
   ],
   "correta": 0,
   "explicacao": "Impressão digital: desenho formado pelas cristas papilares da polpa dos dedos. É perene, imutável e única para cada dedo.",
-  "imagem": "imagens/POL-q42686.png"
+  "imagem": "imagens/POL-q42686.png",
+  "termos": ""
  },
  {
   "id": "q42687",
@@ -5259,7 +5545,8 @@
    "montar a fórmula na ordem dos dedos e conferir os valores dos verticilos"
   ],
   "correta": 1,
-  "explicacao": "Cristas papilares: elevações da pele da polpa digital que formam o desenho papilar. Separadas por sulcos, depositam suor e gordura ao tocar superfícies."
+  "explicacao": "Cristas papilares: elevações da pele da polpa digital que formam o desenho papilar. Separadas por sulcos, depositam suor e gordura ao tocar superfícies.",
+  "termos": ""
  },
  {
   "id": "q42688",
@@ -5277,7 +5564,8 @@
    "impressão invisível a olho nu, formada pelo resíduo das cristas papilares"
   ],
   "correta": 2,
-  "explicacao": "Delta: ponto triangular onde divergem as linhas do sistema basilar, marginal e nuclear. Sua presença e posição ajudam a classificar o tipo fundamental."
+  "explicacao": "Delta: ponto triangular onde divergem as linhas do sistema basilar, marginal e nuclear. Sua presença e posição ajudam a classificar o tipo fundamental.",
+  "termos": ""
  },
  {
   "id": "q42689",
@@ -5296,7 +5584,8 @@
   ],
   "correta": 3,
   "explicacao": "Núcleo do desenho digital: região central do desenho papilar, em torno da qual as linhas se organizam. Sua forma varia conforme o tipo fundamental do desenho.",
-  "imagem": "imagens/POL-q42689.png"
+  "imagem": "imagens/POL-q42689.png",
+  "termos": ""
  },
  {
   "id": "q42690",
@@ -5314,7 +5603,8 @@
    "é o tipo menos frequente na classificação de Henry"
   ],
   "correta": 4,
-  "explicacao": "Arco: tipo fundamental sem delta, com linhas que atravessam o dedo em forma de arco. É o tipo menos frequente na classificação de henry."
+  "explicacao": "Arco: tipo fundamental sem delta, com linhas que atravessam o dedo em forma de arco. É o tipo menos frequente na classificação de henry.",
+  "termos": ""
  },
  {
   "id": "q42691",
@@ -5332,7 +5622,8 @@
    "identificar o núcleo antes de contar linhas e pontos característicos"
   ],
   "correta": 0,
-  "explicacao": "Presilha interna: tipo fundamental com um delta, cujas linhas se voltam para o lado do polegar. Na fórmula datiloscópica de henry, recebe valor distinto conforme o dedo."
+  "explicacao": "Presilha interna: tipo fundamental com um delta, cujas linhas se voltam para o lado do polegar. Na fórmula datiloscópica de henry, recebe valor distinto conforme o dedo.",
+  "termos": ""
  },
  {
   "id": "q42692",
@@ -5351,7 +5642,8 @@
   ],
   "correta": 1,
   "explicacao": "Presilha externa: tipo fundamental com um delta, cujas linhas se voltam para o lado do dedo mínimo. Difere da interna apenas pela direção de abertura do desenho.",
-  "imagem": "imagens/POL-q42692.png"
+  "imagem": "imagens/POL-q42692.png",
+  "termos": ""
  },
  {
   "id": "q42693",
@@ -5369,7 +5661,8 @@
    "delta"
   ],
   "correta": 2,
-  "explicacao": "Verticilo: tipo fundamental com dois deltas e linhas circulares ou espirais no núcleo. Apresenta dois deltas, ao contrário das presilhas, que têm um."
+  "explicacao": "Verticilo: tipo fundamental com dois deltas e linhas circulares ou espirais no núcleo. Apresenta dois deltas, ao contrário das presilhas, que têm um.",
+  "termos": ""
  },
  {
   "id": "q42694",
@@ -5387,7 +5680,8 @@
    "é indicado para superfícies não porosas como plástico e metal"
   ],
   "correta": 3,
-  "explicacao": "Fórmula datiloscópica de henry: código que resume os tipos fundamentais dos dez dedos para arquivamento e busca. Atribui valores aos verticilos conforme a posição do dedo na sequência."
+  "explicacao": "Fórmula datiloscópica de henry: código que resume os tipos fundamentais dos dez dedos para arquivamento e busca. Atribui valores aos verticilos conforme a posição do dedo na sequência.",
+  "termos": ""
  },
  {
   "id": "q42695",
@@ -5406,7 +5700,8 @@
   ],
   "correta": 4,
   "explicacao": "Bifurcação: ponto característico em que uma crista papilar se divide em duas. É um dos pontos usados na comparação de impressões.",
-  "imagem": "imagens/POL-q42695.png"
+  "imagem": "imagens/POL-q42695.png",
+  "termos": ""
  },
  {
   "id": "q42696",
@@ -5424,7 +5719,8 @@
    "ponto triangular onde divergem as linhas do sistema basilar, marginal e nuclear"
   ],
   "correta": 0,
-  "explicacao": "Ilhota: pequeno segmento isolado de crista papilar entre dois sulcos. Também chamada de fragmento, é ponto característico do desenho."
+  "explicacao": "Ilhota: pequeno segmento isolado de crista papilar entre dois sulcos. Também chamada de fragmento, é ponto característico do desenho.",
+  "termos": ""
  },
  {
   "id": "q42697",
@@ -5442,7 +5738,8 @@
    "núcleo do desenho digital"
   ],
   "correta": 1,
-  "explicacao": "Encerro (ponto final): ponto em que uma crista papilar termina abruptamente. Sua posição em relação às linhas vizinhas é característica individual."
+  "explicacao": "Encerro (ponto final): ponto em que uma crista papilar termina abruptamente. Sua posição em relação às linhas vizinhas é característica individual.",
+  "termos": ""
  },
  {
   "id": "q42698",
@@ -5461,7 +5758,8 @@
   ],
   "correta": 2,
   "explicacao": "Pó revelador de impressões latentes: pó fino que adere ao resíduo de suor e gordura deixado pelas cristas. A cor do pó deve contrastar com a superfície examinada.",
-  "imagem": "imagens/POL-q42698.png"
+  "imagem": "imagens/POL-q42698.png",
+  "termos": ""
  },
  {
   "id": "q42699",
@@ -5479,7 +5777,8 @@
    "comparar impressão questionada e padrão ponto a ponto antes de concluir a identidade"
   ],
   "correta": 3,
-  "explicacao": "Ninidrina: reagente químico que reage com aminoácidos do suor, revelando impressões em papel. Produz coloração roxa conhecida como púrpura de ruhemann."
+  "explicacao": "Ninidrina: reagente químico que reage com aminoácidos do suor, revelando impressões em papel. Produz coloração roxa conhecida como púrpura de ruhemann.",
+  "termos": ""
  },
  {
   "id": "q42700",
@@ -5497,7 +5796,8 @@
    "vapor que polimeriza sobre o resíduo da impressão, formando depósito branco"
   ],
   "correta": 4,
-  "explicacao": "Cianoacrilato (supercola): vapor que polimeriza sobre o resíduo da impressão, formando depósito branco. É indicado para superfícies não porosas como plástico e metal."
+  "explicacao": "Cianoacrilato (supercola): vapor que polimeriza sobre o resíduo da impressão, formando depósito branco. É indicado para superfícies não porosas como plástico e metal.",
+  "termos": ""
  },
  {
   "id": "q42701",
@@ -5516,7 +5816,8 @@
   ],
   "correta": 0,
   "explicacao": "Impressão latente: impressão invisível a olho nu, formada pelo resíduo das cristas papilares. Exige revelação física ou química conforme a superfície.",
-  "imagem": "imagens/POL-q42701.png"
+  "imagem": "imagens/POL-q42701.png",
+  "termos": ""
  },
  {
   "id": "q42702",
@@ -5534,7 +5835,8 @@
    "é indicado para superfícies não porosas como plástico e metal"
   ],
   "correta": 1,
-  "explicacao": "Impressão moldada: impressão em relevo deixada em material macio, como massa ou cera. Preserva profundidade e forma tridimensional das cristas."
+  "explicacao": "Impressão moldada: impressão em relevo deixada em material macio, como massa ou cera. Preserva profundidade e forma tridimensional das cristas.",
+  "termos": ""
  },
  {
   "id": "q42703",
@@ -5552,7 +5854,8 @@
    "aplicar a fita sem bolhas e fixá-la em cartão de contraste adequado"
   ],
   "correta": 2,
-  "explicacao": "Datiloscopia: estudo e classificação das impressões digitais para identificação humana. Baseia-se na perenidade, imutabilidade e unicidade dos desenhos papilares."
+  "explicacao": "Datiloscopia: estudo e classificação das impressões digitais para identificação humana. Baseia-se na perenidade, imutabilidade e unicidade dos desenhos papilares.",
+  "termos": ""
  },
  {
   "id": "q42704",
@@ -5571,7 +5874,8 @@
   ],
   "correta": 3,
   "explicacao": "Necrodactilia: coleta de impressões digitais de cadáver para identificação. Pode exigir limpeza, hidratação ou remoção da pele em casos de decomposição.",
-  "imagem": "imagens/POL-q42704.png"
+  "imagem": "imagens/POL-q42704.png",
+  "termos": ""
  },
  {
   "id": "q42705",
@@ -5589,7 +5893,8 @@
    "confronto papiloscópico"
   ],
   "correta": 4,
-  "explicacao": "Confronto papiloscópico: comparação entre impressão questionada e impressão padrão de suspeito ou arquivo. Exige coincidência de pontos característicos sem divergências inexplicáveis."
+  "explicacao": "Confronto papiloscópico: comparação entre impressão questionada e impressão padrão de suspeito ou arquivo. Exige coincidência de pontos característicos sem divergências inexplicáveis.",
+  "termos": ""
  },
  {
   "id": "q42706",
@@ -5607,7 +5912,8 @@
    "na fórmula datiloscópica de Henry, recebe valor distinto conforme o dedo"
   ],
   "correta": 0,
-  "explicacao": "Poroscopia: estudo dos poros das glândulas sudoríparas ao longo das cristas papilares. Complementa a datiloscopia quando há poucos pontos característicos."
+  "explicacao": "Poroscopia: estudo dos poros das glândulas sudoríparas ao longo das cristas papilares. Complementa a datiloscopia quando há poucos pontos característicos.",
+  "termos": ""
  },
  {
   "id": "q42707",
@@ -5626,7 +5932,8 @@
   ],
   "correta": 1,
   "explicacao": "Quiroscopia: estudo das impressões palmares para identificação. Aplica os mesmos princípios da datiloscopia às palmas das mãos.",
-  "imagem": "imagens/POL-q42707.png"
+  "imagem": "imagens/POL-q42707.png",
+  "termos": ""
  },
  {
   "id": "q42708",
@@ -5644,7 +5951,8 @@
    "impressão em relevo deixada em material macio, como massa ou cera"
   ],
   "correta": 2,
-  "explicacao": "Pelmatoscopia: estudo das impressões plantares, úteis sobretudo na identificação de recém-nascidos. É empregada em maternidades para vincular mãe e bebê."
+  "explicacao": "Pelmatoscopia: estudo das impressões plantares, úteis sobretudo na identificação de recém-nascidos. É empregada em maternidades para vincular mãe e bebê.",
+  "termos": ""
  },
  {
   "id": "q42709",
@@ -5662,7 +5970,8 @@
    "pó revelador de impressões latentes"
   ],
   "correta": 3,
-  "explicacao": "Levantamento com fita adesiva: transferência da impressão revelada com pó para suporte adesivo transparente. Deve ser feito após fotografar a impressão revelada no local."
+  "explicacao": "Levantamento com fita adesiva: transferência da impressão revelada com pó para suporte adesivo transparente. Deve ser feito após fotografar a impressão revelada no local.",
+  "termos": ""
  },
  {
   "id": "q42710",
@@ -5681,7 +5990,8 @@
   ],
   "correta": 4,
   "explicacao": "Qualidade da impressão coletada: nitidez e completude do desenho papilar obtido na coleta de referência. Impressão borrada ou parcial compromete o confronto futuro.",
-  "imagem": "imagens/POL-q42710.png"
+  "imagem": "imagens/POL-q42710.png",
+  "termos": ""
  },
  {
   "id": "q42711",
@@ -5699,7 +6009,8 @@
    "inserção posterior de texto em espaço livre do documento já emitido"
   ],
   "correta": 0,
-  "explicacao": "Identificação humana: determinação da identidade de uma pessoa por características físicas ou biológicas próprias. Difere do reconhecimento, que é subjetivo e feito por quem conhece a pessoa."
+  "explicacao": "Identificação humana: determinação da identidade de uma pessoa por características físicas ou biológicas próprias. Difere do reconhecimento, que é subjetivo e feito por quem conhece a pessoa.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42712",
@@ -5717,7 +6028,8 @@
    "impressão a laser"
   ],
   "correta": 1,
-  "explicacao": "Bertillonagem: sistema antropométrico histórico de identificação por medidas corporais. Foi superado pela datiloscopia por ser mais trabalhoso e menos preciso."
+  "explicacao": "Bertillonagem: sistema antropométrico histórico de identificação por medidas corporais. Foi superado pela datiloscopia por ser mais trabalhoso e menos preciso.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42713",
@@ -5736,7 +6048,8 @@
   ],
   "correta": 2,
   "explicacao": "Fotografia sinalética: registro fotográfico padronizado de frente e de perfil para identificação. Exige fundo neutro, iluminação uniforme e escala quando necessário.",
-  "imagem": "imagens/POL-q42713.png"
+  "imagem": "imagens/POL-q42713.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42714",
@@ -5754,7 +6067,8 @@
    "observar o documento contra a luz para verificar a marca d'água"
   ],
   "correta": 3,
-  "explicacao": "Odontologia legal na identificação: identificação por características dentárias comparadas a registros odontológicos. Dentes resistem bem ao fogo e à decomposição, preservando características."
+  "explicacao": "Odontologia legal na identificação: identificação por características dentárias comparadas a registros odontológicos. Dentes resistem bem ao fogo e à decomposição, preservando características.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42715",
@@ -5772,7 +6086,8 @@
    "estudo de restos esqueletizados para estimar sexo, idade, estatura e ancestralidade"
   ],
   "correta": 4,
-  "explicacao": "Antropologia forense: estudo de restos esqueletizados para estimar sexo, idade, estatura e ancestralidade. A pelve é um dos ossos mais informativos para estimativa do sexo."
+  "explicacao": "Antropologia forense: estudo de restos esqueletizados para estimar sexo, idade, estatura e ancestralidade. A pelve é um dos ossos mais informativos para estimativa do sexo.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42716",
@@ -5791,7 +6106,8 @@
   ],
   "correta": 0,
   "explicacao": "Identificação por dna: comparação de perfil genético da amostra com o de referência ou de familiares. Permite identificar restos degradados quando outros métodos falham.",
-  "imagem": "imagens/POL-q42716.png"
+  "imagem": "imagens/POL-q42716.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42717",
@@ -5809,7 +6125,8 @@
    "analisa suporte, tintas, impressões, escrita e elementos de segurança"
   ],
   "correta": 1,
-  "explicacao": "Necropsia de identificação: exame cadavérico voltado também a colher elementos para identificar o morto. Inclui datiloscopia, arcada dentária, dna e descrição de sinais particulares."
+  "explicacao": "Necropsia de identificação: exame cadavérico voltado também a colher elementos para identificar o morto. Inclui datiloscopia, arcada dentária, dna e descrição de sinais particulares.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42718",
@@ -5827,7 +6144,8 @@
    "verificar brilho e relevo do toner sob luz rasante e ampliação"
   ],
   "correta": 2,
-  "explicacao": "Sinais particulares: características distintivas como tatuagens, cicatrizes, nevos e deformidades. Auxiliam a identificação, mas raramente a provam isoladamente."
+  "explicacao": "Sinais particulares: características distintivas como tatuagens, cicatrizes, nevos e deformidades. Auxiliam a identificação, mas raramente a provam isoladamente.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42719",
@@ -5846,7 +6164,8 @@
   ],
   "correta": 3,
   "explicacao": "Documentoscopia: exame técnico de documentos para verificar autenticidade e detectar falsificações. Analisa suporte, tintas, impressões, escrita e elementos de segurança.",
-  "imagem": "imagens/POL-q42719.png"
+  "imagem": "imagens/POL-q42719.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42720",
@@ -5864,7 +6183,8 @@
    "grafoscopia"
   ],
   "correta": 4,
-  "explicacao": "Grafoscopia: exame da escrita manual para atribuir ou excluir a autoria de um lançamento. Compara características gráficas gerais e particulares do traçado."
+  "explicacao": "Grafoscopia: exame da escrita manual para atribuir ou excluir a autoria de um lançamento. Compara características gráficas gerais e particulares do traçado.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42721",
@@ -5882,7 +6202,8 @@
    "torna-se ilegível ou borrado em cópias comuns"
   ],
   "correta": 0,
-  "explicacao": "Falsidade material: adulteração física do documento, como rasura, acréscimo ou montagem. Deixa vestígios no suporte, na tinta ou na impressão detectáveis em exame."
+  "explicacao": "Falsidade material: adulteração física do documento, como rasura, acréscimo ou montagem. Deixa vestígios no suporte, na tinta ou na impressão detectáveis em exame.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42722",
@@ -5901,7 +6222,8 @@
   ],
   "correta": 1,
   "explicacao": "Falsidade ideológica: inserção de declaração falsa em documento formalmente verdadeiro. O suporte pode ser autêntico, sendo falso o conteúdo declarado.",
-  "imagem": "imagens/POL-q42722.png"
+  "imagem": "imagens/POL-q42722.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42723",
@@ -5919,7 +6241,8 @@
    "exame da escrita manual para atribuir ou excluir a autoria de um lançamento"
   ],
   "correta": 2,
-  "explicacao": "Rasura: remoção mecânica ou química de escrita do suporte para alterar o documento. Pode afinar o papel e perturbar suas fibras na área raspada."
+  "explicacao": "Rasura: remoção mecânica ou química de escrita do suporte para alterar o documento. Pode afinar o papel e perturbar suas fibras na área raspada.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42724",
@@ -5937,7 +6260,8 @@
    "antropologia forense"
   ],
   "correta": 3,
-  "explicacao": "Obliteração: cobertura de escrita com tinta ou corretivo para ocultar o texto original. A escrita subjacente pode ser revelada por luz infravermelha."
+  "explicacao": "Obliteração: cobertura de escrita com tinta ou corretivo para ocultar o texto original. A escrita subjacente pode ser revelada por luz infravermelha.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42725",
@@ -5956,7 +6280,8 @@
   ],
   "correta": 4,
   "explicacao": "Acréscimo em documento: inserção posterior de texto em espaço livre do documento já emitido. Pode apresentar tinta, instrumento ou alinhamento diferentes do restante.",
-  "imagem": "imagens/POL-q42725.png"
+  "imagem": "imagens/POL-q42725.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42726",
@@ -5974,7 +6299,8 @@
    "fotografar tatuagens, cicatrizes e coletar material genético antes da liberação do corpo"
   ],
   "correta": 0,
-  "explicacao": "Marca d'água: desenho formado na massa do papel durante sua fabricação, visível contra a luz. É elemento de segurança difícil de reproduzir por impressão comum."
+  "explicacao": "Marca d'água: desenho formado na massa do papel durante sua fabricação, visível contra a luz. É elemento de segurança difícil de reproduzir por impressão comum.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42727",
@@ -5992,7 +6318,8 @@
    "remoção mecânica ou química de escrita do suporte para alterar o documento"
   ],
   "correta": 1,
-  "explicacao": "Fio de segurança: filamento incorporado ao papel de documentos e cédulas como elemento de segurança. Pode conter microtextos e reagir à luz ultravioleta."
+  "explicacao": "Fio de segurança: filamento incorporado ao papel de documentos e cédulas como elemento de segurança. Pode conter microtextos e reagir à luz ultravioleta.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42728",
@@ -6011,7 +6338,8 @@
   ],
   "correta": 2,
   "explicacao": "Microimpressão: texto em tamanho reduzidíssimo usado como elemento de segurança em documentos. Torna-se ilegível ou borrado em cópias comuns.",
-  "imagem": "imagens/POL-q42728.png"
+  "imagem": "imagens/POL-q42728.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42729",
@@ -6029,7 +6357,8 @@
    "inclui marca d'água, fio de segurança, relevo e fluorescência UV"
   ],
   "correta": 3,
-  "explicacao": "Impressão offset: processo de impressão indireta usado em documentos de segurança e cédulas. Produz camada de tinta uniforme, sem relevo acentuado."
+  "explicacao": "Impressão offset: processo de impressão indireta usado em documentos de segurança e cédulas. Produz camada de tinta uniforme, sem relevo acentuado.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42730",
@@ -6047,7 +6376,8 @@
    "examinar os pontos de tinta sob microscópio para identificar o processo"
   ],
   "correta": 4,
-  "explicacao": "Impressão a jato de tinta: impressão por gotículas de tinta líquida projetadas sobre o papel. Sob ampliação, mostra pontos de tinta com bordas irregulares e absorção nas fibras."
+  "explicacao": "Impressão a jato de tinta: impressão por gotículas de tinta líquida projetadas sobre o papel. Sob ampliação, mostra pontos de tinta com bordas irregulares e absorção nas fibras.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42731",
@@ -6066,7 +6396,8 @@
   ],
   "correta": 0,
   "explicacao": "Impressão a laser: impressão por toner fundido ao papel pelo calor. O toner forma camada com brilho e relevo perceptíveis sob luz rasante.",
-  "imagem": "imagens/POL-q42731.png"
+  "imagem": "imagens/POL-q42731.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42732",
@@ -6084,7 +6415,8 @@
    "microimpressão"
   ],
   "correta": 1,
-  "explicacao": "Tinta reagente à luz ultravioleta: tinta de segurança que fluoresce sob radiação ultravioleta. É invisível ou discreta sob luz comum em muitos documentos oficiais."
+  "explicacao": "Tinta reagente à luz ultravioleta: tinta de segurança que fluoresce sob radiação ultravioleta. É invisível ou discreta sob luz comum em muitos documentos oficiais.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42733",
@@ -6102,7 +6434,8 @@
    "dentes resistem bem ao fogo e à decomposição, preservando características"
   ],
   "correta": 2,
-  "explicacao": "Assinatura falsificada por imitação: reprodução da assinatura alheia tentando copiar seu desenho. Costuma apresentar traçado lento, tremores e paradas do instrumento."
+  "explicacao": "Assinatura falsificada por imitação: reprodução da assinatura alheia tentando copiar seu desenho. Costuma apresentar traçado lento, tremores e paradas do instrumento.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42734",
@@ -6121,7 +6454,8 @@
   ],
   "correta": 3,
   "explicacao": "Padrão gráfico de confronto: amostras de escrita ou assinatura sabidamente autênticas usadas na comparação. Devem ser contemporâneas e em quantidade suficiente ao exame.",
-  "imagem": "imagens/POL-q42734.png"
+  "imagem": "imagens/POL-q42734.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42735",
@@ -6139,7 +6473,8 @@
    "verificação de autenticidade de papel-moeda por seus elementos de segurança"
   ],
   "correta": 4,
-  "explicacao": "Exame de cédulas: verificação de autenticidade de papel-moeda por seus elementos de segurança. Inclui marca d'água, fio de segurança, relevo e fluorescência uv."
+  "explicacao": "Exame de cédulas: verificação de autenticidade de papel-moeda por seus elementos de segurança. Inclui marca d'água, fio de segurança, relevo e fluorescência uv.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42736",
@@ -6157,7 +6492,8 @@
    "dentes resistem bem ao fogo e à decomposição, preservando características"
   ],
   "correta": 0,
-  "explicacao": "Identificação humana: determinação da identidade de uma pessoa por características físicas ou biológicas próprias. Difere do reconhecimento, que é subjetivo e feito por quem conhece a pessoa."
+  "explicacao": "Identificação humana: determinação da identidade de uma pessoa por características físicas ou biológicas próprias. Difere do reconhecimento, que é subjetivo e feito por quem conhece a pessoa.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42737",
@@ -6176,7 +6512,8 @@
   ],
   "correta": 1,
   "explicacao": "Bertillonagem: sistema antropométrico histórico de identificação por medidas corporais. Foi superado pela datiloscopia por ser mais trabalhoso e menos preciso.",
-  "imagem": "imagens/POL-q42737.png"
+  "imagem": "imagens/POL-q42737.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42738",
@@ -6194,7 +6531,8 @@
    "processo de impressão indireta usado em documentos de segurança e cédulas"
   ],
   "correta": 2,
-  "explicacao": "Fotografia sinalética: registro fotográfico padronizado de frente e de perfil para identificação. Exige fundo neutro, iluminação uniforme e escala quando necessário."
+  "explicacao": "Fotografia sinalética: registro fotográfico padronizado de frente e de perfil para identificação. Exige fundo neutro, iluminação uniforme e escala quando necessário.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42739",
@@ -6212,7 +6550,8 @@
    "rasura"
   ],
   "correta": 3,
-  "explicacao": "Odontologia legal na identificação: identificação por características dentárias comparadas a registros odontológicos. Dentes resistem bem ao fogo e à decomposição, preservando características."
+  "explicacao": "Odontologia legal na identificação: identificação por características dentárias comparadas a registros odontológicos. Dentes resistem bem ao fogo e à decomposição, preservando características.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42740",
@@ -6231,7 +6570,8 @@
   ],
   "correta": 4,
   "explicacao": "Antropologia forense: estudo de restos esqueletizados para estimar sexo, idade, estatura e ancestralidade. A pelve é um dos ossos mais informativos para estimativa do sexo.",
-  "imagem": "imagens/POL-q42740.png"
+  "imagem": "imagens/POL-q42740.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42741",
@@ -6249,7 +6589,8 @@
    "verificar brilho e relevo do toner sob luz rasante e ampliação"
   ],
   "correta": 0,
-  "explicacao": "Identificação por dna: comparação de perfil genético da amostra com o de referência ou de familiares. Permite identificar restos degradados quando outros métodos falham."
+  "explicacao": "Identificação por dna: comparação de perfil genético da amostra com o de referência ou de familiares. Permite identificar restos degradados quando outros métodos falham.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42742",
@@ -6267,7 +6608,8 @@
    "adulteração física do documento, como rasura, acréscimo ou montagem"
   ],
   "correta": 1,
-  "explicacao": "Necropsia de identificação: exame cadavérico voltado também a colher elementos para identificar o morto. Inclui datiloscopia, arcada dentária, dna e descrição de sinais particulares."
+  "explicacao": "Necropsia de identificação: exame cadavérico voltado também a colher elementos para identificar o morto. Inclui datiloscopia, arcada dentária, dna e descrição de sinais particulares.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42743",
@@ -6286,7 +6628,8 @@
   ],
   "correta": 2,
   "explicacao": "Sinais particulares: características distintivas como tatuagens, cicatrizes, nevos e deformidades. Auxiliam a identificação, mas raramente a provam isoladamente.",
-  "imagem": "imagens/POL-q42743.png"
+  "imagem": "imagens/POL-q42743.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42744",
@@ -6304,7 +6647,8 @@
    "dentes resistem bem ao fogo e à decomposição, preservando características"
   ],
   "correta": 3,
-  "explicacao": "Documentoscopia: exame técnico de documentos para verificar autenticidade e detectar falsificações. Analisa suporte, tintas, impressões, escrita e elementos de segurança."
+  "explicacao": "Documentoscopia: exame técnico de documentos para verificar autenticidade e detectar falsificações. Analisa suporte, tintas, impressões, escrita e elementos de segurança.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42745",
@@ -6322,7 +6666,8 @@
    "coletar padrões de escrita espontâneos e ditados, em quantidade suficiente"
   ],
   "correta": 4,
-  "explicacao": "Grafoscopia: exame da escrita manual para atribuir ou excluir a autoria de um lançamento. Compara características gráficas gerais e particulares do traçado."
+  "explicacao": "Grafoscopia: exame da escrita manual para atribuir ou excluir a autoria de um lançamento. Compara características gráficas gerais e particulares do traçado.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42746",
@@ -6341,7 +6686,8 @@
   ],
   "correta": 0,
   "explicacao": "Falsidade material: adulteração física do documento, como rasura, acréscimo ou montagem. Deixa vestígios no suporte, na tinta ou na impressão detectáveis em exame.",
-  "imagem": "imagens/POL-q42746.png"
+  "imagem": "imagens/POL-q42746.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42747",
@@ -6359,7 +6705,8 @@
    "bertillonagem"
   ],
   "correta": 1,
-  "explicacao": "Falsidade ideológica: inserção de declaração falsa em documento formalmente verdadeiro. O suporte pode ser autêntico, sendo falso o conteúdo declarado."
+  "explicacao": "Falsidade ideológica: inserção de declaração falsa em documento formalmente verdadeiro. O suporte pode ser autêntico, sendo falso o conteúdo declarado.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42748",
@@ -6377,7 +6724,8 @@
    "o toner forma camada com brilho e relevo perceptíveis sob luz rasante"
   ],
   "correta": 2,
-  "explicacao": "Rasura: remoção mecânica ou química de escrita do suporte para alterar o documento. Pode afinar o papel e perturbar suas fibras na área raspada."
+  "explicacao": "Rasura: remoção mecânica ou química de escrita do suporte para alterar o documento. Pode afinar o papel e perturbar suas fibras na área raspada.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42749",
@@ -6396,7 +6744,8 @@
   ],
   "correta": 3,
   "explicacao": "Obliteração: cobertura de escrita com tinta ou corretivo para ocultar o texto original. A escrita subjacente pode ser revelada por luz infravermelha.",
-  "imagem": "imagens/POL-q42749.png"
+  "imagem": "imagens/POL-q42749.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42750",
@@ -6414,7 +6763,8 @@
    "inserção posterior de texto em espaço livre do documento já emitido"
   ],
   "correta": 4,
-  "explicacao": "Acréscimo em documento: inserção posterior de texto em espaço livre do documento já emitido. Pode apresentar tinta, instrumento ou alinhamento diferentes do restante."
+  "explicacao": "Acréscimo em documento: inserção posterior de texto em espaço livre do documento já emitido. Pode apresentar tinta, instrumento ou alinhamento diferentes do restante.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42751",
@@ -6432,7 +6782,8 @@
    "fio de segurança"
   ],
   "correta": 0,
-  "explicacao": "Marca d'água: desenho formado na massa do papel durante sua fabricação, visível contra a luz. É elemento de segurança difícil de reproduzir por impressão comum."
+  "explicacao": "Marca d'água: desenho formado na massa do papel durante sua fabricação, visível contra a luz. É elemento de segurança difícil de reproduzir por impressão comum.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42752",
@@ -6451,7 +6802,8 @@
   ],
   "correta": 1,
   "explicacao": "Fio de segurança: filamento incorporado ao papel de documentos e cédulas como elemento de segurança. Pode conter microtextos e reagir à luz ultravioleta.",
-  "imagem": "imagens/POL-q42752.png"
+  "imagem": "imagens/POL-q42752.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42753",
@@ -6469,7 +6821,8 @@
    "usar infravermelho para tentar ler o texto sob a camada de cobertura"
   ],
   "correta": 2,
-  "explicacao": "Microimpressão: texto em tamanho reduzidíssimo usado como elemento de segurança em documentos. Torna-se ilegível ou borrado em cópias comuns."
+  "explicacao": "Microimpressão: texto em tamanho reduzidíssimo usado como elemento de segurança em documentos. Torna-se ilegível ou borrado em cópias comuns.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42754",
@@ -6487,7 +6840,8 @@
    "amostras de escrita ou assinatura sabidamente autênticas usadas na comparação"
   ],
   "correta": 3,
-  "explicacao": "Impressão offset: processo de impressão indireta usado em documentos de segurança e cédulas. Produz camada de tinta uniforme, sem relevo acentuado."
+  "explicacao": "Impressão offset: processo de impressão indireta usado em documentos de segurança e cédulas. Produz camada de tinta uniforme, sem relevo acentuado.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42755",
@@ -6506,7 +6860,8 @@
   ],
   "correta": 4,
   "explicacao": "Impressão a jato de tinta: impressão por gotículas de tinta líquida projetadas sobre o papel. Sob ampliação, mostra pontos de tinta com bordas irregulares e absorção nas fibras.",
-  "imagem": "imagens/POL-q42755.png"
+  "imagem": "imagens/POL-q42755.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42756",
@@ -6524,7 +6879,8 @@
    "auxiliam a identificação, mas raramente a provam isoladamente"
   ],
   "correta": 0,
-  "explicacao": "Impressão a laser: impressão por toner fundido ao papel pelo calor. O toner forma camada com brilho e relevo perceptíveis sob luz rasante."
+  "explicacao": "Impressão a laser: impressão por toner fundido ao papel pelo calor. O toner forma camada com brilho e relevo perceptíveis sob luz rasante.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42757",
@@ -6542,7 +6898,8 @@
    "comparar tintas por infravermelho e verificar alinhamento e espaçamento"
   ],
   "correta": 1,
-  "explicacao": "Tinta reagente à luz ultravioleta: tinta de segurança que fluoresce sob radiação ultravioleta. É invisível ou discreta sob luz comum em muitos documentos oficiais."
+  "explicacao": "Tinta reagente à luz ultravioleta: tinta de segurança que fluoresce sob radiação ultravioleta. É invisível ou discreta sob luz comum em muitos documentos oficiais.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42758",
@@ -6561,7 +6918,8 @@
   ],
   "correta": 2,
   "explicacao": "Assinatura falsificada por imitação: reprodução da assinatura alheia tentando copiar seu desenho. Costuma apresentar traçado lento, tremores e paradas do instrumento.",
-  "imagem": "imagens/POL-q42758.png"
+  "imagem": "imagens/POL-q42758.png",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42759",
@@ -6579,7 +6937,8 @@
    "necropsia de identificação"
   ],
   "correta": 3,
-  "explicacao": "Padrão gráfico de confronto: amostras de escrita ou assinatura sabidamente autênticas usadas na comparação. Devem ser contemporâneas e em quantidade suficiente ao exame."
+  "explicacao": "Padrão gráfico de confronto: amostras de escrita ou assinatura sabidamente autênticas usadas na comparação. Devem ser contemporâneas e em quantidade suficiente ao exame.",
+  "termos": "Documentoscopia Identificação"
  },
  {
   "id": "q42760",
@@ -6597,6 +6956,7 @@
    "inclui marca d'água, fio de segurança, relevo e fluorescência UV"
   ],
   "correta": 4,
-  "explicacao": "Exame de cédulas: verificação de autenticidade de papel-moeda por seus elementos de segurança. Inclui marca d'água, fio de segurança, relevo e fluorescência uv."
+  "explicacao": "Exame de cédulas: verificação de autenticidade de papel-moeda por seus elementos de segurança. Inclui marca d'água, fio de segurança, relevo e fluorescência uv.",
+  "termos": "Documentoscopia Identificação"
  }
 ]

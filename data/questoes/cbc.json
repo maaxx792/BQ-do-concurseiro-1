@@ -16,7 +16,8 @@
   ],
   "correta": 0,
   "explicacao": "Classe A envolve sólidos combustíveis comuns, nos quais o resfriamento é essencial.",
-  "imagem": "imagens/BOM-q39601.png"
+  "imagem": "imagens/BOM-q39601.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39602",
@@ -34,7 +35,8 @@
    "Classe K, de óleos de cozinha"
   ],
   "correta": 1,
-  "explicacao": "Líquidos inflamáveis e combustíveis são classe B; água em jato pode espalhar o produto."
+  "explicacao": "Líquidos inflamáveis e combustíveis são classe B; água em jato pode espalhar o produto.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39603",
@@ -52,7 +54,8 @@
    "Usar qualquer extintor, pois a classe não importa"
   ],
   "correta": 2,
-  "explicacao": "Em classe C, o agente não pode conduzir eletricidade e expor o operador a choque."
+  "explicacao": "Em classe C, o agente não pode conduzir eletricidade e expor o operador a choque.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39604",
@@ -71,7 +74,8 @@
   ],
   "correta": 3,
   "explicacao": "Metais combustíveis reagem de forma específica e requerem agente classe D apropriado.",
-  "imagem": "imagens/BOM-q39604.png"
+  "imagem": "imagens/BOM-q39604.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39605",
@@ -89,7 +93,8 @@
    "Classe K, ligada a óleos e gorduras de cozinha"
   ],
   "correta": 4,
-  "explicacao": "Óleos e gorduras de cozinha formam a classe K e pedem agente saponificante específico."
+  "explicacao": "Óleos e gorduras de cozinha formam a classe K e pedem agente saponificante específico.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39606",
@@ -107,7 +112,8 @@
    "Substitui o sistema fixo de qualquer edificação"
   ],
   "correta": 0,
-  "explicacao": "O CO₂ abafa sem resíduo, mas exige cuidado em locais confinados pela redução de oxigênio."
+  "explicacao": "O CO₂ abafa sem resíduo, mas exige cuidado em locais confinados pela redução de oxigênio.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39607",
@@ -126,7 +132,8 @@
   ],
   "correta": 1,
   "explicacao": "O pó ABC cobre as classes A, B e C, dentro dos limites do equipamento.",
-  "imagem": "imagens/BOM-q39607.png"
+  "imagem": "imagens/BOM-q39607.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39608",
@@ -144,7 +151,8 @@
    "Somente a existência de um extintor reserva no prédio"
   ],
   "correta": 2,
-  "explicacao": "Inspeção confere condição aparente, pressão indicada, lacre, acesso e identificação."
+  "explicacao": "Inspeção confere condição aparente, pressão indicada, lacre, acesso e identificação.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39609",
@@ -162,7 +170,8 @@
    "Apertar a válvula para aumentar a pressão interna"
   ],
   "correta": 3,
-  "explicacao": "Pressão fora da faixa indica possível perda de carga e exige manutenção especializada."
+  "explicacao": "Pressão fora da faixa indica possível perda de carga e exige manutenção especializada.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39610",
@@ -181,7 +190,8 @@
   ],
   "correta": 4,
   "explicacao": "Extintor deve ser localizado e alcançado rapidamente, sem obstáculos.",
-  "imagem": "imagens/BOM-q39610.png"
+  "imagem": "imagens/BOM-q39610.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39611",
@@ -199,7 +209,8 @@
    "Dispensar treinamento de quem trabalha no setor"
   ],
   "correta": 0,
-  "explicacao": "Placa e demarcação ajudam a encontrar o extintor e a manter o acesso livre."
+  "explicacao": "Placa e demarcação ajudam a encontrar o extintor e a manter o acesso livre.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39612",
@@ -217,7 +228,8 @@
    "Ter abertura apenas com autorização da administração"
   ],
   "correta": 1,
-  "explicacao": "Portas de saída devem facilitar o escoamento, sem travas que retardem a fuga."
+  "explicacao": "Portas de saída devem facilitar o escoamento, sem travas que retardem a fuga.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39613",
@@ -236,7 +248,8 @@
   ],
   "correta": 2,
   "explicacao": "A barra permite abertura rápida por pressão, essencial em pânico e lotação.",
-  "imagem": "imagens/BOM-q39613.png"
+  "imagem": "imagens/BOM-q39613.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39614",
@@ -254,7 +267,8 @@
    "Usá-la como apoio para empilhar materiais"
   ],
   "correta": 3,
-  "explicacao": "Porta corta-fogo aberta ou travada perde a função de barrar chamas e fumaça."
+  "explicacao": "Porta corta-fogo aberta ou travada perde a função de barrar chamas e fumaça.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39615",
@@ -272,7 +286,8 @@
    "Usá-la como depósito de materiais ou mobiliário"
   ],
   "correta": 4,
-  "explicacao": "Depósitos na escada obstruem a fuga e acrescentam carga de incêndio à rota protegida."
+  "explicacao": "Depósitos na escada obstruem a fuga e acrescentam carga de incêndio à rota protegida.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39616",
@@ -291,7 +306,8 @@
   ],
   "correta": 0,
   "explicacao": "Ela garante visibilidade da rota quando a iluminação normal falha.",
-  "imagem": "imagens/BOM-q39616.png"
+  "imagem": "imagens/BOM-q39616.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39617",
@@ -309,7 +325,8 @@
    "Indicam onde guardar materiais inflamáveis"
   ],
   "correta": 1,
-  "explicacao": "Material fotoluminescente emite luz após exposição e ajuda na orientação sem energia."
+  "explicacao": "Material fotoluminescente emite luz após exposição e ajuda na orientação sem energia.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39618",
@@ -327,7 +344,8 @@
    "Substituir a brigada de incêndio do local"
   ],
   "correta": 2,
-  "explicacao": "Detecção precoce reduz o tempo de resposta e favorece evacuação e combate inicial."
+  "explicacao": "Detecção precoce reduz o tempo de resposta e favorece evacuação e combate inicial.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39619",
@@ -346,7 +364,8 @@
   ],
   "correta": 3,
   "explicacao": "Detectores térmicos são indicados onde fumaça/vapor prejudicam o sensor óptico.",
-  "imagem": "imagens/BOM-q39619.png"
+  "imagem": "imagens/BOM-q39619.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39620",
@@ -364,7 +383,8 @@
    "Em locais visíveis e acessíveis, próximos a rotas de fuga e saídas"
   ],
   "correta": 4,
-  "explicacao": "Quem percebe o fogo precisa acionar o alarme rapidamente no caminho de saída."
+  "explicacao": "Quem percebe o fogo precisa acionar o alarme rapidamente no caminho de saída.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39621",
@@ -382,7 +402,8 @@
    "Ferramentas de manutenção elétrica"
   ],
   "correta": 0,
-  "explicacao": "O hidrante só é útil se mangueira, esguicho e chave estiverem completos e acessíveis."
+  "explicacao": "O hidrante só é útil se mangueira, esguicho e chave estiverem completos e acessíveis.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39622",
@@ -401,7 +422,8 @@
   ],
   "correta": 1,
   "explicacao": "A mangueira semirrígida enrolada facilita o primeiro combate por pessoa treinada.",
-  "imagem": "imagens/BOM-q39622.png"
+  "imagem": "imagens/BOM-q39622.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39623",
@@ -419,7 +441,8 @@
    "Os chuveiros liberam pó químico sobre o foco"
   ],
   "correta": 2,
-  "explicacao": "Cada sprinkler possui elemento termossensível próprio e atua localmente."
+  "explicacao": "Cada sprinkler possui elemento termossensível próprio e atua localmente.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39624",
@@ -437,7 +460,8 @@
    "Registrar não conformidades encontradas na vistoria"
   ],
   "correta": 3,
-  "explicacao": "Obstruções deformam a distribuição da água e reduzem a eficácia do sistema."
+  "explicacao": "Obstruções deformam a distribuição da água e reduzem a eficácia do sistema.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39625",
@@ -456,7 +480,8 @@
   ],
   "correta": 4,
   "explicacao": "Paredes, lajes e portas resistentes ao fogo confinam o incêndio por tempo determinado.",
-  "imagem": "imagens/BOM-q39625.png"
+  "imagem": "imagens/BOM-q39625.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39626",
@@ -474,7 +499,8 @@
    "Voltagem dos equipamentos elétricos instalados"
   ],
   "correta": 0,
-  "explicacao": "Quanto maior a carga de incêndio, maior o potencial de severidade e as exigências de proteção."
+  "explicacao": "Quanto maior a carga de incêndio, maior o potencial de severidade e as exigências de proteção.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39627",
@@ -492,7 +518,8 @@
    "A dispensa de brigada em qualquer tipo de ocupação"
   ],
   "correta": 1,
-  "explicacao": "O AVCB comprova conformidade das medidas de segurança no momento da vistoria, exigindo manutenção contínua."
+  "explicacao": "O AVCB comprova conformidade das medidas de segurança no momento da vistoria, exigindo manutenção contínua.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39628",
@@ -511,7 +538,8 @@
   ],
   "correta": 2,
   "explicacao": "O CLCB simplifica o licenciamento de ocupações de baixo risco que atendem aos critérios.",
-  "imagem": "imagens/BOM-q39628.png"
+  "imagem": "imagens/BOM-q39628.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39629",
@@ -529,7 +557,8 @@
    "Ruído ocupacional em ambientes industriais"
   ],
   "correta": 3,
-  "explicacao": "A NR-23 estabelece medidas de prevenção e combate a incêndio e abandono de área no trabalho."
+  "explicacao": "A NR-23 estabelece medidas de prevenção e combate a incêndio e abandono de área no trabalho.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39630",
@@ -547,7 +576,8 @@
    "Não utilizá-los para evacuação; usar as escadas de emergência"
   ],
   "correta": 4,
-  "explicacao": "Elevadores podem parar, abrir no andar do fogo ou falhar; a rota segura é a escada protegida."
+  "explicacao": "Elevadores podem parar, abrir no andar do fogo ou falhar; a rota segura é a escada protegida.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39631",
@@ -566,7 +596,8 @@
   ],
   "correta": 0,
   "explicacao": "Classe A envolve sólidos combustíveis comuns, nos quais o resfriamento é essencial.",
-  "imagem": "imagens/BOM-q39631.png"
+  "imagem": "imagens/BOM-q39631.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39632",
@@ -584,7 +615,8 @@
    "Classe A, de sólidos comuns"
   ],
   "correta": 1,
-  "explicacao": "Líquidos inflamáveis e combustíveis são classe B; água em jato pode espalhar o produto."
+  "explicacao": "Líquidos inflamáveis e combustíveis são classe B; água em jato pode espalhar o produto.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39633",
@@ -602,7 +634,8 @@
    "Usar água em jato direto sobre os condutores"
   ],
   "correta": 2,
-  "explicacao": "Em classe C, o agente não pode conduzir eletricidade e expor o operador a choque."
+  "explicacao": "Em classe C, o agente não pode conduzir eletricidade e expor o operador a choque.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39634",
@@ -621,7 +654,8 @@
   ],
   "correta": 3,
   "explicacao": "Metais combustíveis reagem de forma específica e requerem agente classe D apropriado.",
-  "imagem": "imagens/BOM-q39634.png"
+  "imagem": "imagens/BOM-q39634.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39635",
@@ -639,7 +673,8 @@
    "Classe K, ligada a óleos e gorduras de cozinha"
   ],
   "correta": 4,
-  "explicacao": "Óleos e gorduras de cozinha formam a classe K e pedem agente saponificante específico."
+  "explicacao": "Óleos e gorduras de cozinha formam a classe K e pedem agente saponificante específico.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39636",
@@ -657,7 +692,8 @@
    "Resfria profundamente grandes pilhas de madeira"
   ],
   "correta": 0,
-  "explicacao": "O CO₂ abafa sem resíduo, mas exige cuidado em locais confinados pela redução de oxigênio."
+  "explicacao": "O CO₂ abafa sem resíduo, mas exige cuidado em locais confinados pela redução de oxigênio.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39637",
@@ -676,7 +712,8 @@
   ],
   "correta": 1,
   "explicacao": "O pó ABC cobre as classes A, B e C, dentro dos limites do equipamento.",
-  "imagem": "imagens/BOM-q39637.png"
+  "imagem": "imagens/BOM-q39637.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39638",
@@ -694,7 +731,8 @@
    "Apenas a cor do cilindro e a altura da placa"
   ],
   "correta": 2,
-  "explicacao": "Inspeção confere condição aparente, pressão indicada, lacre, acesso e identificação."
+  "explicacao": "Inspeção confere condição aparente, pressão indicada, lacre, acesso e identificação.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39639",
@@ -712,7 +750,8 @@
    "Agitar o cilindro até o ponteiro voltar ao centro"
   ],
   "correta": 3,
-  "explicacao": "Pressão fora da faixa indica possível perda de carga e exige manutenção especializada."
+  "explicacao": "Pressão fora da faixa indica possível perda de carga e exige manutenção especializada.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39640",
@@ -731,7 +770,8 @@
   ],
   "correta": 4,
   "explicacao": "Extintor deve ser localizado e alcançado rapidamente, sem obstáculos.",
-  "imagem": "imagens/BOM-q39640.png"
+  "imagem": "imagens/BOM-q39640.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39641",
@@ -749,7 +789,8 @@
    "Substituir a manutenção periódica do equipamento"
   ],
   "correta": 0,
-  "explicacao": "Placa e demarcação ajudam a encontrar o extintor e a manter o acesso livre."
+  "explicacao": "Placa e demarcação ajudam a encontrar o extintor e a manter o acesso livre.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39642",
@@ -767,7 +808,8 @@
    "Abrir para dentro, contra a multidão que foge"
   ],
   "correta": 1,
-  "explicacao": "Portas de saída devem facilitar o escoamento, sem travas que retardem a fuga."
+  "explicacao": "Portas de saída devem facilitar o escoamento, sem travas que retardem a fuga.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39643",
@@ -786,7 +828,8 @@
   ],
   "correta": 2,
   "explicacao": "A barra permite abertura rápida por pressão, essencial em pânico e lotação.",
-  "imagem": "imagens/BOM-q39643.png"
+  "imagem": "imagens/BOM-q39643.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39644",
@@ -804,7 +847,8 @@
    "Amarrá-la aberta para ventilar o corredor"
   ],
   "correta": 3,
-  "explicacao": "Porta corta-fogo aberta ou travada perde a função de barrar chamas e fumaça."
+  "explicacao": "Porta corta-fogo aberta ou travada perde a função de barrar chamas e fumaça.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39645",
@@ -822,7 +866,8 @@
    "Usá-la como depósito de materiais ou mobiliário"
   ],
   "correta": 4,
-  "explicacao": "Depósitos na escada obstruem a fuga e acrescentam carga de incêndio à rota protegida."
+  "explicacao": "Depósitos na escada obstruem a fuga e acrescentam carga de incêndio à rota protegida.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39646",
@@ -841,7 +886,8 @@
   ],
   "correta": 0,
   "explicacao": "Ela garante visibilidade da rota quando a iluminação normal falha.",
-  "imagem": "imagens/BOM-q39646.png"
+  "imagem": "imagens/BOM-q39646.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39647",
@@ -859,7 +905,8 @@
    "Dispensam rotas de fuga dimensionadas"
   ],
   "correta": 1,
-  "explicacao": "Material fotoluminescente emite luz após exposição e ajuda na orientação sem energia."
+  "explicacao": "Material fotoluminescente emite luz após exposição e ajuda na orientação sem energia.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39648",
@@ -877,7 +924,8 @@
    "Apagar qualquer incêndio sem intervenção humana"
   ],
   "correta": 2,
-  "explicacao": "Detecção precoce reduz o tempo de resposta e favorece evacuação e combate inicial."
+  "explicacao": "Detecção precoce reduz o tempo de resposta e favorece evacuação e combate inicial.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39649",
@@ -896,7 +944,8 @@
   ],
   "correta": 3,
   "explicacao": "Detectores térmicos são indicados onde fumaça/vapor prejudicam o sensor óptico.",
-  "imagem": "imagens/BOM-q39649.png"
+  "imagem": "imagens/BOM-q39649.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39650",
@@ -914,7 +963,8 @@
    "Em locais visíveis e acessíveis, próximos a rotas de fuga e saídas"
   ],
   "correta": 4,
-  "explicacao": "Quem percebe o fogo precisa acionar o alarme rapidamente no caminho de saída."
+  "explicacao": "Quem percebe o fogo precisa acionar o alarme rapidamente no caminho de saída.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39651",
@@ -932,7 +982,8 @@
    "Somente um extintor portátil reserva"
   ],
   "correta": 0,
-  "explicacao": "O hidrante só é útil se mangueira, esguicho e chave estiverem completos e acessíveis."
+  "explicacao": "O hidrante só é útil se mangueira, esguicho e chave estiverem completos e acessíveis.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39652",
@@ -951,7 +1002,8 @@
   ],
   "correta": 1,
   "explicacao": "A mangueira semirrígida enrolada facilita o primeiro combate por pessoa treinada.",
-  "imagem": "imagens/BOM-q39652.png"
+  "imagem": "imagens/BOM-q39652.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39653",
@@ -969,7 +1021,8 @@
    "Abrem todos os chuveiros do prédio ao mesmo tempo"
   ],
   "correta": 2,
-  "explicacao": "Cada sprinkler possui elemento termossensível próprio e atua localmente."
+  "explicacao": "Cada sprinkler possui elemento termossensível próprio e atua localmente.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39654",
@@ -987,7 +1040,8 @@
    "Manter o registro do sistema aberto e supervisionado"
   ],
   "correta": 3,
-  "explicacao": "Obstruções deformam a distribuição da água e reduzem a eficácia do sistema."
+  "explicacao": "Obstruções deformam a distribuição da água e reduzem a eficácia do sistema.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39655",
@@ -1006,7 +1060,8 @@
   ],
   "correta": 4,
   "explicacao": "Paredes, lajes e portas resistentes ao fogo confinam o incêndio por tempo determinado.",
-  "imagem": "imagens/BOM-q39655.png"
+  "imagem": "imagens/BOM-q39655.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39656",
@@ -1024,7 +1079,8 @@
    "Peso total da estrutura de concreto do prédio"
   ],
   "correta": 0,
-  "explicacao": "Quanto maior a carga de incêndio, maior o potencial de severidade e as exigências de proteção."
+  "explicacao": "Quanto maior a carga de incêndio, maior o potencial de severidade e as exigências de proteção.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39657",
@@ -1042,7 +1098,8 @@
    "Que o prédio está isento de qualquer fiscalização futura"
   ],
   "correta": 1,
-  "explicacao": "O AVCB comprova conformidade das medidas de segurança no momento da vistoria, exigindo manutenção contínua."
+  "explicacao": "O AVCB comprova conformidade das medidas de segurança no momento da vistoria, exigindo manutenção contínua.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39658",
@@ -1061,7 +1118,8 @@
   ],
   "correta": 2,
   "explicacao": "O CLCB simplifica o licenciamento de ocupações de baixo risco que atendem aos critérios.",
-  "imagem": "imagens/BOM-q39658.png"
+  "imagem": "imagens/BOM-q39658.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39659",
@@ -1079,7 +1137,8 @@
    "Trabalho em altura em torres de transmissão"
   ],
   "correta": 3,
-  "explicacao": "A NR-23 estabelece medidas de prevenção e combate a incêndio e abandono de área no trabalho."
+  "explicacao": "A NR-23 estabelece medidas de prevenção e combate a incêndio e abandono de área no trabalho.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39660",
@@ -1097,7 +1156,8 @@
    "Não utilizá-los para evacuação; usar as escadas de emergência"
   ],
   "correta": 4,
-  "explicacao": "Elevadores podem parar, abrir no andar do fogo ou falhar; a rota segura é a escada protegida."
+  "explicacao": "Elevadores podem parar, abrir no andar do fogo ou falhar; a rota segura é a escada protegida.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39661",
@@ -1116,7 +1176,8 @@
   ],
   "correta": 0,
   "explicacao": "Classe A envolve sólidos combustíveis comuns, nos quais o resfriamento é essencial.",
-  "imagem": "imagens/BOM-q39661.png"
+  "imagem": "imagens/BOM-q39661.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39662",
@@ -1134,7 +1195,8 @@
    "Classe C, de equipamentos energizados"
   ],
   "correta": 1,
-  "explicacao": "Líquidos inflamáveis e combustíveis são classe B; água em jato pode espalhar o produto."
+  "explicacao": "Líquidos inflamáveis e combustíveis são classe B; água em jato pode espalhar o produto.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39663",
@@ -1152,7 +1214,8 @@
    "Usar espuma, pois ela isola totalmente a corrente"
   ],
   "correta": 2,
-  "explicacao": "Em classe C, o agente não pode conduzir eletricidade e expor o operador a choque."
+  "explicacao": "Em classe C, o agente não pode conduzir eletricidade e expor o operador a choque.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39664",
@@ -1171,7 +1234,8 @@
   ],
   "correta": 3,
   "explicacao": "Metais combustíveis reagem de forma específica e requerem agente classe D apropriado.",
-  "imagem": "imagens/BOM-q39664.png"
+  "imagem": "imagens/BOM-q39664.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39665",
@@ -1189,7 +1253,8 @@
    "Classe K, ligada a óleos e gorduras de cozinha"
   ],
   "correta": 4,
-  "explicacao": "Óleos e gorduras de cozinha formam a classe K e pedem agente saponificante específico."
+  "explicacao": "Óleos e gorduras de cozinha formam a classe K e pedem agente saponificante específico.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39666",
@@ -1207,7 +1272,8 @@
    "Forma película duradoura sobre líquidos inflamáveis"
   ],
   "correta": 0,
-  "explicacao": "O CO₂ abafa sem resíduo, mas exige cuidado em locais confinados pela redução de oxigênio."
+  "explicacao": "O CO₂ abafa sem resíduo, mas exige cuidado em locais confinados pela redução de oxigênio.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39667",
@@ -1226,7 +1292,8 @@
   ],
   "correta": 1,
   "explicacao": "O pó ABC cobre as classes A, B e C, dentro dos limites do equipamento.",
-  "imagem": "imagens/BOM-q39667.png"
+  "imagem": "imagens/BOM-q39667.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39668",
@@ -1244,7 +1311,8 @@
    "Somente se ele foi usado alguma vez no ano"
   ],
   "correta": 2,
-  "explicacao": "Inspeção confere condição aparente, pressão indicada, lacre, acesso e identificação."
+  "explicacao": "Inspeção confere condição aparente, pressão indicada, lacre, acesso e identificação.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39669",
@@ -1262,7 +1330,8 @@
    "Testá-lo descarregando parte da carga no corredor"
   ],
   "correta": 3,
-  "explicacao": "Pressão fora da faixa indica possível perda de carga e exige manutenção especializada."
+  "explicacao": "Pressão fora da faixa indica possível perda de carga e exige manutenção especializada.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39670",
@@ -1281,7 +1350,8 @@
   ],
   "correta": 4,
   "explicacao": "Extintor deve ser localizado e alcançado rapidamente, sem obstáculos.",
-  "imagem": "imagens/BOM-q39670.png"
+  "imagem": "imagens/BOM-q39670.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39671",
@@ -1299,7 +1369,8 @@
    "Autorizar o armazenamento de caixas sob o extintor"
   ],
   "correta": 0,
-  "explicacao": "Placa e demarcação ajudam a encontrar o extintor e a manter o acesso livre."
+  "explicacao": "Placa e demarcação ajudam a encontrar o extintor e a manter o acesso livre.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39672",
@@ -1317,7 +1388,8 @@
    "Permanecer trancada com chave guardada na portaria"
   ],
   "correta": 1,
-  "explicacao": "Portas de saída devem facilitar o escoamento, sem travas que retardem a fuga."
+  "explicacao": "Portas de saída devem facilitar o escoamento, sem travas que retardem a fuga.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39673",
@@ -1336,7 +1408,8 @@
   ],
   "correta": 2,
   "explicacao": "A barra permite abertura rápida por pressão, essencial em pânico e lotação.",
-  "imagem": "imagens/BOM-q39673.png"
+  "imagem": "imagens/BOM-q39673.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39674",
@@ -1354,7 +1427,8 @@
    "Retirar a mola para facilitar a passagem de carrinhos"
   ],
   "correta": 3,
-  "explicacao": "Porta corta-fogo aberta ou travada perde a função de barrar chamas e fumaça."
+  "explicacao": "Porta corta-fogo aberta ou travada perde a função de barrar chamas e fumaça.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39675",
@@ -1372,7 +1446,8 @@
    "Usá-la como depósito de materiais ou mobiliário"
   ],
   "correta": 4,
-  "explicacao": "Depósitos na escada obstruem a fuga e acrescentam carga de incêndio à rota protegida."
+  "explicacao": "Depósitos na escada obstruem a fuga e acrescentam carga de incêndio à rota protegida.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39676",
@@ -1391,7 +1466,8 @@
   ],
   "correta": 0,
   "explicacao": "Ela garante visibilidade da rota quando a iluminação normal falha.",
-  "imagem": "imagens/BOM-q39676.png"
+  "imagem": "imagens/BOM-q39676.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39677",
@@ -1409,7 +1485,8 @@
    "Apagam o fogo ao absorver a fumaça do ambiente"
   ],
   "correta": 1,
-  "explicacao": "Material fotoluminescente emite luz após exposição e ajuda na orientação sem energia."
+  "explicacao": "Material fotoluminescente emite luz após exposição e ajuda na orientação sem energia.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39678",
@@ -1427,7 +1504,8 @@
    "Abrir todas as portas corta-fogo do prédio"
   ],
   "correta": 2,
-  "explicacao": "Detecção precoce reduz o tempo de resposta e favorece evacuação e combate inicial."
+  "explicacao": "Detecção precoce reduz o tempo de resposta e favorece evacuação e combate inicial.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39679",
@@ -1446,7 +1524,8 @@
   ],
   "correta": 3,
   "explicacao": "Detectores térmicos são indicados onde fumaça/vapor prejudicam o sensor óptico.",
-  "imagem": "imagens/BOM-q39679.png"
+  "imagem": "imagens/BOM-q39679.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39680",
@@ -1464,7 +1543,8 @@
    "Em locais visíveis e acessíveis, próximos a rotas de fuga e saídas"
   ],
   "correta": 4,
-  "explicacao": "Quem percebe o fogo precisa acionar o alarme rapidamente no caminho de saída."
+  "explicacao": "Quem percebe o fogo precisa acionar o alarme rapidamente no caminho de saída.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39681",
@@ -1482,7 +1562,8 @@
    "Apenas placas de sinalização dobradas"
   ],
   "correta": 0,
-  "explicacao": "O hidrante só é útil se mangueira, esguicho e chave estiverem completos e acessíveis."
+  "explicacao": "O hidrante só é útil se mangueira, esguicho e chave estiverem completos e acessíveis.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39682",
@@ -1501,7 +1582,8 @@
   ],
   "correta": 1,
   "explicacao": "A mangueira semirrígida enrolada facilita o primeiro combate por pessoa treinada.",
-  "imagem": "imagens/BOM-q39682.png"
+  "imagem": "imagens/BOM-q39682.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39683",
@@ -1519,7 +1601,8 @@
    "Abre somente o chuveiro mais distante do fogo"
   ],
   "correta": 2,
-  "explicacao": "Cada sprinkler possui elemento termossensível próprio e atua localmente."
+  "explicacao": "Cada sprinkler possui elemento termossensível próprio e atua localmente.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39684",
@@ -1537,7 +1620,8 @@
    "Inspecionar visualmente os chuveiros periodicamente"
   ],
   "correta": 3,
-  "explicacao": "Obstruções deformam a distribuição da água e reduzem a eficácia do sistema."
+  "explicacao": "Obstruções deformam a distribuição da água e reduzem a eficácia do sistema.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39685",
@@ -1556,7 +1640,8 @@
   ],
   "correta": 4,
   "explicacao": "Paredes, lajes e portas resistentes ao fogo confinam o incêndio por tempo determinado.",
-  "imagem": "imagens/BOM-q39685.png"
+  "imagem": "imagens/BOM-q39685.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39686",
@@ -1574,7 +1659,8 @@
    "Pressão da água disponível nos hidrantes"
   ],
   "correta": 0,
-  "explicacao": "Quanto maior a carga de incêndio, maior o potencial de severidade e as exigências de proteção."
+  "explicacao": "Quanto maior a carga de incêndio, maior o potencial de severidade e as exigências de proteção.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39687",
@@ -1592,7 +1678,8 @@
    "Que não é preciso manter extintores após a vistoria"
   ],
   "correta": 1,
-  "explicacao": "O AVCB comprova conformidade das medidas de segurança no momento da vistoria, exigindo manutenção contínua."
+  "explicacao": "O AVCB comprova conformidade das medidas de segurança no momento da vistoria, exigindo manutenção contínua.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39688",
@@ -1611,7 +1698,8 @@
   ],
   "correta": 2,
   "explicacao": "O CLCB simplifica o licenciamento de ocupações de baixo risco que atendem aos critérios.",
-  "imagem": "imagens/BOM-q39688.png"
+  "imagem": "imagens/BOM-q39688.png",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39689",
@@ -1629,7 +1717,8 @@
    "Ergonomia de postos de trabalho administrativos"
   ],
   "correta": 3,
-  "explicacao": "A NR-23 estabelece medidas de prevenção e combate a incêndio e abandono de área no trabalho."
+  "explicacao": "A NR-23 estabelece medidas de prevenção e combate a incêndio e abandono de área no trabalho.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39690",
@@ -1647,7 +1736,8 @@
    "Não utilizá-los para evacuação; usar as escadas de emergência"
   ],
   "correta": 4,
-  "explicacao": "Elevadores podem parar, abrir no andar do fogo ou falhar; a rota segura é a escada protegida."
+  "explicacao": "Elevadores podem parar, abrir no andar do fogo ou falhar; a rota segura é a escada protegida.",
+  "termos": "Normas Técnicas Prevenção"
  },
  {
   "id": "q39691",
@@ -1666,7 +1756,8 @@
   ],
   "correta": 0,
   "explicacao": "A brigada é composta por ocupantes treinados que atuam até a chegada do socorro externo.",
-  "imagem": "imagens/BOM-q39691.png"
+  "imagem": "imagens/BOM-q39691.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39692",
@@ -1684,7 +1775,8 @@
    "Somente a vontade dos voluntários disponíveis"
   ],
   "correta": 1,
-  "explicacao": "Dimensionamento depende de risco, população e turnos para haver cobertura contínua."
+  "explicacao": "Dimensionamento depende de risco, população e turnos para haver cobertura contínua.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39693",
@@ -1702,7 +1794,8 @@
    "Apenas evacuação, sem uso de equipamentos"
   ],
   "correta": 2,
-  "explicacao": "Formação completa combina prevenção, combate inicial, abandono e socorro básico."
+  "explicacao": "Formação completa combina prevenção, combate inicial, abandono e socorro básico.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39694",
@@ -1721,7 +1814,8 @@
   ],
   "correta": 3,
   "explicacao": "O líder organiza equipes, decide abandono e faz a interface com os bombeiros.",
-  "imagem": "imagens/BOM-q39694.png"
+  "imagem": "imagens/BOM-q39694.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39695",
@@ -1739,7 +1833,8 @@
    "Rotas de fuga, localização de extintores, hidrantes, alarmes e quadros de energia"
   ],
   "correta": 4,
-  "explicacao": "Conhecimento prévio da planta e dos sistemas acelera a resposta."
+  "explicacao": "Conhecimento prévio da planta e dos sistemas acelera a resposta.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39696",
@@ -1757,7 +1852,8 @@
    "Dispensar a manutenção dos sistemas de segurança"
   ],
   "correta": 0,
-  "explicacao": "Plano prévio evita improvisação e define funções e procedimentos."
+  "explicacao": "Plano prévio evita improvisação e define funções e procedimentos.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39697",
@@ -1776,7 +1872,8 @@
   ],
   "correta": 1,
   "explicacao": "Rota livre e sinalizada é condição básica do abandono seguro.",
-  "imagem": "imagens/BOM-q39697.png"
+  "imagem": "imagens/BOM-q39697.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39698",
@@ -1794,7 +1891,8 @@
    "Em frente à saída de veículos de emergência"
   ],
   "correta": 2,
-  "explicacao": "O ponto de encontro permite conferência de pessoas sem expor o grupo ao risco."
+  "explicacao": "O ponto de encontro permite conferência de pessoas sem expor o grupo ao risco.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39699",
@@ -1812,7 +1910,8 @@
    "Evitar que visitantes conheçam as rotas de fuga"
   ],
   "correta": 3,
-  "explicacao": "Simulado revela falhas de rota, sinalização e coordenação antes da emergência real."
+  "explicacao": "Simulado revela falhas de rota, sinalização e coordenação antes da emergência real.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39700",
@@ -1831,7 +1930,8 @@
   ],
   "correta": 4,
   "explicacao": "Comunicação clara e condução firme evitam atropelamentos e decisões perigosas.",
-  "imagem": "imagens/BOM-q39700.png"
+  "imagem": "imagens/BOM-q39700.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39701",
@@ -1849,7 +1949,8 @@
    "Descer escadas correndo para não atrasar o grupo"
   ],
   "correta": 0,
-  "explicacao": "O plano deve prever auxílio, refúgio protegido e comunicação para quem não usa escadas."
+  "explicacao": "O plano deve prever auxílio, refúgio protegido e comunicação para quem não usa escadas.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39702",
@@ -1867,7 +1968,8 @@
    "Substituir a busca feita pelos bombeiros militares"
   ],
   "correta": 1,
-  "explicacao": "Saber quem falta orienta busca e salvamento pelas equipes especializadas."
+  "explicacao": "Saber quem falta orienta busca e salvamento pelas equipes especializadas.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39703",
@@ -1886,7 +1988,8 @@
   ],
   "correta": 2,
   "explicacao": "Desligamentos ajudam, mas não podem expor o brigadista nem retardar o abandono.",
-  "imagem": "imagens/BOM-q39703.png"
+  "imagem": "imagens/BOM-q39703.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39704",
@@ -1904,7 +2007,8 @@
    "O extintor disponível é incompatível com a classe do fogo"
   ],
   "correta": 3,
-  "explicacao": "Combate inicial só com segurança, agente correto e possibilidade de recuo."
+  "explicacao": "Combate inicial só com segurança, agente correto e possibilidade de recuo.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39705",
@@ -1922,7 +2026,8 @@
    "O risco está confinado a um setor e os demais podem aguardar em segurança, conforme o plano"
   ],
   "correta": 4,
-  "explicacao": "Em hospitais e grandes edificações, evacua-se primeiro o setor afetado e os adjacentes."
+  "explicacao": "Em hospitais e grandes edificações, evacua-se primeiro o setor afetado e os adjacentes.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39706",
@@ -1941,7 +2046,8 @@
   ],
   "correta": 0,
   "explicacao": "Verificação rápida de ambientes evita vítimas esquecidas, respeitando o limite de segurança.",
-  "imagem": "imagens/BOM-q39706.png"
+  "imagem": "imagens/BOM-q39706.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39707",
@@ -1959,7 +2065,8 @@
    "Se o alarme parar de soar por conta própria"
   ],
   "correta": 1,
-  "explicacao": "Retorno prematuro expõe a fumaça residual, reignição e danos estruturais."
+  "explicacao": "Retorno prematuro expõe a fumaça residual, reignição e danos estruturais.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39708",
@@ -1977,7 +2084,8 @@
    "Desligar hidrantes para economizar água"
   ],
   "correta": 2,
-  "explicacao": "A brigada apoia com informações e passa a seguir a coordenação dos bombeiros."
+  "explicacao": "A brigada apoia com informações e passa a seguir a coordenação dos bombeiros.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39709",
@@ -1996,7 +2104,8 @@
   ],
   "correta": 3,
   "explicacao": "Registro e análise posterior transformam a experiência em melhoria do plano.",
-  "imagem": "imagens/BOM-q39709.png"
+  "imagem": "imagens/BOM-q39709.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39710",
@@ -2014,7 +2123,8 @@
    "Adequado à função, conservado e de conhecimento prévio de uso"
   ],
   "correta": 4,
-  "explicacao": "EPI correto e acessível protege sem atrasar a resposta."
+  "explicacao": "EPI correto e acessível protege sem atrasar a resposta.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39711",
@@ -2032,7 +2142,8 @@
    "Excluídos da conferência de pessoas"
   ],
   "correta": 0,
-  "explicacao": "Quem não conhece o prédio depende de orientação ativa da equipe."
+  "explicacao": "Quem não conhece o prédio depende de orientação ativa da equipe.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39712",
@@ -2051,7 +2162,8 @@
   ],
   "correta": 1,
   "explicacao": "Organização por turma e conferência evitam extravio de crianças.",
-  "imagem": "imagens/BOM-q39712.png"
+  "imagem": "imagens/BOM-q39712.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39713",
@@ -2069,7 +2181,8 @@
    "Aguardar no quarto com a porta aberta para a fumaça"
   ],
   "correta": 2,
-  "explicacao": "Compartimentação e transferência horizontal protegem quem não pode se deslocar sozinho."
+  "explicacao": "Compartimentação e transferência horizontal protegem quem não pode se deslocar sozinho.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39714",
@@ -2087,7 +2200,8 @@
    "Dispensar o líder da brigada na emergência"
   ],
   "correta": 3,
-  "explicacao": "Comunicação rápida coordena varredura, combate e conferência."
+  "explicacao": "Comunicação rápida coordena varredura, combate e conferência.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39715",
@@ -2106,7 +2220,8 @@
   ],
   "correta": 4,
   "explicacao": "Todo alarme deve ser tratado como real até verificação segura em contrário.",
-  "imagem": "imagens/BOM-q39715.png"
+  "imagem": "imagens/BOM-q39715.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39716",
@@ -2124,7 +2239,8 @@
    "Somente bombeiros militares de folga"
   ],
   "correta": 0,
-  "explicacao": "A brigada é composta por ocupantes treinados que atuam até a chegada do socorro externo."
+  "explicacao": "A brigada é composta por ocupantes treinados que atuam até a chegada do socorro externo.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39717",
@@ -2142,7 +2258,8 @@
    "Apenas o número de vagas de estacionamento"
   ],
   "correta": 1,
-  "explicacao": "Dimensionamento depende de risco, população e turnos para haver cobertura contínua."
+  "explicacao": "Dimensionamento depende de risco, população e turnos para haver cobertura contínua.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39718",
@@ -2161,7 +2278,8 @@
   ],
   "correta": 2,
   "explicacao": "Formação completa combina prevenção, combate inicial, abandono e socorro básico.",
-  "imagem": "imagens/BOM-q39718.png"
+  "imagem": "imagens/BOM-q39718.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39719",
@@ -2179,7 +2297,8 @@
    "Combater sozinho o foco, sem delegar tarefas"
   ],
   "correta": 3,
-  "explicacao": "O líder organiza equipes, decide abandono e faz a interface com os bombeiros."
+  "explicacao": "O líder organiza equipes, decide abandono e faz a interface com os bombeiros.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39720",
@@ -2197,7 +2316,8 @@
    "Rotas de fuga, localização de extintores, hidrantes, alarmes e quadros de energia"
   ],
   "correta": 4,
-  "explicacao": "Conhecimento prévio da planta e dos sistemas acelera a resposta."
+  "explicacao": "Conhecimento prévio da planta e dos sistemas acelera a resposta.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39721",
@@ -2216,7 +2336,8 @@
   ],
   "correta": 0,
   "explicacao": "Plano prévio evita improvisação e define funções e procedimentos.",
-  "imagem": "imagens/BOM-q39721.png"
+  "imagem": "imagens/BOM-q39721.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39722",
@@ -2234,7 +2355,8 @@
    "Conhecida apenas pela chefia do setor"
   ],
   "correta": 1,
-  "explicacao": "Rota livre e sinalizada é condição básica do abandono seguro."
+  "explicacao": "Rota livre e sinalizada é condição básica do abandono seguro.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39723",
@@ -2252,7 +2374,8 @@
    "No hall de entrada, junto às portas de saída"
   ],
   "correta": 2,
-  "explicacao": "O ponto de encontro permite conferência de pessoas sem expor o grupo ao risco."
+  "explicacao": "O ponto de encontro permite conferência de pessoas sem expor o grupo ao risco.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39724",
@@ -2271,7 +2394,8 @@
   ],
   "correta": 3,
   "explicacao": "Simulado revela falhas de rota, sinalização e coordenação antes da emergência real.",
-  "imagem": "imagens/BOM-q39724.png"
+  "imagem": "imagens/BOM-q39724.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39725",
@@ -2289,7 +2413,8 @@
    "Dar instruções claras e calmas, orientando o fluxo sem correria"
   ],
   "correta": 4,
-  "explicacao": "Comunicação clara e condução firme evitam atropelamentos e decisões perigosas."
+  "explicacao": "Comunicação clara e condução firme evitam atropelamentos e decisões perigosas.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39726",
@@ -2307,7 +2432,8 @@
    "Ser deixadas para sair por último, sem assistência"
   ],
   "correta": 0,
-  "explicacao": "O plano deve prever auxílio, refúgio protegido e comunicação para quem não usa escadas."
+  "explicacao": "O plano deve prever auxílio, refúgio protegido e comunicação para quem não usa escadas.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39727",
@@ -2326,7 +2452,8 @@
   ],
   "correta": 1,
   "explicacao": "Saber quem falta orienta busca e salvamento pelas equipes especializadas.",
-  "imagem": "imagens/BOM-q39727.png"
+  "imagem": "imagens/BOM-q39727.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39728",
@@ -2344,7 +2471,8 @@
    "Antes de qualquer aviso, mesmo com chamas próximas"
   ],
   "correta": 2,
-  "explicacao": "Desligamentos ajudam, mas não podem expor o brigadista nem retardar o abandono."
+  "explicacao": "Desligamentos ajudam, mas não podem expor o brigadista nem retardar o abandono.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39729",
@@ -2362,7 +2490,8 @@
    "A fumaça já tomou todo o ambiente"
   ],
   "correta": 3,
-  "explicacao": "Combate inicial só com segurança, agente correto e possibilidade de recuo."
+  "explicacao": "Combate inicial só com segurança, agente correto e possibilidade de recuo.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39730",
@@ -2381,7 +2510,8 @@
   ],
   "correta": 4,
   "explicacao": "Em hospitais e grandes edificações, evacua-se primeiro o setor afetado e os adjacentes.",
-  "imagem": "imagens/BOM-q39730.png"
+  "imagem": "imagens/BOM-q39730.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39731",
@@ -2399,7 +2529,8 @@
    "Recolher objetos pessoais dos ocupantes"
   ],
   "correta": 0,
-  "explicacao": "Verificação rápida de ambientes evita vítimas esquecidas, respeitando o limite de segurança."
+  "explicacao": "Verificação rápida de ambientes evita vítimas esquecidas, respeitando o limite de segurança.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39732",
@@ -2417,7 +2548,8 @@
    "Assim que a fumaça diminuir visivelmente"
   ],
   "correta": 1,
-  "explicacao": "Retorno prematuro expõe a fumaça residual, reignição e danos estruturais."
+  "explicacao": "Retorno prematuro expõe a fumaça residual, reignição e danos estruturais.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39733",
@@ -2436,7 +2568,8 @@
   ],
   "correta": 2,
   "explicacao": "A brigada apoia com informações e passa a seguir a coordenação dos bombeiros.",
-  "imagem": "imagens/BOM-q39733.png"
+  "imagem": "imagens/BOM-q39733.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39734",
@@ -2454,7 +2587,8 @@
    "Evitar qualquer responsabilização futura automaticamente"
   ],
   "correta": 3,
-  "explicacao": "Registro e análise posterior transformam a experiência em melhoria do plano."
+  "explicacao": "Registro e análise posterior transformam a experiência em melhoria do plano.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39735",
@@ -2472,7 +2606,8 @@
    "Adequado à função, conservado e de conhecimento prévio de uso"
   ],
   "correta": 4,
-  "explicacao": "EPI correto e acessível protege sem atrasar a resposta."
+  "explicacao": "EPI correto e acessível protege sem atrasar a resposta.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39736",
@@ -2491,7 +2626,8 @@
   ],
   "correta": 0,
   "explicacao": "Quem não conhece o prédio depende de orientação ativa da equipe.",
-  "imagem": "imagens/BOM-q39736.png"
+  "imagem": "imagens/BOM-q39736.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39737",
@@ -2509,7 +2645,8 @@
    "Que cada criança escolha sua própria rota"
   ],
   "correta": 1,
-  "explicacao": "Organização por turma e conferência evitam extravio de crianças."
+  "explicacao": "Organização por turma e conferência evitam extravio de crianças.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39738",
@@ -2527,7 +2664,8 @@
    "Descida imediata por escadas sem auxílio"
   ],
   "correta": 2,
-  "explicacao": "Compartimentação e transferência horizontal protegem quem não pode se deslocar sozinho."
+  "explicacao": "Compartimentação e transferência horizontal protegem quem não pode se deslocar sozinho.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39739",
@@ -2546,7 +2684,8 @@
   ],
   "correta": 3,
   "explicacao": "Comunicação rápida coordena varredura, combate e conferência.",
-  "imagem": "imagens/BOM-q39739.png"
+  "imagem": "imagens/BOM-q39739.png",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39740",
@@ -2564,12 +2703,13 @@
    "Investigar com segurança e preparar a evacuação, sem simplesmente ignorar o sinal"
   ],
   "correta": 4,
-  "explicacao": "Todo alarme deve ser tratado como real até verificação segura em contrário."
+  "explicacao": "Todo alarme deve ser tratado como real até verificação segura em contrário.",
+  "termos": "Abandono de Área Brigada"
  },
  {
   "id": "q39741",
-  "materia": "Primeiros Socorros Aplicados",
-  "assunto": "Segurança da cena",
+  "materia": "Primeiros Socorros e APH",
+  "assunto": "Segurança de cena",
   "concursos": [
    "cbc"
   ],
@@ -2582,11 +2722,12 @@
    "A causa jurídica do acidente"
   ],
   "correta": 0,
-  "explicacao": "Cena insegura exige afastamento, isolamento e acionamento de apoio especializado."
+  "explicacao": "Cena insegura exige afastamento, isolamento e acionamento de apoio especializado.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV Segurança da cena"
  },
  {
   "id": "q39742",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Acionamento do socorro",
   "concursos": [
    "cbc"
@@ -2601,12 +2742,13 @@
   ],
   "correta": 1,
   "explicacao": "Acionamento precoce traz suporte avançado enquanto o primeiro atendimento ocorre.",
-  "imagem": "imagens/BOM-q39742.png"
+  "imagem": "imagens/BOM-q39742.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39743",
-  "materia": "Primeiros Socorros Aplicados",
-  "assunto": "RCP em adulto",
+  "materia": "Primeiros Socorros e APH",
+  "assunto": "RCP adulto",
   "concursos": [
    "cbc"
   ],
@@ -2619,11 +2761,12 @@
    "Com pausas longas a cada poucos segundos"
   ],
   "correta": 2,
-  "explicacao": "Compressões eficazes e contínuas mantêm circulação até o suporte avançado."
+  "explicacao": "Compressões eficazes e contínuas mantêm circulação até o suporte avançado.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV RCP em adulto"
  },
  {
   "id": "q39744",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "DEA — uso",
   "concursos": [
    "cbc"
@@ -2637,11 +2780,12 @@
    "Interromper tudo e esperar o aparelho decidir sozinho"
   ],
   "correta": 3,
-  "explicacao": "O DEA orienta o socorrista leigo treinado e analisa o ritmo automaticamente."
+  "explicacao": "O DEA orienta o socorrista leigo treinado e analisa o ritmo automaticamente.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39745",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "DEA — choque",
   "concursos": [
    "cbc"
@@ -2656,11 +2800,12 @@
   ],
   "correta": 4,
   "explicacao": "Contato durante o choque pode ferir o socorrista e prejudicar a análise.",
-  "imagem": "imagens/BOM-q39745.png"
+  "imagem": "imagens/BOM-q39745.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39746",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Engasgo em adulto consciente",
   "concursos": [
    "cbc"
@@ -2674,11 +2819,12 @@
    "Aguardar vários minutos sem intervir"
   ],
   "correta": 0,
-  "explicacao": "Obstrução grave em consciente exige manobra de desobstrução imediata."
+  "explicacao": "Obstrução grave em consciente exige manobra de desobstrução imediata.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39747",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Engasgo com inconsciência",
   "concursos": [
    "cbc"
@@ -2692,11 +2838,12 @@
    "Suspender qualquer atendimento até o médico chegar"
   ],
   "correta": 1,
-  "explicacao": "Inconsciência por obstrução evolui para parada e exige compressões."
+  "explicacao": "Inconsciência por obstrução evolui para parada e exige compressões.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39748",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Queimaduras — resfriamento",
   "concursos": [
    "cbc"
@@ -2711,11 +2858,12 @@
   ],
   "correta": 2,
   "explicacao": "Água corrente reduz a temperatura dos tecidos; produtos caseiros e gelo agravam a lesão.",
-  "imagem": "imagens/BOM-q39748.png"
+  "imagem": "imagens/BOM-q39748.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39749",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Queimaduras — bolhas",
   "concursos": [
    "cbc"
@@ -2729,11 +2877,12 @@
    "Lavar com água sanitária diluída"
   ],
   "correta": 3,
-  "explicacao": "Bolha íntegra protege contra infecção; rompimento aumenta risco e dor."
+  "explicacao": "Bolha íntegra protege contra infecção; rompimento aumenta risco e dor.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39750",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Queimadura elétrica",
   "concursos": [
    "cbc"
@@ -2747,11 +2896,12 @@
    "Desligar a energia ou afastar a fonte com material isolante, sem tocar na vítima"
   ],
   "correta": 4,
-  "explicacao": "Contato direto transfere a corrente ao socorrista; a fonte precisa ser neutralizada."
+  "explicacao": "Contato direto transfere a corrente ao socorrista; a fonte precisa ser neutralizada.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39751",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Intoxicação por fumaça",
   "concursos": [
    "cbc"
@@ -2766,11 +2916,12 @@
   ],
   "correta": 0,
   "explicacao": "Lesões por inalação podem piorar tardiamente e exigem avaliação médica.",
-  "imagem": "imagens/BOM-q39751.png"
+  "imagem": "imagens/BOM-q39751.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39752",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Monóxido de carbono",
   "concursos": [
    "cbc"
@@ -2784,11 +2935,12 @@
    "Não atravessa as vias aéreas humanas"
   ],
   "correta": 1,
-  "explicacao": "Sem odor nem cor, o CO intoxica sem aviso e exige ventilação e socorro."
+  "explicacao": "Sem odor nem cor, o CO intoxica sem aviso e exige ventilação e socorro.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39753",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Dor torácica",
   "concursos": [
    "cbc"
@@ -2802,11 +2954,12 @@
    "Fazer exercício leve para testar o coração"
   ],
   "correta": 2,
-  "explicacao": "Dor torácica pode indicar infarto; esforço aumenta o risco e o tempo é decisivo."
+  "explicacao": "Dor torácica pode indicar infarto; esforço aumenta o risco e o tempo é decisivo.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39754",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Sinais de AVC",
   "concursos": [
    "cbc"
@@ -2821,11 +2974,12 @@
   ],
   "correta": 3,
   "explicacao": "Reconhecimento rápido do AVC permite tratamento dentro da janela terapêutica.",
-  "imagem": "imagens/BOM-q39754.png"
+  "imagem": "imagens/BOM-q39754.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39755",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Convulsão",
   "concursos": [
    "cbc"
@@ -2839,11 +2993,12 @@
    "Proteger a cabeça, afastar objetos e não colocar nada na boca da vítima"
   ],
   "correta": 4,
-  "explicacao": "Não se introduz objetos na boca; protege-se de traumas e aguarda-se o fim da crise."
+  "explicacao": "Não se introduz objetos na boca; protege-se de traumas e aguarda-se o fim da crise.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39756",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Hemorragia externa",
   "concursos": [
    "cbc"
@@ -2857,11 +3012,12 @@
    "Aplicação de pó caseiro sobre a ferida"
   ],
   "correta": 0,
-  "explicacao": "Compressão direta é a medida inicial mais eficaz contra hemorragia externa."
+  "explicacao": "Compressão direta é a medida inicial mais eficaz contra hemorragia externa.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39757",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Objeto cravado",
   "concursos": [
    "cbc"
@@ -2876,11 +3032,12 @@
   ],
   "correta": 1,
   "explicacao": "Retirar objeto cravado pode liberar sangramento grave controlado por ele.",
-  "imagem": "imagens/BOM-q39757.png"
+  "imagem": "imagens/BOM-q39757.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39758",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Fraturas",
   "concursos": [
    "cbc"
@@ -2894,11 +3051,12 @@
    "Movimentar repetidamente para avaliar a dor"
   ],
   "correta": 2,
-  "explicacao": "Imobilização reduz dor e evita agravar lesões de vasos e nervos."
+  "explicacao": "Imobilização reduz dor e evita agravar lesões de vasos e nervos.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39759",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma de coluna",
   "concursos": [
    "cbc"
@@ -2912,11 +3070,12 @@
    "Virada de bruços para aliviar a dor"
   ],
   "correta": 3,
-  "explicacao": "Movimentação inadequada pode agravar lesão medular."
+  "explicacao": "Movimentação inadequada pode agravar lesão medular.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39760",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Hipoglicemia",
   "concursos": [
    "cbc"
@@ -2931,11 +3090,12 @@
   ],
   "correta": 4,
   "explicacao": "Glicose oral rápida corrige hipoglicemia em quem está consciente e engole bem.",
-  "imagem": "imagens/BOM-q39760.png"
+  "imagem": "imagens/BOM-q39760.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39761",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Desmaio",
   "concursos": [
    "cbc"
@@ -2949,11 +3109,12 @@
    "Ser colocada em pé e sacudida pelos ombros"
   ],
   "correta": 0,
-  "explicacao": "Recuperação gradual e avaliação da causa evitam nova queda e lesão."
+  "explicacao": "Recuperação gradual e avaliação da causa evitam nova queda e lesão.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39762",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Sinais de choque",
   "concursos": [
    "cbc"
@@ -2967,11 +3128,12 @@
    "Alta imediata se a vítima conseguir falar"
   ],
   "correta": 1,
-  "explicacao": "Choque indica falha circulatória grave e risco de morte."
+  "explicacao": "Choque indica falha circulatória grave e risco de morte.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39763",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Insolação",
   "concursos": [
    "cbc"
@@ -2986,11 +3148,12 @@
   ],
   "correta": 2,
   "explicacao": "Resfriamento rápido e socorro são decisivos na insolação grave.",
-  "imagem": "imagens/BOM-q39763.png"
+  "imagem": "imagens/BOM-q39763.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39764",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Múltiplas vítimas",
   "concursos": [
    "cbc"
@@ -3004,12 +3167,13 @@
    "Transportar todos ao mesmo tempo sem avaliação"
   ],
   "correta": 3,
-  "explicacao": "Triagem organiza recursos limitados para salvar o maior número possível."
+  "explicacao": "Triagem organiza recursos limitados para salvar o maior número possível.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39765",
-  "materia": "Primeiros Socorros Aplicados",
-  "assunto": "RCP em criança",
+  "materia": "Primeiros Socorros e APH",
+  "assunto": "RCP criança",
   "concursos": [
    "cbc"
   ],
@@ -3022,12 +3186,13 @@
    "As compressões são adaptadas ao tamanho do tórax, com técnica proporcional"
   ],
   "correta": 4,
-  "explicacao": "Técnica e força devem ser proporcionais ao tamanho da criança, sem atrasar o socorro."
+  "explicacao": "Técnica e força devem ser proporcionais ao tamanho da criança, sem atrasar o socorro.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV RCP em criança"
  },
  {
   "id": "q39766",
-  "materia": "Primeiros Socorros Aplicados",
-  "assunto": "Segurança da cena",
+  "materia": "Primeiros Socorros e APH",
+  "assunto": "Segurança de cena",
   "concursos": [
    "cbc"
   ],
@@ -3041,11 +3206,12 @@
   ],
   "correta": 0,
   "explicacao": "Cena insegura exige afastamento, isolamento e acionamento de apoio especializado.",
-  "imagem": "imagens/BOM-q39766.png"
+  "imagem": "imagens/BOM-q39766.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV Segurança da cena"
  },
  {
   "id": "q39767",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Acionamento do socorro",
   "concursos": [
    "cbc"
@@ -3059,12 +3225,13 @@
    "Apenas a administração do condomínio"
   ],
   "correta": 1,
-  "explicacao": "Acionamento precoce traz suporte avançado enquanto o primeiro atendimento ocorre."
+  "explicacao": "Acionamento precoce traz suporte avançado enquanto o primeiro atendimento ocorre.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39768",
-  "materia": "Primeiros Socorros Aplicados",
-  "assunto": "RCP em adulto",
+  "materia": "Primeiros Socorros e APH",
+  "assunto": "RCP adulto",
   "concursos": [
    "cbc"
   ],
@@ -3077,11 +3244,12 @@
    "Sobre o abdômen, com ritmo lento"
   ],
   "correta": 2,
-  "explicacao": "Compressões eficazes e contínuas mantêm circulação até o suporte avançado."
+  "explicacao": "Compressões eficazes e contínuas mantêm circulação até o suporte avançado.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV RCP em adulto"
  },
  {
   "id": "q39769",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "DEA — uso",
   "concursos": [
    "cbc"
@@ -3096,11 +3264,12 @@
   ],
   "correta": 3,
   "explicacao": "O DEA orienta o socorrista leigo treinado e analisa o ritmo automaticamente.",
-  "imagem": "imagens/BOM-q39769.png"
+  "imagem": "imagens/BOM-q39769.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39770",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "DEA — choque",
   "concursos": [
    "cbc"
@@ -3114,11 +3283,12 @@
    "Afastar-se e não tocar na vítima"
   ],
   "correta": 4,
-  "explicacao": "Contato durante o choque pode ferir o socorrista e prejudicar a análise."
+  "explicacao": "Contato durante o choque pode ferir o socorrista e prejudicar a análise.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39771",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Engasgo em adulto consciente",
   "concursos": [
    "cbc"
@@ -3132,11 +3302,12 @@
    "Grandes goles de água para empurrar o objeto"
   ],
   "correta": 0,
-  "explicacao": "Obstrução grave em consciente exige manobra de desobstrução imediata."
+  "explicacao": "Obstrução grave em consciente exige manobra de desobstrução imediata.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39772",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Engasgo com inconsciência",
   "concursos": [
    "cbc"
@@ -3151,11 +3322,12 @@
   ],
   "correta": 1,
   "explicacao": "Inconsciência por obstrução evolui para parada e exige compressões.",
-  "imagem": "imagens/BOM-q39772.png"
+  "imagem": "imagens/BOM-q39772.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39773",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Queimaduras — resfriamento",
   "concursos": [
    "cbc"
@@ -3169,11 +3341,12 @@
    "Aplicar pasta de dente ou manteiga sobre a lesão"
   ],
   "correta": 2,
-  "explicacao": "Água corrente reduz a temperatura dos tecidos; produtos caseiros e gelo agravam a lesão."
+  "explicacao": "Água corrente reduz a temperatura dos tecidos; produtos caseiros e gelo agravam a lesão.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39774",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Queimaduras — bolhas",
   "concursos": [
    "cbc"
@@ -3187,11 +3360,12 @@
    "Estourá-las com agulha não estéril"
   ],
   "correta": 3,
-  "explicacao": "Bolha íntegra protege contra infecção; rompimento aumenta risco e dor."
+  "explicacao": "Bolha íntegra protege contra infecção; rompimento aumenta risco e dor.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39775",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Queimadura elétrica",
   "concursos": [
    "cbc"
@@ -3206,11 +3380,12 @@
   ],
   "correta": 4,
   "explicacao": "Contato direto transfere a corrente ao socorrista; a fonte precisa ser neutralizada.",
-  "imagem": "imagens/BOM-q39775.png"
+  "imagem": "imagens/BOM-q39775.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39776",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Intoxicação por fumaça",
   "concursos": [
    "cbc"
@@ -3224,11 +3399,12 @@
    "Liberada imediatamente se conseguir falar"
   ],
   "correta": 0,
-  "explicacao": "Lesões por inalação podem piorar tardiamente e exigem avaliação médica."
+  "explicacao": "Lesões por inalação podem piorar tardiamente e exigem avaliação médica.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39777",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Monóxido de carbono",
   "concursos": [
    "cbc"
@@ -3242,11 +3418,12 @@
    "Tem cheiro forte que sempre alerta as vítimas"
   ],
   "correta": 1,
-  "explicacao": "Sem odor nem cor, o CO intoxica sem aviso e exige ventilação e socorro."
+  "explicacao": "Sem odor nem cor, o CO intoxica sem aviso e exige ventilação e socorro.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39778",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Dor torácica",
   "concursos": [
    "cbc"
@@ -3261,11 +3438,12 @@
   ],
   "correta": 2,
   "explicacao": "Dor torácica pode indicar infarto; esforço aumenta o risco e o tempo é decisivo.",
-  "imagem": "imagens/BOM-q39778.png"
+  "imagem": "imagens/BOM-q39778.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39779",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Sinais de AVC",
   "concursos": [
    "cbc"
@@ -3279,11 +3457,12 @@
    "Febre alta e manchas vermelhas na pele"
   ],
   "correta": 3,
-  "explicacao": "Reconhecimento rápido do AVC permite tratamento dentro da janela terapêutica."
+  "explicacao": "Reconhecimento rápido do AVC permite tratamento dentro da janela terapêutica.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39780",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Convulsão",
   "concursos": [
    "cbc"
@@ -3297,11 +3476,12 @@
    "Proteger a cabeça, afastar objetos e não colocar nada na boca da vítima"
   ],
   "correta": 4,
-  "explicacao": "Não se introduz objetos na boca; protege-se de traumas e aguarda-se o fim da crise."
+  "explicacao": "Não se introduz objetos na boca; protege-se de traumas e aguarda-se o fim da crise.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39781",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Hemorragia externa",
   "concursos": [
    "cbc"
@@ -3316,11 +3496,12 @@
   ],
   "correta": 0,
   "explicacao": "Compressão direta é a medida inicial mais eficaz contra hemorragia externa.",
-  "imagem": "imagens/BOM-q39781.png"
+  "imagem": "imagens/BOM-q39781.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39782",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Objeto cravado",
   "concursos": [
    "cbc"
@@ -3334,11 +3515,12 @@
    "Retirado rapidamente para facilitar o curativo"
   ],
   "correta": 1,
-  "explicacao": "Retirar objeto cravado pode liberar sangramento grave controlado por ele."
+  "explicacao": "Retirar objeto cravado pode liberar sangramento grave controlado por ele.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39783",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Fraturas",
   "concursos": [
    "cbc"
@@ -3352,11 +3534,12 @@
    "Colocar o osso no lugar puxando o membro"
   ],
   "correta": 2,
-  "explicacao": "Imobilização reduz dor e evita agravar lesões de vasos e nervos."
+  "explicacao": "Imobilização reduz dor e evita agravar lesões de vasos e nervos.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39784",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma de coluna",
   "concursos": [
    "cbc"
@@ -3371,11 +3554,12 @@
   ],
   "correta": 3,
   "explicacao": "Movimentação inadequada pode agravar lesão medular.",
-  "imagem": "imagens/BOM-q39784.png"
+  "imagem": "imagens/BOM-q39784.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39785",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Hipoglicemia",
   "concursos": [
    "cbc"
@@ -3389,11 +3573,12 @@
    "Açúcar de absorção rápida por via oral, se conseguir engolir com segurança"
   ],
   "correta": 4,
-  "explicacao": "Glicose oral rápida corrige hipoglicemia em quem está consciente e engole bem."
+  "explicacao": "Glicose oral rápida corrige hipoglicemia em quem está consciente e engole bem.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39786",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Desmaio",
   "concursos": [
    "cbc"
@@ -3407,11 +3592,12 @@
    "Levantar-se correndo para retomar atividades"
   ],
   "correta": 0,
-  "explicacao": "Recuperação gradual e avaliação da causa evitam nova queda e lesão."
+  "explicacao": "Recuperação gradual e avaliação da causa evitam nova queda e lesão.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39787",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Sinais de choque",
   "concursos": [
    "cbc"
@@ -3426,11 +3612,12 @@
   ],
   "correta": 1,
   "explicacao": "Choque indica falha circulatória grave e risco de morte.",
-  "imagem": "imagens/BOM-q39787.png"
+  "imagem": "imagens/BOM-q39787.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39788",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Insolação",
   "concursos": [
    "cbc"
@@ -3444,11 +3631,12 @@
    "Cobri-la com cobertores para suar mais"
   ],
   "correta": 2,
-  "explicacao": "Resfriamento rápido e socorro são decisivos na insolação grave."
+  "explicacao": "Resfriamento rápido e socorro são decisivos na insolação grave.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39789",
-  "materia": "Primeiros Socorros Aplicados",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Múltiplas vítimas",
   "concursos": [
    "cbc"
@@ -3462,12 +3650,13 @@
    "Atender primeiro quem gritar mais alto"
   ],
   "correta": 3,
-  "explicacao": "Triagem organiza recursos limitados para salvar o maior número possível."
+  "explicacao": "Triagem organiza recursos limitados para salvar o maior número possível.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q39790",
-  "materia": "Primeiros Socorros Aplicados",
-  "assunto": "RCP em criança",
+  "materia": "Primeiros Socorros e APH",
+  "assunto": "RCP criança",
   "concursos": [
    "cbc"
   ],
@@ -3481,7 +3670,8 @@
   ],
   "correta": 4,
   "explicacao": "Técnica e força devem ser proporcionais ao tamanho da criança, sem atrasar o socorro.",
-  "imagem": "imagens/BOM-q39790.png"
+  "imagem": "imagens/BOM-q39790.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV RCP em criança"
  },
  {
   "id": "q39791",
@@ -3499,7 +3689,8 @@
    "De forma uniforme, sem risco de concentração"
   ],
   "correta": 0,
-  "explicacao": "GLP é mais denso que o ar e se acumula em fossos, ralos e partes baixas."
+  "explicacao": "GLP é mais denso que o ar e se acumula em fossos, ralos e partes baixas.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39792",
@@ -3517,7 +3708,8 @@
    "Fechar todas as janelas para conter o gás"
   ],
   "correta": 1,
-  "explicacao": "Faíscas elétricas podem inflamar a mistura de GLP com ar."
+  "explicacao": "Faíscas elétricas podem inflamar a mistura de GLP com ar.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39793",
@@ -3536,7 +3728,8 @@
   ],
   "correta": 2,
   "explicacao": "Interromper a fonte é essencial, desde que sem exposição indevida.",
-  "imagem": "imagens/BOM-q39793.png"
+  "imagem": "imagens/BOM-q39793.png",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39794",
@@ -3554,7 +3747,8 @@
    "Empilhados sem qualquer fixação em corredor de fuga"
   ],
   "correta": 3,
-  "explicacao": "Ventilação, distância de ignição e posição vertical reduzem risco de vazamento e incêndio."
+  "explicacao": "Ventilação, distância de ignição e posição vertical reduzem risco de vazamento e incêndio.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39795",
@@ -3572,7 +3766,8 @@
    "Na posição vertical, sobre superfície firme"
   ],
   "correta": 4,
-  "explicacao": "Posição vertical garante funcionamento correto da válvula e do regulador."
+  "explicacao": "Posição vertical garante funcionamento correto da válvula e do regulador.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39796",
@@ -3591,7 +3786,8 @@
   ],
   "correta": 0,
   "explicacao": "Componentes vencidos ou improvisados são causa frequente de vazamentos.",
-  "imagem": "imagens/BOM-q39796.png"
+  "imagem": "imagens/BOM-q39796.png",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39797",
@@ -3609,7 +3805,8 @@
    "Apertar a conexão até parar o chiado, sem testar"
   ],
   "correta": 1,
-  "explicacao": "Espuma de sabão revela vazamento sem fonte de ignição."
+  "explicacao": "Espuma de sabão revela vazamento sem fonte de ignição.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39798",
@@ -3627,7 +3824,8 @@
    "Não exigirem ventilação no armazenamento"
   ],
   "correta": 2,
-  "explicacao": "Vapores inflamáveis, e não só o líquido, são o principal risco de ignição."
+  "explicacao": "Vapores inflamáveis, e não só o líquido, são o principal risco de ignição.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39799",
@@ -3646,7 +3844,8 @@
   ],
   "correta": 3,
   "explicacao": "Ventilação dilui vapores, contenção limita derrame e ignição deve ficar longe.",
-  "imagem": "imagens/BOM-q39799.png"
+  "imagem": "imagens/BOM-q39799.png",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39800",
@@ -3664,7 +3863,8 @@
    "Isolar a área, eliminar fontes de ignição e conter o produto sem espalhá-lo"
   ],
   "correta": 4,
-  "explicacao": "Água pode espalhar inflamável; isolamento e contenção vêm primeiro."
+  "explicacao": "Água pode espalhar inflamável; isolamento e contenção vêm primeiro.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39801",
@@ -3682,7 +3882,8 @@
    "Servir apenas como documento comercial de venda"
   ],
   "correta": 0,
-  "explicacao": "A ficha de segurança orienta prevenção e resposta a vazamentos e exposição."
+  "explicacao": "A ficha de segurança orienta prevenção e resposta a vazamentos e exposição.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39802",
@@ -3701,7 +3902,8 @@
   ],
   "correta": 1,
   "explicacao": "Sinalização de risco orienta armazenamento, transporte e resposta inicial.",
-  "imagem": "imagens/BOM-q39802.png"
+  "imagem": "imagens/BOM-q39802.png",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39803",
@@ -3719,7 +3921,8 @@
    "Armazenados junto a alimentos e medicamentos"
   ],
   "correta": 2,
-  "explicacao": "Separação de incompatíveis evita reações que geram calor, gases ou explosão."
+  "explicacao": "Separação de incompatíveis evita reações que geram calor, gases ou explosão.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39804",
@@ -3737,7 +3940,8 @@
    "Dispensar o uso de recipientes apropriados"
   ],
   "correta": 3,
-  "explicacao": "Faísca estática é fonte de ignição clássica em transferência de inflamáveis."
+  "explicacao": "Faísca estática é fonte de ignição clássica em transferência de inflamáveis.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39805",
@@ -3756,7 +3960,8 @@
   ],
   "correta": 4,
   "explicacao": "A densidade em relação ao ar define onde o gás se concentra e onde ventilar.",
-  "imagem": "imagens/BOM-q39805.png"
+  "imagem": "imagens/BOM-q39805.png",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39806",
@@ -3774,7 +3979,8 @@
    "Tentar soldar a tubulação com o gás vazando"
   ],
   "correta": 0,
-  "explicacao": "Grande vazamento exige isolamento, evacuação e equipe especializada."
+  "explicacao": "Grande vazamento exige isolamento, evacuação e equipe especializada.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39807",
@@ -3792,7 +3998,8 @@
    "O gás se transforma em líquido inflamável no piso"
   ],
   "correta": 1,
-  "explicacao": "Sem interromper a fonte, apagar a chama cria risco maior de explosão."
+  "explicacao": "Sem interromper a fonte, apagar a chama cria risco maior de explosão.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39808",
@@ -3811,7 +4018,8 @@
   ],
   "correta": 2,
   "explicacao": "EPI inadequado expõe a queimaduras químicas e intoxicação.",
-  "imagem": "imagens/BOM-q39808.png"
+  "imagem": "imagens/BOM-q39808.png",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39809",
@@ -3829,7 +4037,8 @@
    "Substituídos por velas em caso de falta de energia"
   ],
   "correta": 3,
-  "explicacao": "Equipamentos para áreas classificadas reduzem fontes de ignição."
+  "explicacao": "Equipamentos para áreas classificadas reduzem fontes de ignição.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39810",
@@ -3847,7 +4056,8 @@
    "Na vertical, fixados e com proteção da válvula, sem rolar pelo chão"
   ],
   "correta": 4,
-  "explicacao": "Fixação e proteção da válvula evitam queda, dano e vazamento."
+  "explicacao": "Fixação e proteção da válvula evitam queda, dano e vazamento.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39811",
@@ -3866,7 +4076,8 @@
   ],
   "correta": 0,
   "explicacao": "GLP é mais denso que o ar e se acumula em fossos, ralos e partes baixas.",
-  "imagem": "imagens/BOM-q39811.png"
+  "imagem": "imagens/BOM-q39811.png",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39812",
@@ -3884,7 +4095,8 @@
    "Acender a luz para procurar o vazamento"
   ],
   "correta": 1,
-  "explicacao": "Faíscas elétricas podem inflamar a mistura de GLP com ar."
+  "explicacao": "Faíscas elétricas podem inflamar a mistura de GLP com ar.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39813",
@@ -3902,7 +4114,8 @@
    "Somente depois de acender o fogão para consumir o gás"
   ],
   "correta": 2,
-  "explicacao": "Interromper a fonte é essencial, desde que sem exposição indevida."
+  "explicacao": "Interromper a fonte é essencial, desde que sem exposição indevida.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39814",
@@ -3921,7 +4134,8 @@
   ],
   "correta": 3,
   "explicacao": "Ventilação, distância de ignição e posição vertical reduzem risco de vazamento e incêndio.",
-  "imagem": "imagens/BOM-q39814.png"
+  "imagem": "imagens/BOM-q39814.png",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39815",
@@ -3939,7 +4153,8 @@
    "Na posição vertical, sobre superfície firme"
   ],
   "correta": 4,
-  "explicacao": "Posição vertical garante funcionamento correto da válvula e do regulador."
+  "explicacao": "Posição vertical garante funcionamento correto da válvula e do regulador.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39816",
@@ -3957,7 +4172,8 @@
    "Reaproveitados indefinidamente, mesmo ressecados"
   ],
   "correta": 0,
-  "explicacao": "Componentes vencidos ou improvisados são causa frequente de vazamentos."
+  "explicacao": "Componentes vencidos ou improvisados são causa frequente de vazamentos.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39817",
@@ -3976,7 +4192,8 @@
   ],
   "correta": 1,
   "explicacao": "Espuma de sabão revela vazamento sem fonte de ignição.",
-  "imagem": "imagens/BOM-q39817.png"
+  "imagem": "imagens/BOM-q39817.png",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39818",
@@ -3994,7 +4211,8 @@
    "Serem impossíveis de inflamar sem aquecimento extremo"
   ],
   "correta": 2,
-  "explicacao": "Vapores inflamáveis, e não só o líquido, são o principal risco de ignição."
+  "explicacao": "Vapores inflamáveis, e não só o líquido, são o principal risco de ignição.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39819",
@@ -4012,7 +4230,8 @@
    "Caixas de papelão empilhadas junto aos tambores"
   ],
   "correta": 3,
-  "explicacao": "Ventilação dilui vapores, contenção limita derrame e ignição deve ficar longe."
+  "explicacao": "Ventilação dilui vapores, contenção limita derrame e ignição deve ficar longe.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39820",
@@ -4031,7 +4250,8 @@
   ],
   "correta": 4,
   "explicacao": "Água pode espalhar inflamável; isolamento e contenção vêm primeiro.",
-  "imagem": "imagens/BOM-q39820.png"
+  "imagem": "imagens/BOM-q39820.png",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39821",
@@ -4049,7 +4269,8 @@
    "Substituir o rótulo e a sinalização do recipiente"
   ],
   "correta": 0,
-  "explicacao": "A ficha de segurança orienta prevenção e resposta a vazamentos e exposição."
+  "explicacao": "A ficha de segurança orienta prevenção e resposta a vazamentos e exposição.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39822",
@@ -4067,7 +4288,8 @@
    "Saber o preço de venda do produto"
   ],
   "correta": 1,
-  "explicacao": "Sinalização de risco orienta armazenamento, transporte e resposta inicial."
+  "explicacao": "Sinalização de risco orienta armazenamento, transporte e resposta inicial.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39823",
@@ -4086,7 +4308,8 @@
   ],
   "correta": 2,
   "explicacao": "Separação de incompatíveis evita reações que geram calor, gases ou explosão.",
-  "imagem": "imagens/BOM-q39823.png"
+  "imagem": "imagens/BOM-q39823.png",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39824",
@@ -4104,7 +4327,8 @@
    "Aquecer o líquido durante a transferência"
   ],
   "correta": 3,
-  "explicacao": "Faísca estática é fonte de ignição clássica em transferência de inflamáveis."
+  "explicacao": "Faísca estática é fonte de ignição clássica em transferência de inflamáveis.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39825",
@@ -4122,7 +4346,8 @@
    "Subir e acumular-se nas partes altas, por ser mais leve que o ar"
   ],
   "correta": 4,
-  "explicacao": "A densidade em relação ao ar define onde o gás se concentra e onde ventilar."
+  "explicacao": "A densidade em relação ao ar define onde o gás se concentra e onde ventilar.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39826",
@@ -4141,7 +4366,8 @@
   ],
   "correta": 0,
   "explicacao": "Grande vazamento exige isolamento, evacuação e equipe especializada.",
-  "imagem": "imagens/BOM-q39826.png"
+  "imagem": "imagens/BOM-q39826.png",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39827",
@@ -4159,7 +4385,8 @@
    "A chama de gás nunca pode ser apagada em hipótese alguma"
   ],
   "correta": 1,
-  "explicacao": "Sem interromper a fonte, apagar a chama cria risco maior de explosão."
+  "explicacao": "Sem interromper a fonte, apagar a chama cria risco maior de explosão.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39828",
@@ -4177,7 +4404,8 @@
    "Trabalhar de chinelos e sem luvas para ter agilidade"
   ],
   "correta": 2,
-  "explicacao": "EPI inadequado expõe a queimaduras químicas e intoxicação."
+  "explicacao": "EPI inadequado expõe a queimaduras químicas e intoxicação.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39829",
@@ -4196,7 +4424,8 @@
   ],
   "correta": 3,
   "explicacao": "Equipamentos para áreas classificadas reduzem fontes de ignição.",
-  "imagem": "imagens/BOM-q39829.png"
+  "imagem": "imagens/BOM-q39829.png",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39830",
@@ -4214,7 +4443,8 @@
    "Na vertical, fixados e com proteção da válvula, sem rolar pelo chão"
   ],
   "correta": 4,
-  "explicacao": "Fixação e proteção da válvula evitam queda, dano e vazamento."
+  "explicacao": "Fixação e proteção da válvula evitam queda, dano e vazamento.",
+  "termos": "GLP Inflamáveis Produtos Perigosos"
  },
  {
   "id": "q39831",
@@ -4232,7 +4462,8 @@
    "O Estatuto do Desarmamento"
   ],
   "correta": 0,
-  "explicacao": "A lei federal de 2009 regulamenta a profissão de bombeiro civil."
+  "explicacao": "A lei federal de 2009 regulamenta a profissão de bombeiro civil.",
+  "termos": ""
  },
  {
   "id": "q39832",
@@ -4251,7 +4482,8 @@
   ],
   "correta": 1,
   "explicacao": "A definição legal centra-se em prevenção, combate inicial e socorro em locais de atuação.",
-  "imagem": "imagens/BOM-q39832.png"
+  "imagem": "imagens/BOM-q39832.png",
+  "termos": ""
  },
  {
   "id": "q39833",
@@ -4269,12 +4501,13 @@
    "Voluntário, contratado e concursado"
   ],
   "correta": 2,
-  "explicacao": "A lei prevê três níveis: básico, líder e mestre."
+  "explicacao": "A lei prevê três níveis: básico, líder e mestre.",
+  "termos": ""
  },
  {
   "id": "q39834",
   "materia": "Legislação do Bombeiro Civil",
-  "assunto": "Bombeiro civil básico",
+  "assunto": "Bombeiro civil",
   "concursos": [
    "cbc"
   ],
@@ -4287,7 +4520,8 @@
    "Exercer apenas funções administrativas"
   ],
   "correta": 3,
-  "explicacao": "O nível básico exige formação própria e escolaridade mínima legal."
+  "explicacao": "O nível básico exige formação própria e escolaridade mínima legal.",
+  "termos": "Bombeiro civil básico"
  },
  {
   "id": "q39835",
@@ -4306,7 +4540,8 @@
   ],
   "correta": 4,
   "explicacao": "O líder possui formação técnica e responsabilidade de chefia de equipe.",
-  "imagem": "imagens/BOM-q39835.png"
+  "imagem": "imagens/BOM-q39835.png",
+  "termos": ""
  },
  {
   "id": "q39836",
@@ -4324,7 +4559,8 @@
    "Registro como policial civil"
   ],
   "correta": 0,
-  "explicacao": "O nível mestre é o mais elevado, com formação superior e especialização."
+  "explicacao": "O nível mestre é o mais elevado, com formação superior e especialização.",
+  "termos": ""
  },
  {
   "id": "q39837",
@@ -4342,7 +4578,8 @@
    "Horário livre, definido apenas pelo empregador"
   ],
   "correta": 1,
-  "explicacao": "A lei estabelece a escala de 12x36 para o bombeiro civil."
+  "explicacao": "A lei estabelece a escala de 12x36 para o bombeiro civil.",
+  "termos": ""
  },
  {
   "id": "q39838",
@@ -4361,7 +4598,8 @@
   ],
   "correta": 2,
   "explicacao": "A lei assegura adicional de periculosidade, além de outros direitos.",
-  "imagem": "imagens/BOM-q39838.png"
+  "imagem": "imagens/BOM-q39838.png",
+  "termos": ""
  },
  {
   "id": "q39839",
@@ -4379,7 +4617,8 @@
    "Só são exigidos em indústrias químicas"
   ],
   "correta": 3,
-  "explicacao": "Uniforme especial e EPI são obrigação do empregador."
+  "explicacao": "Uniforme especial e EPI são obrigação do empregador.",
+  "termos": ""
  },
  {
   "id": "q39840",
@@ -4397,7 +4636,8 @@
    "Seguro de vida custeado pelo empregador"
   ],
   "correta": 4,
-  "explicacao": "Seguro de vida é direito expresso do bombeiro civil."
+  "explicacao": "Seguro de vida é direito expresso do bombeiro civil.",
+  "termos": ""
  },
  {
   "id": "q39841",
@@ -4416,7 +4656,8 @@
   ],
   "correta": 0,
   "explicacao": "Atualização periódica mantém o profissional apto às técnicas vigentes.",
-  "imagem": "imagens/BOM-q39841.png"
+  "imagem": "imagens/BOM-q39841.png",
+  "termos": ""
  },
  {
   "id": "q39842",
@@ -4434,7 +4675,8 @@
    "Pode impedir a entrada das viaturas militares"
   ],
   "correta": 1,
-  "explicacao": "Em ação conjunta, a coordenação é do Corpo de Bombeiros Militar."
+  "explicacao": "Em ação conjunta, a coordenação é do Corpo de Bombeiros Militar.",
+  "termos": ""
  },
  {
   "id": "q39843",
@@ -4452,7 +4694,8 @@
    "O brigadista comanda o Corpo de Bombeiros Militar"
   ],
   "correta": 2,
-  "explicacao": "Brigada é função acumulada por ocupantes; bombeiro civil é profissão regulamentada."
+  "explicacao": "Brigada é função acumulada por ocupantes; bombeiro civil é profissão regulamentada.",
+  "termos": ""
  },
  {
   "id": "q39844",
@@ -4471,7 +4714,8 @@
   ],
   "correta": 3,
   "explicacao": "Prevenção inclui inspeção de sistemas, rotas e orientação de pessoas.",
-  "imagem": "imagens/BOM-q39844.png"
+  "imagem": "imagens/BOM-q39844.png",
+  "termos": ""
  },
  {
   "id": "q39845",
@@ -4489,7 +4733,8 @@
    "De normas estaduais/municipais conforme risco, ocupação e público"
   ],
   "correta": 4,
-  "explicacao": "Leis locais definem onde a presença do bombeiro civil é exigida."
+  "explicacao": "Leis locais definem onde a presença do bombeiro civil é exigida.",
+  "termos": ""
  },
  {
   "id": "q39846",
@@ -4507,7 +4752,8 @@
    "A criação dos Corpos de Bombeiros Militares estaduais"
   ],
   "correta": 0,
-  "explicacao": "A lei federal de 2009 regulamenta a profissão de bombeiro civil."
+  "explicacao": "A lei federal de 2009 regulamenta a profissão de bombeiro civil.",
+  "termos": ""
  },
  {
   "id": "q39847",
@@ -4526,7 +4772,8 @@
   ],
   "correta": 1,
   "explicacao": "A definição legal centra-se em prevenção, combate inicial e socorro em locais de atuação.",
-  "imagem": "imagens/BOM-q39847.png"
+  "imagem": "imagens/BOM-q39847.png",
+  "termos": ""
  },
  {
   "id": "q39848",
@@ -4544,12 +4791,13 @@
    "Soldado, cabo e sargento"
   ],
   "correta": 2,
-  "explicacao": "A lei prevê três níveis: básico, líder e mestre."
+  "explicacao": "A lei prevê três níveis: básico, líder e mestre.",
+  "termos": ""
  },
  {
   "id": "q39849",
   "materia": "Legislação do Bombeiro Civil",
-  "assunto": "Bombeiro civil básico",
+  "assunto": "Bombeiro civil",
   "concursos": [
    "cbc"
   ],
@@ -4562,7 +4810,8 @@
    "Curso superior de engenharia com especialização"
   ],
   "correta": 3,
-  "explicacao": "O nível básico exige formação própria e escolaridade mínima legal."
+  "explicacao": "O nível básico exige formação própria e escolaridade mínima legal.",
+  "termos": "Bombeiro civil básico"
  },
  {
   "id": "q39850",
@@ -4581,7 +4830,8 @@
   ],
   "correta": 4,
   "explicacao": "O líder possui formação técnica e responsabilidade de chefia de equipe.",
-  "imagem": "imagens/BOM-q39850.png"
+  "imagem": "imagens/BOM-q39850.png",
+  "termos": ""
  },
  {
   "id": "q39851",
@@ -4599,7 +4849,8 @@
    "Apenas ensino fundamental e curso básico"
   ],
   "correta": 0,
-  "explicacao": "O nível mestre é o mais elevado, com formação superior e especialização."
+  "explicacao": "O nível mestre é o mais elevado, com formação superior e especialização.",
+  "termos": ""
  },
  {
   "id": "q39852",
@@ -4617,7 +4868,8 @@
    "8 horas diárias, de segunda a sexta, sem plantões"
   ],
   "correta": 1,
-  "explicacao": "A lei estabelece a escala de 12x36 para o bombeiro civil."
+  "explicacao": "A lei estabelece a escala de 12x36 para o bombeiro civil.",
+  "termos": ""
  },
  {
   "id": "q39853",
@@ -4636,7 +4888,8 @@
   ],
   "correta": 2,
   "explicacao": "A lei assegura adicional de periculosidade, além de outros direitos.",
-  "imagem": "imagens/BOM-q39853.png"
+  "imagem": "imagens/BOM-q39853.png",
+  "termos": ""
  },
  {
   "id": "q39854",
@@ -4654,7 +4907,8 @@
    "Devem ser comprados pelo próprio profissional"
   ],
   "correta": 3,
-  "explicacao": "Uniforme especial e EPI são obrigação do empregador."
+  "explicacao": "Uniforme especial e EPI são obrigação do empregador.",
+  "termos": ""
  },
  {
   "id": "q39855",
@@ -4672,7 +4926,8 @@
    "Seguro de vida custeado pelo empregador"
   ],
   "correta": 4,
-  "explicacao": "Seguro de vida é direito expresso do bombeiro civil."
+  "explicacao": "Seguro de vida é direito expresso do bombeiro civil.",
+  "termos": ""
  },
  {
   "id": "q39856",
@@ -4691,7 +4946,8 @@
   ],
   "correta": 0,
   "explicacao": "Atualização periódica mantém o profissional apto às técnicas vigentes.",
-  "imagem": "imagens/BOM-q39856.png"
+  "imagem": "imagens/BOM-q39856.png",
+  "termos": ""
  },
  {
   "id": "q39857",
@@ -4709,7 +4965,8 @@
    "Assume o comando de todas as equipes militares"
   ],
   "correta": 1,
-  "explicacao": "Em ação conjunta, a coordenação é do Corpo de Bombeiros Militar."
+  "explicacao": "Em ação conjunta, a coordenação é do Corpo de Bombeiros Militar.",
+  "termos": ""
  },
  {
   "id": "q39858",
@@ -4727,7 +4984,8 @@
    "Não há diferença alguma entre os dois"
   ],
   "correta": 2,
-  "explicacao": "Brigada é função acumulada por ocupantes; bombeiro civil é profissão regulamentada."
+  "explicacao": "Brigada é função acumulada por ocupantes; bombeiro civil é profissão regulamentada.",
+  "termos": ""
  },
  {
   "id": "q39859",
@@ -4746,7 +5004,8 @@
   ],
   "correta": 3,
   "explicacao": "Prevenção inclui inspeção de sistemas, rotas e orientação de pessoas.",
-  "imagem": "imagens/BOM-q39859.png"
+  "imagem": "imagens/BOM-q39859.png",
+  "termos": ""
  },
  {
   "id": "q39860",
@@ -4764,6 +5023,7 @@
    "De normas estaduais/municipais conforme risco, ocupação e público"
   ],
   "correta": 4,
-  "explicacao": "Leis locais definem onde a presença do bombeiro civil é exigida."
+  "explicacao": "Leis locais definem onde a presença do bombeiro civil é exigida.",
+  "termos": ""
  }
 ]

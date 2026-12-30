@@ -131,7 +131,7 @@ const questoes = async c => cache[c.id] ??= await (async () => {
   const listas = await Promise.all(arquivos.map(a => json(a)));
   const vistas = new Set(), todas = [];
   for(const q of listas.flat()){
-    if(q.concursos && !q.concursos.includes(c.id)) continue;
+    if(q.concursos && !q.concursos.some(x => String(x).toLowerCase() === c.id)) continue;
     if(vistas.has(q.id)) continue;
     vistas.add(q.id); todas.push(q);
   }
@@ -258,7 +258,7 @@ function login(){
 let areas = [];
 function capas(abrirArea, aba){
   const visiveis = areas.map((a,i) => [a,i]).filter(([a]) => !a.abas || a.abas.includes(aba));
-  main.insertAdjacentHTML("beforeend", `<div class="capas">${visiveis.map(([a,i]) => `<button class="capa" data-area="${i}"><img src="${esc(BASE + a.capa)}" alt="" onerror="this.remove()"><b>${esc(a.nome)}<small>${a.concursos.length} concursos, ${a.concursos.reduce((t,id) => t + Object.keys(P.resp[id]||{}).length, 0)} respondidas</small></b></button>`).join("")}</div>`);
+  main.insertAdjacentHTML("beforeend", `<div class="capas">${visiveis.map(([a,i]) => `<button class="capa" data-area="${i}"><img src="${esc(BASE + a.capa)}" alt="" onerror="this.remove()"><b>${esc(a.nome)}<small>${a.concursos.length} concursos</small></b></button>`).join("")}</div>`);
   main.querySelectorAll("[data-area]").forEach(b => b.onclick = () => abrirArea(areas[b.dataset.area]));
 }
 const daArea = a => concursos.filter(c => a.concursos.includes(c.id));
@@ -293,7 +293,7 @@ async function materiais(area){
     const corpo = liberado
       ? itens.map(m => `<button class="alt" data-id="${esc(m.drive_id)}" data-t="${esc(m.titulo)}"><span>${P.vistos[m.drive_id]?"✓":"▶"}</span>${esc(m.titulo)}</button>`).join("") || "<p>Ainda sem materiais.</p>"
       : "<p>Libere o acesso com seu código para abrir os materiais.</p>";
-    return `<section class="box"><h2>${esc(c.nome)}</h2><small>${feitos} de ${itens.length} concluídos</small>${corpo}</section>`;
+    return `<section class="box"><h2>${esc(c.nome)}</h2>${corpo}</section>`;
   }).join("") + (area && !daArea(area).length ? `<section class="box"><p>Em breve.</p></section>` : "");
   if(!area) capas(materiais, "materiais");
   const btnResgatar = $("#resgatar");
@@ -339,7 +339,7 @@ async function painel(){
   main.innerHTML = `<section class="box hero"><div class="anel" style="--p:${P.xp%100}"><div><p class="num">${nivel}</p><small>nível</small></div></div>
   <div><h1>${patente}</h1><p>${P.xp} XP. Faltam ${100-P.xp%100} para o nível ${nivel+1}.</p><small>Meta de hoje: ${Math.min(hoje,P.meta)} de ${P.meta}</small><div class="bar"><i style="width:${Math.min(100,hoje/P.meta*100)}%"></i></div>
   <button class="pri" id="cont">Continuar estudando</button> <button id="sim">Fazer simulado</button> <button id="rev-anki">Revisar no Anki</button></div></section>
-  <section class="grid" style="margin-bottom:18px">${card(seqAtual(),"dias seguidos","#98a2b8")}${card(n,"questões respondidas","#1f6bff")}${card((n?Math.round(ok/n*100):0)+"%","de acerto","#5c9dff")}${card(n-ok,"para revisar","#7aa7e8")}</section>
+  <section class="grid" style="margin-bottom:18px">${card(seqAtual(),"dias seguidos","#98a2b8")}${card(P.xp,"XP total","#1f6bff")}${card((n?Math.round(ok/n*100):0)+"%","de acerto","#5c9dff")}</section>
   <section class="box"><h2>Sua semana</h2><div class="semana">${semana.map(([d,v]) => `<div>${v}<i style="height:${v/max*75}%"></i>${d}</div>`).join("")}</div></section>
   <section class="box"><h2>Desempenho por matéria</h2><div id="mat">Calculando…</div></section>
   <section class="box"><h2>Conquistas</h2><div class="grid">${medalhas.map(([t,d,on]) => `<div class="medal ${on?"on":""}"><b>${t}</b><br><small>${d}</small></div>`).join("")}</div></section>`;
@@ -353,14 +353,65 @@ async function painel(){
       const m = mat[q.materia] ??= [0,0]; m[0] += r; m[1]++;
     }} catch(e){ aviso(e.message); }
   }
-  if($("#mat")) $("#mat").innerHTML = Object.entries(mat).map(([m,[a,t]]) => `<p>${esc(m)} <small>${a} de ${t}</small></p><div class="bar"><i style="width:${a/t*100}%"></i></div>`).join("") || "Escolha um concurso e responda a primeira questão.";
+  if($("#mat")) $("#mat").innerHTML = Object.entries(mat).map(([m,[a,t]]) => `<p>${esc(m)} <small>${Math.round(a/t*100)}% de acerto</small></p><div class="bar"><i style="width:${a/t*100}%"></i></div>`).join("") || "Escolha um concurso e responda a primeira questão.";
 }
 
+let indiceBusca = null;
+const semAcento = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+async function buscar(termo){
+  const alvo = $("#busca-resultado"); if(!alvo) return;
+  const tokens = semAcento(termo).split(/\s+/).filter(Boolean);
+  if(!tokens.length){ alvo.innerHTML = ""; return; }
+  alvo.innerHTML = "<p><small>Pesquisando…</small></p>";
+  try { indiceBusca ??= await json("indice-busca.json"); }
+  catch(e){ alvo.innerHTML = "<p>Não consegui carregar o índice de pesquisa.</p>"; return; }
+  const nomeConcurso = id => (concursos.find(c => c.id === id) || {}).nome || id;
+  const areaDe = id => (areas.find(a => a.concursos.includes(id)) || {}).nome || "";
+  const grupos = new Map();
+  for(const q of indiceBusca){
+    const texto = semAcento([q.m, q.a, q.t, q.e, ...q.c.map(id => nomeConcurso(id) + " " + areaDe(id))].join(" "));
+    if(!tokens.every(tok => texto.includes(tok))) continue;
+    const chave = q.a + "|" + q.m;
+    if(!grupos.has(chave)) grupos.set(chave, {assunto:q.a, materia:q.m, itens:[], concursos:new Set()});
+    const g = grupos.get(chave); g.itens.push(q); q.c.forEach(id => g.concursos.add(id));
+  }
+  const listaGrupos = [...grupos.values()].sort((x,y) => y.itens.length - x.itens.length).slice(0, 60);
+  if(!listaGrupos.length){ alvo.innerHTML = "<p>Nada encontrado. Tente outro termo.</p>"; return; }
+  alvo.innerHTML = listaGrupos.map((g,i) => `<section class="box"><h2>${esc(g.assunto)}</h2>
+    <p><small>${esc(g.materia)} · em ${[...g.concursos].slice(0,6).map(id => esc(nomeConcurso(id).split(" -")[0])).join(", ")}${g.concursos.size > 6 ? "…" : ""}</small></p>
+    <button class="pri" data-grupo="${i}">Ver questões</button></section>`).join("");
+  alvo.querySelectorAll("[data-grupo]").forEach(b => b.onclick = () => mostrarGrupo(listaGrupos[+b.dataset.grupo]));
+}
+function mostrarGrupo(g){
+  topo("lista");
+  const nomeConcurso = id => (concursos.find(c => c.id === id) || {}).nome || id;
+  main.innerHTML = `<h1>${esc(g.assunto)}</h1><p><small>${esc(g.materia)}</small></p>
+  <p><button class="pri" id="resolver-grupo">Resolver todas</button> <button id="voltar-busca">Voltar</button></p>`
+  + g.itens.slice(0, 200).map(q => `<section class="box"><p>${esc(q.e)}…</p><small>${q.c.map(id => esc(nomeConcurso(id).split(" -")[0])).join(", ")}</small></section>`).join("")
+  + (g.itens.length > 200 ? `<p><small>Use Resolver todas para fazer a lista inteira.</small></p>` : "");
+  $("#voltar-busca").onclick = () => lista();
+  $("#resolver-grupo").onclick = async () => {
+    const ids = new Set(g.itens.map(q => q.id)), fila = [], vistas = new Set();
+    for(const id of g.concursos){
+      const c = concursos.find(x => x.id === id); if(!c) continue;
+      for(const q of await questoes(c)) if(ids.has(q.id) && !vistas.has(q.id)){ vistas.add(q.id); fila.push(q); }
+    }
+    const c0 = concursos.find(x => x.id === [...g.concursos][0]);
+    P.resp[c0.id] ??= {};
+    questao(c0, embaralhar(fila), 0);
+  };
+}
 function lista(area){
   topo("lista");
-  if(!area){ main.innerHTML = "<h1>Escolha a área</h1>"; return capas(lista, "lista"); }
+  if(!area){
+    main.innerHTML = `<h1>Questões</h1>
+    <section class="box"><input id="busca" type="search" placeholder="Pesquisar por área, matéria, assunto ou conteúdo…" autocomplete="off">
+    <div id="busca-resultado"></div></section><h2>Escolha a área</h2>`;
+    let espera; $("#busca").oninput = e => { clearTimeout(espera); espera = setTimeout(() => buscar(e.target.value), 350); };
+    return capas(lista, "lista");
+  }
   const cs = daArea(area);
-  main.innerHTML = `<h1>${esc(area.nome)}</h1>` + cs.map((c,i) => `<section class="box"><h2>${esc(c.nome)}</h2><p><small>Banca: ${esc(c.banca)}. ${Object.keys(P.resp[c.id]||{}).length} respondidas${P.atual===c.id?". Último estudado":""}</small></p><button class="pri" data-i="${i}">Resolver questões</button></section>`).join("");
+  main.innerHTML = `<h1>${esc(area.nome)}</h1>` + cs.map((c,i) => `<section class="box"><h2>${esc(c.nome)}</h2><p><small>Banca: ${esc(c.banca)}${P.atual===c.id?". Último estudado":""}</small></p><button class="pri" data-i="${i}">Resolver questões</button></section>`).join("");
   main.querySelectorAll("[data-i]").forEach(b => b.onclick = () => abrir(cs[b.dataset.i]));
 }
 
@@ -419,10 +470,10 @@ async function abrir(c){
     const erros = todas.filter(q => resp[q.id] === 0).length;
     const feitas = todas.length - novas;
     return `<section class="box"><h2>${esc(nome)}</h2>
-    <p><small>${todas.length} questões, ${feitas} respondidas, ${novas} novas${erros ? ", " + erros + " para revisar" : ""}</small></p>
+    
     <div class="bar"><i style="width:${todas.length ? feitas/todas.length*100 : 0}%"></i></div>
     <button class="pri" data-m="${esc(nome)}" data-r="0">Resolver novas</button>
-    <button data-m="${esc(nome)}" data-r="1">Revisar erros (${erros})</button></section>`;
+    <button data-m="${esc(nome)}" data-r="1">Revisar erros</button></section>`;
   };
   main.innerHTML = `<h1>${esc(c.nome)}</h1>` + divisao("Geral (todas as matérias)", () => true)
     + materias.map(m => divisao(m, q => q.materia === m)).join("");
@@ -445,7 +496,7 @@ const ligarLapis = () => main.querySelectorAll("[data-lapis]").forEach(b => b.on
 function questao(c, fila, i){
   const q = fila[i]; if(!q) return abrir(c);
   topo("lista");
-  main.innerHTML = `<section class="box"><small>${esc(q.materia)}, questão ${i+1} de ${fila.length}</small>
+  main.innerHTML = `<section class="box"><small>${esc(q.materia)} · ${esc(q.assunto || "")}</small>
   <p>${fmt(q.enunciado)}</p>${q.imagem ? `<a href="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" target="_blank" rel="noopener" title="Toque para ampliar"><img class="fig" src="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" alt="Figura da questão"></a>` : ""}
   ${alternativasHtml(q)}<div id="fim" aria-live="polite"></div></section>`;
   ligarLapis();
@@ -550,7 +601,7 @@ function resultado(c, fila, respostas){
   P.xp += acertos * 5; marcarDia(); salvar();
   main.innerHTML = `<section class="box"><h1>Resultado: ${acertos} de ${fila.length}</h1>
   <p>${Math.round(acertos/fila.length*100)}% de acerto, +${acertos*5} XP.</p>
-  ${Object.entries(porMateria).map(([m,[a,t]]) => `<p>${esc(m)} <small>${a} de ${t}</small></p><div class="bar"><i style="width:${a/t*100}%"></i></div>`).join("")}
+  ${Object.entries(porMateria).map(([m,[a,t]]) => `<p>${esc(m)} <small>${Math.round(a/t*100)}% de acerto</small></p><div class="bar"><i style="width:${a/t*100}%"></i></div>`).join("")}
   <button class="pri" id="voltar">Voltar ao painel</button> <button id="outro">Outro simulado</button></section>
   <h2>Correção</h2>` + fila.map((q,i) => `<section class="box"><small>${i+1}. ${esc(q.materia)} — ${respostas[q.id] === undefined ? "em branco" : respostas[q.id] === q.correta ? "certa" : "errada"}</small>
   <p>${fmt(q.enunciado)}</p>

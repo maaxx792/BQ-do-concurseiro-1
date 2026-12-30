@@ -1,8 +1,8 @@
 [
  {
   "id": "q32001",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "agu",
    "dpu",
@@ -23,12 +23,13 @@
   ],
   "correta": 0,
   "explicacao": "A reabertura decorreu da falta percebida de assinatura.",
-  "imagem": "imagens/JUR-q32001.png"
+  "imagem": "imagens/JUR-q32001.png",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q32002",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "agu",
    "dpu",
@@ -48,12 +49,13 @@
    "considerou o prazo longo"
   ],
   "correta": 1,
-  "explicacao": "Há contraste entre prazo curto e conclusão antecipada."
+  "explicacao": "Há contraste entre prazo curto e conclusão antecipada.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q32003",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "agu",
    "dpu",
@@ -73,12 +75,13 @@
    "alternância"
   ],
   "correta": 2,
-  "explicacao": "Indica consequência da leitura atenta."
+  "explicacao": "Indica consequência da leitura atenta.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q32004",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "agu",
    "dpu",
@@ -99,12 +102,13 @@
   ],
   "correta": 3,
   "explicacao": "A oração condicional apresenta a hipótese.",
-  "imagem": "imagens/JUR-q32004.png"
+  "imagem": "imagens/JUR-q32004.png",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q32005",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "agu",
    "dpu",
@@ -124,12 +128,13 @@
    "acréscimo de ações"
   ],
   "correta": 4,
-  "explicacao": "Não apenas... mas também soma informações."
+  "explicacao": "Não apenas... mas também soma informações.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q32006",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "agu",
    "dpu",
@@ -149,12 +154,13 @@
    "encerrou a audiência mais cedo"
   ],
   "correta": 0,
-  "explicacao": "Apesar de marca concessão."
+  "explicacao": "Apesar de marca concessão.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q32007",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "agu",
    "dpu",
@@ -175,12 +181,13 @@
   ],
   "correta": 1,
   "explicacao": "O particípio indica conclusão anterior.",
-  "imagem": "imagens/JUR-q32007.png"
+  "imagem": "imagens/JUR-q32007.png",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q32008",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "agu",
    "dpu",
@@ -200,12 +207,13 @@
    "estudo em grupo sempre"
   ],
   "correta": 2,
-  "explicacao": "Regularidade é constância."
+  "explicacao": "Regularidade é constância.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q32009",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "agu",
    "dpu",
@@ -225,12 +233,13 @@
    "finalidade"
   ],
   "correta": 3,
-  "explicacao": "Inclusive acrescenta com ênfase."
+  "explicacao": "Inclusive acrescenta com ênfase.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q32010",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "agu",
    "dpu",
@@ -251,11 +260,12 @@
   ],
   "correta": 4,
   "explicacao": "Mas marca oposição/ressalva.",
-  "imagem": "imagens/JUR-q32010.png"
+  "imagem": "imagens/JUR-q32010.png",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q32011",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Coesão textual",
   "concursos": [
    "agu",
@@ -276,11 +286,12 @@
    "o arquivo"
   ],
   "correta": 0,
-  "explicacao": "Objeto direto retomado: documento."
+  "explicacao": "Objeto direto retomado: documento.",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q32012",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Coesão textual",
   "concursos": [
    "agu",
@@ -301,11 +312,12 @@
    "os servidores"
   ],
   "correta": 1,
-  "explicacao": "Pronome demonstrativo retoma autos."
+  "explicacao": "Pronome demonstrativo retoma autos.",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q32013",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Coesão textual",
   "concursos": [
    "agu",
@@ -327,11 +339,12 @@
   ],
   "correta": 2,
   "explicacao": "Relação de conclusão.",
-  "imagem": "imagens/JUR-q32013.png"
+  "imagem": "imagens/JUR-q32013.png",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q32014",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Coesão textual",
   "concursos": [
    "agu",
@@ -352,11 +365,12 @@
    "conforme"
   ],
   "correta": 3,
-  "explicacao": "Oposição entre querer e chuva."
+  "explicacao": "Oposição entre querer e chuva.",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q32015",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Coesão textual",
   "concursos": [
    "agu",
@@ -377,11 +391,12 @@
    "o servidor"
   ],
   "correta": 4,
-  "explicacao": "Pronome relativo retoma servidor."
+  "explicacao": "Pronome relativo retoma servidor.",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q32016",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Coesão textual",
   "concursos": [
    "agu",
@@ -403,11 +418,12 @@
   ],
   "correta": 0,
   "explicacao": "Que retoma decisão como sujeito.",
-  "imagem": "imagens/JUR-q32016.png"
+  "imagem": "imagens/JUR-q32016.png",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q32017",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Coesão textual",
   "concursos": [
    "agu",
@@ -428,11 +444,12 @@
    "somente Ana"
   ],
   "correta": 1,
-  "explicacao": "Ambas = as duas."
+  "explicacao": "Ambas = as duas.",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q32018",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Coesão textual",
   "concursos": [
    "agu",
@@ -453,11 +470,12 @@
    "contudo"
   ],
   "correta": 2,
-  "explicacao": "Porque introduz causa."
+  "explicacao": "Porque introduz causa.",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q32019",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Coesão textual",
   "concursos": [
    "agu",
@@ -479,11 +497,12 @@
   ],
   "correta": 3,
   "explicacao": "Demonstrativo coesivo anafórico.",
-  "imagem": "imagens/JUR-q32019.png"
+  "imagem": "imagens/JUR-q32019.png",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q32020",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Coesão textual",
   "concursos": [
    "agu",
@@ -504,11 +523,12 @@
    "os"
   ],
   "correta": 4,
-  "explicacao": "Objeto direto plural: os livros."
+  "explicacao": "Objeto direto plural: os livros.",
+  "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
   "id": "q32021",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia e acentuação",
   "concursos": [
    "agu",
@@ -529,11 +549,12 @@
    "exceçao"
   ],
   "correta": 0,
-  "explicacao": "Grafia com x e ç."
+  "explicacao": "Grafia com x e ç.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q32022",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia e acentuação",
   "concursos": [
    "agu",
@@ -555,11 +576,12 @@
   ],
   "correta": 1,
   "explicacao": "Grafia correta: privilégio.",
-  "imagem": "imagens/JUR-q32022.png"
+  "imagem": "imagens/JUR-q32022.png",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q32023",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia e acentuação",
   "concursos": [
    "agu",
@@ -580,11 +602,12 @@
    "reivindcar"
   ],
   "correta": 2,
-  "explicacao": "Reivindicar com i após re."
+  "explicacao": "Reivindicar com i após re.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q32024",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia e acentuação",
   "concursos": [
    "agu",
@@ -605,11 +628,12 @@
    "empecilhoh"
   ],
   "correta": 3,
-  "explicacao": "Empecilho com e inicial e lh."
+  "explicacao": "Empecilho com e inicial e lh.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q32025",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia e acentuação",
   "concursos": [
    "agu",
@@ -631,11 +655,12 @@
   ],
   "correta": 4,
   "explicacao": "Ascensão com sc e s.",
-  "imagem": "imagens/JUR-q32025.png"
+  "imagem": "imagens/JUR-q32025.png",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q32026",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia e acentuação",
   "concursos": [
    "agu",
@@ -656,11 +681,12 @@
    "pretençao"
   ],
   "correta": 0,
-  "explicacao": "Pretensão com s."
+  "explicacao": "Pretensão com s.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q32027",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia e acentuação",
   "concursos": [
    "agu",
@@ -681,11 +707,12 @@
    "obseção"
   ],
   "correta": 1,
-  "explicacao": "Obsessão com bs e ss."
+  "explicacao": "Obsessão com bs e ss.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q32028",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia e acentuação",
   "concursos": [
    "agu",
@@ -707,11 +734,12 @@
   ],
   "correta": 2,
   "explicacao": "Proparoxítona acentuada.",
-  "imagem": "imagens/JUR-q32028.png"
+  "imagem": "imagens/JUR-q32028.png",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q32029",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia e acentuação",
   "concursos": [
    "agu",
@@ -732,11 +760,12 @@
    "carátér"
   ],
   "correta": 3,
-  "explicacao": "Paroxítona terminada em r."
+  "explicacao": "Paroxítona terminada em r.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q32030",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia e acentuação",
   "concursos": [
    "agu",
@@ -757,11 +786,12 @@
    "rubrica"
   ],
   "correta": 4,
-  "explicacao": "Rubrica é paroxítona sem acento."
+  "explicacao": "Rubrica é paroxítona sem acento.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q32031",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia e acentuação",
   "concursos": [
    "agu",
@@ -783,11 +813,12 @@
   ],
   "correta": 0,
   "explicacao": "Gratuito sem acento; ditongo ui.",
-  "imagem": "imagens/JUR-q32031.png"
+  "imagem": "imagens/JUR-q32031.png",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q32032",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia e acentuação",
   "concursos": [
    "agu",
@@ -808,11 +839,12 @@
    "ppudico"
   ],
   "correta": 1,
-  "explicacao": "Pudico é paroxítona sem acento."
+  "explicacao": "Pudico é paroxítona sem acento.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q32033",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia e acentuação",
   "concursos": [
    "agu",
@@ -833,11 +865,12 @@
    "ínttimo"
   ],
   "correta": 2,
-  "explicacao": "Proparoxítona: íntimo."
+  "explicacao": "Proparoxítona: íntimo.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q32034",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia e acentuação",
   "concursos": [
    "agu",
@@ -859,11 +892,12 @@
   ],
   "correta": 3,
   "explicacao": "Análise com s e acento.",
-  "imagem": "imagens/JUR-q32034.png"
+  "imagem": "imagens/JUR-q32034.png",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q32035",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia e acentuação",
   "concursos": [
    "agu",
@@ -884,11 +918,12 @@
    "consciência"
   ],
   "correta": 4,
-  "explicacao": "Consciência com sc."
+  "explicacao": "Consciência com sc.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q32036",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "agu",
@@ -909,11 +944,12 @@
    "verbo"
   ],
   "correta": 0,
-  "explicacao": "Caracteriza o substantivo servidor."
+  "explicacao": "Caracteriza o substantivo servidor.",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q32037",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "agu",
@@ -935,11 +971,12 @@
   ],
   "correta": 1,
   "explicacao": "Modifica o verbo chegar (tempo).",
-  "imagem": "imagens/JUR-q32037.png"
+  "imagem": "imagens/JUR-q32037.png",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q32038",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "agu",
@@ -960,11 +997,12 @@
    "interjeição"
   ],
   "correta": 2,
-  "explicacao": "Determina processos indicando distância."
+  "explicacao": "Determina processos indicando distância.",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q32039",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "agu",
@@ -985,11 +1023,12 @@
    "artigo"
   ],
   "correta": 3,
-  "explicacao": "Liga termos de mesma função somando."
+  "explicacao": "Liga termos de mesma função somando.",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q32040",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "agu",
@@ -1011,11 +1050,12 @@
   ],
   "correta": 4,
   "explicacao": "Liga trabalhou a noite.",
-  "imagem": "imagens/JUR-q32040.png"
+  "imagem": "imagens/JUR-q32040.png",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q32041",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "agu",
@@ -1036,11 +1076,12 @@
    "substantivo"
   ],
   "correta": 0,
-  "explicacao": "Indica quantidade exata."
+  "explicacao": "Indica quantidade exata.",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q32042",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "agu",
@@ -1061,11 +1102,12 @@
    "pronome interrogativo"
   ],
   "correta": 1,
-  "explicacao": "Exerce função de sujeito."
+  "explicacao": "Exerce função de sujeito.",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q32043",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "agu",
@@ -1087,11 +1129,12 @@
   ],
   "correta": 2,
   "explicacao": "Indica circunstância de tempo.",
-  "imagem": "imagens/JUR-q32043.png"
+  "imagem": "imagens/JUR-q32043.png",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q32044",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "agu",
@@ -1112,11 +1155,12 @@
    "pronome reto"
   ],
   "correta": 3,
-  "explicacao": "Indica posse."
+  "explicacao": "Indica posse.",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q32045",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classes de palavras",
   "concursos": [
    "agu",
@@ -1137,11 +1181,12 @@
    "interjeição"
   ],
   "correta": 4,
-  "explicacao": "Expressa emoção."
+  "explicacao": "Expressa emoção.",
+  "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
   "id": "q32046",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "agu",
@@ -1163,11 +1208,12 @@
   ],
   "correta": 0,
   "explicacao": "Quem entregou: os candidatos.",
-  "imagem": "imagens/JUR-q32046.png"
+  "imagem": "imagens/JUR-q32046.png",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q32047",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "agu",
@@ -1188,11 +1234,12 @@
    "vocativo"
   ],
   "correta": 1,
-  "explicacao": "Indica quem praticou a ação na passiva."
+  "explicacao": "Indica quem praticou a ação na passiva.",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q32048",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "agu",
@@ -1213,11 +1260,12 @@
    "aposto"
   ],
   "correta": 2,
-  "explicacao": "Complemento com preposição a."
+  "explicacao": "Complemento com preposição a.",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q32049",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "agu",
@@ -1239,11 +1287,12 @@
   ],
   "correta": 3,
   "explicacao": "Caracteriza o sujeito via verbo de ligação.",
-  "imagem": "imagens/JUR-q32049.png"
+  "imagem": "imagens/JUR-q32049.png",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q32050",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "agu",
@@ -1264,11 +1313,12 @@
    "inexistente"
   ],
   "correta": 4,
-  "explicacao": "Verbo impessoal de fenômeno natural."
+  "explicacao": "Verbo impessoal de fenômeno natural.",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q32051",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "agu",
@@ -1289,11 +1339,12 @@
    "oculto determinado"
   ],
   "correta": 0,
-  "explicacao": "Se como índice de indeterminação com VTI."
+  "explicacao": "Se como índice de indeterminação com VTI.",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q32052",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "agu",
@@ -1315,11 +1366,12 @@
   ],
   "correta": 1,
   "explicacao": "Termo de chamamento.",
-  "imagem": "imagens/JUR-q32052.png"
+  "imagem": "imagens/JUR-q32052.png",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q32053",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "agu",
@@ -1340,11 +1392,12 @@
    "agente da passiva"
   ],
   "correta": 2,
-  "explicacao": "Explica Brasília."
+  "explicacao": "Explica Brasília.",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q32054",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "agu",
@@ -1365,11 +1418,12 @@
    "modo"
   ],
   "correta": 3,
-  "explicacao": "Adjunto adverbial de finalidade."
+  "explicacao": "Adjunto adverbial de finalidade.",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q32055",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe",
   "concursos": [
    "agu",
@@ -1391,11 +1445,12 @@
   ],
   "correta": 4,
   "explicacao": "Restringe aluno, sem vírgulas.",
-  "imagem": "imagens/JUR-q32055.png"
+  "imagem": "imagens/JUR-q32055.png",
+  "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
   "id": "q32056",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância verbal e nominal",
   "concursos": [
    "agu",
@@ -1416,11 +1471,12 @@
    "Faz dois anos que eles trabalha aqui."
   ],
   "correta": 0,
-  "explicacao": "Fazer tempo decorrido é impessoal: faz."
+  "explicacao": "Fazer tempo decorrido é impessoal: faz.",
+  "termos": "Concordância nominal e verbal Língua Portuguesa"
  },
  {
   "id": "q32057",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância verbal e nominal",
   "concursos": [
    "agu",
@@ -1441,11 +1497,12 @@
    "Havia muitas candidatos na sala."
   ],
   "correta": 1,
-  "explicacao": "Haver existencial é impessoal."
+  "explicacao": "Haver existencial é impessoal.",
+  "termos": "Concordância nominal e verbal Língua Portuguesa"
  },
  {
   "id": "q32058",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância verbal e nominal",
   "concursos": [
    "agu",
@@ -1467,11 +1524,12 @@
   ],
   "correta": 2,
   "explicacao": "Com artigo, concorda: proibida a entrada.",
-  "imagem": "imagens/JUR-q32058.png"
+  "imagem": "imagens/JUR-q32058.png",
+  "termos": "Concordância nominal e verbal Língua Portuguesa"
  },
  {
   "id": "q32059",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância verbal e nominal",
   "concursos": [
    "agu",
@@ -1492,11 +1550,12 @@
    "Os Estados Unido participou do acordo."
   ],
   "correta": 3,
-  "explicacao": "Nome plural com artigo concorda no plural."
+  "explicacao": "Nome plural com artigo concorda no plural.",
+  "termos": "Concordância nominal e verbal Língua Portuguesa"
  },
  {
   "id": "q32060",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância verbal e nominal",
   "concursos": [
    "agu",
@@ -1517,11 +1576,12 @@
    "Mais de um candidato foi aprovado."
   ],
   "correta": 4,
-  "explicacao": "Mais de um + singular (regra geral)."
+  "explicacao": "Mais de um + singular (regra geral).",
+  "termos": "Concordância nominal e verbal Língua Portuguesa"
  },
  {
   "id": "q32061",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância verbal e nominal",
   "concursos": [
    "agu",
@@ -1543,11 +1603,12 @@
   ],
   "correta": 0,
   "explicacao": "Núcleo maioria (singular) admite chegou.",
-  "imagem": "imagens/JUR-q32061.png"
+  "imagem": "imagens/JUR-q32061.png",
+  "termos": "Concordância nominal e verbal Língua Portuguesa"
  },
  {
   "id": "q32062",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância verbal e nominal",
   "concursos": [
    "agu",
@@ -1568,11 +1629,12 @@
    "Vendem-se casas nestes bairro."
   ],
   "correta": 1,
-  "explicacao": "Casas é sujeito paciente plural."
+  "explicacao": "Casas é sujeito paciente plural.",
+  "termos": "Concordância nominal e verbal Língua Portuguesa"
  },
  {
   "id": "q32063",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância verbal e nominal",
   "concursos": [
    "agu",
@@ -1593,11 +1655,12 @@
    "Fomos eu quem fez o relatório."
   ],
   "correta": 2,
-  "explicacao": "Quem pode concordar com eu (fiz) ou 3ª pessoa (fez); aqui fez é aceito."
+  "explicacao": "Quem pode concordar com eu (fiz) ou 3ª pessoa (fez); aqui fez é aceito.",
+  "termos": "Concordância nominal e verbal Língua Portuguesa"
  },
  {
   "id": "q32064",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância verbal e nominal",
   "concursos": [
    "agu",
@@ -1619,11 +1682,12 @@
   ],
   "correta": 3,
   "explicacao": "Meia concorda com hora subentendida.",
-  "imagem": "imagens/JUR-q32064.png"
+  "imagem": "imagens/JUR-q32064.png",
+  "termos": "Concordância nominal e verbal Língua Portuguesa"
  },
  {
   "id": "q32065",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância verbal e nominal",
   "concursos": [
    "agu",
@@ -1644,12 +1708,13 @@
    "Seguem anexos os documentos."
   ],
   "correta": 4,
-  "explicacao": "Anexos concorda com documentos."
+  "explicacao": "Anexos concorda com documentos.",
+  "termos": "Concordância nominal e verbal Língua Portuguesa"
  },
  {
   "id": "q32066",
-  "materia": "Língua Portuguesa",
-  "assunto": "Regência e crase",
+  "materia": "Português",
+  "assunto": "Concordância, regência e crase",
   "concursos": [
    "agu",
    "dpu",
@@ -1669,12 +1734,13 @@
    "Assisti na audiência de ontem."
   ],
   "correta": 0,
-  "explicacao": "Assistir (presenciar) é VTI: a + a = à."
+  "explicacao": "Assistir (presenciar) é VTI: a + a = à.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q32067",
-  "materia": "Língua Portuguesa",
-  "assunto": "Regência e crase",
+  "materia": "Português",
+  "assunto": "Concordância, regência e crase",
   "concursos": [
    "agu",
    "dpu",
@@ -1695,12 +1761,13 @@
   ],
   "correta": 1,
   "explicacao": "Hora determinada: às oito.",
-  "imagem": "imagens/JUR-q32067.png"
+  "imagem": "imagens/JUR-q32067.png",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q32068",
-  "materia": "Língua Portuguesa",
-  "assunto": "Regência e crase",
+  "materia": "Português",
+  "assunto": "Concordância, regência e crase",
   "concursos": [
    "agu",
    "dpu",
@@ -1720,12 +1787,13 @@
    "Vou a à Brasília amanhã."
   ],
   "correta": 2,
-  "explicacao": "Brasília sem artigo: sem crase."
+  "explicacao": "Brasília sem artigo: sem crase.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q32069",
-  "materia": "Língua Portuguesa",
-  "assunto": "Regência e crase",
+  "materia": "Português",
+  "assunto": "Concordância, regência e crase",
   "concursos": [
    "agu",
    "dpu",
@@ -1745,12 +1813,13 @@
    "Refiro-me para decisão publicada."
   ],
   "correta": 3,
-  "explicacao": "Referir-se a + a decisão = à."
+  "explicacao": "Referir-se a + a decisão = à.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q32070",
-  "materia": "Língua Portuguesa",
-  "assunto": "Regência e crase",
+  "materia": "Português",
+  "assunto": "Concordância, regência e crase",
   "concursos": [
    "agu",
    "dpu",
@@ -1771,12 +1840,13 @@
   ],
   "correta": 4,
   "explicacao": "Obedecer é VTI (a).",
-  "imagem": "imagens/JUR-q32070.png"
+  "imagem": "imagens/JUR-q32070.png",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q32071",
-  "materia": "Língua Portuguesa",
-  "assunto": "Regência e crase",
+  "materia": "Português",
+  "assunto": "Concordância, regência e crase",
   "concursos": [
    "agu",
    "dpu",
@@ -1796,12 +1866,13 @@
    "Prefiro café ao invés chá."
   ],
   "correta": 0,
-  "explicacao": "Preferir... a, sem mais/do que."
+  "explicacao": "Preferir... a, sem mais/do que.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q32072",
-  "materia": "Língua Portuguesa",
-  "assunto": "Regência e crase",
+  "materia": "Português",
+  "assunto": "Concordância, regência e crase",
   "concursos": [
    "agu",
    "dpu",
@@ -1821,12 +1892,13 @@
    "Ele pagou a dívida ao fornecedores."
   ],
   "correta": 1,
-  "explicacao": "Pagar algo a alguém."
+  "explicacao": "Pagar algo a alguém.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q32073",
-  "materia": "Língua Portuguesa",
-  "assunto": "Regência e crase",
+  "materia": "Português",
+  "assunto": "Concordância, regência e crase",
   "concursos": [
    "agu",
    "dpu",
@@ -1847,12 +1919,13 @@
   ],
   "correta": 2,
   "explicacao": "Paralelismo das... às.",
-  "imagem": "imagens/JUR-q32073.png"
+  "imagem": "imagens/JUR-q32073.png",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q32074",
-  "materia": "Língua Portuguesa",
-  "assunto": "Regência e crase",
+  "materia": "Português",
+  "assunto": "Concordância, regência e crase",
   "concursos": [
    "agu",
    "dpu",
@@ -1872,12 +1945,13 @@
    "Chegou para à casa cedo."
   ],
   "correta": 3,
-  "explicacao": "Casa sem especificação não leva artigo."
+  "explicacao": "Casa sem especificação não leva artigo.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q32075",
-  "materia": "Língua Portuguesa",
-  "assunto": "Regência e crase",
+  "materia": "Português",
+  "assunto": "Concordância, regência e crase",
   "concursos": [
    "agu",
    "dpu",
@@ -1897,11 +1971,12 @@
    "Ele aspira ao cargo de analista."
   ],
   "correta": 4,
-  "explicacao": "Aspirar (almejar) é VTI."
+  "explicacao": "Aspirar (almejar) é VTI.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q32076",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pontuação",
   "concursos": [
    "agu",
@@ -1923,11 +1998,12 @@
   ],
   "correta": 0,
   "explicacao": "Aposto entre vírgulas.",
-  "imagem": "imagens/JUR-q32076.png"
+  "imagem": "imagens/JUR-q32076.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q32077",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pontuação",
   "concursos": [
    "agu",
@@ -1948,11 +2024,12 @@
    "Ele, estudou muito; portanto, foi aprovado."
   ],
   "correta": 1,
-  "explicacao": "Conectivo conclusivo isolado."
+  "explicacao": "Conectivo conclusivo isolado.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q32078",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pontuação",
   "concursos": [
    "agu",
@@ -1973,11 +2050,12 @@
    "Comprou livros cadernos e, canetas."
   ],
   "correta": 2,
-  "explicacao": "Enumeração com vírgulas, sem antes do e final."
+  "explicacao": "Enumeração com vírgulas, sem antes do e final.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q32079",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pontuação",
   "concursos": [
    "agu",
@@ -1999,11 +2077,12 @@
   ],
   "correta": 3,
   "explicacao": "Oração condicional anteposta separada por vírgula.",
-  "imagem": "imagens/JUR-q32079.png"
+  "imagem": "imagens/JUR-q32079.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q32080",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pontuação",
   "concursos": [
    "agu",
@@ -2024,11 +2103,12 @@
    "O juiz disse: 'A audiência está encerrada.'"
   ],
   "correta": 4,
-  "explicacao": "Dois-pontos introduzem fala direta."
+  "explicacao": "Dois-pontos introduzem fala direta.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q32081",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Semântica",
   "concursos": [
    "agu",
@@ -2049,11 +2129,12 @@
    "arquivar sem análise"
   ],
   "correta": 0,
-  "explicacao": "Deferir = atender favoravelmente."
+  "explicacao": "Deferir = atender favoravelmente.",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q32082",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Semântica",
   "concursos": [
    "agu",
@@ -2075,11 +2156,12 @@
   ],
   "correta": 1,
   "explicacao": "Escasso opõe-se a abundante.",
-  "imagem": "imagens/JUR-q32082.png"
+  "imagem": "imagens/JUR-q32082.png",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q32083",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Semântica",
   "concursos": [
    "agu",
@@ -2100,11 +2182,12 @@
    "adiar"
   ],
   "correta": 2,
-  "explicacao": "Ratificar = confirmar; retificar = corrigir."
+  "explicacao": "Ratificar = confirmar; retificar = corrigir.",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q32084",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Semântica",
   "concursos": [
    "agu",
@@ -2125,11 +2208,12 @@
    "temporário"
   ],
   "correta": 3,
-  "explicacao": "Eminente ≠ iminente."
+  "explicacao": "Eminente ≠ iminente.",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q32085",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Semântica",
   "concursos": [
    "agu",
@@ -2151,11 +2235,12 @@
   ],
   "correta": 4,
   "explicacao": "Aonde com verbos de movimento.",
-  "imagem": "imagens/JUR-q32085.png"
+  "imagem": "imagens/JUR-q32085.png",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q32086",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Reescrita de frases",
   "concursos": [
    "agu",
@@ -2176,11 +2261,12 @@
    "O relatório entregou-se pelo servidor."
   ],
   "correta": 0,
-  "explicacao": "Agente vira sujeito."
+  "explicacao": "Agente vira sujeito.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q32087",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Reescrita de frases",
   "concursos": [
    "agu",
@@ -2201,11 +2287,12 @@
    "Ele parou porque estava cansado."
   ],
   "correta": 1,
-  "explicacao": "Concessão mantida com embora."
+  "explicacao": "Concessão mantida com embora.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q32088",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Reescrita de frases",
   "concursos": [
    "agu",
@@ -2227,11 +2314,12 @@
   ],
   "correta": 2,
   "explicacao": "Existir concorda com processos.",
-  "imagem": "imagens/JUR-q32088.png"
+  "imagem": "imagens/JUR-q32088.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q32089",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Reescrita de frases",
   "concursos": [
    "agu",
@@ -2252,11 +2340,12 @@
    "o livro apesar do autor"
   ],
   "correta": 3,
-  "explicacao": "Cujo indica posse."
+  "explicacao": "Cujo indica posse.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q32090",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Reescrita de frases",
   "concursos": [
    "agu",
@@ -2277,7 +2366,8 @@
    "Nós revisaremos o texto."
   ],
   "correta": 4,
-  "explicacao": "Concordância formal com nós."
+  "explicacao": "Concordância formal com nós.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q32091",
@@ -2303,7 +2393,8 @@
   ],
   "correta": 0,
   "explicacao": "Substituindo os valores em p ∧ q, obtém-se valor verdadeira.",
-  "imagem": "imagens/JUR-q32091.png"
+  "imagem": "imagens/JUR-q32091.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32092",
@@ -2328,7 +2419,8 @@
    "sempre falsa"
   ],
   "correta": 1,
-  "explicacao": "Substituindo os valores em p ∨ q, obtém-se valor verdadeira."
+  "explicacao": "Substituindo os valores em p ∨ q, obtém-se valor verdadeira.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32093",
@@ -2353,7 +2445,8 @@
    "sempre falsa"
   ],
   "correta": 2,
-  "explicacao": "Substituindo os valores em p → q, obtém-se valor verdadeira."
+  "explicacao": "Substituindo os valores em p → q, obtém-se valor verdadeira.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32094",
@@ -2379,7 +2472,8 @@
   ],
   "correta": 3,
   "explicacao": "Substituindo os valores em p ↔ q, obtém-se valor verdadeira.",
-  "imagem": "imagens/JUR-q32094.png"
+  "imagem": "imagens/JUR-q32094.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32095",
@@ -2404,7 +2498,8 @@
    "verdadeira"
   ],
   "correta": 4,
-  "explicacao": "Substituindo os valores em ¬p ∨ q, obtém-se valor verdadeira."
+  "explicacao": "Substituindo os valores em ¬p ∨ q, obtém-se valor verdadeira.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32096",
@@ -2429,7 +2524,8 @@
    "sempre falsa"
   ],
   "correta": 0,
-  "explicacao": "Substituindo os valores em p ∧ ¬q, obtém-se valor falsa."
+  "explicacao": "Substituindo os valores em p ∧ ¬q, obtém-se valor falsa.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32097",
@@ -2455,7 +2551,8 @@
   ],
   "correta": 1,
   "explicacao": "Substituindo os valores em ¬(p ∧ q), obtém-se valor verdadeira.",
-  "imagem": "imagens/JUR-q32097.png"
+  "imagem": "imagens/JUR-q32097.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32098",
@@ -2480,7 +2577,8 @@
    "sempre falsa"
   ],
   "correta": 2,
-  "explicacao": "Substituindo os valores em ¬(p ∨ q), obtém-se valor falsa."
+  "explicacao": "Substituindo os valores em ¬(p ∨ q), obtém-se valor falsa.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32099",
@@ -2505,7 +2603,8 @@
    "sempre falsa"
   ],
   "correta": 3,
-  "explicacao": "Substituindo os valores em p → ¬q, obtém-se valor falsa."
+  "explicacao": "Substituindo os valores em p → ¬q, obtém-se valor falsa.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32100",
@@ -2531,7 +2630,8 @@
   ],
   "correta": 4,
   "explicacao": "Substituindo os valores em (p ∨ q) ∧ ¬p, obtém-se valor verdadeira.",
-  "imagem": "imagens/JUR-q32100.png"
+  "imagem": "imagens/JUR-q32100.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32101",
@@ -2556,7 +2656,8 @@
    "Nenhum servidor não é pontual"
   ],
   "correta": 0,
-  "explicacao": "Negar todo = existe algum que não."
+  "explicacao": "Negar todo = existe algum que não.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32102",
@@ -2581,7 +2682,8 @@
    "Todo aluno não faltou apenas"
   ],
   "correta": 1,
-  "explicacao": "Negar algum = nenhum."
+  "explicacao": "Negar algum = nenhum.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32103",
@@ -2607,7 +2709,8 @@
   ],
   "correta": 2,
   "explicacao": "¬(p→q) = p ∧ ¬q.",
-  "imagem": "imagens/JUR-q32103.png"
+  "imagem": "imagens/JUR-q32103.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32104",
@@ -2632,7 +2735,8 @@
    "Não estudo ou não aprovo"
   ],
   "correta": 3,
-  "explicacao": "Contrapositiva."
+  "explicacao": "Contrapositiva.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32105",
@@ -2657,7 +2761,8 @@
    "¬p ∨ ¬q"
   ],
   "correta": 4,
-  "explicacao": "Lei de De Morgan."
+  "explicacao": "Lei de De Morgan.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32106",
@@ -2683,7 +2788,8 @@
   ],
   "correta": 0,
   "explicacao": "Lei de De Morgan.",
-  "imagem": "imagens/JUR-q32106.png"
+  "imagem": "imagens/JUR-q32106.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32107",
@@ -2708,7 +2814,8 @@
    "¬q → p"
   ],
   "correta": 1,
-  "explicacao": "Equivalência do condicional."
+  "explicacao": "Equivalência do condicional.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32108",
@@ -2733,7 +2840,8 @@
    "Nem todo A é B"
   ],
   "correta": 2,
-  "explicacao": "Nenhum = todo não."
+  "explicacao": "Nenhum = todo não.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32109",
@@ -2759,7 +2867,8 @@
   ],
   "correta": 3,
   "explicacao": "Universal afirmativa.",
-  "imagem": "imagens/JUR-q32109.png"
+  "imagem": "imagens/JUR-q32109.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32110",
@@ -2784,7 +2893,8 @@
    "existe técnico que é analista"
   ],
   "correta": 4,
-  "explicacao": "Particular afirmativa."
+  "explicacao": "Particular afirmativa.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32111",
@@ -2809,7 +2919,8 @@
    "contradição sempre"
   ],
   "correta": 0,
-  "explicacao": "Conjunção exige ambas verdadeiras."
+  "explicacao": "Conjunção exige ambas verdadeiras.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32112",
@@ -2835,7 +2946,8 @@
   ],
   "correta": 1,
   "explicacao": "Verdadeira em todas as valorações.",
-  "imagem": "imagens/JUR-q32112.png"
+  "imagem": "imagens/JUR-q32112.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32113",
@@ -2860,7 +2972,8 @@
    "equivalente a ¬p sempre"
   ],
   "correta": 2,
-  "explicacao": "Falsa em todas as valorações."
+  "explicacao": "Falsa em todas as valorações.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32114",
@@ -2885,7 +2998,8 @@
    "q é verdadeira"
   ],
   "correta": 3,
-  "explicacao": "Único caso falso do condicional."
+  "explicacao": "Único caso falso do condicional.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32115",
@@ -2911,7 +3025,8 @@
   ],
   "correta": 4,
   "explicacao": "∃ indica existência.",
-  "imagem": "imagens/JUR-q32115.png"
+  "imagem": "imagens/JUR-q32115.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32116",
@@ -2936,7 +3051,8 @@
    "40"
   ],
   "correta": 0,
-  "explicacao": "|A∪B|=20+15−5=30."
+  "explicacao": "|A∪B|=20+15−5=30.",
+  "termos": "Conjuntos e diagramas Conjuntos e diagramas lógicos Conjuntos e relações Noções de Conjuntos RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Teoria de conjuntos Teoria elementar dos conjuntos"
  },
  {
   "id": "q32117",
@@ -2961,7 +3077,8 @@
    "30"
   ],
   "correta": 1,
-  "explicacao": "Só A = 30−10=20."
+  "explicacao": "Só A = 30−10=20.",
+  "termos": "Conjuntos e diagramas Conjuntos e diagramas lógicos Conjuntos e relações Noções de Conjuntos RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Teoria de conjuntos Teoria elementar dos conjuntos"
  },
  {
   "id": "q32118",
@@ -2987,7 +3104,8 @@
   ],
   "correta": 2,
   "explicacao": "União=26; nenhum=100−26=74.",
-  "imagem": "imagens/JUR-q32118.png"
+  "imagem": "imagens/JUR-q32118.png",
+  "termos": "Conjuntos e diagramas Conjuntos e diagramas lógicos Conjuntos e relações Noções de Conjuntos RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Teoria de conjuntos Teoria elementar dos conjuntos"
  },
  {
   "id": "q32119",
@@ -3012,7 +3130,8 @@
    "50"
   ],
   "correta": 3,
-  "explicacao": "|A∪B|=40+10−10=40."
+  "explicacao": "|A∪B|=40+10−10=40.",
+  "termos": "Conjuntos e diagramas Conjuntos e diagramas lógicos Conjuntos e relações Noções de Conjuntos RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Teoria de conjuntos Teoria elementar dos conjuntos"
  },
  {
   "id": "q32120",
@@ -3037,7 +3156,8 @@
    "0"
   ],
   "correta": 4,
-  "explicacao": "Só A = 25−25=0."
+  "explicacao": "Só A = 25−25=0.",
+  "termos": "Conjuntos e diagramas Conjuntos e diagramas lógicos Conjuntos e relações Noções de Conjuntos RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Teoria de conjuntos Teoria elementar dos conjuntos"
  },
  {
   "id": "q32121",
@@ -3063,7 +3183,8 @@
   ],
   "correta": 0,
   "explicacao": "União=30; nenhum=100−30=70.",
-  "imagem": "imagens/JUR-q32121.png"
+  "imagem": "imagens/JUR-q32121.png",
+  "termos": "Conjuntos e diagramas Conjuntos e diagramas lógicos Conjuntos e relações Noções de Conjuntos RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Teoria de conjuntos Teoria elementar dos conjuntos"
  },
  {
   "id": "q32122",
@@ -3088,7 +3209,8 @@
    "70"
   ],
   "correta": 1,
-  "explicacao": "|A∪B|=50+30−20=60."
+  "explicacao": "|A∪B|=50+30−20=60.",
+  "termos": "Conjuntos e diagramas Conjuntos e diagramas lógicos Conjuntos e relações Noções de Conjuntos RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Teoria de conjuntos Teoria elementar dos conjuntos"
  },
  {
   "id": "q32123",
@@ -3113,7 +3235,8 @@
    "21"
   ],
   "correta": 2,
-  "explicacao": "Só A = 14−3=11."
+  "explicacao": "Só A = 14−3=11.",
+  "termos": "Conjuntos e diagramas Conjuntos e diagramas lógicos Conjuntos e relações Noções de Conjuntos RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Teoria de conjuntos Teoria elementar dos conjuntos"
  },
  {
   "id": "q32124",
@@ -3139,7 +3262,8 @@
   ],
   "correta": 3,
   "explicacao": "União=90; nenhum=100−90=10.",
-  "imagem": "imagens/JUR-q32124.png"
+  "imagem": "imagens/JUR-q32124.png",
+  "termos": "Conjuntos e diagramas Conjuntos e diagramas lógicos Conjuntos e relações Noções de Conjuntos RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Teoria de conjuntos Teoria elementar dos conjuntos"
  },
  {
   "id": "q32125",
@@ -3164,12 +3288,13 @@
    "32"
   ],
   "correta": 4,
-  "explicacao": "|A∪B|=22+17−7=32."
+  "explicacao": "|A∪B|=22+17−7=32.",
+  "termos": "Conjuntos e diagramas Conjuntos e diagramas lógicos Conjuntos e relações Noções de Conjuntos RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Teoria de conjuntos Teoria elementar dos conjuntos"
  },
  {
   "id": "q32126",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Sequências",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "agu",
    "dpu",
@@ -3189,12 +3314,13 @@
    "23"
   ],
   "correta": 0,
-  "explicacao": "PA de razão 2: 11+2=13."
+  "explicacao": "PA de razão 2: 11+2=13.",
+  "termos": "Progressões RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q32127",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Sequências",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "agu",
    "dpu",
@@ -3215,12 +3341,13 @@
   ],
   "correta": 1,
   "explicacao": "PA de razão 3: 17+3=20.",
-  "imagem": "imagens/JUR-q32127.png"
+  "imagem": "imagens/JUR-q32127.png",
+  "termos": "Progressões RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q32128",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Sequências",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "agu",
    "dpu",
@@ -3240,12 +3367,13 @@
    "37"
   ],
   "correta": 2,
-  "explicacao": "PA de razão 4: 23+4=27."
+  "explicacao": "PA de razão 4: 23+4=27.",
+  "termos": "Progressões RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q32129",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Sequências",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "agu",
    "dpu",
@@ -3265,12 +3393,13 @@
    "44"
   ],
   "correta": 3,
-  "explicacao": "PA de razão 5: 29+5=34."
+  "explicacao": "PA de razão 5: 29+5=34.",
+  "termos": "Progressões RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q32130",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Sequências",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "agu",
    "dpu",
@@ -3291,12 +3420,13 @@
   ],
   "correta": 4,
   "explicacao": "PA de razão 6: 35+6=41.",
-  "imagem": "imagens/JUR-q32130.png"
+  "imagem": "imagens/JUR-q32130.png",
+  "termos": "Progressões RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q32131",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Sequências",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "agu",
    "dpu",
@@ -3316,12 +3446,13 @@
    "42"
   ],
   "correta": 0,
-  "explicacao": "PG de razão 2: 16×2=32."
+  "explicacao": "PG de razão 2: 16×2=32.",
+  "termos": "Progressões RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q32132",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Sequências",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "agu",
    "dpu",
@@ -3341,12 +3472,13 @@
    "58"
   ],
   "correta": 1,
-  "explicacao": "PG de razão 2: 24×2=48."
+  "explicacao": "PG de razão 2: 24×2=48.",
+  "termos": "Progressões RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q32133",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Sequências",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "agu",
    "dpu",
@@ -3367,12 +3499,13 @@
   ],
   "correta": 2,
   "explicacao": "PG de razão 2: 32×2=64.",
-  "imagem": "imagens/JUR-q32133.png"
+  "imagem": "imagens/JUR-q32133.png",
+  "termos": "Progressões RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q32134",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Sequências",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "agu",
    "dpu",
@@ -3392,12 +3525,13 @@
    "415"
   ],
   "correta": 3,
-  "explicacao": "PG de razão 3: 135×3=405."
+  "explicacao": "PG de razão 3: 135×3=405.",
+  "termos": "Progressões RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q32135",
   "materia": "Raciocínio Lógico-Matemático",
-  "assunto": "Sequências",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "agu",
    "dpu",
@@ -3417,7 +3551,8 @@
    "486"
   ],
   "correta": 4,
-  "explicacao": "PG de razão 3: 162×3=486."
+  "explicacao": "PG de razão 3: 162×3=486.",
+  "termos": "Progressões RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q32136",
@@ -3443,7 +3578,8 @@
   ],
   "correta": 0,
   "explicacao": "200×(1+10/100)=220.",
-  "imagem": "imagens/JUR-q32136.png"
+  "imagem": "imagens/JUR-q32136.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32137",
@@ -3468,7 +3604,8 @@
    "400"
   ],
   "correta": 1,
-  "explicacao": "350×(1+20/100)=420."
+  "explicacao": "350×(1+20/100)=420.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32138",
@@ -3493,7 +3630,8 @@
    "900"
   ],
   "correta": 2,
-  "explicacao": "800×(1+15/100)=920."
+  "explicacao": "800×(1+15/100)=920.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32139",
@@ -3519,7 +3657,8 @@
   ],
   "correta": 3,
   "explicacao": "1200×(1+25/100)=1500.",
-  "imagem": "imagens/JUR-q32139.png"
+  "imagem": "imagens/JUR-q32139.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32140",
@@ -3544,7 +3683,8 @@
    "540"
   ],
   "correta": 4,
-  "explicacao": "500×(1+8/100)=540."
+  "explicacao": "500×(1+8/100)=540.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32141",
@@ -3569,7 +3709,8 @@
    "1000"
   ],
   "correta": 0,
-  "explicacao": "Proporcional: 200×10/4=500."
+  "explicacao": "Proporcional: 200×10/4=500.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Regra de três simples"
  },
  {
   "id": "q32142",
@@ -3595,7 +3736,8 @@
   ],
   "correta": 1,
   "explicacao": "Proporcional: 90×7/3=210.",
-  "imagem": "imagens/JUR-q32142.png"
+  "imagem": "imagens/JUR-q32142.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Regra de três simples"
  },
  {
   "id": "q32143",
@@ -3620,7 +3762,8 @@
    "960"
   ],
   "correta": 2,
-  "explicacao": "Proporcional: 300×8/5=480."
+  "explicacao": "Proporcional: 300×8/5=480.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Regra de três simples"
  },
  {
   "id": "q32144",
@@ -3645,7 +3788,8 @@
    "630"
   ],
   "correta": 3,
-  "explicacao": "Proporcional: 70×9/2=315."
+  "explicacao": "Proporcional: 70×9/2=315.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Regra de três simples"
  },
  {
   "id": "q32145",
@@ -3671,7 +3815,8 @@
   ],
   "correta": 4,
   "explicacao": "Proporcional: 480×4/6=320.",
-  "imagem": "imagens/JUR-q32145.png"
+  "imagem": "imagens/JUR-q32145.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística Regra de três simples"
  },
  {
   "id": "q32146",
@@ -3696,7 +3841,8 @@
    "5/6"
   ],
   "correta": 0,
-  "explicacao": "3 pares em 6: 3/6=1/2."
+  "explicacao": "3 pares em 6: 3/6=1/2.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32147",
@@ -3721,7 +3867,8 @@
    "2/3"
   ],
   "correta": 1,
-  "explicacao": "4/10=2/5."
+  "explicacao": "4/10=2/5.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32148",
@@ -3747,7 +3894,8 @@
   ],
   "correta": 2,
   "explicacao": "C(5,2)=5×4/2=10.",
-  "imagem": "imagens/JUR-q32148.png"
+  "imagem": "imagens/JUR-q32148.png",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32149",
@@ -3772,7 +3920,8 @@
    "120"
   ],
   "correta": 3,
-  "explicacao": "10×9×8=720."
+  "explicacao": "10×9×8=720.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32150",
@@ -3797,7 +3946,8 @@
    "1/4"
   ],
   "correta": 4,
-  "explicacao": "1 resultado em 4 igualmente prováveis."
+  "explicacao": "1 resultado em 4 igualmente prováveis.",
+  "termos": "RLM Raciocínio Lógico Raciocínio Lógico-Matemático e Estatística"
  },
  {
   "id": "q32151",
@@ -3823,7 +3973,8 @@
   ],
   "correta": 0,
   "explicacao": "Desenvolvimento nacional é objetivo (art. 3º), não fundamento (art. 1º).",
-  "imagem": "imagens/JUR-q32151.png"
+  "imagem": "imagens/JUR-q32151.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32152",
@@ -3848,7 +3999,8 @@
    "promover o asilo político"
   ],
   "correta": 1,
-  "explicacao": "Art. 3º, I e III."
+  "explicacao": "Art. 3º, I e III.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32153",
@@ -3873,7 +4025,8 @@
    "rejeição ao asilo político"
   ],
   "correta": 2,
-  "explicacao": "Art. 4º, II."
+  "explicacao": "Art. 4º, II.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32154",
@@ -3899,7 +4052,8 @@
   ],
   "correta": 3,
   "explicacao": "Art. 1º, parágrafo único.",
-  "imagem": "imagens/JUR-q32154.png"
+  "imagem": "imagens/JUR-q32154.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32155",
@@ -3924,7 +4078,8 @@
    "Legislativo, Executivo e Judiciário"
   ],
   "correta": 4,
-  "explicacao": "Art. 2º."
+  "explicacao": "Art. 2º.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32156",
@@ -3949,7 +4104,8 @@
    "vida, voto, nacionalidade e propriedade"
   ],
   "correta": 0,
-  "explicacao": "Art. 5º, caput."
+  "explicacao": "Art. 5º, caput.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32157",
@@ -3975,7 +4131,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 5º, IV.",
-  "imagem": "imagens/JUR-q32157.png"
+  "imagem": "imagens/JUR-q32157.png",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32158",
@@ -4000,7 +4157,8 @@
    "obrigação legal"
   ],
   "correta": 2,
-  "explicacao": "Art. 5º, III."
+  "explicacao": "Art. 5º, III.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32159",
@@ -4025,7 +4183,8 @@
    "por solicitação de vizinhos"
   ],
   "correta": 3,
-  "explicacao": "Art. 5º, XI."
+  "explicacao": "Art. 5º, XI.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32160",
@@ -4051,7 +4210,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 5º, XII.",
-  "imagem": "imagens/JUR-q32160.png"
+  "imagem": "imagens/JUR-q32160.png",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32161",
@@ -4076,7 +4236,8 @@
    "apenas em dias úteis"
   ],
   "correta": 0,
-  "explicacao": "Art. 5º, XV."
+  "explicacao": "Art. 5º, XV.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32162",
@@ -4101,7 +4262,8 @@
    "limite máximo de participantes em lei"
   ],
   "correta": 1,
-  "explicacao": "Art. 5º, XVI: aviso, não autorização."
+  "explicacao": "Art. 5º, XVI: aviso, não autorização.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32163",
@@ -4127,7 +4289,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 5º, XVII.",
-  "imagem": "imagens/JUR-q32163.png"
+  "imagem": "imagens/JUR-q32163.png",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32164",
@@ -4152,7 +4315,8 @@
    "função familiar"
   ],
   "correta": 3,
-  "explicacao": "Art. 5º, XXIII."
+  "explicacao": "Art. 5º, XXIII.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32165",
@@ -4177,7 +4341,8 @@
    "justa e prévia indenização em dinheiro, ressalvados os casos previstos na Constituição"
   ],
   "correta": 4,
-  "explicacao": "Art. 5º, XXIV."
+  "explicacao": "Art. 5º, XXIV.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32166",
@@ -4203,7 +4368,8 @@
   ],
   "correta": 0,
   "explicacao": "Art. 5º, XXXVI.",
-  "imagem": "imagens/JUR-q32166.png"
+  "imagem": "imagens/JUR-q32166.png",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32167",
@@ -4228,7 +4394,8 @@
    "publicação em diário oficial apenas"
   ],
   "correta": 1,
-  "explicacao": "Art. 5º, LIV."
+  "explicacao": "Art. 5º, LIV.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32168",
@@ -4253,7 +4420,8 @@
    "duplo grau em todos os casos"
   ],
   "correta": 2,
-  "explicacao": "Art. 5º, LV."
+  "explicacao": "Art. 5º, LV.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32169",
@@ -4279,7 +4447,8 @@
   ],
   "correta": 3,
   "explicacao": "Art. 5º, XXXVII e LIII.",
-  "imagem": "imagens/JUR-q32169.png"
+  "imagem": "imagens/JUR-q32169.png",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32170",
@@ -4304,7 +4473,8 @@
    "o trânsito em julgado de sentença penal condenatória"
   ],
   "correta": 4,
-  "explicacao": "Art. 5º, LVII."
+  "explicacao": "Art. 5º, LVII.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32171",
@@ -4329,7 +4499,8 @@
    "propriedade"
   ],
   "correta": 0,
-  "explicacao": "Art. 5º, LXVIII."
+  "explicacao": "Art. 5º, LXVIII.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32172",
@@ -4355,7 +4526,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 5º, LXXII.",
-  "imagem": "imagens/JUR-q32172.png"
+  "imagem": "imagens/JUR-q32172.png",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32173",
@@ -4380,7 +4552,8 @@
    "empresa privada em atividade comum"
   ],
   "correta": 2,
-  "explicacao": "Art. 5º, LXIX."
+  "explicacao": "Art. 5º, LXIX.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32174",
@@ -4405,7 +4578,8 @@
    "estrangeiro não residente"
   ],
   "correta": 3,
-  "explicacao": "Art. 5º, LXX."
+  "explicacao": "Art. 5º, LXX.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32175",
@@ -4431,7 +4605,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 5º, LXXI.",
-  "imagem": "imagens/JUR-q32175.png"
+  "imagem": "imagens/JUR-q32175.png",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32176",
@@ -4456,7 +4631,8 @@
    "a lei em tese sem ato concreto"
   ],
   "correta": 0,
-  "explicacao": "Art. 5º, LXXIII."
+  "explicacao": "Art. 5º, LXXIII.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32177",
@@ -4481,7 +4657,8 @@
    "condição de servidor público"
   ],
   "correta": 1,
-  "explicacao": "Art. 5º, LXXIV."
+  "explicacao": "Art. 5º, LXXIV.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32178",
@@ -4507,7 +4684,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 5º, LXXVIII.",
-  "imagem": "imagens/JUR-q32178.png"
+  "imagem": "imagens/JUR-q32178.png",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32179",
@@ -4532,7 +4710,8 @@
    "homicídio qualificado"
   ],
   "correta": 3,
-  "explicacao": "Art. 5º, XLVII, a."
+  "explicacao": "Art. 5º, XLVII, a.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32180",
@@ -4557,7 +4736,8 @@
    "cruéis"
   ],
   "correta": 4,
-  "explicacao": "Art. 5º, XLVII."
+  "explicacao": "Art. 5º, XLVII.",
+  "termos": "Direitos fundamentais Noções de Direito Constitucional"
  },
  {
   "id": "q32181",
@@ -4583,7 +4763,8 @@
   ],
   "correta": 0,
   "explicacao": "Art. 6º.",
-  "imagem": "imagens/JUR-q32181.png"
+  "imagem": "imagens/JUR-q32181.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32182",
@@ -4608,7 +4789,8 @@
    "pagamento exclusivamente em utilidades"
   ],
   "correta": 1,
-  "explicacao": "Art. 7º, IV."
+  "explicacao": "Art. 7º, IV.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32183",
@@ -4633,7 +4815,8 @@
    "dias de eleição"
   ],
   "correta": 2,
-  "explicacao": "Art. 7º, XV."
+  "explicacao": "Art. 7º, XV.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32184",
@@ -4659,7 +4842,8 @@
   ],
   "correta": 3,
   "explicacao": "Art. 7º, XVII.",
-  "imagem": "imagens/JUR-q32184.png"
+  "imagem": "imagens/JUR-q32184.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32185",
@@ -4684,7 +4868,8 @@
    "cento e vinte dias"
   ],
   "correta": 4,
-  "explicacao": "Art. 7º, XVIII."
+  "explicacao": "Art. 7º, XVIII.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32186",
@@ -4709,7 +4894,8 @@
    "doze horas diárias e sessenta semanais"
   ],
   "correta": 0,
-  "explicacao": "Art. 7º, XIII."
+  "explicacao": "Art. 7º, XIII.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32187",
@@ -4735,7 +4921,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 7º, XVI.",
-  "imagem": "imagens/JUR-q32187.png"
+  "imagem": "imagens/JUR-q32187.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32188",
@@ -4760,7 +4947,8 @@
    "sete dias"
   ],
   "correta": 2,
-  "explicacao": "Art. 7º, XXI."
+  "explicacao": "Art. 7º, XXI.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32189",
@@ -4785,7 +4973,8 @@
    "o controle de assembleias"
   ],
   "correta": 3,
-  "explicacao": "Art. 8º, I."
+  "explicacao": "Art. 8º, I.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32190",
@@ -4811,7 +5000,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 9º.",
-  "imagem": "imagens/JUR-q32190.png"
+  "imagem": "imagens/JUR-q32190.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32191",
@@ -4836,7 +5026,8 @@
    "tenham dupla nacionalidade proibida"
   ],
   "correta": 0,
-  "explicacao": "Art. 12, I, b."
+  "explicacao": "Art. 12, I, b.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32192",
@@ -4861,7 +5052,8 @@
    "dois anos e renda mínima"
   ],
   "correta": 1,
-  "explicacao": "Art. 12, II, a."
+  "explicacao": "Art. 12, II, a.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32193",
@@ -4887,7 +5079,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 12, II, b.",
-  "imagem": "imagens/JUR-q32193.png"
+  "imagem": "imagens/JUR-q32193.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32194",
@@ -4912,7 +5105,8 @@
    "Deputado Federal"
   ],
   "correta": 3,
-  "explicacao": "Art. 12, §3º."
+  "explicacao": "Art. 12, §3º.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32195",
@@ -4937,7 +5131,8 @@
    "antes da naturalização"
   ],
   "correta": 4,
-  "explicacao": "Art. 5º, LI."
+  "explicacao": "Art. 5º, LI.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32196",
@@ -4963,7 +5158,8 @@
   ],
   "correta": 0,
   "explicacao": "Art. 14, §1º.",
-  "imagem": "imagens/JUR-q32196.png"
+  "imagem": "imagens/JUR-q32196.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32197",
@@ -4988,7 +5184,8 @@
    "os naturalizados para qualquer cargo"
   ],
   "correta": 1,
-  "explicacao": "Art. 14, §4º."
+  "explicacao": "Art. 14, §4º.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32198",
@@ -5013,7 +5210,8 @@
    "dezoito anos"
   ],
   "correta": 2,
-  "explicacao": "Art. 14, §3º, VI, a."
+  "explicacao": "Art. 14, §3º, VI, a.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32199",
@@ -5039,7 +5237,8 @@
   ],
   "correta": 3,
   "explicacao": "Art. 14, §3º, VI, d.",
-  "imagem": "imagens/JUR-q32199.png"
+  "imagem": "imagens/JUR-q32199.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32200",
@@ -5064,7 +5263,8 @@
    "três décimos por cento dos eleitores de cada um deles"
   ],
   "correta": 4,
-  "explicacao": "Art. 61, §2º."
+  "explicacao": "Art. 61, §2º.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32201",
@@ -5089,7 +5289,8 @@
    "sem autonomia legislativa"
   ],
   "correta": 0,
-  "explicacao": "Art. 18."
+  "explicacao": "Art. 18.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32202",
@@ -5115,7 +5316,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 18, §§1º-2º.",
-  "imagem": "imagens/JUR-q32202.png"
+  "imagem": "imagens/JUR-q32202.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32203",
@@ -5140,7 +5342,8 @@
    "proteção à infância e à juventude"
   ],
   "correta": 2,
-  "explicacao": "Art. 22, I."
+  "explicacao": "Art. 22, I.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32204",
@@ -5165,7 +5368,8 @@
    "art. 37"
   ],
   "correta": 3,
-  "explicacao": "Autorização por lei complementar."
+  "explicacao": "Autorização por lei complementar.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32205",
@@ -5191,7 +5395,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 23, VI.",
-  "imagem": "imagens/JUR-q32205.png"
+  "imagem": "imagens/JUR-q32205.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32206",
@@ -5216,7 +5421,8 @@
    "somente por lei complementar federal"
   ],
   "correta": 0,
-  "explicacao": "Art. 24, §§1º-3º."
+  "explicacao": "Art. 24, §§1º-3º.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32207",
@@ -5241,7 +5447,8 @@
    "extingue a competência estadual"
   ],
   "correta": 1,
-  "explicacao": "Art. 24, §4º."
+  "explicacao": "Art. 24, §4º.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32208",
@@ -5267,7 +5474,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 30, I-II.",
-  "imagem": "imagens/JUR-q32208.png"
+  "imagem": "imagens/JUR-q32208.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32209",
@@ -5292,7 +5500,8 @@
    "circunscrições"
   ],
   "correta": 3,
-  "explicacao": "Art. 32."
+  "explicacao": "Art. 32.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32210",
@@ -5317,7 +5526,8 @@
    "pôr termo a grave comprometimento da ordem pública"
   ],
   "correta": 4,
-  "explicacao": "Art. 34, III."
+  "explicacao": "Art. 34, III.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32211",
@@ -5343,7 +5553,8 @@
   ],
   "correta": 0,
   "explicacao": "Art. 37, caput (LIMPE).",
-  "imagem": "imagens/JUR-q32211.png"
+  "imagem": "imagens/JUR-q32211.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32212",
@@ -5368,7 +5579,8 @@
    "nomeação pelo Judiciário"
   ],
   "correta": 1,
-  "explicacao": "Art. 37, II."
+  "explicacao": "Art. 37, II.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32213",
@@ -5393,7 +5605,8 @@
    "sem limite por decreto"
   ],
   "correta": 2,
-  "explicacao": "Art. 37, III."
+  "explicacao": "Art. 37, III.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32214",
@@ -5419,7 +5632,8 @@
   ],
   "correta": 3,
   "explicacao": "Art. 37, V.",
-  "imagem": "imagens/JUR-q32214.png"
+  "imagem": "imagens/JUR-q32214.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32215",
@@ -5444,7 +5658,8 @@
    "lei que estabeleça os casos"
   ],
   "correta": 4,
-  "explicacao": "Art. 37, IX."
+  "explicacao": "Art. 37, IX.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32216",
@@ -5469,7 +5684,8 @@
    "cargo efetivo e mandato de senador"
   ],
   "correta": 0,
-  "explicacao": "Art. 37, XVI, a."
+  "explicacao": "Art. 37, XVI, a.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32217",
@@ -5495,7 +5711,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 37, §1º.",
-  "imagem": "imagens/JUR-q32217.png"
+  "imagem": "imagens/JUR-q32217.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32218",
@@ -5520,7 +5737,8 @@
    "cassação de diploma universitário"
   ],
   "correta": 2,
-  "explicacao": "Art. 37, §4º."
+  "explicacao": "Art. 37, §4º.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32219",
@@ -5545,7 +5763,8 @@
    "determinação superior"
   ],
   "correta": 3,
-  "explicacao": "Art. 37, §6º: responsabilidade objetiva."
+  "explicacao": "Art. 37, §6º: responsabilidade objetiva.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32220",
@@ -5571,7 +5790,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 41.",
-  "imagem": "imagens/JUR-q32220.png"
+  "imagem": "imagens/JUR-q32220.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32221",
@@ -5596,7 +5816,8 @@
    "Congresso e Conselho da República"
   ],
   "correta": 0,
-  "explicacao": "Art. 44."
+  "explicacao": "Art. 44.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32222",
@@ -5621,7 +5842,8 @@
    "seis anos"
   ],
   "correta": 1,
-  "explicacao": "Art. 45."
+  "explicacao": "Art. 45.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32223",
@@ -5647,7 +5869,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 46.",
-  "imagem": "imagens/JUR-q32223.png"
+  "imagem": "imagens/JUR-q32223.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32224",
@@ -5672,7 +5895,8 @@
    "dois anos"
   ],
   "correta": 3,
-  "explicacao": "Art. 82."
+  "explicacao": "Art. 82.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32225",
@@ -5697,7 +5921,8 @@
    "sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução"
   ],
   "correta": 4,
-  "explicacao": "Art. 84, IV."
+  "explicacao": "Art. 84, IV.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32226",
@@ -5723,7 +5948,8 @@
   ],
   "correta": 0,
   "explicacao": "Art. 62.",
-  "imagem": "imagens/JUR-q32226.png"
+  "imagem": "imagens/JUR-q32226.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32227",
@@ -5748,7 +5974,8 @@
    "serviços públicos federais"
   ],
   "correta": 1,
-  "explicacao": "Art. 62, §1º."
+  "explicacao": "Art. 62, §1º.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32228",
@@ -5773,7 +6000,8 @@
    "Superior Tribunal de Justiça"
   ],
   "correta": 2,
-  "explicacao": "Art. 101."
+  "explicacao": "Art. 101.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32229",
@@ -5799,7 +6027,8 @@
   ],
   "correta": 3,
   "explicacao": "Art. 104.",
-  "imagem": "imagens/JUR-q32229.png"
+  "imagem": "imagens/JUR-q32229.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32230",
@@ -5824,7 +6053,8 @@
    "vitaliciedade, inamovibilidade e irredutibilidade de subsídio"
   ],
   "correta": 4,
-  "explicacao": "Art. 95."
+  "explicacao": "Art. 95.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32231",
@@ -5849,7 +6079,8 @@
    "econômicos do governo"
   ],
   "correta": 0,
-  "explicacao": "Art. 127."
+  "explicacao": "Art. 127.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32232",
@@ -5875,7 +6106,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 127, §1º.",
-  "imagem": "imagens/JUR-q32232.png"
+  "imagem": "imagens/JUR-q32232.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32233",
@@ -5900,7 +6132,8 @@
    "Tribunal de Contas"
   ],
   "correta": 2,
-  "explicacao": "Art. 131."
+  "explicacao": "Art. 131.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32234",
@@ -5925,7 +6158,8 @@
    "estrangeiros não residentes apenas"
   ],
   "correta": 3,
-  "explicacao": "Art. 134."
+  "explicacao": "Art. 134.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32235",
@@ -5951,7 +6185,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 133.",
-  "imagem": "imagens/JUR-q32235.png"
+  "imagem": "imagens/JUR-q32235.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32236",
@@ -5976,7 +6211,8 @@
    "empresa privada afetada"
   ],
   "correta": 0,
-  "explicacao": "Art. 103."
+  "explicacao": "Art. 103.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32237",
@@ -6001,7 +6237,8 @@
    "a duração do mandato presidencial"
   ],
   "correta": 1,
-  "explicacao": "Art. 60, §4º."
+  "explicacao": "Art. 60, §4º.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32238",
@@ -6027,7 +6264,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 194.",
-  "imagem": "imagens/JUR-q32238.png"
+  "imagem": "imagens/JUR-q32238.png",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32239",
@@ -6052,7 +6290,8 @@
    "prevenção mediante pagamento"
   ],
   "correta": 3,
-  "explicacao": "Art. 196."
+  "explicacao": "Art. 196.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32240",
@@ -6077,12 +6316,13 @@
    "as presentes e futuras gerações"
   ],
   "correta": 4,
-  "explicacao": "Art. 225."
+  "explicacao": "Art. 225.",
+  "termos": "Noções de Direito Constitucional"
  },
  {
   "id": "q32241",
   "materia": "Informática",
-  "assunto": "Hardware e software",
+  "assunto": "Hardware e Software",
   "concursos": [
    "agu",
    "dpu",
@@ -6103,12 +6343,13 @@
   ],
   "correta": 0,
   "explicacao": "CPU processa instruções.",
-  "imagem": "imagens/JUR-q32241.png"
+  "imagem": "imagens/JUR-q32241.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Hardware e software Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32242",
   "materia": "Informática",
-  "assunto": "Hardware e software",
+  "assunto": "Hardware e Software",
   "concursos": [
    "agu",
    "dpu",
@@ -6128,12 +6369,13 @@
    "memória flash do pendrive"
   ],
   "correta": 1,
-  "explicacao": "RAM é volátil."
+  "explicacao": "RAM é volátil.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Hardware e software Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32243",
   "materia": "Informática",
-  "assunto": "Hardware e software",
+  "assunto": "Hardware e Software",
   "concursos": [
    "agu",
    "dpu",
@@ -6153,12 +6395,13 @@
    "monitor"
   ],
   "correta": 2,
-  "explicacao": "SSD usa memória flash."
+  "explicacao": "SSD usa memória flash.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Hardware e software Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32244",
   "materia": "Informática",
-  "assunto": "Hardware e software",
+  "assunto": "Hardware e Software",
   "concursos": [
    "agu",
    "dpu",
@@ -6179,12 +6422,13 @@
   ],
   "correta": 3,
   "explicacao": "Ex.: Windows, Linux, macOS.",
-  "imagem": "imagens/JUR-q32244.png"
+  "imagem": "imagens/JUR-q32244.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Hardware e software Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32245",
   "materia": "Informática",
-  "assunto": "Sistema operacional",
+  "assunto": "Sistemas operacionais",
   "concursos": [
    "agu",
    "dpu",
@@ -6204,12 +6448,13 @@
    "copiar e colar"
   ],
   "correta": 4,
-  "explicacao": "Copiar/colar."
+  "explicacao": "Copiar/colar.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
  {
   "id": "q32246",
   "materia": "Informática",
-  "assunto": "Sistema operacional",
+  "assunto": "Sistemas operacionais",
   "concursos": [
    "agu",
    "dpu",
@@ -6229,7 +6474,8 @@
    "formatar o disco"
   ],
   "correta": 0,
-  "explicacao": "Exclusão recuperável até esvaziar."
+  "explicacao": "Exclusão recuperável até esvaziar.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
  {
   "id": "q32247",
@@ -6255,7 +6501,8 @@
   ],
   "correta": 1,
   "explicacao": "Justificado alinha ambas as margens.",
-  "imagem": "imagens/JUR-q32247.png"
+  "imagem": "imagens/JUR-q32247.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Editores e Planilhas Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32248",
@@ -6280,7 +6527,8 @@
    "o produto de A1 por A5"
   ],
   "correta": 2,
-  "explicacao": "Intervalo A1:A5."
+  "explicacao": "Intervalo A1:A5.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Editores e Planilhas Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32249",
@@ -6305,7 +6553,8 @@
    "@A1"
   ],
   "correta": 3,
-  "explicacao": "Cifrão fixa linha e coluna."
+  "explicacao": "Cifrão fixa linha e coluna.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Editores e Planilhas Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32250",
@@ -6331,7 +6580,8 @@
   ],
   "correta": 4,
   "explicacao": "Soma dividida pela quantidade.",
-  "imagem": "imagens/JUR-q32250.png"
+  "imagem": "imagens/JUR-q32250.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Editores e Planilhas Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32251",
@@ -6356,7 +6606,8 @@
    "DHCP"
   ],
   "correta": 0,
-  "explicacao": "HTTPS = HTTP sobre TLS."
+  "explicacao": "HTTPS = HTTP sobre TLS.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32252",
@@ -6381,7 +6632,8 @@
    "o domínio do país sempre"
   ],
   "correta": 1,
-  "explicacao": "usuario@dominio."
+  "explicacao": "usuario@dominio.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32253",
@@ -6407,7 +6659,8 @@
   ],
   "correta": 2,
   "explicacao": "Cópia oculta.",
-  "imagem": "imagens/JUR-q32253.png"
+  "imagem": "imagens/JUR-q32253.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32254",
@@ -6432,7 +6685,8 @@
    "atualizar o sistema"
   ],
   "correta": 3,
-  "explicacao": "Engenharia social."
+  "explicacao": "Engenharia social.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32255",
@@ -6457,7 +6711,8 @@
    "switch"
   ],
   "correta": 4,
-  "explicacao": "Switch comuta por MAC."
+  "explicacao": "Switch comuta por MAC.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32256",
@@ -6483,7 +6738,8 @@
   ],
   "correta": 0,
   "explicacao": "Identificação lógica na rede.",
-  "imagem": "imagens/JUR-q32256.png"
+  "imagem": "imagens/JUR-q32256.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32257",
@@ -6508,7 +6764,8 @@
    "HDMI"
   ],
   "correta": 1,
-  "explicacao": "802.11 é WLAN."
+  "explicacao": "802.11 é WLAN.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32258",
@@ -6533,7 +6790,8 @@
    "senha digitada duas vezes"
   ],
   "correta": 2,
-  "explicacao": "Algo que sabe + algo que tem/é."
+  "explicacao": "Algo que sabe + algo que tem/é.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32259",
@@ -6559,7 +6817,8 @@
   ],
   "correta": 3,
   "explicacao": "Vírus, worms, trojans etc.",
-  "imagem": "imagens/JUR-q32259.png"
+  "imagem": "imagens/JUR-q32259.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32260",
@@ -6584,7 +6843,8 @@
    "criptografa dados e exige pagamento para liberá-los"
   ],
   "correta": 4,
-  "explicacao": "Sequestro de dados."
+  "explicacao": "Sequestro de dados.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32261",
@@ -6609,7 +6869,8 @@
    "anotar em papel colado no monitor"
   ],
   "correta": 0,
-  "explicacao": "Senhas únicas e fortes."
+  "explicacao": "Senhas únicas e fortes.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32262",
@@ -6635,7 +6896,8 @@
   ],
   "correta": 1,
   "explicacao": "Filtro de tráfego.",
-  "imagem": "imagens/JUR-q32262.png"
+  "imagem": "imagens/JUR-q32262.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32263",
@@ -6660,7 +6922,8 @@
    "dados nunca alterados"
   ],
   "correta": 2,
-  "explicacao": "Cópia das alterações recentes."
+  "explicacao": "Cópia das alterações recentes.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32264",
@@ -6685,7 +6948,8 @@
    "em papel"
   ],
   "correta": 3,
-  "explicacao": "Serviços remotos."
+  "explicacao": "Serviços remotos.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32265",
@@ -6711,7 +6975,8 @@
   ],
   "correta": 4,
   "explicacao": "Redundância e cópia externa.",
-  "imagem": "imagens/JUR-q32265.png"
+  "imagem": "imagens/JUR-q32265.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32266",
@@ -6736,7 +7001,8 @@
    "criar rede local"
   ],
   "correta": 0,
-  "explicacao": "Assinatura digital qualificada."
+  "explicacao": "Assinatura digital qualificada.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação PJe e processo eletrônico Tecnologia de Dados e Informática"
  },
  {
   "id": "q32267",
@@ -6761,7 +7027,8 @@
    "não pode conter texto pesquisável"
   ],
   "correta": 1,
-  "explicacao": "Portabilidade e fidelidade visual."
+  "explicacao": "Portabilidade e fidelidade visual.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação PJe e processo eletrônico Tecnologia de Dados e Informática"
  },
  {
   "id": "q32268",
@@ -6787,7 +7054,8 @@
   ],
   "correta": 2,
   "explicacao": "Integridade.",
-  "imagem": "imagens/JUR-q32268.png"
+  "imagem": "imagens/JUR-q32268.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação PJe e processo eletrônico Tecnologia de Dados e Informática"
  },
  {
   "id": "q32269",
@@ -6812,12 +7080,13 @@
    "controlar impressora somente"
   ],
   "correta": 3,
-  "explicacao": "Ex.: Chrome, Firefox, Edge."
+  "explicacao": "Ex.: Chrome, Firefox, Edge.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32270",
   "materia": "Informática",
-  "assunto": "Hardware e software",
+  "assunto": "Hardware e Software",
   "concursos": [
    "agu",
    "dpu",
@@ -6837,7 +7106,8 @@
    "teclado"
   ],
   "correta": 4,
-  "explicacao": "Teclado envia dados ao computador."
+  "explicacao": "Teclado envia dados ao computador.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Hardware e software Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32271",
@@ -6863,7 +7133,8 @@
   ],
   "correta": 0,
   "explicacao": "É o rol do caput do art. 37 da CF.",
-  "imagem": "imagens/JUR-q32271.png"
+  "imagem": "imagens/JUR-q32271.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32272",
@@ -6888,7 +7159,8 @@
    "priorizar interesses de grupos políticos"
   ],
   "correta": 1,
-  "explicacao": "Impessoalidade veda promoção pessoal e favorecimento."
+  "explicacao": "Impessoalidade veda promoção pessoal e favorecimento.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32273",
@@ -6913,7 +7185,8 @@
    "se tratar de contrato administrativo"
   ],
   "correta": 2,
-  "explicacao": "CF, art. 5º, XXXIII, ressalva sigilo imprescindível."
+  "explicacao": "CF, art. 5º, XXXIII, ressalva sigilo imprescindível.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32274",
@@ -6939,7 +7212,8 @@
   ],
   "correta": 3,
   "explicacao": "Súmulas 346 e 473 do STF.",
-  "imagem": "imagens/JUR-q32274.png"
+  "imagem": "imagens/JUR-q32274.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32275",
@@ -6964,7 +7238,8 @@
    "só pode agir conforme a lei autoriza ou determina"
   ],
   "correta": 4,
-  "explicacao": "Para a Administração, legalidade é vinculação positiva à lei."
+  "explicacao": "Para a Administração, legalidade é vinculação positiva à lei.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32276",
@@ -6989,7 +7264,8 @@
    "Lei nº 9.784/1999"
   ],
   "correta": 0,
-  "explicacao": "EC 19/1998 acrescentou a eficiência ao art. 37."
+  "explicacao": "EC 19/1998 acrescentou a eficiência ao art. 37.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32277",
@@ -7015,7 +7291,8 @@
   ],
   "correta": 1,
   "explicacao": "É princípio implícito do regime jurídico administrativo.",
-  "imagem": "imagens/JUR-q32277.png"
+  "imagem": "imagens/JUR-q32277.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32278",
@@ -7040,7 +7317,8 @@
    "pode dispensar licitação por conveniência"
   ],
   "correta": 2,
-  "explicacao": "Interesse público é indisponível pelo agente."
+  "explicacao": "Interesse público é indisponível pelo agente.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32279",
@@ -7065,7 +7343,8 @@
    "subordinação hierárquica absoluta"
   ],
   "correta": 3,
-  "explicacao": "Moralidade vai além da legalidade estrita."
+  "explicacao": "Moralidade vai além da legalidade estrita.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32280",
@@ -7091,7 +7370,8 @@
   ],
   "correta": 4,
   "explicacao": "Descentralização envolve outra pessoa jurídica.",
-  "imagem": "imagens/JUR-q32280.png"
+  "imagem": "imagens/JUR-q32280.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32281",
@@ -7116,7 +7396,8 @@
    "fundação privada sem fins lucrativos"
   ],
   "correta": 0,
-  "explicacao": "Decreto-Lei 200/1967, art. 5º, I."
+  "explicacao": "Decreto-Lei 200/1967, art. 5º, I.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32282",
@@ -7141,7 +7422,8 @@
    "não pode explorar atividade econômica"
   ],
   "correta": 1,
-  "explicacao": "Na SEM, capital é misto com maioria votante da União."
+  "explicacao": "Na SEM, capital é misto com maioria votante da União.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32283",
@@ -7167,7 +7449,8 @@
   ],
   "correta": 2,
   "explicacao": "Órgão é centro de competência, sem personalidade.",
-  "imagem": "imagens/JUR-q32283.png"
+  "imagem": "imagens/JUR-q32283.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32284",
@@ -7192,7 +7475,8 @@
    "transferir titularidade a município"
   ],
   "correta": 3,
-  "explicacao": "Desconcentração é interna; descentralização é externa."
+  "explicacao": "Desconcentração é interna; descentralização é externa.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32285",
@@ -7217,7 +7501,8 @@
    "mediante autorização legal, com registro de seus atos constitutivos"
   ],
   "correta": 4,
-  "explicacao": "CF, art. 37, XIX."
+  "explicacao": "CF, art. 37, XIX.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32286",
@@ -7243,7 +7528,8 @@
   ],
   "correta": 0,
   "explicacao": "Não há hierarquia entre direta e indireta, mas tutela.",
-  "imagem": "imagens/JUR-q32286.png"
+  "imagem": "imagens/JUR-q32286.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32287",
@@ -7268,7 +7554,8 @@
    "agência executiva"
   ],
   "correta": 1,
-  "explicacao": "Lei 11.107/2005, art. 6º."
+  "explicacao": "Lei 11.107/2005, art. 6º.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32288",
@@ -7293,7 +7580,8 @@
    "fundações privadas"
   ],
   "correta": 2,
-  "explicacao": "Ex.: ANATEL, ANVISA, como autarquias especiais."
+  "explicacao": "Ex.: ANATEL, ANVISA, como autarquias especiais.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32289",
@@ -7319,7 +7607,8 @@
   ],
   "correta": 3,
   "explicacao": "Classificação clássica dos requisitos do ato.",
-  "imagem": "imagens/JUR-q32289.png"
+  "imagem": "imagens/JUR-q32289.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32290",
@@ -7344,7 +7633,8 @@
    "relativa, admitindo prova em contrário"
   ],
   "correta": 4,
-  "explicacao": "Presunção juris tantum."
+  "explicacao": "Presunção juris tantum.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32291",
@@ -7369,7 +7659,8 @@
    "só vale após publicação no diário oficial"
   ],
   "correta": 0,
-  "explicacao": "Imperatividade é atributo de atos que impõem obrigações."
+  "explicacao": "Imperatividade é atributo de atos que impõem obrigações.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32292",
@@ -7395,7 +7686,8 @@
   ],
   "correta": 1,
   "explicacao": "Depende de previsão legal ou urgência.",
-  "imagem": "imagens/JUR-q32292.png"
+  "imagem": "imagens/JUR-q32292.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32293",
@@ -7420,7 +7712,8 @@
    "gera direito adquirido à manutenção do ato"
   ],
   "correta": 2,
-  "explicacao": "Revogação é juízo de mérito da Administração."
+  "explicacao": "Revogação é juízo de mérito da Administração.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32294",
@@ -7445,7 +7738,8 @@
    "somente para terceiros"
   ],
   "correta": 3,
-  "explicacao": "Anulação desfaz efeitos desde a origem, ressalvados terceiros de boa-fé."
+  "explicacao": "Anulação desfaz efeitos desde a origem, ressalvados terceiros de boa-fé.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32295",
@@ -7471,7 +7765,8 @@
   ],
   "correta": 4,
   "explicacao": "Lei 9.784/1999, art. 55.",
-  "imagem": "imagens/JUR-q32295.png"
+  "imagem": "imagens/JUR-q32295.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32296",
@@ -7496,7 +7791,8 @@
    "poder de contrariar a finalidade legal"
   ],
   "correta": 0,
-  "explicacao": "Discricionariedade é liberdade dentro dos limites legais."
+  "explicacao": "Discricionariedade é liberdade dentro dos limites legais.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32297",
@@ -7521,7 +7817,8 @@
    "revoga ato válido"
   ],
   "correta": 1,
-  "explicacao": "É vício de finalidade, causa de nulidade."
+  "explicacao": "É vício de finalidade, causa de nulidade.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32298",
@@ -7547,7 +7844,8 @@
   ],
   "correta": 2,
   "explicacao": "É atividade de limitação administrativa à liberdade e propriedade.",
-  "imagem": "imagens/JUR-q32298.png"
+  "imagem": "imagens/JUR-q32298.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32299",
@@ -7572,7 +7870,8 @@
    "imunidade a controle"
   ],
   "correta": 3,
-  "explicacao": "Atributos clássicos do poder de polícia."
+  "explicacao": "Atributos clássicos do poder de polícia.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32300",
@@ -7597,7 +7896,8 @@
    "dar ordens, fiscalizar e avocar atribuições, nos limites legais"
   ],
   "correta": 4,
-  "explicacao": "Hierarquia organiza a Administração internamente."
+  "explicacao": "Hierarquia organiza a Administração internamente.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32301",
@@ -7623,7 +7923,8 @@
   ],
   "correta": 0,
   "explicacao": "Distingue-se do poder de polícia geral.",
-  "imagem": "imagens/JUR-q32301.png"
+  "imagem": "imagens/JUR-q32301.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32302",
@@ -7648,7 +7949,8 @@
    "Tribunal de Contas, por instrução normativa com força de lei"
   ],
   "correta": 1,
-  "explicacao": "CF, art. 84, IV."
+  "explicacao": "CF, art. 84, IV.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32303",
@@ -7673,7 +7975,8 @@
    "é cabível para edição de atos normativos"
   ],
   "correta": 2,
-  "explicacao": "Art. 13 e 14 da Lei 9.784/1999."
+  "explicacao": "Art. 13 e 14 da Lei 9.784/1999.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32304",
@@ -7699,7 +8002,8 @@
   ],
   "correta": 3,
   "explicacao": "Art. 13, I, da Lei 9.784/1999.",
-  "imagem": "imagens/JUR-q32304.png"
+  "imagem": "imagens/JUR-q32304.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32305",
@@ -7724,7 +8028,8 @@
    "excesso de poder e desvio de finalidade"
   ],
   "correta": 4,
-  "explicacao": "Excesso: além da competência; desvio: fim diverso."
+  "explicacao": "Excesso: além da competência; desvio: fim diverso.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32306",
@@ -7749,7 +8054,8 @@
    "pode ser feita por subordinado"
   ],
   "correta": 0,
-  "explicacao": "Lei 9.784/1999, art. 15."
+  "explicacao": "Lei 9.784/1999, art. 15.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32307",
@@ -7775,7 +8081,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 2º da Lei 8.112/1990.",
-  "imagem": "imagens/JUR-q32307.png"
+  "imagem": "imagens/JUR-q32307.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32308",
@@ -7800,7 +8107,8 @@
    "a publicação do edital"
   ],
   "correta": 2,
-  "explicacao": "Art. 7º da Lei 8.112/1990."
+  "explicacao": "Art. 7º da Lei 8.112/1990.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32309",
@@ -7825,7 +8133,8 @@
    "90 dias"
   ],
   "correta": 3,
-  "explicacao": "Art. 13, §1º, da Lei 8.112/1990."
+  "explicacao": "Art. 13, §1º, da Lei 8.112/1990.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32310",
@@ -7851,7 +8160,8 @@
   ],
   "correta": 4,
   "explicacao": "CF, art. 41; Lei 8.112/1990, art. 20.",
-  "imagem": "imagens/JUR-q32310.png"
+  "imagem": "imagens/JUR-q32310.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32311",
@@ -7876,7 +8186,8 @@
    "5 anos de serviço público"
   ],
   "correta": 0,
-  "explicacao": "CF, art. 41, caput e §4º."
+  "explicacao": "CF, art. 41, caput e §4º.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32312",
@@ -7901,7 +8212,8 @@
    "reversão"
   ],
   "correta": 1,
-  "explicacao": "Art. 8º da Lei 8.112/1990 não prevê terceirização."
+  "explicacao": "Art. 8º da Lei 8.112/1990 não prevê terceirização.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32313",
@@ -7927,7 +8239,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 33 da Lei 8.112/1990.",
-  "imagem": "imagens/JUR-q32313.png"
+  "imagem": "imagens/JUR-q32313.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32314",
@@ -7952,7 +8265,8 @@
    "corrupção passiva"
   ],
   "correta": 3,
-  "explicacao": "Art. 129 da Lei 8.112/1990."
+  "explicacao": "Art. 129 da Lei 8.112/1990.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32315",
@@ -7977,7 +8291,8 @@
    "suspensão superior a 30 dias, demissão, cassação de aposentadoria ou destituição"
   ],
   "correta": 4,
-  "explicacao": "Art. 146 da Lei 8.112/1990."
+  "explicacao": "Art. 146 da Lei 8.112/1990.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32316",
@@ -8003,7 +8318,8 @@
   ],
   "correta": 0,
   "explicacao": "Art. 28 da Lei 14.133/2021; tomada de preços e convite foram extintos.",
-  "imagem": "imagens/JUR-q32316.png"
+  "imagem": "imagens/JUR-q32316.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32317",
@@ -8028,7 +8344,8 @@
    "alienação de bens inservíveis"
   ],
   "correta": 1,
-  "explicacao": "Art. 6º, XLI, e art. 29 da Lei 14.133/2021."
+  "explicacao": "Art. 6º, XLI, e art. 29 da Lei 14.133/2021.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32318",
@@ -8053,7 +8370,8 @@
    "escolhe trabalho artístico"
   ],
   "correta": 2,
-  "explicacao": "Art. 6º, XLII, da Lei 14.133/2021."
+  "explicacao": "Art. 6º, XLII, da Lei 14.133/2021.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32319",
@@ -8079,7 +8397,8 @@
   ],
   "correta": 3,
   "explicacao": "Art. 75, I e II, com valores atualizados por decreto.",
-  "imagem": "imagens/JUR-q32319.png"
+  "imagem": "imagens/JUR-q32319.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32320",
@@ -8104,7 +8423,8 @@
    "inviabilidade de competição"
   ],
   "correta": 4,
-  "explicacao": "Art. 74 da Lei 14.133/2021."
+  "explicacao": "Art. 74 da Lei 14.133/2021.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32321",
@@ -8129,7 +8449,8 @@
    "autoridade que homologa sempre sem análise"
   ],
   "correta": 0,
-  "explicacao": "Art. 6º, LX, e art. 8º da Lei 14.133/2021."
+  "explicacao": "Art. 6º, LX, e art. 8º da Lei 14.133/2021.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32322",
@@ -8155,7 +8476,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 6º, XX, da Lei 14.133/2021.",
-  "imagem": "imagens/JUR-q32322.png"
+  "imagem": "imagens/JUR-q32322.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32323",
@@ -8180,7 +8502,8 @@
    "se escolhe projeto arquitetônico"
   ],
   "correta": 2,
-  "explicacao": "Arts. 33 a 39 da Lei 14.133/2021."
+  "explicacao": "Arts. 33 a 39 da Lei 14.133/2021.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32324",
@@ -8205,7 +8528,8 @@
    "100% do valor do contrato"
   ],
   "correta": 3,
-  "explicacao": "Art. 98 da Lei 14.133/2021."
+  "explicacao": "Art. 98 da Lei 14.133/2021.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32325",
@@ -8231,7 +8555,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 107 da Lei 14.133/2021.",
-  "imagem": "imagens/JUR-q32325.png"
+  "imagem": "imagens/JUR-q32325.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32326",
@@ -8256,7 +8581,8 @@
    "não gera direito a reequilíbrio"
   ],
   "correta": 0,
-  "explicacao": "Arts. 124 a 136 da Lei 14.133/2021."
+  "explicacao": "Arts. 124 a 136 da Lei 14.133/2021.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32327",
@@ -8281,7 +8607,8 @@
    "sanção administrativa"
   ],
   "correta": 1,
-  "explicacao": "Art. 78, I, da Lei 14.133/2021."
+  "explicacao": "Art. 78, I, da Lei 14.133/2021.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32328",
@@ -8307,7 +8634,8 @@
   ],
   "correta": 2,
   "explicacao": "Art. 84 da Lei 14.133/2021.",
-  "imagem": "imagens/JUR-q32328.png"
+  "imagem": "imagens/JUR-q32328.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32329",
@@ -8332,7 +8660,8 @@
    "declaração de inidoneidade"
   ],
   "correta": 3,
-  "explicacao": "Art. 156 da Lei 14.133/2021."
+  "explicacao": "Art. 156 da Lei 14.133/2021.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32330",
@@ -8357,7 +8686,8 @@
    "por contrato, precedida de licitação na modalidade concorrência ou diálogo competitivo, por prazo determinado"
   ],
   "correta": 4,
-  "explicacao": "Lei 8.987/1995 e Lei 14.133/2021."
+  "explicacao": "Lei 8.987/1995 e Lei 14.133/2021.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32331",
@@ -8383,7 +8713,8 @@
   ],
   "correta": 0,
   "explicacao": "CF, art. 175, parágrafo único, I.",
-  "imagem": "imagens/JUR-q32331.png"
+  "imagem": "imagens/JUR-q32331.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32332",
@@ -8408,7 +8739,8 @@
    "interrupção a critério do prestador"
   ],
   "correta": 1,
-  "explicacao": "Art. 6º, §1º, da Lei 8.987/1995."
+  "explicacao": "Art. 6º, §1º, da Lei 8.987/1995.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32333",
@@ -8433,7 +8765,8 @@
    "ações de empresa estatal"
   ],
   "correta": 2,
-  "explicacao": "Código Civil, art. 99, I."
+  "explicacao": "Código Civil, art. 99, I.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32334",
@@ -8459,7 +8792,8 @@
   ],
   "correta": 3,
   "explicacao": "Código Civil, art. 99, III; podem ser alienados observada a lei.",
-  "imagem": "imagens/JUR-q32334.png"
+  "imagem": "imagens/JUR-q32334.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32335",
@@ -8484,7 +8818,8 @@
    "inalienáveis enquanto afetados, impenhoráveis e imprescritíveis"
   ],
   "correta": 4,
-  "explicacao": "CF, art. 100; CC, arts. 100 a 103."
+  "explicacao": "CF, art. 100; CC, arts. 100 a 103.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32336",
@@ -8509,7 +8844,8 @@
    "seu arrendamento"
   ],
   "correta": 0,
-  "explicacao": "Desafetação retira a destinação pública."
+  "explicacao": "Desafetação retira a destinação pública.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32337",
@@ -8535,7 +8871,8 @@
   ],
   "correta": 1,
   "explicacao": "CF, art. 5º, XXIV; Decreto-Lei 3.365/1941.",
-  "imagem": "imagens/JUR-q32337.png"
+  "imagem": "imagens/JUR-q32337.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32338",
@@ -8560,12 +8897,13 @@
    "dispensa registro em qualquer caso"
   ],
   "correta": 2,
-  "explicacao": "Gera indenização se houver prejuízo ao proprietário."
+  "explicacao": "Gera indenização se houver prejuízo ao proprietário.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32339",
   "materia": "Direito Administrativo",
-  "assunto": "Responsabilidade do Estado e controle",
+  "assunto": "Controle e responsabilidade do Estado",
   "concursos": [
    "agu",
    "dpu",
@@ -8585,12 +8923,13 @@
    "dependente de condenação criminal do agente"
   ],
   "correta": 3,
-  "explicacao": "Independe de culpa, exigidos dano, conduta e nexo."
+  "explicacao": "Independe de culpa, exigidos dano, conduta e nexo.",
+  "termos": "Noções de Direito Administrativo Responsabilidade do Estado e controle"
  },
  {
   "id": "q32340",
   "materia": "Direito Administrativo",
-  "assunto": "Responsabilidade do Estado e controle",
+  "assunto": "Controle e responsabilidade do Estado",
   "concursos": [
    "agu",
    "dpu",
@@ -8611,12 +8950,13 @@
   ],
   "correta": 4,
   "explicacao": "Culpa concorrente reduz a indenização.",
-  "imagem": "imagens/JUR-q32340.png"
+  "imagem": "imagens/JUR-q32340.png",
+  "termos": "Noções de Direito Administrativo Responsabilidade do Estado e controle"
  },
  {
   "id": "q32341",
   "materia": "Direito Administrativo",
-  "assunto": "Responsabilidade do Estado e controle",
+  "assunto": "Controle e responsabilidade do Estado",
   "concursos": [
    "agu",
    "dpu",
@@ -8636,12 +8976,13 @@
    "renúncia da vítima"
   ],
   "correta": 0,
-  "explicacao": "CF, art. 37, §6º, parte final."
+  "explicacao": "CF, art. 37, §6º, parte final.",
+  "termos": "Noções de Direito Administrativo Responsabilidade do Estado e controle"
  },
  {
   "id": "q32342",
   "materia": "Direito Administrativo",
-  "assunto": "Responsabilidade do Estado e controle",
+  "assunto": "Controle e responsabilidade do Estado",
   "concursos": [
    "agu",
    "dpu",
@@ -8661,12 +9002,13 @@
    "Banco Central"
   ],
   "correta": 1,
-  "explicacao": "CF, art. 71."
+  "explicacao": "CF, art. 71.",
+  "termos": "Noções de Direito Administrativo Responsabilidade do Estado e controle"
  },
  {
   "id": "q32343",
   "materia": "Direito Administrativo",
-  "assunto": "Responsabilidade do Estado e controle",
+  "assunto": "Controle e responsabilidade do Estado",
   "concursos": [
    "agu",
    "dpu",
@@ -8687,12 +9029,13 @@
   ],
   "correta": 2,
   "explicacao": "CF, art. 74.",
-  "imagem": "imagens/JUR-q32343.png"
+  "imagem": "imagens/JUR-q32343.png",
+  "termos": "Noções de Direito Administrativo Responsabilidade do Estado e controle"
  },
  {
   "id": "q32344",
   "materia": "Direito Administrativo",
-  "assunto": "Responsabilidade do Estado e controle",
+  "assunto": "Controle e responsabilidade do Estado",
   "concursos": [
    "agu",
    "dpu",
@@ -8712,12 +9055,13 @@
    "omissão legislativa abstrata"
   ],
   "correta": 3,
-  "explicacao": "CF, art. 5º, LXIX; Lei 12.016/2009."
+  "explicacao": "CF, art. 5º, LXIX; Lei 12.016/2009.",
+  "termos": "Noções de Direito Administrativo Responsabilidade do Estado e controle"
  },
  {
   "id": "q32345",
   "materia": "Direito Administrativo",
-  "assunto": "Responsabilidade do Estado e controle",
+  "assunto": "Controle e responsabilidade do Estado",
   "concursos": [
    "agu",
    "dpu",
@@ -8737,12 +9081,13 @@
    "qualquer cidadão, para anular ato lesivo ao patrimônio público, à moralidade, ao meio ambiente ou ao patrimônio histórico e cultural"
   ],
   "correta": 4,
-  "explicacao": "CF, art. 5º, LXXIII; Lei 4.717/1965."
+  "explicacao": "CF, art. 5º, LXXIII; Lei 4.717/1965.",
+  "termos": "Noções de Direito Administrativo Responsabilidade do Estado e controle"
  },
  {
   "id": "q32346",
   "materia": "Direito Administrativo",
-  "assunto": "Responsabilidade do Estado e controle",
+  "assunto": "Controle e responsabilidade do Estado",
   "concursos": [
    "agu",
    "dpu",
@@ -8763,12 +9108,13 @@
   ],
   "correta": 0,
   "explicacao": "CF, art. 71, VIII.",
-  "imagem": "imagens/JUR-q32346.png"
+  "imagem": "imagens/JUR-q32346.png",
+  "termos": "Noções de Direito Administrativo Responsabilidade do Estado e controle"
  },
  {
   "id": "q32347",
   "materia": "Direito Administrativo",
-  "assunto": "Responsabilidade do Estado e controle",
+  "assunto": "Controle e responsabilidade do Estado",
   "concursos": [
    "agu",
    "dpu",
@@ -8788,7 +9134,8 @@
    "inexistente para qualquer dano ao erário"
   ],
   "correta": 1,
-  "explicacao": "Tema 897 do STF; CF, art. 37, §5º."
+  "explicacao": "Tema 897 do STF; CF, art. 37, §5º.",
+  "termos": "Noções de Direito Administrativo Responsabilidade do Estado e controle"
  },
  {
   "id": "q32348",
@@ -8813,7 +9160,8 @@
    "dano presumido em todos os casos"
   ],
   "correta": 2,
-  "explicacao": "Nova redação da Lei 8.429/1992 exige dolo."
+  "explicacao": "Nova redação da Lei 8.429/1992 exige dolo.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32349",
@@ -8839,7 +9187,8 @@
   ],
   "correta": 3,
   "explicacao": "Arts. 9º, 10 e 11 da Lei 8.429/1992.",
-  "imagem": "imagens/JUR-q32349.png"
+  "imagem": "imagens/JUR-q32349.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32350",
@@ -8864,7 +9213,8 @@
    "é de até 14 anos no enriquecimento ilícito e até 12 anos no dano ao erário, não prevista para violação a princípios"
   ],
   "correta": 4,
-  "explicacao": "Art. 12 da Lei 8.429/1992, com redação da Lei 14.230/2021."
+  "explicacao": "Art. 12 da Lei 8.429/1992, com redação da Lei 14.230/2021.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32351",
@@ -8889,7 +9239,8 @@
    "imprescritível em todos os casos"
   ],
   "correta": 0,
-  "explicacao": "Art. 23 da Lei 8.429/1992."
+  "explicacao": "Art. 23 da Lei 8.429/1992.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32352",
@@ -8915,7 +9266,8 @@
   ],
   "correta": 1,
   "explicacao": "Art. 49 da Lei 9.784/1999.",
-  "imagem": "imagens/JUR-q32352.png"
+  "imagem": "imagens/JUR-q32352.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32353",
@@ -8940,7 +9292,8 @@
    "60 dias"
   ],
   "correta": 2,
-  "explicacao": "Art. 59 da Lei 9.784/1999."
+  "explicacao": "Art. 59 da Lei 9.784/1999.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32354",
@@ -8965,7 +9318,8 @@
    "10 anos"
   ],
   "correta": 3,
-  "explicacao": "Lei 9.784/1999, art. 54."
+  "explicacao": "Lei 9.784/1999, art. 54.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32355",
@@ -8991,7 +9345,8 @@
   ],
   "correta": 4,
   "explicacao": "Lei 13.709/2018, art. 5º, II.",
-  "imagem": "imagens/JUR-q32355.png"
+  "imagem": "imagens/JUR-q32355.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32356",
@@ -9016,7 +9371,8 @@
    "dispensa de base legal"
   ],
   "correta": 0,
-  "explicacao": "LGPD, arts. 6º e 23."
+  "explicacao": "LGPD, arts. 6º e 23.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32357",
@@ -9041,7 +9397,8 @@
    "50 anos"
   ],
   "correta": 1,
-  "explicacao": "Lei 12.527/2011, art. 24."
+  "explicacao": "Lei 12.527/2011, art. 24.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32358",
@@ -9067,7 +9424,8 @@
   ],
   "correta": 2,
   "explicacao": "CF, art. 5º, LXXII.",
-  "imagem": "imagens/JUR-q32358.png"
+  "imagem": "imagens/JUR-q32358.png",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32359",
@@ -9092,7 +9450,8 @@
    "recurso administrativo"
   ],
   "correta": 3,
-  "explicacao": "Art. 2º, parágrafo único, XI."
+  "explicacao": "Art. 2º, parágrafo único, XI.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32360",
@@ -9117,7 +9476,8 @@
    "aplicação retroativa de nova interpretação a situações já consolidadas"
   ],
   "correta": 4,
-  "explicacao": "Art. 2º, parágrafo único, XIII."
+  "explicacao": "Art. 2º, parágrafo único, XIII.",
+  "termos": "Noções de Direito Administrativo"
  },
  {
   "id": "q32361",
@@ -9143,7 +9503,8 @@
   ],
   "correta": 0,
   "explicacao": "LINDB, art. 1º.",
-  "imagem": "imagens/JUR-q32361.png"
+  "imagem": "imagens/JUR-q32361.png",
+  "termos": ""
  },
  {
   "id": "q32362",
@@ -9168,7 +9529,8 @@
    "torna ineficazes atos jurídicos perfeitos"
   ],
   "correta": 1,
-  "explicacao": "LINDB, art. 2º, §2º."
+  "explicacao": "LINDB, art. 2º, §2º.",
+  "termos": ""
  },
  {
   "id": "q32363",
@@ -9193,7 +9555,8 @@
    "o CPC, art. 1º"
   ],
   "correta": 2,
-  "explicacao": "Princípio da obrigatoriedade da lei."
+  "explicacao": "Princípio da obrigatoriedade da lei.",
+  "termos": ""
  },
  {
   "id": "q32364",
@@ -9219,7 +9582,8 @@
   ],
   "correta": 3,
   "explicacao": "LINDB, art. 4º.",
-  "imagem": "imagens/JUR-q32364.png"
+  "imagem": "imagens/JUR-q32364.png",
+  "termos": ""
  },
  {
   "id": "q32365",
@@ -9244,7 +9608,8 @@
    "do nascimento com vida, ressalvados os direitos do nascituro"
   ],
   "correta": 4,
-  "explicacao": "CC, art. 2º."
+  "explicacao": "CC, art. 2º.",
+  "termos": ""
  },
  {
   "id": "q32366",
@@ -9269,7 +9634,8 @@
    "pródigos"
   ],
   "correta": 0,
-  "explicacao": "CC, art. 3º, com redação da Lei 13.146/2015."
+  "explicacao": "CC, art. 3º, com redação da Lei 13.146/2015.",
+  "termos": ""
  },
  {
   "id": "q32367",
@@ -9295,7 +9661,8 @@
   ],
   "correta": 1,
   "explicacao": "CC, art. 5º, parágrafo único, I.",
-  "imagem": "imagens/JUR-q32367.png"
+  "imagem": "imagens/JUR-q32367.png",
+  "termos": ""
  },
  {
   "id": "q32368",
@@ -9320,7 +9687,8 @@
    "não houver herdeiros conhecidos"
   ],
   "correta": 2,
-  "explicacao": "CC, art. 7º, I."
+  "explicacao": "CC, art. 7º, I.",
+  "termos": ""
  },
  {
   "id": "q32369",
@@ -9345,7 +9713,8 @@
    "qualquer lugar onde se encontre"
   ],
   "correta": 3,
-  "explicacao": "CC, art. 70."
+  "explicacao": "CC, art. 70.",
+  "termos": ""
  },
  {
   "id": "q32370",
@@ -9371,7 +9740,8 @@
   ],
   "correta": 4,
   "explicacao": "CC, art. 50.",
-  "imagem": "imagens/JUR-q32370.png"
+  "imagem": "imagens/JUR-q32370.png",
+  "termos": ""
  },
  {
   "id": "q32371",
@@ -9396,7 +9766,8 @@
    "energia elétrica com valor econômico"
   ],
   "correta": 0,
-  "explicacao": "CC, art. 79."
+  "explicacao": "CC, art. 79.",
+  "termos": ""
  },
  {
   "id": "q32372",
@@ -9421,7 +9792,8 @@
    "não têm valor econômico"
   ],
   "correta": 1,
-  "explicacao": "CC, art. 85."
+  "explicacao": "CC, art. 85.",
+  "termos": ""
  },
  {
   "id": "q32373",
@@ -9447,7 +9819,8 @@
   ],
   "correta": 2,
   "explicacao": "CC, art. 166; anuláveis estão no art. 171.",
-  "imagem": "imagens/JUR-q32373.png"
+  "imagem": "imagens/JUR-q32373.png",
+  "termos": ""
  },
  {
   "id": "q32374",
@@ -9472,7 +9845,8 @@
    "erro sobre motivo irrelevante"
   ],
   "correta": 3,
-  "explicacao": "CC, arts. 138 a 144."
+  "explicacao": "CC, arts. 138 a 144.",
+  "termos": ""
  },
  {
   "id": "q32375",
@@ -9497,7 +9871,8 @@
    "nulo, subsistindo o que se dissimulou se válido for na substância e na forma"
   ],
   "correta": 4,
-  "explicacao": "CC, art. 167."
+  "explicacao": "CC, art. 167.",
+  "termos": ""
  },
  {
   "id": "q32376",
@@ -9523,7 +9898,8 @@
   ],
   "correta": 0,
   "explicacao": "CC, art. 121.",
-  "imagem": "imagens/JUR-q32376.png"
+  "imagem": "imagens/JUR-q32376.png",
+  "termos": ""
  },
  {
   "id": "q32377",
@@ -9548,7 +9924,8 @@
    "15 anos"
   ],
   "correta": 1,
-  "explicacao": "CC, art. 205."
+  "explicacao": "CC, art. 205.",
+  "termos": ""
  },
  {
   "id": "q32378",
@@ -9573,7 +9950,8 @@
    "execução de sentença em qualquer caso"
   ],
   "correta": 2,
-  "explicacao": "CC, art. 206, §3º, V."
+  "explicacao": "CC, art. 206, §3º, V.",
+  "termos": ""
  },
  {
   "id": "q32379",
@@ -9599,7 +9977,8 @@
   ],
   "correta": 3,
   "explicacao": "CC, art. 207.",
-  "imagem": "imagens/JUR-q32379.png"
+  "imagem": "imagens/JUR-q32379.png",
+  "termos": ""
  },
  {
   "id": "q32380",
@@ -9624,7 +10003,8 @@
    "os absolutamente incapazes"
   ],
   "correta": 4,
-  "explicacao": "CC, art. 198, I."
+  "explicacao": "CC, art. 198, I.",
+  "termos": ""
  },
  {
   "id": "q32381",
@@ -9649,7 +10029,8 @@
    "o devedor deve entregar outra coisa qualquer"
   ],
   "correta": 0,
-  "explicacao": "CC, art. 234."
+  "explicacao": "CC, art. 234.",
+  "termos": ""
  },
  {
   "id": "q32382",
@@ -9675,7 +10056,8 @@
   ],
   "correta": 1,
   "explicacao": "CC, art. 264.",
-  "imagem": "imagens/JUR-q32382.png"
+  "imagem": "imagens/JUR-q32382.png",
+  "termos": ""
  },
  {
   "id": "q32383",
@@ -9700,7 +10082,8 @@
    "considerado doação"
   ],
   "correta": 2,
-  "explicacao": "CC, art. 309."
+  "explicacao": "CC, art. 309.",
+  "termos": ""
  },
  {
   "id": "q32384",
@@ -9725,7 +10108,8 @@
    "o credor é incapaz sem representação"
   ],
   "correta": 3,
-  "explicacao": "CC, art. 368."
+  "explicacao": "CC, art. 368.",
+  "termos": ""
  },
  {
   "id": "q32385",
@@ -9751,7 +10135,8 @@
   ],
   "correta": 4,
   "explicacao": "CC, art. 360.",
-  "imagem": "imagens/JUR-q32385.png"
+  "imagem": "imagens/JUR-q32385.png",
+  "termos": ""
  },
  {
   "id": "q32386",
@@ -9776,7 +10161,8 @@
    "só vale em contratos bancários"
   ],
   "correta": 0,
-  "explicacao": "CC, art. 410."
+  "explicacao": "CC, art. 410.",
+  "termos": ""
  },
  {
   "id": "q32387",
@@ -9801,7 +10187,8 @@
    "art. 1.228 do Código Civil"
   ],
   "correta": 1,
-  "explicacao": "Liberdade contratual exercida nos limites da função social."
+  "explicacao": "Liberdade contratual exercida nos limites da função social.",
+  "termos": ""
  },
  {
   "id": "q32388",
@@ -9827,7 +10214,8 @@
   ],
   "correta": 2,
   "explicacao": "CC, art. 422.",
-  "imagem": "imagens/JUR-q32388.png"
+  "imagem": "imagens/JUR-q32388.png",
+  "termos": ""
  },
  {
   "id": "q32389",
@@ -9852,7 +10240,8 @@
    "a emissão da nota fiscal"
   ],
   "correta": 3,
-  "explicacao": "CC, art. 1.267."
+  "explicacao": "CC, art. 1.267.",
+  "termos": ""
  },
  {
   "id": "q32390",
@@ -9877,7 +10266,8 @@
    "sentença judicial que a atribui a terceiro com direito anterior"
   ],
   "correta": 4,
-  "explicacao": "CC, art. 447."
+  "explicacao": "CC, art. 447.",
+  "termos": ""
  },
  {
   "id": "q32391",
@@ -9903,7 +10293,8 @@
   ],
   "correta": 0,
   "explicacao": "CC, art. 441.",
-  "imagem": "imagens/JUR-q32391.png"
+  "imagem": "imagens/JUR-q32391.png",
+  "termos": ""
  },
  {
   "id": "q32392",
@@ -9928,7 +10319,8 @@
    "testemunhas apenas"
   ],
   "correta": 1,
-  "explicacao": "CC, art. 541 e art. 108."
+  "explicacao": "CC, art. 541 e art. 108.",
+  "termos": ""
  },
  {
   "id": "q32393",
@@ -9953,7 +10345,8 @@
    "dispensa outorga conjugal em qualquer regime"
   ],
   "correta": 2,
-  "explicacao": "CC, arts. 819 e 820."
+  "explicacao": "CC, arts. 819 e 820.",
+  "termos": ""
  },
  {
   "id": "q32394",
@@ -9979,7 +10372,8 @@
   ],
   "correta": 3,
   "explicacao": "Lei do Inquilinato.",
-  "imagem": "imagens/JUR-q32394.png"
+  "imagem": "imagens/JUR-q32394.png",
+  "termos": ""
  },
  {
   "id": "q32395",
@@ -10004,7 +10398,8 @@
    "acontecimento extraordinário e imprevisível que torne a prestação excessivamente onerosa para uma parte"
   ],
   "correta": 4,
-  "explicacao": "CC, art. 478."
+  "explicacao": "CC, art. 478.",
+  "termos": ""
  },
  {
   "id": "q32396",
@@ -10029,7 +10424,8 @@
    "condenação criminal prévia"
   ],
   "correta": 0,
-  "explicacao": "CC, arts. 186 e 927, caput."
+  "explicacao": "CC, arts. 186 e 927, caput.",
+  "termos": ""
  },
  {
   "id": "q32397",
@@ -10055,7 +10451,8 @@
   ],
   "correta": 1,
   "explicacao": "CC, art. 927, parágrafo único.",
-  "imagem": "imagens/JUR-q32397.png"
+  "imagem": "imagens/JUR-q32397.png",
+  "termos": ""
  },
  {
   "id": "q32398",
@@ -10080,7 +10477,8 @@
    "equivale a multa penal"
   ],
   "correta": 2,
-  "explicacao": "Dano moral in re ipsa em diversas hipóteses."
+  "explicacao": "Dano moral in re ipsa em diversas hipóteses.",
+  "termos": ""
  },
  {
   "id": "q32399",
@@ -10105,7 +10503,8 @@
    "nunca, se o menor tiver patrimônio"
   ],
   "correta": 3,
-  "explicacao": "CC, arts. 932, I, e 933."
+  "explicacao": "CC, arts. 932, I, e 933.",
+  "termos": ""
  },
  {
   "id": "q32400",
@@ -10131,7 +10530,8 @@
   ],
   "correta": 4,
   "explicacao": "CC, art. 944.",
-  "imagem": "imagens/JUR-q32400.png"
+  "imagem": "imagens/JUR-q32400.png",
+  "termos": ""
  },
  {
   "id": "q32401",
@@ -10156,7 +10556,8 @@
    "extingue-se a pretensão"
   ],
   "correta": 0,
-  "explicacao": "CC, art. 945."
+  "explicacao": "CC, art. 945.",
+  "termos": ""
  },
  {
   "id": "q32402",
@@ -10181,7 +10582,8 @@
    "recusa proposta comercial"
   ],
   "correta": 1,
-  "explicacao": "CC, art. 187."
+  "explicacao": "CC, art. 187.",
+  "termos": ""
  },
  {
   "id": "q32403",
@@ -10207,7 +10609,8 @@
   ],
   "correta": 2,
   "explicacao": "CDC, art. 12.",
-  "imagem": "imagens/JUR-q32403.png"
+  "imagem": "imagens/JUR-q32403.png",
+  "termos": ""
  },
  {
   "id": "q32404",
@@ -10232,7 +10635,8 @@
    "90 dias"
   ],
   "correta": 3,
-  "explicacao": "CDC, art. 27."
+  "explicacao": "CDC, art. 27.",
+  "termos": ""
  },
  {
   "id": "q32405",
@@ -10257,7 +10661,8 @@
    "ao que a vítima razoavelmente deixou de lucrar em razão do dano"
   ],
   "correta": 4,
-  "explicacao": "CC, art. 402."
+  "explicacao": "CC, art. 402.",
+  "termos": ""
  },
  {
   "id": "q32406",
@@ -10283,7 +10688,8 @@
   ],
   "correta": 0,
   "explicacao": "CC, art. 1.228.",
-  "imagem": "imagens/JUR-q32406.png"
+  "imagem": "imagens/JUR-q32406.png",
+  "termos": ""
  },
  {
   "id": "q32407",
@@ -10308,7 +10714,8 @@
    "3 anos com justo título"
   ],
   "correta": 1,
-  "explicacao": "CC, art. 1.238."
+  "explicacao": "CC, art. 1.238.",
+  "termos": ""
  },
  {
   "id": "q32408",
@@ -10333,7 +10740,8 @@
    "250 metros quadrados e 15 anos"
   ],
   "correta": 2,
-  "explicacao": "CF, art. 183; CC, art. 1.240."
+  "explicacao": "CF, art. 183; CC, art. 1.240.",
+  "termos": ""
  },
  {
   "id": "q32409",
@@ -10359,7 +10767,8 @@
   ],
   "correta": 3,
   "explicacao": "CC, art. 1.390.",
-  "imagem": "imagens/JUR-q32409.png"
+  "imagem": "imagens/JUR-q32409.png",
+  "termos": ""
  },
  {
   "id": "q32410",
@@ -10384,7 +10793,8 @@
    "bens imóveis e bens equiparados por lei, sem transferência da posse ao credor"
   ],
   "correta": 4,
-  "explicacao": "CC, art. 1.473."
+  "explicacao": "CC, art. 1.473.",
+  "termos": ""
  },
  {
   "id": "q32411",
@@ -10409,7 +10819,8 @@
    "proventos do trabalho pessoal em qualquer caso"
   ],
   "correta": 0,
-  "explicacao": "CC, arts. 1.658 a 1.666."
+  "explicacao": "CC, arts. 1.658 a 1.666.",
+  "termos": ""
  },
  {
   "id": "q32412",
@@ -10435,7 +10846,8 @@
   ],
   "correta": 1,
   "explicacao": "CF, art. 226, §6º.",
-  "imagem": "imagens/JUR-q32412.png"
+  "imagem": "imagens/JUR-q32412.png",
+  "termos": ""
  },
  {
   "id": "q32413",
@@ -10460,7 +10872,8 @@
    "dispensa fixação de residência de referência"
   ],
   "correta": 2,
-  "explicacao": "CC, art. 1.584, §2º."
+  "explicacao": "CC, art. 1.584, §2º.",
+  "termos": ""
  },
  {
   "id": "q32414",
@@ -10485,7 +10898,8 @@
    "apenas cônjuge e ascendentes"
   ],
   "correta": 3,
-  "explicacao": "CC, art. 1.845."
+  "explicacao": "CC, art. 1.845.",
+  "termos": ""
  },
  {
   "id": "q32415",
@@ -10511,7 +10925,8 @@
   ],
   "correta": 4,
   "explicacao": "CC, art. 1.846.",
-  "imagem": "imagens/JUR-q32415.png"
+  "imagem": "imagens/JUR-q32415.png",
+  "termos": ""
  },
  {
   "id": "q32416",
@@ -10536,7 +10951,8 @@
    "oficial de registro de imóveis"
   ],
   "correta": 0,
-  "explicacao": "CC, art. 1.864."
+  "explicacao": "CC, art. 1.864.",
+  "termos": ""
  },
  {
   "id": "q32417",
@@ -10561,7 +10977,8 @@
    "Município ou União"
   ],
   "correta": 1,
-  "explicacao": "CC, art. 1.829."
+  "explicacao": "CC, art. 1.829.",
+  "termos": ""
  },
  {
   "id": "q32418",
@@ -10587,7 +11004,8 @@
   ],
   "correta": 2,
   "explicacao": "CC, art. 1.723.",
-  "imagem": "imagens/JUR-q32418.png"
+  "imagem": "imagens/JUR-q32418.png",
+  "termos": ""
  },
  {
   "id": "q32419",
@@ -10612,7 +11030,8 @@
    "apenas após divórcio litigioso"
   ],
   "correta": 3,
-  "explicacao": "CC, art. 1.694."
+  "explicacao": "CC, art. 1.694.",
+  "termos": ""
  },
  {
   "id": "q32420",
@@ -10637,7 +11056,8 @@
    "é irrevogável e atribui condição de filho, desligando vínculos com pais e parentes consanguíneos, salvo impedimentos matrimoniais"
   ],
   "correta": 4,
-  "explicacao": "ECA, arts. 39 a 52."
+  "explicacao": "ECA, arts. 39 a 52.",
+  "termos": ""
  },
  {
   "id": "q32421",
@@ -10663,7 +11083,8 @@
   ],
   "correta": 0,
   "explicacao": "CPC, art. 1º.",
-  "imagem": "imagens/JUR-q32421.png"
+  "imagem": "imagens/JUR-q32421.png",
+  "termos": ""
  },
  {
   "id": "q32422",
@@ -10688,7 +11109,8 @@
    "da publicidade"
   ],
   "correta": 1,
-  "explicacao": "CPC, art. 2º."
+  "explicacao": "CPC, art. 2º.",
+  "termos": ""
  },
  {
   "id": "q32423",
@@ -10713,7 +11135,8 @@
    "a cláusula de eleição de foro em qualquer caso"
   ],
   "correta": 2,
-  "explicacao": "CPC, art. 3º."
+  "explicacao": "CPC, art. 3º.",
+  "termos": ""
  },
  {
   "id": "q32424",
@@ -10739,7 +11162,8 @@
   ],
   "correta": 3,
   "explicacao": "CPC, art. 4º.",
-  "imagem": "imagens/JUR-q32424.png"
+  "imagem": "imagens/JUR-q32424.png",
+  "termos": ""
  },
  {
   "id": "q32425",
@@ -10764,7 +11188,8 @@
    "a boa-fé"
   ],
   "correta": 4,
-  "explicacao": "CPC, art. 5º."
+  "explicacao": "CPC, art. 5º.",
+  "termos": ""
  },
  {
   "id": "q32426",
@@ -10789,7 +11214,8 @@
    "baseada em prova ilícita"
   ],
   "correta": 0,
-  "explicacao": "CPC, art. 6º, princípio da cooperação."
+  "explicacao": "CPC, art. 6º, princípio da cooperação.",
+  "termos": ""
  },
  {
   "id": "q32427",
@@ -10815,7 +11241,8 @@
   ],
   "correta": 1,
   "explicacao": "CPC, art. 7º.",
-  "imagem": "imagens/JUR-q32427.png"
+  "imagem": "imagens/JUR-q32427.png",
+  "termos": ""
  },
  {
   "id": "q32428",
@@ -10840,7 +11267,8 @@
    "publicidade sem exceções"
   ],
   "correta": 2,
-  "explicacao": "CPC, art. 8º."
+  "explicacao": "CPC, art. 8º.",
+  "termos": ""
  },
  {
   "id": "q32429",
@@ -10865,7 +11293,8 @@
    "homologação de acordo"
   ],
   "correta": 3,
-  "explicacao": "CPC, art. 9º."
+  "explicacao": "CPC, art. 9º.",
+  "termos": ""
  },
  {
   "id": "q32430",
@@ -10891,7 +11320,8 @@
   ],
   "correta": 4,
   "explicacao": "CPC, art. 10, vedação à decisão surpresa.",
-  "imagem": "imagens/JUR-q32430.png"
+  "imagem": "imagens/JUR-q32430.png",
+  "termos": ""
  },
  {
   "id": "q32431",
@@ -10916,7 +11346,8 @@
    "renunciável pelo réu"
   ],
   "correta": 0,
-  "explicacao": "CPC, art. 62."
+  "explicacao": "CPC, art. 62.",
+  "termos": ""
  },
  {
   "id": "q32432",
@@ -10941,7 +11372,8 @@
    "após a sentença"
   ],
   "correta": 1,
-  "explicacao": "CPC, arts. 64 e 65."
+  "explicacao": "CPC, arts. 64 e 65.",
+  "termos": ""
  },
  {
   "id": "q32433",
@@ -10967,7 +11399,8 @@
   ],
   "correta": 2,
   "explicacao": "CPC, art. 55.",
-  "imagem": "imagens/JUR-q32433.png"
+  "imagem": "imagens/JUR-q32433.png",
+  "termos": ""
  },
  {
   "id": "q32434",
@@ -10992,7 +11425,8 @@
    "o réu é o mesmo"
   ],
   "correta": 3,
-  "explicacao": "CPC, art. 56."
+  "explicacao": "CPC, art. 56.",
+  "termos": ""
  },
  {
   "id": "q32435",
@@ -11017,7 +11451,8 @@
    "por disposição de lei ou pela natureza da relação jurídica, a eficácia da sentença depender da citação de todos"
   ],
   "correta": 4,
-  "explicacao": "CPC, art. 114."
+  "explicacao": "CPC, art. 114.",
+  "termos": ""
  },
  {
   "id": "q32436",
@@ -11043,7 +11478,8 @@
   ],
   "correta": 0,
   "explicacao": "CPC, art. 119.",
-  "imagem": "imagens/JUR-q32436.png"
+  "imagem": "imagens/JUR-q32436.png",
+  "termos": ""
  },
  {
   "id": "q32437",
@@ -11068,7 +11504,8 @@
    "para substituir parte ilegítima"
   ],
   "correta": 1,
-  "explicacao": "CPC, art. 125."
+  "explicacao": "CPC, art. 125.",
+  "termos": ""
  },
  {
   "id": "q32438",
@@ -11093,7 +11530,8 @@
    "advogado da parte contrária"
   ],
   "correta": 2,
-  "explicacao": "CPC, art. 130."
+  "explicacao": "CPC, art. 130.",
+  "termos": ""
  },
  {
   "id": "q32439",
@@ -11119,7 +11557,8 @@
   ],
   "correta": 3,
   "explicacao": "CPC, art. 103; Estatuto da OAB.",
-  "imagem": "imagens/JUR-q32439.png"
+  "imagem": "imagens/JUR-q32439.png",
+  "termos": ""
  },
  {
   "id": "q32440",
@@ -11144,7 +11583,8 @@
    "interesse público ou social, interesse de incapaz e litígios coletivos pela posse de terra rural ou urbana"
   ],
   "correta": 4,
-  "explicacao": "CPC, art. 178."
+  "explicacao": "CPC, art. 178.",
+  "termos": ""
  },
  {
   "id": "q32441",
@@ -11169,7 +11609,8 @@
    "em dias corridos sem exceção"
   ],
   "correta": 0,
-  "explicacao": "CPC, art. 212."
+  "explicacao": "CPC, art. 212.",
+  "termos": ""
  },
  {
   "id": "q32442",
@@ -11195,7 +11636,8 @@
   ],
   "correta": 1,
   "explicacao": "CPC, art. 219.",
-  "imagem": "imagens/JUR-q32442.png"
+  "imagem": "imagens/JUR-q32442.png",
+  "termos": ""
  },
  {
   "id": "q32443",
@@ -11220,7 +11662,8 @@
    "por acordo verbal das partes sem homologação"
   ],
   "correta": 2,
-  "explicacao": "CPC, art. 220."
+  "explicacao": "CPC, art. 220.",
+  "termos": ""
  },
  {
   "id": "q32444",
@@ -11245,7 +11688,8 @@
    "extingue o processo"
   ],
   "correta": 3,
-  "explicacao": "CPC, art. 240."
+  "explicacao": "CPC, art. 240.",
+  "termos": ""
  },
  {
   "id": "q32445",
@@ -11271,7 +11715,8 @@
   ],
   "correta": 4,
   "explicacao": "CPC, art. 256.",
-  "imagem": "imagens/JUR-q32445.png"
+  "imagem": "imagens/JUR-q32445.png",
+  "termos": ""
  },
  {
   "id": "q32446",
@@ -11296,7 +11741,8 @@
    "interesse público genérico"
   ],
   "correta": 0,
-  "explicacao": "CPC, art. 300."
+  "explicacao": "CPC, art. 300.",
+  "termos": ""
  },
  {
   "id": "q32447",
@@ -11321,7 +11767,8 @@
    "a causa for de família"
   ],
   "correta": 1,
-  "explicacao": "CPC, art. 311, II."
+  "explicacao": "CPC, art. 311, II.",
+  "termos": ""
  },
  {
   "id": "q32448",
@@ -11347,7 +11794,8 @@
   ],
   "correta": 2,
   "explicacao": "CPC, arts. 303 e 304.",
-  "imagem": "imagens/JUR-q32448.png"
+  "imagem": "imagens/JUR-q32448.png",
+  "termos": ""
  },
  {
   "id": "q32449",
@@ -11372,7 +11820,8 @@
    "garantia integral sempre"
   ],
   "correta": 3,
-  "explicacao": "CPC, art. 305."
+  "explicacao": "CPC, art. 305.",
+  "termos": ""
  },
  {
   "id": "q32450",
@@ -11397,7 +11846,8 @@
    "agravo de instrumento"
   ],
   "correta": 4,
-  "explicacao": "CPC, art. 1.015, I."
+  "explicacao": "CPC, art. 1.015, I.",
+  "termos": ""
  },
  {
   "id": "q32451",
@@ -11423,7 +11873,8 @@
   ],
   "correta": 0,
   "explicacao": "CPC, art. 330.",
-  "imagem": "imagens/JUR-q32451.png"
+  "imagem": "imagens/JUR-q32451.png",
+  "termos": ""
  },
  {
   "id": "q32452",
@@ -11448,7 +11899,8 @@
    "5 dias úteis"
   ],
   "correta": 1,
-  "explicacao": "CPC, art. 335."
+  "explicacao": "CPC, art. 335.",
+  "termos": ""
  },
  {
   "id": "q32453",
@@ -11473,7 +11925,8 @@
    "sem relação com a causa"
   ],
   "correta": 2,
-  "explicacao": "CPC, art. 343."
+  "explicacao": "CPC, art. 343.",
+  "termos": ""
  },
  {
   "id": "q32454",
@@ -11499,7 +11952,8 @@
   ],
   "correta": 3,
   "explicacao": "CPC, art. 344.",
-  "imagem": "imagens/JUR-q32454.png"
+  "imagem": "imagens/JUR-q32454.png",
+  "termos": ""
  },
  {
   "id": "q32455",
@@ -11524,7 +11978,8 @@
    "ao autor quanto ao fato constitutivo de seu direito e ao réu quanto a fato impeditivo, modificativo ou extintivo"
   ],
   "correta": 4,
-  "explicacao": "CPC, art. 373."
+  "explicacao": "CPC, art. 373.",
+  "termos": ""
  },
  {
   "id": "q32456",
@@ -11549,7 +12004,8 @@
    "houver prova pericial"
   ],
   "correta": 0,
-  "explicacao": "CPC, art. 373, §1º."
+  "explicacao": "CPC, art. 373, §1º.",
+  "termos": ""
  },
  {
   "id": "q32457",
@@ -11575,7 +12031,8 @@
   ],
   "correta": 1,
   "explicacao": "CPC, art. 434.",
-  "imagem": "imagens/JUR-q32457.png"
+  "imagem": "imagens/JUR-q32457.png",
+  "termos": ""
  },
  {
   "id": "q32458",
@@ -11600,7 +12057,8 @@
    "reconhece decadência"
   ],
   "correta": 2,
-  "explicacao": "CPC, art. 485; prescrição e decadência são mérito, art. 487, II."
+  "explicacao": "CPC, art. 485; prescrição e decadência são mérito, art. 487, II.",
+  "termos": ""
  },
  {
   "id": "q32459",
@@ -11625,7 +12083,8 @@
    "decide questão incidental sem pedido expresso sempre"
   ],
   "correta": 3,
-  "explicacao": "CPC, arts. 502 e 503."
+  "explicacao": "CPC, arts. 502 e 503.",
+  "termos": ""
  },
  {
   "id": "q32460",
@@ -11651,7 +12110,8 @@
   ],
   "correta": 4,
   "explicacao": "CPC, art. 975.",
-  "imagem": "imagens/JUR-q32460.png"
+  "imagem": "imagens/JUR-q32460.png",
+  "termos": ""
  },
  {
   "id": "q32461",
@@ -11676,7 +12136,8 @@
    "apenas após recurso extraordinário"
   ],
   "correta": 0,
-  "explicacao": "CPC, art. 523."
+  "explicacao": "CPC, art. 523.",
+  "termos": ""
  },
  {
   "id": "q32462",
@@ -11701,7 +12162,8 @@
    "honorários de 20% automaticamente"
   ],
   "correta": 1,
-  "explicacao": "CPC, art. 523, §1º."
+  "explicacao": "CPC, art. 523, §1º.",
+  "termos": ""
  },
  {
   "id": "q32463",
@@ -11727,7 +12189,8 @@
   ],
   "correta": 2,
   "explicacao": "CPC, art. 784; os demais são judiciais.",
-  "imagem": "imagens/JUR-q32463.png"
+  "imagem": "imagens/JUR-q32463.png",
+  "termos": ""
  },
  {
   "id": "q32464",
@@ -11752,7 +12215,8 @@
    "5 dias úteis"
   ],
   "correta": 3,
-  "explicacao": "CPC, art. 829."
+  "explicacao": "CPC, art. 829.",
+  "termos": ""
  },
  {
   "id": "q32465",
@@ -11777,7 +12241,8 @@
    "15 dias úteis, contados da juntada aos autos do mandado de citação"
   ],
   "correta": 4,
-  "explicacao": "CPC, art. 915."
+  "explicacao": "CPC, art. 915.",
+  "termos": ""
  },
  {
   "id": "q32466",
@@ -11803,7 +12268,8 @@
   ],
   "correta": 0,
   "explicacao": "CPC, art. 833.",
-  "imagem": "imagens/JUR-q32466.png"
+  "imagem": "imagens/JUR-q32466.png",
+  "termos": ""
  },
  {
   "id": "q32467",
@@ -11828,7 +12294,8 @@
    "5 dias úteis"
   ],
   "correta": 1,
-  "explicacao": "CPC, art. 1.003, §5º."
+  "explicacao": "CPC, art. 1.003, §5º.",
+  "termos": ""
  },
  {
   "id": "q32468",
@@ -11853,7 +12320,8 @@
    "3 dias"
   ],
   "correta": 2,
-  "explicacao": "CPC, arts. 1.023 e 1.026."
+  "explicacao": "CPC, arts. 1.023 e 1.026.",
+  "termos": ""
  },
  {
   "id": "q32469",
@@ -11879,7 +12347,8 @@
   ],
   "correta": 3,
   "explicacao": "CPC, art. 1.015.",
-  "imagem": "imagens/JUR-q32469.png"
+  "imagem": "imagens/JUR-q32469.png",
+  "termos": ""
  },
  {
   "id": "q32470",
@@ -11904,7 +12373,8 @@
    "tratado ou lei federal, ou negar-lhes vigência, entre outras hipóteses do art. 105, III, da CF"
   ],
   "correta": 4,
-  "explicacao": "CF, art. 105, III."
+  "explicacao": "CF, art. 105, III.",
+  "termos": ""
  },
  {
   "id": "q32471",
@@ -11929,7 +12399,8 @@
    "autorização do tribunal de origem"
   ],
   "correta": 0,
-  "explicacao": "CF, art. 102, §3º."
+  "explicacao": "CF, art. 102, §3º.",
+  "termos": ""
  },
  {
   "id": "q32472",
@@ -11955,7 +12426,8 @@
   ],
   "correta": 1,
   "explicacao": "Lei 10.259/2001, art. 3º.",
-  "imagem": "imagens/JUR-q32472.png"
+  "imagem": "imagens/JUR-q32472.png",
+  "termos": ""
  },
  {
   "id": "q32473",
@@ -11980,7 +12452,8 @@
    "obrigações de fazer de pequeno valor"
   ],
   "correta": 2,
-  "explicacao": "Lei 10.259/2001, art. 3º, §1º, I."
+  "explicacao": "Lei 10.259/2001, art. 3º, §1º, I.",
+  "termos": ""
  },
  {
   "id": "q32474",
@@ -12005,7 +12478,8 @@
    "permitida só em recurso"
   ],
   "correta": 3,
-  "explicacao": "Lei 10.259/2001, art. 10."
+  "explicacao": "Lei 10.259/2001, art. 10.",
+  "termos": ""
  },
  {
   "id": "q32475",
@@ -12031,7 +12505,8 @@
   ],
   "correta": 4,
   "explicacao": "Lei 10.259/2001, art. 5º.",
-  "imagem": "imagens/JUR-q32475.png"
+  "imagem": "imagens/JUR-q32475.png",
+  "termos": ""
  },
  {
   "id": "q32476",
@@ -12056,7 +12531,8 @@
    "recurso extraordinário pendente sempre"
   ],
   "correta": 0,
-  "explicacao": "CPC, art. 976."
+  "explicacao": "CPC, art. 976.",
+  "termos": ""
  },
  {
   "id": "q32477",
@@ -12081,7 +12557,8 @@
    "substitui a contestação"
   ],
   "correta": 1,
-  "explicacao": "CPC, art. 334."
+  "explicacao": "CPC, art. 334.",
+  "termos": ""
  },
  {
   "id": "q32478",
@@ -12107,7 +12584,8 @@
   ],
   "correta": 2,
   "explicacao": "CPC, art. 356.",
-  "imagem": "imagens/JUR-q32478.png"
+  "imagem": "imagens/JUR-q32478.png",
+  "termos": ""
  },
  {
   "id": "q32479",
@@ -12132,7 +12610,8 @@
    "decisão administrativa"
   ],
   "correta": 3,
-  "explicacao": "CPC, art. 332."
+  "explicacao": "CPC, art. 332.",
+  "termos": ""
  },
  {
   "id": "q32480",
@@ -12157,7 +12636,8 @@
    "pagar a dívida com juros e encargos ou garantir a execução"
   ],
   "correta": 4,
-  "explicacao": "Lei 6.830/1980, art. 8º."
+  "explicacao": "Lei 6.830/1980, art. 8º.",
+  "termos": ""
  },
  {
   "id": "q32481",
@@ -12183,7 +12663,8 @@
   ],
   "correta": 0,
   "explicacao": "Combina fatores de categorias diferentes.",
-  "imagem": "imagens/JUR-q32481.png"
+  "imagem": "imagens/JUR-q32481.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32482",
@@ -12208,7 +12689,8 @@
    "explorar falha de hardware"
   ],
   "correta": 1,
-  "explicacao": "Engenharia social por imitação de fonte confiável."
+  "explicacao": "Engenharia social por imitação de fonte confiável.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32483",
@@ -12233,7 +12715,8 @@
    "altera configurações de rede doméstica apenas"
   ],
   "correta": 2,
-  "explicacao": "Ataque de sequestro de dados."
+  "explicacao": "Ataque de sequestro de dados.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32484",
@@ -12259,7 +12742,8 @@
   ],
   "correta": 3,
   "explicacao": "Barreira de controle de tráfego.",
-  "imagem": "imagens/JUR-q32484.png"
+  "imagem": "imagens/JUR-q32484.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32485",
@@ -12284,7 +12768,8 @@
    "criptografada por TLS, protegendo confidencialidade e integridade em trânsito"
   ],
   "correta": 4,
-  "explicacao": "Cadeado indica TLS, não idoneidade do site."
+  "explicacao": "Cadeado indica TLS, não idoneidade do site.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32486",
@@ -12309,7 +12794,8 @@
    "a localização geográfica exata sempre"
   ],
   "correta": 0,
-  "explicacao": "MAC identifica interface; IP é endereço lógico."
+  "explicacao": "MAC identifica interface; IP é endereço lógico.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32487",
@@ -12335,7 +12821,8 @@
   ],
   "correta": 1,
   "explicacao": "Sistema de nomes de domínio.",
-  "imagem": "imagens/JUR-q32487.png"
+  "imagem": "imagens/JUR-q32487.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32488",
@@ -12360,7 +12847,8 @@
    "o produto dos valores"
   ],
   "correta": 2,
-  "explicacao": "Intervalo contínuo indicado por dois-pontos."
+  "explicacao": "Intervalo contínuo indicado por dois-pontos.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32489",
@@ -12385,7 +12873,8 @@
    "formatar como moeda"
   ],
   "correta": 3,
-  "explicacao": "Cifrão fixa linha e coluna."
+  "explicacao": "Cifrão fixa linha e coluna.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32490",
@@ -12411,7 +12900,8 @@
   ],
   "correta": 4,
   "explicacao": "Função lógica condicional.",
-  "imagem": "imagens/JUR-q32490.png"
+  "imagem": "imagens/JUR-q32490.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32491",
@@ -12436,7 +12926,8 @@
    "dados sem registro de alterações"
   ],
   "correta": 0,
-  "explicacao": "Difere do diferencial, que parte do último completo."
+  "explicacao": "Difere do diferencial, que parte do último completo.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32492",
@@ -12461,7 +12952,8 @@
    "dispensa de qualquer registro"
   ],
   "correta": 1,
-  "explicacao": "Criptografia assimétrica com certificado."
+  "explicacao": "Criptografia assimétrica com certificado.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32493",
@@ -12487,7 +12979,8 @@
   ],
   "correta": 2,
   "explicacao": "Lei 11.419/2006, art. 5º; CPC, art. 270 e seguintes.",
-  "imagem": "imagens/JUR-q32493.png"
+  "imagem": "imagens/JUR-q32493.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32494",
@@ -12512,7 +13005,8 @@
    "arquivo físico de processos"
   ],
   "correta": 3,
-  "explicacao": "Processo Judicial Eletrônico do CNJ."
+  "explicacao": "Processo Judicial Eletrônico do CNJ.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32495",
@@ -12537,7 +13031,8 @@
    "coletar informações do usuário ou do sistema sem seu consentimento"
   ],
   "correta": 4,
-  "explicacao": "Software espião."
+  "explicacao": "Software espião.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q32496",
@@ -12563,7 +13058,8 @@
   ],
   "correta": 0,
   "explicacao": "Resolução 217 A (III).",
-  "imagem": "imagens/JUR-q32496.png"
+  "imagem": "imagens/JUR-q32496.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32497",
@@ -12588,7 +13084,8 @@
    "renunciabilidade mediante contrato"
   ],
   "correta": 1,
-  "explicacao": "Características clássicas da teoria dos direitos humanos."
+  "explicacao": "Características clássicas da teoria dos direitos humanos.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32498",
@@ -12613,7 +13110,8 @@
    "cláusula pétrea expressa no art. 60 apenas"
   ],
   "correta": 2,
-  "explicacao": "CF, art. 1º, III."
+  "explicacao": "CF, art. 1º, III.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32499",
@@ -12639,7 +13137,8 @@
   ],
   "correta": 3,
   "explicacao": "Quórum de 3/5 em dois turnos em cada Casa.",
-  "imagem": "imagens/JUR-q32499.png"
+  "imagem": "imagens/JUR-q32499.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32500",
@@ -12664,7 +13163,8 @@
    "supralegal, acima da lei ordinária e abaixo da Constituição"
   ],
   "correta": 4,
-  "explicacao": "RE 466.343, tese da supralegalidade."
+  "explicacao": "RE 466.343, tese da supralegalidade.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32501",
@@ -12689,7 +13189,8 @@
    "1993"
   ],
   "correta": 0,
-  "explicacao": "Juntamente com o Pacto de Direitos Econômicos, Sociais e Culturais."
+  "explicacao": "Juntamente com o Pacto de Direitos Econômicos, Sociais e Culturais.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32502",
@@ -12715,7 +13216,8 @@
   ],
   "correta": 1,
   "explicacao": "Ratificada pelo Brasil em 1992.",
-  "imagem": "imagens/JUR-q32502.png"
+  "imagem": "imagens/JUR-q32502.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32503",
@@ -12740,7 +13242,8 @@
    "2010"
   ],
   "correta": 2,
-  "explicacao": "Decreto Legislativo 89/1998."
+  "explicacao": "Decreto Legislativo 89/1998.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32504",
@@ -12765,7 +13268,8 @@
    "Nova York, Estados Unidos"
   ],
   "correta": 3,
-  "explicacao": "A Corte Interamericana fica em San José."
+  "explicacao": "A Corte Interamericana fica em San José.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32505",
@@ -12791,7 +13295,8 @@
   ],
   "correta": 4,
   "explicacao": "Indivíduos não acessam diretamente a Corte; a Comissão ou Estado-parte submete o caso.",
-  "imagem": "imagens/JUR-q32505.png"
+  "imagem": "imagens/JUR-q32505.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32506",
@@ -12816,7 +13321,8 @@
    "falta de advogado"
   ],
   "correta": 0,
-  "explicacao": "Convenção Americana, art. 46."
+  "explicacao": "Convenção Americana, art. 46.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32507",
@@ -12841,7 +13347,8 @@
    "2006"
   ],
   "correta": 1,
-  "explicacao": "Ratificada pelo Brasil em 1989."
+  "explicacao": "Ratificada pelo Brasil em 1989.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32508",
@@ -12867,7 +13374,8 @@
   ],
   "correta": 2,
   "explicacao": "CF, art. 5º, III e XLIII.",
-  "imagem": "imagens/JUR-q32508.png"
+  "imagem": "imagens/JUR-q32508.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32509",
@@ -12892,7 +13400,8 @@
    "dependente de representação sempre"
   ],
   "correta": 3,
-  "explicacao": "CF, art. 5º, XLII."
+  "explicacao": "CF, art. 5º, XLII.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32510",
@@ -12917,7 +13426,8 @@
    "insuscetíveis de graça ou anistia"
   ],
   "correta": 4,
-  "explicacao": "CF, art. 5º, XLIII."
+  "explicacao": "CF, art. 5º, XLIII.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32511",
@@ -12943,7 +13453,8 @@
   ],
   "correta": 0,
   "explicacao": "Regulamento da Comissão Interamericana, art. 25.",
-  "imagem": "imagens/JUR-q32511.png"
+  "imagem": "imagens/JUR-q32511.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32512",
@@ -12968,7 +13479,8 @@
    "executáveis apenas se o Estado concordar"
   ],
   "correta": 1,
-  "explicacao": "Convenção Americana, arts. 67 e 68."
+  "explicacao": "Convenção Americana, arts. 67 e 68.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32513",
@@ -12993,7 +13505,8 @@
    "revisar atos administrativos discricionários"
   ],
   "correta": 2,
-  "explicacao": "Dever dos juízes nacionais segundo a Corte Interamericana."
+  "explicacao": "Dever dos juízes nacionais segundo a Corte Interamericana.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32514",
@@ -13019,7 +13532,8 @@
   ],
   "correta": 3,
   "explicacao": "LBI, em vigor desde 2016.",
-  "imagem": "imagens/JUR-q32514.png"
+  "imagem": "imagens/JUR-q32514.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32515",
@@ -13044,7 +13558,8 @@
    "social ou biopsicossocial de deficiência"
   ],
   "correta": 4,
-  "explicacao": "Convenção da ONU sobre Direitos das Pessoas com Deficiência."
+  "explicacao": "Convenção da ONU sobre Direitos das Pessoas com Deficiência.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32516",
@@ -13069,7 +13584,8 @@
    "atendimento segregado obrigatório"
   ],
   "correta": 0,
-  "explicacao": "LBI, art. 53."
+  "explicacao": "LBI, art. 53.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32517",
@@ -13095,7 +13611,8 @@
   ],
   "correta": 1,
   "explicacao": "Lei 7.716/1989 define crimes de preconceito de raça ou cor.",
-  "imagem": "imagens/JUR-q32517.png"
+  "imagem": "imagens/JUR-q32517.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32518",
@@ -13120,7 +13637,8 @@
    "assédio moral no serviço público apenas"
   ],
   "correta": 2,
-  "explicacao": "Fundamentada no art. 226, §8º, da CF."
+  "explicacao": "Fundamentada no art. 226, §8º, da CF.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32519",
@@ -13145,7 +13663,8 @@
    "sexual e trabalhista apenas"
   ],
   "correta": 3,
-  "explicacao": "Art. 7º da Lei 11.340/2006."
+  "explicacao": "Art. 7º da Lei 11.340/2006.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32520",
@@ -13171,7 +13690,8 @@
   ],
   "correta": 4,
   "explicacao": "Considera idosa a pessoa com 60 anos ou mais.",
-  "imagem": "imagens/JUR-q32520.png"
+  "imagem": "imagens/JUR-q32520.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32521",
@@ -13196,7 +13716,8 @@
    "gestantes"
   ],
   "correta": 0,
-  "explicacao": "CF, art. 227; ECA, art. 4º."
+  "explicacao": "CF, art. 227; ECA, art. 4º.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32522",
@@ -13221,7 +13742,8 @@
    "18 anos incompletos"
   ],
   "correta": 1,
-  "explicacao": "Adolescente é de 12 a 18 anos."
+  "explicacao": "Adolescente é de 12 a 18 anos.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32523",
@@ -13247,7 +13769,8 @@
   ],
   "correta": 2,
   "explicacao": "Define jovem como pessoa de 15 a 29 anos.",
-  "imagem": "imagens/JUR-q32523.png"
+  "imagem": "imagens/JUR-q32523.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32524",
@@ -13272,7 +13795,8 @@
    "2006"
   ],
   "correta": 3,
-  "explicacao": "Ratificada pelo Brasil em 1990."
+  "explicacao": "Ratificada pelo Brasil em 1990.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32525",
@@ -13297,7 +13821,8 @@
    "sujeitos de direitos, em condição peculiar de desenvolvimento"
   ],
   "correta": 4,
-  "explicacao": "Doutrina que substituiu a situação irregular."
+  "explicacao": "Doutrina que substituiu a situação irregular.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32526",
@@ -13323,7 +13848,8 @@
   ],
   "correta": 0,
   "explicacao": "Adotada em 2015, sucedeu os Objetivos do Milênio.",
-  "imagem": "imagens/JUR-q32526.png"
+  "imagem": "imagens/JUR-q32526.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32527",
@@ -13348,7 +13874,8 @@
    "ação contra mudança global do clima"
   ],
   "correta": 1,
-  "explicacao": "ODS 1 é pobreza; ODS 16 é paz e justiça."
+  "explicacao": "ODS 1 é pobreza; ODS 16 é paz e justiça.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32528",
@@ -13373,7 +13900,8 @@
    "cidades sustentáveis"
   ],
   "correta": 2,
-  "explicacao": "Inclui acesso à justiça e instituições responsáveis."
+  "explicacao": "Inclui acesso à justiça e instituições responsáveis.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32529",
@@ -13399,7 +13927,8 @@
   ],
   "correta": 3,
   "explicacao": "Fundamenta ações afirmativas.",
-  "imagem": "imagens/JUR-q32529.png"
+  "imagem": "imagens/JUR-q32529.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32530",
@@ -13424,7 +13953,8 @@
    "corrigir desigualdades históricas e promover inclusão de grupos discriminados"
   ],
   "correta": 4,
-  "explicacao": "Ex.: cotas raciais e sociais validadas pelo STF."
+  "explicacao": "Ex.: cotas raciais e sociais validadas pelo STF.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32531",
@@ -13449,7 +13979,8 @@
    "estrangeiros residentes"
   ],
   "correta": 0,
-  "explicacao": "Atualizada pela Lei 14.723/2023."
+  "explicacao": "Atualizada pela Lei 14.723/2023.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32532",
@@ -13475,7 +14006,8 @@
   ],
   "correta": 1,
   "explicacao": "Proteção da confiança e do mínimo existencial.",
-  "imagem": "imagens/JUR-q32532.png"
+  "imagem": "imagens/JUR-q32532.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32533",
@@ -13500,7 +14032,8 @@
    "a cesta básica oficial"
   ],
   "correta": 2,
-  "explicacao": "Relaciona-se à dignidade humana e direitos sociais."
+  "explicacao": "Relaciona-se à dignidade humana e direitos sociais.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32534",
@@ -13525,7 +14058,8 @@
    "lei complementar específica"
   ],
   "correta": 3,
-  "explicacao": "Não pode justificar omissão quanto ao núcleo essencial."
+  "explicacao": "Não pode justificar omissão quanto ao núcleo essencial.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32535",
@@ -13551,7 +14085,8 @@
   ],
   "correta": 4,
   "explicacao": "Art. 6º da CF.",
-  "imagem": "imagens/JUR-q32535.png"
+  "imagem": "imagens/JUR-q32535.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32536",
@@ -13576,7 +14111,8 @@
    "Constituição originária"
   ],
   "correta": 0,
-  "explicacao": "Transporte entrou pela EC 90/2015."
+  "explicacao": "Transporte entrou pela EC 90/2015.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32537",
@@ -13601,7 +14137,8 @@
    "indenização por dano moral decorrente de abuso"
   ],
   "correta": 1,
-  "explicacao": "CF, art. 5º, IV e V."
+  "explicacao": "CF, art. 5º, IV e V.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32538",
@@ -13627,7 +14164,8 @@
   ],
   "correta": 2,
   "explicacao": "CF, art. 5º, XI.",
-  "imagem": "imagens/JUR-q32538.png"
+  "imagem": "imagens/JUR-q32538.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32539",
@@ -13652,7 +14190,8 @@
    "sem fundamentação"
   ],
   "correta": 3,
-  "explicacao": "CF, art. 5º, XII; Lei 9.296/1996."
+  "explicacao": "CF, art. 5º, XII; Lei 9.296/1996.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q32540",
@@ -13677,6 +14216,7 @@
    "insuficiência de recursos"
   ],
   "correta": 4,
-  "explicacao": "CF, art. 5º, LXXIV; Defensoria Pública, art. 134."
+  "explicacao": "CF, art. 5º, LXXIV; Defensoria Pública, art. 134.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  }
 ]

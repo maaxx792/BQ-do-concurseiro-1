@@ -2,7 +2,7 @@
  {
   "id": "q40301",
   "materia": "SUS e Políticas de Saúde",
-  "assunto": "Princípios do SUS",
+  "assunto": "SUS — princípios",
   "concursos": [
    "samu"
   ],
@@ -16,12 +16,13 @@
   ],
   "correta": 0,
   "explicacao": "Universalidade significa acesso para todos.",
-  "imagem": "imagens/BOM-q40301.png"
+  "imagem": "imagens/BOM-q40301.png",
+  "termos": "Políticas de Saúde Princípios do SUS SUS"
  },
  {
   "id": "q40302",
   "materia": "SUS e Políticas de Saúde",
-  "assunto": "Princípios do SUS",
+  "assunto": "SUS — princípios",
   "concursos": [
    "samu"
   ],
@@ -34,12 +35,13 @@
    "integralidade"
   ],
   "correta": 1,
-  "explicacao": "Equidade busca reduzir desigualdades no acesso e no cuidado."
+  "explicacao": "Equidade busca reduzir desigualdades no acesso e no cuidado.",
+  "termos": "Políticas de Saúde Princípios do SUS SUS"
  },
  {
   "id": "q40303",
   "materia": "SUS e Políticas de Saúde",
-  "assunto": "Princípios do SUS",
+  "assunto": "SUS — princípios",
   "concursos": [
    "samu"
   ],
@@ -52,7 +54,8 @@
    "hierarquização"
   ],
   "correta": 2,
-  "explicacao": "A integralidade articula os níveis e ações de cuidado."
+  "explicacao": "A integralidade articula os níveis e ações de cuidado.",
+  "termos": "Políticas de Saúde Princípios do SUS SUS"
  },
  {
   "id": "q40304",
@@ -71,7 +74,8 @@
   ],
   "correta": 3,
   "explicacao": "A descentralização aproxima a gestão da realidade local.",
-  "imagem": "imagens/BOM-q40304.png"
+  "imagem": "imagens/BOM-q40304.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40305",
@@ -89,7 +93,8 @@
    "participação da comunidade"
   ],
   "correta": 4,
-  "explicacao": "O controle social ocorre por conselhos e conferências."
+  "explicacao": "O controle social ocorre por conselhos e conferências.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40306",
@@ -107,7 +112,8 @@
    "regionalização"
   ],
   "correta": 0,
-  "explicacao": "A hierarquização ordena a rede por complexidade."
+  "explicacao": "A hierarquização ordena a rede por complexidade.",
+  "termos": "Políticas de Saúde SUS SUS — organização"
  },
  {
   "id": "q40307",
@@ -126,7 +132,8 @@
   ],
   "correta": 1,
   "explicacao": "A regionalização organiza a rede no território.",
-  "imagem": "imagens/BOM-q40307.png"
+  "imagem": "imagens/BOM-q40307.png",
+  "termos": "Políticas de Saúde SUS SUS — organização"
  },
  {
   "id": "q40308",
@@ -144,7 +151,8 @@
    "integralidade"
   ],
   "correta": 2,
-  "explicacao": "É a Lei Orgânica da Saúde."
+  "explicacao": "É a Lei Orgânica da Saúde.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40309",
@@ -162,7 +170,8 @@
    "hierarquização"
   ],
   "correta": 3,
-  "explicacao": "Ela regula conselhos, conferências e repasses."
+  "explicacao": "Ela regula conselhos, conferências e repasses.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40310",
@@ -181,7 +190,8 @@
   ],
   "correta": 4,
   "explicacao": "As conferências avaliam e propõem diretrizes periodicamente.",
-  "imagem": "imagens/BOM-q40310.png"
+  "imagem": "imagens/BOM-q40310.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40311",
@@ -199,7 +209,8 @@
    "procedimentos especializados ambulatoriais e hospitalares de complexidade intermediária"
   ],
   "correta": 0,
-  "explicacao": "Usuários compõem 50% do conselho."
+  "explicacao": "Usuários compõem 50% do conselho.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40312",
@@ -217,7 +228,8 @@
    "atenção primária em saúde"
   ],
   "correta": 1,
-  "explicacao": "O custeio é tripartite."
+  "explicacao": "O custeio é tripartite.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40313",
@@ -236,7 +248,8 @@
   ],
   "correta": 2,
   "explicacao": "Ela ordena fluxos e coordena a rede.",
-  "imagem": "imagens/BOM-q40313.png"
+  "imagem": "imagens/BOM-q40313.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40314",
@@ -254,7 +267,8 @@
    "alta complexidade"
   ],
   "correta": 3,
-  "explicacao": "A média complexidade fica entre atenção primária e alta complexidade."
+  "explicacao": "A média complexidade fica entre atenção primária e alta complexidade.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40315",
@@ -272,7 +286,8 @@
    "alta complexidade"
   ],
   "correta": 4,
-  "explicacao": "São serviços de maior densidade tecnológica."
+  "explicacao": "São serviços de maior densidade tecnológica.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40316",
@@ -291,7 +306,8 @@
   ],
   "correta": 0,
   "explicacao": "Ela estrutura a Rede de Atenção às Urgências.",
-  "imagem": "imagens/BOM-q40316.png"
+  "imagem": "imagens/BOM-q40316.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40317",
@@ -309,7 +325,8 @@
    "procedimentos especializados ambulatoriais e hospitalares de complexidade intermediária"
   ],
   "correta": 1,
-  "explicacao": "A atenção primária também previne agravos."
+  "explicacao": "A atenção primária também previne agravos.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40318",
@@ -327,7 +344,8 @@
    "urgência pré-hospitalar fixo"
   ],
   "correta": 2,
-  "explicacao": "O SAMU atende antes da chegada ao hospital."
+  "explicacao": "O SAMU atende antes da chegada ao hospital.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40319",
@@ -346,7 +364,8 @@
   ],
   "correta": 3,
   "explicacao": "UPA acolhe urgências e estabiliza pacientes.",
-  "imagem": "imagens/BOM-q40319.png"
+  "imagem": "imagens/BOM-q40319.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40320",
@@ -364,7 +383,8 @@
    "estabilizar pacientes graves até transferência ou resolução local"
   ],
   "correta": 4,
-  "explicacao": "Ela apoia locais sem hospital de referência imediato."
+  "explicacao": "Ela apoia locais sem hospital de referência imediato.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40321",
@@ -382,7 +402,8 @@
    "acolhimento, escuta qualificada e protagonismo dos sujeitos"
   ],
   "correta": 0,
-  "explicacao": "Hospitais recebem casos regulados e graves."
+  "explicacao": "Hospitais recebem casos regulados e graves.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40322",
@@ -401,7 +422,8 @@
   ],
   "correta": 1,
   "explicacao": "Ela apoia desospitalização segura.",
-  "imagem": "imagens/BOM-q40322.png"
+  "imagem": "imagens/BOM-q40322.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40323",
@@ -419,7 +441,8 @@
    "chegar rapidamente e iniciar o atendimento até a ambulância"
   ],
   "correta": 2,
-  "explicacao": "O médico regulador ordena a resposta."
+  "explicacao": "O médico regulador ordena a resposta.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40324",
@@ -437,7 +460,8 @@
    "priorizar o atendimento conforme gravidade, e não apenas ordem de chegada"
   ],
   "correta": 3,
-  "explicacao": "A USB presta suporte básico de vida."
+  "explicacao": "A USB presta suporte básico de vida.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40325",
@@ -456,7 +480,8 @@
   ],
   "correta": 4,
   "explicacao": "A USA presta suporte avançado de vida.",
-  "imagem": "imagens/BOM-q40325.png"
+  "imagem": "imagens/BOM-q40325.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40326",
@@ -474,7 +499,8 @@
    "distância, gravidade ou acesso tornam o meio aéreo mais adequado"
   ],
   "correta": 0,
-  "explicacao": "Ela reduz tempo de primeira resposta."
+  "explicacao": "Ela reduz tempo de primeira resposta.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40327",
@@ -492,7 +518,8 @@
    "organizar espaços de forma acolhedora, segura e funcional"
   ],
   "correta": 1,
-  "explicacao": "Deve ser regulado e seguro."
+  "explicacao": "Deve ser regulado e seguro.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40328",
@@ -511,7 +538,8 @@
   ],
   "correta": 2,
   "explicacao": "Humanização qualifica relações e gestão.",
-  "imagem": "imagens/BOM-q40328.png"
+  "imagem": "imagens/BOM-q40328.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40329",
@@ -529,7 +557,8 @@
    "chegar rapidamente e iniciar o atendimento até a ambulância"
   ],
   "correta": 3,
-  "explicacao": "A prioridade é clínica."
+  "explicacao": "A prioridade é clínica.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40330",
@@ -547,7 +576,8 @@
    "organizar espaços de forma acolhedora, segura e funcional"
   ],
   "correta": 4,
-  "explicacao": "Ambiência considera conforto e privacidade."
+  "explicacao": "Ambiência considera conforto e privacidade.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40331",
@@ -566,7 +596,8 @@
   ],
   "correta": 0,
   "explicacao": "RAS superam fragmentação assistencial.",
-  "imagem": "imagens/BOM-q40331.png"
+  "imagem": "imagens/BOM-q40331.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40332",
@@ -584,7 +615,8 @@
    "assistência farmacêutica"
   ],
   "correta": 1,
-  "explicacao": "Elas definem percursos na rede."
+  "explicacao": "Elas definem percursos na rede.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40333",
@@ -602,7 +634,8 @@
    "secretaria municipal de saúde"
   ],
   "correta": 2,
-  "explicacao": "Saúde depende de condições de vida."
+  "explicacao": "Saúde depende de condições de vida.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40334",
@@ -621,7 +654,8 @@
   ],
   "correta": 3,
   "explicacao": "Ela integra vigilâncias e promoção.",
-  "imagem": "imagens/BOM-q40334.png"
+  "imagem": "imagens/BOM-q40334.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40335",
@@ -639,7 +673,8 @@
    "vigilância epidemiológica"
   ],
   "correta": 4,
-  "explicacao": "Ela monitora ocorrência de doenças e agravos."
+  "explicacao": "Ela monitora ocorrência de doenças e agravos.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40336",
@@ -657,7 +692,8 @@
    "integrar serviços para cuidado contínuo e coordenado"
   ],
   "correta": 0,
-  "explicacao": "Ela controla riscos sanitários."
+  "explicacao": "Ela controla riscos sanitários.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40337",
@@ -676,7 +712,8 @@
   ],
   "correta": 1,
   "explicacao": "Ela envolve seleção, aquisição e dispensação.",
-  "imagem": "imagens/BOM-q40337.png"
+  "imagem": "imagens/BOM-q40337.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40338",
@@ -694,7 +731,8 @@
    "serviços privados contratados ou conveniados"
   ],
   "correta": 2,
-  "explicacao": "É área prevista no SUS."
+  "explicacao": "É área prevista no SUS.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40339",
@@ -712,7 +750,8 @@
    "fluxos assistenciais para condições ou populações prioritárias"
   ],
   "correta": 3,
-  "explicacao": "A participação privada é complementar."
+  "explicacao": "A participação privada é complementar.",
+  "termos": "Políticas de Saúde SUS SUS — organização"
  },
  {
   "id": "q40340",
@@ -731,7 +770,8 @@
   ],
   "correta": 4,
   "explicacao": "O município executa grande parte das ações locais.",
-  "imagem": "imagens/BOM-q40340.png"
+  "imagem": "imagens/BOM-q40340.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40341",
@@ -749,7 +789,8 @@
    "acolher, estabilizar e encaminhar de forma regulada quando necessário"
   ],
   "correta": 0,
-  "explicacao": "Estados coordenam redes regionais."
+  "explicacao": "Estados coordenam redes regionais.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40342",
@@ -767,7 +808,8 @@
    "União, estados e municípios"
   ],
   "correta": 1,
-  "explicacao": "A União formula políticas e coordena nacionalmente."
+  "explicacao": "A União formula políticas e coordena nacionalmente.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40343",
@@ -786,7 +828,8 @@
   ],
   "correta": 2,
   "explicacao": "A CIT pactua nacionalmente.",
-  "imagem": "imagens/BOM-q40343.png"
+  "imagem": "imagens/BOM-q40343.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40344",
@@ -804,7 +847,8 @@
    "comunicação prévia, regulação e condições clínicas e de transporte adequadas"
   ],
   "correta": 3,
-  "explicacao": "A CIB pactua no estado."
+  "explicacao": "A CIB pactua no estado.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40345",
@@ -822,7 +866,8 @@
    "uma única autoridade gestora do SUS"
   ],
   "correta": 4,
-  "explicacao": "Evita comandos paralelos."
+  "explicacao": "Evita comandos paralelos.",
+  "termos": "Políticas de Saúde SUS SUS — organização"
  },
  {
   "id": "q40346",
@@ -841,7 +886,8 @@
   ],
   "correta": 0,
   "explicacao": "Há necessidade de resposta ágil.",
-  "imagem": "imagens/BOM-q40346.png"
+  "imagem": "imagens/BOM-q40346.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40347",
@@ -859,7 +905,8 @@
    "intervenção precoce melhora desfechos em condições tempo-dependentes"
   ],
   "correta": 1,
-  "explicacao": "Exige intervenção imediata."
+  "explicacao": "Exige intervenção imediata.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40348",
@@ -877,7 +924,8 @@
    "União, estados e municípios"
   ],
   "correta": 2,
-  "explicacao": "Não se deve negar acolhimento inicial."
+  "explicacao": "Não se deve negar acolhimento inicial.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40349",
@@ -896,7 +944,8 @@
   ],
   "correta": 3,
   "explicacao": "Destino deve estar ciente e preparado.",
-  "imagem": "imagens/BOM-q40349.png"
+  "imagem": "imagens/BOM-q40349.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40350",
@@ -914,7 +963,8 @@
    "intervenção precoce melhora desfechos em condições tempo-dependentes"
   ],
   "correta": 4,
-  "explicacao": "Tempo é crítico em PCR, AVC e trauma."
+  "explicacao": "Tempo é crítico em PCR, AVC e trauma.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40351",
@@ -932,7 +982,8 @@
    "equidade na priorização por necessidade"
   ],
   "correta": 0,
-  "explicacao": "Aprendizagem é contínua e contextualizada."
+  "explicacao": "Aprendizagem é contínua e contextualizada.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40352",
@@ -951,7 +1002,8 @@
   ],
   "correta": 1,
   "explicacao": "Protocolos reduzem variação insegura.",
-  "imagem": "imagens/BOM-q40352.png"
+  "imagem": "imagens/BOM-q40352.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40353",
@@ -969,7 +1021,8 @@
    "apoiar resposta a desastres e emergências em saúde pública"
   ],
   "correta": 2,
-  "explicacao": "O cuidado não termina na emergência."
+  "explicacao": "O cuidado não termina na emergência.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40354",
@@ -987,7 +1040,8 @@
    "contribuição previdenciária ou vínculo empregatício"
   ],
   "correta": 3,
-  "explicacao": "A gravidade orienta prioridade."
+  "explicacao": "A gravidade orienta prioridade.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40355",
@@ -1006,7 +1060,8 @@
   ],
   "correta": 4,
   "explicacao": "O SUS é universal e gratuito no acesso.",
-  "imagem": "imagens/BOM-q40355.png"
+  "imagem": "imagens/BOM-q40355.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40356",
@@ -1024,7 +1079,8 @@
    "atualizar práticas a partir dos problemas reais do trabalho"
   ],
   "correta": 0,
-  "explicacao": "É expressão da descentralização."
+  "explicacao": "É expressão da descentralização.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40357",
@@ -1042,7 +1098,8 @@
    "equidade na priorização por necessidade"
   ],
   "correta": 1,
-  "explicacao": "Eles participam da formulação e fiscalização."
+  "explicacao": "Eles participam da formulação e fiscalização.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40358",
@@ -1061,7 +1118,8 @@
   ],
   "correta": 2,
   "explicacao": "SAMU é acionado pelo 192.",
-  "imagem": "imagens/BOM-q40358.png"
+  "imagem": "imagens/BOM-q40358.png",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40359",
@@ -1079,7 +1137,8 @@
    "padronizar condutas seguras e baseadas em evidências"
   ],
   "correta": 3,
-  "explicacao": "Humanização inclui quem cuida."
+  "explicacao": "Humanização inclui quem cuida.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40360",
@@ -1097,11 +1156,12 @@
    "apoiar resposta a desastres e emergências em saúde pública"
   ],
   "correta": 4,
-  "explicacao": "Ela reforça capacidade de resposta."
+  "explicacao": "Ela reforça capacidade de resposta.",
+  "termos": "Políticas de Saúde SUS"
  },
  {
   "id": "q40361",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Segurança de cena",
   "concursos": [
    "samu"
@@ -1116,11 +1176,12 @@
   ],
   "correta": 0,
   "explicacao": "Sem segurança, a equipe vira vítima.",
-  "imagem": "imagens/BOM-q40361.png"
+  "imagem": "imagens/BOM-q40361.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV Segurança da cena"
  },
  {
   "id": "q40362",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Segurança de cena",
   "concursos": [
    "samu"
@@ -1134,11 +1195,12 @@
    "controlada imediatamente"
   ],
   "correta": 1,
-  "explicacao": "Não entrar em área insegura."
+  "explicacao": "Não entrar em área insegura.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV Segurança da cena"
  },
  {
   "id": "q40363",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Avaliação primária",
   "concursos": [
    "samu"
@@ -1152,11 +1214,12 @@
    "circulação com controle de hemorragias"
   ],
   "correta": 2,
-  "explicacao": "Hemorragia maciça mata rapidamente."
+  "explicacao": "Hemorragia maciça mata rapidamente.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40364",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Avaliação primária",
   "concursos": [
    "samu"
@@ -1171,11 +1234,12 @@
   ],
   "correta": 3,
   "explicacao": "A é airway com cuidado cervical.",
-  "imagem": "imagens/BOM-q40364.png"
+  "imagem": "imagens/BOM-q40364.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40365",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Avaliação primária",
   "concursos": [
    "samu"
@@ -1189,11 +1253,12 @@
    "respiração e ventilação"
   ],
   "correta": 4,
-  "explicacao": "B avalia breathing."
+  "explicacao": "B avalia breathing.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40366",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Avaliação primária",
   "concursos": [
    "samu"
@@ -1207,11 +1272,12 @@
    "avaliação neurológica rápida"
   ],
   "correta": 0,
-  "explicacao": "C avalia perfusão e sangramento."
+  "explicacao": "C avalia perfusão e sangramento.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40367",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Avaliação primária",
   "concursos": [
    "samu"
@@ -1226,11 +1292,12 @@
   ],
   "correta": 1,
   "explicacao": "D avalia déficit neurológico.",
-  "imagem": "imagens/BOM-q40367.png"
+  "imagem": "imagens/BOM-q40367.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40368",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Avaliação primária",
   "concursos": [
    "samu"
@@ -1244,11 +1311,12 @@
    "controlada imediatamente"
   ],
   "correta": 2,
-  "explicacao": "E expõe e previne hipotermia."
+  "explicacao": "E expõe e previne hipotermia.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40369",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Avaliação secundária",
   "concursos": [
    "samu"
@@ -1262,11 +1330,12 @@
    "circulação com controle de hemorragias"
   ],
   "correta": 3,
-  "explicacao": "Secundária detalha história e exame."
+  "explicacao": "Secundária detalha história e exame.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40370",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Avaliação secundária",
   "concursos": [
    "samu"
@@ -1281,11 +1350,12 @@
   ],
   "correta": 4,
   "explicacao": "Energia do trauma orienta busca de lesões.",
-  "imagem": "imagens/BOM-q40370.png"
+  "imagem": "imagens/BOM-q40370.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40371",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "RCP",
   "concursos": [
    "samu"
@@ -1299,11 +1369,12 @@
    "5 a 6 centímetros"
   ],
   "correta": 0,
-  "explicacao": "Respiração agônica não é normal."
+  "explicacao": "Respiração agônica não é normal.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40372",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "RCP",
   "concursos": [
    "samu"
@@ -1317,11 +1388,12 @@
    "30 compressões para 2 ventilações"
   ],
   "correta": 1,
-  "explicacao": "Ajuda e DEA são precoces."
+  "explicacao": "Ajuda e DEA são precoces.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40373",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "RCP",
   "concursos": [
    "samu"
@@ -1336,11 +1408,12 @@
   ],
   "correta": 2,
   "explicacao": "Frequência adequada mantém perfusão.",
-  "imagem": "imagens/BOM-q40373.png"
+  "imagem": "imagens/BOM-q40373.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40374",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "RCP",
   "concursos": [
    "samu"
@@ -1354,11 +1427,12 @@
    "retorno completo do tórax"
   ],
   "correta": 3,
-  "explicacao": "Compressão eficaz comprime o coração."
+  "explicacao": "Compressão eficaz comprime o coração.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40375",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "RCP",
   "concursos": [
    "samu"
@@ -1372,11 +1446,12 @@
    "retorno completo do tórax"
   ],
   "correta": 4,
-  "explicacao": "Retorno completo favorece enchimento cardíaco."
+  "explicacao": "Retorno completo favorece enchimento cardíaco.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40376",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "RCP",
   "concursos": [
    "samu"
@@ -1391,11 +1466,12 @@
   ],
   "correta": 0,
   "explicacao": "Pausas reduzem perfusão coronária.",
-  "imagem": "imagens/BOM-q40376.png"
+  "imagem": "imagens/BOM-q40376.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40377",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "RCP",
   "concursos": [
    "samu"
@@ -1409,11 +1485,12 @@
    "5 a 6 centímetros"
   ],
   "correta": 1,
-  "explicacao": "Relação clássica do SBV adulto."
+  "explicacao": "Relação clássica do SBV adulto.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40378",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "RCP",
   "concursos": [
    "samu"
@@ -1427,11 +1504,12 @@
    "monitorar, manter via aérea e aguardar/transporte regulado"
   ],
   "correta": 2,
-  "explicacao": "Posição correta evita lesões e é eficaz."
+  "explicacao": "Posição correta evita lesões e é eficaz.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40379",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "RCP",
   "concursos": [
    "samu"
@@ -1446,11 +1524,12 @@
   ],
   "correta": 3,
   "explicacao": "Reavaliar continuamente após ROSC.",
-  "imagem": "imagens/BOM-q40379.png"
+  "imagem": "imagens/BOM-q40379.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40380",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "RCP",
   "concursos": [
    "samu"
@@ -1464,11 +1543,12 @@
    "superfície firme sob a vítima"
   ],
   "correta": 4,
-  "explicacao": "Superfície mole reduz eficácia."
+  "explicacao": "Superfície mole reduz eficácia.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40381",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "DEA",
   "concursos": [
    "samu"
@@ -1482,11 +1562,12 @@
    "dois dedos ou técnica dos dois polegares, conforme contexto"
   ],
   "correta": 0,
-  "explicacao": "DEA orienta análise e choque."
+  "explicacao": "DEA orienta análise e choque.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40382",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "DEA",
   "concursos": [
    "samu"
@@ -1501,11 +1582,12 @@
   ],
   "correta": 1,
   "explicacao": "Contato interfere na análise.",
-  "imagem": "imagens/BOM-q40382.png"
+  "imagem": "imagens/BOM-q40382.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40383",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "DEA",
   "concursos": [
    "samu"
@@ -1519,11 +1601,12 @@
    "iniciar RCP e verificar boca antes de ventilar"
   ],
   "correta": 2,
-  "explicacao": "Segurança de todos é obrigatória."
+  "explicacao": "Segurança de todos é obrigatória.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40384",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "DEA",
   "concursos": [
    "samu"
@@ -1537,11 +1620,12 @@
    "tapas nas costas e compressões torácicas alternados"
   ],
   "correta": 3,
-  "explicacao": "Não perder tempo checando pulso."
+  "explicacao": "Não perder tempo checando pulso.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40385",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Engasgo",
   "concursos": [
    "samu"
@@ -1556,11 +1640,12 @@
   ],
   "correta": 4,
   "explicacao": "Heimlich expulsa corpo estranho.",
-  "imagem": "imagens/BOM-q40385.png"
+  "imagem": "imagens/BOM-q40385.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40386",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Engasgo",
   "concursos": [
    "samu"
@@ -1574,11 +1659,12 @@
    "um terço do diâmetro anteroposterior do tórax"
   ],
   "correta": 0,
-  "explicacao": "Inconsciência muda conduta."
+  "explicacao": "Inconsciência muda conduta.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40387",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "RCP pediátrica",
   "concursos": [
    "samu"
@@ -1592,11 +1678,12 @@
    "garantir oxigenação e ventilação eficazes"
   ],
   "correta": 1,
-  "explicacao": "Profundidade proporcional ao tamanho."
+  "explicacao": "Profundidade proporcional ao tamanho.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40388",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "RCP pediátrica",
   "concursos": [
    "samu"
@@ -1611,11 +1698,12 @@
   ],
   "correta": 2,
   "explicacao": "Técnica adaptada ao lactente.",
-  "imagem": "imagens/BOM-q40388.png"
+  "imagem": "imagens/BOM-q40388.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40389",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Engasgo pediátrico",
   "concursos": [
    "samu"
@@ -1629,11 +1717,12 @@
    "iniciar RCP e verificar boca antes de ventilar"
   ],
   "correta": 3,
-  "explicacao": "Não usar Heimlich abdominal em lactente."
+  "explicacao": "Não usar Heimlich abdominal em lactente.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40390",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "RCP pediátrica",
   "concursos": [
    "samu"
@@ -1647,11 +1736,12 @@
    "garantir oxigenação e ventilação eficazes"
   ],
   "correta": 4,
-  "explicacao": "Hipóxia é causa comum em crianças."
+  "explicacao": "Hipóxia é causa comum em crianças.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40391",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Via aérea",
   "concursos": [
    "samu"
@@ -1666,11 +1756,12 @@
   ],
   "correta": 0,
   "explicacao": "Ela desloca língua da faringe.",
-  "imagem": "imagens/BOM-q40391.png"
+  "imagem": "imagens/BOM-q40391.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40392",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Via aérea",
   "concursos": [
    "samu"
@@ -1684,11 +1775,12 @@
    "oxigênio em baixo fluxo a paciente que respira espontaneamente"
   ],
   "correta": 1,
-  "explicacao": "Protege coluna cervical."
+  "explicacao": "Protege coluna cervical.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40393",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Via aérea",
   "concursos": [
    "samu"
@@ -1702,11 +1794,12 @@
    "vedação adequada da máscara e elevação visível do tórax"
   ],
   "correta": 2,
-  "explicacao": "Com reflexo, pode provocar vômito."
+  "explicacao": "Com reflexo, pode provocar vômito.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40394",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Via aérea",
   "concursos": [
    "samu"
@@ -1721,11 +1814,12 @@
   ],
   "correta": 3,
   "explicacao": "Pode agravar lesão.",
-  "imagem": "imagens/BOM-q40394.png"
+  "imagem": "imagens/BOM-q40394.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40395",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Via aérea",
   "concursos": [
    "samu"
@@ -1739,11 +1833,12 @@
    "secreção, sangue ou vômito obstruindo a passagem de ar"
   ],
   "correta": 4,
-  "explicacao": "Via aérea limpa permite ventilar."
+  "explicacao": "Via aérea limpa permite ventilar.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40396",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Oxigenoterapia",
   "concursos": [
    "samu"
@@ -1757,11 +1852,12 @@
    "abrir via aérea em vítima sem suspeita de trauma cervical"
   ],
   "correta": 0,
-  "explicacao": "Reservatório eleva FiO2."
+  "explicacao": "Reservatório eleva FiO2.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40397",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Oxigenoterapia",
   "concursos": [
    "samu"
@@ -1776,11 +1872,12 @@
   ],
   "correta": 1,
   "explicacao": "É dispositivo de baixo fluxo.",
-  "imagem": "imagens/BOM-q40397.png"
+  "imagem": "imagens/BOM-q40397.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40398",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Oxigenoterapia",
   "concursos": [
    "samu"
@@ -1794,11 +1891,12 @@
    "cianose, agitação, dispneia e alteração de consciência"
   ],
   "correta": 2,
-  "explicacao": "SpO2 orienta oxigenoterapia."
+  "explicacao": "SpO2 orienta oxigenoterapia.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40399",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Oxigenoterapia",
   "concursos": [
    "samu"
@@ -1812,11 +1910,12 @@
    "anteriorização da mandíbula sem hiperextender o pescoço"
   ],
   "correta": 3,
-  "explicacao": "Hipóxia afeta cérebro e tecidos."
+  "explicacao": "Hipóxia afeta cérebro e tecidos.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40400",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Ventilação",
   "concursos": [
    "samu"
@@ -1831,11 +1930,12 @@
   ],
   "correta": 4,
   "explicacao": "Elevação torácica indica ventilação eficaz.",
-  "imagem": "imagens/BOM-q40400.png"
+  "imagem": "imagens/BOM-q40400.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40401",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -1849,11 +1949,12 @@
    "mover vítima mantendo alinhamento da coluna"
   ],
   "correta": 0,
-  "explicacao": "Compressão direta é primeira medida."
+  "explicacao": "Compressão direta é primeira medida.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40402",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -1867,11 +1968,12 @@
    "registrar o horário de aplicação"
   ],
   "correta": 1,
-  "explicacao": "Salva vida em sangramento exsanguinante."
+  "explicacao": "Salva vida em sangramento exsanguinante.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40403",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -1886,11 +1988,12 @@
   ],
   "correta": 2,
   "explicacao": "Tempo de isquemia importa.",
-  "imagem": "imagens/BOM-q40403.png"
+  "imagem": "imagens/BOM-q40403.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40404",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -1904,11 +2007,12 @@
    "de forma seletiva, principalmente para extricação e transporte curto"
   ],
   "correta": 3,
-  "explicacao": "Imobilização reduz dor e dano."
+  "explicacao": "Imobilização reduz dor e dano.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40405",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -1922,11 +2026,12 @@
    "realinhada ou empurrada para dentro no pré-hospitalar"
   ],
   "correta": 4,
-  "explicacao": "Cobrir com curativo estéril e imobilizar."
+  "explicacao": "Cobrir com curativo estéril e imobilizar.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40406",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -1941,11 +2046,12 @@
   ],
   "correta": 0,
   "explicacao": "Movimento pode agravar lesão medular.",
-  "imagem": "imagens/BOM-q40406.png"
+  "imagem": "imagens/BOM-q40406.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40407",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -1959,11 +2065,12 @@
    "mantido no local e estabilizado"
   ],
   "correta": 1,
-  "explicacao": "Colar mal ajustado prejudica."
+  "explicacao": "Colar mal ajustado prejudica.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40408",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -1977,11 +2084,12 @@
    "registrar o horário de aplicação"
   ],
   "correta": 2,
-  "explicacao": "Exige equipe coordenada."
+  "explicacao": "Exige equipe coordenada.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40409",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -1996,11 +2104,12 @@
   ],
   "correta": 3,
   "explicacao": "Uso prolongado causa dor e lesão por pressão.",
-  "imagem": "imagens/BOM-q40409.png"
+  "imagem": "imagens/BOM-q40409.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40410",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -2014,11 +2123,12 @@
    "mantido no local e estabilizado"
   ],
   "correta": 4,
-  "explicacao": "Remover pode aumentar hemorragia."
+  "explicacao": "Remover pode aumentar hemorragia.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40411",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -2032,11 +2142,12 @@
    "abertura ocular, resposta verbal e resposta motora"
   ],
   "correta": 0,
-  "explicacao": "Resfriar interrompe dano térmico."
+  "explicacao": "Resfriar interrompe dano térmico.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40412",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -2051,11 +2162,12 @@
   ],
   "correta": 1,
   "explicacao": "Arrancar agrava lesão.",
-  "imagem": "imagens/BOM-q40412.png"
+  "imagem": "imagens/BOM-q40412.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40413",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -2069,11 +2181,12 @@
    "protegida, resfriada indiretamente e transportada com o paciente"
   ],
   "correta": 2,
-  "explicacao": "Sinais neurológicos orientam gravidade."
+  "explicacao": "Sinais neurológicos orientam gravidade.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40414",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -2087,11 +2200,12 @@
    "lesão neurológica grave"
   ],
   "correta": 3,
-  "explicacao": "Glasgow quantifica consciência."
+  "explicacao": "Glasgow quantifica consciência.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40415",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -2106,11 +2220,12 @@
   ],
   "correta": 4,
   "explicacao": "Anisocoria é sinal de alerta.",
-  "imagem": "imagens/BOM-q40415.png"
+  "imagem": "imagens/BOM-q40415.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40416",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -2124,11 +2239,12 @@
    "água corrente em temperatura ambiente"
   ],
   "correta": 0,
-  "explicacao": "Exige avaliação rápida e transporte."
+  "explicacao": "Exige avaliação rápida e transporte.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40417",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -2142,11 +2258,12 @@
    "abertura ocular, resposta verbal e resposta motora"
   ],
   "correta": 1,
-  "explicacao": "Pode haver hemorragia interna."
+  "explicacao": "Pode haver hemorragia interna.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40418",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -2161,11 +2278,12 @@
   ],
   "correta": 2,
   "explicacao": "Choque é hipoperfusão tecidual.",
-  "imagem": "imagens/BOM-q40418.png"
+  "imagem": "imagens/BOM-q40418.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40419",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -2179,11 +2297,12 @@
    "mantida, sem arrancá-la"
   ],
   "correta": 3,
-  "explicacao": "Hipotermia piora coagulação."
+  "explicacao": "Hipotermia piora coagulação.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40420",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Trauma",
   "concursos": [
    "samu"
@@ -2197,11 +2316,12 @@
    "protegida, resfriada indiretamente e transportada com o paciente"
   ],
   "correta": 4,
-  "explicacao": "Preserva possibilidade de reimplante."
+  "explicacao": "Preserva possibilidade de reimplante.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40421",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2216,11 +2336,12 @@
   ],
   "correta": 0,
   "explicacao": "Esforço aumenta demanda miocárdica.",
-  "imagem": "imagens/BOM-q40421.png"
+  "imagem": "imagens/BOM-q40421.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40422",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2234,11 +2355,12 @@
    "fraqueza de um lado, desvio de rima e alteração da fala"
   ],
   "correta": 1,
-  "explicacao": "Evita uso inadequado."
+  "explicacao": "Evita uso inadequado.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40423",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2252,11 +2374,12 @@
    "colocar objeto na boca da vítima"
   ],
   "correta": 2,
-  "explicacao": "FAST/Cincinnati ajudam reconhecimento."
+  "explicacao": "FAST/Cincinnati ajudam reconhecimento.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40424",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2271,11 +2394,12 @@
   ],
   "correta": 3,
   "explicacao": "Tempo é cérebro.",
-  "imagem": "imagens/BOM-q40424.png"
+  "imagem": "imagens/BOM-q40424.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40425",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2289,11 +2413,12 @@
    "proteger de traumas e afastar objetos perigosos"
   ],
   "correta": 4,
-  "explicacao": "Não conter à força."
+  "explicacao": "Não conter à força.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40426",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2307,11 +2432,12 @@
    "decúbito lateral para proteger via aérea"
   ],
   "correta": 0,
-  "explicacao": "Risco de lesão e obstrução."
+  "explicacao": "Risco de lesão e obstrução.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40427",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2326,11 +2452,12 @@
   ],
   "correta": 1,
   "explicacao": "Posição lateral drena secreções.",
-  "imagem": "imagens/BOM-q40427.png"
+  "imagem": "imagens/BOM-q40427.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40428",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2344,11 +2471,12 @@
    "fraqueza de um lado, desvio de rima e alteração da fala"
   ],
   "correta": 2,
-  "explicacao": "Cérebro sofre sem glicose."
+  "explicacao": "Cérebro sofre sem glicose.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40429",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2362,11 +2490,12 @@
    "colocar objeto na boca da vítima"
   ],
   "correta": 3,
-  "explicacao": "Evita broncoaspiração."
+  "explicacao": "Evita broncoaspiração.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40430",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2381,11 +2510,12 @@
   ],
   "correta": 4,
   "explicacao": "Não dar líquido a inconsciente.",
-  "imagem": "imagens/BOM-q40430.png"
+  "imagem": "imagens/BOM-q40430.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40431",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2399,11 +2529,12 @@
    "adrenalina intramuscular"
   ],
   "correta": 0,
-  "explicacao": "Fala entrecortada indica gravidade."
+  "explicacao": "Fala entrecortada indica gravidade.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40432",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2417,11 +2548,12 @@
    "induzir vômito sem orientação especializada"
   ],
   "correta": 1,
-  "explicacao": "Posição sentada facilita respiração."
+  "explicacao": "Posição sentada facilita respiração.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40433",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2436,11 +2568,12 @@
   ],
   "correta": 2,
   "explicacao": "Exige tratamento imediato protocolado.",
-  "imagem": "imagens/BOM-q40433.png"
+  "imagem": "imagens/BOM-q40433.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40434",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2454,11 +2587,12 @@
    "perfusão tecidual inadequada às necessidades do organismo"
   ],
   "correta": 3,
-  "explicacao": "Adrenalina trata broncoespasmo e choque."
+  "explicacao": "Adrenalina trata broncoespasmo e choque.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40435",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2472,11 +2606,12 @@
    "perfusão tecidual inadequada às necessidades do organismo"
   ],
   "correta": 4,
-  "explicacao": "Não é apenas pressão baixa."
+  "explicacao": "Não é apenas pressão baixa.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40436",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2491,11 +2626,12 @@
   ],
   "correta": 0,
   "explicacao": "Sepse é disfunção orgânica por infecção.",
-  "imagem": "imagens/BOM-q40436.png"
+  "imagem": "imagens/BOM-q40436.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40437",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2509,11 +2645,12 @@
    "adrenalina intramuscular"
   ],
   "correta": 1,
-  "explicacao": "Vômito pode causar aspiração."
+  "explicacao": "Vômito pode causar aspiração.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40438",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2527,11 +2664,12 @@
    "torniquete, corte ou sucção do local"
   ],
   "correta": 2,
-  "explicacao": "Oxigenação é essencial."
+  "explicacao": "Oxigenação é essencial.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40439",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2546,11 +2684,12 @@
   ],
   "correta": 3,
   "explicacao": "Essas medidas agravam lesão.",
-  "imagem": "imagens/BOM-q40439.png"
+  "imagem": "imagens/BOM-q40439.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40440",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Emergências clínicas",
   "concursos": [
    "samu"
@@ -2564,11 +2703,12 @@
    "aquecimento cuidadoso e manuseio delicado"
   ],
   "correta": 4,
-  "explicacao": "Manuseio brusco pode precipitar arritmia."
+  "explicacao": "Manuseio brusco pode precipitar arritmia.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40441",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Obstetrícia",
   "concursos": [
    "samu"
@@ -2582,11 +2722,12 @@
    "via aérea, respiração, lesões e conforto seguro"
   ],
   "correta": 0,
-  "explicacao": "Coroamento indica nascimento próximo."
+  "explicacao": "Coroamento indica nascimento próximo.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40442",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Obstetrícia",
   "concursos": [
    "samu"
@@ -2601,11 +2742,12 @@
   ],
   "correta": 1,
   "explicacao": "Calor previne hipotermia neonatal.",
-  "imagem": "imagens/BOM-q40442.png"
+  "imagem": "imagens/BOM-q40442.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40443",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Obstetrícia",
   "concursos": [
    "samu"
@@ -2619,11 +2761,12 @@
    "avaliação cuidadosa e comunicação com regulação"
   ],
   "correta": 2,
-  "explicacao": "Útero contraído reduz sangramento."
+  "explicacao": "Útero contraído reduz sangramento.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40444",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Obstetrícia",
   "concursos": [
    "samu"
@@ -2637,11 +2780,12 @@
    "idade, queixa, sinais vitais, intervenções e evolução"
   ],
   "correta": 3,
-  "explicacao": "Risco de convulsão eclâmptica."
+  "explicacao": "Risco de convulsão eclâmptica.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40445",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Pediatria",
   "concursos": [
    "samu"
@@ -2656,11 +2800,12 @@
   ],
   "correta": 4,
   "explicacao": "Sinais orientam gravidade.",
-  "imagem": "imagens/BOM-q40445.png"
+  "imagem": "imagens/BOM-q40445.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40446",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Pediatria",
   "concursos": [
    "samu"
@@ -2674,11 +2819,12 @@
    "reavaliar sinais vitais e nível de consciência periodicamente"
   ],
   "correta": 0,
-  "explicacao": "Idade baixa aumenta risco."
+  "explicacao": "Idade baixa aumenta risco.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40447",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Transporte",
   "concursos": [
    "samu"
@@ -2692,11 +2838,12 @@
    "priorizar atendimento conforme gravidade e recursos disponíveis"
   ],
   "correta": 1,
-  "explicacao": "Paciente pode deteriorar."
+  "explicacao": "Paciente pode deteriorar.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40448",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Transporte",
   "concursos": [
    "samu"
@@ -2711,11 +2858,12 @@
   ],
   "correta": 2,
   "explicacao": "Posição inadequada agrava quadro.",
-  "imagem": "imagens/BOM-q40448.png"
+  "imagem": "imagens/BOM-q40448.png",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40449",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Comunicação",
   "concursos": [
    "samu"
@@ -2729,11 +2877,12 @@
    "avaliação cuidadosa e comunicação com regulação"
   ],
   "correta": 3,
-  "explicacao": "Informação completa apoia decisão."
+  "explicacao": "Informação completa apoia decisão.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40450",
-  "materia": "Protocolos de APH e SBV",
+  "materia": "Primeiros Socorros e APH",
   "assunto": "Triagem",
   "concursos": [
    "samu"
@@ -2747,7 +2896,8 @@
    "priorizar atendimento conforme gravidade e recursos disponíveis"
   ],
   "correta": 4,
-  "explicacao": "Salvar o maior número possível."
+  "explicacao": "Salvar o maior número possível.",
+  "termos": "APH Primeiros Socorros Primeiros Socorros Aplicados Protocolos de APH e SBV"
  },
  {
   "id": "q40451",
@@ -2766,7 +2916,8 @@
   ],
   "correta": 0,
   "explicacao": "Todo fluido corporal é potencialmente infectante.",
-  "imagem": "imagens/BOM-q40451.png"
+  "imagem": "imagens/BOM-q40451.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40452",
@@ -2784,7 +2935,8 @@
    "entre pacientes e quando rasgadas ou contaminadas"
   ],
   "correta": 1,
-  "explicacao": "Protege paciente e equipe."
+  "explicacao": "Protege paciente e equipe.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40453",
@@ -2802,7 +2954,8 @@
    "higienizar as mãos"
   ],
   "correta": 2,
-  "explicacao": "Exigem luvas e avental conforme risco."
+  "explicacao": "Exigem luvas e avental conforme risco.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40454",
@@ -2821,7 +2974,8 @@
   ],
   "correta": 3,
   "explicacao": "Máscara cirúrgica é central.",
-  "imagem": "imagens/BOM-q40454.png"
+  "imagem": "imagens/BOM-q40454.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40455",
@@ -2839,7 +2993,8 @@
    "máscara de proteção respiratória adequada e ambiente controlado"
   ],
   "correta": 4,
-  "explicacao": "Aerossóis permanecem suspensos no ar."
+  "explicacao": "Aerossóis permanecem suspensos no ar.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40456",
@@ -2857,7 +3012,8 @@
    "a todos os pacientes, independentemente do diagnóstico"
   ],
   "correta": 0,
-  "explicacao": "EPI é proporcional ao risco."
+  "explicacao": "EPI é proporcional ao risco.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40457",
@@ -2876,7 +3032,8 @@
   ],
   "correta": 1,
   "explicacao": "Luvas não substituem higiene das mãos.",
-  "imagem": "imagens/BOM-q40457.png"
+  "imagem": "imagens/BOM-q40457.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40458",
@@ -2894,7 +3051,8 @@
    "gotículas e respingos"
   ],
   "correta": 2,
-  "explicacao": "Protegem mucosas ocular e facial."
+  "explicacao": "Protegem mucosas ocular e facial.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40459",
@@ -2912,7 +3070,8 @@
    "reduzir transmissão de microrganismos entre pacientes e profissionais"
   ],
   "correta": 3,
-  "explicacao": "Não veda como respirador."
+  "explicacao": "Não veda como respirador.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40460",
@@ -2931,7 +3090,8 @@
   ],
   "correta": 4,
   "explicacao": "Retirada pode contaminar mãos.",
-  "imagem": "imagens/BOM-q40460.png"
+  "imagem": "imagens/BOM-q40460.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40461",
@@ -2949,7 +3109,8 @@
    "36 a 37,5 °C"
   ],
   "correta": 0,
-  "explicacao": "Mãos transmitem microrganismos."
+  "explicacao": "Mãos transmitem microrganismos.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40462",
@@ -2967,7 +3128,8 @@
    "visivelmente sujas ou após contato com matéria orgânica"
   ],
   "correta": 1,
-  "explicacao": "Álcool é rápido e eficaz."
+  "explicacao": "Álcool é rápido e eficaz.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40463",
@@ -2986,7 +3148,8 @@
   ],
   "correta": 2,
   "explicacao": "Sujeira reduz ação do álcool.",
-  "imagem": "imagens/BOM-q40463.png"
+  "imagem": "imagens/BOM-q40463.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40464",
@@ -3004,7 +3167,8 @@
    "valores, sintomas, idade e contexto clínico"
   ],
   "correta": 3,
-  "explicacao": "São momentos essenciais."
+  "explicacao": "São momentos essenciais.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40465",
@@ -3022,7 +3186,8 @@
    "curtas e sem adornos que dificultem higienização"
   ],
   "correta": 4,
-  "explicacao": "Adornos abrigam microrganismos."
+  "explicacao": "Adornos abrigam microrganismos.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40466",
@@ -3041,7 +3206,8 @@
   ],
   "correta": 0,
   "explicacao": "Valores usuais de referência.",
-  "imagem": "imagens/BOM-q40466.png"
+  "imagem": "imagens/BOM-q40466.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40467",
@@ -3059,7 +3225,8 @@
    "95% ou mais"
   ],
   "correta": 1,
-  "explicacao": "Taquipneia é acima do esperado."
+  "explicacao": "Taquipneia é acima do esperado.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40468",
@@ -3077,7 +3244,8 @@
    "visivelmente sujas ou após contato com matéria orgânica"
   ],
   "correta": 2,
-  "explicacao": "Varia com método e pessoa."
+  "explicacao": "Varia com método e pessoa.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40469",
@@ -3096,7 +3264,8 @@
   ],
   "correta": 3,
   "explicacao": "Número isolado não basta.",
-  "imagem": "imagens/BOM-q40469.png"
+  "imagem": "imagens/BOM-q40469.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40470",
@@ -3114,7 +3283,8 @@
    "95% ou mais"
   ],
   "correta": 4,
-  "explicacao": "Valores baixos sugerem hipoxemia."
+  "explicacao": "Valores baixos sugerem hipoxemia.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40471",
@@ -3132,7 +3302,8 @@
    "frequência, ritmo e amplitude"
   ],
   "correta": 0,
-  "explicacao": "Em adulto, acima de 100 bpm em repouso."
+  "explicacao": "Em adulto, acima de 100 bpm em repouso.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40472",
@@ -3151,7 +3322,8 @@
   ],
   "correta": 1,
   "explicacao": "Pode ser fisiológica em atletas.",
-  "imagem": "imagens/BOM-q40472.png"
+  "imagem": "imagens/BOM-q40472.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40473",
@@ -3169,7 +3341,8 @@
    "recipiente rígido para perfurocortantes"
   ],
   "correta": 2,
-  "explicacao": "É sintoma respiratório importante."
+  "explicacao": "É sintoma respiratório importante.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40474",
@@ -3187,7 +3360,8 @@
    "má perfusão periférica"
   ],
   "correta": 3,
-  "explicacao": "Características orientam perfusão."
+  "explicacao": "Características orientam perfusão.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40475",
@@ -3206,7 +3380,8 @@
   ],
   "correta": 4,
   "explicacao": "Avaliar com outros sinais.",
-  "imagem": "imagens/BOM-q40475.png"
+  "imagem": "imagens/BOM-q40475.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40476",
@@ -3224,7 +3399,8 @@
    "acima do valor esperado para idade e contexto"
   ],
   "correta": 0,
-  "explicacao": "Usa glicosímetro e tira reagente."
+  "explicacao": "Usa glicosímetro e tira reagente.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40477",
@@ -3242,7 +3418,8 @@
    "frequência, ritmo e amplitude"
   ],
   "correta": 1,
-  "explicacao": "Reduz contaminação e erro."
+  "explicacao": "Reduz contaminação e erro.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40478",
@@ -3261,7 +3438,8 @@
   ],
   "correta": 2,
   "explicacao": "Exige correção conforme protocolo.",
-  "imagem": "imagens/BOM-q40478.png"
+  "imagem": "imagens/BOM-q40478.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40479",
@@ -3279,7 +3457,8 @@
    "abaixo de 60 batimentos por minuto"
   ],
   "correta": 3,
-  "explicacao": "Registro apoia conduta."
+  "explicacao": "Registro apoia conduta.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40480",
@@ -3297,7 +3476,8 @@
    "recipiente rígido para perfurocortantes"
   ],
   "correta": 4,
-  "explicacao": "Previne acidente com perfurocortante."
+  "explicacao": "Previne acidente com perfurocortante.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40481",
@@ -3316,7 +3496,8 @@
   ],
   "correta": 0,
   "explicacao": "Remove contaminação.",
-  "imagem": "imagens/BOM-q40481.png"
+  "imagem": "imagens/BOM-q40481.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40482",
@@ -3334,7 +3515,8 @@
    "limpos e desinfetados entre pacientes conforme material"
   ],
   "correta": 1,
-  "explicacao": "Limpar antes de desinfetar."
+  "explicacao": "Limpar antes de desinfetar.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40483",
@@ -3352,7 +3534,8 @@
    "no compartimento assistencial após o atendimento"
   ],
   "correta": 2,
-  "explicacao": "Evita infecção cruzada."
+  "explicacao": "Evita infecção cruzada.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40484",
@@ -3371,7 +3554,8 @@
   ],
   "correta": 3,
   "explicacao": "Esterilidade não é garantida.",
-  "imagem": "imagens/BOM-q40484.png"
+  "imagem": "imagens/BOM-q40484.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40485",
@@ -3389,7 +3573,8 @@
    "entre pacientes e sempre que suja"
   ],
   "correta": 4,
-  "explicacao": "Higiene do ambiente assistencial."
+  "explicacao": "Higiene do ambiente assistencial.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40486",
@@ -3407,7 +3592,8 @@
    "reencapada com as duas mãos"
   ],
   "correta": 0,
-  "explicacao": "Ambiente deve estar pronto e seguro."
+  "explicacao": "Ambiente deve estar pronto e seguro.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40487",
@@ -3426,7 +3612,8 @@
   ],
   "correta": 1,
   "explicacao": "Reencape causa acidentes.",
-  "imagem": "imagens/BOM-q40487.png"
+  "imagem": "imagens/BOM-q40487.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40488",
@@ -3444,7 +3631,8 @@
    "limpos e desinfetados entre pacientes conforme material"
   ],
   "correta": 2,
-  "explicacao": "Profilaxia pode ser necessária."
+  "explicacao": "Profilaxia pode ser necessária.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40489",
@@ -3462,7 +3650,8 @@
    "no compartimento assistencial após o atendimento"
   ],
   "correta": 3,
-  "explicacao": "Protege equipe e ambiente."
+  "explicacao": "Protege equipe e ambiente.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40490",
@@ -3481,7 +3670,8 @@
   ],
   "correta": 4,
   "explicacao": "Uso incorreto reduz eficácia e causa risco.",
-  "imagem": "imagens/BOM-q40490.png"
+  "imagem": "imagens/BOM-q40490.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40491",
@@ -3499,7 +3689,8 @@
    "resíduo do grupo comum, conforme plano local"
   ],
   "correta": 0,
-  "explicacao": "Segregação correta protege coletores."
+  "explicacao": "Segregação correta protege coletores.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40492",
@@ -3517,7 +3708,8 @@
    "necessárias ao cuidado e à continuidade assistencial"
   ],
   "correta": 1,
-  "explicacao": "Evita perfuração e infecção."
+  "explicacao": "Evita perfuração e infecção.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40493",
@@ -3536,7 +3728,8 @@
   ],
   "correta": 2,
   "explicacao": "Misturar resíduos aumenta risco e custo.",
-  "imagem": "imagens/BOM-q40493.png"
+  "imagem": "imagens/BOM-q40493.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40494",
@@ -3554,7 +3747,8 @@
    "preenchido acima do limite indicado"
   ],
   "correta": 3,
-  "explicacao": "Nem todo resíduo é infectante."
+  "explicacao": "Nem todo resíduo é infectante.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40495",
@@ -3572,7 +3766,8 @@
    "preenchido acima do limite indicado"
   ],
   "correta": 4,
-  "explicacao": "Excesso aumenta acidente."
+  "explicacao": "Excesso aumenta acidente.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40496",
@@ -3591,7 +3786,8 @@
   ],
   "correta": 0,
   "explicacao": "Protege privacidade.",
-  "imagem": "imagens/BOM-q40496.png"
+  "imagem": "imagens/BOM-q40496.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40497",
@@ -3609,7 +3805,8 @@
    "resíduo do grupo comum, conforme plano local"
   ],
   "correta": 1,
-  "explicacao": "Compartilhamento é funcional."
+  "explicacao": "Compartilhamento é funcional.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40498",
@@ -3627,7 +3824,8 @@
    "prestar socorro imediato para preservar a vida"
   ],
   "correta": 2,
-  "explicacao": "Respeita autonomia."
+  "explicacao": "Respeita autonomia.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40499",
@@ -3646,7 +3844,8 @@
   ],
   "correta": 3,
   "explicacao": "Presume-se consentimento para salvar vida.",
-  "imagem": "imagens/BOM-q40499.png"
+  "imagem": "imagens/BOM-q40499.png",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40500",
@@ -3664,11 +3863,12 @@
    "claro, cronológico, legível e fiel aos fatos"
   ],
   "correta": 4,
-  "explicacao": "Registro é documento legal e assistencial."
+  "explicacao": "Registro é documento legal e assistencial.",
+  "termos": "Biossegurança Enfermagem Básica"
  },
  {
   "id": "q40501",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "CTB",
   "concursos": [
    "samu"
@@ -3682,11 +3882,12 @@
    "alertar condutores e proteger área de atendimento"
   ],
   "correta": 0,
-  "explicacao": "Prioridade não dispensa cautela."
+  "explicacao": "Prioridade não dispensa cautela.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40502",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "CTB",
   "concursos": [
    "samu"
@@ -3701,11 +3902,12 @@
   ],
   "correta": 1,
   "explicacao": "Sirene e luzes alertam demais condutores.",
-  "imagem": "imagens/BOM-q40502.png"
+  "imagem": "imagens/BOM-q40502.png",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40503",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "CTB",
   "concursos": [
    "samu"
@@ -3719,11 +3921,12 @@
    "necessário ao socorro e sinalizado, sem bloquear risco maior"
   ],
   "correta": 2,
-  "explicacao": "Abrir caminho sem criar risco."
+  "explicacao": "Abrir caminho sem criar risco.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40504",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "CTB",
   "concursos": [
    "samu"
@@ -3737,11 +3940,12 @@
    "quando necessário alertar e obter prioridade em urgência"
   ],
   "correta": 3,
-  "explicacao": "Prioridade não é autorização para imprudência."
+  "explicacao": "Prioridade não é autorização para imprudência.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40505",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "CTB",
   "concursos": [
    "samu"
@@ -3756,11 +3960,12 @@
   ],
   "correta": 4,
   "explicacao": "Exceções são condicionadas.",
-  "imagem": "imagens/BOM-q40505.png"
+  "imagem": "imagens/BOM-q40505.png",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40506",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Estacionamento",
   "concursos": [
    "samu"
@@ -3774,11 +3979,12 @@
    "local seguro para equipe, vítima e trânsito"
   ],
   "correta": 0,
-  "explicacao": "Necessidade do socorro justifica com segurança."
+  "explicacao": "Necessidade do socorro justifica com segurança.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40507",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Estacionamento",
   "concursos": [
    "samu"
@@ -3792,11 +3998,12 @@
    "durante deslocamento urgente e atendimento em via, conforme necessidade"
   ],
   "correta": 1,
-  "explicacao": "Segurança orienta posicionamento."
+  "explicacao": "Segurança orienta posicionamento.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40508",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Sinalização",
   "concursos": [
    "samu"
@@ -3811,11 +4018,12 @@
   ],
   "correta": 2,
   "explicacao": "Sinalização reduz colisões secundárias.",
-  "imagem": "imagens/BOM-q40508.png"
+  "imagem": "imagens/BOM-q40508.png",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40509",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "CTB",
   "concursos": [
    "samu"
@@ -3829,11 +4037,12 @@
    "necessário ao socorro e sinalizado, sem bloquear risco maior"
   ],
   "correta": 3,
-  "explicacao": "Uso indevido gera risco e desgaste."
+  "explicacao": "Uso indevido gera risco e desgaste.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40510",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "CTB",
   "concursos": [
    "samu"
@@ -3847,11 +4056,12 @@
    "durante deslocamento urgente e atendimento em via, conforme necessidade"
   ],
   "correta": 4,
-  "explicacao": "Alertam entorno."
+  "explicacao": "Alertam entorno.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40511",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Direção defensiva",
   "concursos": [
    "samu"
@@ -3866,11 +4076,12 @@
   ],
   "correta": 0,
   "explicacao": "Prevenção é central.",
-  "imagem": "imagens/BOM-q40511.png"
+  "imagem": "imagens/BOM-q40511.png",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40512",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Direção defensiva",
   "concursos": [
    "samu"
@@ -3884,11 +4095,12 @@
    "por condutor e ocupantes, conforme condições do atendimento"
   ],
   "correta": 1,
-  "explicacao": "Evita colisão traseira."
+  "explicacao": "Evita colisão traseira.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40513",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Direção defensiva",
   "concursos": [
    "samu"
@@ -3902,11 +4114,12 @@
    "verificar espelhos e movimentar-se com cautela antes de manobrar"
   ],
   "correta": 2,
-  "explicacao": "Aderência diminui."
+  "explicacao": "Aderência diminui.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40514",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Direção defensiva",
   "concursos": [
    "samu"
@@ -3921,11 +4134,12 @@
   ],
   "correta": 3,
   "explicacao": "Urgência não elimina risco.",
-  "imagem": "imagens/BOM-q40514.png"
+  "imagem": "imagens/BOM-q40514.png",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40515",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Direção defensiva",
   "concursos": [
    "samu"
@@ -3939,11 +4153,12 @@
    "reduz atenção e tempo de reação"
   ],
   "correta": 4,
-  "explicacao": "Fadiga compromete direção."
+  "explicacao": "Fadiga compromete direção.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40516",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Direção defensiva",
   "concursos": [
    "samu"
@@ -3957,11 +4172,12 @@
    "antecipar riscos e agir para evitar acidentes"
   ],
   "correta": 0,
-  "explicacao": "Distração causa acidentes."
+  "explicacao": "Distração causa acidentes.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40517",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Direção defensiva",
   "concursos": [
    "samu"
@@ -3976,11 +4192,12 @@
   ],
   "correta": 1,
   "explicacao": "Protege em colisão.",
-  "imagem": "imagens/BOM-q40517.png"
+  "imagem": "imagens/BOM-q40517.png",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40518",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Direção defensiva",
   "concursos": [
    "samu"
@@ -3994,11 +4211,12 @@
    "pneu perde contato com pista por lâmina de água"
   ],
   "correta": 2,
-  "explicacao": "Prioridade exige cautela redobrada."
+  "explicacao": "Prioridade exige cautela redobrada.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40519",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Direção defensiva",
   "concursos": [
    "samu"
@@ -4012,11 +4230,12 @@
    "tempo e espaço para frear em imprevisto"
   ],
   "correta": 3,
-  "explicacao": "Velocidade e pneu gasto agravam."
+  "explicacao": "Velocidade e pneu gasto agravam.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40520",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Direção defensiva",
   "concursos": [
    "samu"
@@ -4031,11 +4250,12 @@
   ],
   "correta": 4,
   "explicacao": "Áreas não visíveis escondem veículos.",
-  "imagem": "imagens/BOM-q40520.png"
+  "imagem": "imagens/BOM-q40520.png",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40521",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "CNH",
   "concursos": [
    "samu"
@@ -4049,11 +4269,12 @@
    "aderência e frenagem, sobretudo em pista molhada"
   ],
   "correta": 0,
-  "explicacao": "Categoria D abrange veículos de passageiros acima de oito lugares e é exigida para emergência."
+  "explicacao": "Categoria D abrange veículos de passageiros acima de oito lugares e é exigida para emergência.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40522",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "CNH",
   "concursos": [
    "samu"
@@ -4067,11 +4288,12 @@
    "curso especializado de condutor de veículo de emergência"
   ],
   "correta": 1,
-  "explicacao": "Definição do CTB."
+  "explicacao": "Definição do CTB.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40523",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Curso especializado",
   "concursos": [
    "samu"
@@ -4086,11 +4308,12 @@
   ],
   "correta": 2,
   "explicacao": "Formação específica é exigida.",
-  "imagem": "imagens/BOM-q40523.png"
+  "imagem": "imagens/BOM-q40523.png",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40524",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Curso especializado",
   "concursos": [
    "samu"
@@ -4104,11 +4327,12 @@
    "retirar veículo de operação e comunicar manutenção"
   ],
   "correta": 3,
-  "explicacao": "Forma condutor socorrista."
+  "explicacao": "Forma condutor socorrista.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40525",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "CNH",
   "concursos": [
    "samu"
@@ -4122,11 +4346,12 @@
    "infração e responsabilidade administrativa e legal"
   ],
   "correta": 4,
-  "explicacao": "Habilitação é requisito."
+  "explicacao": "Habilitação é requisito.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40526",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Manutenção preventiva",
   "concursos": [
    "samu"
@@ -4141,11 +4366,12 @@
   ],
   "correta": 0,
   "explicacao": "Checklist previne falhas.",
-  "imagem": "imagens/BOM-q40526.png"
+  "imagem": "imagens/BOM-q40526.png",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40527",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Manutenção preventiva",
   "concursos": [
    "samu"
@@ -4159,11 +4385,12 @@
    "acessível, válido e com pressão adequada"
   ],
   "correta": 1,
-  "explicacao": "Evita dano ao motor."
+  "explicacao": "Evita dano ao motor.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40528",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Manutenção preventiva",
   "concursos": [
    "samu"
@@ -4177,11 +4404,12 @@
    "curso especializado de condutor de veículo de emergência"
   ],
   "correta": 2,
-  "explicacao": "Aumenta distância de parada."
+  "explicacao": "Aumenta distância de parada.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40529",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Manutenção preventiva",
   "concursos": [
    "samu"
@@ -4196,11 +4424,12 @@
   ],
   "correta": 3,
   "explicacao": "Segurança prevalece.",
-  "imagem": "imagens/BOM-q40529.png"
+  "imagem": "imagens/BOM-q40529.png",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40530",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Manutenção preventiva",
   "concursos": [
    "samu"
@@ -4214,11 +4443,12 @@
    "acessível, válido e com pressão adequada"
   ],
   "correta": 4,
-  "explicacao": "Equipamento de segurança obrigatório."
+  "explicacao": "Equipamento de segurança obrigatório.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40531",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Manutenção preventiva",
   "concursos": [
    "samu"
@@ -4232,11 +4462,12 @@
    "reduzir e garantir passagem segura do pedestre"
   ],
   "correta": 0,
-  "explicacao": "Viatura deve estar pronta."
+  "explicacao": "Viatura deve estar pronta.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40532",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Manutenção preventiva",
   "concursos": [
    "samu"
@@ -4251,11 +4482,12 @@
   ],
   "correta": 1,
   "explicacao": "Evita queda e vazamento.",
-  "imagem": "imagens/BOM-q40532.png"
+  "imagem": "imagens/BOM-q40532.png",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40533",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Manutenção preventiva",
   "concursos": [
    "samu"
@@ -4269,11 +4501,12 @@
    "reduzir tempo de resposta e transporte"
   ],
   "correta": 2,
-  "explicacao": "Fixação é segurança."
+  "explicacao": "Fixação é segurança.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40534",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Trânsito",
   "concursos": [
    "samu"
@@ -4287,11 +4520,12 @@
    "suave, evitando acelerações e frenagens bruscas"
   ],
   "correta": 3,
-  "explicacao": "Vida do pedestre prevalece."
+  "explicacao": "Vida do pedestre prevalece.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40535",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Trânsito",
   "concursos": [
    "samu"
@@ -4306,11 +4540,12 @@
   ],
   "correta": 4,
   "explicacao": "Estabilidade protege paciente e equipe.",
-  "imagem": "imagens/BOM-q40535.png"
+  "imagem": "imagens/BOM-q40535.png",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40536",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Trânsito",
   "concursos": [
    "samu"
@@ -4324,11 +4559,12 @@
    "risco operacional de interromper atendimento"
   ],
   "correta": 0,
-  "explicacao": "Viatura pode ser barreira de proteção."
+  "explicacao": "Viatura pode ser barreira de proteção.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40537",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Trânsito",
   "concursos": [
    "samu"
@@ -4342,11 +4578,12 @@
    "reduzir e garantir passagem segura do pedestre"
   ],
   "correta": 1,
-  "explicacao": "Ser visto previne colisão."
+  "explicacao": "Ser visto previne colisão.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40538",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Trânsito",
   "concursos": [
    "samu"
@@ -4361,11 +4598,12 @@
   ],
   "correta": 2,
   "explicacao": "Visibilidade reduzida exige cautela.",
-  "imagem": "imagens/BOM-q40538.png"
+  "imagem": "imagens/BOM-q40538.png",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40539",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Trânsito",
   "concursos": [
    "samu"
@@ -4379,11 +4617,12 @@
    "fixado com segurança e com válvula protegida"
   ],
   "correta": 3,
-  "explicacao": "É membro da equipe assistencial."
+  "explicacao": "É membro da equipe assistencial.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40540",
-  "materia": "Trânsito para Condutor Socorrista",
+  "materia": "Legislação de Trânsito",
   "assunto": "Trânsito",
   "concursos": [
    "samu"
@@ -4397,11 +4636,12 @@
    "reduzir tempo de resposta e transporte"
   ],
   "correta": 4,
-  "explicacao": "Geografia operacional importa."
+  "explicacao": "Geografia operacional importa.",
+  "termos": "Trânsito (CTB) Trânsito para Condutor Socorrista"
  },
  {
   "id": "q40541",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Central de regulação",
   "concursos": [
    "samu"
@@ -4416,11 +4656,12 @@
   ],
   "correta": 0,
   "explicacao": "Número nacional do SAMU.",
-  "imagem": "imagens/BOM-q40541.png"
+  "imagem": "imagens/BOM-q40541.png",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40542",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Central de regulação",
   "concursos": [
    "samu"
@@ -4434,11 +4675,12 @@
    "identificar local, telefone de contato e queixa principal"
   ],
   "correta": 1,
-  "explicacao": "Recebe e registra chamadas."
+  "explicacao": "Recebe e registra chamadas.",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40543",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Central de regulação",
   "concursos": [
    "samu"
@@ -4452,11 +4694,12 @@
    "médico regulador, conforme gravidade"
   ],
   "correta": 2,
-  "explicacao": "Dados permitem retorno e despacho."
+  "explicacao": "Dados permitem retorno e despacho.",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40544",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Central de regulação",
   "concursos": [
    "samu"
@@ -4471,11 +4714,12 @@
   ],
   "correta": 3,
   "explicacao": "Médico decide recurso e orientação.",
-  "imagem": "imagens/BOM-q40544.png"
+  "imagem": "imagens/BOM-q40544.png",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40545",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Regulação médica",
   "concursos": [
    "samu"
@@ -4489,11 +4733,12 @@
    "orientar primeiros socorros até chegada da equipe"
   ],
   "correta": 4,
-  "explicacao": "Orientação precoce salva vidas."
+  "explicacao": "Orientação precoce salva vidas.",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40546",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Regulação médica",
   "concursos": [
    "samu"
@@ -4507,11 +4752,12 @@
    "comunicar-se com equipes e apoiar despacho e acompanhamento das viaturas"
   ],
   "correta": 0,
-  "explicacao": "Recurso proporcional à necessidade."
+  "explicacao": "Recurso proporcional à necessidade.",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40547",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Comunicação",
   "concursos": [
    "samu"
@@ -4526,11 +4772,12 @@
   ],
   "correta": 1,
   "explicacao": "Mantém fluxo operacional.",
-  "imagem": "imagens/BOM-q40547.png"
+  "imagem": "imagens/BOM-q40547.png",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40548",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Fluxo da ligação",
   "concursos": [
    "samu"
@@ -4544,11 +4791,12 @@
    "identificar local, telefone de contato e queixa principal"
   ],
   "correta": 2,
-  "explicacao": "Localização precisa reduz atraso."
+  "explicacao": "Localização precisa reduz atraso.",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40549",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Fluxo da ligação",
   "concursos": [
    "samu"
@@ -4562,11 +4810,12 @@
    "médico regulador, conforme gravidade"
   ],
   "correta": 3,
-  "explicacao": "Trote pode custar vidas."
+  "explicacao": "Trote pode custar vidas.",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40550",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Regulação médica",
   "concursos": [
    "samu"
@@ -4581,11 +4830,12 @@
   ],
   "correta": 4,
   "explicacao": "Evita peregrinação.",
-  "imagem": "imagens/BOM-q40550.png"
+  "imagem": "imagens/BOM-q40550.png",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40551",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Comunicação",
   "concursos": [
    "samu"
@@ -4599,11 +4849,12 @@
    "avaliar tempo-resposta e qualidade do serviço"
   ],
   "correta": 0,
-  "explicacao": "Reduz erro de interpretação."
+  "explicacao": "Reduz erro de interpretação.",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40552",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Comunicação",
   "concursos": [
    "samu"
@@ -4617,11 +4868,12 @@
    "orientar riscos, envolver regulação e registrar a recusa"
   ],
   "correta": 1,
-  "explicacao": "Padroniza handoff."
+  "explicacao": "Padroniza handoff.",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40553",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Registros",
   "concursos": [
    "samu"
@@ -4636,11 +4888,12 @@
   ],
   "correta": 2,
   "explicacao": "Documenta cuidado prestado.",
-  "imagem": "imagens/BOM-q40553.png"
+  "imagem": "imagens/BOM-q40553.png",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40554",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Registros",
   "concursos": [
    "samu"
@@ -4654,11 +4907,12 @@
    "dever ético e componente do cuidado humanizado"
   ],
   "correta": 3,
-  "explicacao": "Indicadores orientam melhoria."
+  "explicacao": "Indicadores orientam melhoria.",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40555",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Ética",
   "concursos": [
    "samu"
@@ -4672,11 +4926,12 @@
    "dever ético e componente do cuidado humanizado"
   ],
   "correta": 4,
-  "explicacao": "Respeito sustenta confiança."
+  "explicacao": "Respeito sustenta confiança.",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40556",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Ética",
   "concursos": [
    "samu"
@@ -4691,11 +4946,12 @@
   ],
   "correta": 0,
   "explicacao": "Imagem exige autorização e finalidade legítima.",
-  "imagem": "imagens/BOM-q40556.png"
+  "imagem": "imagens/BOM-q40556.png",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40557",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Ética",
   "concursos": [
    "samu"
@@ -4709,11 +4965,12 @@
    "avaliar tempo-resposta e qualidade do serviço"
   ],
   "correta": 1,
-  "explicacao": "Autonomia com informação."
+  "explicacao": "Autonomia com informação.",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40558",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Comunicação",
   "concursos": [
    "samu"
@@ -4727,11 +4984,12 @@
    "comunicar regulação e reavaliar destino e condutas"
   ],
   "correta": 2,
-  "explicacao": "Informação honesta acolhe."
+  "explicacao": "Informação honesta acolhe.",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40559",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Regulação médica",
   "concursos": [
    "samu"
@@ -4746,11 +5004,12 @@
   ],
   "correta": 3,
   "explicacao": "Mudança clínica altera plano.",
-  "imagem": "imagens/BOM-q40559.png"
+  "imagem": "imagens/BOM-q40559.png",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  },
  {
   "id": "q40560",
-  "materia": "Regulação, Comunicação e Ética",
+  "materia": "Regulação e Comunicação",
   "assunto": "Ética",
   "concursos": [
    "samu"
@@ -4764,6 +5023,7 @@
    "ética, equidade e justiça no acesso"
   ],
   "correta": 4,
-  "explicacao": "Necessidade clínica orienta."
+  "explicacao": "Necessidade clínica orienta.",
+  "termos": "Comunicação Regulação Regulação, Comunicação e Ética"
  }
 ]

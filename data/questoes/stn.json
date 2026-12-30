@@ -1,7 +1,7 @@
 [
  {
   "id": "q31001",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Funções do Estado",
   "concursos": [
    "stn"
@@ -15,11 +15,12 @@
    "distributiva"
   ],
   "correta": 1,
-  "explicacao": "Musgrave: alocativa=provisão eficiente; distributiva=equidade; estabilizadora=emprego/preços."
+  "explicacao": "Musgrave: alocativa=provisão eficiente; distributiva=equidade; estabilizadora=emprego/preços.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31002",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Funções do Estado",
   "concursos": [
    "stn"
@@ -33,11 +34,12 @@
    "alocativa"
   ],
   "correta": 3,
-  "explicacao": "Função distributiva ajusta a distribuição de renda/riqueza."
+  "explicacao": "Função distributiva ajusta a distribuição de renda/riqueza.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31003",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Funções do Estado",
   "concursos": [
    "stn"
@@ -51,11 +53,12 @@
    "distributiva"
   ],
   "correta": 1,
-  "explicacao": "Estabilização suaviza ciclos (emprego, preços, crescimento)."
+  "explicacao": "Estabilização suaviza ciclos (emprego, preços, crescimento).",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31004",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Bens públicos",
   "concursos": [
    "stn"
@@ -69,11 +72,12 @@
    "não rival e excludente"
   ],
   "correta": 1,
-  "explicacao": "Defesa nacional/iluminação pública: consumo de um não reduz o de outro e não se exclui quem não paga."
+  "explicacao": "Defesa nacional/iluminação pública: consumo de um não reduz o de outro e não se exclui quem não paga.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31005",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Externalidades",
   "concursos": [
    "stn"
@@ -87,11 +91,12 @@
    "acima do nível socialmente eficiente"
   ],
   "correta": 4,
-  "explicacao": "Custo social > custo privado; mercado superproduz o bem poluente."
+  "explicacao": "Custo social > custo privado; mercado superproduz o bem poluente.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31006",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Bens públicos",
   "concursos": [
    "stn"
@@ -105,11 +110,12 @@
    "informação perfeita"
   ],
   "correta": 2,
-  "explicacao": "Cada um espera que outro financie o bem não excludente."
+  "explicacao": "Cada um espera que outro financie o bem não excludente.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31007",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Falhas de mercado",
   "concursos": [
    "stn"
@@ -123,11 +129,12 @@
    "externalidades positivas"
   ],
   "correta": 1,
-  "explicacao": "Um único produtor atende ao mercado a custo menor."
+  "explicacao": "Um único produtor atende ao mercado a custo menor.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31008",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Falhas de mercado",
   "concursos": [
    "stn"
@@ -141,11 +148,12 @@
    "assimetria de informação"
   ],
   "correta": 4,
-  "explicacao": "Uma parte detém informação que a outra não observa/controla."
+  "explicacao": "Uma parte detém informação que a outra não observa/controla.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31009",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Tributação",
   "concursos": [
    "stn"
@@ -159,11 +167,12 @@
    "é igual para todos"
   ],
   "correta": 0,
-  "explicacao": "Ex.: IRPF por faixas marginais crescentes."
+  "explicacao": "Ex.: IRPF por faixas marginais crescentes.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31010",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Tributação",
   "concursos": [
    "stn"
@@ -177,11 +186,12 @@
    "igualmente contribuintes em situação equivalente"
   ],
   "correta": 4,
-  "explicacao": "Equidade vertical: tratamento diferenciado conforme capacidade."
+  "explicacao": "Equidade vertical: tratamento diferenciado conforme capacidade.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31011",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Tributação",
   "concursos": [
    "stn"
@@ -195,11 +205,12 @@
    "não há substitutos para o produtor"
   ],
   "correta": 0,
-  "explicacao": "Quem tem menor elasticidade suporta maior parcela do ônus."
+  "explicacao": "Quem tem menor elasticidade suporta maior parcela do ônus.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31012",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Resultado fiscal",
   "concursos": [
    "stn"
@@ -213,11 +224,12 @@
    "excluídas as transferências"
   ],
   "correta": 1,
-  "explicacao": "Nominal = primário − juros nominais líquidos (déficit se negativo)."
+  "explicacao": "Nominal = primário − juros nominais líquidos (déficit se negativo).",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31013",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Resultado fiscal",
   "concursos": [
    "stn"
@@ -231,11 +243,12 @@
    "investimentos"
   ],
   "correta": 3,
-  "explicacao": "Primário = receitas não financeiras − despesas não financeiras."
+  "explicacao": "Primário = receitas não financeiras − despesas não financeiras.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31014",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Resultado fiscal",
   "concursos": [
    "stn"
@@ -249,11 +262,12 @@
    "a amortização"
   ],
   "correta": 3,
-  "explicacao": "Operacional = nominal sem atualização monetária do estoque."
+  "explicacao": "Operacional = nominal sem atualização monetária do estoque.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31015",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Resultado fiscal",
   "concursos": [
    "stn"
@@ -267,11 +281,12 @@
    "o montante de financiamento necessário para cobrir o déficit"
   ],
   "correta": 4,
-  "explicacao": "NFSP ≈ déficit nominal a financiar por dívida/emissão."
+  "explicacao": "NFSP ≈ déficit nominal a financiar por dívida/emissão.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31016",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Financiamento",
   "concursos": [
    "stn"
@@ -285,11 +300,12 @@
    "royalties"
   ],
   "correta": 1,
-  "explicacao": "Ganho real de emitir moeda sem custo de juros."
+  "explicacao": "Ganho real de emitir moeda sem custo de juros.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31017",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Orçamento",
   "concursos": [
    "stn"
@@ -303,11 +319,12 @@
    "quatro anos, do 2º ano de um mandato ao 1º do seguinte"
   ],
   "correta": 4,
-  "explicacao": "CF art.165: diretrizes, objetivos e metas da administração."
+  "explicacao": "CF art.165: diretrizes, objetivos e metas da administração.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31018",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Orçamento",
   "concursos": [
    "stn"
@@ -321,11 +338,12 @@
    "a execução detalhada de cada dotação"
   ],
   "correta": 2,
-  "explicacao": "CF art.165 §2º; inclui metas fiscais (LRF)."
+  "explicacao": "CF art.165 §2º; inclui metas fiscais (LRF).",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31019",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Orçamento",
   "concursos": [
    "stn"
@@ -339,11 +357,12 @@
    "fiscal, da seguridade social e de investimento das estatais"
   ],
   "correta": 4,
-  "explicacao": "CF art.165 §5º."
+  "explicacao": "CF art.165 §5º.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31020",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Princípios orçamentários",
   "concursos": [
    "stn"
@@ -357,11 +376,12 @@
    "só receitas tributárias"
   ],
   "correta": 1,
-  "explicacao": "Lei 4.320/64 art.2º: unidade, universalidade, anualidade."
+  "explicacao": "Lei 4.320/64 art.2º: unidade, universalidade, anualidade.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31021",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Princípios orçamentários",
   "concursos": [
    "stn"
@@ -375,11 +395,12 @@
    "alteração do PPA"
   ],
   "correta": 3,
-  "explicacao": "CF art.165 §8º."
+  "explicacao": "CF art.165 §8º.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31022",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Orçamento",
   "concursos": [
    "stn"
@@ -393,11 +414,12 @@
    "serviço da dívida em geral"
   ],
   "correta": 2,
-  "explicacao": "Exceções expressas na própria Constituição."
+  "explicacao": "Exceções expressas na própria Constituição.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31023",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Regra de ouro",
   "concursos": [
    "stn"
@@ -411,11 +433,12 @@
    "a receita corrente líquida"
   ],
   "correta": 0,
-  "explicacao": "Crédito não deve financiar despesa corrente além do limite."
+  "explicacao": "Crédito não deve financiar despesa corrente além do limite.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31024",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Créditos adicionais",
   "concursos": [
    "stn"
@@ -429,11 +452,12 @@
    "extraordinário"
   ],
   "correta": 1,
-  "explicacao": "Lei 4.320/64 art.41, I."
+  "explicacao": "Lei 4.320/64 art.41, I.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31025",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Créditos adicionais",
   "concursos": [
    "stn"
@@ -447,11 +471,12 @@
    "extraordinário"
   ],
   "correta": 3,
-  "explicacao": "Lei 4.320/64 art.41, II."
+  "explicacao": "Lei 4.320/64 art.41, II.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31026",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Créditos adicionais",
   "concursos": [
    "stn"
@@ -465,11 +490,12 @@
    "de refinanciamento rotineiro"
   ],
   "correta": 2,
-  "explicacao": "CF art.167 §3º; abertos por medida provisória/decreto."
+  "explicacao": "CF art.167 §3º; abertos por medida provisória/decreto.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31027",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Execução da despesa",
   "concursos": [
    "stn"
@@ -483,11 +509,12 @@
    "empenho, liquidação e pagamento"
   ],
   "correta": 4,
-  "explicacao": "Lei 4.320/64 arts.58-65."
+  "explicacao": "Lei 4.320/64 arts.58-65.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31028",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Execução da despesa",
   "concursos": [
    "stn"
@@ -501,11 +528,12 @@
    "o direito do credor com base em títulos/documentos comprobatórios"
   ],
   "correta": 4,
-  "explicacao": "Lei 4.320/64 art.63."
+  "explicacao": "Lei 4.320/64 art.63.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31029",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Receitas e despesas",
   "concursos": [
    "stn"
@@ -519,11 +547,12 @@
    "corrente de serviços"
   ],
   "correta": 3,
-  "explicacao": "Lei 4.320/64 art.11 §2º."
+  "explicacao": "Lei 4.320/64 art.11 §2º.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31030",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Receitas e despesas",
   "concursos": [
    "stn"
@@ -537,11 +566,12 @@
    "corrente – transferências"
   ],
   "correta": 3,
-  "explicacao": "Investimentos: obras e instalações, equipamentos, material permanente."
+  "explicacao": "Investimentos: obras e instalações, equipamentos, material permanente.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31031",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "LRF",
   "concursos": [
    "stn"
@@ -555,11 +585,12 @@
    "49%"
   ],
   "correta": 0,
-  "explicacao": "LRF art.19, I: União 50%; estados/municípios 60%."
+  "explicacao": "LRF art.19, I: União 50%; estados/municípios 60%.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31032",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "LRF",
   "concursos": [
    "stn"
@@ -573,11 +604,12 @@
    "concessão de vantagem/aumento e criação de cargo"
   ],
   "correta": 4,
-  "explicacao": "LRF art.22, parágrafo único."
+  "explicacao": "LRF art.22, parágrafo único.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31033",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "LRF",
   "concursos": [
    "stn"
@@ -591,11 +623,12 @@
    "200% da RCL"
   ],
   "correta": 4,
-  "explicacao": "Municípios: 120% da RCL."
+  "explicacao": "Municípios: 120% da RCL.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31034",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "LRF",
   "concursos": [
    "stn"
@@ -609,11 +642,12 @@
    "semestralmente"
   ],
   "correta": 2,
-  "explicacao": "CF art.165 §3º; LRF art.52."
+  "explicacao": "CF art.165 §3º; LRF art.52.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31035",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "LRF",
   "concursos": [
    "stn"
@@ -627,11 +661,12 @@
    "semestralmente para todos"
   ],
   "correta": 2,
-  "explicacao": "LRF art.54; municípios <50 mil hab. podem optar por semestral."
+  "explicacao": "LRF art.54; municípios <50 mil hab. podem optar por semestral.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31036",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Arcabouço fiscal",
   "concursos": [
    "stn"
@@ -645,11 +680,12 @@
    "100% do crescimento da receita, sem banda"
   ],
   "correta": 0,
-  "explicacao": "Regime fiscal sustentável: banda 0,6%-2,5% real."
+  "explicacao": "Regime fiscal sustentável: banda 0,6%-2,5% real.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31037",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Arcabouço fiscal",
   "concursos": [
    "stn"
@@ -663,11 +699,12 @@
    "70%"
   ],
   "correta": 2,
-  "explicacao": "LC 200/2023 art.5º §2º (mecanismo de correção)."
+  "explicacao": "LC 200/2023 art.5º §2º (mecanismo de correção).",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31038",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Transferências",
   "concursos": [
    "stn"
@@ -681,11 +718,12 @@
    "voluntárias discricionárias"
   ],
   "correta": 0,
-  "explicacao": "CF arts.157-159."
+  "explicacao": "CF arts.157-159.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31039",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Federalismo fiscal",
   "concursos": [
    "stn"
@@ -699,11 +737,12 @@
    "política monetária"
   ],
   "correta": 1,
-  "explicacao": "Teorema da descentralização de Oates."
+  "explicacao": "Teorema da descentralização de Oates.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31040",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Dívida pública",
   "concursos": [
    "stn"
@@ -717,11 +756,12 @@
    "inferior a 30 dias"
   ],
   "correta": 2,
-  "explicacao": "Lei 4.320/64 art.98; flutuante: curto prazo (RP, ARO etc.)."
+  "explicacao": "Lei 4.320/64 art.98; flutuante: curto prazo (RP, ARO etc.).",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31041",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Dívida pública",
   "concursos": [
    "stn"
@@ -735,11 +775,12 @@
    "sem prazo definido"
   ],
   "correta": 3,
-  "explicacao": "LRF art.38."
+  "explicacao": "LRF art.38.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31042",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "LRF",
   "concursos": [
    "stn"
@@ -753,11 +794,12 @@
    "é livre e ilimitada"
   ],
   "correta": 0,
-  "explicacao": "LRF art.40."
+  "explicacao": "LRF art.40.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31043",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Execução orçamentária",
   "concursos": [
    "stn"
@@ -771,11 +813,12 @@
    "a realização da receita pode não comportar as metas de resultado primário/nominal"
   ],
   "correta": 4,
-  "explicacao": "LRF art.9º."
+  "explicacao": "LRF art.9º.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31044",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Fontes de recursos",
   "concursos": [
    "stn"
@@ -789,11 +832,12 @@
    "emissão de moeda"
   ],
   "correta": 0,
-  "explicacao": "Lei 4.320/64 art.43 §1º, I."
+  "explicacao": "Lei 4.320/64 art.43 §1º, I.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31045",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Orçamento",
   "concursos": [
    "stn"
@@ -807,11 +851,12 @@
    "despesas de pessoal programadas"
   ],
   "correta": 0,
-  "explicacao": "LRF art.5º, III."
+  "explicacao": "LRF art.5º, III.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31046",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Resultado primário",
   "concursos": [
    "stn"
@@ -826,11 +871,12 @@
   ],
   "correta": 1,
   "explicacao": "850 − 780 = 70 (positivo = superávit primário).",
-  "imagem": "imagens/FIS-q31046.png"
+  "imagem": "imagens/FIS-q31046.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31047",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Resultado primário",
   "concursos": [
    "stn"
@@ -845,11 +891,12 @@
   ],
   "correta": 2,
   "explicacao": "920 − 890 = 30 (positivo = superávit primário).",
-  "imagem": "imagens/FIS-q31047.png"
+  "imagem": "imagens/FIS-q31047.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31048",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Resultado primário",
   "concursos": [
    "stn"
@@ -863,11 +910,12 @@
    "60 bilhões de reais"
   ],
   "correta": 3,
-  "explicacao": "640 − 600 = 40 (positivo = superávit primário)."
+  "explicacao": "640 − 600 = 40 (positivo = superávit primário).",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31049",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Resultado primário",
   "concursos": [
    "stn"
@@ -882,11 +930,12 @@
   ],
   "correta": 0,
   "explicacao": "1100 − 1020 = 80 (positivo = superávit primário).",
-  "imagem": "imagens/FIS-q31049.png"
+  "imagem": "imagens/FIS-q31049.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31050",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Resultado primário",
   "concursos": [
    "stn"
@@ -901,11 +950,12 @@
   ],
   "correta": 3,
   "explicacao": "730 − 760 = -30 (positivo = superávit primário).",
-  "imagem": "imagens/FIS-q31050.png"
+  "imagem": "imagens/FIS-q31050.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31051",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Resultado primário",
   "concursos": [
    "stn"
@@ -919,11 +969,12 @@
    "105 bilhões de reais"
   ],
   "correta": 1,
-  "explicacao": "980 − 910 = 70 (positivo = superávit primário)."
+  "explicacao": "980 − 910 = 70 (positivo = superávit primário).",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31052",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Resultado nominal",
   "concursos": [
    "stn"
@@ -938,11 +989,12 @@
   ],
   "correta": 2,
   "explicacao": "Nominal = primário − juros = 70 − 120 = -50.",
-  "imagem": "imagens/FIS-q31052.png"
+  "imagem": "imagens/FIS-q31052.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31053",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Resultado nominal",
   "concursos": [
    "stn"
@@ -957,11 +1009,12 @@
   ],
   "correta": 2,
   "explicacao": "Nominal = primário − juros = 40 − 95 = -55.",
-  "imagem": "imagens/FIS-q31053.png"
+  "imagem": "imagens/FIS-q31053.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31054",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Resultado nominal",
   "concursos": [
    "stn"
@@ -975,11 +1028,12 @@
    "30 bilhões de reais"
   ],
   "correta": 4,
-  "explicacao": "Nominal = primário − juros = 110 − 80 = 30."
+  "explicacao": "Nominal = primário − juros = 110 − 80 = 30.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31055",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Resultado nominal",
   "concursos": [
    "stn"
@@ -994,11 +1048,12 @@
   ],
   "correta": 1,
   "explicacao": "Nominal = primário − juros = -20 − 60 = -80.",
-  "imagem": "imagens/FIS-q31055.png"
+  "imagem": "imagens/FIS-q31055.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31056",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Resultado nominal",
   "concursos": [
    "stn"
@@ -1013,11 +1068,12 @@
   ],
   "correta": 2,
   "explicacao": "Nominal = primário − juros = 55 − 55 = 0.",
-  "imagem": "imagens/FIS-q31056.png"
+  "imagem": "imagens/FIS-q31056.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31057",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "LRF – pessoal",
   "concursos": [
    "stn"
@@ -1031,11 +1087,12 @@
    "750 bilhões de reais"
   ],
   "correta": 3,
-  "explicacao": "50% × 1000 = 500."
+  "explicacao": "50% × 1000 = 500.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31058",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "LRF – pessoal",
   "concursos": [
    "stn"
@@ -1050,11 +1107,12 @@
   ],
   "correta": 3,
   "explicacao": "50% × 800 = 400.",
-  "imagem": "imagens/FIS-q31058.png"
+  "imagem": "imagens/FIS-q31058.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31059",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "LRF – pessoal",
   "concursos": [
    "stn"
@@ -1069,11 +1127,12 @@
   ],
   "correta": 4,
   "explicacao": "60% × 600 = 360.",
-  "imagem": "imagens/FIS-q31059.png"
+  "imagem": "imagens/FIS-q31059.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31060",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "LRF – pessoal",
   "concursos": [
    "stn"
@@ -1087,11 +1146,12 @@
    "216 bilhões de reais"
   ],
   "correta": 3,
-  "explicacao": "60% × 450 = 270."
+  "explicacao": "60% × 450 = 270.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31061",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "LRF – pessoal",
   "concursos": [
    "stn"
@@ -1106,11 +1166,12 @@
   ],
   "correta": 3,
   "explicacao": "50% × 1200 = 600.",
-  "imagem": "imagens/FIS-q31061.png"
+  "imagem": "imagens/FIS-q31061.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31062",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "LRF – pessoal",
   "concursos": [
    "stn"
@@ -1125,11 +1186,12 @@
   ],
   "correta": 1,
   "explicacao": "60% × 300 = 180.",
-  "imagem": "imagens/FIS-q31062.png"
+  "imagem": "imagens/FIS-q31062.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31063",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "LRF – limite prudencial",
   "concursos": [
    "stn"
@@ -1143,11 +1205,12 @@
    "712 bilhões de reais"
   ],
   "correta": 3,
-  "explicacao": "0,95×0,50×1000 = 475."
+  "explicacao": "0,95×0,50×1000 = 475.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31064",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "LRF – limite prudencial",
   "concursos": [
    "stn"
@@ -1162,11 +1225,12 @@
   ],
   "correta": 0,
   "explicacao": "0,95×0,50×700 = 332.",
-  "imagem": "imagens/FIS-q31064.png"
+  "imagem": "imagens/FIS-q31064.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31065",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "LRF – limite prudencial",
   "concursos": [
    "stn"
@@ -1181,11 +1245,12 @@
   ],
   "correta": 3,
   "explicacao": "0,95×0,50×500 = 238.",
-  "imagem": "imagens/FIS-q31065.png"
+  "imagem": "imagens/FIS-q31065.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31066",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Dívida consolidada líquida",
   "concursos": [
    "stn"
@@ -1199,11 +1264,12 @@
    "150 % da RCL"
   ],
   "correta": 4,
-  "explicacao": "900/600×100 = 150%."
+  "explicacao": "900/600×100 = 150%.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31067",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Dívida consolidada líquida",
   "concursos": [
    "stn"
@@ -1218,11 +1284,12 @@
   ],
   "correta": 0,
   "explicacao": "480/400×100 = 120%.",
-  "imagem": "imagens/FIS-q31067.png"
+  "imagem": "imagens/FIS-q31067.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31068",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Dívida consolidada líquida",
   "concursos": [
    "stn"
@@ -1237,11 +1304,12 @@
   ],
   "correta": 3,
   "explicacao": "1500/1000×100 = 150%.",
-  "imagem": "imagens/FIS-q31068.png"
+  "imagem": "imagens/FIS-q31068.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31069",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Dívida consolidada líquida",
   "concursos": [
    "stn"
@@ -1255,11 +1323,12 @@
    "156 % da RCL"
   ],
   "correta": 1,
-  "explicacao": "260/200×100 = 130%."
+  "explicacao": "260/200×100 = 130%.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31070",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Dívida consolidada líquida",
   "concursos": [
    "stn"
@@ -1274,11 +1343,12 @@
   ],
   "correta": 2,
   "explicacao": "720/900×100 = 80%.",
-  "imagem": "imagens/FIS-q31070.png"
+  "imagem": "imagens/FIS-q31070.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31071",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Regra de ouro",
   "concursos": [
    "stn"
@@ -1293,11 +1363,12 @@
   ],
   "correta": 2,
   "explicacao": "180 − 150 = 30; negativo indica excesso de crédito sobre capital.",
-  "imagem": "imagens/FIS-q31071.png"
+  "imagem": "imagens/FIS-q31071.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31072",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Regra de ouro",
   "concursos": [
    "stn"
@@ -1311,11 +1382,12 @@
    "-32 bilhões de reais"
   ],
   "correta": 0,
-  "explicacao": "220 − 260 = -40; negativo indica excesso de crédito sobre capital."
+  "explicacao": "220 − 260 = -40; negativo indica excesso de crédito sobre capital.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31073",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Regra de ouro",
   "concursos": [
    "stn"
@@ -1330,11 +1402,12 @@
   ],
   "correta": 3,
   "explicacao": "300 − 240 = 60; negativo indica excesso de crédito sobre capital.",
-  "imagem": "imagens/FIS-q31073.png"
+  "imagem": "imagens/FIS-q31073.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31074",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Regra de ouro",
   "concursos": [
    "stn"
@@ -1349,11 +1422,12 @@
   ],
   "correta": 3,
   "explicacao": "140 − 140 = 0; negativo indica excesso de crédito sobre capital.",
-  "imagem": "imagens/FIS-q31074.png"
+  "imagem": "imagens/FIS-q31074.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31075",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Arcabouço fiscal (LC 200/2023)",
   "concursos": [
    "stn"
@@ -1367,11 +1441,12 @@
    "1,50 % ao ano"
   ],
   "correta": 2,
-  "explicacao": "70%×4%=2,80%, limitado à banda 0,6%–2,5% ⇒ 2,50%."
+  "explicacao": "70%×4%=2,80%, limitado à banda 0,6%–2,5% ⇒ 2,50%.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31076",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Arcabouço fiscal (LC 200/2023)",
   "concursos": [
    "stn"
@@ -1386,11 +1461,12 @@
   ],
   "correta": 3,
   "explicacao": "70%×2%=1,40%, limitado à banda 0,6%–2,5% ⇒ 1,40%.",
-  "imagem": "imagens/FIS-q31076.png"
+  "imagem": "imagens/FIS-q31076.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31077",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Arcabouço fiscal (LC 200/2023)",
   "concursos": [
    "stn"
@@ -1405,11 +1481,12 @@
   ],
   "correta": 2,
   "explicacao": "70%×5%=3,50%, limitado à banda 0,6%–2,5% ⇒ 2,50%.",
-  "imagem": "imagens/FIS-q31077.png"
+  "imagem": "imagens/FIS-q31077.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31078",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Arcabouço fiscal (LC 200/2023)",
   "concursos": [
    "stn"
@@ -1423,11 +1500,12 @@
    "0,42 % ao ano"
   ],
   "correta": 3,
-  "explicacao": "70%×1%=0,70%, limitado à banda 0,6%–2,5% ⇒ 0,70%."
+  "explicacao": "70%×1%=0,70%, limitado à banda 0,6%–2,5% ⇒ 0,70%.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31079",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Arcabouço fiscal (LC 200/2023)",
   "concursos": [
    "stn"
@@ -1442,11 +1520,12 @@
   ],
   "correta": 3,
   "explicacao": "70%×6%=4,20%, limitado à banda 0,6%–2,5% ⇒ 2,50%.",
-  "imagem": "imagens/FIS-q31079.png"
+  "imagem": "imagens/FIS-q31079.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31080",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Dinâmica da dívida",
   "concursos": [
    "stn"
@@ -1461,11 +1540,12 @@
   ],
   "correta": 4,
   "explicacao": "80×(1+2%)−2 = 79,6% do PIB.",
-  "imagem": "imagens/FIS-q31080.png"
+  "imagem": "imagens/FIS-q31080.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31081",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Dinâmica da dívida",
   "concursos": [
    "stn"
@@ -1479,11 +1559,12 @@
    "49,6 % do PIB"
   ],
   "correta": 3,
-  "explicacao": "60×(1+5%)−1 = 62,0% do PIB."
+  "explicacao": "60×(1+5%)−1 = 62,0% do PIB.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31082",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Dinâmica da dívida",
   "concursos": [
    "stn"
@@ -1498,11 +1579,12 @@
   ],
   "correta": 0,
   "explicacao": "90×(1+0%)−0 = 90,0% do PIB.",
-  "imagem": "imagens/FIS-q31082.png"
+  "imagem": "imagens/FIS-q31082.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31083",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Dinâmica da dívida",
   "concursos": [
    "stn"
@@ -1517,11 +1599,12 @@
   ],
   "correta": 4,
   "explicacao": "70×(1+5%)−3 = 70,5% do PIB.",
-  "imagem": "imagens/FIS-q31083.png"
+  "imagem": "imagens/FIS-q31083.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31084",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Carga tributária",
   "concursos": [
    "stn"
@@ -1535,11 +1618,12 @@
    "40 % do PIB"
   ],
   "correta": 3,
-  "explicacao": "1650/5000×100=33%."
+  "explicacao": "1650/5000×100=33%.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31085",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Carga tributária",
   "concursos": [
    "stn"
@@ -1554,11 +1638,12 @@
   ],
   "correta": 3,
   "explicacao": "1980/6000×100=33%.",
-  "imagem": "imagens/FIS-q31085.png"
+  "imagem": "imagens/FIS-q31085.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31086",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Carga tributária",
   "concursos": [
    "stn"
@@ -1573,11 +1658,12 @@
   ],
   "correta": 1,
   "explicacao": "1320/4000×100=33%.",
-  "imagem": "imagens/FIS-q31086.png"
+  "imagem": "imagens/FIS-q31086.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31087",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Carga tributária",
   "concursos": [
    "stn"
@@ -1591,11 +1677,12 @@
    "50 % do PIB"
   ],
   "correta": 2,
-  "explicacao": "2310/7000×100=33%."
+  "explicacao": "2310/7000×100=33%.",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31088",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Elasticidade da receita",
   "concursos": [
    "stn"
@@ -1610,11 +1697,12 @@
   ],
   "correta": 3,
   "explicacao": "12/6=2,00 (>1: receita cresce mais que o PIB).",
-  "imagem": "imagens/FIS-q31088.png"
+  "imagem": "imagens/FIS-q31088.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31089",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Elasticidade da receita",
   "concursos": [
    "stn"
@@ -1629,11 +1717,12 @@
   ],
   "correta": 0,
   "explicacao": "9/6=1,50 (>1: receita cresce mais que o PIB).",
-  "imagem": "imagens/FIS-q31089.png"
+  "imagem": "imagens/FIS-q31089.png",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31090",
-  "materia": "Finanças Públicas e Direito Financeiro",
+  "materia": "Finanças Públicas",
   "assunto": "Elasticidade da receita",
   "concursos": [
    "stn"
@@ -1647,7 +1736,8 @@
    "4,50 "
   ],
   "correta": 3,
-  "explicacao": "15/5=3,00 (>1: receita cresce mais que o PIB)."
+  "explicacao": "15/5=3,00 (>1: receita cresce mais que o PIB).",
+  "termos": "Finanças Públicas e Direito Financeiro"
  },
  {
   "id": "q31091",
@@ -1665,7 +1755,8 @@
    "Receita Federal"
   ],
   "correta": 2,
-  "explicacao": "MCASP/STN padroniza procedimentos contábeis patrimoniais, orçamentários e fiscais."
+  "explicacao": "MCASP/STN padroniza procedimentos contábeis patrimoniais, orçamentários e fiscais.",
+  "termos": ""
  },
  {
   "id": "q31092",
@@ -1683,7 +1774,8 @@
    "7 e 8"
   ],
   "correta": 1,
-  "explicacao": "1 Ativo, 2 Passivo/PL, 3 VPD, 4 VPA, 5/6 orçamentário, 7/8 controle."
+  "explicacao": "1 Ativo, 2 Passivo/PL, 3 VPD, 4 VPA, 5/6 orçamentário, 7/8 controle.",
+  "termos": ""
  },
  {
   "id": "q31093",
@@ -1701,7 +1793,8 @@
    "1 e 2"
   ],
   "correta": 0,
-  "explicacao": "Classe 3=VPD, 4=VPA."
+  "explicacao": "Classe 3=VPD, 4=VPA.",
+  "termos": ""
  },
  {
   "id": "q31094",
@@ -1719,7 +1812,8 @@
    "é empenhada"
   ],
   "correta": 0,
-  "explicacao": "NBC TSP/MCASP: competência para o subsistema patrimonial."
+  "explicacao": "NBC TSP/MCASP: competência para o subsistema patrimonial.",
+  "termos": ""
  },
  {
   "id": "q31095",
@@ -1737,7 +1831,8 @@
    "apenas receitas de capital"
   ],
   "correta": 1,
-  "explicacao": "Regime orçamentário misto: caixa na receita, competência (empenho) na despesa."
+  "explicacao": "Regime orçamentário misto: caixa na receita, competência (empenho) na despesa.",
+  "termos": ""
  },
  {
   "id": "q31096",
@@ -1755,7 +1850,8 @@
    "canceladas"
   ],
   "correta": 0,
-  "explicacao": "Não processados: empenhadas e não liquidadas."
+  "explicacao": "Não processados: empenhadas e não liquidadas.",
+  "termos": ""
  },
  {
   "id": "q31097",
@@ -1773,7 +1869,8 @@
    "despesa nova sem empenho"
   ],
   "correta": 0,
-  "explicacao": "Após liquidação, segue fluxo de pagamento."
+  "explicacao": "Após liquidação, segue fluxo de pagamento.",
+  "termos": ""
  },
  {
   "id": "q31098",
@@ -1791,7 +1888,8 @@
    "receita diferida"
   ],
   "correta": 2,
-  "explicacao": "Lei 4.320/64 art.39; tributária ou não tributária."
+  "explicacao": "Lei 4.320/64 art.39; tributária ou não tributária.",
+  "termos": ""
  },
  {
   "id": "q31099",
@@ -1809,7 +1907,8 @@
    "certeza absoluta do pagamento"
   ],
   "correta": 2,
-  "explicacao": "NBC TSP 03/MCASP."
+  "explicacao": "NBC TSP 03/MCASP.",
+  "termos": ""
  },
  {
   "id": "q31100",
@@ -1827,7 +1926,8 @@
    "empenhado"
   ],
   "correta": 3,
-  "explicacao": "Reconhecimento exige mensuração confiável."
+  "explicacao": "Reconhecimento exige mensuração confiável.",
+  "termos": ""
  },
  {
   "id": "q31101",
@@ -1845,7 +1945,8 @@
    "amortização de dívida"
   ],
   "correta": 1,
-  "explicacao": "MCASP: métodos linear, soma dos dígitos, unidades produzidas."
+  "explicacao": "MCASP: métodos linear, soma dos dígitos, unidades produzidas.",
+  "termos": ""
  },
  {
   "id": "q31102",
@@ -1863,7 +1964,8 @@
    "variação patrimonial diminutiva (VPD)"
   ],
   "correta": 4,
-  "explicacao": "Baixa do estoque contra VPD de consumo."
+  "explicacao": "Baixa do estoque contra VPD de consumo.",
+  "termos": ""
  },
  {
   "id": "q31103",
@@ -1881,7 +1983,8 @@
    "posição patrimonial em 31/12"
   ],
   "correta": 0,
-  "explicacao": "Lei 4.320/64 art.102; MCASP DCASP."
+  "explicacao": "Lei 4.320/64 art.102; MCASP DCASP.",
+  "termos": ""
  },
  {
   "id": "q31104",
@@ -1899,7 +2002,8 @@
    "lucro líquido"
   ],
   "correta": 0,
-  "explicacao": "Inclui RP, depósitos, saldos de caixa."
+  "explicacao": "Inclui RP, depósitos, saldos de caixa.",
+  "termos": ""
  },
  {
   "id": "q31105",
@@ -1917,7 +2021,8 @@
    "ativo, passivo, patrimônio líquido e contas de compensação (quadros anexos)"
   ],
   "correta": 4,
-  "explicacao": "Lei 4.320/64 art.105."
+  "explicacao": "Lei 4.320/64 art.105.",
+  "termos": ""
  },
  {
   "id": "q31106",
@@ -1935,7 +2040,8 @@
    "estoque da dívida"
   ],
   "correta": 2,
-  "explicacao": "Resultado patrimonial = VPA − VPD."
+  "explicacao": "Resultado patrimonial = VPA − VPD.",
+  "termos": ""
  },
  {
   "id": "q31107",
@@ -1953,7 +2059,8 @@
    "primários e nominais"
   ],
   "correta": 0,
-  "explicacao": "MCASP/DCASP."
+  "explicacao": "MCASP/DCASP.",
+  "termos": ""
  },
  {
   "id": "q31108",
@@ -1971,7 +2078,8 @@
    "PPA apenas"
   ],
   "correta": 1,
-  "explicacao": "LRF art.4º §1º."
+  "explicacao": "LRF art.4º §1º.",
+  "termos": ""
  },
  {
   "id": "q31109",
@@ -1989,7 +2097,8 @@
    "balança comercial"
   ],
   "correta": 1,
-  "explicacao": "LRF art.4º §3º."
+  "explicacao": "LRF art.4º §3º.",
+  "termos": ""
  },
  {
   "id": "q31110",
@@ -2007,7 +2116,8 @@
    "pagamento de benefícios previdenciários"
   ],
   "correta": 2,
-  "explicacao": "Integra execução orçamentária, financeira e contábil federal."
+  "explicacao": "Integra execução orçamentária, financeira e contábil federal.",
+  "termos": ""
  },
  {
   "id": "q31111",
@@ -2025,7 +2135,8 @@
    "Banco Central do Brasil"
   ],
   "correta": 4,
-  "explicacao": "CF/LRF: disponibilidade de caixa depositada no BCB (União)."
+  "explicacao": "CF/LRF: disponibilidade de caixa depositada no BCB (União).",
+  "termos": ""
  },
  {
   "id": "q31112",
@@ -2043,7 +2154,8 @@
    "é operação de crédito"
   ],
   "correta": 2,
-  "explicacao": "Não efetiva: cria passivo/permuta patrimonial."
+  "explicacao": "Não efetiva: cria passivo/permuta patrimonial.",
+  "termos": ""
  },
  {
   "id": "q31113",
@@ -2061,7 +2173,8 @@
    "é concessão de empréstimo"
   ],
   "correta": 1,
-  "explicacao": "Ex.: pessoal, custeio."
+  "explicacao": "Ex.: pessoal, custeio.",
+  "termos": ""
  },
  {
   "id": "q31114",
@@ -2079,7 +2192,8 @@
    "retificadora do ativo"
   ],
   "correta": 4,
-  "explicacao": "Reduz valor recuperável esperado."
+  "explicacao": "Reduz valor recuperável esperado.",
+  "termos": ""
  },
  {
   "id": "q31115",
@@ -2097,7 +2211,8 @@
    "estoque"
   ],
   "correta": 3,
-  "explicacao": "NBC TSP/MCASP; amortização se vida útil finita."
+  "explicacao": "NBC TSP/MCASP; amortização se vida útil finita.",
+  "termos": ""
  },
  {
   "id": "q31116",
@@ -2115,7 +2230,8 @@
    "NBC TSP específica/MCASP de ativos biológicos"
   ],
   "correta": 4,
-  "explicacao": "Regra geral: valor justo quando mensurável confiavelmente."
+  "explicacao": "Regra geral: valor justo quando mensurável confiavelmente.",
+  "termos": ""
  },
  {
   "id": "q31117",
@@ -2133,7 +2249,8 @@
    "convertidas em dívida"
   ],
   "correta": 1,
-  "explicacao": "BSPN/consolidação STN."
+  "explicacao": "BSPN/consolidação STN.",
+  "termos": ""
  },
  {
   "id": "q31118",
@@ -2151,7 +2268,8 @@
    "Receita Federal"
   ],
   "correta": 1,
-  "explicacao": "LRF art.51."
+  "explicacao": "LRF art.51.",
+  "termos": ""
  },
  {
   "id": "q31119",
@@ -2169,7 +2287,8 @@
    "Siconfi"
   ],
   "correta": 4,
-  "explicacao": "Siconfi consolida dados fiscais/contábeis subnacionais."
+  "explicacao": "Siconfi consolida dados fiscais/contábeis subnacionais.",
+  "termos": ""
  },
  {
   "id": "q31120",
@@ -2187,7 +2306,8 @@
    "apoiar gestão, avaliação de desempenho e decisão"
   ],
   "correta": 4,
-  "explicacao": "LRF art.50 §3º; NBC TSP 34."
+  "explicacao": "LRF art.50 §3º; NBC TSP 34.",
+  "termos": ""
  },
  {
   "id": "q31121",
@@ -2205,7 +2325,8 @@
    "contas de controle"
   ],
   "correta": 1,
-  "explicacao": "Resultados acumulados no PL."
+  "explicacao": "Resultados acumulados no PL.",
+  "termos": ""
  },
  {
   "id": "q31122",
@@ -2223,7 +2344,8 @@
    "o caixa"
   ],
   "correta": 0,
-  "explicacao": "Ajuste de avaliação patrimonial no PL."
+  "explicacao": "Ajuste de avaliação patrimonial no PL.",
+  "termos": ""
  },
  {
   "id": "q31123",
@@ -2241,7 +2363,8 @@
    "incluídos no ativo da entidade responsável, conforme MCASP"
   ],
   "correta": 4,
-  "explicacao": "MCASP: registro quando mensurável e controlado."
+  "explicacao": "MCASP: registro quando mensurável e controlado.",
+  "termos": ""
  },
  {
   "id": "q31124",
@@ -2259,7 +2382,8 @@
    "empréstimos externos de 20 anos"
   ],
   "correta": 3,
-  "explicacao": "Lei 4.320/64 art.92."
+  "explicacao": "Lei 4.320/64 art.92.",
+  "termos": ""
  },
  {
   "id": "q31125",
@@ -2277,7 +2401,8 @@
    "contrato administrativo"
   ],
   "correta": 1,
-  "explicacao": "CF art.100."
+  "explicacao": "CF art.100.",
+  "termos": ""
  },
  {
   "id": "q31126",
@@ -2296,7 +2421,8 @@
   ],
   "correta": 3,
   "explicacao": "520−470=50.",
-  "imagem": "imagens/FIS-q31126.png"
+  "imagem": "imagens/FIS-q31126.png",
+  "termos": "Resultado patrimonial - cálculo"
  },
  {
   "id": "q31127",
@@ -2315,7 +2441,8 @@
   ],
   "correta": 1,
   "explicacao": "610−640=-30.",
-  "imagem": "imagens/FIS-q31127.png"
+  "imagem": "imagens/FIS-q31127.png",
+  "termos": "Resultado patrimonial - cálculo"
  },
  {
   "id": "q31128",
@@ -2334,7 +2461,8 @@
   ],
   "correta": 3,
   "explicacao": "380−350=30.",
-  "imagem": "imagens/FIS-q31128.png"
+  "imagem": "imagens/FIS-q31128.png",
+  "termos": "Resultado patrimonial - cálculo"
  },
  {
   "id": "q31129",
@@ -2352,7 +2480,8 @@
    "24 milhões de reais"
   ],
   "correta": 1,
-  "explicacao": "720−690=30."
+  "explicacao": "720−690=30.",
+  "termos": "Resultado patrimonial - cálculo"
  },
  {
   "id": "q31130",
@@ -2371,7 +2500,8 @@
   ],
   "correta": 2,
   "explicacao": "450−450=0.",
-  "imagem": "imagens/FIS-q31130.png"
+  "imagem": "imagens/FIS-q31130.png",
+  "termos": "Resultado patrimonial - cálculo"
  },
  {
   "id": "q31131",
@@ -2390,7 +2520,8 @@
   ],
   "correta": 2,
   "explicacao": "900−815=85.",
-  "imagem": "imagens/FIS-q31131.png"
+  "imagem": "imagens/FIS-q31131.png",
+  "termos": "Resultado patrimonial - cálculo"
  },
  {
   "id": "q31132",
@@ -2408,7 +2539,8 @@
    "60 milhões de reais"
   ],
   "correta": 3,
-  "explicacao": "Processados = liquidado − pago = 430−390=40."
+  "explicacao": "Processados = liquidado − pago = 430−390=40.",
+  "termos": ""
  },
  {
   "id": "q31133",
@@ -2427,7 +2559,8 @@
   ],
   "correta": 0,
   "explicacao": "Processados = liquidado − pago = 720−700=20.",
-  "imagem": "imagens/FIS-q31133.png"
+  "imagem": "imagens/FIS-q31133.png",
+  "termos": ""
  },
  {
   "id": "q31134",
@@ -2446,7 +2579,8 @@
   ],
   "correta": 0,
   "explicacao": "Processados = liquidado − pago = 300−260=40.",
-  "imagem": "imagens/FIS-q31134.png"
+  "imagem": "imagens/FIS-q31134.png",
+  "termos": ""
  },
  {
   "id": "q31135",
@@ -2464,7 +2598,8 @@
    "56 milhões de reais"
   ],
   "correta": 2,
-  "explicacao": "Processados = liquidado − pago = 880−810=70."
+  "explicacao": "Processados = liquidado − pago = 880−810=70.",
+  "termos": ""
  },
  {
   "id": "q31136",
@@ -2483,7 +2618,8 @@
   ],
   "correta": 3,
   "explicacao": "Processados = liquidado − pago = 540−540=0.",
-  "imagem": "imagens/FIS-q31136.png"
+  "imagem": "imagens/FIS-q31136.png",
+  "termos": ""
  },
  {
   "id": "q31137",
@@ -2502,7 +2638,8 @@
   ],
   "correta": 2,
   "explicacao": "945/900×100=105,0%.",
-  "imagem": "imagens/FIS-q31137.png"
+  "imagem": "imagens/FIS-q31137.png",
+  "termos": "Balanço Orçamentário"
  },
  {
   "id": "q31138",
@@ -2520,7 +2657,8 @@
    "76,0 %"
   ],
   "correta": 0,
-  "explicacao": "1140/1200×100=95,0%."
+  "explicacao": "1140/1200×100=95,0%.",
+  "termos": "Balanço Orçamentário"
  },
  {
   "id": "q31139",
@@ -2539,7 +2677,8 @@
   ],
   "correta": 0,
   "explicacao": "770/700×100=110,0%.",
-  "imagem": "imagens/FIS-q31139.png"
+  "imagem": "imagens/FIS-q31139.png",
+  "termos": "Balanço Orçamentário"
  },
  {
   "id": "q31140",
@@ -2558,7 +2697,8 @@
   ],
   "correta": 0,
   "explicacao": "1425/1500×100=95,0%.",
-  "imagem": "imagens/FIS-q31140.png"
+  "imagem": "imagens/FIS-q31140.png",
+  "termos": "Balanço Orçamentário"
  },
  {
   "id": "q31141",
@@ -2576,7 +2716,8 @@
    "165,0 %"
   ],
   "correta": 1,
-  "explicacao": "660/600×100=110,0%."
+  "explicacao": "660/600×100=110,0%.",
+  "termos": "Balanço Orçamentário"
  },
  {
   "id": "q31142",
@@ -2595,7 +2736,8 @@
   ],
   "correta": 2,
   "explicacao": "(120−20)/10=10,00 mil/ano.",
-  "imagem": "imagens/FIS-q31142.png"
+  "imagem": "imagens/FIS-q31142.png",
+  "termos": ""
  },
  {
   "id": "q31143",
@@ -2614,7 +2756,8 @@
   ],
   "correta": 4,
   "explicacao": "(250−10)/8=30,00 mil/ano.",
-  "imagem": "imagens/FIS-q31143.png"
+  "imagem": "imagens/FIS-q31143.png",
+  "termos": ""
  },
  {
   "id": "q31144",
@@ -2633,7 +2776,8 @@
   ],
   "correta": 4,
   "explicacao": "(90−0)/6=15,00 mil/ano.",
-  "imagem": "imagens/FIS-q31144.png"
+  "imagem": "imagens/FIS-q31144.png",
+  "termos": ""
  },
  {
   "id": "q31145",
@@ -2651,7 +2795,8 @@
    "36,00 mil reais"
   ],
   "correta": 0,
-  "explicacao": "(400−40)/12=30,00 mil/ano."
+  "explicacao": "(400−40)/12=30,00 mil/ano.",
+  "termos": ""
  },
  {
   "id": "q31146",
@@ -2670,7 +2815,8 @@
   ],
   "correta": 1,
   "explicacao": "(66−6)/5=12,00 mil/ano.",
-  "imagem": "imagens/FIS-q31146.png"
+  "imagem": "imagens/FIS-q31146.png",
+  "termos": ""
  },
  {
   "id": "q31147",
@@ -2689,7 +2835,8 @@
   ],
   "correta": 2,
   "explicacao": "340−210=130 (Lei 4.320/64 art.43 §2º).",
-  "imagem": "imagens/FIS-q31147.png"
+  "imagem": "imagens/FIS-q31147.png",
+  "termos": "Superávit financeiro - cálculo"
  },
  {
   "id": "q31148",
@@ -2707,7 +2854,8 @@
    "-90 milhões de reais"
   ],
   "correta": 4,
-  "explicacao": "520−610=-90 (Lei 4.320/64 art.43 §2º)."
+  "explicacao": "520−610=-90 (Lei 4.320/64 art.43 §2º).",
+  "termos": "Superávit financeiro - cálculo"
  },
  {
   "id": "q31149",
@@ -2726,7 +2874,8 @@
   ],
   "correta": 3,
   "explicacao": "800−650=150 (Lei 4.320/64 art.43 §2º).",
-  "imagem": "imagens/FIS-q31149.png"
+  "imagem": "imagens/FIS-q31149.png",
+  "termos": "Superávit financeiro - cálculo"
  },
  {
   "id": "q31150",
@@ -2745,7 +2894,8 @@
   ],
   "correta": 1,
   "explicacao": "275−190=85 (Lei 4.320/64 art.43 §2º).",
-  "imagem": "imagens/FIS-q31150.png"
+  "imagem": "imagens/FIS-q31150.png",
+  "termos": "Superávit financeiro - cálculo"
  },
  {
   "id": "q31151",
@@ -2763,7 +2913,8 @@
    "144 milhões de reais"
   ],
   "correta": 3,
-  "explicacao": "960−720=240 (Lei 4.320/64 art.43 §2º)."
+  "explicacao": "960−720=240 (Lei 4.320/64 art.43 §2º).",
+  "termos": "Superávit financeiro - cálculo"
  },
  {
   "id": "q31152",
@@ -2782,7 +2933,8 @@
   ],
   "correta": 3,
   "explicacao": "180+(-120)+(30)=90.",
-  "imagem": "imagens/FIS-q31152.png"
+  "imagem": "imagens/FIS-q31152.png",
+  "termos": ""
  },
  {
   "id": "q31153",
@@ -2801,7 +2953,8 @@
   ],
   "correta": 0,
   "explicacao": "95+(-60)+(-20)=15.",
-  "imagem": "imagens/FIS-q31153.png"
+  "imagem": "imagens/FIS-q31153.png",
+  "termos": ""
  },
  {
   "id": "q31154",
@@ -2819,7 +2972,8 @@
    "144 milhões de reais"
   ],
   "correta": 2,
-  "explicacao": "240+(-200)+(80)=120."
+  "explicacao": "240+(-200)+(80)=120.",
+  "termos": ""
  },
  {
   "id": "q31155",
@@ -2838,7 +2992,8 @@
   ],
   "correta": 3,
   "explicacao": "60+(-90)+(50)=20.",
-  "imagem": "imagens/FIS-q31155.png"
+  "imagem": "imagens/FIS-q31155.png",
+  "termos": ""
  },
  {
   "id": "q31156",
@@ -2857,7 +3012,8 @@
   ],
   "correta": 1,
   "explicacao": "5%×200=10,0.",
-  "imagem": "imagens/FIS-q31156.png"
+  "imagem": "imagens/FIS-q31156.png",
+  "termos": ""
  },
  {
   "id": "q31157",
@@ -2875,7 +3031,8 @@
    "72,0 milhões de reais"
   ],
   "correta": 0,
-  "explicacao": "10%×480=48,0."
+  "explicacao": "10%×480=48,0.",
+  "termos": ""
  },
  {
   "id": "q31158",
@@ -2894,7 +3051,8 @@
   ],
   "correta": 4,
   "explicacao": "8%×350=28,0.",
-  "imagem": "imagens/FIS-q31158.png"
+  "imagem": "imagens/FIS-q31158.png",
+  "termos": ""
  },
  {
   "id": "q31159",
@@ -2913,7 +3071,8 @@
   ],
   "correta": 2,
   "explicacao": "4%×900=36,0.",
-  "imagem": "imagens/FIS-q31159.png"
+  "imagem": "imagens/FIS-q31159.png",
+  "termos": ""
  },
  {
   "id": "q31160",
@@ -2931,7 +3090,8 @@
    "96,0 milhões de reais"
   ],
   "correta": 4,
-  "explicacao": "15%×640=96,0."
+  "explicacao": "15%×640=96,0.",
+  "termos": ""
  },
  {
   "id": "q31161",
@@ -2949,7 +3109,8 @@
    "permanecer no mesmo ponto"
   ],
   "correta": 2,
-  "explicacao": "Substitutos: encarecer um eleva demanda do outro."
+  "explicacao": "Substitutos: encarecer um eleva demanda do outro.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31162",
@@ -2967,7 +3128,8 @@
    "tem elasticidade-preço positiva"
   ],
   "correta": 3,
-  "explicacao": "Elasticidade-renda negativa."
+  "explicacao": "Elasticidade-renda negativa.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31163",
@@ -2985,7 +3147,8 @@
    "custo fixo e receita total"
   ],
   "correta": 0,
-  "explicacao": "Alocação eficiente sem externalidades."
+  "explicacao": "Alocação eficiente sem externalidades.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31164",
@@ -3003,7 +3166,8 @@
    "receita marginal = custo marginal"
   ],
   "correta": 4,
-  "explicacao": "Preço acima do CMg gera peso morto."
+  "explicacao": "Preço acima do CMg gera peso morto.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31165",
@@ -3021,7 +3185,8 @@
    "o excedente do produtor rival"
   ],
   "correta": 1,
-  "explicacao": "Preço personalizado igual à disposição a pagar."
+  "explicacao": "Preço personalizado igual à disposição a pagar.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31166",
@@ -3039,7 +3204,8 @@
    "positivo permanente"
   ],
   "correta": 1,
-  "explicacao": "Livre entrada elimina lucro, mas há diferenciação."
+  "explicacao": "Livre entrada elimina lucro, mas há diferenciação.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31167",
@@ -3057,7 +3223,8 @@
    "imposto pigouviano sobre escolas"
   ],
   "correta": 0,
-  "explicacao": "Benefício social > benefício privado."
+  "explicacao": "Benefício social > benefício privado.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31168",
@@ -3075,7 +3242,8 @@
    "resultado eficiente independentemente da atribuição inicial dos direitos"
   ],
   "correta": 4,
-  "explicacao": "Barganha internaliza a externalidade."
+  "explicacao": "Barganha internaliza a externalidade.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31169",
@@ -3093,7 +3261,8 @@
    "salários + juros apenas"
   ],
   "correta": 1,
-  "explicacao": "Consumo, investimento, governo e exportações líquidas."
+  "explicacao": "Consumo, investimento, governo e exportações líquidas.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31170",
@@ -3111,7 +3280,8 @@
    "inclui importados"
   ],
   "correta": 1,
-  "explicacao": "IPCA: cesta de consumo das famílias (IBGE)."
+  "explicacao": "IPCA: cesta de consumo das famílias (IBGE).",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31171",
@@ -3129,7 +3299,8 @@
    "tecnologia que elimina ocupações"
   ],
   "correta": 1,
-  "explicacao": "Mesmo em pleno emprego há fricção."
+  "explicacao": "Mesmo em pleno emprego há fricção.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31172",
@@ -3147,7 +3318,8 @@
    "salário e produtividade apenas"
   ],
   "correta": 1,
-  "explicacao": "Expectativas deslocam a curva no longo prazo."
+  "explicacao": "Expectativas deslocam a curva no longo prazo.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31173",
@@ -3165,7 +3337,8 @@
    "reduz compulsórios e juros"
   ],
   "correta": 3,
-  "explicacao": "Juros maiores esfriam crédito/demanda."
+  "explicacao": "Juros maiores esfriam crédito/demanda.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31174",
@@ -3183,7 +3356,8 @@
    "nenhum lugar"
   ],
   "correta": 3,
-  "explicacao": "Crowding-out parcial via juros."
+  "explicacao": "Crowding-out parcial via juros.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31175",
@@ -3201,7 +3375,8 @@
    "juros próximos de zero tornam a política monetária pouco eficaz"
   ],
   "correta": 4,
-  "explicacao": "Preferência absoluta por liquidez."
+  "explicacao": "Preferência absoluta por liquidez.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31176",
@@ -3219,7 +3394,8 @@
    "elevar reservas automaticamente"
   ],
   "correta": 0,
-  "explicacao": "Competitividade externa melhora (efeito volume)."
+  "explicacao": "Competitividade externa melhora (efeito volume).",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31177",
@@ -3237,7 +3413,8 @@
    "inflação passada apenas"
   ],
   "correta": 0,
-  "explicacao": "i ≈ i* + depreciação esperada."
+  "explicacao": "i ≈ i* + depreciação esperada.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31178",
@@ -3255,7 +3432,8 @@
    "URV como unidade de conta e âncora cambial/monetária inicial"
   ],
   "correta": 4,
-  "explicacao": "Transição sem congelamento abrupto de preços."
+  "explicacao": "Transição sem congelamento abrupto de preços.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31179",
@@ -3273,7 +3451,8 @@
    "metas de inflação, câmbio flutuante e responsabilidade fiscal"
   ],
   "correta": 4,
-  "explicacao": "Regime de metas desde 1999; LRF em 2000."
+  "explicacao": "Regime de metas desde 1999; LRF em 2000.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31180",
@@ -3291,7 +3470,8 @@
    "Selic diária"
   ],
   "correta": 1,
-  "explicacao": "TLP vinculada a NTN-B."
+  "explicacao": "TLP vinculada a NTN-B.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31181",
@@ -3309,7 +3489,8 @@
    "o lucro do poluidor"
   ],
   "correta": 1,
-  "explicacao": "Internaliza externalidade negativa."
+  "explicacao": "Internaliza externalidade negativa.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31182",
@@ -3327,7 +3508,8 @@
    "reduzir a arrecadação ao desestimular a base tributável"
   ],
   "correta": 4,
-  "explicacao": "Receita é máxima em alíquota intermediária."
+  "explicacao": "Receita é máxima em alíquota intermediária.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31183",
@@ -3345,7 +3527,8 @@
    "o quadrado da alíquota e a elasticidade da base"
   ],
   "correta": 4,
-  "explicacao": "Triângulo de Harberger."
+  "explicacao": "Triângulo de Harberger.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31184",
@@ -3363,7 +3546,8 @@
    "índice de Sharpe"
   ],
   "correta": 0,
-  "explicacao": "Beta = sensibilidade ao retorno de mercado."
+  "explicacao": "Beta = sensibilidade ao retorno de mercado.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31185",
@@ -3381,7 +3565,8 @@
    "sistemático"
   ],
   "correta": 2,
-  "explicacao": "Risco específico se dilui em carteira ampla."
+  "explicacao": "Risco específico se dilui em carteira ampla.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31186",
@@ -3399,7 +3584,8 @@
    "gera lucro contábil imediato"
   ],
   "correta": 2,
-  "explicacao": "VPL>0: aceitar, em regra."
+  "explicacao": "VPL>0: aceitar, em regra.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31187",
@@ -3417,7 +3603,8 @@
    "variações da taxa de juros"
   ],
   "correta": 4,
-  "explicacao": "Maior duration, maior variação de preço."
+  "explicacao": "Maior duration, maior variação de preço.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31188",
@@ -3435,7 +3622,8 @@
    "igual à propensão a importar"
   ],
   "correta": 3,
-  "explicacao": "k=1/(1−c) no modelo simples."
+  "explicacao": "k=1/(1−c) no modelo simples.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31189",
@@ -3453,7 +3641,8 @@
    "os juros reais para baixo sempre"
   ],
   "correta": 3,
-  "explicacao": "Demanda acima da capacidade eleva preços."
+  "explicacao": "Demanda acima da capacidade eleva preços.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31190",
@@ -3471,7 +3660,8 @@
    "preço maior sempre"
   ],
   "correta": 1,
-  "explicacao": "Base da curva de demanda inclinada para baixo."
+  "explicacao": "Base da curva de demanda inclinada para baixo.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31191",
@@ -3490,7 +3680,8 @@
   ],
   "correta": 2,
   "explicacao": "1/(1−0,80)=5,00.",
-  "imagem": "imagens/FIS-q31191.png"
+  "imagem": "imagens/FIS-q31191.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31192",
@@ -3509,7 +3700,8 @@
   ],
   "correta": 2,
   "explicacao": "1/(1−0,75)=4,00.",
-  "imagem": "imagens/FIS-q31192.png"
+  "imagem": "imagens/FIS-q31192.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31193",
@@ -3527,7 +3719,8 @@
    "1,50 "
   ],
   "correta": 2,
-  "explicacao": "1/(1−0,60)=2,50."
+  "explicacao": "1/(1−0,60)=2,50.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31194",
@@ -3546,7 +3739,8 @@
   ],
   "correta": 2,
   "explicacao": "1/(1−0,90)=10,00.",
-  "imagem": "imagens/FIS-q31194.png"
+  "imagem": "imagens/FIS-q31194.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31195",
@@ -3565,7 +3759,8 @@
   ],
   "correta": 1,
   "explicacao": "1/(1−0,50)=2,00.",
-  "imagem": "imagens/FIS-q31195.png"
+  "imagem": "imagens/FIS-q31195.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31196",
@@ -3583,7 +3778,8 @@
    "-2,40 "
   ],
   "correta": 0,
-  "explicacao": "-20/10=-2,00."
+  "explicacao": "-20/10=-2,00.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31197",
@@ -3602,7 +3798,8 @@
   ],
   "correta": 2,
   "explicacao": "-15/5=-3,00.",
-  "imagem": "imagens/FIS-q31197.png"
+  "imagem": "imagens/FIS-q31197.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31198",
@@ -3621,7 +3818,8 @@
   ],
   "correta": 0,
   "explicacao": "-8/4=-2,00.",
-  "imagem": "imagens/FIS-q31198.png"
+  "imagem": "imagens/FIS-q31198.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31199",
@@ -3639,7 +3837,8 @@
    "-1,80 "
   ],
   "correta": 0,
-  "explicacao": "-30/20=-1,50."
+  "explicacao": "-30/20=-1,50.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31200",
@@ -3658,7 +3857,8 @@
   ],
   "correta": 3,
   "explicacao": "-12/6=-2,00.",
-  "imagem": "imagens/FIS-q31200.png"
+  "imagem": "imagens/FIS-q31200.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31201",
@@ -3677,7 +3877,8 @@
   ],
   "correta": 3,
   "explicacao": "600+200+180+120−100=1000.",
-  "imagem": "imagens/FIS-q31201.png"
+  "imagem": "imagens/FIS-q31201.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31202",
@@ -3695,7 +3896,8 @@
    "1.240 bilhões de dólares"
   ],
   "correta": 4,
-  "explicacao": "800+250+220+150−180=1240."
+  "explicacao": "800+250+220+150−180=1240.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31203",
@@ -3714,7 +3916,8 @@
   ],
   "correta": 0,
   "explicacao": "500+150+160+90−70=830.",
-  "imagem": "imagens/FIS-q31203.png"
+  "imagem": "imagens/FIS-q31203.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31204",
@@ -3733,7 +3936,8 @@
   ],
   "correta": 2,
   "explicacao": "1000+300+280+200−160=1620.",
-  "imagem": "imagens/FIS-q31204.png"
+  "imagem": "imagens/FIS-q31204.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31205",
@@ -3751,7 +3955,8 @@
    "1.272 bilhões de dólares"
   ],
   "correta": 1,
-  "explicacao": "700+180+200+110−130=1060."
+  "explicacao": "700+180+200+110−130=1060.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31206",
@@ -3770,7 +3975,8 @@
   ],
   "correta": 1,
   "explicacao": "(1,12/1,05−1)×100≈6,67%.",
-  "imagem": "imagens/FIS-q31206.png"
+  "imagem": "imagens/FIS-q31206.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31207",
@@ -3789,7 +3995,8 @@
   ],
   "correta": 3,
   "explicacao": "(1,10/1,04−1)×100≈5,77%.",
-  "imagem": "imagens/FIS-q31207.png"
+  "imagem": "imagens/FIS-q31207.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31208",
@@ -3807,7 +4014,8 @@
    "6,48 %"
   ],
   "correta": 4,
-  "explicacao": "(1,15/1,08−1)×100≈6,48%."
+  "explicacao": "(1,15/1,08−1)×100≈6,48%.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31209",
@@ -3826,7 +4034,8 @@
   ],
   "correta": 4,
   "explicacao": "(1,08/1,03−1)×100≈4,85%.",
-  "imagem": "imagens/FIS-q31209.png"
+  "imagem": "imagens/FIS-q31209.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31210",
@@ -3845,7 +4054,8 @@
   ],
   "correta": 4,
   "explicacao": "(1,20/1,12−1)×100≈7,14%.",
-  "imagem": "imagens/FIS-q31210.png"
+  "imagem": "imagens/FIS-q31210.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31211",
@@ -3863,7 +4073,8 @@
    "1.210,00 reais"
   ],
   "correta": 4,
-  "explicacao": "1000×(1+10%)^2=1.210,00."
+  "explicacao": "1000×(1+10%)^2=1.210,00.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31212",
@@ -3882,7 +4093,8 @@
   ],
   "correta": 0,
   "explicacao": "500×(1+20%)^1=600,00.",
-  "imagem": "imagens/FIS-q31212.png"
+  "imagem": "imagens/FIS-q31212.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31213",
@@ -3901,7 +4113,8 @@
   ],
   "correta": 0,
   "explicacao": "2000×(1+5%)^3=2.315,25.",
-  "imagem": "imagens/FIS-q31213.png"
+  "imagem": "imagens/FIS-q31213.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31214",
@@ -3919,7 +4132,8 @@
    "1.875,00 reais"
   ],
   "correta": 3,
-  "explicacao": "800×(1+25%)^2=1.250,00."
+  "explicacao": "800×(1+25%)^2=1.250,00.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31215",
@@ -3938,7 +4152,8 @@
   ],
   "correta": 2,
   "explicacao": "1500×(1+10%)^1=1.650,00.",
-  "imagem": "imagens/FIS-q31215.png"
+  "imagem": "imagens/FIS-q31215.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31216",
@@ -3957,7 +4172,8 @@
   ],
   "correta": 4,
   "explicacao": "9/100×100=9,0%.",
-  "imagem": "imagens/FIS-q31216.png"
+  "imagem": "imagens/FIS-q31216.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31217",
@@ -3975,7 +4191,8 @@
    "8,0 %"
   ],
   "correta": 0,
-  "explicacao": "12/120×100=10,0%."
+  "explicacao": "12/120×100=10,0%.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31218",
@@ -3994,7 +4211,8 @@
   ],
   "correta": 1,
   "explicacao": "7/70×100=10,0%.",
-  "imagem": "imagens/FIS-q31218.png"
+  "imagem": "imagens/FIS-q31218.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31219",
@@ -4013,7 +4231,8 @@
   ],
   "correta": 2,
   "explicacao": "15/150×100=10,0%.",
-  "imagem": "imagens/FIS-q31219.png"
+  "imagem": "imagens/FIS-q31219.png",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31220",
@@ -4031,11 +4250,12 @@
    "6,0 %"
   ],
   "correta": 0,
-  "explicacao": "8/80×100=10,0%."
+  "explicacao": "8/80×100=10,0%.",
+  "termos": "Economia e Finanças Públicas"
  },
  {
   "id": "q31221",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Estatística descritiva",
   "concursos": [
    "stn"
@@ -4049,11 +4269,12 @@
    "amostra grande apenas"
   ],
   "correta": 1,
-  "explicacao": "Mediana é robusta a outliers."
+  "explicacao": "Mediana é robusta a outliers.",
+  "termos": "Estatística descritiva - cálculo Estatística e Contabilidade Estatística — descritiva Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31222",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Probabilidade",
   "concursos": [
    "stn"
@@ -4067,11 +4288,12 @@
    "P(A∪B)=1 sempre"
   ],
   "correta": 0,
-  "explicacao": "Definição de independência."
+  "explicacao": "Definição de independência.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública Probabilidade - cálculo Probabilidade básica"
  },
  {
   "id": "q31223",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Inferência",
   "concursos": [
    "stn"
@@ -4085,11 +4307,12 @@
    "errar o tamanho da amostra"
   ],
   "correta": 3,
-  "explicacao": "Nível de significância α controla o tipo I."
+  "explicacao": "Nível de significância α controla o tipo I.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31224",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Inferência",
   "concursos": [
    "stn"
@@ -4103,11 +4326,12 @@
    "a média amostral é o parâmetro"
   ],
   "correta": 3,
-  "explicacao": "Cobertura do procedimento em repetições."
+  "explicacao": "Cobertura do procedimento em repetições.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31225",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Econometria",
   "concursos": [
    "stn"
@@ -4121,11 +4345,12 @@
    "variável omitida correlacionada"
   ],
   "correta": 0,
-  "explicacao": "Gauss-Markov: MQO é MELNV sob hipóteses clássicas."
+  "explicacao": "Gauss-Markov: MQO é MELNV sob hipóteses clássicas.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31226",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Econometria",
   "concursos": [
    "stn"
@@ -4139,11 +4364,12 @@
    "o R² para zero"
   ],
   "correta": 1,
-  "explicacao": "Usar erros-padrão robustos (White)."
+  "explicacao": "Usar erros-padrão robustos (White).",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31227",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Econometria",
   "concursos": [
    "stn"
@@ -4157,11 +4383,12 @@
    "zerar o R²"
   ],
   "correta": 0,
-  "explicacao": "Estimativas conjuntas podem seguir boas."
+  "explicacao": "Estimativas conjuntas podem seguir boas.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31228",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Séries temporais",
   "concursos": [
    "stn"
@@ -4175,11 +4402,12 @@
    "sazonalidade obrigatória"
   ],
   "correta": 2,
-  "explicacao": "Estacionariedade fraca."
+  "explicacao": "Estacionariedade fraca.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31229",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Dívida pública",
   "concursos": [
    "stn"
@@ -4193,11 +4421,12 @@
    "Selic diária"
   ],
   "correta": 0,
-  "explicacao": "LTN: desconto sobre valor nominal."
+  "explicacao": "LTN: desconto sobre valor nominal.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31230",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Dívida pública",
   "concursos": [
    "stn"
@@ -4211,11 +4440,12 @@
    "IGP-M apenas"
   ],
   "correta": 3,
-  "explicacao": "Título indexado à inflação (IPCA)."
+  "explicacao": "Título indexado à inflação (IPCA).",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31231",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Média aritmética",
   "concursos": [
    "stn"
@@ -4230,11 +4460,12 @@
   ],
   "correta": 2,
   "explicacao": "Soma 30/5=6,00.",
-  "imagem": "imagens/FIS-q31231.png"
+  "imagem": "imagens/FIS-q31231.png",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31232",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Média aritmética",
   "concursos": [
    "stn"
@@ -4248,11 +4479,12 @@
    "6,60 "
   ],
   "correta": 2,
-  "explicacao": "Soma 55/5=11,00."
+  "explicacao": "Soma 55/5=11,00.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31233",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Média aritmética",
   "concursos": [
    "stn"
@@ -4267,11 +4499,12 @@
   ],
   "correta": 4,
   "explicacao": "Soma 40/5=8,00.",
-  "imagem": "imagens/FIS-q31233.png"
+  "imagem": "imagens/FIS-q31233.png",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31234",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Média aritmética",
   "concursos": [
    "stn"
@@ -4285,11 +4518,12 @@
    "25,00 "
   ],
   "correta": 4,
-  "explicacao": "Soma 100/4=25,00."
+  "explicacao": "Soma 100/4=25,00.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31235",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Mediana",
   "concursos": [
    "stn"
@@ -4304,11 +4538,12 @@
   ],
   "correta": 0,
   "explicacao": "Valor central da série ordenada: 5,0.",
-  "imagem": "imagens/FIS-q31235.png"
+  "imagem": "imagens/FIS-q31235.png",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31236",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Mediana",
   "concursos": [
    "stn"
@@ -4322,11 +4557,12 @@
    "6,0 "
   ],
   "correta": 3,
-  "explicacao": "Valor central da série ordenada: 4,0."
+  "explicacao": "Valor central da série ordenada: 4,0.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31237",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Mediana",
   "concursos": [
    "stn"
@@ -4341,11 +4577,12 @@
   ],
   "correta": 4,
   "explicacao": "Valor central da série ordenada: 20,0.",
-  "imagem": "imagens/FIS-q31237.png"
+  "imagem": "imagens/FIS-q31237.png",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31238",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Mediana",
   "concursos": [
    "stn"
@@ -4359,11 +4596,12 @@
    "7,5 "
   ],
   "correta": 4,
-  "explicacao": "Valor central da série ordenada: 7,5."
+  "explicacao": "Valor central da série ordenada: 7,5.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31239",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Variância populacional",
   "concursos": [
    "stn"
@@ -4377,11 +4615,12 @@
    "5,00 "
   ],
   "correta": 4,
-  "explicacao": "Média dos quadrados dos desvios = 5,00."
+  "explicacao": "Média dos quadrados dos desvios = 5,00.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31240",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Variância populacional",
   "concursos": [
    "stn"
@@ -4396,11 +4635,12 @@
   ],
   "correta": 2,
   "explicacao": "Média dos quadrados dos desvios = 31,25.",
-  "imagem": "imagens/FIS-q31240.png"
+  "imagem": "imagens/FIS-q31240.png",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31241",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Variância populacional",
   "concursos": [
    "stn"
@@ -4414,11 +4654,12 @@
    "7,50 "
   ],
   "correta": 2,
-  "explicacao": "Média dos quadrados dos desvios = 5,00."
+  "explicacao": "Média dos quadrados dos desvios = 5,00.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31242",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Probabilidade – independência",
   "concursos": [
    "stn"
@@ -4433,11 +4674,12 @@
   ],
   "correta": 1,
   "explicacao": "0,50×0,40=0,200.",
-  "imagem": "imagens/FIS-q31242.png"
+  "imagem": "imagens/FIS-q31242.png",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31243",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Probabilidade – independência",
   "concursos": [
    "stn"
@@ -4451,11 +4693,12 @@
    "0,036 "
   ],
   "correta": 1,
-  "explicacao": "0,30×0,20=0,060."
+  "explicacao": "0,30×0,20=0,060.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31244",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Probabilidade – independência",
   "concursos": [
    "stn"
@@ -4470,11 +4713,12 @@
   ],
   "correta": 2,
   "explicacao": "0,60×0,50=0,300.",
-  "imagem": "imagens/FIS-q31244.png"
+  "imagem": "imagens/FIS-q31244.png",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31245",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Distribuição binomial",
   "concursos": [
    "stn"
@@ -4488,11 +4732,12 @@
    "50,0 sucessos"
   ],
   "correta": 4,
-  "explicacao": "E=np=100×0,50=50,0."
+  "explicacao": "E=np=100×0,50=50,0.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31246",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Distribuição binomial",
   "concursos": [
    "stn"
@@ -4506,11 +4751,12 @@
    "300,0 sucessos"
   ],
   "correta": 0,
-  "explicacao": "E=np=400×0,50=200,0."
+  "explicacao": "E=np=400×0,50=200,0.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31247",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Distribuição binomial",
   "concursos": [
    "stn"
@@ -4525,11 +4771,12 @@
   ],
   "correta": 2,
   "explicacao": "E=np=100×0,20=20,0.",
-  "imagem": "imagens/FIS-q31247.png"
+  "imagem": "imagens/FIS-q31247.png",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31248",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Distribuição binomial",
   "concursos": [
    "stn"
@@ -4543,11 +4790,12 @@
    "270,0 sucessos"
   ],
   "correta": 4,
-  "explicacao": "E=np=900×0,30=270,0."
+  "explicacao": "E=np=900×0,30=270,0.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31249",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Regressão linear",
   "concursos": [
    "stn"
@@ -4562,11 +4810,12 @@
   ],
   "correta": 1,
   "explicacao": "ΔY=βΔX=0,8×10=8,0.",
-  "imagem": "imagens/FIS-q31249.png"
+  "imagem": "imagens/FIS-q31249.png",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31250",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Regressão linear",
   "concursos": [
    "stn"
@@ -4580,11 +4829,12 @@
    "6,0 unidades"
   ],
   "correta": 4,
-  "explicacao": "ΔY=βΔX=1,5×4=6,0."
+  "explicacao": "ΔY=βΔX=1,5×4=6,0.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31251",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Regressão linear",
   "concursos": [
    "stn"
@@ -4599,11 +4849,12 @@
   ],
   "correta": 4,
   "explicacao": "ΔY=βΔX=0,5×20=10,0.",
-  "imagem": "imagens/FIS-q31251.png"
+  "imagem": "imagens/FIS-q31251.png",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31252",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Regressão linear",
   "concursos": [
    "stn"
@@ -4617,11 +4868,12 @@
    "9,0 unidades"
   ],
   "correta": 2,
-  "explicacao": "ΔY=βΔX=2,0×3=6,0."
+  "explicacao": "ΔY=βΔX=2,0×3=6,0.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31253",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Preço de título prefixado",
   "concursos": [
    "stn"
@@ -4635,11 +4887,12 @@
    "1.090,91 reais"
   ],
   "correta": 0,
-  "explicacao": "1000/(1+10%)^1=909,09."
+  "explicacao": "1000/(1+10%)^1=909,09.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31254",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Preço de título prefixado",
   "concursos": [
    "stn"
@@ -4654,11 +4907,12 @@
   ],
   "correta": 1,
   "explicacao": "1000/(1+20%)^2=694,44.",
-  "imagem": "imagens/FIS-q31254.png"
+  "imagem": "imagens/FIS-q31254.png",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31255",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Preço de título prefixado",
   "concursos": [
    "stn"
@@ -4672,11 +4926,12 @@
    "619,83 reais"
   ],
   "correta": 3,
-  "explicacao": "500/(1+10%)^2=413,22."
+  "explicacao": "500/(1+10%)^2=413,22.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31256",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Preço de título prefixado",
   "concursos": [
    "stn"
@@ -4691,11 +4946,12 @@
   ],
   "correta": 1,
   "explicacao": "2000/(1+5%)^1=1.904,76.",
-  "imagem": "imagens/FIS-q31256.png"
+  "imagem": "imagens/FIS-q31256.png",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31257",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Dívida/PIB",
   "concursos": [
    "stn"
@@ -4709,11 +4965,12 @@
    "75,0 %"
   ],
   "correta": 1,
-  "explicacao": "4500/9000×100=50,0%."
+  "explicacao": "4500/9000×100=50,0%.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31258",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Dívida/PIB",
   "concursos": [
    "stn"
@@ -4728,11 +4985,12 @@
   ],
   "correta": 0,
   "explicacao": "3600/6000×100=60,0%.",
-  "imagem": "imagens/FIS-q31258.png"
+  "imagem": "imagens/FIS-q31258.png",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31259",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Dívida/PIB",
   "concursos": [
    "stn"
@@ -4746,11 +5004,12 @@
    "105,0 %"
   ],
   "correta": 2,
-  "explicacao": "5600/8000×100=70,0%."
+  "explicacao": "5600/8000×100=70,0%.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  },
  {
   "id": "q31260",
-  "materia": "Estatística, Econometria e Dívida Pública",
+  "materia": "Estatística",
   "assunto": "Dívida/PIB",
   "concursos": [
    "stn"
@@ -4764,6 +5023,7 @@
    "50,4 %"
   ],
   "correta": 2,
-  "explicacao": "2940/7000×100=42,0%."
+  "explicacao": "2940/7000×100=42,0%.",
+  "termos": "Estatística e Contabilidade Estatística, Econometria e Dívida Pública"
  }
 ]

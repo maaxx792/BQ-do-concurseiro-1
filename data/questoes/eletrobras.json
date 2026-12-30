@@ -16,7 +16,8 @@
   ],
   "correta": 0,
   "explicacao": "A água em movimento gira a turbina; o gerador acoplado converte essa rotação em eletricidade.",
-  "imagem": "imagens/PET-q46601.png"
+  "imagem": "imagens/PET-q46601.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46602",
@@ -34,7 +35,8 @@
    "apenas da corrente de carga"
   ],
   "correta": 1,
-  "explicacao": "f = p·n/120, com p = número de polos e n em rpm."
+  "explicacao": "f = p·n/120, com p = número de polos e n em rpm.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46603",
@@ -52,7 +54,8 @@
    "reduzir as perdas no ferro do estator"
   ],
   "correta": 2,
-  "explicacao": "A corrente de excitação magnetiza o rotor; seu ajuste regula tensão e potência reativa."
+  "explicacao": "A corrente de excitação magnetiza o rotor; seu ajuste regula tensão e potência reativa.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46604",
@@ -71,7 +74,8 @@
   ],
   "correta": 3,
   "explicacao": "A interligação permite compartilhar geração entre regiões e aumentar a confiabilidade.",
-  "imagem": "imagens/PET-q46604.png"
+  "imagem": "imagens/PET-q46604.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46605",
@@ -89,7 +93,8 @@
    "Operador Nacional do Sistema Elétrico (ONS)"
   ],
   "correta": 4,
-  "explicacao": "O ONS coordena a operação da geração e transmissão do SIN."
+  "explicacao": "O ONS coordena a operação da geração e transmissão do SIN.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46606",
@@ -107,7 +112,8 @@
    "ONS"
   ],
   "correta": 0,
-  "explicacao": "A ANEEL é a agência reguladora do setor elétrico."
+  "explicacao": "A ANEEL é a agência reguladora do setor elétrico.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46607",
@@ -126,7 +132,8 @@
   ],
   "correta": 1,
   "explicacao": "O ciclo combinado eleva o rendimento ao reaproveitar o calor residual.",
-  "imagem": "imagens/PET-q46607.png"
+  "imagem": "imagens/PET-q46607.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46608",
@@ -144,7 +151,8 @@
    "dispensa qualquer sistema de contenção"
   ],
   "correta": 2,
-  "explicacao": "No PWR, a água do primário fica pressurizada e transfere calor ao gerador de vapor."
+  "explicacao": "No PWR, a água do primário fica pressurizada e transfere calor ao gerador de vapor.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46609",
@@ -162,7 +170,8 @@
    "pela fissão nuclear"
   ],
   "correta": 3,
-  "explicacao": "Fótons liberam portadores de carga no semicondutor, gerando corrente contínua."
+  "explicacao": "Fótons liberam portadores de carga no semicondutor, gerando corrente contínua.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46610",
@@ -181,7 +190,8 @@
   ],
   "correta": 4,
   "explicacao": "A eletrônica de potência desacopla a rotação do rotor da frequência da rede.",
-  "imagem": "imagens/PET-q46610.png"
+  "imagem": "imagens/PET-q46610.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46611",
@@ -199,7 +209,8 @@
    "apenas o volume de espera para cheias"
   ],
   "correta": 0,
-  "explicacao": "É o volume entre o nível mínimo operativo e o máximo normal."
+  "explicacao": "É o volume entre o nível mínimo operativo e o máximo normal.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46612",
@@ -217,7 +228,8 @@
    "não utilizar turbinas"
   ],
   "correta": 1,
-  "explicacao": "Sem grande reservatório, a geração acompanha a vazão afluente."
+  "explicacao": "Sem grande reservatório, a geração acompanha a vazão afluente.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46613",
@@ -236,7 +248,8 @@
   ],
   "correta": 2,
   "explicacao": "A Francis é uma turbina de reação adequada a quedas médias e altas vazões.",
-  "imagem": "imagens/PET-q46613.png"
+  "imagem": "imagens/PET-q46613.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46614",
@@ -254,7 +267,8 @@
    "quedas muito baixas e vazões enormes"
   ],
   "correta": 3,
-  "explicacao": "Os jatos de alta velocidade atingem as conchas do rotor Pelton."
+  "explicacao": "Os jatos de alta velocidade atingem as conchas do rotor Pelton.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46615",
@@ -272,7 +286,8 @@
    "baixas quedas e grandes vazões"
   ],
   "correta": 4,
-  "explicacao": "Pás orientáveis mantêm bom rendimento em baixas quedas."
+  "explicacao": "Pás orientáveis mantêm bom rendimento em baixas quedas.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46616",
@@ -291,7 +306,8 @@
   ],
   "correta": 0,
   "explicacao": "É a capacidade nominal total instalada, em MW.",
-  "imagem": "imagens/PET-q46616.png"
+  "imagem": "imagens/PET-q46616.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46617",
@@ -309,7 +325,8 @@
    "a queda bruta com a queda líquida"
   ],
   "correta": 1,
-  "explicacao": "FC = energia real / (potência nominal × horas do período)."
+  "explicacao": "FC = energia real / (potência nominal × horas do período).",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46618",
@@ -327,7 +344,8 @@
    "apenas a cor dos cabos de saída"
   ],
   "correta": 2,
-  "explicacao": "Fechar o disjuntor fora de fase pode causar esforços mecânicos e elétricos severos."
+  "explicacao": "Fechar o disjuntor fora de fase pode causar esforços mecânicos e elétricos severos.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46619",
@@ -346,7 +364,8 @@
   ],
   "correta": 3,
   "explicacao": "Ele comanda o distribuidor/válvulas conforme a carga e a frequência.",
-  "imagem": "imagens/PET-q46619.png"
+  "imagem": "imagens/PET-q46619.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46620",
@@ -364,7 +383,8 @@
    "a corrente de excitação para manter a tensão terminal"
   ],
   "correta": 4,
-  "explicacao": "O RAT ajusta a excitação conforme a tensão medida."
+  "explicacao": "O RAT ajusta a excitação conforme a tensão medida.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46621",
@@ -382,7 +402,8 @@
    "temperatura ambiente da casa de força"
   ],
   "correta": 0,
-  "explicacao": "Diferença entre correntes indica falta dentro da zona protegida."
+  "explicacao": "Diferença entre correntes indica falta dentro da zona protegida.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46622",
@@ -401,7 +422,8 @@
   ],
   "correta": 1,
   "explicacao": "São cargas internas essenciais à operação da planta.",
-  "imagem": "imagens/PET-q46622.png"
+  "imagem": "imagens/PET-q46622.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46623",
@@ -419,7 +441,8 @@
    "substitui o gerador principal"
   ],
   "correta": 2,
-  "explicacao": "A corrente contínua garante atuação de relés e disjuntores em emergência."
+  "explicacao": "A corrente contínua garante atuação de relés e disjuntores em emergência.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46624",
@@ -437,7 +460,8 @@
    "elevar a tensão de geração"
   ],
   "correta": 3,
-  "explicacao": "Ele protege a barragem contra galgamento em cheias."
+  "explicacao": "Ele protege a barragem contra galgamento em cheias.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46625",
@@ -456,7 +480,8 @@
   ],
   "correta": 4,
   "explicacao": "É o edifício que abriga as unidades geradoras.",
-  "imagem": "imagens/PET-q46625.png"
+  "imagem": "imagens/PET-q46625.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46626",
@@ -474,7 +499,8 @@
    "reduzir a frequência para 50 Hz"
   ],
   "correta": 0,
-  "explicacao": "Tensão maior implica corrente menor para a mesma potência, reduzindo perdas."
+  "explicacao": "Tensão maior implica corrente menor para a mesma potência, reduzindo perdas.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46627",
@@ -492,7 +518,8 @@
    "o nível do reservatório ao longo do ano"
   ],
   "correta": 1,
-  "explicacao": "Ela mostra horários de ponta e de vale de consumo."
+  "explicacao": "Ela mostra horários de ponta e de vale de consumo.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46628",
@@ -511,7 +538,8 @@
   ],
   "correta": 2,
   "explicacao": "Coordena quais usinas geram e quanto, otimizando custos e segurança.",
-  "imagem": "imagens/PET-q46628.png"
+  "imagem": "imagens/PET-q46628.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46629",
@@ -529,7 +557,8 @@
    "combustível estocado no pátio"
   ],
   "correta": 3,
-  "explicacao": "Ela cobre perda súbita de geração ou aumento de carga."
+  "explicacao": "Ela cobre perda súbita de geração ou aumento de carga.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46630",
@@ -547,7 +576,8 @@
    "histerese e correntes parasitas no núcleo magnético"
   ],
   "correta": 4,
-  "explicacao": "São perdas magnéticas, presentes mesmo sem carga."
+  "explicacao": "São perdas magnéticas, presentes mesmo sem carga.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46631",
@@ -566,7 +596,8 @@
   ],
   "correta": 0,
   "explicacao": "Perda Joule: P = R·I².",
-  "imagem": "imagens/PET-q46631.png"
+  "imagem": "imagens/PET-q46631.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46632",
@@ -584,7 +615,8 @@
    "pelo vento gerado nas plantações"
   ],
   "correta": 1,
-  "explicacao": "É cogeração: vapor para processo industrial e para geração elétrica."
+  "explicacao": "É cogeração: vapor para processo industrial e para geração elétrica.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46633",
@@ -602,7 +634,8 @@
    "70,63 MW"
   ],
   "correta": 2,
-  "explicacao": "P = η·ρ·g·Q·H = 0,9·1.000·9,81·50·80 ≈ 35,32 MW."
+  "explicacao": "P = η·ρ·g·Q·H = 0,9·1.000·9,81·50·80 ≈ 35,32 MW.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46634",
@@ -621,7 +654,8 @@
   ],
   "correta": 3,
   "explicacao": "P = η·ρ·g·Q·H = 0,92·1.000·9,81·120·60 ≈ 64,98 MW.",
-  "imagem": "imagens/PET-q46634.png"
+  "imagem": "imagens/PET-q46634.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46635",
@@ -639,7 +673,8 @@
    "31,08 MW"
   ],
   "correta": 4,
-  "explicacao": "P = η·ρ·g·Q·H = 0,88·1.000·9,81·30·120 ≈ 31,08 MW."
+  "explicacao": "P = η·ρ·g·Q·H = 0,88·1.000·9,81·30·120 ≈ 31,08 MW.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46636",
@@ -657,7 +692,8 @@
    "41,05 MW"
   ],
   "correta": 0,
-  "explicacao": "P = η·ρ·g·Q·H = 0,93·1.000·9,81·200·45 ≈ 82,11 MW."
+  "explicacao": "P = η·ρ·g·Q·H = 0,93·1.000·9,81·200·45 ≈ 82,11 MW.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46637",
@@ -676,7 +712,8 @@
   ],
   "correta": 1,
   "explicacao": "P = η·ρ·g·Q·H = 0,9·1.000·9,81·75·100 ≈ 66,22 MW.",
-  "imagem": "imagens/PET-q46637.png"
+  "imagem": "imagens/PET-q46637.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46638",
@@ -694,7 +731,8 @@
    "42,85 MW"
   ],
   "correta": 2,
-  "explicacao": "P = η·ρ·g·Q·H = 0,91·1.000·9,81·40·150 ≈ 53,56 MW."
+  "explicacao": "P = η·ρ·g·Q·H = 0,91·1.000·9,81·40·150 ≈ 53,56 MW.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46639",
@@ -712,7 +750,8 @@
    "68,76 MW"
   ],
   "correta": 3,
-  "explicacao": "P = η·ρ·g·Q·H = 0,89·1.000·9,81·90·70 ≈ 55 MW."
+  "explicacao": "P = η·ρ·g·Q·H = 0,89·1.000·9,81·90·70 ≈ 55 MW.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46640",
@@ -731,7 +770,8 @@
   ],
   "correta": 4,
   "explicacao": "P = η·ρ·g·Q·H = 0,9·1.000·9,81·15·200 ≈ 26,49 MW.",
-  "imagem": "imagens/PET-q46640.png"
+  "imagem": "imagens/PET-q46640.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46641",
@@ -749,7 +789,8 @@
    "158,84 MW"
   ],
   "correta": 0,
-  "explicacao": "P = η·ρ·g·Q·H = 0,92·1.000·9,81·160·55 ≈ 79,42 MW."
+  "explicacao": "P = η·ρ·g·Q·H = 0,92·1.000·9,81·160·55 ≈ 79,42 MW.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46642",
@@ -767,7 +808,8 @@
    "36,87 MW"
   ],
   "correta": 1,
-  "explicacao": "P = η·ρ·g·Q·H = 0,87·1.000·9,81·60·90 ≈ 46,09 MW."
+  "explicacao": "P = η·ρ·g·Q·H = 0,87·1.000·9,81·60·90 ≈ 46,09 MW.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46643",
@@ -786,7 +828,8 @@
   ],
   "correta": 2,
   "explicacao": "P = η·ρ·g·Q·H = 0,9·1.000·9,81·25·180 ≈ 39,73 MW.",
-  "imagem": "imagens/PET-q46643.png"
+  "imagem": "imagens/PET-q46643.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46644",
@@ -804,7 +847,8 @@
    "31,91 MW"
   ],
   "correta": 3,
-  "explicacao": "P = η·ρ·g·Q·H = 0,91·1.000·9,81·110·65 ≈ 63,83 MW."
+  "explicacao": "P = η·ρ·g·Q·H = 0,91·1.000·9,81·110·65 ≈ 63,83 MW.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46645",
@@ -822,7 +866,8 @@
    "7.200 MWh"
   ],
   "correta": 4,
-  "explicacao": "E = P·t = 300·24 = 7.200 MWh."
+  "explicacao": "E = P·t = 300·24 = 7.200 MWh.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46646",
@@ -841,7 +886,8 @@
   ],
   "correta": 0,
   "explicacao": "E = P·t = 150·720 = 108.000 MWh.",
-  "imagem": "imagens/PET-q46646.png"
+  "imagem": "imagens/PET-q46646.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46647",
@@ -859,7 +905,8 @@
    "7.500 MWh"
   ],
   "correta": 1,
-  "explicacao": "E = P·t = 500·12 = 6.000 MWh."
+  "explicacao": "E = P·t = 500·12 = 6.000 MWh.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46648",
@@ -877,7 +924,8 @@
    "6.720 MWh"
   ],
   "correta": 2,
-  "explicacao": "E = P·t = 80·168 = 13.440 MWh."
+  "explicacao": "E = P·t = 80·168 = 13.440 MWh.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46649",
@@ -896,7 +944,8 @@
   ],
   "correta": 3,
   "explicacao": "E = P·t = 1000·24 = 24.000 MWh.",
-  "imagem": "imagens/PET-q46649.png"
+  "imagem": "imagens/PET-q46649.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46650",
@@ -914,7 +963,8 @@
    "32.400 MWh"
   ],
   "correta": 4,
-  "explicacao": "E = P·t = 45·720 = 32.400 MWh."
+  "explicacao": "E = P·t = 45·720 = 32.400 MWh.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46651",
@@ -932,7 +982,8 @@
    "99.000 MWh"
   ],
   "correta": 0,
-  "explicacao": "E = P·t = 220·360 = 79.200 MWh."
+  "explicacao": "E = P·t = 220·360 = 79.200 MWh.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46652",
@@ -951,7 +1002,8 @@
   ],
   "correta": 1,
   "explicacao": "E = P·t = 600·8 = 4.800 MWh.",
-  "imagem": "imagens/PET-q46652.png"
+  "imagem": "imagens/PET-q46652.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46653",
@@ -969,7 +1021,8 @@
    "175.200 MWh"
   ],
   "correta": 2,
-  "explicacao": "E = P·t = 120·730 = 87.600 MWh."
+  "explicacao": "E = P·t = 120·730 = 87.600 MWh.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46654",
@@ -987,7 +1040,8 @@
    "13.440 MWh"
   ],
   "correta": 3,
-  "explicacao": "E = P·t = 350·48 = 16.800 MWh."
+  "explicacao": "E = P·t = 350·48 = 16.800 MWh.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46655",
@@ -1006,7 +1060,8 @@
   ],
   "correta": 4,
   "explicacao": "E = P·t = 90·24 = 2.160 MWh.",
-  "imagem": "imagens/PET-q46655.png"
+  "imagem": "imagens/PET-q46655.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46656",
@@ -1024,7 +1079,8 @@
    "63.000 MWh"
   ],
   "correta": 0,
-  "explicacao": "E = P·t = 750·168 = 126.000 MWh."
+  "explicacao": "E = P·t = 750·168 = 126.000 MWh.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46657",
@@ -1042,7 +1098,8 @@
    "1.200 rpm"
   ],
   "correta": 1,
-  "explicacao": "n = 120·f/p = 120·60/12 = 600 rpm."
+  "explicacao": "n = 120·f/p = 120·60/12 = 600 rpm.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46658",
@@ -1061,7 +1118,8 @@
   ],
   "correta": 2,
   "explicacao": "n = 120·f/p = 120·60/20 = 360 rpm.",
-  "imagem": "imagens/PET-q46658.png"
+  "imagem": "imagens/PET-q46658.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46659",
@@ -1079,7 +1137,8 @@
    "225 rpm"
   ],
   "correta": 3,
-  "explicacao": "n = 120·f/p = 120·60/40 = 180 rpm."
+  "explicacao": "n = 120·f/p = 120·60/40 = 180 rpm.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46660",
@@ -1097,7 +1156,8 @@
    "1.200 rpm"
   ],
   "correta": 4,
-  "explicacao": "n = 120·f/p = 120·60/6 = 1.200 rpm."
+  "explicacao": "n = 120·f/p = 120·60/6 = 1.200 rpm.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46661",
@@ -1116,7 +1176,8 @@
   ],
   "correta": 0,
   "explicacao": "n = 120·f/p = 120·60/24 = 300 rpm.",
-  "imagem": "imagens/PET-q46661.png"
+  "imagem": "imagens/PET-q46661.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46662",
@@ -1134,7 +1195,8 @@
    "576 rpm"
   ],
   "correta": 1,
-  "explicacao": "n = 120·f/p = 120·60/10 = 720 rpm."
+  "explicacao": "n = 120·f/p = 120·60/10 = 720 rpm.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46663",
@@ -1152,7 +1214,8 @@
    "300 rpm"
   ],
   "correta": 2,
-  "explicacao": "n = 120·f/p = 120·60/30 = 240 rpm."
+  "explicacao": "n = 120·f/p = 120·60/30 = 240 rpm.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46664",
@@ -1171,7 +1234,8 @@
   ],
   "correta": 3,
   "explicacao": "n = 120·f/p = 120·60/8 = 900 rpm.",
-  "imagem": "imagens/PET-q46664.png"
+  "imagem": "imagens/PET-q46664.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46665",
@@ -1189,7 +1253,8 @@
    "200 rpm"
   ],
   "correta": 4,
-  "explicacao": "n = 120·f/p = 120·60/36 = 200 rpm."
+  "explicacao": "n = 120·f/p = 120·60/36 = 200 rpm.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46666",
@@ -1207,7 +1272,8 @@
    "1.440 rpm"
   ],
   "correta": 0,
-  "explicacao": "n = 120·f/p = 120·60/4 = 1.800 rpm."
+  "explicacao": "n = 120·f/p = 120·60/4 = 1.800 rpm.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46667",
@@ -1226,7 +1292,8 @@
   ],
   "correta": 1,
   "explicacao": "n = 120·f/p = 120·60/48 = 150 rpm.",
-  "imagem": "imagens/PET-q46667.png"
+  "imagem": "imagens/PET-q46667.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46668",
@@ -1244,7 +1311,8 @@
    "225 rpm"
   ],
   "correta": 2,
-  "explicacao": "n = 120·f/p = 120·60/16 = 450 rpm."
+  "explicacao": "n = 120·f/p = 120·60/16 = 450 rpm.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46669",
@@ -1262,7 +1330,8 @@
    "138,9 %"
   ],
   "correta": 3,
-  "explicacao": "FC = 100.000/(200·720) ≈ 69,4%."
+  "explicacao": "FC = 100.000/(200·720) ≈ 69,4%.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46670",
@@ -1281,7 +1350,8 @@
   ],
   "correta": 4,
   "explicacao": "FC = 300.000/(500·720) ≈ 83,3%.",
-  "imagem": "imagens/PET-q46670.png"
+  "imagem": "imagens/PET-q46670.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46671",
@@ -1299,7 +1369,8 @@
    "86,8 %"
   ],
   "correta": 0,
-  "explicacao": "FC = 50.000/(100·720) ≈ 69,4%."
+  "explicacao": "FC = 50.000/(100·720) ≈ 69,4%.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46672",
@@ -1317,7 +1388,8 @@
    "41,7 %"
   ],
   "correta": 1,
-  "explicacao": "FC = 600.000/(1000·720) ≈ 83,3%."
+  "explicacao": "FC = 600.000/(1000·720) ≈ 83,3%.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46673",
@@ -1336,7 +1408,8 @@
   ],
   "correta": 2,
   "explicacao": "FC = 40.000/(80·720) ≈ 69,4%.",
-  "imagem": "imagens/PET-q46673.png"
+  "imagem": "imagens/PET-q46673.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46674",
@@ -1354,7 +1427,8 @@
    "66,7 %"
   ],
   "correta": 3,
-  "explicacao": "FC = 180.000/(300·720) ≈ 83,3%."
+  "explicacao": "FC = 180.000/(300·720) ≈ 83,3%.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46675",
@@ -1372,7 +1446,8 @@
    "83,3 %"
   ],
   "correta": 4,
-  "explicacao": "FC = 90.000/(150·720) ≈ 83,3%."
+  "explicacao": "FC = 90.000/(150·720) ≈ 83,3%.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46676",
@@ -1391,7 +1466,8 @@
   ],
   "correta": 0,
   "explicacao": "FC = 360.000/(600·720) ≈ 83,3%.",
-  "imagem": "imagens/PET-q46676.png"
+  "imagem": "imagens/PET-q46676.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46677",
@@ -1409,7 +1485,8 @@
    "133,3 %"
   ],
   "correta": 1,
-  "explicacao": "FC = 120.000/(250·720) ≈ 66,7%."
+  "explicacao": "FC = 120.000/(250·720) ≈ 66,7%.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46678",
@@ -1427,7 +1504,8 @@
    "66,7 %"
   ],
   "correta": 2,
-  "explicacao": "FC = 240.000/(400·720) ≈ 83,3%."
+  "explicacao": "FC = 240.000/(400·720) ≈ 83,3%.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46679",
@@ -1446,7 +1524,8 @@
   ],
   "correta": 3,
   "explicacao": "FC = 60.000/(120·720) ≈ 69,4%.",
-  "imagem": "imagens/PET-q46679.png"
+  "imagem": "imagens/PET-q46679.png",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46680",
@@ -1464,7 +1543,8 @@
    "83,3 %"
   ],
   "correta": 4,
-  "explicacao": "FC = 540.000/(900·720) ≈ 83,3%."
+  "explicacao": "FC = 540.000/(900·720) ≈ 83,3%.",
+  "termos": "Geração Sistema Elétrico"
  },
  {
   "id": "q46681",
@@ -1482,7 +1562,8 @@
    "a reatância indutiva é eliminada"
   ],
   "correta": 0,
-  "explicacao": "P = √3·V·I·cosφ; maior V, menor I e menores perdas Joule."
+  "explicacao": "P = √3·V·I·cosφ; maior V, menor I e menores perdas Joule.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46682",
@@ -1501,7 +1582,8 @@
   ],
   "correta": 1,
   "explicacao": "O aço suporta tração; o alumínio conduz a corrente.",
-  "imagem": "imagens/PET-q46682.png"
+  "imagem": "imagens/PET-q46682.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46683",
@@ -1519,7 +1601,8 @@
    "o aquecimento dos isoladores pelo sol"
   ],
   "correta": 2,
-  "explicacao": "Ocorre quando o campo elétrico na superfície do condutor é intenso."
+  "explicacao": "Ocorre quando o campo elétrico na superfície do condutor é intenso.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46684",
@@ -1537,7 +1620,8 @@
    "medir a tensão da linha"
   ],
   "correta": 3,
-  "explicacao": "Isolam e sustentam mecanicamente os condutores."
+  "explicacao": "Isolam e sustentam mecanicamente os condutores.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46685",
@@ -1556,7 +1640,8 @@
   ],
   "correta": 4,
   "explicacao": "Protegem os condutores de fase contra raios diretos.",
-  "imagem": "imagens/PET-q46685.png"
+  "imagem": "imagens/PET-q46685.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46686",
@@ -1574,7 +1659,8 @@
    "apenas isolar visualmente o circuito sem carga"
   ],
   "correta": 0,
-  "explicacao": "Ele abre o circuito mesmo em curto-circuito."
+  "explicacao": "Ele abre o circuito mesmo em curto-circuito.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46687",
@@ -1592,7 +1678,8 @@
    "apenas durante tempestades"
   ],
   "correta": 1,
-  "explicacao": "Serve para isolamento visível em manobras e manutenção."
+  "explicacao": "Serve para isolamento visível em manobras e manutenção.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46688",
@@ -1611,7 +1698,8 @@
   ],
   "correta": 2,
   "explicacao": "V1/V2 = N1/N2.",
-  "imagem": "imagens/PET-q46688.png"
+  "imagem": "imagens/PET-q46688.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46689",
@@ -1629,7 +1717,8 @@
    "substituir o aterramento"
   ],
   "correta": 3,
-  "explicacao": "Óleo é meio isolante e de transferência de calor."
+  "explicacao": "Óleo é meio isolante e de transferência de calor.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46690",
@@ -1647,7 +1736,8 @@
    "gases gerados por faltas internas e fluxo brusco de óleo"
   ],
   "correta": 4,
-  "explicacao": "Gás acumulado indica decomposição do óleo/isolamento por falta interna."
+  "explicacao": "Gás acumulado indica decomposição do óleo/isolamento por falta interna.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46691",
@@ -1666,7 +1756,8 @@
   ],
   "correta": 0,
   "explicacao": "Muda o tap mantendo o fornecimento.",
-  "imagem": "imagens/PET-q46691.png"
+  "imagem": "imagens/PET-q46691.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46692",
@@ -1684,7 +1775,8 @@
    "o fator de potência melhora"
   ],
   "correta": 1,
-  "explicacao": "É a proteção básica contra sobrecargas e curtos."
+  "explicacao": "É a proteção básica contra sobrecargas e curtos.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46693",
@@ -1702,7 +1794,8 @@
    "eliminar a necessidade de disjuntores"
   ],
   "correta": 2,
-  "explicacao": "Coordenação tempo-corrente isola só o elemento faltoso."
+  "explicacao": "Coordenação tempo-corrente isola só o elemento faltoso.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46694",
@@ -1721,7 +1814,8 @@
   ],
   "correta": 3,
   "explicacao": "Após a abertura, a linha pode voltar ao serviço se a falta desapareceu.",
-  "imagem": "imagens/PET-q46694.png"
+  "imagem": "imagens/PET-q46694.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46695",
@@ -1739,7 +1833,8 @@
    "13,8 kV (média tensão), conforme a concessionária"
   ],
   "correta": 4,
-  "explicacao": "Redes primárias de distribuição operam em média tensão, como 13,8 kV."
+  "explicacao": "Redes primárias de distribuição operam em média tensão, como 13,8 kV.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46696",
@@ -1757,7 +1852,8 @@
    "apenas corrente contínua de 48 V"
   ],
   "correta": 0,
-  "explicacao": "Entrega baixa tensão às unidades consumidoras."
+  "explicacao": "Entrega baixa tensão às unidades consumidoras.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46697",
@@ -1776,7 +1872,8 @@
   ],
   "correta": 1,
   "explicacao": "Vf = Vl/√3 na ligação em estrela.",
-  "imagem": "imagens/PET-q46697.png"
+  "imagem": "imagens/PET-q46697.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46698",
@@ -1794,7 +1891,8 @@
    "aumentar a impedância de falta ao máximo"
   ],
   "correta": 2,
-  "explicacao": "Segurança de pessoas e escoamento de faltas."
+  "explicacao": "Segurança de pessoas e escoamento de faltas.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46699",
@@ -1812,7 +1910,8 @@
    "entre dois condutores de fases distintas"
   ],
   "correta": 3,
-  "explicacao": "Gradiente de potencial no solo pode eletrocutar quem caminha no local."
+  "explicacao": "Gradiente de potencial no solo pode eletrocutar quem caminha no local.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46700",
@@ -1831,7 +1930,8 @@
   ],
   "correta": 4,
   "explicacao": "Compensam reativo indutivo das cargas e linhas.",
-  "imagem": "imagens/PET-q46700.png"
+  "imagem": "imagens/PET-q46700.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46701",
@@ -1849,7 +1949,8 @@
    "medir energia reativa"
   ],
   "correta": 0,
-  "explicacao": "Linhas longas pouco carregadas geram reativo capacitivo (efeito Ferranti)."
+  "explicacao": "Linhas longas pouco carregadas geram reativo capacitivo (efeito Ferranti).",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46702",
@@ -1867,7 +1968,8 @@
    "queda de tensão por sobrecarga"
   ],
   "correta": 1,
-  "explicacao": "A capacitância da linha injeta reativo e eleva a tensão."
+  "explicacao": "A capacitância da linha injeta reativo e eleva a tensão.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46703",
@@ -1886,7 +1988,8 @@
   ],
   "correta": 2,
   "explicacao": "Conversores retificam e invertem a energia nos terminais.",
-  "imagem": "imagens/PET-q46703.png"
+  "imagem": "imagens/PET-q46703.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46704",
@@ -1904,7 +2007,8 @@
    "oscilações mecânicas das torres"
   ],
   "correta": 3,
-  "explicacao": "Retificadores e inversores são fontes típicas de harmônicos."
+  "explicacao": "Retificadores e inversores são fontes típicas de harmônicos.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46705",
@@ -1922,7 +2026,8 @@
    "reduzir a corrente a valores padronizados para medição e proteção"
   ],
   "correta": 4,
-  "explicacao": "Secundário típico de 5 A ou 1 A, isolado do primário."
+  "explicacao": "Secundário típico de 5 A ou 1 A, isolado do primário.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46706",
@@ -1941,7 +2046,8 @@
   ],
   "correta": 0,
   "explicacao": "Secundário típico em torno de 115 V.",
-  "imagem": "imagens/PET-q46706.png"
+  "imagem": "imagens/PET-q46706.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46707",
@@ -1959,7 +2065,8 @@
    "regulando a tensão sob carga"
   ],
   "correta": 1,
-  "explicacao": "O elo se funde e a cartucho cai, indicando a atuação."
+  "explicacao": "O elo se funde e a cartucho cai, indicando a atuação.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46708",
@@ -1977,7 +2084,8 @@
    "substituem os transformadores de distribuição"
   ],
   "correta": 2,
-  "explicacao": "Mantêm a tensão dentro da faixa adequada aos consumidores."
+  "explicacao": "Mantêm a tensão dentro da faixa adequada aos consumidores.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46709",
@@ -1996,7 +2104,8 @@
   ],
   "correta": 3,
   "explicacao": "São perdas físicas do sistema, como efeito Joule.",
-  "imagem": "imagens/PET-q46709.png"
+  "imagem": "imagens/PET-q46709.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46710",
@@ -2014,7 +2123,8 @@
    "furtos, fraudes e erros de medição/faturamento"
   ],
   "correta": 4,
-  "explicacao": "Não decorrem do transporte físico da energia."
+  "explicacao": "Não decorrem do transporte físico da energia.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46711",
@@ -2032,7 +2142,8 @@
    "o enrolamento primário de um motor"
   ],
   "correta": 0,
-  "explicacao": "Parte da subestação em média tensão atendendo vários transformadores."
+  "explicacao": "Parte da subestação em média tensão atendendo vários transformadores.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46712",
@@ -2051,7 +2162,8 @@
   ],
   "correta": 1,
   "explicacao": "Automação reduz tempo de interrupção aos consumidores.",
-  "imagem": "imagens/PET-q46712.png"
+  "imagem": "imagens/PET-q46712.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46713",
@@ -2069,7 +2181,8 @@
    "378,5 MW"
   ],
   "correta": 2,
-  "explicacao": "P = √3·V·I·cosφ = √3·230·500·0,95 ≈ 189,2 MW."
+  "explicacao": "P = √3·V·I·cosφ = √3·230·500·0,95 ≈ 189,2 MW.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46714",
@@ -2087,7 +2200,8 @@
    "70,4 MW"
   ],
   "correta": 3,
-  "explicacao": "P = √3·V·I·cosφ = √3·138·400·0,92 ≈ 88 MW."
+  "explicacao": "P = √3·V·I·cosφ = √3·138·400·0,92 ≈ 88 MW.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46715",
@@ -2106,7 +2220,8 @@
   ],
   "correta": 4,
   "explicacao": "P = √3·V·I·cosφ = √3·500·1000·0,98 ≈ 848,7 MW.",
-  "imagem": "imagens/PET-q46715.png"
+  "imagem": "imagens/PET-q46715.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46716",
@@ -2124,7 +2239,8 @@
    "16,1 MW"
   ],
   "correta": 0,
-  "explicacao": "P = √3·V·I·cosφ = √3·69·300·0,9 ≈ 32,3 MW."
+  "explicacao": "P = √3·V·I·cosφ = √3·69·300·0,9 ≈ 32,3 MW.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46717",
@@ -2142,7 +2258,8 @@
    "917,8 MW"
   ],
   "correta": 1,
-  "explicacao": "P = √3·V·I·cosφ = √3·345·800·0,96 ≈ 458,9 MW."
+  "explicacao": "P = √3·V·I·cosφ = √3·345·800·0,96 ≈ 458,9 MW.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46718",
@@ -2161,7 +2278,8 @@
   ],
   "correta": 2,
   "explicacao": "P = √3·V·I·cosφ = √3·230·750·0,94 ≈ 280,9 MW.",
-  "imagem": "imagens/PET-q46718.png"
+  "imagem": "imagens/PET-q46718.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46719",
@@ -2179,7 +2297,8 @@
    "166,7 MW"
   ],
   "correta": 3,
-  "explicacao": "P = √3·V·I·cosφ = √3·138·600·0,93 ≈ 133,4 MW."
+  "explicacao": "P = √3·V·I·cosφ = √3·138·600·0,93 ≈ 133,4 MW.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46720",
@@ -2197,7 +2316,8 @@
    "1.008,1 MW"
   ],
   "correta": 4,
-  "explicacao": "P = √3·V·I·cosφ = √3·500·1200·0,97 ≈ 1.008,1 MW."
+  "explicacao": "P = √3·V·I·cosφ = √3·500·1200·0,97 ≈ 1.008,1 MW.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46721",
@@ -2216,7 +2336,8 @@
   ],
   "correta": 0,
   "explicacao": "P = √3·V·I·cosφ = √3·69·450·0,91 ≈ 48,9 MW.",
-  "imagem": "imagens/PET-q46721.png"
+  "imagem": "imagens/PET-q46721.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46722",
@@ -2234,7 +2355,8 @@
    "106 MW"
   ],
   "correta": 1,
-  "explicacao": "P = √3·V·I·cosφ = √3·230·350·0,95 ≈ 132,5 MW."
+  "explicacao": "P = √3·V·I·cosφ = √3·230·350·0,95 ≈ 132,5 MW.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46723",
@@ -2252,7 +2374,8 @@
    "3 MW"
   ],
   "correta": 2,
-  "explicacao": "Perdas = 3·R·I² = 3·5·400² ≈ 2,4 MW."
+  "explicacao": "Perdas = 3·R·I² = 3·5·400² ≈ 2,4 MW.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46724",
@@ -2271,7 +2394,8 @@
   ],
   "correta": 3,
   "explicacao": "Perdas = 3·R·I² = 3·3·600² ≈ 3,24 MW.",
-  "imagem": "imagens/PET-q46724.png"
+  "imagem": "imagens/PET-q46724.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46725",
@@ -2289,7 +2413,8 @@
    "1,2 MW"
   ],
   "correta": 4,
-  "explicacao": "Perdas = 3·R·I² = 3·10·200² ≈ 1,2 MW."
+  "explicacao": "Perdas = 3·R·I² = 3·10·200² ≈ 1,2 MW.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46726",
@@ -2307,7 +2432,8 @@
    "3,07 MW"
   ],
   "correta": 0,
-  "explicacao": "Perdas = 3·R·I² = 3·2·800² ≈ 3,84 MW."
+  "explicacao": "Perdas = 3·R·I² = 3·2·800² ≈ 3,84 MW.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46727",
@@ -2326,7 +2452,8 @@
   ],
   "correta": 1,
   "explicacao": "Perdas = 3·R·I² = 3·8·300² ≈ 2,16 MW.",
-  "imagem": "imagens/PET-q46727.png"
+  "imagem": "imagens/PET-q46727.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46728",
@@ -2344,7 +2471,8 @@
    "1,5 MW"
   ],
   "correta": 2,
-  "explicacao": "Perdas = 3·R·I² = 3·4·500² ≈ 3 MW."
+  "explicacao": "Perdas = 3·R·I² = 3·4·500² ≈ 3 MW.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46729",
@@ -2362,7 +2490,8 @@
    "9 MW"
   ],
   "correta": 3,
-  "explicacao": "Perdas = 3·R·I² = 3·1,5·1000² ≈ 4,5 MW."
+  "explicacao": "Perdas = 3·R·I² = 3·1,5·1000² ≈ 4,5 MW.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46730",
@@ -2381,7 +2510,8 @@
   ],
   "correta": 4,
   "explicacao": "Perdas = 3·R·I² = 3·12·250² ≈ 2,25 MW.",
-  "imagem": "imagens/PET-q46730.png"
+  "imagem": "imagens/PET-q46730.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46731",
@@ -2399,7 +2529,8 @@
    "100 MW"
   ],
   "correta": 0,
-  "explicacao": "P = S·cosφ = 100·0,8 = 80 MW."
+  "explicacao": "P = S·cosφ = 100·0,8 = 80 MW.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46732",
@@ -2417,7 +2548,8 @@
    "10,9 Mvar"
   ],
   "correta": 1,
-  "explicacao": "Q = S·senφ = 50·√(1−0,9²) ≈ 21,8 Mvar."
+  "explicacao": "Q = S·senφ = 50·√(1−0,9²) ≈ 21,8 Mvar.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46733",
@@ -2436,7 +2568,8 @@
   ],
   "correta": 2,
   "explicacao": "P = S·cosφ = 200·0,85 = 170 MW.",
-  "imagem": "imagens/PET-q46733.png"
+  "imagem": "imagens/PET-q46733.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46734",
@@ -2454,7 +2587,8 @@
    "7,5 Mvar"
   ],
   "correta": 3,
-  "explicacao": "Q = S·senφ = 30·√(1−0,95²) ≈ 9,4 Mvar."
+  "explicacao": "Q = S·senφ = 30·√(1−0,95²) ≈ 9,4 Mvar.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46735",
@@ -2472,7 +2606,8 @@
    "66 MW"
   ],
   "correta": 4,
-  "explicacao": "P = S·cosφ = 75·0,88 = 66 MW."
+  "explicacao": "P = S·cosφ = 75·0,88 = 66 MW.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46736",
@@ -2491,7 +2626,8 @@
   ],
   "correta": 0,
   "explicacao": "Q = S·senφ = 120·√(1−0,92²) ≈ 47 Mvar.",
-  "imagem": "imagens/PET-q46736.png"
+  "imagem": "imagens/PET-q46736.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46737",
@@ -2509,7 +2645,8 @@
    "64 MW"
   ],
   "correta": 1,
-  "explicacao": "P = S·cosφ = 40·0,8 = 32 MW."
+  "explicacao": "P = S·cosφ = 40·0,8 = 32 MW.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46738",
@@ -2527,7 +2664,8 @@
    "87,2 Mvar"
   ],
   "correta": 2,
-  "explicacao": "Q = S·senφ = 250·√(1−0,9²) ≈ 109 Mvar."
+  "explicacao": "Q = S·senφ = 250·√(1−0,9²) ≈ 109 Mvar.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46739",
@@ -2546,7 +2684,8 @@
   ],
   "correta": 3,
   "explicacao": "Vf = Vl/√3 = 13.800/√3 ≈ 7.967 V.",
-  "imagem": "imagens/PET-q46739.png"
+  "imagem": "imagens/PET-q46739.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46740",
@@ -2564,7 +2703,8 @@
    "80 %"
   ],
   "correta": 4,
-  "explicacao": "Carregamento = 32/40·100 = 80%."
+  "explicacao": "Carregamento = 32/40·100 = 80%.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46741",
@@ -2582,7 +2722,8 @@
    "79.674 V"
   ],
   "correta": 0,
-  "explicacao": "Vf = Vl/√3 = 69.000/√3 ≈ 39.837 V."
+  "explicacao": "Vf = Vl/√3 = 69.000/√3 ≈ 39.837 V.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46742",
@@ -2601,7 +2742,8 @@
   ],
   "correta": 1,
   "explicacao": "Carregamento = 75/100·100 = 75%.",
-  "imagem": "imagens/PET-q46742.png"
+  "imagem": "imagens/PET-q46742.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46743",
@@ -2619,7 +2761,8 @@
    "9.959 V"
   ],
   "correta": 2,
-  "explicacao": "Vf = Vl/√3 = 13.800/√3 ≈ 7.967 V."
+  "explicacao": "Vf = Vl/√3 = 13.800/√3 ≈ 7.967 V.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46744",
@@ -2637,7 +2780,8 @@
    "40 %"
   ],
   "correta": 3,
-  "explicacao": "Carregamento = 20/25·100 = 80%."
+  "explicacao": "Carregamento = 20/25·100 = 80%.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46745",
@@ -2656,7 +2800,8 @@
   ],
   "correta": 4,
   "explicacao": "Queda% = (13.800−13.110)/13.110·100 ≈ 5,3%.",
-  "imagem": "imagens/PET-q46745.png"
+  "imagem": "imagens/PET-q46745.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46746",
@@ -2674,7 +2819,8 @@
    "4,2 %"
   ],
   "correta": 0,
-  "explicacao": "Queda% = (230.000−218.500)/218.500·100 ≈ 5,3%."
+  "explicacao": "Queda% = (230.000−218.500)/218.500·100 ≈ 5,3%.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46747",
@@ -2692,7 +2838,8 @@
    "6,6 %"
   ],
   "correta": 1,
-  "explicacao": "Queda% = (69.000−65.550)/65.550·100 ≈ 5,3%."
+  "explicacao": "Queda% = (69.000−65.550)/65.550·100 ≈ 5,3%.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46748",
@@ -2711,7 +2858,8 @@
   ],
   "correta": 2,
   "explicacao": "Queda% = (13.800−12.420)/12.420·100 ≈ 11,1%.",
-  "imagem": "imagens/PET-q46748.png"
+  "imagem": "imagens/PET-q46748.png",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46749",
@@ -2729,7 +2877,8 @@
    "8,3 %"
   ],
   "correta": 3,
-  "explicacao": "Queda% = (345.000−331.200)/331.200·100 ≈ 4,2%."
+  "explicacao": "Queda% = (345.000−331.200)/331.200·100 ≈ 4,2%.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46750",
@@ -2747,7 +2896,8 @@
    "11,1 %"
   ],
   "correta": 4,
-  "explicacao": "Queda% = (69.000−62.100)/62.100·100 ≈ 11,1%."
+  "explicacao": "Queda% = (69.000−62.100)/62.100·100 ≈ 11,1%.",
+  "termos": "Distribuição Transmissão"
  },
  {
   "id": "q46751",
@@ -2766,7 +2916,8 @@
   ],
   "correta": 0,
   "explicacao": "Tensão é o produto da resistência pela corrente.",
-  "imagem": "imagens/PET-q46751.png"
+  "imagem": "imagens/PET-q46751.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46752",
@@ -2784,7 +2935,8 @@
    "inversamente proporcional à tensão total apenas"
   ],
   "correta": 1,
-  "explicacao": "Série: mesma corrente, tensões se somam."
+  "explicacao": "Série: mesma corrente, tensões se somam.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46753",
@@ -2802,7 +2954,8 @@
    "sempre o dobro da fonte"
   ],
   "correta": 2,
-  "explicacao": "Paralelo: mesma tensão, correntes se somam."
+  "explicacao": "Paralelo: mesma tensão, correntes se somam.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46754",
@@ -2821,7 +2974,8 @@
   ],
   "correta": 3,
   "explicacao": "Conservação da carga elétrica no nó.",
-  "imagem": "imagens/PET-q46754.png"
+  "imagem": "imagens/PET-q46754.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46755",
@@ -2839,7 +2993,8 @@
    "a soma algébrica das tensões é igual a zero"
   ],
   "correta": 4,
-  "explicacao": "Conservação da energia ao longo da malha."
+  "explicacao": "Conservação da energia ao longo da malha.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46756",
@@ -2857,7 +3012,8 @@
    "P = I/R"
   ],
   "correta": 0,
-  "explicacao": "Formas equivalentes usando a lei de Ohm."
+  "explicacao": "Formas equivalentes usando a lei de Ohm.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46757",
@@ -2876,7 +3032,8 @@
   ],
   "correta": 1,
   "explicacao": "Sem variação de tensão, não há corrente no capacitor ideal.",
-  "imagem": "imagens/PET-q46757.png"
+  "imagem": "imagens/PET-q46757.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46758",
@@ -2894,7 +3051,8 @@
    "um circuito aberto"
   ],
   "correta": 2,
-  "explicacao": "Sem variação de corrente, a tensão no indutor ideal é nula."
+  "explicacao": "Sem variação de corrente, a tensão no indutor ideal é nula.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46759",
@@ -2912,7 +3070,8 @@
    "a capacitância aumenta"
   ],
   "correta": 3,
-  "explicacao": "XL = 2πfL."
+  "explicacao": "XL = 2πfL.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46760",
@@ -2931,7 +3090,8 @@
   ],
   "correta": 4,
   "explicacao": "XC = 1/(2πfC).",
-  "imagem": "imagens/PET-q46760.png"
+  "imagem": "imagens/PET-q46760.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46761",
@@ -2949,7 +3109,8 @@
    "tensão da fonte nula"
   ],
   "correta": 0,
-  "explicacao": "Reatâncias se cancelam e a corrente é máxima."
+  "explicacao": "Reatâncias se cancelam e a corrente é máxima.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46762",
@@ -2967,7 +3128,8 @@
    "potência reativa e ativa"
   ],
   "correta": 1,
-  "explicacao": "FP = P/S = cosφ em regime senoidal."
+  "explicacao": "FP = P/S = cosφ em regime senoidal.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46763",
@@ -2986,7 +3148,8 @@
   ],
   "correta": 2,
   "explicacao": "Triângulo de potências.",
-  "imagem": "imagens/PET-q46763.png"
+  "imagem": "imagens/PET-q46763.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46764",
@@ -3004,7 +3167,8 @@
    "o triplo da corrente de fase"
   ],
   "correta": 3,
-  "explicacao": "Il = √3·If no delta equilibrado."
+  "explicacao": "Il = √3·If no delta equilibrado.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46765",
@@ -3022,7 +3186,8 @@
    "aproximadamente zero"
   ],
   "correta": 4,
-  "explicacao": "As três correntes defasadas de 120° se anulam no neutro."
+  "explicacao": "As três correntes defasadas de 120° se anulam no neutro.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46766",
@@ -3041,7 +3206,8 @@
   ],
   "correta": 0,
   "explicacao": "Vrms = Vp/√2 ≈ 0,707·Vp.",
-  "imagem": "imagens/PET-q46766.png"
+  "imagem": "imagens/PET-q46766.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46767",
@@ -3059,7 +3225,8 @@
    "a metade da frequência"
   ],
   "correta": 1,
-  "explicacao": "T em segundos, f em hertz."
+  "explicacao": "T em segundos, f em hertz.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46768",
@@ -3077,7 +3244,8 @@
    "apenas quando aquecido"
   ],
   "correta": 2,
-  "explicacao": "Polarização direta permite condução; reversa bloqueia."
+  "explicacao": "Polarização direta permite condução; reversa bloqueia.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46769",
@@ -3096,7 +3264,8 @@
   ],
   "correta": 3,
   "explicacao": "Usa diodos ou tiristores em ponte.",
-  "imagem": "imagens/PET-q46769.png"
+  "imagem": "imagens/PET-q46769.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46770",
@@ -3114,7 +3283,8 @@
    "a frequência e a tensão aplicadas ao motor, variando sua velocidade"
   ],
   "correta": 4,
-  "explicacao": "Variando f, varia a velocidade síncrona do motor."
+  "explicacao": "Variando f, varia a velocidade síncrona do motor.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46771",
@@ -3132,7 +3302,8 @@
    "entre fase e terra sempre"
   ],
   "correta": 0,
-  "explicacao": "Ele mede a corrente que o atravessa."
+  "explicacao": "Ele mede a corrente que o atravessa.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46772",
@@ -3151,7 +3322,8 @@
   ],
   "correta": 1,
   "explicacao": "Ele mede a diferença de potencial entre dois pontos.",
-  "imagem": "imagens/PET-q46772.png"
+  "imagem": "imagens/PET-q46772.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46773",
@@ -3169,7 +3341,8 @@
    "sob carga máxima"
   ],
   "correta": 2,
-  "explicacao": "Medir resistência em circuito energizado danifica o instrumento e oferece risco."
+  "explicacao": "Medir resistência em circuito energizado danifica o instrumento e oferece risco.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46774",
@@ -3187,7 +3360,8 @@
    "abaixador, com menos espiras no secundário"
   ],
   "correta": 3,
-  "explicacao": "V2/V1 = N2/N1 > 1."
+  "explicacao": "V2/V1 = N2/N1 > 1.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46775",
@@ -3206,7 +3380,8 @@
   ],
   "correta": 4,
   "explicacao": "I = V/R = 220/44 = 5 A.",
-  "imagem": "imagens/PET-q46775.png"
+  "imagem": "imagens/PET-q46775.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46776",
@@ -3224,7 +3399,8 @@
    "1 A"
   ],
   "correta": 0,
-  "explicacao": "I = V/R = 127/63,5 = 2 A."
+  "explicacao": "I = V/R = 127/63,5 = 2 A.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46777",
@@ -3242,7 +3418,8 @@
    "8 A"
   ],
   "correta": 1,
-  "explicacao": "I = V/R = 380/95 = 4 A."
+  "explicacao": "I = V/R = 380/95 = 4 A.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46778",
@@ -3261,7 +3438,8 @@
   ],
   "correta": 2,
   "explicacao": "I = V/R = 220/22 = 10 A.",
-  "imagem": "imagens/PET-q46778.png"
+  "imagem": "imagens/PET-q46778.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46779",
@@ -3279,7 +3457,8 @@
    "2,5 A"
   ],
   "correta": 3,
-  "explicacao": "I = V/R = 110/55 = 2 A."
+  "explicacao": "I = V/R = 110/55 = 2 A.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46780",
@@ -3297,7 +3476,8 @@
    "3 A"
   ],
   "correta": 4,
-  "explicacao": "I = V/R = 240/80 = 3 A."
+  "explicacao": "I = V/R = 240/80 = 3 A.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46781",
@@ -3316,7 +3496,8 @@
   ],
   "correta": 0,
   "explicacao": "I = V/R = 220/110 = 2 A.",
-  "imagem": "imagens/PET-q46781.png"
+  "imagem": "imagens/PET-q46781.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46782",
@@ -3334,7 +3515,8 @@
    "4 A"
   ],
   "correta": 1,
-  "explicacao": "I = V/R = 127/25,4 = 5 A."
+  "explicacao": "I = V/R = 127/25,4 = 5 A.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46783",
@@ -3352,7 +3534,8 @@
    "2,5 A"
   ],
   "correta": 2,
-  "explicacao": "I = V/R = 380/190 = 2 A."
+  "explicacao": "I = V/R = 380/190 = 2 A.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46784",
@@ -3371,7 +3554,8 @@
   ],
   "correta": 3,
   "explicacao": "I = V/R = 220/55 = 4 A.",
-  "imagem": "imagens/PET-q46784.png"
+  "imagem": "imagens/PET-q46784.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46785",
@@ -3389,7 +3573,8 @@
    "5 A"
   ],
   "correta": 4,
-  "explicacao": "I = V/R = 110/22 = 5 A."
+  "explicacao": "I = V/R = 110/22 = 5 A.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46786",
@@ -3407,7 +3592,8 @@
    "4 A"
   ],
   "correta": 0,
-  "explicacao": "I = V/R = 240/48 = 5 A."
+  "explicacao": "I = V/R = 240/48 = 5 A.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46787",
@@ -3426,7 +3612,8 @@
   ],
   "correta": 1,
   "explicacao": "Série: Req = 10+20 = 30 Ω.",
-  "imagem": "imagens/PET-q46787.png"
+  "imagem": "imagens/PET-q46787.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46788",
@@ -3444,7 +3631,8 @@
    "10 Ω"
   ],
   "correta": 2,
-  "explicacao": "Paralelo: Req = (30·60)/(30+60) = 20 Ω."
+  "explicacao": "Paralelo: Req = (30·60)/(30+60) = 20 Ω.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46789",
@@ -3462,7 +3650,8 @@
    "400 Ω"
   ],
   "correta": 3,
-  "explicacao": "Série: Req = 100+100 = 200 Ω."
+  "explicacao": "Série: Req = 100+100 = 200 Ω.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46790",
@@ -3481,7 +3670,8 @@
   ],
   "correta": 4,
   "explicacao": "Paralelo: Req = (47·53)/(47+53) = 24,91 Ω.",
-  "imagem": "imagens/PET-q46790.png"
+  "imagem": "imagens/PET-q46790.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46791",
@@ -3499,7 +3689,8 @@
    "62 Ω"
   ],
   "correta": 0,
-  "explicacao": "Série: Req = 15+35 = 50 Ω."
+  "explicacao": "Série: Req = 15+35 = 50 Ω.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46792",
@@ -3517,7 +3708,8 @@
    "60 Ω"
   ],
   "correta": 1,
-  "explicacao": "Paralelo: Req = (200·300)/(200+300) = 120 Ω."
+  "explicacao": "Paralelo: Req = (200·300)/(200+300) = 120 Ω.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46793",
@@ -3536,7 +3728,8 @@
   ],
   "correta": 2,
   "explicacao": "Série: Req = 12+18 = 30 Ω.",
-  "imagem": "imagens/PET-q46793.png"
+  "imagem": "imagens/PET-q46793.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46794",
@@ -3554,7 +3747,8 @@
    "19,2 Ω"
   ],
   "correta": 3,
-  "explicacao": "Paralelo: Req = (40·60)/(40+60) = 24 Ω."
+  "explicacao": "Paralelo: Req = (40·60)/(40+60) = 24 Ω.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46795",
@@ -3572,7 +3766,8 @@
    "100 Ω"
   ],
   "correta": 4,
-  "explicacao": "Série: Req = 25+75 = 100 Ω."
+  "explicacao": "Série: Req = 25+75 = 100 Ω.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46796",
@@ -3591,7 +3786,8 @@
   ],
   "correta": 0,
   "explicacao": "Paralelo: Req = (8·24)/(8+24) = 6 Ω.",
-  "imagem": "imagens/PET-q46796.png"
+  "imagem": "imagens/PET-q46796.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46797",
@@ -3609,7 +3805,8 @@
    "400 Ω"
   ],
   "correta": 1,
-  "explicacao": "Série: Req = 150+50 = 200 Ω."
+  "explicacao": "Série: Req = 150+50 = 200 Ω.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46798",
@@ -3627,7 +3824,8 @@
    "28,8 Ω"
   ],
   "correta": 2,
-  "explicacao": "Paralelo: Req = (60·90)/(60+90) = 36 Ω."
+  "explicacao": "Paralelo: Req = (60·90)/(60+90) = 36 Ω.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46799",
@@ -3646,7 +3844,8 @@
   ],
   "correta": 3,
   "explicacao": "P = V·I = 220·10 = 2.200 W.",
-  "imagem": "imagens/PET-q46799.png"
+  "imagem": "imagens/PET-q46799.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46800",
@@ -3664,7 +3863,8 @@
    "635 W"
   ],
   "correta": 4,
-  "explicacao": "P = V·I = 127·5 = 635 W."
+  "explicacao": "P = V·I = 127·5 = 635 W.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46801",
@@ -3682,7 +3882,8 @@
    "15.200 W"
   ],
   "correta": 0,
-  "explicacao": "P = V·I = 380·20 = 7.600 W."
+  "explicacao": "P = V·I = 380·20 = 7.600 W.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46802",
@@ -3701,7 +3902,8 @@
   ],
   "correta": 1,
   "explicacao": "P = V·I = 220·15 = 3.300 W.",
-  "imagem": "imagens/PET-q46802.png"
+  "imagem": "imagens/PET-q46802.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46803",
@@ -3719,7 +3921,8 @@
    "1.100 W"
   ],
   "correta": 2,
-  "explicacao": "P = V·I = 110·8 = 880 W."
+  "explicacao": "P = V·I = 110·8 = 880 W.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46804",
@@ -3737,7 +3940,8 @@
    "1.440 W"
   ],
   "correta": 3,
-  "explicacao": "P = V·I = 240·12 = 2.880 W."
+  "explicacao": "P = V·I = 240·12 = 2.880 W.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46805",
@@ -3756,7 +3960,8 @@
   ],
   "correta": 4,
   "explicacao": "P = V·I = 220·25 = 5.500 W.",
-  "imagem": "imagens/PET-q46805.png"
+  "imagem": "imagens/PET-q46805.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46806",
@@ -3774,7 +3979,8 @@
    "1.016 W"
   ],
   "correta": 0,
-  "explicacao": "P = V·I = 127·10 = 1.270 W."
+  "explicacao": "P = V·I = 127·10 = 1.270 W.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46807",
@@ -3792,7 +3998,8 @@
    "7.600 W"
   ],
   "correta": 1,
-  "explicacao": "P = V·I = 380·16 = 6.080 W."
+  "explicacao": "P = V·I = 380·16 = 6.080 W.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46808",
@@ -3811,7 +4018,8 @@
   ],
   "correta": 2,
   "explicacao": "P = V·I = 220·6 = 1.320 W.",
-  "imagem": "imagens/PET-q46808.png"
+  "imagem": "imagens/PET-q46808.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46809",
@@ -3829,7 +4037,8 @@
    "4.400 W"
   ],
   "correta": 3,
-  "explicacao": "P = V·I = 110·20 = 2.200 W."
+  "explicacao": "P = V·I = 110·20 = 2.200 W.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46810",
@@ -3847,7 +4056,8 @@
    "1.200 W"
   ],
   "correta": 4,
-  "explicacao": "P = V·I = 240·5 = 1.200 W."
+  "explicacao": "P = V·I = 240·5 = 1.200 W.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46811",
@@ -3866,7 +4076,8 @@
   ],
   "correta": 0,
   "explicacao": "Energia = 2·5·30 = 300 kWh; custo = 300·0,8 = R$ 240.",
-  "imagem": "imagens/PET-q46811.png"
+  "imagem": "imagens/PET-q46811.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46812",
@@ -3884,7 +4095,8 @@
    "135 reais"
   ],
   "correta": 1,
-  "explicacao": "Energia = 1,5·8·30 = 360 kWh; custo = 360·0,75 = R$ 270."
+  "explicacao": "Energia = 1,5·8·30 = 360 kWh; custo = 360·0,75 = R$ 270.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46813",
@@ -3902,7 +4114,8 @@
    "648 reais"
   ],
   "correta": 2,
-  "explicacao": "Energia = 3·4·30 = 360 kWh; custo = 360·0,9 = R$ 324."
+  "explicacao": "Energia = 3·4·30 = 360 kWh; custo = 360·0,9 = R$ 324.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46814",
@@ -3921,7 +4134,8 @@
   ],
   "correta": 3,
   "explicacao": "Energia = 0,5·24·30 = 360 kWh; custo = 360·0,7 = R$ 252.",
-  "imagem": "imagens/PET-q46814.png"
+  "imagem": "imagens/PET-q46814.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46815",
@@ -3939,7 +4153,8 @@
    "336,6 reais"
   ],
   "correta": 4,
-  "explicacao": "Energia = 2,2·6·30 = 396 kWh; custo = 396·0,85 = R$ 336,6."
+  "explicacao": "Energia = 2,2·6·30 = 396 kWh; custo = 396·0,85 = R$ 336,6.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46816",
@@ -3957,7 +4172,8 @@
    "120 reais"
   ],
   "correta": 0,
-  "explicacao": "Energia = 1·10·30 = 300 kWh; custo = 300·0,8 = R$ 240."
+  "explicacao": "Energia = 1·10·30 = 300 kWh; custo = 300·0,8 = R$ 240.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46817",
@@ -3976,7 +4192,8 @@
   ],
   "correta": 1,
   "explicacao": "XL = 2πfL = 2π·60·0,1 ≈ 37,7 Ω.",
-  "imagem": "imagens/PET-q46817.png"
+  "imagem": "imagens/PET-q46817.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46818",
@@ -3994,7 +4211,8 @@
    "15,1 Ω"
   ],
   "correta": 2,
-  "explicacao": "XL = 2πfL = 2π·60·0,05 ≈ 18,8 Ω."
+  "explicacao": "XL = 2πfL = 2π·60·0,05 ≈ 18,8 Ω.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46819",
@@ -4012,7 +4230,8 @@
    "33,2 Ω"
   ],
   "correta": 3,
-  "explicacao": "XC = 1/(2πfC) = 1/(2π·60·100·10⁻⁶) ≈ 26,5 Ω."
+  "explicacao": "XC = 1/(2πfC) = 1/(2π·60·100·10⁻⁶) ≈ 26,5 Ω.",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46820",
@@ -4031,11 +4250,12 @@
   ],
   "correta": 4,
   "explicacao": "XC = 1/(2πfC) = 1/(2π·60·50·10⁻⁶) ≈ 53,1 Ω.",
-  "imagem": "imagens/PET-q46820.png"
+  "imagem": "imagens/PET-q46820.png",
+  "termos": "Circuitos Eletricidade Aplicada"
  },
  {
   "id": "q46821",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Âmbito",
   "concursos": [
    "eletrobras"
@@ -4049,11 +4269,12 @@
    "apenas o trabalho em altura"
   ],
   "correta": 0,
-  "explicacao": "Aplica-se às fases de geração, transmissão, distribuição e consumo, entre outras."
+  "explicacao": "Aplica-se às fases de geração, transmissão, distribuição e consumo, entre outras.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46822",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Aplicabilidade",
   "concursos": [
    "eletrobras"
@@ -4067,11 +4288,12 @@
    "apenas consumo residencial"
   ],
   "correta": 1,
-  "explicacao": "Abrange todo o ciclo da energia elétrica e trabalhos nas proximidades."
+  "explicacao": "Abrange todo o ciclo da energia elétrica e trabalhos nas proximidades.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46823",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Definições",
   "concursos": [
    "eletrobras"
@@ -4086,11 +4308,12 @@
   ],
   "correta": 2,
   "explicacao": "Acima desses limites considera-se alta tensão.",
-  "imagem": "imagens/PET-q46823.png"
+  "imagem": "imagens/PET-q46823.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46824",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Definições",
   "concursos": [
    "eletrobras"
@@ -4104,11 +4327,12 @@
    "380 V em corrente contínua"
   ],
   "correta": 3,
-  "explicacao": "Limites de 50 V CA e 120 V CC."
+  "explicacao": "Limites de 50 V CA e 120 V CC.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46825",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Definições",
   "concursos": [
    "eletrobras"
@@ -4122,11 +4346,12 @@
    "igual ou inferior a 1.000 V em CA ou 1.500 V em CC, acima da extra-baixa"
   ],
   "correta": 4,
-  "explicacao": "Faixa entre extra-baixa e alta tensão."
+  "explicacao": "Faixa entre extra-baixa e alta tensão.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46826",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Profissional qualificado",
   "concursos": [
    "eletrobras"
@@ -4141,11 +4366,12 @@
   ],
   "correta": 0,
   "explicacao": "Exige formação específica comprovada.",
-  "imagem": "imagens/PET-q46826.png"
+  "imagem": "imagens/PET-q46826.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46827",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Profissional habilitado",
   "concursos": [
    "eletrobras"
@@ -4159,11 +4385,12 @@
    "usa todos os EPIs corretamente"
   ],
   "correta": 1,
-  "explicacao": "Qualificação mais registro no conselho profissional."
+  "explicacao": "Qualificação mais registro no conselho profissional.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46828",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Profissional capacitado",
   "concursos": [
    "eletrobras"
@@ -4177,11 +4404,12 @@
    "trabalha sozinho sem supervisão"
   ],
   "correta": 2,
-  "explicacao": "Capacitação supervisionada por profissional habilitado e autorizado."
+  "explicacao": "Capacitação supervisionada por profissional habilitado e autorizado.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46829",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Profissional autorizado",
   "concursos": [
    "eletrobras"
@@ -4196,11 +4424,12 @@
   ],
   "correta": 3,
   "explicacao": "A autorização formal da empresa é indispensável.",
-  "imagem": "imagens/PET-q46829.png"
+  "imagem": "imagens/PET-q46829.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46830",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Autorização",
   "concursos": [
    "eletrobras"
@@ -4214,11 +4443,12 @@
    "formal e constar de sistema de identificação do trabalhador"
   ],
   "correta": 4,
-  "explicacao": "A empresa formaliza e identifica os autorizados."
+  "explicacao": "A empresa formaliza e identifica os autorizados.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46831",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Medidas de controle",
   "concursos": [
    "eletrobras"
@@ -4232,11 +4462,12 @@
    "a sinalização como única medida"
   ],
   "correta": 0,
-  "explicacao": "Desenergizar é a medida prioritária."
+  "explicacao": "Desenergizar é a medida prioritária.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46832",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Medidas de controle",
   "concursos": [
    "eletrobras"
@@ -4251,11 +4482,12 @@
   ],
   "correta": 1,
   "explicacao": "Medidas coletivas alternativas previstas na norma.",
-  "imagem": "imagens/PET-q46832.png"
+  "imagem": "imagens/PET-q46832.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46833",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Desenergização",
   "concursos": [
    "eletrobras"
@@ -4269,11 +4501,12 @@
    "somente retirar os fusíveis"
   ],
   "correta": 2,
-  "explicacao": "É um conjunto sequencial de procedimentos."
+  "explicacao": "É um conjunto sequencial de procedimentos.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46834",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Desenergização",
   "concursos": [
    "eletrobras"
@@ -4287,11 +4520,12 @@
    "retirar a sinalização"
   ],
   "correta": 3,
-  "explicacao": "O aterramento temporário protege contra reenergização acidental/induzida."
+  "explicacao": "O aterramento temporário protege contra reenergização acidental/induzida.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46835",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Desenergização",
   "concursos": [
    "eletrobras"
@@ -4306,11 +4540,12 @@
   ],
   "correta": 4,
   "explicacao": "Sinalização é parte do procedimento de desenergização.",
-  "imagem": "imagens/PET-q46835.png"
+  "imagem": "imagens/PET-q46835.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46836",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Bloqueio",
   "concursos": [
    "eletrobras"
@@ -4324,11 +4559,12 @@
    "retirada do EPI do operador"
   ],
   "correta": 0,
-  "explicacao": "Bloqueio e etiquetagem (lockout/tagout) evitam religamento indevido."
+  "explicacao": "Bloqueio e etiquetagem (lockout/tagout) evitam religamento indevido.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46837",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ausência de tensão",
   "concursos": [
    "eletrobras"
@@ -4342,11 +4578,12 @@
    "apenas consultando o diagrama unifilar"
   ],
   "correta": 1,
-  "explicacao": "Detector apropriado à tensão e verificado."
+  "explicacao": "Detector apropriado à tensão e verificado.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46838",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Aterramento temporário",
   "concursos": [
    "eletrobras"
@@ -4361,11 +4598,12 @@
   ],
   "correta": 2,
   "explicacao": "Equipotencializa e protege a equipe.",
-  "imagem": "imagens/PET-q46838.png"
+  "imagem": "imagens/PET-q46838.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46839",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Zona de risco",
   "concursos": [
    "eletrobras"
@@ -4379,11 +4617,12 @@
    "destinada apenas ao estacionamento de veículos"
   ],
   "correta": 3,
-  "explicacao": "Acesso restrito e controlado."
+  "explicacao": "Acesso restrito e controlado.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46840",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Zona controlada",
   "concursos": [
    "eletrobras"
@@ -4397,11 +4636,12 @@
    "não segregada, acessível a profissionais autorizados e a pessoas advertidas"
   ],
   "correta": 4,
-  "explicacao": "Fica entre a zona livre e a zona de risco."
+  "explicacao": "Fica entre a zona livre e a zona de risco.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46841",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Zona livre",
   "concursos": [
    "eletrobras"
@@ -4416,11 +4656,12 @@
   ],
   "correta": 0,
   "explicacao": "Área segura quanto à aproximação elétrica.",
-  "imagem": "imagens/PET-q46841.png"
+  "imagem": "imagens/PET-q46841.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46842",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Trabalho em proximidade",
   "concursos": [
    "eletrobras"
@@ -4434,11 +4675,12 @@
    "dentro da zona de risco com contato direto"
   ],
   "correta": 1,
-  "explicacao": "Exige planejamento e medidas de controle."
+  "explicacao": "Exige planejamento e medidas de controle.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46843",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "EPI",
   "concursos": [
    "eletrobras"
@@ -4452,11 +4694,12 @@
    "dispensa de capacete em subestações"
   ],
   "correta": 2,
-  "explicacao": "Vestimenta deve proteger contra arco elétrico e choque."
+  "explicacao": "Vestimenta deve proteger contra arco elétrico e choque.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46844",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "EPI",
   "concursos": [
    "eletrobras"
@@ -4471,11 +4714,12 @@
   ],
   "correta": 3,
   "explicacao": "Adornos podem conduzir corrente e prender-se em equipamentos.",
-  "imagem": "imagens/PET-q46844.png"
+  "imagem": "imagens/PET-q46844.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46845",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "EPC",
   "concursos": [
    "eletrobras"
@@ -4489,11 +4733,12 @@
    "barreiras, invólucros, obstáculos, sinalização e aterramento temporário"
   ],
   "correta": 4,
-  "explicacao": "Protegem o conjunto dos trabalhadores no local."
+  "explicacao": "Protegem o conjunto dos trabalhadores no local.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46846",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ferramentas",
   "concursos": [
    "eletrobras"
@@ -4507,11 +4752,12 @@
    "sempre metálicas sem isolamento"
   ],
   "correta": 0,
-  "explicacao": "Isolação compatível com o nível de tensão."
+  "explicacao": "Isolação compatível com o nível de tensão.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46847",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Escadas",
   "concursos": [
    "eletrobras"
@@ -4526,11 +4772,12 @@
   ],
   "correta": 1,
   "explicacao": "Evitar caminho condutor para o trabalhador.",
-  "imagem": "imagens/PET-q46847.png"
+  "imagem": "imagens/PET-q46847.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46848",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Treinamento",
   "concursos": [
    "eletrobras"
@@ -4544,11 +4791,12 @@
    "20 horas"
   ],
   "correta": 2,
-  "explicacao": "Curso básico de 40 h."
+  "explicacao": "Curso básico de 40 h.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46849",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Treinamento",
   "concursos": [
    "eletrobras"
@@ -4562,11 +4810,12 @@
    "200 horas"
   ],
   "correta": 3,
-  "explicacao": "Complementar do Sistema Elétrico de Potência: 40 h."
+  "explicacao": "Complementar do Sistema Elétrico de Potência: 40 h.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46850",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Treinamento",
   "concursos": [
    "eletrobras"
@@ -4581,11 +4830,12 @@
   ],
   "correta": 4,
   "explicacao": "Reciclagem periódica e nas mudanças previstas.",
-  "imagem": "imagens/PET-q46850.png"
+  "imagem": "imagens/PET-q46850.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46851",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "SEP",
   "concursos": [
    "eletrobras"
@@ -4599,11 +4849,12 @@
    "Serviço Especial de Proteção"
   ],
   "correta": 0,
-  "explicacao": "Conjunto de instalações de geração, transmissão e distribuição."
+  "explicacao": "Conjunto de instalações de geração, transmissão e distribuição.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46852",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Prontuário",
   "concursos": [
    "eletrobras"
@@ -4617,11 +4868,12 @@
    "500 kW"
   ],
   "correta": 1,
-  "explicacao": "Acima de 75 kW deve-se manter o prontuário."
+  "explicacao": "Acima de 75 kW deve-se manter o prontuário.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46853",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Prontuário",
   "concursos": [
    "eletrobras"
@@ -4636,11 +4888,12 @@
   ],
   "correta": 2,
   "explicacao": "Documentação completa e atualizada da instalação.",
-  "imagem": "imagens/PET-q46853.png"
+  "imagem": "imagens/PET-q46853.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46854",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Diagramas",
   "concursos": [
    "eletrobras"
@@ -4654,11 +4907,12 @@
    "apenas na memória do eletricista"
   ],
   "correta": 3,
-  "explicacao": "Informação confiável para operação e manutenção seguras."
+  "explicacao": "Informação confiável para operação e manutenção seguras.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46855",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Responsabilidades",
   "concursos": [
    "eletrobras"
@@ -4672,11 +4926,12 @@
    "implementar medidas de controle e sistemas preventivos de segurança e saúde no trabalho elétrico"
   ],
   "correta": 4,
-  "explicacao": "Cabe à empresa garantir condições seguras."
+  "explicacao": "Cabe à empresa garantir condições seguras.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46856",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Responsabilidades",
   "concursos": [
    "eletrobras"
@@ -4691,11 +4946,12 @@
   ],
   "correta": 0,
   "explicacao": "Cada um responde por seus atos e omissões.",
-  "imagem": "imagens/PET-q46856.png"
+  "imagem": "imagens/PET-q46856.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46857",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Direito de recusa",
   "concursos": [
    "eletrobras"
@@ -4709,11 +4965,12 @@
    "dispensar a equipe de apoio"
   ],
   "correta": 1,
-  "explicacao": "Direito de recusa previsto na norma."
+  "explicacao": "Direito de recusa previsto na norma.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46858",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Procedimentos",
   "concursos": [
    "eletrobras"
@@ -4727,11 +4984,12 @@
    "apenas a experiência do executante"
   ],
   "correta": 2,
-  "explicacao": "Procedimento escrito, conhecido e cumprido pela equipe."
+  "explicacao": "Procedimento escrito, conhecido e cumprido pela equipe.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46859",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Análise de risco",
   "concursos": [
    "eletrobras"
@@ -4746,11 +5004,12 @@
   ],
   "correta": 3,
   "explicacao": "Identificar perigos e definir controles antes de começar.",
-  "imagem": "imagens/PET-q46859.png"
+  "imagem": "imagens/PET-q46859.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46860",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Ordem de serviço",
   "concursos": [
    "eletrobras"
@@ -4764,11 +5023,12 @@
    "tipo, data, local, responsável e trabalhadores envolvidos"
   ],
   "correta": 4,
-  "explicacao": "Formaliza o planejamento e os responsáveis."
+  "explicacao": "Formaliza o planejamento e os responsáveis.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46861",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Instalações energizadas",
   "concursos": [
    "eletrobras"
@@ -4782,11 +5042,12 @@
    "sem treinamento complementar do SEP"
   ],
   "correta": 0,
-  "explicacao": "Exigência máxima de qualificação e controle."
+  "explicacao": "Exigência máxima de qualificação e controle.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46862",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Comunicação",
   "concursos": [
    "eletrobras"
@@ -4801,11 +5062,12 @@
   ],
   "correta": 1,
   "explicacao": "Coordenação com a operação do sistema.",
-  "imagem": "imagens/PET-q46862.png"
+  "imagem": "imagens/PET-q46862.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46863",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Método ao potencial",
   "concursos": [
    "eletrobras"
@@ -4819,11 +5081,12 @@
    "trabalha sem qualquer isolamento"
   ],
   "correta": 2,
-  "explicacao": "Equipotencialização com o condutor e isolamento do restante."
+  "explicacao": "Equipotencialização com o condutor e isolamento do restante.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46864",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Método a distância",
   "concursos": [
    "eletrobras"
@@ -4837,11 +5100,12 @@
    "trabalha sem luvas isolantes"
   ],
   "correta": 3,
-  "explicacao": "Ferramentas isolantes mantêm o afastamento."
+  "explicacao": "Ferramentas isolantes mantêm o afastamento.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46865",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Arco elétrico",
   "concursos": [
    "eletrobras"
@@ -4856,11 +5120,12 @@
   ],
   "correta": 4,
   "explicacao": "Energia incidente elevada exige vestimenta e distância adequadas.",
-  "imagem": "imagens/PET-q46865.png"
+  "imagem": "imagens/PET-q46865.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46866",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Choque elétrico",
   "concursos": [
    "eletrobras"
@@ -4874,11 +5139,12 @@
    "apenas da cor do condutor"
   ],
   "correta": 0,
-  "explicacao": "Corrente pelo tórax e maior duração agravam o quadro."
+  "explicacao": "Corrente pelo tórax e maior duração agravam o quadro.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46867",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Primeiros socorros",
   "concursos": [
    "eletrobras"
@@ -4892,11 +5158,12 @@
    "jogar água sobre a vítima"
   ],
   "correta": 1,
-  "explicacao": "Não se tornar uma segunda vítima."
+  "explicacao": "Não se tornar uma segunda vítima.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46868",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Sinalização",
   "concursos": [
    "eletrobras"
@@ -4911,11 +5178,12 @@
   ],
   "correta": 2,
   "explicacao": "Comunica riscos e estado dos equipamentos.",
-  "imagem": "imagens/PET-q46868.png"
+  "imagem": "imagens/PET-q46868.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46869",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Incêndio",
   "concursos": [
    "eletrobras"
@@ -4929,11 +5197,12 @@
    "apenas ventilação do local"
   ],
   "correta": 3,
-  "explicacao": "Água conduz eletricidade e agrava o risco."
+  "explicacao": "Água conduz eletricidade e agrava o risco.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46870",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Áreas classificadas",
   "concursos": [
    "eletrobras"
@@ -4947,11 +5216,12 @@
    "adequados e certificados para o tipo de área e substância presente"
   ],
   "correta": 4,
-  "explicacao": "Proteção contra ignição de atmosferas explosivas."
+  "explicacao": "Proteção contra ignição de atmosferas explosivas.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46871",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Proteção contra surtos",
   "concursos": [
    "eletrobras"
@@ -4966,11 +5236,12 @@
   ],
   "correta": 0,
   "explicacao": "Limitam a sobretensão desviando a corrente de surto.",
-  "imagem": "imagens/PET-q46871.png"
+  "imagem": "imagens/PET-q46871.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46872",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "DR",
   "concursos": [
    "eletrobras"
@@ -4984,11 +5255,12 @@
    "curto-circuito entre fases exclusivamente"
   ],
   "correta": 1,
-  "explicacao": "Detecta desequilíbrio entre correntes e desliga rapidamente."
+  "explicacao": "Detecta desequilíbrio entre correntes e desliga rapidamente.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46873",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Aterramento",
   "concursos": [
    "eletrobras"
@@ -5002,11 +5274,12 @@
    "alimentar cargas monofásicas"
   ],
   "correta": 2,
-  "explicacao": "Caminho seguro para corrente de falta."
+  "explicacao": "Caminho seguro para corrente de falta.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46874",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Equipotencialização",
   "concursos": [
    "eletrobras"
@@ -5021,11 +5294,12 @@
   ],
   "correta": 3,
   "explicacao": "Ligações equipotenciais limitam tensões de toque.",
-  "imagem": "imagens/PET-q46874.png"
+  "imagem": "imagens/PET-q46874.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46875",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Inspeção",
   "concursos": [
    "eletrobras"
@@ -5039,11 +5313,12 @@
    "inspecionados e testados periodicamente, conforme procedimentos e normas aplicáveis"
   ],
   "correta": 4,
-  "explicacao": "Ensaios dielétricos periódicos em luvas e bastões, por exemplo."
+  "explicacao": "Ensaios dielétricos periódicos em luvas e bastões, por exemplo.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46876",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Luvas isolantes",
   "concursos": [
    "eletrobras"
@@ -5057,11 +5332,12 @@
    "usadas mesmo com furos visíveis"
   ],
   "correta": 0,
-  "explicacao": "Classe de tensão e integridade são essenciais."
+  "explicacao": "Classe de tensão e integridade são essenciais.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46877",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Capacete",
   "concursos": [
    "eletrobras"
@@ -5076,11 +5352,12 @@
   ],
   "correta": 1,
   "explicacao": "Proteção contra impacto e contato elétrico.",
-  "imagem": "imagens/PET-q46877.png"
+  "imagem": "imagens/PET-q46877.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46878",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Projeto",
   "concursos": [
    "eletrobras"
@@ -5094,11 +5371,12 @@
    "apenas a estética do quadro elétrico"
   ],
   "correta": 2,
-  "explicacao": "Segurança desde a concepção da instalação."
+  "explicacao": "Segurança desde a concepção da instalação.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46879",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Construção e montagem",
   "concursos": [
    "eletrobras"
@@ -5112,11 +5390,12 @@
    "somente a experiência dos montadores"
   ],
   "correta": 3,
-  "explicacao": "Execução controlada e conforme projeto."
+  "explicacao": "Execução controlada e conforme projeto.",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46880",
-  "materia": "NR-10 e Segurança em Eletricidade",
+  "materia": "Segurança do Trabalho",
   "assunto": "Manutenção",
   "concursos": [
    "eletrobras"
@@ -5131,7 +5410,8 @@
   ],
   "correta": 4,
   "explicacao": "Planejamento, autorização e registro.",
-  "imagem": "imagens/PET-q46880.png"
+  "imagem": "imagens/PET-q46880.png",
+  "termos": "NR-10 e Segurança em Eletricidade Segurança de Processo e SMS Segurança e Saúde no Trabalho Segurança, SMS e Meio Ambiente"
  },
  {
   "id": "q46881",
@@ -5149,7 +5429,8 @@
    "sem qualquer planejamento"
   ],
   "correta": 0,
-  "explicacao": "Inspeções e trocas programadas por tempo ou uso."
+  "explicacao": "Inspeções e trocas programadas por tempo ou uso.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46882",
@@ -5167,7 +5448,8 @@
    "troca de peças sempre em datas fixas sem inspeção"
   ],
   "correta": 1,
-  "explicacao": "Técnicas como termografia e análise de vibração."
+  "explicacao": "Técnicas como termografia e análise de vibração.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46883",
@@ -5186,7 +5468,8 @@
   ],
   "correta": 2,
   "explicacao": "Pode ser planejada ou emergencial, conforme a falha.",
-  "imagem": "imagens/PET-q46883.png"
+  "imagem": "imagens/PET-q46883.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46884",
@@ -5204,7 +5487,8 @@
    "qualidade do aterramento apenas"
   ],
   "correta": 3,
-  "explicacao": "Aquecimento anormal indica problema em conexões e componentes."
+  "explicacao": "Aquecimento anormal indica problema em conexões e componentes.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46885",
@@ -5222,7 +5506,8 @@
    "condição do isolamento e presença de gases de faltas internas"
   ],
   "correta": 4,
-  "explicacao": "Gases dissolvidos indicam defeitos incipientes."
+  "explicacao": "Gases dissolvidos indicam defeitos incipientes.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46886",
@@ -5241,7 +5526,8 @@
   ],
   "correta": 0,
   "explicacao": "Valores baixos indicam umidade ou degradação do isolamento.",
-  "imagem": "imagens/PET-q46886.png"
+  "imagem": "imagens/PET-q46886.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46887",
@@ -5259,7 +5545,8 @@
    "da ponte de Wheatstone em circuito energizado"
   ],
   "correta": 1,
-  "explicacao": "Método dos três pontos com terrômetro."
+  "explicacao": "Método dos três pontos com terrômetro.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46888",
@@ -5277,7 +5564,8 @@
    "a diferença entre tensão de linha e de fase"
   ],
   "correta": 2,
-  "explicacao": "s = (ns − n)/ns."
+  "explicacao": "s = (ns − n)/ns.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46889",
@@ -5296,7 +5584,8 @@
   ],
   "correta": 3,
   "explicacao": "Por isso usam-se métodos de partida reduzida em motores maiores.",
-  "imagem": "imagens/PET-q46889.png"
+  "imagem": "imagens/PET-q46889.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46890",
@@ -5314,7 +5603,8 @@
    "na ligação estrela, a tensão por enrolamento é menor (Vl/√3)"
   ],
   "correta": 4,
-  "explicacao": "Também reduz o torque de partida."
+  "explicacao": "Também reduz o torque de partida.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46891",
@@ -5332,7 +5622,8 @@
    "trocando a ligação estrela-triângulo mecanicamente"
   ],
   "correta": 0,
-  "explicacao": "Partida suave, com menor esforço mecânico e elétrico."
+  "explicacao": "Partida suave, com menor esforço mecânico e elétrico.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46892",
@@ -5351,7 +5642,8 @@
   ],
   "correta": 1,
   "explicacao": "Simula o aquecimento do motor pela corrente.",
-  "imagem": "imagens/PET-q46892.png"
+  "imagem": "imagens/PET-q46892.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46893",
@@ -5369,7 +5661,8 @@
    "aterrar o motor"
   ],
   "correta": 2,
-  "explicacao": "Comando eletromagnético de cargas como motores."
+  "explicacao": "Comando eletromagnético de cargas como motores.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46894",
@@ -5387,7 +5680,8 @@
    "apenas sinalização luminosa"
   ],
   "correta": 3,
-  "explicacao": "Proteção e seccionamento do circuito do motor."
+  "explicacao": "Proteção e seccionamento do circuito do motor.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46895",
@@ -5406,7 +5700,8 @@
   ],
   "correta": 4,
   "explicacao": "Inspeção e lubrificação adequadas evitam falha do mancal.",
-  "imagem": "imagens/PET-q46895.png"
+  "imagem": "imagens/PET-q46895.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46896",
@@ -5424,7 +5719,8 @@
    "eliminação da vibração em qualquer caso"
   ],
   "correta": 0,
-  "explicacao": "Quantidade e tipo corretos de lubrificante são essenciais."
+  "explicacao": "Quantidade e tipo corretos de lubrificante são essenciais.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46897",
@@ -5442,7 +5738,8 @@
    "eliminação de harmônicos"
   ],
   "correta": 1,
-  "explicacao": "Alinhamento a laser é técnica comum de correção."
+  "explicacao": "Alinhamento a laser é técnica comum de correção.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46898",
@@ -5461,7 +5758,8 @@
   ],
   "correta": 2,
   "explicacao": "Espectro de vibração indica a origem do defeito.",
-  "imagem": "imagens/PET-q46898.png"
+  "imagem": "imagens/PET-q46898.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46899",
@@ -5479,7 +5777,8 @@
    "aterrar o circuito ainda energizado"
   ],
   "correta": 3,
-  "explicacao": "Seccionadora não interrompe corrente de carga/falta."
+  "explicacao": "Seccionadora não interrompe corrente de carga/falta.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46900",
@@ -5497,7 +5796,8 @@
    "retirada de aterramentos temporários, ferramentas e pessoal da área, e normalização das proteções"
   ],
   "correta": 4,
-  "explicacao": "Checklist de normalização evita acidentes e danos."
+  "explicacao": "Checklist de normalização evita acidentes e danos.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46901",
@@ -5516,7 +5816,8 @@
   ],
   "correta": 0,
   "explicacao": "Diferenças geram correntes circulantes e má divisão de carga.",
-  "imagem": "imagens/PET-q46901.png"
+  "imagem": "imagens/PET-q46901.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46902",
@@ -5534,7 +5835,8 @@
    "apenas pela ordem de ligação"
   ],
   "correta": 1,
-  "explicacao": "Menor impedância relativa assume maior parcela da carga."
+  "explicacao": "Menor impedância relativa assume maior parcela da carga.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46903",
@@ -5552,7 +5854,8 @@
    "lubrificar os contatos móveis"
   ],
   "correta": 2,
-  "explicacao": "Exige controle de vazamentos por ser gás de efeito estufa potente."
+  "explicacao": "Exige controle de vazamentos por ser gás de efeito estufa potente.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46904",
@@ -5571,7 +5874,8 @@
   ],
   "correta": 3,
   "explicacao": "Compactos e com baixa manutenção dos contatos.",
-  "imagem": "imagens/PET-q46904.png"
+  "imagem": "imagens/PET-q46904.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46905",
@@ -5589,7 +5893,8 @@
    "verificação de tensão, nível e densidade do eletrólito (quando aplicável) e limpeza dos terminais"
   ],
   "correta": 4,
-  "explicacao": "Garante autonomia do sistema de corrente contínua."
+  "explicacao": "Garante autonomia do sistema de corrente contínua.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46906",
@@ -5607,7 +5912,8 @@
    "eleva a tensão de transmissão"
   ],
   "correta": 0,
-  "explicacao": "Flutuação e carga de equalização conforme o tipo de bateria."
+  "explicacao": "Flutuação e carga de equalização conforme o tipo de bateria.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46907",
@@ -5626,7 +5932,8 @@
   ],
   "correta": 1,
   "explicacao": "Baterias e inversor mantêm a alimentação.",
-  "imagem": "imagens/PET-q46907.png"
+  "imagem": "imagens/PET-q46907.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46908",
@@ -5644,7 +5951,8 @@
    "é usado somente em circuitos de potência"
   ],
   "correta": 2,
-  "explicacao": "NA = aberto em repouso; NF = fechado em repouso."
+  "explicacao": "NA = aberto em repouso; NF = fechado em repouso.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46909",
@@ -5662,7 +5970,8 @@
    "permitir acesso livre ao pátio"
   ],
   "correta": 3,
-  "explicacao": "Segurança operacional por lógica mecânica/elétrica."
+  "explicacao": "Segurança operacional por lógica mecânica/elétrica.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46910",
@@ -5681,7 +5990,8 @@
   ],
   "correta": 4,
   "explicacao": "Supervisão e aquisição de dados em tempo real.",
-  "imagem": "imagens/PET-q46910.png"
+  "imagem": "imagens/PET-q46910.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46911",
@@ -5699,7 +6009,8 @@
    "dispensar a manutenção preventiva"
   ],
   "correta": 0,
-  "explicacao": "Fundamental para investigação de ocorrências."
+  "explicacao": "Fundamental para investigação de ocorrências.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46912",
@@ -5717,7 +6028,8 @@
    "ajustados pelo próprio usuário sem padrão"
   ],
   "correta": 1,
-  "explicacao": "Medição confiável exige calibração."
+  "explicacao": "Medição confiável exige calibração.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46913",
@@ -5736,7 +6048,8 @@
   ],
   "correta": 2,
   "explicacao": "Torque insuficiente ou excessivo causa problemas.",
-  "imagem": "imagens/PET-q46913.png"
+  "imagem": "imagens/PET-q46913.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46914",
@@ -5754,7 +6067,8 @@
    "aperto excessivo sem limite"
   ],
   "correta": 3,
-  "explicacao": "Metais dissimilares geram corrosão galvânica."
+  "explicacao": "Metais dissimilares geram corrosão galvânica.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46915",
@@ -5772,7 +6086,8 @@
    "correntes de fuga e descargas superficiais (flashover)"
   ],
   "correta": 4,
-  "explicacao": "Contaminação reduz a suportabilidade do isolamento."
+  "explicacao": "Contaminação reduz a suportabilidade do isolamento.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46916",
@@ -5791,7 +6106,8 @@
   ],
   "correta": 0,
   "explicacao": "Organiza e registra as intervenções.",
-  "imagem": "imagens/PET-q46916.png"
+  "imagem": "imagens/PET-q46916.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46917",
@@ -5809,7 +6125,8 @@
    "a vida útil garantida pelo fabricante em qualquer condição"
   ],
   "correta": 1,
-  "explicacao": "Indicador de confiabilidade."
+  "explicacao": "Indicador de confiabilidade.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46918",
@@ -5827,7 +6144,8 @@
    "o tempo médio entre falhas"
   ],
   "correta": 2,
-  "explicacao": "Indicador de manutenibilidade."
+  "explicacao": "Indicador de manutenibilidade.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46919",
@@ -5846,7 +6164,8 @@
   ],
   "correta": 3,
   "explicacao": "Disponibilidade ≈ MTBF/(MTBF+MTTR).",
-  "imagem": "imagens/PET-q46919.png"
+  "imagem": "imagens/PET-q46919.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46920",
@@ -5864,7 +6183,8 @@
    "aguardar a parada completa e dissipar energias armazenadas (mecânica, pneumática, hidráulica)"
   ],
   "correta": 4,
-  "explicacao": "Energias residuais também causam acidentes."
+  "explicacao": "Energias residuais também causam acidentes.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46921",
@@ -5882,7 +6202,8 @@
    "7.200 rpm"
   ],
   "correta": 0,
-  "explicacao": "ns = 120·60/2 = 3.600 rpm."
+  "explicacao": "ns = 120·60/2 = 3.600 rpm.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46922",
@@ -5901,7 +6222,8 @@
   ],
   "correta": 1,
   "explicacao": "ns = 120·60/4 = 1.800 rpm.",
-  "imagem": "imagens/PET-q46922.png"
+  "imagem": "imagens/PET-q46922.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46923",
@@ -5919,7 +6241,8 @@
    "1.500 rpm"
   ],
   "correta": 2,
-  "explicacao": "ns = 120·60/6 = 1.200 rpm."
+  "explicacao": "ns = 120·60/6 = 1.200 rpm.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46924",
@@ -5937,7 +6260,8 @@
    "450 rpm"
   ],
   "correta": 3,
-  "explicacao": "ns = 120·60/8 = 900 rpm."
+  "explicacao": "ns = 120·60/8 = 900 rpm.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46925",
@@ -5956,7 +6280,8 @@
   ],
   "correta": 4,
   "explicacao": "ns = 120·60/2 = 3.600 rpm.",
-  "imagem": "imagens/PET-q46925.png"
+  "imagem": "imagens/PET-q46925.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46926",
@@ -5974,7 +6299,8 @@
    "1.440 rpm"
   ],
   "correta": 0,
-  "explicacao": "ns = 120·60/4 = 1.800 rpm."
+  "explicacao": "ns = 120·60/4 = 1.800 rpm.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46927",
@@ -5992,7 +6318,8 @@
    "1.500 rpm"
   ],
   "correta": 1,
-  "explicacao": "ns = 120·60/6 = 1.200 rpm."
+  "explicacao": "ns = 120·60/6 = 1.200 rpm.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46928",
@@ -6011,7 +6338,8 @@
   ],
   "correta": 2,
   "explicacao": "ns = 120·60/12 = 600 rpm.",
-  "imagem": "imagens/PET-q46928.png"
+  "imagem": "imagens/PET-q46928.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46929",
@@ -6029,7 +6357,8 @@
    "3.600 rpm"
   ],
   "correta": 3,
-  "explicacao": "ns = 120·60/4 = 1.800 rpm."
+  "explicacao": "ns = 120·60/4 = 1.800 rpm.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46930",
@@ -6047,7 +6376,8 @@
    "1.200 rpm"
   ],
   "correta": 4,
-  "explicacao": "ns = 120·60/6 = 1.200 rpm."
+  "explicacao": "ns = 120·60/6 = 1.200 rpm.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46931",
@@ -6066,7 +6396,8 @@
   ],
   "correta": 0,
   "explicacao": "ns = 120·60/8 = 900 rpm.",
-  "imagem": "imagens/PET-q46931.png"
+  "imagem": "imagens/PET-q46931.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46932",
@@ -6084,7 +6415,8 @@
    "1.800 rpm"
   ],
   "correta": 1,
-  "explicacao": "ns = 120·60/2 = 3.600 rpm."
+  "explicacao": "ns = 120·60/2 = 3.600 rpm.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46933",
@@ -6102,7 +6434,8 @@
    "10 %"
   ],
   "correta": 2,
-  "explicacao": "s = (1800−1710)/1800·100 = 5%."
+  "explicacao": "s = (1800−1710)/1800·100 = 5%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46934",
@@ -6121,7 +6454,8 @@
   ],
   "correta": 3,
   "explicacao": "s = (3600−3420)/3600·100 = 5%.",
-  "imagem": "imagens/PET-q46934.png"
+  "imagem": "imagens/PET-q46934.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46935",
@@ -6139,7 +6473,8 @@
    "5 %"
   ],
   "correta": 4,
-  "explicacao": "s = (1200−1140)/1200·100 = 5%."
+  "explicacao": "s = (1200−1140)/1200·100 = 5%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46936",
@@ -6157,7 +6492,8 @@
    "2,5 %"
   ],
   "correta": 0,
-  "explicacao": "s = (900−855)/900·100 = 5%."
+  "explicacao": "s = (900−855)/900·100 = 5%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46937",
@@ -6176,7 +6512,8 @@
   ],
   "correta": 1,
   "explicacao": "s = (1800−1755)/1800·100 = 2,5%.",
-  "imagem": "imagens/PET-q46937.png"
+  "imagem": "imagens/PET-q46937.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46938",
@@ -6194,7 +6531,8 @@
    "2 %"
   ],
   "correta": 2,
-  "explicacao": "s = (3600−3510)/3600·100 = 2,5%."
+  "explicacao": "s = (3600−3510)/3600·100 = 2,5%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46939",
@@ -6212,7 +6550,8 @@
    "3,1 %"
   ],
   "correta": 3,
-  "explicacao": "s = (1200−1170)/1200·100 = 2,5%."
+  "explicacao": "s = (1200−1170)/1200·100 = 2,5%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46940",
@@ -6231,7 +6570,8 @@
   ],
   "correta": 4,
   "explicacao": "s = (900−870)/900·100 = 3,3%.",
-  "imagem": "imagens/PET-q46940.png"
+  "imagem": "imagens/PET-q46940.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46941",
@@ -6249,7 +6589,8 @@
    "8 %"
   ],
   "correta": 0,
-  "explicacao": "s = (1800−1728)/1800·100 = 4%."
+  "explicacao": "s = (1800−1728)/1800·100 = 4%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46942",
@@ -6267,7 +6608,8 @@
    "3,2 %"
   ],
   "correta": 1,
-  "explicacao": "s = (3600−3456)/3600·100 = 4%."
+  "explicacao": "s = (3600−3456)/3600·100 = 4%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46943",
@@ -6286,7 +6628,8 @@
   ],
   "correta": 2,
   "explicacao": "s = (1200−1152)/1200·100 = 4%.",
-  "imagem": "imagens/PET-q46943.png"
+  "imagem": "imagens/PET-q46943.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46944",
@@ -6304,7 +6647,8 @@
    "2,5 %"
   ],
   "correta": 3,
-  "explicacao": "s = (600−570)/600·100 = 5%."
+  "explicacao": "s = (600−570)/600·100 = 5%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46945",
@@ -6322,7 +6666,8 @@
    "90 %"
   ],
   "correta": 4,
-  "explicacao": "Disponibilidade = 900/(900+100)·100 ≈ 90%."
+  "explicacao": "Disponibilidade = 900/(900+100)·100 ≈ 90%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46946",
@@ -6341,7 +6686,8 @@
   ],
   "correta": 0,
   "explicacao": "Disponibilidade = 1900/(1900+100)·100 ≈ 95%.",
-  "imagem": "imagens/PET-q46946.png"
+  "imagem": "imagens/PET-q46946.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46947",
@@ -6359,7 +6705,8 @@
    "122,5 %"
   ],
   "correta": 1,
-  "explicacao": "Disponibilidade = 490/(490+10)·100 ≈ 98%."
+  "explicacao": "Disponibilidade = 490/(490+10)·100 ≈ 98%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46948",
@@ -6377,7 +6724,8 @@
    "49,5 %"
   ],
   "correta": 2,
-  "explicacao": "Disponibilidade = 990/(990+10)·100 ≈ 99%."
+  "explicacao": "Disponibilidade = 990/(990+10)·100 ≈ 99%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46949",
@@ -6396,7 +6744,8 @@
   ],
   "correta": 3,
   "explicacao": "Disponibilidade = 800/(800+200)·100 ≈ 80%.",
-  "imagem": "imagens/PET-q46949.png"
+  "imagem": "imagens/PET-q46949.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46950",
@@ -6414,7 +6763,8 @@
    "90 %"
   ],
   "correta": 4,
-  "explicacao": "Disponibilidade = 450/(450+50)·100 ≈ 90%."
+  "explicacao": "Disponibilidade = 450/(450+50)·100 ≈ 90%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46951",
@@ -6432,7 +6782,8 @@
    "112,5 %"
   ],
   "correta": 0,
-  "explicacao": "Disponibilidade = 1800/(1800+200)·100 ≈ 90%."
+  "explicacao": "Disponibilidade = 1800/(1800+200)·100 ≈ 90%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46952",
@@ -6451,7 +6802,8 @@
   ],
   "correta": 1,
   "explicacao": "Disponibilidade = 950/(950+50)·100 ≈ 95%.",
-  "imagem": "imagens/PET-q46952.png"
+  "imagem": "imagens/PET-q46952.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46953",
@@ -6469,7 +6821,8 @@
    "140 %"
   ],
   "correta": 2,
-  "explicacao": "Disponibilidade = 700/(700+300)·100 ≈ 70%."
+  "explicacao": "Disponibilidade = 700/(700+300)·100 ≈ 70%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46954",
@@ -6487,7 +6840,8 @@
    "76,8 %"
   ],
   "correta": 3,
-  "explicacao": "Disponibilidade = 2400/(2400+100)·100 ≈ 96%."
+  "explicacao": "Disponibilidade = 2400/(2400+100)·100 ≈ 96%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46955",
@@ -6506,7 +6860,8 @@
   ],
   "correta": 4,
   "explicacao": "Disponibilidade = 360/(360+40)·100 ≈ 90%.",
-  "imagem": "imagens/PET-q46955.png"
+  "imagem": "imagens/PET-q46955.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46956",
@@ -6524,7 +6879,8 @@
    "40 %"
   ],
   "correta": 0,
-  "explicacao": "Disponibilidade = 1200/(1200+300)·100 ≈ 80%."
+  "explicacao": "Disponibilidade = 1200/(1200+300)·100 ≈ 80%.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46957",
@@ -6542,7 +6898,8 @@
    "50,4 kW"
   ],
   "correta": 1,
-  "explicacao": "P_eixo = √3·380·50·0,85·0,9 ≈ 25,2 kW."
+  "explicacao": "P_eixo = √3·380·50·0,85·0,9 ≈ 25,2 kW.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46958",
@@ -6561,7 +6918,8 @@
   ],
   "correta": 2,
   "explicacao": "P_eixo = √3·220·30·0,82·0,88 ≈ 8,2 kW.",
-  "imagem": "imagens/PET-q46958.png"
+  "imagem": "imagens/PET-q46958.png",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46959",
@@ -6579,7 +6937,8 @@
    "61 kW"
   ],
   "correta": 3,
-  "explicacao": "P_eixo = √3·440·80·0,87·0,92 ≈ 48,8 kW."
+  "explicacao": "P_eixo = √3·440·80·0,87·0,92 ≈ 48,8 kW.",
+  "termos": "Manutenção Operação"
  },
  {
   "id": "q46960",
@@ -6597,6 +6956,7 @@
    "51,5 kW"
   ],
   "correta": 4,
-  "explicacao": "P_eixo = √3·380·100·0,86·0,91 ≈ 51,5 kW."
+  "explicacao": "P_eixo = √3·380·100·0,86·0,91 ≈ 51,5 kW.",
+  "termos": "Manutenção Operação"
  }
 ]

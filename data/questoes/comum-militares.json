@@ -18,7 +18,8 @@
   ],
   "correta": 3,
   "explicacao": "Substituindo x = 2: f(2) = 1.2^2 - 2.2 + 1 = 1.",
-  "imagem": "imagens/MIL-q44001.png"
+  "imagem": "imagens/MIL-q44001.png",
+  "termos": ""
  },
  {
   "id": "q44002",
@@ -38,7 +39,8 @@
    "12"
   ],
   "correta": 4,
-  "explicacao": "Substituindo x = 3: f(3) = 2.3^2 - 3.3 + 3 = 12."
+  "explicacao": "Substituindo x = 3: f(3) = 2.3^2 - 3.3 + 3 = 12.",
+  "termos": ""
  },
  {
   "id": "q44003",
@@ -58,7 +60,8 @@
    "29"
   ],
   "correta": 0,
-  "explicacao": "Substituindo x = 4: f(4) = 3.4^2 - 4.4 + 5 = 37."
+  "explicacao": "Substituindo x = 4: f(4) = 3.4^2 - 4.4 + 5 = 37.",
+  "termos": ""
  },
  {
   "id": "q44004",
@@ -79,7 +82,8 @@
   ],
   "correta": 3,
   "explicacao": "Substituindo x = 5: f(5) = 1.5^2 - 5.5 + 7 = 7.",
-  "imagem": "imagens/MIL-q44004.png"
+  "imagem": "imagens/MIL-q44004.png",
+  "termos": ""
  },
  {
   "id": "q44005",
@@ -99,7 +103,8 @@
    "5"
   ],
   "correta": 4,
-  "explicacao": "Substituindo x = 2: f(2) = 2.2^2 - 6.2 + 9 = 5."
+  "explicacao": "Substituindo x = 2: f(2) = 2.2^2 - 6.2 + 9 = 5.",
+  "termos": ""
  },
  {
   "id": "q44006",
@@ -119,7 +124,8 @@
    "9"
   ],
   "correta": 2,
-  "explicacao": "Substituindo x = 3: f(3) = 3.3^2 - 7.3 + 11 = 17."
+  "explicacao": "Substituindo x = 3: f(3) = 3.3^2 - 7.3 + 11 = 17.",
+  "termos": ""
  },
  {
   "id": "q44007",
@@ -140,7 +146,8 @@
   ],
   "correta": 2,
   "explicacao": "Substituindo x = 4: f(4) = 1.4^2 - 8.4 + 13 = -3.",
-  "imagem": "imagens/MIL-q44007.png"
+  "imagem": "imagens/MIL-q44007.png",
+  "termos": ""
  },
  {
   "id": "q44008",
@@ -160,7 +167,8 @@
    "14"
   ],
   "correta": 1,
-  "explicacao": "Substituindo x = 5: f(5) = 2.5^2 - 9.5 + 15 = 20."
+  "explicacao": "Substituindo x = 5: f(5) = 2.5^2 - 9.5 + 15 = 20.",
+  "termos": ""
  },
  {
   "id": "q44009",
@@ -180,7 +188,8 @@
    "1"
   ],
   "correta": 1,
-  "explicacao": "Substituindo x = 2: f(2) = 3.2^2 - 10.2 + 17 = 9."
+  "explicacao": "Substituindo x = 2: f(2) = 3.2^2 - 10.2 + 17 = 9.",
+  "termos": ""
  },
  {
   "id": "q44010",
@@ -201,12 +210,13 @@
   ],
   "correta": 0,
   "explicacao": "Substituindo x = 3: f(3) = 1.3^2 - 11.3 + 19 = -5.",
-  "imagem": "imagens/MIL-q44010.png"
+  "imagem": "imagens/MIL-q44010.png",
+  "termos": ""
  },
  {
   "id": "q44011",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -221,12 +231,13 @@
    "13"
   ],
   "correta": 2,
-  "explicacao": "a_n = a_1 + (n-1)r = 3 + 7.2 = 17."
+  "explicacao": "a_n = a_1 + (n-1)r = 3 + 7.2 = 17.",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44012",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -241,12 +252,13 @@
    "153"
   ],
   "correta": 4,
-  "explicacao": "O 9º termo é 29; S = n(a_1+a_n)/2 = 9(5+29)/2 = 153."
+  "explicacao": "O 9º termo é 29; S = n(a_1+a_n)/2 = 9(5+29)/2 = 153.",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44013",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -262,12 +274,13 @@
   ],
   "correta": 3,
   "explicacao": "a_n = a_1 + (n-1)r = 7 + 9.4 = 43.",
-  "imagem": "imagens/MIL-q44013.png"
+  "imagem": "imagens/MIL-q44013.png",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44014",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -282,12 +295,13 @@
    "352"
   ],
   "correta": 3,
-  "explicacao": "O 11º termo é 59; S = n(a_1+a_n)/2 = 11(9+59)/2 = 374."
+  "explicacao": "O 11º termo é 59; S = n(a_1+a_n)/2 = 11(9+59)/2 = 374.",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44015",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -302,12 +316,13 @@
    "65"
   ],
   "correta": 1,
-  "explicacao": "a_n = a_1 + (n-1)r = 11 + 11.6 = 77."
+  "explicacao": "a_n = a_1 + (n-1)r = 11 + 11.6 = 77.",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44016",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -323,12 +338,13 @@
   ],
   "correta": 1,
   "explicacao": "O 13º termo é 37; S = n(a_1+a_n)/2 = 13(13+37)/2 = 325.",
-  "imagem": "imagens/MIL-q44016.png"
+  "imagem": "imagens/MIL-q44016.png",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44017",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -343,12 +359,13 @@
    "48"
   ],
   "correta": 1,
-  "explicacao": "a_n = a_1 + (n-1)r = 15 + 13.3 = 54."
+  "explicacao": "a_n = a_1 + (n-1)r = 15 + 13.3 = 54.",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44018",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -363,12 +380,13 @@
    "675"
   ],
   "correta": 4,
-  "explicacao": "O 15º termo é 73; S = n(a_1+a_n)/2 = 15(17+73)/2 = 675."
+  "explicacao": "O 15º termo é 73; S = n(a_1+a_n)/2 = 15(17+73)/2 = 675.",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44019",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -384,12 +402,13 @@
   ],
   "correta": 0,
   "explicacao": "a_n = a_1 + (n-1)r = 19 + 15.5 = 94.",
-  "imagem": "imagens/MIL-q44019.png"
+  "imagem": "imagens/MIL-q44019.png",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44020",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -404,12 +423,13 @@
    "1173"
   ],
   "correta": 4,
-  "explicacao": "O 17º termo é 117; S = n(a_1+a_n)/2 = 17(21+117)/2 = 1173."
+  "explicacao": "O 17º termo é 117; S = n(a_1+a_n)/2 = 17(21+117)/2 = 1173.",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44021",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -424,12 +444,13 @@
    "0"
   ],
   "correta": 2,
-  "explicacao": "a_n = a_1.q^(n-1) = 2.2^3 = 16."
+  "explicacao": "a_n = a_1.q^(n-1) = 2.2^3 = 16.",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44022",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -445,12 +466,13 @@
   ],
   "correta": 0,
   "explicacao": "a_n = a_1.q^(n-1) = 3.3^4 = 243.",
-  "imagem": "imagens/MIL-q44022.png"
+  "imagem": "imagens/MIL-q44022.png",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44023",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -465,12 +487,13 @@
    "0"
   ],
   "correta": 3,
-  "explicacao": "a_n = a_1.q^(n-1) = 4.2^5 = 128."
+  "explicacao": "a_n = a_1.q^(n-1) = 4.2^5 = 128.",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44024",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -485,12 +508,13 @@
    "1215"
   ],
   "correta": 0,
-  "explicacao": "a_n = a_1.q^(n-1) = 5.3^6 = 3645."
+  "explicacao": "a_n = a_1.q^(n-1) = 5.3^6 = 3645.",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44025",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -506,12 +530,13 @@
   ],
   "correta": 3,
   "explicacao": "a_n = a_1.q^(n-1) = 6.2^3 = 48.",
-  "imagem": "imagens/MIL-q44025.png"
+  "imagem": "imagens/MIL-q44025.png",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44026",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -526,12 +551,13 @@
    "189"
   ],
   "correta": 2,
-  "explicacao": "a_n = a_1.q^(n-1) = 7.3^4 = 567."
+  "explicacao": "a_n = a_1.q^(n-1) = 7.3^4 = 567.",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44027",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -546,12 +572,13 @@
    "0"
   ],
   "correta": 2,
-  "explicacao": "a_n = a_1.q^(n-1) = 8.2^5 = 256."
+  "explicacao": "a_n = a_1.q^(n-1) = 8.2^5 = 256.",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44028",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -567,12 +594,13 @@
   ],
   "correta": 0,
   "explicacao": "a_n = a_1.q^(n-1) = 9.3^6 = 6561.",
-  "imagem": "imagens/MIL-q44028.png"
+  "imagem": "imagens/MIL-q44028.png",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44029",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -587,12 +615,13 @@
    "80"
   ],
   "correta": 4,
-  "explicacao": "a_n = a_1.q^(n-1) = 10.2^3 = 80."
+  "explicacao": "a_n = a_1.q^(n-1) = 10.2^3 = 80.",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44030",
   "materia": "Matemática",
-  "assunto": "Progressões",
+  "assunto": "Sequências e progressões",
   "concursos": [
    "afa",
    "aman",
@@ -607,7 +636,8 @@
    "297"
   ],
   "correta": 2,
-  "explicacao": "a_n = a_1.q^(n-1) = 11.3^4 = 891."
+  "explicacao": "a_n = a_1.q^(n-1) = 11.3^4 = 891.",
+  "termos": "Progressões Sequências Sequências Numéricas e Progressões"
  },
  {
   "id": "q44031",
@@ -628,7 +658,8 @@
   ],
   "correta": 4,
   "explicacao": "log_2(8) = 3 e log_3(9) = 2; a soma é 5.",
-  "imagem": "imagens/MIL-q44031.png"
+  "imagem": "imagens/MIL-q44031.png",
+  "termos": ""
  },
  {
   "id": "q44032",
@@ -648,7 +679,8 @@
    "7"
   ],
   "correta": 4,
-  "explicacao": "log_2(16) = 4 e log_3(27) = 3; a soma é 7."
+  "explicacao": "log_2(16) = 4 e log_3(27) = 3; a soma é 7.",
+  "termos": ""
  },
  {
   "id": "q44033",
@@ -668,7 +700,8 @@
    "7"
   ],
   "correta": 0,
-  "explicacao": "log_2(32) = 5 e log_3(81) = 4; a soma é 9."
+  "explicacao": "log_2(32) = 5 e log_3(81) = 4; a soma é 9.",
+  "termos": ""
  },
  {
   "id": "q44034",
@@ -689,7 +722,8 @@
   ],
   "correta": 3,
   "explicacao": "log_2(64) = 6 e log_3(243) = 5; a soma é 11.",
-  "imagem": "imagens/MIL-q44034.png"
+  "imagem": "imagens/MIL-q44034.png",
+  "termos": ""
  },
  {
   "id": "q44035",
@@ -709,7 +743,8 @@
    "7"
   ],
   "correta": 1,
-  "explicacao": "log_2(128) = 7 e log_3(9) = 2; a soma é 9."
+  "explicacao": "log_2(128) = 7 e log_3(9) = 2; a soma é 9.",
+  "termos": ""
  },
  {
   "id": "q44036",
@@ -729,7 +764,8 @@
    "9"
   ],
   "correta": 2,
-  "explicacao": "log_2(256) = 8 e log_3(27) = 3; a soma é 11."
+  "explicacao": "log_2(256) = 8 e log_3(27) = 3; a soma é 11.",
+  "termos": ""
  },
  {
   "id": "q44037",
@@ -750,7 +786,8 @@
   ],
   "correta": 3,
   "explicacao": "log_2(512) = 9 e log_3(81) = 4; a soma é 13.",
-  "imagem": "imagens/MIL-q44037.png"
+  "imagem": "imagens/MIL-q44037.png",
+  "termos": ""
  },
  {
   "id": "q44038",
@@ -770,7 +807,8 @@
    "15"
   ],
   "correta": 4,
-  "explicacao": "log_2(1024) = 10 e log_3(243) = 5; a soma é 15."
+  "explicacao": "log_2(1024) = 10 e log_3(243) = 5; a soma é 15.",
+  "termos": ""
  },
  {
   "id": "q44039",
@@ -790,7 +828,8 @@
    "11"
   ],
   "correta": 2,
-  "explicacao": "log_2(2048) = 11 e log_3(9) = 2; a soma é 13."
+  "explicacao": "log_2(2048) = 11 e log_3(9) = 2; a soma é 13.",
+  "termos": ""
  },
  {
   "id": "q44040",
@@ -811,7 +850,8 @@
   ],
   "correta": 4,
   "explicacao": "log_2(4096) = 12 e log_3(27) = 3; a soma é 15.",
-  "imagem": "imagens/MIL-q44040.png"
+  "imagem": "imagens/MIL-q44040.png",
+  "termos": ""
  },
  {
   "id": "q44041",
@@ -831,7 +871,8 @@
    "4/3"
   ],
   "correta": 1,
-  "explicacao": "A hipotenusa mede sqrt(3^2+4^2) = 5 cm; sen(theta) = cateto oposto/hipotenusa = 3/5."
+  "explicacao": "A hipotenusa mede sqrt(3^2+4^2) = 5 cm; sen(theta) = cateto oposto/hipotenusa = 3/5.",
+  "termos": ""
  },
  {
   "id": "q44042",
@@ -851,7 +892,8 @@
    "3/4"
   ],
   "correta": 0,
-  "explicacao": "A hipotenusa mede sqrt(6^2+8^2) = 10 cm; cos(theta) = cateto adjacente/hipotenusa = 8/10."
+  "explicacao": "A hipotenusa mede sqrt(6^2+8^2) = 10 cm; cos(theta) = cateto adjacente/hipotenusa = 8/10.",
+  "termos": ""
  },
  {
   "id": "q44043",
@@ -872,7 +914,8 @@
   ],
   "correta": 4,
   "explicacao": "A hipotenusa mede sqrt(5^2+12^2) = 13 cm; sen(theta) = cateto oposto/hipotenusa = 5/13.",
-  "imagem": "imagens/MIL-q44043.png"
+  "imagem": "imagens/MIL-q44043.png",
+  "termos": ""
  },
  {
   "id": "q44044",
@@ -892,7 +935,8 @@
    "3/4"
   ],
   "correta": 1,
-  "explicacao": "A hipotenusa mede sqrt(9^2+12^2) = 15 cm; cos(theta) = cateto adjacente/hipotenusa = 12/15."
+  "explicacao": "A hipotenusa mede sqrt(9^2+12^2) = 15 cm; cos(theta) = cateto adjacente/hipotenusa = 12/15.",
+  "termos": ""
  },
  {
   "id": "q44045",
@@ -912,7 +956,8 @@
    "15/8"
   ],
   "correta": 1,
-  "explicacao": "A hipotenusa mede sqrt(8^2+15^2) = 17 cm; sen(theta) = cateto oposto/hipotenusa = 8/17."
+  "explicacao": "A hipotenusa mede sqrt(8^2+15^2) = 17 cm; sen(theta) = cateto oposto/hipotenusa = 8/17.",
+  "termos": ""
  },
  {
   "id": "q44046",
@@ -933,7 +978,8 @@
   ],
   "correta": 4,
   "explicacao": "A hipotenusa mede sqrt(12^2+16^2) = 20 cm; cos(theta) = cateto adjacente/hipotenusa = 16/20.",
-  "imagem": "imagens/MIL-q44046.png"
+  "imagem": "imagens/MIL-q44046.png",
+  "termos": ""
  },
  {
   "id": "q44047",
@@ -953,7 +999,8 @@
    "24/7"
   ],
   "correta": 2,
-  "explicacao": "A hipotenusa mede sqrt(7^2+24^2) = 25 cm; sen(theta) = cateto oposto/hipotenusa = 7/25."
+  "explicacao": "A hipotenusa mede sqrt(7^2+24^2) = 25 cm; sen(theta) = cateto oposto/hipotenusa = 7/25.",
+  "termos": ""
  },
  {
   "id": "q44048",
@@ -973,7 +1020,8 @@
    "20/21"
   ],
   "correta": 3,
-  "explicacao": "A hipotenusa mede sqrt(20^2+21^2) = 29 cm; cos(theta) = cateto adjacente/hipotenusa = 21/29."
+  "explicacao": "A hipotenusa mede sqrt(20^2+21^2) = 29 cm; cos(theta) = cateto adjacente/hipotenusa = 21/29.",
+  "termos": ""
  },
  {
   "id": "q44049",
@@ -994,7 +1042,8 @@
   ],
   "correta": 1,
   "explicacao": "A hipotenusa mede sqrt(10^2+24^2) = 26 cm; sen(theta) = cateto oposto/hipotenusa = 10/26.",
-  "imagem": "imagens/MIL-q44049.png"
+  "imagem": "imagens/MIL-q44049.png",
+  "termos": ""
  },
  {
   "id": "q44050",
@@ -1014,7 +1063,8 @@
    "3/4"
   ],
   "correta": 3,
-  "explicacao": "A hipotenusa mede sqrt(15^2+20^2) = 25 cm; cos(theta) = cateto adjacente/hipotenusa = 20/25."
+  "explicacao": "A hipotenusa mede sqrt(15^2+20^2) = 25 cm; cos(theta) = cateto adjacente/hipotenusa = 20/25.",
+  "termos": ""
  },
  {
   "id": "q44051",
@@ -1034,7 +1084,8 @@
    "28"
   ],
   "correta": 4,
-  "explicacao": "Área = (B+b)h/2 = (10+4).4/2 = 28 cm^2."
+  "explicacao": "Área = (B+b)h/2 = (10+4).4/2 = 28 cm^2.",
+  "termos": "Geometria Plana Geometria plana I Geometria plana II"
  },
  {
   "id": "q44052",
@@ -1055,7 +1106,8 @@
   ],
   "correta": 2,
   "explicacao": "Área = (B+b)h/2 = (12+5).6/2 = 51 cm^2.",
-  "imagem": "imagens/MIL-q44052.png"
+  "imagem": "imagens/MIL-q44052.png",
+  "termos": "Geometria Plana Geometria plana I Geometria plana II"
  },
  {
   "id": "q44053",
@@ -1075,7 +1127,8 @@
    "64"
   ],
   "correta": 0,
-  "explicacao": "Área = (B+b)h/2 = (14+6).8/2 = 80 cm^2."
+  "explicacao": "Área = (B+b)h/2 = (14+6).8/2 = 80 cm^2.",
+  "termos": "Geometria Plana Geometria plana I Geometria plana II"
  },
  {
   "id": "q44054",
@@ -1095,7 +1148,8 @@
    "95"
   ],
   "correta": 1,
-  "explicacao": "Área = (B+b)h/2 = (16+7).10/2 = 115 cm^2."
+  "explicacao": "Área = (B+b)h/2 = (16+7).10/2 = 115 cm^2.",
+  "termos": "Geometria Plana Geometria plana I Geometria plana II"
  },
  {
   "id": "q44055",
@@ -1116,7 +1170,8 @@
   ],
   "correta": 3,
   "explicacao": "Área = (B+b)h/2 = (18+8).4/2 = 52 cm^2.",
-  "imagem": "imagens/MIL-q44055.png"
+  "imagem": "imagens/MIL-q44055.png",
+  "termos": "Geometria Plana Geometria plana I Geometria plana II"
  },
  {
   "id": "q44056",
@@ -1136,7 +1191,8 @@
    "75"
   ],
   "correta": 3,
-  "explicacao": "Área = (B+b)h/2 = (20+9).6/2 = 87 cm^2."
+  "explicacao": "Área = (B+b)h/2 = (20+9).6/2 = 87 cm^2.",
+  "termos": "Geometria Plana Geometria plana I Geometria plana II"
  },
  {
   "id": "q44057",
@@ -1156,7 +1212,8 @@
    "112"
   ],
   "correta": 1,
-  "explicacao": "Área = (B+b)h/2 = (22+10).8/2 = 128 cm^2."
+  "explicacao": "Área = (B+b)h/2 = (22+10).8/2 = 128 cm^2.",
+  "termos": "Geometria Plana Geometria plana I Geometria plana II"
  },
  {
   "id": "q44058",
@@ -1177,7 +1234,8 @@
   ],
   "correta": 3,
   "explicacao": "Área = (B+b)h/2 = (24+11).10/2 = 175 cm^2.",
-  "imagem": "imagens/MIL-q44058.png"
+  "imagem": "imagens/MIL-q44058.png",
+  "termos": "Geometria Plana Geometria plana I Geometria plana II"
  },
  {
   "id": "q44059",
@@ -1197,7 +1255,8 @@
    "76"
   ],
   "correta": 4,
-  "explicacao": "Área = (B+b)h/2 = (26+12).4/2 = 76 cm^2."
+  "explicacao": "Área = (B+b)h/2 = (26+12).4/2 = 76 cm^2.",
+  "termos": "Geometria Plana Geometria plana I Geometria plana II"
  },
  {
   "id": "q44060",
@@ -1217,7 +1276,8 @@
    "111"
   ],
   "correta": 2,
-  "explicacao": "Área = (B+b)h/2 = (28+13).6/2 = 123 cm^2."
+  "explicacao": "Área = (B+b)h/2 = (28+13).6/2 = 123 cm^2.",
+  "termos": "Geometria Plana Geometria plana I Geometria plana II"
  },
  {
   "id": "q44061",
@@ -1238,7 +1298,8 @@
   ],
   "correta": 0,
   "explicacao": "V = pi.r^2.h = pi.2^2.3 = 12*pi cm^3.",
-  "imagem": "imagens/MIL-q44061.png"
+  "imagem": "imagens/MIL-q44061.png",
+  "termos": "Geometria Espacial Métrica Geometria Espacial de Posição"
  },
  {
   "id": "q44062",
@@ -1258,7 +1319,8 @@
    "45*pi"
   ],
   "correta": 1,
-  "explicacao": "V = pi.r^2.h = pi.3^2.4 = 36*pi cm^3."
+  "explicacao": "V = pi.r^2.h = pi.3^2.4 = 36*pi cm^3.",
+  "termos": "Geometria Espacial Métrica Geometria Espacial de Posição"
  },
  {
   "id": "q44063",
@@ -1278,7 +1340,8 @@
    "92*pi"
   ],
   "correta": 1,
-  "explicacao": "V = pi.r^2.h = pi.4^2.5 = 80*pi cm^3."
+  "explicacao": "V = pi.r^2.h = pi.4^2.5 = 80*pi cm^3.",
+  "termos": "Geometria Espacial Métrica Geometria Espacial de Posição"
  },
  {
   "id": "q44064",
@@ -1299,7 +1362,8 @@
   ],
   "correta": 2,
   "explicacao": "V = pi.r^2.h = pi.5^2.6 = 150*pi cm^3.",
-  "imagem": "imagens/MIL-q44064.png"
+  "imagem": "imagens/MIL-q44064.png",
+  "termos": "Geometria Espacial Métrica Geometria Espacial de Posição"
  },
  {
   "id": "q44065",
@@ -1319,7 +1383,8 @@
    "270*pi"
   ],
   "correta": 2,
-  "explicacao": "V = pi.r^2.h = pi.6^2.7 = 252*pi cm^3."
+  "explicacao": "V = pi.r^2.h = pi.6^2.7 = 252*pi cm^3.",
+  "termos": "Geometria Espacial Métrica Geometria Espacial de Posição"
  },
  {
   "id": "q44066",
@@ -1339,7 +1404,8 @@
    "38*pi"
   ],
   "correta": 1,
-  "explicacao": "V = pi.r^2.h = pi.2^2.8 = 32*pi cm^3."
+  "explicacao": "V = pi.r^2.h = pi.2^2.8 = 32*pi cm^3.",
+  "termos": "Geometria Espacial Métrica Geometria Espacial de Posição"
  },
  {
   "id": "q44067",
@@ -1360,7 +1426,8 @@
   ],
   "correta": 2,
   "explicacao": "V = pi.r^2.h = pi.3^2.9 = 81*pi cm^3.",
-  "imagem": "imagens/MIL-q44067.png"
+  "imagem": "imagens/MIL-q44067.png",
+  "termos": "Geometria Espacial Métrica Geometria Espacial de Posição"
  },
  {
   "id": "q44068",
@@ -1380,7 +1447,8 @@
    "172*pi"
   ],
   "correta": 1,
-  "explicacao": "V = pi.r^2.h = pi.4^2.10 = 160*pi cm^3."
+  "explicacao": "V = pi.r^2.h = pi.4^2.10 = 160*pi cm^3.",
+  "termos": "Geometria Espacial Métrica Geometria Espacial de Posição"
  },
  {
   "id": "q44069",
@@ -1400,7 +1468,8 @@
    "275*pi"
   ],
   "correta": 4,
-  "explicacao": "V = pi.r^2.h = pi.5^2.11 = 275*pi cm^3."
+  "explicacao": "V = pi.r^2.h = pi.5^2.11 = 275*pi cm^3.",
+  "termos": "Geometria Espacial Métrica Geometria Espacial de Posição"
  },
  {
   "id": "q44070",
@@ -1421,12 +1490,13 @@
   ],
   "correta": 0,
   "explicacao": "V = pi.r^2.h = pi.6^2.12 = 432*pi cm^3.",
-  "imagem": "imagens/MIL-q44070.png"
+  "imagem": "imagens/MIL-q44070.png",
+  "termos": "Geometria Espacial Métrica Geometria Espacial de Posição"
  },
  {
   "id": "q44071",
   "materia": "Matemática",
-  "assunto": "Análise combinatória",
+  "assunto": "Análise combinatória e probabilidade",
   "concursos": [
    "afa",
    "aman",
@@ -1441,12 +1511,13 @@
    "3"
   ],
   "correta": 1,
-  "explicacao": "C(6,2) = 6.5/2 = 15."
+  "explicacao": "C(6,2) = 6.5/2 = 15.",
+  "termos": "Análise combinatória Análise combinatória e probabilidade lógica Contagem e Análise Combinatória Sequências, probabilidade e análise combinatória"
  },
  {
   "id": "q44072",
   "materia": "Matemática",
-  "assunto": "Análise combinatória",
+  "assunto": "Análise combinatória e probabilidade",
   "concursos": [
    "afa",
    "aman",
@@ -1461,12 +1532,13 @@
    "7"
   ],
   "correta": 2,
-  "explicacao": "C(7,3) = 7.6.5/6 = 35."
+  "explicacao": "C(7,3) = 7.6.5/6 = 35.",
+  "termos": "Análise combinatória Análise combinatória e probabilidade lógica Contagem e Análise Combinatória Sequências, probabilidade e análise combinatória"
  },
  {
   "id": "q44073",
   "materia": "Matemática",
-  "assunto": "Análise combinatória",
+  "assunto": "Análise combinatória e probabilidade",
   "concursos": [
    "afa",
    "aman",
@@ -1482,12 +1554,13 @@
   ],
   "correta": 1,
   "explicacao": "C(8,2) = 8.7/2 = 28.",
-  "imagem": "imagens/MIL-q44073.png"
+  "imagem": "imagens/MIL-q44073.png",
+  "termos": "Análise combinatória Análise combinatória e probabilidade lógica Contagem e Análise Combinatória Sequências, probabilidade e análise combinatória"
  },
  {
   "id": "q44074",
   "materia": "Matemática",
-  "assunto": "Análise combinatória",
+  "assunto": "Análise combinatória e probabilidade",
   "concursos": [
    "afa",
    "aman",
@@ -1502,12 +1575,13 @@
    "48"
   ],
   "correta": 1,
-  "explicacao": "C(9,3) = 9.8.7/6 = 84."
+  "explicacao": "C(9,3) = 9.8.7/6 = 84.",
+  "termos": "Análise combinatória Análise combinatória e probabilidade lógica Contagem e Análise Combinatória Sequências, probabilidade e análise combinatória"
  },
  {
   "id": "q44075",
   "materia": "Matemática",
-  "assunto": "Análise combinatória",
+  "assunto": "Análise combinatória e probabilidade",
   "concursos": [
    "afa",
    "aman",
@@ -1522,12 +1596,13 @@
    "25"
   ],
   "correta": 0,
-  "explicacao": "C(10,2) = 10.9/2 = 45."
+  "explicacao": "C(10,2) = 10.9/2 = 45.",
+  "termos": "Análise combinatória Análise combinatória e probabilidade lógica Contagem e Análise Combinatória Sequências, probabilidade e análise combinatória"
  },
  {
   "id": "q44076",
   "materia": "Matemática",
-  "assunto": "Análise combinatória",
+  "assunto": "Análise combinatória e probabilidade",
   "concursos": [
    "afa",
    "aman",
@@ -1543,12 +1618,13 @@
   ],
   "correta": 0,
   "explicacao": "C(11,3) = 11.10.9/6 = 165.",
-  "imagem": "imagens/MIL-q44076.png"
+  "imagem": "imagens/MIL-q44076.png",
+  "termos": "Análise combinatória Análise combinatória e probabilidade lógica Contagem e Análise Combinatória Sequências, probabilidade e análise combinatória"
  },
  {
   "id": "q44077",
   "materia": "Matemática",
-  "assunto": "Análise combinatória",
+  "assunto": "Análise combinatória e probabilidade",
   "concursos": [
    "afa",
    "aman",
@@ -1563,12 +1639,13 @@
    "42"
   ],
   "correta": 3,
-  "explicacao": "C(12,2) = 12.11/2 = 66."
+  "explicacao": "C(12,2) = 12.11/2 = 66.",
+  "termos": "Análise combinatória Análise combinatória e probabilidade lógica Contagem e Análise Combinatória Sequências, probabilidade e análise combinatória"
  },
  {
   "id": "q44078",
   "materia": "Matemática",
-  "assunto": "Análise combinatória",
+  "assunto": "Análise combinatória e probabilidade",
   "concursos": [
    "afa",
    "aman",
@@ -1583,12 +1660,13 @@
    "286"
   ],
   "correta": 4,
-  "explicacao": "C(13,3) = 13.12.11/6 = 286."
+  "explicacao": "C(13,3) = 13.12.11/6 = 286.",
+  "termos": "Análise combinatória Análise combinatória e probabilidade lógica Contagem e Análise Combinatória Sequências, probabilidade e análise combinatória"
  },
  {
   "id": "q44079",
   "materia": "Matemática",
-  "assunto": "Análise combinatória",
+  "assunto": "Análise combinatória e probabilidade",
   "concursos": [
    "afa",
    "aman",
@@ -1604,12 +1682,13 @@
   ],
   "correta": 3,
   "explicacao": "C(14,2) = 14.13/2 = 91.",
-  "imagem": "imagens/MIL-q44079.png"
+  "imagem": "imagens/MIL-q44079.png",
+  "termos": "Análise combinatória Análise combinatória e probabilidade lógica Contagem e Análise Combinatória Sequências, probabilidade e análise combinatória"
  },
  {
   "id": "q44080",
   "materia": "Matemática",
-  "assunto": "Análise combinatória",
+  "assunto": "Análise combinatória e probabilidade",
   "concursos": [
    "afa",
    "aman",
@@ -1624,7 +1703,8 @@
    "395"
   ],
   "correta": 3,
-  "explicacao": "C(15,3) = 15.14.13/6 = 455."
+  "explicacao": "C(15,3) = 15.14.13/6 = 455.",
+  "termos": "Análise combinatória Análise combinatória e probabilidade lógica Contagem e Análise Combinatória Sequências, probabilidade e análise combinatória"
  },
  {
   "id": "q44081",
@@ -1644,7 +1724,8 @@
    "3/10"
   ],
   "correta": 1,
-  "explicacao": "Casos favoráveis 3 em 8 possíveis: P = 3/8 = 3/8."
+  "explicacao": "Casos favoráveis 3 em 8 possíveis: P = 3/8 = 3/8.",
+  "termos": "Probabilidade - cálculo Probabilidade básica"
  },
  {
   "id": "q44082",
@@ -1665,7 +1746,8 @@
   ],
   "correta": 1,
   "explicacao": "Casos favoráveis 4 em 11 possíveis: P = 4/11 = 4/11.",
-  "imagem": "imagens/MIL-q44082.png"
+  "imagem": "imagens/MIL-q44082.png",
+  "termos": "Probabilidade - cálculo Probabilidade básica"
  },
  {
   "id": "q44083",
@@ -1685,7 +1767,8 @@
    "5/16"
   ],
   "correta": 0,
-  "explicacao": "Casos favoráveis 5 em 14 possíveis: P = 5/14 = 5/14."
+  "explicacao": "Casos favoráveis 5 em 14 possíveis: P = 5/14 = 5/14.",
+  "termos": "Probabilidade - cálculo Probabilidade básica"
  },
  {
   "id": "q44084",
@@ -1705,7 +1788,8 @@
    "6/19"
   ],
   "correta": 0,
-  "explicacao": "Casos favoráveis 6 em 17 possíveis: P = 6/17 = 6/17."
+  "explicacao": "Casos favoráveis 6 em 17 possíveis: P = 6/17 = 6/17.",
+  "termos": "Probabilidade - cálculo Probabilidade básica"
  },
  {
   "id": "q44085",
@@ -1726,7 +1810,8 @@
   ],
   "correta": 3,
   "explicacao": "Casos favoráveis 7 em 20 possíveis: P = 7/20 = 7/20.",
-  "imagem": "imagens/MIL-q44085.png"
+  "imagem": "imagens/MIL-q44085.png",
+  "termos": "Probabilidade - cálculo Probabilidade básica"
  },
  {
   "id": "q44086",
@@ -1746,7 +1831,8 @@
    "8/25"
   ],
   "correta": 0,
-  "explicacao": "Casos favoráveis 8 em 23 possíveis: P = 8/23 = 8/23."
+  "explicacao": "Casos favoráveis 8 em 23 possíveis: P = 8/23 = 8/23.",
+  "termos": "Probabilidade - cálculo Probabilidade básica"
  },
  {
   "id": "q44087",
@@ -1766,7 +1852,8 @@
    "9/26"
   ],
   "correta": 4,
-  "explicacao": "Casos favoráveis 9 em 26 possíveis: P = 9/26 = 9/26."
+  "explicacao": "Casos favoráveis 9 em 26 possíveis: P = 9/26 = 9/26.",
+  "termos": "Probabilidade - cálculo Probabilidade básica"
  },
  {
   "id": "q44088",
@@ -1787,7 +1874,8 @@
   ],
   "correta": 2,
   "explicacao": "Casos favoráveis 10 em 29 possíveis: P = 10/29 = 10/29.",
-  "imagem": "imagens/MIL-q44088.png"
+  "imagem": "imagens/MIL-q44088.png",
+  "termos": "Probabilidade - cálculo Probabilidade básica"
  },
  {
   "id": "q44089",
@@ -1807,7 +1895,8 @@
    "11/34"
   ],
   "correta": 2,
-  "explicacao": "Casos favoráveis 11 em 32 possíveis: P = 11/32 = 11/32."
+  "explicacao": "Casos favoráveis 11 em 32 possíveis: P = 11/32 = 11/32.",
+  "termos": "Probabilidade - cálculo Probabilidade básica"
  },
  {
   "id": "q44090",
@@ -1827,12 +1916,13 @@
    "12/37"
   ],
   "correta": 1,
-  "explicacao": "Casos favoráveis 12 em 35 possíveis: P = 12/35 = 12/35."
+  "explicacao": "Casos favoráveis 12 em 35 possíveis: P = 12/35 = 12/35.",
+  "termos": "Probabilidade - cálculo Probabilidade básica"
  },
  {
   "id": "q44091",
   "materia": "Matemática",
-  "assunto": "Matrizes e determinantes",
+  "assunto": "Matrizes, determinantes e sistemas lineares",
   "concursos": [
    "afa",
    "aman",
@@ -1848,12 +1938,13 @@
   ],
   "correta": 2,
   "explicacao": "det = 2.4 - 1.3 = 8 - 3 = 5.",
-  "imagem": "imagens/MIL-q44091.png"
+  "imagem": "imagens/MIL-q44091.png",
+  "termos": "Matrizes e determinantes Matrizes, Determinantes e Sistemas Lineares Matrizes, determinantes e sistemas"
  },
  {
   "id": "q44092",
   "materia": "Matemática",
-  "assunto": "Matrizes e determinantes",
+  "assunto": "Matrizes, determinantes e sistemas lineares",
   "concursos": [
    "afa",
    "aman",
@@ -1868,12 +1959,13 @@
    "1"
   ],
   "correta": 3,
-  "explicacao": "det = 3.5 - 2.4 = 15 - 8 = 7."
+  "explicacao": "det = 3.5 - 2.4 = 15 - 8 = 7.",
+  "termos": "Matrizes e determinantes Matrizes, Determinantes e Sistemas Lineares Matrizes, determinantes e sistemas"
  },
  {
   "id": "q44093",
   "materia": "Matemática",
-  "assunto": "Matrizes e determinantes",
+  "assunto": "Matrizes, determinantes e sistemas lineares",
   "concursos": [
    "afa",
    "aman",
@@ -1888,12 +1980,13 @@
    "3"
   ],
   "correta": 0,
-  "explicacao": "det = 4.6 - 3.5 = 24 - 15 = 9."
+  "explicacao": "det = 4.6 - 3.5 = 24 - 15 = 9.",
+  "termos": "Matrizes e determinantes Matrizes, Determinantes e Sistemas Lineares Matrizes, determinantes e sistemas"
  },
  {
   "id": "q44094",
   "materia": "Matemática",
-  "assunto": "Matrizes e determinantes",
+  "assunto": "Matrizes, determinantes e sistemas lineares",
   "concursos": [
    "afa",
    "aman",
@@ -1909,12 +2002,13 @@
   ],
   "correta": 0,
   "explicacao": "det = 5.7 - 4.3 = 35 - 12 = 23.",
-  "imagem": "imagens/MIL-q44094.png"
+  "imagem": "imagens/MIL-q44094.png",
+  "termos": "Matrizes e determinantes Matrizes, Determinantes e Sistemas Lineares Matrizes, determinantes e sistemas"
  },
  {
   "id": "q44095",
   "materia": "Matemática",
-  "assunto": "Matrizes e determinantes",
+  "assunto": "Matrizes, determinantes e sistemas lineares",
   "concursos": [
    "afa",
    "aman",
@@ -1929,12 +2023,13 @@
    "38"
   ],
   "correta": 1,
-  "explicacao": "det = 6.8 - 1.4 = 48 - 4 = 44."
+  "explicacao": "det = 6.8 - 1.4 = 48 - 4 = 44.",
+  "termos": "Matrizes e determinantes Matrizes, Determinantes e Sistemas Lineares Matrizes, determinantes e sistemas"
  },
  {
   "id": "q44096",
   "materia": "Matemática",
-  "assunto": "Matrizes e determinantes",
+  "assunto": "Matrizes, determinantes e sistemas lineares",
   "concursos": [
    "afa",
    "aman",
@@ -1949,12 +2044,13 @@
    "47"
   ],
   "correta": 1,
-  "explicacao": "det = 7.9 - 2.5 = 63 - 10 = 53."
+  "explicacao": "det = 7.9 - 2.5 = 63 - 10 = 53.",
+  "termos": "Matrizes e determinantes Matrizes, Determinantes e Sistemas Lineares Matrizes, determinantes e sistemas"
  },
  {
   "id": "q44097",
   "materia": "Matemática",
-  "assunto": "Matrizes e determinantes",
+  "assunto": "Matrizes, determinantes e sistemas lineares",
   "concursos": [
    "afa",
    "aman",
@@ -1970,12 +2066,13 @@
   ],
   "correta": 2,
   "explicacao": "det = 8.10 - 3.3 = 80 - 9 = 71.",
-  "imagem": "imagens/MIL-q44097.png"
+  "imagem": "imagens/MIL-q44097.png",
+  "termos": "Matrizes e determinantes Matrizes, Determinantes e Sistemas Lineares Matrizes, determinantes e sistemas"
  },
  {
   "id": "q44098",
   "materia": "Matemática",
-  "assunto": "Matrizes e determinantes",
+  "assunto": "Matrizes, determinantes e sistemas lineares",
   "concursos": [
    "afa",
    "aman",
@@ -1990,12 +2087,13 @@
    "77"
   ],
   "correta": 1,
-  "explicacao": "det = 9.11 - 4.4 = 99 - 16 = 83."
+  "explicacao": "det = 9.11 - 4.4 = 99 - 16 = 83.",
+  "termos": "Matrizes e determinantes Matrizes, Determinantes e Sistemas Lineares Matrizes, determinantes e sistemas"
  },
  {
   "id": "q44099",
   "materia": "Matemática",
-  "assunto": "Matrizes e determinantes",
+  "assunto": "Matrizes, determinantes e sistemas lineares",
   "concursos": [
    "afa",
    "aman",
@@ -2010,12 +2108,13 @@
    "109"
   ],
   "correta": 1,
-  "explicacao": "det = 10.12 - 1.5 = 120 - 5 = 115."
+  "explicacao": "det = 10.12 - 1.5 = 120 - 5 = 115.",
+  "termos": "Matrizes e determinantes Matrizes, Determinantes e Sistemas Lineares Matrizes, determinantes e sistemas"
  },
  {
   "id": "q44100",
   "materia": "Matemática",
-  "assunto": "Matrizes e determinantes",
+  "assunto": "Matrizes, determinantes e sistemas lineares",
   "concursos": [
    "afa",
    "aman",
@@ -2031,7 +2130,8 @@
   ],
   "correta": 3,
   "explicacao": "det = 11.13 - 2.3 = 143 - 6 = 137.",
-  "imagem": "imagens/MIL-q44100.png"
+  "imagem": "imagens/MIL-q44100.png",
+  "termos": "Matrizes e determinantes Matrizes, Determinantes e Sistemas Lineares Matrizes, determinantes e sistemas"
  },
  {
   "id": "q44101",
@@ -2051,7 +2151,8 @@
    "5"
   ],
   "correta": 4,
-  "explicacao": "|z| = sqrt(3^2+4^2) = sqrt(25) = 5."
+  "explicacao": "|z| = sqrt(3^2+4^2) = sqrt(25) = 5.",
+  "termos": "Conjunto dos Números Complexos"
  },
  {
   "id": "q44102",
@@ -2071,7 +2172,8 @@
    "1"
   ],
   "correta": 0,
-  "explicacao": "z + w = 8 + (8-3)i = 8 + 5i; a parte imaginária é 5."
+  "explicacao": "z + w = 8 + (8-3)i = 8 + 5i; a parte imaginária é 5.",
+  "termos": "Conjunto dos Números Complexos"
  },
  {
   "id": "q44103",
@@ -2092,7 +2194,8 @@
   ],
   "correta": 4,
   "explicacao": "|z| = sqrt(5^2+12^2) = sqrt(169) = 13.",
-  "imagem": "imagens/MIL-q44103.png"
+  "imagem": "imagens/MIL-q44103.png",
+  "termos": "Conjunto dos Números Complexos"
  },
  {
   "id": "q44104",
@@ -2112,7 +2215,8 @@
    "5"
   ],
   "correta": 0,
-  "explicacao": "z + w = 11 + (12-3)i = 11 + 9i; a parte imaginária é 9."
+  "explicacao": "z + w = 11 + (12-3)i = 11 + 9i; a parte imaginária é 9.",
+  "termos": "Conjunto dos Números Complexos"
  },
  {
   "id": "q44105",
@@ -2132,7 +2236,8 @@
    "17"
   ],
   "correta": 4,
-  "explicacao": "|z| = sqrt(8^2+15^2) = sqrt(289) = 17."
+  "explicacao": "|z| = sqrt(8^2+15^2) = sqrt(289) = 17.",
+  "termos": "Conjunto dos Números Complexos"
  },
  {
   "id": "q44106",
@@ -2153,7 +2258,8 @@
   ],
   "correta": 4,
   "explicacao": "z + w = 14 + (16-3)i = 14 + 13i; a parte imaginária é 13.",
-  "imagem": "imagens/MIL-q44106.png"
+  "imagem": "imagens/MIL-q44106.png",
+  "termos": "Conjunto dos Números Complexos"
  },
  {
   "id": "q44107",
@@ -2173,7 +2279,8 @@
    "21"
   ],
   "correta": 2,
-  "explicacao": "|z| = sqrt(7^2+24^2) = sqrt(625) = 25."
+  "explicacao": "|z| = sqrt(7^2+24^2) = sqrt(625) = 25.",
+  "termos": "Conjunto dos Números Complexos"
  },
  {
   "id": "q44108",
@@ -2193,7 +2300,8 @@
    "18"
   ],
   "correta": 4,
-  "explicacao": "z + w = 22 + (21-3)i = 22 + 18i; a parte imaginária é 18."
+  "explicacao": "z + w = 22 + (21-3)i = 22 + 18i; a parte imaginária é 18.",
+  "termos": "Conjunto dos Números Complexos"
  },
  {
   "id": "q44109",
@@ -2214,7 +2322,8 @@
   ],
   "correta": 0,
   "explicacao": "|z| = sqrt(10^2+24^2) = sqrt(676) = 26.",
-  "imagem": "imagens/MIL-q44109.png"
+  "imagem": "imagens/MIL-q44109.png",
+  "termos": "Conjunto dos Números Complexos"
  },
  {
   "id": "q44110",
@@ -2234,7 +2343,8 @@
    "13"
   ],
   "correta": 0,
-  "explicacao": "z + w = 17 + (20-3)i = 17 + 17i; a parte imaginária é 17."
+  "explicacao": "z + w = 17 + (20-3)i = 17 + 17i; a parte imaginária é 17.",
+  "termos": "Conjunto dos Números Complexos"
  },
  {
   "id": "q44111",
@@ -2254,7 +2364,8 @@
    "1"
   ],
   "correta": 2,
-  "explicacao": "Pelo teorema do resto, o resto é P(2) = 1.2^3 - 2.2 + 5 = 9."
+  "explicacao": "Pelo teorema do resto, o resto é P(2) = 1.2^3 - 2.2 + 5 = 9.",
+  "termos": "Equações Polinomiais Polinômios e equações algébricas Polinômios e equações polinomiais"
  },
  {
   "id": "q44112",
@@ -2275,7 +2386,8 @@
   ],
   "correta": 2,
   "explicacao": "Pelo teorema do resto, o resto é P(3) = 2.3^3 - 3.3 + 5 = 50.",
-  "imagem": "imagens/MIL-q44112.png"
+  "imagem": "imagens/MIL-q44112.png",
+  "termos": "Equações Polinomiais Polinômios e equações algébricas Polinômios e equações polinomiais"
  },
  {
   "id": "q44113",
@@ -2295,7 +2407,8 @@
    "181"
   ],
   "correta": 4,
-  "explicacao": "Pelo teorema do resto, o resto é P(4) = 3.4^3 - 4.4 + 5 = 181."
+  "explicacao": "Pelo teorema do resto, o resto é P(4) = 3.4^3 - 4.4 + 5 = 181.",
+  "termos": "Equações Polinomiais Polinômios e equações algébricas Polinômios e equações polinomiais"
  },
  {
   "id": "q44114",
@@ -2315,7 +2428,8 @@
    "97"
   ],
   "correta": 3,
-  "explicacao": "Pelo teorema do resto, o resto é P(5) = 1.5^3 - 5.5 + 5 = 105."
+  "explicacao": "Pelo teorema do resto, o resto é P(5) = 1.5^3 - 5.5 + 5 = 105.",
+  "termos": "Equações Polinomiais Polinômios e equações algébricas Polinômios e equações polinomiais"
  },
  {
   "id": "q44115",
@@ -2336,7 +2450,8 @@
   ],
   "correta": 4,
   "explicacao": "Pelo teorema do resto, o resto é P(2) = 2.2^3 - 6.2 + 5 = 9.",
-  "imagem": "imagens/MIL-q44115.png"
+  "imagem": "imagens/MIL-q44115.png",
+  "termos": "Equações Polinomiais Polinômios e equações algébricas Polinômios e equações polinomiais"
  },
  {
   "id": "q44116",
@@ -2356,7 +2471,8 @@
    "57"
   ],
   "correta": 0,
-  "explicacao": "Pelo teorema do resto, o resto é P(3) = 3.3^3 - 7.3 + 5 = 65."
+  "explicacao": "Pelo teorema do resto, o resto é P(3) = 3.3^3 - 7.3 + 5 = 65.",
+  "termos": "Equações Polinomiais Polinômios e equações algébricas Polinômios e equações polinomiais"
  },
  {
   "id": "q44117",
@@ -2376,7 +2492,8 @@
    "37"
   ],
   "correta": 4,
-  "explicacao": "Pelo teorema do resto, o resto é P(4) = 1.4^3 - 8.4 + 5 = 37."
+  "explicacao": "Pelo teorema do resto, o resto é P(4) = 1.4^3 - 8.4 + 5 = 37.",
+  "termos": "Equações Polinomiais Polinômios e equações algébricas Polinômios e equações polinomiais"
  },
  {
   "id": "q44118",
@@ -2397,7 +2514,8 @@
   ],
   "correta": 3,
   "explicacao": "Pelo teorema do resto, o resto é P(5) = 2.5^3 - 9.5 + 5 = 210.",
-  "imagem": "imagens/MIL-q44118.png"
+  "imagem": "imagens/MIL-q44118.png",
+  "termos": "Equações Polinomiais Polinômios e equações algébricas Polinômios e equações polinomiais"
  },
  {
   "id": "q44119",
@@ -2417,7 +2535,8 @@
    "1"
   ],
   "correta": 2,
-  "explicacao": "Pelo teorema do resto, o resto é P(2) = 3.2^3 - 10.2 + 5 = 9."
+  "explicacao": "Pelo teorema do resto, o resto é P(2) = 3.2^3 - 10.2 + 5 = 9.",
+  "termos": "Equações Polinomiais Polinômios e equações algébricas Polinômios e equações polinomiais"
  },
  {
   "id": "q44120",
@@ -2437,7 +2556,8 @@
    "-9"
   ],
   "correta": 0,
-  "explicacao": "Pelo teorema do resto, o resto é P(3) = 1.3^3 - 11.3 + 5 = -1."
+  "explicacao": "Pelo teorema do resto, o resto é P(3) = 1.3^3 - 11.3 + 5 = -1.",
+  "termos": "Equações Polinomiais Polinômios e equações algébricas Polinômios e equações polinomiais"
  },
  {
   "id": "q44121",
@@ -2458,7 +2578,8 @@
   ],
   "correta": 4,
   "explicacao": "d = sqrt((3)^2+(4)^2) = sqrt(25) = 5.",
-  "imagem": "imagens/MIL-q44121.png"
+  "imagem": "imagens/MIL-q44121.png",
+  "termos": "Geometria Analítica Plana Geometria analítica plana"
  },
  {
   "id": "q44122",
@@ -2478,7 +2599,8 @@
    "10"
   ],
   "correta": 4,
-  "explicacao": "d = sqrt((6)^2+(8)^2) = sqrt(100) = 10."
+  "explicacao": "d = sqrt((6)^2+(8)^2) = sqrt(100) = 10.",
+  "termos": "Geometria Analítica Plana Geometria analítica plana"
  },
  {
   "id": "q44123",
@@ -2498,7 +2620,8 @@
    "9"
   ],
   "correta": 2,
-  "explicacao": "d = sqrt((5)^2+(12)^2) = sqrt(169) = 13."
+  "explicacao": "d = sqrt((5)^2+(12)^2) = sqrt(169) = 13.",
+  "termos": "Geometria Analítica Plana Geometria analítica plana"
  },
  {
   "id": "q44124",
@@ -2519,7 +2642,8 @@
   ],
   "correta": 0,
   "explicacao": "d = sqrt((9)^2+(12)^2) = sqrt(225) = 15.",
-  "imagem": "imagens/MIL-q44124.png"
+  "imagem": "imagens/MIL-q44124.png",
+  "termos": "Geometria Analítica Plana Geometria analítica plana"
  },
  {
   "id": "q44125",
@@ -2539,7 +2663,8 @@
    "13"
   ],
   "correta": 3,
-  "explicacao": "d = sqrt((8)^2+(15)^2) = sqrt(289) = 17."
+  "explicacao": "d = sqrt((8)^2+(15)^2) = sqrt(289) = 17.",
+  "termos": "Geometria Analítica Plana Geometria analítica plana"
  },
  {
   "id": "q44126",
@@ -2559,7 +2684,8 @@
    "16"
   ],
   "correta": 3,
-  "explicacao": "d = sqrt((12)^2+(16)^2) = sqrt(400) = 20."
+  "explicacao": "d = sqrt((12)^2+(16)^2) = sqrt(400) = 20.",
+  "termos": "Geometria Analítica Plana Geometria analítica plana"
  },
  {
   "id": "q44127",
@@ -2580,7 +2706,8 @@
   ],
   "correta": 3,
   "explicacao": "d = sqrt((7)^2+(24)^2) = sqrt(625) = 25.",
-  "imagem": "imagens/MIL-q44127.png"
+  "imagem": "imagens/MIL-q44127.png",
+  "termos": "Geometria Analítica Plana Geometria analítica plana"
  },
  {
   "id": "q44128",
@@ -2600,7 +2727,8 @@
    "25"
   ],
   "correta": 3,
-  "explicacao": "d = sqrt((20)^2+(21)^2) = sqrt(841) = 29."
+  "explicacao": "d = sqrt((20)^2+(21)^2) = sqrt(841) = 29.",
+  "termos": "Geometria Analítica Plana Geometria analítica plana"
  },
  {
   "id": "q44129",
@@ -2620,7 +2748,8 @@
    "22"
   ],
   "correta": 3,
-  "explicacao": "d = sqrt((10)^2+(24)^2) = sqrt(676) = 26."
+  "explicacao": "d = sqrt((10)^2+(24)^2) = sqrt(676) = 26.",
+  "termos": "Geometria Analítica Plana Geometria analítica plana"
  },
  {
   "id": "q44130",
@@ -2641,7 +2770,8 @@
   ],
   "correta": 3,
   "explicacao": "d = sqrt((15)^2+(20)^2) = sqrt(625) = 25.",
-  "imagem": "imagens/MIL-q44130.png"
+  "imagem": "imagens/MIL-q44130.png",
+  "termos": "Geometria Analítica Plana Geometria analítica plana"
  },
  {
   "id": "q44131",
@@ -2661,7 +2791,8 @@
    "7"
   ],
   "correta": 3,
-  "explicacao": "v = v0 + at = 5 + 2.3 = 11 m/s."
+  "explicacao": "v = v0 + at = 5 + 2.3 = 11 m/s.",
+  "termos": ""
  },
  {
   "id": "q44132",
@@ -2681,7 +2812,8 @@
    "13"
   ],
   "correta": 1,
-  "explicacao": "v = v0 + at = 7 + 3.4 = 19 m/s."
+  "explicacao": "v = v0 + at = 7 + 3.4 = 19 m/s.",
+  "termos": ""
  },
  {
   "id": "q44133",
@@ -2702,7 +2834,8 @@
   ],
   "correta": 1,
   "explicacao": "v = v0 + at = 9 + 4.5 = 29 m/s.",
-  "imagem": "imagens/MIL-q44133.png"
+  "imagem": "imagens/MIL-q44133.png",
+  "termos": ""
  },
  {
   "id": "q44134",
@@ -2722,7 +2855,8 @@
    "31"
   ],
   "correta": 3,
-  "explicacao": "v = v0 + at = 11 + 5.6 = 41 m/s."
+  "explicacao": "v = v0 + at = 11 + 5.6 = 41 m/s.",
+  "termos": ""
  },
  {
   "id": "q44135",
@@ -2742,7 +2876,8 @@
    "23"
   ],
   "correta": 2,
-  "explicacao": "v = v0 + at = 13 + 2.7 = 27 m/s."
+  "explicacao": "v = v0 + at = 13 + 2.7 = 27 m/s.",
+  "termos": ""
  },
  {
   "id": "q44136",
@@ -2763,7 +2898,8 @@
   ],
   "correta": 0,
   "explicacao": "v = v0 + at = 15 + 3.8 = 39 m/s.",
-  "imagem": "imagens/MIL-q44136.png"
+  "imagem": "imagens/MIL-q44136.png",
+  "termos": ""
  },
  {
   "id": "q44137",
@@ -2783,7 +2919,8 @@
    "45"
   ],
   "correta": 2,
-  "explicacao": "v = v0 + at = 17 + 4.9 = 53 m/s."
+  "explicacao": "v = v0 + at = 17 + 4.9 = 53 m/s.",
+  "termos": ""
  },
  {
   "id": "q44138",
@@ -2803,7 +2940,8 @@
    "69"
   ],
   "correta": 4,
-  "explicacao": "v = v0 + at = 19 + 5.10 = 69 m/s."
+  "explicacao": "v = v0 + at = 19 + 5.10 = 69 m/s.",
+  "termos": ""
  },
  {
   "id": "q44139",
@@ -2824,7 +2962,8 @@
   ],
   "correta": 3,
   "explicacao": "v = v0 + at = 21 + 2.11 = 43 m/s.",
-  "imagem": "imagens/MIL-q44139.png"
+  "imagem": "imagens/MIL-q44139.png",
+  "termos": ""
  },
  {
   "id": "q44140",
@@ -2844,7 +2983,8 @@
    "53"
   ],
   "correta": 1,
-  "explicacao": "v = v0 + at = 23 + 3.12 = 59 m/s."
+  "explicacao": "v = v0 + at = 23 + 3.12 = 59 m/s.",
+  "termos": ""
  },
  {
   "id": "q44141",
@@ -2864,7 +3004,8 @@
    "4"
   ],
   "correta": 0,
-  "explicacao": "s = v0.t + at^2/2 = 4.2 + 2.2^2/2 = 12 m."
+  "explicacao": "s = v0.t + at^2/2 = 4.2 + 2.2^2/2 = 12 m.",
+  "termos": ""
  },
  {
   "id": "q44142",
@@ -2885,7 +3026,8 @@
   ],
   "correta": 4,
   "explicacao": "s = v0.t + at^2/2 = 5.3 + 4.3^2/2 = 33 m.",
-  "imagem": "imagens/MIL-q44142.png"
+  "imagem": "imagens/MIL-q44142.png",
+  "termos": ""
  },
  {
   "id": "q44143",
@@ -2905,7 +3047,8 @@
    "56"
   ],
   "correta": 3,
-  "explicacao": "s = v0.t + at^2/2 = 6.4 + 6.4^2/2 = 72 m."
+  "explicacao": "s = v0.t + at^2/2 = 6.4 + 6.4^2/2 = 72 m.",
+  "termos": ""
  },
  {
   "id": "q44144",
@@ -2925,7 +3068,8 @@
    "40"
   ],
   "correta": 1,
-  "explicacao": "s = v0.t + at^2/2 = 7.5 + 2.5^2/2 = 60 m."
+  "explicacao": "s = v0.t + at^2/2 = 7.5 + 2.5^2/2 = 60 m.",
+  "termos": ""
  },
  {
   "id": "q44145",
@@ -2946,7 +3090,8 @@
   ],
   "correta": 0,
   "explicacao": "s = v0.t + at^2/2 = 8.6 + 4.6^2/2 = 120 m.",
-  "imagem": "imagens/MIL-q44145.png"
+  "imagem": "imagens/MIL-q44145.png",
+  "termos": ""
  },
  {
   "id": "q44146",
@@ -2966,7 +3111,8 @@
    "30"
   ],
   "correta": 4,
-  "explicacao": "s = v0.t + at^2/2 = 9.2 + 6.2^2/2 = 30 m."
+  "explicacao": "s = v0.t + at^2/2 = 9.2 + 6.2^2/2 = 30 m.",
+  "termos": ""
  },
  {
   "id": "q44147",
@@ -2986,7 +3132,8 @@
    "27"
   ],
   "correta": 1,
-  "explicacao": "s = v0.t + at^2/2 = 10.3 + 2.3^2/2 = 39 m."
+  "explicacao": "s = v0.t + at^2/2 = 10.3 + 2.3^2/2 = 39 m.",
+  "termos": ""
  },
  {
   "id": "q44148",
@@ -3007,7 +3154,8 @@
   ],
   "correta": 3,
   "explicacao": "s = v0.t + at^2/2 = 11.4 + 4.4^2/2 = 76 m.",
-  "imagem": "imagens/MIL-q44148.png"
+  "imagem": "imagens/MIL-q44148.png",
+  "termos": ""
  },
  {
   "id": "q44149",
@@ -3027,7 +3175,8 @@
    "115"
   ],
   "correta": 0,
-  "explicacao": "s = v0.t + at^2/2 = 12.5 + 6.5^2/2 = 135 m."
+  "explicacao": "s = v0.t + at^2/2 = 12.5 + 6.5^2/2 = 135 m.",
+  "termos": ""
  },
  {
   "id": "q44150",
@@ -3047,7 +3196,8 @@
    "90"
   ],
   "correta": 2,
-  "explicacao": "s = v0.t + at^2/2 = 13.6 + 2.6^2/2 = 114 m."
+  "explicacao": "s = v0.t + at^2/2 = 13.6 + 2.6^2/2 = 114 m.",
+  "termos": ""
  },
  {
   "id": "q44151",
@@ -3068,7 +3218,8 @@
   ],
   "correta": 2,
   "explicacao": "F = ma = 2.3 = 6 N.",
-  "imagem": "imagens/MIL-q44151.png"
+  "imagem": "imagens/MIL-q44151.png",
+  "termos": ""
  },
  {
   "id": "q44152",
@@ -3088,7 +3239,8 @@
    "6"
   ],
   "correta": 3,
-  "explicacao": "F = ma = 3.4 = 12 N."
+  "explicacao": "F = ma = 3.4 = 12 N.",
+  "termos": ""
  },
  {
   "id": "q44153",
@@ -3108,7 +3260,8 @@
    "12"
   ],
   "correta": 2,
-  "explicacao": "F = ma = 4.5 = 20 N."
+  "explicacao": "F = ma = 4.5 = 20 N.",
+  "termos": ""
  },
  {
   "id": "q44154",
@@ -3129,7 +3282,8 @@
   ],
   "correta": 0,
   "explicacao": "F = ma = 5.6 = 30 N.",
-  "imagem": "imagens/MIL-q44154.png"
+  "imagem": "imagens/MIL-q44154.png",
+  "termos": ""
  },
  {
   "id": "q44155",
@@ -3149,7 +3303,8 @@
    "30"
   ],
   "correta": 3,
-  "explicacao": "F = ma = 6.7 = 42 N."
+  "explicacao": "F = ma = 6.7 = 42 N.",
+  "termos": ""
  },
  {
   "id": "q44156",
@@ -3169,7 +3324,8 @@
    "7"
   ],
   "correta": 1,
-  "explicacao": "F = ma = 7.3 = 21 N."
+  "explicacao": "F = ma = 7.3 = 21 N.",
+  "termos": ""
  },
  {
   "id": "q44157",
@@ -3190,7 +3346,8 @@
   ],
   "correta": 1,
   "explicacao": "F = ma = 8.4 = 32 N.",
-  "imagem": "imagens/MIL-q44157.png"
+  "imagem": "imagens/MIL-q44157.png",
+  "termos": ""
  },
  {
   "id": "q44158",
@@ -3210,7 +3367,8 @@
    "45"
   ],
   "correta": 4,
-  "explicacao": "F = ma = 9.5 = 45 N."
+  "explicacao": "F = ma = 9.5 = 45 N.",
+  "termos": ""
  },
  {
   "id": "q44159",
@@ -3230,7 +3388,8 @@
    "40"
   ],
   "correta": 1,
-  "explicacao": "F = ma = 10.6 = 60 N."
+  "explicacao": "F = ma = 10.6 = 60 N.",
+  "termos": ""
  },
  {
   "id": "q44160",
@@ -3251,7 +3410,8 @@
   ],
   "correta": 1,
   "explicacao": "F = ma = 11.7 = 77 N.",
-  "imagem": "imagens/MIL-q44160.png"
+  "imagem": "imagens/MIL-q44160.png",
+  "termos": ""
  },
  {
   "id": "q44161",
@@ -3271,7 +3431,8 @@
    "40"
   ],
   "correta": 1,
-  "explicacao": "Ec = mv^2/2 = 2.4^2/2 = 16 J."
+  "explicacao": "Ec = mv^2/2 = 2.4^2/2 = 16 J.",
+  "termos": ""
  },
  {
   "id": "q44162",
@@ -3291,7 +3452,8 @@
    "24"
   ],
   "correta": 3,
-  "explicacao": "Ec = mv^2/2 = 4.6^2/2 = 72 J."
+  "explicacao": "Ec = mv^2/2 = 4.6^2/2 = 72 J.",
+  "termos": ""
  },
  {
   "id": "q44163",
@@ -3312,7 +3474,8 @@
   ],
   "correta": 1,
   "explicacao": "Ec = mv^2/2 = 6.8^2/2 = 192 J.",
-  "imagem": "imagens/MIL-q44163.png"
+  "imagem": "imagens/MIL-q44163.png",
+  "termos": ""
  },
  {
   "id": "q44164",
@@ -3332,7 +3495,8 @@
    "240"
   ],
   "correta": 1,
-  "explicacao": "Ec = mv^2/2 = 8.10^2/2 = 400 J."
+  "explicacao": "Ec = mv^2/2 = 8.10^2/2 = 400 J.",
+  "termos": ""
  },
  {
   "id": "q44165",
@@ -3352,7 +3516,8 @@
    "480"
   ],
   "correta": 1,
-  "explicacao": "Ec = mv^2/2 = 10.12^2/2 = 720 J."
+  "explicacao": "Ec = mv^2/2 = 10.12^2/2 = 720 J.",
+  "termos": ""
  },
  {
   "id": "q44166",
@@ -3373,7 +3538,8 @@
   ],
   "correta": 2,
   "explicacao": "Ec = mv^2/2 = 12.4^2/2 = 96 J.",
-  "imagem": "imagens/MIL-q44166.png"
+  "imagem": "imagens/MIL-q44166.png",
+  "termos": ""
  },
  {
   "id": "q44167",
@@ -3393,7 +3559,8 @@
    "84"
   ],
   "correta": 1,
-  "explicacao": "Ec = mv^2/2 = 14.6^2/2 = 252 J."
+  "explicacao": "Ec = mv^2/2 = 14.6^2/2 = 252 J.",
+  "termos": ""
  },
  {
   "id": "q44168",
@@ -3413,7 +3580,8 @@
    "256"
   ],
   "correta": 2,
-  "explicacao": "Ec = mv^2/2 = 16.8^2/2 = 512 J."
+  "explicacao": "Ec = mv^2/2 = 16.8^2/2 = 512 J.",
+  "termos": ""
  },
  {
   "id": "q44169",
@@ -3434,7 +3602,8 @@
   ],
   "correta": 1,
   "explicacao": "Ec = mv^2/2 = 18.10^2/2 = 900 J.",
-  "imagem": "imagens/MIL-q44169.png"
+  "imagem": "imagens/MIL-q44169.png",
+  "termos": ""
  },
  {
   "id": "q44170",
@@ -3454,7 +3623,8 @@
    "960"
   ],
   "correta": 2,
-  "explicacao": "Ec = mv^2/2 = 20.12^2/2 = 1440 J."
+  "explicacao": "Ec = mv^2/2 = 20.12^2/2 = 1440 J.",
+  "termos": ""
  },
  {
   "id": "q44171",
@@ -3474,7 +3644,8 @@
    "100"
   ],
   "correta": 4,
-  "explicacao": "W = F.d = 20.5 = 100 J."
+  "explicacao": "W = F.d = 20.5 = 100 J.",
+  "termos": ""
  },
  {
   "id": "q44172",
@@ -3495,7 +3666,8 @@
   ],
   "correta": 1,
   "explicacao": "P = W/t = 180/3 = 60 W.",
-  "imagem": "imagens/MIL-q44172.png"
+  "imagem": "imagens/MIL-q44172.png",
+  "termos": ""
  },
  {
   "id": "q44173",
@@ -3515,7 +3687,8 @@
    "200"
   ],
   "correta": 1,
-  "explicacao": "W = F.d = 40.7 = 280 J."
+  "explicacao": "W = F.d = 40.7 = 280 J.",
+  "termos": ""
  },
  {
   "id": "q44174",
@@ -3535,7 +3708,8 @@
    "60"
   ],
   "correta": 3,
-  "explicacao": "P = W/t = 400/5 = 80 W."
+  "explicacao": "P = W/t = 400/5 = 80 W.",
+  "termos": ""
  },
  {
   "id": "q44175",
@@ -3556,7 +3730,8 @@
   ],
   "correta": 4,
   "explicacao": "W = F.d = 60.9 = 540 J.",
-  "imagem": "imagens/MIL-q44175.png"
+  "imagem": "imagens/MIL-q44175.png",
+  "termos": ""
  },
  {
   "id": "q44176",
@@ -3576,7 +3751,8 @@
    "213,33"
   ],
   "correta": 0,
-  "explicacao": "P = W/t = 700/3 = 233,33 W."
+  "explicacao": "P = W/t = 700/3 = 233,33 W.",
+  "termos": ""
  },
  {
   "id": "q44177",
@@ -3596,7 +3772,8 @@
    "880"
   ],
   "correta": 4,
-  "explicacao": "W = F.d = 80.11 = 880 J."
+  "explicacao": "W = F.d = 80.11 = 880 J.",
+  "termos": ""
  },
  {
   "id": "q44178",
@@ -3617,7 +3794,8 @@
   ],
   "correta": 4,
   "explicacao": "P = W/t = 1080/5 = 216 W.",
-  "imagem": "imagens/MIL-q44178.png"
+  "imagem": "imagens/MIL-q44178.png",
+  "termos": ""
  },
  {
   "id": "q44179",
@@ -3637,7 +3815,8 @@
    "1300"
   ],
   "correta": 4,
-  "explicacao": "W = F.d = 100.13 = 1300 J."
+  "explicacao": "W = F.d = 100.13 = 1300 J.",
+  "termos": ""
  },
  {
   "id": "q44180",
@@ -3657,7 +3836,8 @@
    "493,33"
   ],
   "correta": 0,
-  "explicacao": "P = W/t = 1540/3 = 513,33 W."
+  "explicacao": "P = W/t = 1540/3 = 513,33 W.",
+  "termos": ""
  },
  {
   "id": "q44181",
@@ -3678,7 +3858,8 @@
   ],
   "correta": 2,
   "explicacao": "h = gt^2/2 = 10.2^2/2 = 20 m.",
-  "imagem": "imagens/MIL-q44181.png"
+  "imagem": "imagens/MIL-q44181.png",
+  "termos": ""
  },
  {
   "id": "q44182",
@@ -3698,7 +3879,8 @@
    "90"
   ],
   "correta": 3,
-  "explicacao": "h = gt^2/2 = 10.3^2/2 = 45 m."
+  "explicacao": "h = gt^2/2 = 10.3^2/2 = 45 m.",
+  "termos": ""
  },
  {
   "id": "q44183",
@@ -3718,7 +3900,8 @@
    "200"
   ],
   "correta": 3,
-  "explicacao": "h = gt^2/2 = 10.4^2/2 = 80 m."
+  "explicacao": "h = gt^2/2 = 10.4^2/2 = 80 m.",
+  "termos": ""
  },
  {
   "id": "q44184",
@@ -3739,7 +3922,8 @@
   ],
   "correta": 2,
   "explicacao": "h = gt^2/2 = 10.5^2/2 = 125 m.",
-  "imagem": "imagens/MIL-q44184.png"
+  "imagem": "imagens/MIL-q44184.png",
+  "termos": ""
  },
  {
   "id": "q44185",
@@ -3759,7 +3943,8 @@
    "60"
   ],
   "correta": 2,
-  "explicacao": "h = gt^2/2 = 10.6^2/2 = 180 m."
+  "explicacao": "h = gt^2/2 = 10.6^2/2 = 180 m.",
+  "termos": ""
  },
  {
   "id": "q44186",
@@ -3779,7 +3964,8 @@
    "105"
   ],
   "correta": 0,
-  "explicacao": "h = gt^2/2 = 10.7^2/2 = 245 m."
+  "explicacao": "h = gt^2/2 = 10.7^2/2 = 245 m.",
+  "termos": ""
  },
  {
   "id": "q44187",
@@ -3800,7 +3986,8 @@
   ],
   "correta": 0,
   "explicacao": "h = gt^2/2 = 10.8^2/2 = 320 m.",
-  "imagem": "imagens/MIL-q44187.png"
+  "imagem": "imagens/MIL-q44187.png",
+  "termos": ""
  },
  {
   "id": "q44188",
@@ -3820,7 +4007,8 @@
    "405"
   ],
   "correta": 4,
-  "explicacao": "h = gt^2/2 = 10.9^2/2 = 405 m."
+  "explicacao": "h = gt^2/2 = 10.9^2/2 = 405 m.",
+  "termos": ""
  },
  {
   "id": "q44189",
@@ -3840,7 +4028,8 @@
    "300"
   ],
   "correta": 2,
-  "explicacao": "h = gt^2/2 = 10.10^2/2 = 500 m."
+  "explicacao": "h = gt^2/2 = 10.10^2/2 = 500 m.",
+  "termos": ""
  },
  {
   "id": "q44190",
@@ -3861,7 +4050,8 @@
   ],
   "correta": 3,
   "explicacao": "h = gt^2/2 = 10.11^2/2 = 605 m.",
-  "imagem": "imagens/MIL-q44190.png"
+  "imagem": "imagens/MIL-q44190.png",
+  "termos": ""
  },
  {
   "id": "q44191",
@@ -3881,7 +4071,8 @@
    "2500"
   ],
   "correta": 1,
-  "explicacao": "Q = mcΔT = 100.1.10 = 1000 cal."
+  "explicacao": "Q = mcΔT = 100.1.10 = 1000 cal.",
+  "termos": ""
  },
  {
   "id": "q44192",
@@ -3901,7 +4092,8 @@
    "1000"
   ],
   "correta": 0,
-  "explicacao": "Q = mcΔT = 200.1.15 = 3000 cal."
+  "explicacao": "Q = mcΔT = 200.1.15 = 3000 cal.",
+  "termos": ""
  },
  {
   "id": "q44193",
@@ -3922,7 +4114,8 @@
   ],
   "correta": 3,
   "explicacao": "Q = mcΔT = 300.1.20 = 6000 cal.",
-  "imagem": "imagens/MIL-q44193.png"
+  "imagem": "imagens/MIL-q44193.png",
+  "termos": ""
  },
  {
   "id": "q44194",
@@ -3942,7 +4135,8 @@
    "6000"
   ],
   "correta": 3,
-  "explicacao": "Q = mcΔT = 400.1.25 = 10000 cal."
+  "explicacao": "Q = mcΔT = 400.1.25 = 10000 cal.",
+  "termos": ""
  },
  {
   "id": "q44195",
@@ -3962,7 +4156,8 @@
    "10000"
   ],
   "correta": 2,
-  "explicacao": "Q = mcΔT = 500.1.30 = 15000 cal."
+  "explicacao": "Q = mcΔT = 500.1.30 = 15000 cal.",
+  "termos": ""
  },
  {
   "id": "q44196",
@@ -3983,7 +4178,8 @@
   ],
   "correta": 1,
   "explicacao": "Q = mcΔT = 600.1.35 = 21000 cal.",
-  "imagem": "imagens/MIL-q44196.png"
+  "imagem": "imagens/MIL-q44196.png",
+  "termos": ""
  },
  {
   "id": "q44197",
@@ -4003,7 +4199,8 @@
    "21000"
   ],
   "correta": 0,
-  "explicacao": "Q = mcΔT = 700.1.40 = 28000 cal."
+  "explicacao": "Q = mcΔT = 700.1.40 = 28000 cal.",
+  "termos": ""
  },
  {
   "id": "q44198",
@@ -4023,7 +4220,8 @@
    "28000"
   ],
   "correta": 0,
-  "explicacao": "Q = mcΔT = 800.1.45 = 36000 cal."
+  "explicacao": "Q = mcΔT = 800.1.45 = 36000 cal.",
+  "termos": ""
  },
  {
   "id": "q44199",
@@ -4044,7 +4242,8 @@
   ],
   "correta": 1,
   "explicacao": "Q = mcΔT = 900.1.50 = 45000 cal.",
-  "imagem": "imagens/MIL-q44199.png"
+  "imagem": "imagens/MIL-q44199.png",
+  "termos": ""
  },
  {
   "id": "q44200",
@@ -4064,7 +4263,8 @@
    "55000"
   ],
   "correta": 4,
-  "explicacao": "Q = mcΔT = 1000.1.55 = 55000 cal."
+  "explicacao": "Q = mcΔT = 1000.1.55 = 55000 cal.",
+  "termos": ""
  },
  {
   "id": "q44201",
@@ -4084,7 +4284,8 @@
    "100"
   ],
   "correta": 3,
-  "explicacao": "v = lambda.f = 2.20 = 40 m/s."
+  "explicacao": "v = lambda.f = 2.20 = 40 m/s.",
+  "termos": ""
  },
  {
   "id": "q44202",
@@ -4105,7 +4306,8 @@
   ],
   "correta": 2,
   "explicacao": "v = lambda.f = 3.30 = 90 m/s.",
-  "imagem": "imagens/MIL-q44202.png"
+  "imagem": "imagens/MIL-q44202.png",
+  "termos": ""
  },
  {
   "id": "q44203",
@@ -4125,7 +4327,8 @@
    "160"
   ],
   "correta": 4,
-  "explicacao": "v = lambda.f = 4.40 = 160 m/s."
+  "explicacao": "v = lambda.f = 4.40 = 160 m/s.",
+  "termos": ""
  },
  {
   "id": "q44204",
@@ -4145,7 +4348,8 @@
    "150"
   ],
   "correta": 0,
-  "explicacao": "v = lambda.f = 5.50 = 250 m/s."
+  "explicacao": "v = lambda.f = 5.50 = 250 m/s.",
+  "termos": ""
  },
  {
   "id": "q44205",
@@ -4166,7 +4370,8 @@
   ],
   "correta": 0,
   "explicacao": "v = lambda.f = 6.60 = 360 m/s.",
-  "imagem": "imagens/MIL-q44205.png"
+  "imagem": "imagens/MIL-q44205.png",
+  "termos": ""
  },
  {
   "id": "q44206",
@@ -4186,7 +4391,8 @@
    "350"
   ],
   "correta": 2,
-  "explicacao": "v = lambda.f = 7.70 = 490 m/s."
+  "explicacao": "v = lambda.f = 7.70 = 490 m/s.",
+  "termos": ""
  },
  {
   "id": "q44207",
@@ -4206,7 +4412,8 @@
    "640"
   ],
   "correta": 4,
-  "explicacao": "v = lambda.f = 8.80 = 640 m/s."
+  "explicacao": "v = lambda.f = 8.80 = 640 m/s.",
+  "termos": ""
  },
  {
   "id": "q44208",
@@ -4227,7 +4434,8 @@
   ],
   "correta": 0,
   "explicacao": "v = lambda.f = 9.90 = 810 m/s.",
-  "imagem": "imagens/MIL-q44208.png"
+  "imagem": "imagens/MIL-q44208.png",
+  "termos": ""
  },
  {
   "id": "q44209",
@@ -4247,7 +4455,8 @@
    "800"
   ],
   "correta": 1,
-  "explicacao": "v = lambda.f = 10.100 = 1000 m/s."
+  "explicacao": "v = lambda.f = 10.100 = 1000 m/s.",
+  "termos": ""
  },
  {
   "id": "q44210",
@@ -4267,7 +4476,8 @@
    "990"
   ],
   "correta": 3,
-  "explicacao": "v = lambda.f = 11.110 = 1210 m/s."
+  "explicacao": "v = lambda.f = 11.110 = 1210 m/s.",
+  "termos": ""
  },
  {
   "id": "q44211",
@@ -4288,7 +4498,8 @@
   ],
   "correta": 2,
   "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/10 - 1/30 = 1/15; logo p' = 15 cm.",
-  "imagem": "imagens/MIL-q44211.png"
+  "imagem": "imagens/MIL-q44211.png",
+  "termos": "Óptica geométrica"
  },
  {
   "id": "q44212",
@@ -4308,7 +4519,8 @@
    "12"
   ],
   "correta": 3,
-  "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/12 - 1/36 = 1/18; logo p' = 18 cm."
+  "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/12 - 1/36 = 1/18; logo p' = 18 cm.",
+  "termos": "Óptica geométrica"
  },
  {
   "id": "q44213",
@@ -4328,7 +4540,8 @@
    "16"
   ],
   "correta": 0,
-  "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/15 - 1/45 = 1/22; logo p' = 22 cm."
+  "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/15 - 1/45 = 1/22; logo p' = 22 cm.",
+  "termos": "Óptica geométrica"
  },
  {
   "id": "q44214",
@@ -4349,7 +4562,8 @@
   ],
   "correta": 1,
   "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/20 - 1/60 = 1/30; logo p' = 30 cm.",
-  "imagem": "imagens/MIL-q44214.png"
+  "imagem": "imagens/MIL-q44214.png",
+  "termos": "Óptica geométrica"
  },
  {
   "id": "q44215",
@@ -4369,7 +4583,8 @@
    "31"
   ],
   "correta": 2,
-  "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/25 - 1/75 = 1/37; logo p' = 37 cm."
+  "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/25 - 1/75 = 1/37; logo p' = 37 cm.",
+  "termos": "Óptica geométrica"
  },
  {
   "id": "q44216",
@@ -4389,7 +4604,8 @@
    "39"
   ],
   "correta": 1,
-  "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/30 - 1/90 = 1/45; logo p' = 45 cm."
+  "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/30 - 1/90 = 1/45; logo p' = 45 cm.",
+  "termos": "Óptica geométrica"
  },
  {
   "id": "q44217",
@@ -4410,7 +4626,8 @@
   ],
   "correta": 3,
   "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/8 - 1/24 = 1/12; logo p' = 12 cm.",
-  "imagem": "imagens/MIL-q44217.png"
+  "imagem": "imagens/MIL-q44217.png",
+  "termos": "Óptica geométrica"
  },
  {
   "id": "q44218",
@@ -4430,7 +4647,8 @@
    "24"
   ],
   "correta": 4,
-  "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/16 - 1/48 = 1/24; logo p' = 24 cm."
+  "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/16 - 1/48 = 1/24; logo p' = 24 cm.",
+  "termos": "Óptica geométrica"
  },
  {
   "id": "q44219",
@@ -4450,7 +4668,8 @@
    "21"
   ],
   "correta": 2,
-  "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/18 - 1/54 = 1/27; logo p' = 27 cm."
+  "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/18 - 1/54 = 1/27; logo p' = 27 cm.",
+  "termos": "Óptica geométrica"
  },
  {
   "id": "q44220",
@@ -4471,7 +4690,8 @@
   ],
   "correta": 0,
   "explicacao": "1/f = 1/p + 1/p' -> 1/p' = 1/24 - 1/72 = 1/36; logo p' = 36 cm.",
-  "imagem": "imagens/MIL-q44220.png"
+  "imagem": "imagens/MIL-q44220.png",
+  "termos": "Óptica geométrica"
  },
  {
   "id": "q44221",
@@ -4491,7 +4711,8 @@
    "25"
   ],
   "correta": 3,
-  "explicacao": "V = RI = 5.2 = 10 V."
+  "explicacao": "V = RI = 5.2 = 10 V.",
+  "termos": "Eletricidade básica Física: eletricidade"
  },
  {
   "id": "q44222",
@@ -4511,7 +4732,8 @@
    "30"
   ],
   "correta": 1,
-  "explicacao": "P = RI^2 = 10.3^2 = 90 W."
+  "explicacao": "P = RI^2 = 10.3^2 = 90 W.",
+  "termos": "Eletricidade básica Física: eletricidade"
  },
  {
   "id": "q44223",
@@ -4532,7 +4754,8 @@
   ],
   "correta": 0,
   "explicacao": "V = RI = 15.4 = 60 V.",
-  "imagem": "imagens/MIL-q44223.png"
+  "imagem": "imagens/MIL-q44223.png",
+  "termos": "Eletricidade básica Física: eletricidade"
  },
  {
   "id": "q44224",
@@ -4552,7 +4775,8 @@
    "300"
   ],
   "correta": 0,
-  "explicacao": "P = RI^2 = 20.5^2 = 500 W."
+  "explicacao": "P = RI^2 = 20.5^2 = 500 W.",
+  "termos": "Eletricidade básica Física: eletricidade"
  },
  {
   "id": "q44225",
@@ -4572,7 +4796,8 @@
    "125"
   ],
   "correta": 3,
-  "explicacao": "V = RI = 25.2 = 50 V."
+  "explicacao": "V = RI = 25.2 = 50 V.",
+  "termos": "Eletricidade básica Física: eletricidade"
  },
  {
   "id": "q44226",
@@ -4593,7 +4818,8 @@
   ],
   "correta": 0,
   "explicacao": "P = RI^2 = 30.3^2 = 270 W.",
-  "imagem": "imagens/MIL-q44226.png"
+  "imagem": "imagens/MIL-q44226.png",
+  "termos": "Eletricidade básica Física: eletricidade"
  },
  {
   "id": "q44227",
@@ -4613,7 +4839,8 @@
    "70"
   ],
   "correta": 0,
-  "explicacao": "V = RI = 35.4 = 140 V."
+  "explicacao": "V = RI = 35.4 = 140 V.",
+  "termos": "Eletricidade básica Física: eletricidade"
  },
  {
   "id": "q44228",
@@ -4633,7 +4860,8 @@
    "1000"
   ],
   "correta": 4,
-  "explicacao": "P = RI^2 = 40.5^2 = 1000 W."
+  "explicacao": "P = RI^2 = 40.5^2 = 1000 W.",
+  "termos": "Eletricidade básica Física: eletricidade"
  },
  {
   "id": "q44229",
@@ -4654,7 +4882,8 @@
   ],
   "correta": 0,
   "explicacao": "V = RI = 45.2 = 90 V.",
-  "imagem": "imagens/MIL-q44229.png"
+  "imagem": "imagens/MIL-q44229.png",
+  "termos": "Eletricidade básica Física: eletricidade"
  },
  {
   "id": "q44230",
@@ -4674,7 +4903,8 @@
    "150"
   ],
   "correta": 0,
-  "explicacao": "P = RI^2 = 50.3^2 = 450 W."
+  "explicacao": "P = RI^2 = 50.3^2 = 450 W.",
+  "termos": "Eletricidade básica Física: eletricidade"
  },
  {
   "id": "q44231",
@@ -4694,7 +4924,8 @@
    "3"
   ],
   "correta": 3,
-  "explicacao": "Em série, Req = 6 + 3 = 9 ohms."
+  "explicacao": "Em série, Req = 6 + 3 = 9 ohms.",
+  "termos": ""
  },
  {
   "id": "q44232",
@@ -4715,7 +4946,8 @@
   ],
   "correta": 4,
   "explicacao": "Em paralelo, Req = (9.5)/(9+5) = 45/14 ohms.",
-  "imagem": "imagens/MIL-q44232.png"
+  "imagem": "imagens/MIL-q44232.png",
+  "termos": ""
  },
  {
   "id": "q44233",
@@ -4735,7 +4967,8 @@
    "13"
   ],
   "correta": 2,
-  "explicacao": "Em série, Req = 12 + 7 = 19 ohms."
+  "explicacao": "Em série, Req = 12 + 7 = 19 ohms.",
+  "termos": ""
  },
  {
   "id": "q44234",
@@ -4755,7 +4988,8 @@
    "9/2"
   ],
   "correta": 0,
-  "explicacao": "Em paralelo, Req = (15.9)/(15+9) = 45/8 ohms."
+  "explicacao": "Em paralelo, Req = (15.9)/(15+9) = 45/8 ohms.",
+  "termos": ""
  },
  {
   "id": "q44235",
@@ -4776,7 +5010,8 @@
   ],
   "correta": 4,
   "explicacao": "Em série, Req = 18 + 11 = 29 ohms.",
-  "imagem": "imagens/MIL-q44235.png"
+  "imagem": "imagens/MIL-q44235.png",
+  "termos": ""
  },
  {
   "id": "q44236",
@@ -4796,7 +5031,8 @@
    "13/2"
   ],
   "correta": 3,
-  "explicacao": "Em paralelo, Req = (21.13)/(21+13) = 273/34 ohms."
+  "explicacao": "Em paralelo, Req = (21.13)/(21+13) = 273/34 ohms.",
+  "termos": ""
  },
  {
   "id": "q44237",
@@ -4816,7 +5052,8 @@
    "33"
   ],
   "correta": 0,
-  "explicacao": "Em série, Req = 24 + 15 = 39 ohms."
+  "explicacao": "Em série, Req = 24 + 15 = 39 ohms.",
+  "termos": ""
  },
  {
   "id": "q44238",
@@ -4837,7 +5074,8 @@
   ],
   "correta": 2,
   "explicacao": "Em paralelo, Req = (27.17)/(27+17) = 459/44 ohms.",
-  "imagem": "imagens/MIL-q44238.png"
+  "imagem": "imagens/MIL-q44238.png",
+  "termos": ""
  },
  {
   "id": "q44239",
@@ -4857,7 +5095,8 @@
    "43"
   ],
   "correta": 0,
-  "explicacao": "Em série, Req = 30 + 19 = 49 ohms."
+  "explicacao": "Em série, Req = 30 + 19 = 49 ohms.",
+  "termos": ""
  },
  {
   "id": "q44240",
@@ -4877,7 +5116,8 @@
    "21/2"
   ],
   "correta": 2,
-  "explicacao": "Em paralelo, Req = (33.21)/(33+21) = 77/6 ohms."
+  "explicacao": "Em paralelo, Req = (33.21)/(33+21) = 77/6 ohms.",
+  "termos": ""
  },
  {
   "id": "q44241",
@@ -4898,7 +5138,8 @@
   ],
   "correta": 4,
   "explicacao": "F = BIL = 1.2.1 = 2 N.",
-  "imagem": "imagens/MIL-q44241.png"
+  "imagem": "imagens/MIL-q44241.png",
+  "termos": "Magnetismo e indução"
  },
  {
   "id": "q44242",
@@ -4918,7 +5159,8 @@
    "12"
   ],
   "correta": 4,
-  "explicacao": "F = BIL = 2.3.2 = 12 N."
+  "explicacao": "F = BIL = 2.3.2 = 12 N.",
+  "termos": "Magnetismo e indução"
  },
  {
   "id": "q44243",
@@ -4938,7 +5180,8 @@
    "28"
   ],
   "correta": 2,
-  "explicacao": "F = BIL = 3.4.3 = 36 N."
+  "explicacao": "F = BIL = 3.4.3 = 36 N.",
+  "termos": "Magnetismo e indução"
  },
  {
   "id": "q44244",
@@ -4959,7 +5202,8 @@
   ],
   "correta": 2,
   "explicacao": "F = BIL = 4.5.1 = 20 N.",
-  "imagem": "imagens/MIL-q44244.png"
+  "imagem": "imagens/MIL-q44244.png",
+  "termos": "Magnetismo e indução"
  },
  {
   "id": "q44245",
@@ -4979,7 +5223,8 @@
    "30"
   ],
   "correta": 3,
-  "explicacao": "F = BIL = 1.6.2 = 12 N."
+  "explicacao": "F = BIL = 1.6.2 = 12 N.",
+  "termos": "Magnetismo e indução"
  },
  {
   "id": "q44246",
@@ -4999,7 +5244,8 @@
    "28"
   ],
   "correta": 1,
-  "explicacao": "F = BIL = 2.7.3 = 42 N."
+  "explicacao": "F = BIL = 2.7.3 = 42 N.",
+  "termos": "Magnetismo e indução"
  },
  {
   "id": "q44247",
@@ -5020,7 +5266,8 @@
   ],
   "correta": 0,
   "explicacao": "F = BIL = 3.8.1 = 24 N.",
-  "imagem": "imagens/MIL-q44247.png"
+  "imagem": "imagens/MIL-q44247.png",
+  "termos": "Magnetismo e indução"
  },
  {
   "id": "q44248",
@@ -5040,7 +5287,8 @@
    "54"
   ],
   "correta": 2,
-  "explicacao": "F = BIL = 4.9.2 = 72 N."
+  "explicacao": "F = BIL = 4.9.2 = 72 N.",
+  "termos": "Magnetismo e indução"
  },
  {
   "id": "q44249",
@@ -5060,7 +5308,8 @@
    "10"
   ],
   "correta": 1,
-  "explicacao": "F = BIL = 1.10.3 = 30 N."
+  "explicacao": "F = BIL = 1.10.3 = 30 N.",
+  "termos": "Magnetismo e indução"
  },
  {
   "id": "q44250",
@@ -5081,7 +5330,8 @@
   ],
   "correta": 2,
   "explicacao": "F = BIL = 2.11.1 = 22 N.",
-  "imagem": "imagens/MIL-q44250.png"
+  "imagem": "imagens/MIL-q44250.png",
+  "termos": "Magnetismo e indução"
  },
  {
   "id": "q44251",
@@ -5101,7 +5351,8 @@
    "90"
   ],
   "correta": 2,
-  "explicacao": "m = n.M = 2.18 = 36 g."
+  "explicacao": "m = n.M = 2.18 = 36 g.",
+  "termos": ""
  },
  {
   "id": "q44252",
@@ -5121,7 +5372,8 @@
    "44"
   ],
   "correta": 1,
-  "explicacao": "m = n.M = 3.44 = 132 g."
+  "explicacao": "m = n.M = 3.44 = 132 g.",
+  "termos": ""
  },
  {
   "id": "q44253",
@@ -5142,7 +5394,8 @@
   ],
   "correta": 1,
   "explicacao": "m = n.M = 4.16 = 64 g.",
-  "imagem": "imagens/MIL-q44253.png"
+  "imagem": "imagens/MIL-q44253.png",
+  "termos": ""
  },
  {
   "id": "q44254",
@@ -5162,7 +5415,8 @@
    "3"
   ],
   "correta": 4,
-  "explicacao": "n = m/M = 51/17 = 3 mol."
+  "explicacao": "n = m/M = 51/17 = 3 mol.",
+  "termos": ""
  },
  {
   "id": "q44255",
@@ -5182,7 +5436,8 @@
    "2"
   ],
   "correta": 2,
-  "explicacao": "n = m/M = 232/58 = 4 mol."
+  "explicacao": "n = m/M = 232/58 = 4 mol.",
+  "termos": ""
  },
  {
   "id": "q44256",
@@ -5203,7 +5458,8 @@
   ],
   "correta": 3,
   "explicacao": "n = m/M = 500/100 = 5 mol.",
-  "imagem": "imagens/MIL-q44256.png"
+  "imagem": "imagens/MIL-q44256.png",
+  "termos": ""
  },
  {
   "id": "q44257",
@@ -5223,7 +5479,8 @@
    "11/2"
   ],
   "correta": 3,
-  "explicacao": "C = n/V = 1/2 = 1/2 mol/L."
+  "explicacao": "C = n/V = 1/2 = 1/2 mol/L.",
+  "termos": ""
  },
  {
   "id": "q44258",
@@ -5243,7 +5500,8 @@
    "6"
   ],
   "correta": 2,
-  "explicacao": "C = n/V = 2/2 = 1 mol/L."
+  "explicacao": "C = n/V = 2/2 = 1 mol/L.",
+  "termos": ""
  },
  {
   "id": "q44259",
@@ -5264,7 +5522,8 @@
   ],
   "correta": 2,
   "explicacao": "C = n/V = 3/2 = 3/2 mol/L.",
-  "imagem": "imagens/MIL-q44259.png"
+  "imagem": "imagens/MIL-q44259.png",
+  "termos": ""
  },
  {
   "id": "q44260",
@@ -5284,7 +5543,8 @@
    "2"
   ],
   "correta": 4,
-  "explicacao": "pH = -log[H+] = -log(10^-2) = 2."
+  "explicacao": "pH = -log[H+] = -log(10^-2) = 2.",
+  "termos": ""
  },
  {
   "id": "q44261",
@@ -5304,7 +5564,8 @@
    "2"
   ],
   "correta": 3,
-  "explicacao": "pH = -log[H+] = -log(10^-4) = 4."
+  "explicacao": "pH = -log[H+] = -log(10^-4) = 4.",
+  "termos": ""
  },
  {
   "id": "q44262",
@@ -5325,7 +5586,8 @@
   ],
   "correta": 4,
   "explicacao": "pH = -log[H+] = -log(10^-6) = 6.",
-  "imagem": "imagens/MIL-q44262.png"
+  "imagem": "imagens/MIL-q44262.png",
+  "termos": ""
  },
  {
   "id": "q44263",
@@ -5345,7 +5607,8 @@
    "2"
   ],
   "correta": 3,
-  "explicacao": "O átomo neutro teria 8 elétrons; perdendo 2, restam 6 elétrons."
+  "explicacao": "O átomo neutro teria 8 elétrons; perdendo 2, restam 6 elétrons.",
+  "termos": ""
  },
  {
   "id": "q44264",
@@ -5365,7 +5628,8 @@
    "5"
   ],
   "correta": 2,
-  "explicacao": "O átomo neutro teria 11 elétrons; perdendo 2, restam 9 elétrons."
+  "explicacao": "O átomo neutro teria 11 elétrons; perdendo 2, restam 9 elétrons.",
+  "termos": ""
  },
  {
   "id": "q44265",
@@ -5386,7 +5650,8 @@
   ],
   "correta": 4,
   "explicacao": "O átomo neutro teria 14 elétrons; perdendo 2, restam 12 elétrons.",
-  "imagem": "imagens/MIL-q44265.png"
+  "imagem": "imagens/MIL-q44265.png",
+  "termos": ""
  },
  {
   "id": "q44266",
@@ -5406,7 +5671,8 @@
    "2"
   ],
   "correta": 4,
-  "explicacao": "C1V1 = C2V2 -> C2 = 4.100/200 = 2 mol/L."
+  "explicacao": "C1V1 = C2V2 -> C2 = 4.100/200 = 2 mol/L.",
+  "termos": ""
  },
  {
   "id": "q44267",
@@ -5426,7 +5692,8 @@
    "5"
   ],
   "correta": 1,
-  "explicacao": "C1V1 = C2V2 -> C2 = 6.100/300 = 2 mol/L."
+  "explicacao": "C1V1 = C2V2 -> C2 = 6.100/300 = 2 mol/L.",
+  "termos": ""
  },
  {
   "id": "q44268",
@@ -5447,7 +5714,8 @@
   ],
   "correta": 0,
   "explicacao": "C1V1 = C2V2 -> C2 = 8.100/400 = 2 mol/L.",
-  "imagem": "imagens/MIL-q44268.png"
+  "imagem": "imagens/MIL-q44268.png",
+  "termos": ""
  },
  {
   "id": "q44269",
@@ -5467,7 +5735,8 @@
    "56"
   ],
   "correta": 3,
-  "explicacao": "V = n.22,4 = 2.22,4 = 44,8 L."
+  "explicacao": "V = n.22,4 = 2.22,4 = 44,8 L.",
+  "termos": ""
  },
  {
   "id": "q44270",
@@ -5487,7 +5756,8 @@
    "67,2"
   ],
   "correta": 4,
-  "explicacao": "V = n.22,4 = 3.22,4 = 67,2 L."
+  "explicacao": "V = n.22,4 = 3.22,4 = 67,2 L.",
+  "termos": ""
  },
  {
   "id": "q44271",
@@ -5508,7 +5778,8 @@
   ],
   "correta": 0,
   "explicacao": "V = n.22,4 = 4.22,4 = 89,6 L.",
-  "imagem": "imagens/MIL-q44271.png"
+  "imagem": "imagens/MIL-q44271.png",
+  "termos": ""
  },
  {
   "id": "q44272",
@@ -5528,7 +5799,8 @@
    "10"
   ],
   "correta": 1,
-  "explicacao": "A proporção O2:H2O é 1:2; logo formam-se 2.2 = 4 mol de H2O."
+  "explicacao": "A proporção O2:H2O é 1:2; logo formam-se 2.2 = 4 mol de H2O.",
+  "termos": ""
  },
  {
   "id": "q44273",
@@ -5548,7 +5820,8 @@
    "2"
   ],
   "correta": 0,
-  "explicacao": "A proporção O2:H2O é 1:2; logo formam-se 2.3 = 6 mol de H2O."
+  "explicacao": "A proporção O2:H2O é 1:2; logo formam-se 2.3 = 6 mol de H2O.",
+  "termos": ""
  },
  {
   "id": "q44274",
@@ -5569,7 +5842,8 @@
   ],
   "correta": 0,
   "explicacao": "A proporção O2:H2O é 1:2; logo formam-se 2.4 = 8 mol de H2O.",
-  "imagem": "imagens/MIL-q44274.png"
+  "imagem": "imagens/MIL-q44274.png",
+  "termos": ""
  },
  {
   "id": "q44275",
@@ -5589,7 +5863,8 @@
    "1"
   ],
   "correta": 4,
-  "explicacao": "Elementos representativos têm, na camada de valência, o número de elétrons indicado pelo grupo: 1."
+  "explicacao": "Elementos representativos têm, na camada de valência, o número de elétrons indicado pelo grupo: 1.",
+  "termos": ""
  },
  {
   "id": "q44276",
@@ -5609,7 +5884,8 @@
    "2"
   ],
   "correta": 4,
-  "explicacao": "Elementos representativos têm, na camada de valência, o número de elétrons indicado pelo grupo: 2."
+  "explicacao": "Elementos representativos têm, na camada de valência, o número de elétrons indicado pelo grupo: 2.",
+  "termos": ""
  },
  {
   "id": "q44277",
@@ -5630,7 +5906,8 @@
   ],
   "correta": 4,
   "explicacao": "Elementos representativos têm, na camada de valência, o número de elétrons indicado pelo grupo: 3.",
-  "imagem": "imagens/MIL-q44277.png"
+  "imagem": "imagens/MIL-q44277.png",
+  "termos": ""
  },
  {
   "id": "q44278",
@@ -5650,7 +5927,8 @@
    "2"
   ],
   "correta": 4,
-  "explicacao": "Balanceando átomo a átomo com menores inteiros, o coeficiente pedido é 2."
+  "explicacao": "Balanceando átomo a átomo com menores inteiros, o coeficiente pedido é 2.",
+  "termos": "Fórmulas e reações químicas"
  },
  {
   "id": "q44279",
@@ -5670,7 +5948,8 @@
    "5"
   ],
   "correta": 2,
-  "explicacao": "Balanceando átomo a átomo com menores inteiros, o coeficiente pedido é 2."
+  "explicacao": "Balanceando átomo a átomo com menores inteiros, o coeficiente pedido é 2.",
+  "termos": "Fórmulas e reações químicas"
  },
  {
   "id": "q44280",
@@ -5691,7 +5970,8 @@
   ],
   "correta": 3,
   "explicacao": "Balanceando átomo a átomo com menores inteiros, o coeficiente pedido é 3.",
-  "imagem": "imagens/MIL-q44280.png"
+  "imagem": "imagens/MIL-q44280.png",
+  "termos": "Fórmulas e reações químicas"
  },
  {
   "id": "q44281",
@@ -5711,7 +5991,8 @@
    "Machado de Assis"
   ],
   "correta": 4,
-  "explicacao": "Dom Casmurro (1899) é de Machado de Assis."
+  "explicacao": "Dom Casmurro (1899) é de Machado de Assis.",
+  "termos": "Literatura brasileira I Literatura brasileira II Língua Portuguesa"
  },
  {
   "id": "q44282",
@@ -5731,7 +6012,8 @@
    "Naturalismo"
   ],
   "correta": 4,
-  "explicacao": "O Cortiço é marco do Naturalismo brasileiro."
+  "explicacao": "O Cortiço é marco do Naturalismo brasileiro.",
+  "termos": "Literatura brasileira I Literatura brasileira II Língua Portuguesa"
  },
  {
   "id": "q44283",
@@ -5752,7 +6034,8 @@
   ],
   "correta": 3,
   "explicacao": "Iracema exalta o indígena, típico do indianismo.",
-  "imagem": "imagens/MIL-q44283.png"
+  "imagem": "imagens/MIL-q44283.png",
+  "termos": "Literatura brasileira I Literatura brasileira II Língua Portuguesa"
  },
  {
   "id": "q44284",
@@ -5772,7 +6055,8 @@
    "Parnasianismo"
   ],
   "correta": 0,
-  "explicacao": "Gregório de Matos é o maior nome do Barroco brasileiro."
+  "explicacao": "Gregório de Matos é o maior nome do Barroco brasileiro.",
+  "termos": "Literatura brasileira I Literatura brasileira II Língua Portuguesa"
  },
  {
   "id": "q44285",
@@ -5792,7 +6076,8 @@
    "Narrar a vida no cortiço"
   ],
   "correta": 0,
-  "explicacao": "Sua poesia social abolicionista marca o condoreirismo."
+  "explicacao": "Sua poesia social abolicionista marca o condoreirismo.",
+  "termos": "Literatura brasileira I Literatura brasileira II Língua Portuguesa"
  },
  {
   "id": "q44286",
@@ -5813,7 +6098,8 @@
   ],
   "correta": 4,
   "explicacao": "Bilac buscava a perfeição formal parnasiana.",
-  "imagem": "imagens/MIL-q44286.png"
+  "imagem": "imagens/MIL-q44286.png",
+  "termos": "Literatura brasileira I Literatura brasileira II Língua Portuguesa"
  },
  {
   "id": "q44287",
@@ -5833,7 +6119,8 @@
    "Realismo"
   ],
   "correta": 2,
-  "explicacao": "Cruz e Sousa liderou o Simbolismo no Brasil."
+  "explicacao": "Cruz e Sousa liderou o Simbolismo no Brasil.",
+  "termos": "Literatura brasileira I Literatura brasileira II Língua Portuguesa"
  },
  {
   "id": "q44288",
@@ -5853,7 +6140,8 @@
    "Romantismo"
   ],
   "correta": 2,
-  "explicacao": "Macunaíma é rapsódia modernista."
+  "explicacao": "Macunaíma é rapsódia modernista.",
+  "termos": "Literatura brasileira I Literatura brasileira II Língua Portuguesa"
  },
  {
   "id": "q44289",
@@ -5874,7 +6162,8 @@
   ],
   "correta": 0,
   "explicacao": "Oswald propôs 'devorar' a cultura estrangeira.",
-  "imagem": "imagens/MIL-q44289.png"
+  "imagem": "imagens/MIL-q44289.png",
+  "termos": "Literatura brasileira I Literatura brasileira II Língua Portuguesa"
  },
  {
   "id": "q44290",
@@ -5894,7 +6183,8 @@
    "A vida boêmia no Rio de Janeiro"
   ],
   "correta": 1,
-  "explicacao": "Fabiano e família fogem da seca nordestina."
+  "explicacao": "Fabiano e família fogem da seca nordestina.",
+  "termos": "Literatura brasileira I Literatura brasileira II Língua Portuguesa"
  },
  {
   "id": "q44291",
@@ -5914,7 +6204,8 @@
    "Imigrantes italianos"
   ],
   "correta": 2,
-  "explicacao": "O romance trata de menores abandonados em Salvador."
+  "explicacao": "O romance trata de menores abandonados em Salvador.",
+  "termos": "Literatura brasileira I Literatura brasileira II Língua Portuguesa"
  },
  {
   "id": "q44292",
@@ -5935,7 +6226,8 @@
   ],
   "correta": 3,
   "explicacao": "Macabéa é a nordestina de A Hora da Estrela.",
-  "imagem": "imagens/MIL-q44292.png"
+  "imagem": "imagens/MIL-q44292.png",
+  "termos": "Literatura brasileira I Literatura brasileira II Língua Portuguesa"
  },
  {
   "id": "q44293",
@@ -5955,7 +6247,8 @@
    "Tutaméia"
   ],
   "correta": 2,
-  "explicacao": "Riobaldo é o narrador de Grande Sertão: Veredas."
+  "explicacao": "Riobaldo é o narrador de Grande Sertão: Veredas.",
+  "termos": "Literatura brasileira I Literatura brasileira II Língua Portuguesa"
  },
  {
   "id": "q44294",
@@ -5975,7 +6268,8 @@
    "Lima Barreto"
   ],
   "correta": 4,
-  "explicacao": "Lima Barreto critica o ufanismo de Policarpo."
+  "explicacao": "Lima Barreto critica o ufanismo de Policarpo.",
+  "termos": "Literatura brasileira I Literatura brasileira II Língua Portuguesa"
  },
  {
   "id": "q44295",
@@ -5996,7 +6290,8 @@
   ],
   "correta": 4,
   "explicacao": "O título refere-se à seca de 1915.",
-  "imagem": "imagens/MIL-q44295.png"
+  "imagem": "imagens/MIL-q44295.png",
+  "termos": "Literatura brasileira I Literatura brasileira II Língua Portuguesa"
  },
  {
   "id": "q44296",
@@ -6016,7 +6311,8 @@
    "eterno"
   ],
   "correta": 0,
-  "explicacao": "'efêmero' significa 'passageiro'."
+  "explicacao": "'efêmero' significa 'passageiro'.",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q44297",
@@ -6036,7 +6332,8 @@
    "honesto"
   ],
   "correta": 4,
-  "explicacao": "'íntegro' significa 'honesto'."
+  "explicacao": "'íntegro' significa 'honesto'.",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q44298",
@@ -6057,7 +6354,8 @@
   ],
   "correta": 3,
   "explicacao": "'perspicaz' significa 'sagaz'.",
-  "imagem": "imagens/MIL-q44298.png"
+  "imagem": "imagens/MIL-q44298.png",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q44299",
@@ -6077,7 +6375,8 @@
    "caro"
   ],
   "correta": 1,
-  "explicacao": "'obsoleto' significa 'ultrapassado'."
+  "explicacao": "'obsoleto' significa 'ultrapassado'.",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q44300",
@@ -6097,7 +6396,8 @@
    "preguiçoso"
   ],
   "correta": 3,
-  "explicacao": "'diligente' significa 'aplicado'."
+  "explicacao": "'diligente' significa 'aplicado'.",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q44301",
@@ -6118,7 +6418,8 @@
   ],
   "correta": 1,
   "explicacao": "'escasso' significa 'pouco abundante'.",
-  "imagem": "imagens/MIL-q44301.png"
+  "imagem": "imagens/MIL-q44301.png",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q44302",
@@ -6138,7 +6439,8 @@
    "difícil"
   ],
   "correta": 4,
-  "explicacao": "'árduo' significa 'difícil'."
+  "explicacao": "'árduo' significa 'difícil'.",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q44303",
@@ -6158,7 +6460,8 @@
    "furioso"
   ],
   "correta": 3,
-  "explicacao": "'sereno' significa 'calmo'."
+  "explicacao": "'sereno' significa 'calmo'.",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q44304",
@@ -6179,7 +6482,8 @@
   ],
   "correta": 4,
   "explicacao": "'veemente' significa 'intenso'.",
-  "imagem": "imagens/MIL-q44304.png"
+  "imagem": "imagens/MIL-q44304.png",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q44305",
@@ -6199,7 +6503,8 @@
    "impossível"
   ],
   "correta": 2,
-  "explicacao": "'plausível' significa 'crível'."
+  "explicacao": "'plausível' significa 'crível'.",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q44306",
@@ -6219,7 +6524,8 @@
    "apressado"
   ],
   "correta": 3,
-  "explicacao": "'meticuloso' significa 'detalhista'."
+  "explicacao": "'meticuloso' significa 'detalhista'.",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q44307",
@@ -6240,7 +6546,8 @@
   ],
   "correta": 4,
   "explicacao": "'hostil' significa 'adverso'.",
-  "imagem": "imagens/MIL-q44307.png"
+  "imagem": "imagens/MIL-q44307.png",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q44308",
@@ -6260,7 +6567,8 @@
    "persistente"
   ],
   "correta": 4,
-  "explicacao": "'tenaz' significa 'persistente'."
+  "explicacao": "'tenaz' significa 'persistente'.",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q44309",
@@ -6280,7 +6588,8 @@
    "direto"
   ],
   "correta": 1,
-  "explicacao": "'ambíguo' significa 'dúbio'."
+  "explicacao": "'ambíguo' significa 'dúbio'.",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q44310",
@@ -6301,12 +6610,13 @@
   ],
   "correta": 3,
   "explicacao": "'sucinto' significa 'breve'.",
-  "imagem": "imagens/MIL-q44310.png"
+  "imagem": "imagens/MIL-q44310.png",
+  "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
   "id": "q44311",
   "materia": "Português",
-  "assunto": "Gramática e sintaxe",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -6321,12 +6631,13 @@
    "Advérbio"
   ],
   "correta": 3,
-  "explicacao": "Qualifica o substantivo 'aluno'."
+  "explicacao": "Qualifica o substantivo 'aluno'.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Portuguesa"
  },
  {
   "id": "q44312",
   "materia": "Português",
-  "assunto": "Gramática e sintaxe",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -6341,12 +6652,13 @@
    "Adjetivo"
   ],
   "correta": 0,
-  "explicacao": "Indica circunstância de tempo."
+  "explicacao": "Indica circunstância de tempo.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Portuguesa"
  },
  {
   "id": "q44313",
   "materia": "Português",
-  "assunto": "Gramática e sintaxe",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -6362,12 +6674,13 @@
   ],
   "correta": 1,
   "explicacao": "Retoma 'livro' e introduz oração adjetiva.",
-  "imagem": "imagens/MIL-q44313.png"
+  "imagem": "imagens/MIL-q44313.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Portuguesa"
  },
  {
   "id": "q44314",
   "materia": "Português",
-  "assunto": "Gramática e sintaxe",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -6382,12 +6695,13 @@
    "marcharam"
   ],
   "correta": 1,
-  "explicacao": "É quem pratica a ação de marchar."
+  "explicacao": "É quem pratica a ação de marchar.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Portuguesa"
  },
  {
   "id": "q44315",
   "materia": "Português",
-  "assunto": "Gramática e sintaxe",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -6402,12 +6716,13 @@
    "Objeto direto"
   ],
   "correta": 2,
-  "explicacao": "Complemento verbal regido por preposição."
+  "explicacao": "Complemento verbal regido por preposição.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Portuguesa"
  },
  {
   "id": "q44316",
   "materia": "Português",
-  "assunto": "Gramática e sintaxe",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -6423,12 +6738,13 @@
   ],
   "correta": 0,
   "explicacao": "Caracteriza o sujeito por meio de verbo de ligação.",
-  "imagem": "imagens/MIL-q44316.png"
+  "imagem": "imagens/MIL-q44316.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Portuguesa"
  },
  {
   "id": "q44317",
   "materia": "Português",
-  "assunto": "Gramática e sintaxe",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -6443,12 +6759,13 @@
    "Vocativo"
   ],
   "correta": 4,
-  "explicacao": "Termo de chamamento, isolado por vírgula."
+  "explicacao": "Termo de chamamento, isolado por vírgula.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Portuguesa"
  },
  {
   "id": "q44318",
   "materia": "Português",
-  "assunto": "Gramática e sintaxe",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -6463,12 +6780,13 @@
    "Conjunção aditiva"
   ],
   "correta": 0,
-  "explicacao": "Expressa oposição entre as orações."
+  "explicacao": "Expressa oposição entre as orações.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Portuguesa"
  },
  {
   "id": "q44319",
   "materia": "Português",
-  "assunto": "Gramática e sintaxe",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -6484,12 +6802,13 @@
   ],
   "correta": 0,
   "explicacao": "Caracteriza o substantivo 'casa'.",
-  "imagem": "imagens/MIL-q44319.png"
+  "imagem": "imagens/MIL-q44319.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Portuguesa"
  },
  {
   "id": "q44320",
   "materia": "Português",
-  "assunto": "Gramática e sintaxe",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -6504,12 +6823,13 @@
    "Objeto direto"
   ],
   "correta": 3,
-  "explicacao": "Completa o sentido do substantivo 'orgulho'."
+  "explicacao": "Completa o sentido do substantivo 'orgulho'.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Portuguesa"
  },
  {
   "id": "q44321",
   "materia": "Português",
-  "assunto": "Gramática e sintaxe",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -6524,12 +6844,13 @@
    "Oculto: ele"
   ],
   "correta": 3,
-  "explicacao": "Verbo 'chover' indica fenômeno natural, impessoal."
+  "explicacao": "Verbo 'chover' indica fenômeno natural, impessoal.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Portuguesa"
  },
  {
   "id": "q44322",
   "materia": "Português",
-  "assunto": "Gramática e sintaxe",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -6545,12 +6866,13 @@
   ],
   "correta": 4,
   "explicacao": "'Se' é partícula apassivadora; 'casas' é sujeito paciente.",
-  "imagem": "imagens/MIL-q44322.png"
+  "imagem": "imagens/MIL-q44322.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Portuguesa"
  },
  {
   "id": "q44323",
   "materia": "Português",
-  "assunto": "Gramática e sintaxe",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -6565,12 +6887,13 @@
    "Verbo de ligação"
   ],
   "correta": 4,
-  "explicacao": "Liga sujeito ao predicativo 'cansado'."
+  "explicacao": "Liga sujeito ao predicativo 'cansado'.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Portuguesa"
  },
  {
   "id": "q44324",
   "materia": "Português",
-  "assunto": "Gramática e sintaxe",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -6585,12 +6908,13 @@
    "Artigo definido"
   ],
   "correta": 2,
-  "explicacao": "Indica posição/distância do objeto."
+  "explicacao": "Indica posição/distância do objeto.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Portuguesa"
  },
  {
   "id": "q44325",
   "materia": "Português",
-  "assunto": "Gramática e sintaxe",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -6606,7 +6930,8 @@
   ],
   "correta": 4,
   "explicacao": "'Para que' introduz oração subordinada final.",
-  "imagem": "imagens/MIL-q44325.png"
+  "imagem": "imagens/MIL-q44325.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Portuguesa"
  },
  {
   "id": "q44326",
@@ -6626,7 +6951,8 @@
    "Faz dois anos que ele se formou."
   ],
   "correta": 4,
-  "explicacao": "'Fazer' indicando tempo decorrido é impessoal: faz dois anos."
+  "explicacao": "'Fazer' indicando tempo decorrido é impessoal: faz dois anos.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44327",
@@ -6646,7 +6972,8 @@
    "Havia muitos candidatos nas sala."
   ],
   "correta": 3,
-  "explicacao": "'Haver' com sentido de existir é impessoal."
+  "explicacao": "'Haver' com sentido de existir é impessoal.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44328",
@@ -6667,7 +6994,8 @@
   ],
   "correta": 0,
   "explicacao": "Crase antes de substantivo feminino determinado e de hora determinada.",
-  "imagem": "imagens/MIL-q44328.png"
+  "imagem": "imagens/MIL-q44328.png",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44329",
@@ -6687,7 +7015,8 @@
    "Ele se referiu a à diretora da escola."
   ],
   "correta": 2,
-  "explicacao": "Referir-se a + a diretora = à diretora."
+  "explicacao": "Referir-se a + a diretora = à diretora.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44330",
@@ -6707,7 +7036,8 @@
    "Assistimos com o filme ontem à noite."
   ],
   "correta": 0,
-  "explicacao": "'Assistir' (presenciar) é transitivo indireto: assistir a."
+  "explicacao": "'Assistir' (presenciar) é transitivo indireto: assistir a.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44331",
@@ -6728,7 +7058,8 @@
   ],
   "correta": 0,
   "explicacao": "'Preferir' rege 'a': prefiro X a Y, sem 'mais/do que'.",
-  "imagem": "imagens/MIL-q44331.png"
+  "imagem": "imagens/MIL-q44331.png",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44332",
@@ -6748,7 +7079,8 @@
    "É proibida a entrada de animais."
   ],
   "correta": 4,
-  "explicacao": "Com artigo definido, 'proibida' concorda com 'entrada'."
+  "explicacao": "Com artigo definido, 'proibida' concorda com 'entrada'.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44333",
@@ -6768,7 +7100,8 @@
    "Os aluno mesmos fizeram o trabalho."
   ],
   "correta": 1,
-  "explicacao": "'Mesmos' concorda com 'alunos' (masculino plural)."
+  "explicacao": "'Mesmos' concorda com 'alunos' (masculino plural).",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44334",
@@ -6789,7 +7122,8 @@
   ],
   "correta": 1,
   "explicacao": "Com 'a maioria de', o verbo pode concordar com 'maioria' (singular).",
-  "imagem": "imagens/MIL-q44334.png"
+  "imagem": "imagens/MIL-q44334.png",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44335",
@@ -6809,7 +7143,8 @@
    "Chegou em São Paulo pela manhã."
   ],
   "correta": 1,
-  "explicacao": "'Chegar' rege a preposição 'a' para destino."
+  "explicacao": "'Chegar' rege a preposição 'a' para destino.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44336",
@@ -6829,7 +7164,8 @@
    "Fazem frio nesta época do ano."
   ],
   "correta": 2,
-  "explicacao": "Verbo indicando fenômeno natural é impessoal."
+  "explicacao": "Verbo indicando fenômeno natural é impessoal.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44337",
@@ -6850,7 +7186,8 @@
   ],
   "correta": 4,
   "explicacao": "Ir a + a praia = à praia.",
-  "imagem": "imagens/MIL-q44337.png"
+  "imagem": "imagens/MIL-q44337.png",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44338",
@@ -6870,7 +7207,8 @@
    "Seguem anexo os documentos solicitados."
   ],
   "correta": 3,
-  "explicacao": "'Anexos' concorda com 'documentos'."
+  "explicacao": "'Anexos' concorda com 'documentos'.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44339",
@@ -6890,7 +7228,8 @@
    "É meio-dia e meia."
   ],
   "correta": 4,
-  "explicacao": "'Meia' concorda com 'hora' subentendida."
+  "explicacao": "'Meia' concorda com 'hora' subentendida.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44340",
@@ -6911,7 +7250,8 @@
   ],
   "correta": 4,
   "explicacao": "'Obedecer' é transitivo indireto: obedecer a.",
-  "imagem": "imagens/MIL-q44340.png"
+  "imagem": "imagens/MIL-q44340.png",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44341",
@@ -6931,7 +7271,8 @@
    "Houve muitos problema na operação."
   ],
   "correta": 0,
-  "explicacao": "'Haver' (existir) é impessoal."
+  "explicacao": "'Haver' (existir) é impessoal.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44342",
@@ -6951,7 +7292,8 @@
    "Estudou das oito às dez."
   ],
   "correta": 4,
-  "explicacao": "Paralelismo: das... às..."
+  "explicacao": "Paralelismo: das... às...",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44343",
@@ -6972,7 +7314,8 @@
   ],
   "correta": 2,
   "explicacao": "Nome no plural com artigo plural leva verbo no plural.",
-  "imagem": "imagens/MIL-q44343.png"
+  "imagem": "imagens/MIL-q44343.png",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44344",
@@ -6992,7 +7335,8 @@
    "Informou ao aluno o resultado chegou."
   ],
   "correta": 3,
-  "explicacao": "Informar alguém de algo é construção correta."
+  "explicacao": "Informar alguém de algo é construção correta.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44345",
@@ -7012,12 +7356,13 @@
    "Mais de um alunos faltou à aula."
   ],
   "correta": 0,
-  "explicacao": "Com 'mais de um', o verbo fica no singular."
+  "explicacao": "Com 'mais de um', o verbo fica no singular.",
+  "termos": "Concordância e regência Língua Portuguesa Regência e crase"
  },
  {
   "id": "q44346",
   "materia": "Português",
-  "assunto": "Ortografia, acentuação e pontuação",
+  "assunto": "Ortografia e acentuação",
   "concursos": [
    "afa",
    "aman",
@@ -7033,12 +7378,13 @@
   ],
   "correta": 0,
   "explicacao": "A grafia correta é 'exceção'.",
-  "imagem": "imagens/MIL-q44346.png"
+  "imagem": "imagens/MIL-q44346.png",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q44347",
   "materia": "Português",
-  "assunto": "Ortografia, acentuação e pontuação",
+  "assunto": "Ortografia e acentuação",
   "concursos": [
    "afa",
    "aman",
@@ -7053,12 +7399,13 @@
    "privilégio"
   ],
   "correta": 4,
-  "explicacao": "Grafia: privilégio, com i na primeira sílaba."
+  "explicacao": "Grafia: privilégio, com i na primeira sílaba.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q44348",
   "materia": "Português",
-  "assunto": "Ortografia, acentuação e pontuação",
+  "assunto": "Ortografia e acentuação",
   "concursos": [
    "afa",
    "aman",
@@ -7073,12 +7420,13 @@
    "beneficiente"
   ],
   "correta": 3,
-  "explicacao": "O correto é 'beneficente', sem i após o c."
+  "explicacao": "O correto é 'beneficente', sem i após o c.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q44349",
   "materia": "Português",
-  "assunto": "Ortografia, acentuação e pontuação",
+  "assunto": "Ortografia e acentuação",
   "concursos": [
    "afa",
    "aman",
@@ -7094,12 +7442,13 @@
   ],
   "correta": 0,
   "explicacao": "Após 'en', usa-se x: enxergar.",
-  "imagem": "imagens/MIL-q44349.png"
+  "imagem": "imagens/MIL-q44349.png",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q44350",
   "materia": "Português",
-  "assunto": "Ortografia, acentuação e pontuação",
+  "assunto": "Ortografia e acentuação",
   "concursos": [
    "afa",
    "aman",
@@ -7114,12 +7463,13 @@
    "héroi"
   ],
   "correta": 0,
-  "explicacao": "Ditongo aberto 'ói' é acentuado."
+  "explicacao": "Ditongo aberto 'ói' é acentuado.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q44351",
   "materia": "Português",
-  "assunto": "Ortografia, acentuação e pontuação",
+  "assunto": "Ortografia e acentuação",
   "concursos": [
    "afa",
    "aman",
@@ -7134,12 +7484,13 @@
    "sáude"
   ],
   "correta": 1,
-  "explicacao": "Hiato com u tônico: saúde."
+  "explicacao": "Hiato com u tônico: saúde.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q44352",
   "materia": "Português",
-  "assunto": "Ortografia, acentuação e pontuação",
+  "assunto": "Ortografia e acentuação",
   "concursos": [
    "afa",
    "aman",
@@ -7155,12 +7506,13 @@
   ],
   "correta": 1,
   "explicacao": "Adjunto intercalado entre vírgulas.",
-  "imagem": "imagens/MIL-q44352.png"
+  "imagem": "imagens/MIL-q44352.png",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q44353",
   "materia": "Português",
-  "assunto": "Ortografia, acentuação e pontuação",
+  "assunto": "Ortografia e acentuação",
   "concursos": [
    "afa",
    "aman",
@@ -7175,12 +7527,13 @@
    "Ele, comprou livros, cadernos e canetas."
   ],
   "correta": 2,
-  "explicacao": "Itens de enumeração separados por vírgula, sem vírgula antes do 'e' final simples."
+  "explicacao": "Itens de enumeração separados por vírgula, sem vírgula antes do 'e' final simples.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q44354",
   "materia": "Português",
-  "assunto": "Ortografia, acentuação e pontuação",
+  "assunto": "Ortografia e acentuação",
   "concursos": [
    "afa",
    "aman",
@@ -7195,12 +7548,13 @@
    "Quando cheguei todos já, haviam saído."
   ],
   "correta": 3,
-  "explicacao": "Oração subordinada anteposta é separada por vírgula."
+  "explicacao": "Oração subordinada anteposta é separada por vírgula.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q44355",
   "materia": "Português",
-  "assunto": "Ortografia, acentuação e pontuação",
+  "assunto": "Ortografia e acentuação",
   "concursos": [
    "afa",
    "aman",
@@ -7216,12 +7570,13 @@
   ],
   "correta": 3,
   "explicacao": "Verbos derivados de substantivos com s: analisar (análise).",
-  "imagem": "imagens/MIL-q44355.png"
+  "imagem": "imagens/MIL-q44355.png",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q44356",
   "materia": "Português",
-  "assunto": "Ortografia, acentuação e pontuação",
+  "assunto": "Ortografia e acentuação",
   "concursos": [
    "afa",
    "aman",
@@ -7236,12 +7591,13 @@
    "pesqisa"
   ],
   "correta": 1,
-  "explicacao": "Grafia correta: pesquisa."
+  "explicacao": "Grafia correta: pesquisa.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q44357",
   "materia": "Português",
-  "assunto": "Ortografia, acentuação e pontuação",
+  "assunto": "Ortografia e acentuação",
   "concursos": [
    "afa",
    "aman",
@@ -7256,12 +7612,13 @@
    "tambéms"
   ],
   "correta": 2,
-  "explicacao": "Oxítona terminada em -em: também."
+  "explicacao": "Oxítona terminada em -em: também.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q44358",
   "materia": "Português",
-  "assunto": "Ortografia, acentuação e pontuação",
+  "assunto": "Ortografia e acentuação",
   "concursos": [
    "afa",
    "aman",
@@ -7277,12 +7634,13 @@
   ],
   "correta": 4,
   "explicacao": "Aposto explicativo entre vírgulas.",
-  "imagem": "imagens/MIL-q44358.png"
+  "imagem": "imagens/MIL-q44358.png",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q44359",
   "materia": "Português",
-  "assunto": "Ortografia, acentuação e pontuação",
+  "assunto": "Ortografia e acentuação",
   "concursos": [
    "afa",
    "aman",
@@ -7297,12 +7655,13 @@
    "ascessão"
   ],
   "correta": 0,
-  "explicacao": "Grafia: ascensão, com sc."
+  "explicacao": "Grafia: ascensão, com sc.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q44360",
   "materia": "Português",
-  "assunto": "Ortografia, acentuação e pontuação",
+  "assunto": "Ortografia e acentuação",
   "concursos": [
    "afa",
    "aman",
@@ -7317,7 +7676,8 @@
    "facíl"
   ],
   "correta": 2,
-  "explicacao": "Paroxítona terminada em l: fácil."
+  "explicacao": "Paroxítona terminada em l: fácil.",
+  "termos": "Língua Portuguesa Ortografia, acentuação e pontuação"
  },
  {
   "id": "q44361",
@@ -7338,7 +7698,8 @@
   ],
   "correta": 4,
   "explicacao": "Eu pus, tu puseste, ele pôs.",
-  "imagem": "imagens/MIL-q44361.png"
+  "imagem": "imagens/MIL-q44361.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44362",
@@ -7358,7 +7719,8 @@
    "tenha"
   ],
   "correta": 1,
-  "explicacao": "Condicional com pretérito imperfeito do subjuntivo."
+  "explicacao": "Condicional com pretérito imperfeito do subjuntivo.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44363",
@@ -7378,7 +7740,8 @@
    "chegasse"
   ],
   "correta": 2,
-  "explicacao": "Futuro do subjuntivo após 'quando'."
+  "explicacao": "Futuro do subjuntivo após 'quando'.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44364",
@@ -7399,7 +7762,8 @@
   ],
   "correta": 1,
   "explicacao": "Palavra negativa atrai o pronome (próclise).",
-  "imagem": "imagens/MIL-q44364.png"
+  "imagem": "imagens/MIL-q44364.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44365",
@@ -7419,7 +7783,8 @@
    "Entregarei-lhe o documento amanhã."
   ],
   "correta": 1,
-  "explicacao": "Futuro do presente admite mesóclise."
+  "explicacao": "Futuro do presente admite mesóclise.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44366",
@@ -7439,7 +7804,8 @@
    "imprensado"
   ],
   "correta": 3,
-  "explicacao": "Com 'ser', usa-se o particípio irregular: impresso."
+  "explicacao": "Com 'ser', usa-se o particípio irregular: impresso.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44367",
@@ -7460,7 +7826,8 @@
   ],
   "correta": 3,
   "explicacao": "Pretérito perfeito para fato concluído ontem.",
-  "imagem": "imagens/MIL-q44367.png"
+  "imagem": "imagens/MIL-q44367.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44368",
@@ -7480,7 +7847,8 @@
    "me"
   ],
   "correta": 3,
-  "explicacao": "Antes de infinitivo com sujeito, usa-se 'eu'."
+  "explicacao": "Antes de infinitivo com sujeito, usa-se 'eu'.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44369",
@@ -7500,7 +7868,8 @@
    "Havias"
   ],
   "correta": 1,
-  "explicacao": "'Haver' impessoal fica na 3ª pessoa do singular."
+  "explicacao": "'Haver' impessoal fica na 3ª pessoa do singular.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44370",
@@ -7521,7 +7890,8 @@
   ],
   "correta": 2,
   "explicacao": "Imperativo afirmativo de tu: faz (ou faze).",
-  "imagem": "imagens/MIL-q44370.png"
+  "imagem": "imagens/MIL-q44370.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44371",
@@ -7541,7 +7911,8 @@
    "saísse"
   ],
   "correta": 4,
-  "explicacao": "Imperfeito do subjuntivo na condição hipotética."
+  "explicacao": "Imperfeito do subjuntivo na condição hipotética.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44372",
@@ -7561,7 +7932,8 @@
    "Este caderno lá é meu; aquele aqui é seu."
   ],
   "correta": 3,
-  "explicacao": "'Este' = perto de quem fala; 'aquele' = longe de ambos."
+  "explicacao": "'Este' = perto de quem fala; 'aquele' = longe de ambos.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44373",
@@ -7582,7 +7954,8 @@
   ],
   "correta": 0,
   "explicacao": "Futuro do presente para amanhã.",
-  "imagem": "imagens/MIL-q44373.png"
+  "imagem": "imagens/MIL-q44373.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44374",
@@ -7602,7 +7975,8 @@
    "veem"
   ],
   "correta": 0,
-  "explicacao": "Eles vêm, com acento circunflexo."
+  "explicacao": "Eles vêm, com acento circunflexo.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44375",
@@ -7622,7 +7996,8 @@
    "prestassem"
   ],
   "correta": 0,
-  "explicacao": "Presente do subjuntivo após 'é preciso que'."
+  "explicacao": "Presente do subjuntivo após 'é preciso que'.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44376",
@@ -7643,7 +8018,8 @@
   ],
   "correta": 2,
   "explicacao": "Ela poupava e usou a poupança para ajudar o irmão.",
-  "imagem": "imagens/MIL-q44376.png"
+  "imagem": "imagens/MIL-q44376.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44377",
@@ -7663,7 +8039,8 @@
    "Estranheza e abandono"
   ],
   "correta": 4,
-  "explicacao": "Ruas vazias ao meio-dia criam sensação de abandono."
+  "explicacao": "Ruas vazias ao meio-dia criam sensação de abandono.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44378",
@@ -7683,7 +8060,8 @@
    "Arrogância do aluno"
   ],
   "correta": 2,
-  "explicacao": "Ele reconhece o quanto ainda ignora."
+  "explicacao": "Ele reconhece o quanto ainda ignora.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44379",
@@ -7704,7 +8082,8 @@
   ],
   "correta": 1,
   "explicacao": "Atribui ação humana (assobiar) ao vento.",
-  "imagem": "imagens/MIL-q44379.png"
+  "imagem": "imagens/MIL-q44379.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44380",
@@ -7724,7 +8103,8 @@
    "Comparação explícita"
   ],
   "correta": 2,
-  "explicacao": "Exagero intencional: rios de lágrimas."
+  "explicacao": "Exagero intencional: rios de lágrimas.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44381",
@@ -7744,7 +8124,8 @@
    "Comparação com 'como'"
   ],
   "correta": 2,
-  "explicacao": "Identificação direta, sem termo comparativo."
+  "explicacao": "Identificação direta, sem termo comparativo.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44382",
@@ -7765,7 +8146,8 @@
   ],
   "correta": 3,
   "explicacao": "Eufemismo suaviza expressão desagradável.",
-  "imagem": "imagens/MIL-q44382.png"
+  "imagem": "imagens/MIL-q44382.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44383",
@@ -7785,7 +8167,8 @@
    "Metonímia"
   ],
   "correta": 4,
-  "explicacao": "Troca do autor pela obra é metonímia."
+  "explicacao": "Troca do autor pela obra é metonímia.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44384",
@@ -7805,7 +8188,8 @@
    "Gradação"
   ],
   "correta": 3,
-  "explicacao": "Ideias contraditórias: silêncio que grita."
+  "explicacao": "Ideias contraditórias: silêncio que grita.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44385",
@@ -7826,7 +8210,8 @@
   ],
   "correta": 2,
   "explicacao": "Há benefício contraposto a um problema.",
-  "imagem": "imagens/MIL-q44385.png"
+  "imagem": "imagens/MIL-q44385.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44386",
@@ -7846,7 +8231,8 @@
    "Agricultores devem evitar o vento"
   ],
   "correta": 3,
-  "explicacao": "Sentido figurado: consequências proporcionais e agravadas."
+  "explicacao": "Sentido figurado: consequências proporcionais e agravadas.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44387",
@@ -7866,7 +8252,8 @@
    "Cacofonia"
   ],
   "correta": 1,
-  "explicacao": "'Subir' já indica 'para cima'."
+  "explicacao": "'Subir' já indica 'para cima'.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44388",
@@ -7887,7 +8274,8 @@
   ],
   "correta": 3,
   "explicacao": "Ela ficou com a carta não entregue após a partida.",
-  "imagem": "imagens/MIL-q44388.png"
+  "imagem": "imagens/MIL-q44388.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44389",
@@ -7907,7 +8295,8 @@
    "Personificação"
   ],
   "correta": 0,
-  "explicacao": "Diz-se o contrário do que se quer expressar."
+  "explicacao": "Diz-se o contrário do que se quer expressar.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44390",
@@ -7927,12 +8316,13 @@
    "Eufemismo"
   ],
   "correta": 3,
-  "explicacao": "A vida é identificada com uma viagem."
+  "explicacao": "A vida é identificada com uma viagem.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q44391",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -7948,12 +8338,13 @@
   ],
   "correta": 0,
   "explicacao": "'rapid' means 'fast'.",
-  "imagem": "imagens/MIL-q44391.png"
+  "imagem": "imagens/MIL-q44391.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44392",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -7968,12 +8359,13 @@
    "borrow"
   ],
   "correta": 2,
-  "explicacao": "'purchase' means 'buy'."
+  "explicacao": "'purchase' means 'buy'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44393",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -7988,12 +8380,13 @@
    "start"
   ],
   "correta": 4,
-  "explicacao": "'begin' means 'start'."
+  "explicacao": "'begin' means 'start'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44394",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8009,12 +8402,13 @@
   ],
   "correta": 2,
   "explicacao": "'difficult' means 'hard'.",
-  "imagem": "imagens/MIL-q44394.png"
+  "imagem": "imagens/MIL-q44394.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44395",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8029,12 +8423,13 @@
    "recent"
   ],
   "correta": 1,
-  "explicacao": "'ancient' means 'very old'."
+  "explicacao": "'ancient' means 'very old'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44396",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8049,12 +8444,13 @@
    "weak"
   ],
   "correta": 3,
-  "explicacao": "'brave' means 'courageous'."
+  "explicacao": "'brave' means 'courageous'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44397",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8070,12 +8466,13 @@
   ],
   "correta": 0,
   "explicacao": "'wealthy' means 'rich'.",
-  "imagem": "imagens/MIL-q44397.png"
+  "imagem": "imagens/MIL-q44397.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44398",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8090,12 +8487,13 @@
    "false"
   ],
   "correta": 3,
-  "explicacao": "'accurate' means 'exact'."
+  "explicacao": "'accurate' means 'exact'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44399",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8110,12 +8508,13 @@
    "optional"
   ],
   "correta": 1,
-  "explicacao": "'essential' means 'necessary'."
+  "explicacao": "'essential' means 'necessary'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44400",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8131,12 +8530,13 @@
   ],
   "correta": 1,
   "explicacao": "'frequent' means 'common'.",
-  "imagem": "imagens/MIL-q44400.png"
+  "imagem": "imagens/MIL-q44400.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44401",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8151,12 +8551,13 @@
    "rude"
   ],
   "correta": 2,
-  "explicacao": "'polite' means 'courteous'."
+  "explicacao": "'polite' means 'courteous'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44402",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8171,12 +8572,13 @@
    "bright"
   ],
   "correta": 1,
-  "explicacao": "'silent' means 'quiet'."
+  "explicacao": "'silent' means 'quiet'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44403",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8192,12 +8594,13 @@
   ],
   "correta": 4,
   "explicacao": "'dangerous' means 'risky'.",
-  "imagem": "imagens/MIL-q44403.png"
+  "imagem": "imagens/MIL-q44403.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44404",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8212,12 +8615,13 @@
    "mean"
   ],
   "correta": 1,
-  "explicacao": "'generous' means 'giving'."
+  "explicacao": "'generous' means 'giving'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44405",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8232,12 +8636,13 @@
    "truthful"
   ],
   "correta": 4,
-  "explicacao": "'honest' means 'truthful'."
+  "explicacao": "'honest' means 'truthful'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44406",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8253,12 +8658,13 @@
   ],
   "correta": 2,
   "explicacao": "'huge' means 'enormous'.",
-  "imagem": "imagens/MIL-q44406.png"
+  "imagem": "imagens/MIL-q44406.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44407",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8273,12 +8679,13 @@
    "lazy"
   ],
   "correta": 0,
-  "explicacao": "'intelligent' means 'smart'."
+  "explicacao": "'intelligent' means 'smart'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44408",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8293,12 +8700,13 @@
    "unique"
   ],
   "correta": 3,
-  "explicacao": "'ordinary' means 'usual'."
+  "explicacao": "'ordinary' means 'usual'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44409",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8314,12 +8722,13 @@
   ],
   "correta": 0,
   "explicacao": "'precious' means 'valuable'.",
-  "imagem": "imagens/MIL-q44409.png"
+  "imagem": "imagens/MIL-q44409.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44410",
   "materia": "Inglês",
-  "assunto": "Vocabulary",
+  "assunto": "Vocabulário",
   "concursos": [
    "afa",
    "aman",
@@ -8334,7 +8743,8 @@
    "failure"
   ],
   "correta": 1,
-  "explicacao": "'victory' means 'win'."
+  "explicacao": "'victory' means 'win'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q44411",
@@ -8354,7 +8764,8 @@
    "explain"
   ],
   "correta": 0,
-  "explicacao": "'put off' means 'postpone'."
+  "explicacao": "'put off' means 'postpone'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44412",
@@ -8375,7 +8786,8 @@
   ],
   "correta": 1,
   "explicacao": "'look after' means 'take care of'.",
-  "imagem": "imagens/MIL-q44412.png"
+  "imagem": "imagens/MIL-q44412.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44413",
@@ -8395,7 +8807,8 @@
    "continue"
   ],
   "correta": 2,
-  "explicacao": "'give up' means 'stop trying'."
+  "explicacao": "'give up' means 'stop trying'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44414",
@@ -8415,7 +8828,8 @@
    "enter running"
   ],
   "correta": 2,
-  "explicacao": "'run into' means 'meet by chance'."
+  "explicacao": "'run into' means 'meet by chance'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44415",
@@ -8436,7 +8850,8 @@
   ],
   "correta": 1,
   "explicacao": "'bring up' means 'raise a topic / raise a child'.",
-  "imagem": "imagens/MIL-q44415.png"
+  "imagem": "imagens/MIL-q44415.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44416",
@@ -8456,7 +8871,8 @@
    "refuse"
   ],
   "correta": 4,
-  "explicacao": "'turn down' means 'refuse'."
+  "explicacao": "'turn down' means 'refuse'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44417",
@@ -8476,7 +8892,8 @@
    "lose"
   ],
   "correta": 2,
-  "explicacao": "'find out' means 'discover'."
+  "explicacao": "'find out' means 'discover'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44418",
@@ -8497,7 +8914,8 @@
   ],
   "correta": 0,
   "explicacao": "'get along with' means 'have a good relationship with'.",
-  "imagem": "imagens/MIL-q44418.png"
+  "imagem": "imagens/MIL-q44418.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44419",
@@ -8517,7 +8935,8 @@
    "avoid"
   ],
   "correta": 3,
-  "explicacao": "'look forward to' means 'anticipate with pleasure'."
+  "explicacao": "'look forward to' means 'anticipate with pleasure'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44420",
@@ -8537,7 +8956,8 @@
    "leave the ground / remove"
   ],
   "correta": 4,
-  "explicacao": "'take off' means 'leave the ground / remove'."
+  "explicacao": "'take off' means 'leave the ground / remove'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44421",
@@ -8558,7 +8978,8 @@
   ],
   "correta": 4,
   "explicacao": "'come up with' means 'invent / produce an idea'.",
-  "imagem": "imagens/MIL-q44421.png"
+  "imagem": "imagens/MIL-q44421.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44422",
@@ -8578,7 +8999,8 @@
    "sell"
   ],
   "correta": 1,
-  "explicacao": "'break down' means 'stop working (machine)'."
+  "explicacao": "'break down' means 'stop working (machine)'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44423",
@@ -8598,7 +9020,8 @@
    "stop"
   ],
   "correta": 1,
-  "explicacao": "'carry on' means 'continue'."
+  "explicacao": "'carry on' means 'continue'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44424",
@@ -8619,7 +9042,8 @@
   ],
   "correta": 1,
   "explicacao": "'set up' means 'establish / arrange'.",
-  "imagem": "imagens/MIL-q44424.png"
+  "imagem": "imagens/MIL-q44424.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44425",
@@ -8639,12 +9063,13 @@
    "argue"
   ],
   "correta": 2,
-  "explicacao": "'work out' means 'exercise / solve'."
+  "explicacao": "'work out' means 'exercise / solve'.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44426",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8659,12 +9084,13 @@
    "going"
   ],
   "correta": 3,
-  "explicacao": "Third person singular in present simple: goes."
+  "explicacao": "Third person singular in present simple: goes.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44427",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8680,12 +9106,13 @@
   ],
   "correta": 2,
   "explicacao": "Past simple for finished past time.",
-  "imagem": "imagens/MIL-q44427.png"
+  "imagem": "imagens/MIL-q44427.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44428",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8700,12 +9127,13 @@
    "from"
   ],
   "correta": 0,
-  "explicacao": "'Since' + starting point."
+  "explicacao": "'Since' + starting point.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44429",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8720,12 +9148,13 @@
    "for"
   ],
   "correta": 4,
-  "explicacao": "'For' + duration."
+  "explicacao": "'For' + duration.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44430",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8741,12 +9170,13 @@
   ],
   "correta": 1,
   "explicacao": "First conditional: if + present, will + verb.",
-  "imagem": "imagens/MIL-q44430.png"
+  "imagem": "imagens/MIL-q44430.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44431",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8761,12 +9191,13 @@
    "will be"
   ],
   "correta": 0,
-  "explicacao": "Second conditional: if I were..."
+  "explicacao": "Second conditional: if I were...",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44432",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8781,12 +9212,13 @@
    "passes"
   ],
   "correta": 2,
-  "explicacao": "Third conditional: would have + participle."
+  "explicacao": "Third conditional: would have + participle.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44433",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8802,12 +9234,13 @@
   ],
   "correta": 0,
   "explicacao": "Passive voice in past: was sent.",
-  "imagem": "imagens/MIL-q44433.png"
+  "imagem": "imagens/MIL-q44433.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44434",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8822,12 +9255,13 @@
    "is spoken"
   ],
   "correta": 4,
-  "explicacao": "Present passive: is spoken."
+  "explicacao": "Present passive: is spoken.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44435",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8842,12 +9276,13 @@
    "might yesterday"
   ],
   "correta": 0,
-  "explicacao": "'Must' expresses obligation."
+  "explicacao": "'Must' expresses obligation.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44436",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8863,12 +9298,13 @@
   ],
   "correta": 4,
   "explicacao": "'Could' is past ability.",
-  "imagem": "imagens/MIL-q44436.png"
+  "imagem": "imagens/MIL-q44436.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44437",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8883,12 +9319,13 @@
    "Must yesterday"
   ],
   "correta": 3,
-  "explicacao": "'Could you...?' is a polite request."
+  "explicacao": "'Could you...?' is a polite request.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44438",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8903,12 +9340,13 @@
    "than"
   ],
   "correta": 4,
-  "explicacao": "Comparative + than."
+  "explicacao": "Comparative + than.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44439",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8924,12 +9362,13 @@
   ],
   "correta": 2,
   "explicacao": "Superlative of good is best.",
-  "imagem": "imagens/MIL-q44439.png"
+  "imagem": "imagens/MIL-q44439.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44440",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8944,12 +9383,13 @@
    "more carefully"
   ],
   "correta": 4,
-  "explicacao": "Adverb comparative: more carefully."
+  "explicacao": "Adverb comparative: more carefully.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44441",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8964,12 +9404,13 @@
    "watch tomorrow"
   ],
   "correta": 0,
-  "explicacao": "Past continuous for action in progress."
+  "explicacao": "Past continuous for action in progress.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44442",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -8985,12 +9426,13 @@
   ],
   "correta": 3,
   "explicacao": "Future perfect: will have built.",
-  "imagem": "imagens/MIL-q44442.png"
+  "imagem": "imagens/MIL-q44442.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44443",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9005,12 +9447,13 @@
    "to live yesterday"
   ],
   "correta": 0,
-  "explicacao": "Reported speech: backshift to lived."
+  "explicacao": "Reported speech: backshift to lived.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44444",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9025,12 +9468,13 @@
    "is yesterday"
   ],
   "correta": 2,
-  "explicacao": "Reported speech backshift: is -> was."
+  "explicacao": "Reported speech backshift: is -> was.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44445",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9046,12 +9490,13 @@
   ],
   "correta": 1,
   "explicacao": "'Who' for people as subject.",
-  "imagem": "imagens/MIL-q44445.png"
+  "imagem": "imagens/MIL-q44445.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44446",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9066,12 +9511,13 @@
    "which person"
   ],
   "correta": 3,
-  "explicacao": "'Where' for place."
+  "explicacao": "'Where' for place.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44447",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9086,12 +9532,13 @@
    "don't I"
   ],
   "correta": 2,
-  "explicacao": "Tag question reverses polarity."
+  "explicacao": "Tag question reverses polarity.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44448",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9107,12 +9554,13 @@
   ],
   "correta": 0,
   "explicacao": "'Already' in affirmative present perfect.",
-  "imagem": "imagens/MIL-q44448.png"
+  "imagem": "imagens/MIL-q44448.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44449",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9127,12 +9575,13 @@
    "already yesterday"
   ],
   "correta": 3,
-  "explicacao": "'Yet' in questions about expected completion."
+  "explicacao": "'Yet' in questions about expected completion.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44450",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9147,12 +9596,13 @@
    "some yesterday"
   ],
   "correta": 0,
-  "explicacao": "'Any' in negative sentences with uncountable noun."
+  "explicacao": "'Any' in negative sentences with uncountable noun.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44451",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9168,12 +9618,13 @@
   ],
   "correta": 3,
   "explicacao": "'Many' with countable plural.",
-  "imagem": "imagens/MIL-q44451.png"
+  "imagem": "imagens/MIL-q44451.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44452",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9188,12 +9639,13 @@
    "a"
   ],
   "correta": 1,
-  "explicacao": "'Much' with uncountable noun."
+  "explicacao": "'Much' with uncountable noun.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44453",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9208,12 +9660,13 @@
    "from"
   ],
   "correta": 3,
-  "explicacao": "'On' with days."
+  "explicacao": "'On' with days.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44454",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9229,12 +9682,13 @@
   ],
   "correta": 0,
   "explicacao": "'At' with clock times.",
-  "imagem": "imagens/MIL-q44454.png"
+  "imagem": "imagens/MIL-q44454.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44455",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9249,12 +9703,13 @@
    "in"
   ],
   "correta": 4,
-  "explicacao": "'In' with years."
+  "explicacao": "'In' with years.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44456",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9269,12 +9724,13 @@
    "about of"
   ],
   "correta": 1,
-  "explicacao": "Interested in."
+  "explicacao": "Interested in.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44457",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9290,12 +9746,13 @@
   ],
   "correta": 3,
   "explicacao": "Good at.",
-  "imagem": "imagens/MIL-q44457.png"
+  "imagem": "imagens/MIL-q44457.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44458",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9310,12 +9767,13 @@
    "with"
   ],
   "correta": 2,
-  "explicacao": "Apologize for + -ing."
+  "explicacao": "Apologize for + -ing.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44459",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9330,12 +9788,13 @@
    "to be yesterday"
   ],
   "correta": 1,
-  "explicacao": "Despite + -ing."
+  "explicacao": "Despite + -ing.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44460",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9351,12 +9810,13 @@
   ],
   "correta": 1,
   "explicacao": "Unless = if not; first conditional.",
-  "imagem": "imagens/MIL-q44460.png"
+  "imagem": "imagens/MIL-q44460.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44461",
   "materia": "Inglês",
-  "assunto": "Reading comprehension",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "afa",
    "aman",
@@ -9371,12 +9831,13 @@
    "To train before school"
   ],
   "correta": 4,
-  "explicacao": "The text states she trains before school."
+  "explicacao": "The text states she trains before school.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q44462",
   "materia": "Inglês",
-  "assunto": "Reading comprehension",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "afa",
    "aman",
@@ -9391,12 +9852,13 @@
    "Because of heavy rain"
   ],
   "correta": 0,
-  "explicacao": "Repairs to the roof are the reason."
+  "explicacao": "Repairs to the roof are the reason.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q44463",
   "materia": "Inglês",
-  "assunto": "Reading comprehension",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "afa",
    "aman",
@@ -9412,12 +9874,13 @@
   ],
   "correta": 0,
   "explicacao": "Both benefits are stated in the text.",
-  "imagem": "imagens/MIL-q44463.png"
+  "imagem": "imagens/MIL-q44463.png",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q44464",
   "materia": "Inglês",
-  "assunto": "Reading comprehension",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "afa",
    "aman",
@@ -9432,12 +9895,13 @@
    "Last year"
   ],
   "correta": 2,
-  "explicacao": "The text gives 1890."
+  "explicacao": "The text gives 1890.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q44465",
   "materia": "Inglês",
-  "assunto": "Reading comprehension",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "afa",
    "aman",
@@ -9452,12 +9916,13 @@
    "Works as a tour guide"
   ],
   "correta": 4,
-  "explicacao": "She is a tour guide."
+  "explicacao": "She is a tour guide.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q44466",
   "materia": "Inglês",
-  "assunto": "Reading comprehension",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "afa",
    "aman",
@@ -9473,12 +9938,13 @@
   ],
   "correta": 3,
   "explicacao": "'Although' contrasts difficulty with success.",
-  "imagem": "imagens/MIL-q44466.png"
+  "imagem": "imagens/MIL-q44466.png",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q44467",
   "materia": "Inglês",
-  "assunto": "Reading comprehension",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "afa",
    "aman",
@@ -9493,12 +9959,13 @@
    "Is home to many species"
   ],
   "correta": 4,
-  "explicacao": "Stated directly in the text."
+  "explicacao": "Stated directly in the text.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q44468",
   "materia": "Inglês",
-  "assunto": "Reading comprehension",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "afa",
    "aman",
@@ -9513,12 +9980,13 @@
    "Make the film shorter"
   ],
   "correta": 3,
-  "explicacao": "Phones off so everyone can enjoy the film."
+  "explicacao": "Phones off so everyone can enjoy the film.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q44469",
   "materia": "Inglês",
-  "assunto": "Reading comprehension",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "afa",
    "aman",
@@ -9534,12 +10002,13 @@
   ],
   "correta": 2,
   "explicacao": "Missing the bus forced him to walk.",
-  "imagem": "imagens/MIL-q44469.png"
+  "imagem": "imagens/MIL-q44469.png",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q44470",
   "materia": "Inglês",
-  "assunto": "Reading comprehension",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "afa",
    "aman",
@@ -9554,12 +10023,13 @@
    "Close the road"
   ],
   "correta": 0,
-  "explicacao": "Reduce by half = cut by half."
+  "explicacao": "Reduce by half = cut by half.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q44471",
   "materia": "Inglês",
-  "assunto": "Reading comprehension",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "afa",
    "aman",
@@ -9574,12 +10044,13 @@
    "Months of hard study"
   ],
   "correta": 4,
-  "explicacao": "Cause: studied hard for months."
+  "explicacao": "Cause: studied hard for months.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q44472",
   "materia": "Inglês",
-  "assunto": "Reading comprehension",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "afa",
    "aman",
@@ -9595,12 +10066,13 @@
   ],
   "correta": 2,
   "explicacao": "He prefers reading alone, unlike his brother.",
-  "imagem": "imagens/MIL-q44472.png"
+  "imagem": "imagens/MIL-q44472.png",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q44473",
   "materia": "Inglês",
-  "assunto": "Reading comprehension",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "afa",
    "aman",
@@ -9615,12 +10087,13 @@
    "Production stopped"
   ],
   "correta": 2,
-  "explicacao": "Due to higher transport costs."
+  "explicacao": "Due to higher transport costs.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q44474",
   "materia": "Inglês",
-  "assunto": "Reading comprehension",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "afa",
    "aman",
@@ -9635,12 +10108,13 @@
    "Parking"
   ],
   "correta": 3,
-  "explicacao": "Crossing safely is road safety."
+  "explicacao": "Crossing safely is road safety.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q44475",
   "materia": "Inglês",
-  "assunto": "Reading comprehension",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "afa",
    "aman",
@@ -9656,12 +10130,13 @@
   ],
   "correta": 0,
   "explicacao": "Stated in the text.",
-  "imagem": "imagens/MIL-q44475.png"
+  "imagem": "imagens/MIL-q44475.png",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q44476",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9676,12 +10151,13 @@
    "She not like apples."
   ],
   "correta": 0,
-  "explicacao": "Doesn't + base verb."
+  "explicacao": "Doesn't + base verb.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44477",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9696,12 +10172,13 @@
    "I never have go to London."
   ],
   "correta": 1,
-  "explicacao": "Present perfect: have + been."
+  "explicacao": "Present perfect: have + been.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44478",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9717,12 +10194,13 @@
   ],
   "correta": 0,
   "explicacao": "Plural subject: there are.",
-  "imagem": "imagens/MIL-q44478.png"
+  "imagem": "imagens/MIL-q44478.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44479",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9737,12 +10215,13 @@
    "He is born yesterday in Brazil."
   ],
   "correta": 1,
-  "explicacao": "Passive form: was born."
+  "explicacao": "Passive form: was born.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44480",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9757,12 +10236,13 @@
    "They have lived here for 2020."
   ],
   "correta": 1,
-  "explicacao": "Since + point in time; have lived."
+  "explicacao": "Since + point in time; have lived.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44481",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9778,12 +10258,13 @@
   ],
   "correta": 2,
   "explicacao": "Look forward to + -ing.",
-  "imagem": "imagens/MIL-q44481.png"
+  "imagem": "imagens/MIL-q44481.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44482",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9798,12 +10279,13 @@
    "She used to getting up early yesterday only."
   ],
   "correta": 2,
-  "explicacao": "Be used to + -ing = be accustomed."
+  "explicacao": "Be used to + -ing = be accustomed.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44483",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9818,12 +10300,13 @@
    "Neither teacher nor students was late yesterday."
   ],
   "correta": 1,
-  "explicacao": "Verb agrees with nearest subject: students were."
+  "explicacao": "Verb agrees with nearest subject: students were.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44484",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9839,12 +10322,13 @@
   ],
   "correta": 1,
   "explicacao": "'Information' is uncountable.",
-  "imagem": "imagens/MIL-q44484.png"
+  "imagem": "imagens/MIL-q44484.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44485",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9859,12 +10343,13 @@
    "He suggested went by bus."
   ],
   "correta": 2,
-  "explicacao": "Suggest + -ing."
+  "explicacao": "Suggest + -ing.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44486",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9879,12 +10364,13 @@
    "I wish I knowing the answer."
   ],
   "correta": 3,
-  "explicacao": "Wish + past simple for present unreal."
+  "explicacao": "Wish + past simple for present unreal.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44487",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9900,12 +10386,13 @@
   ],
   "correta": 3,
   "explicacao": "Past perfect for earlier past action.",
-  "imagem": "imagens/MIL-q44487.png"
+  "imagem": "imagens/MIL-q44487.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44488",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9920,12 +10407,13 @@
    "She made me to wait for an hour."
   ],
   "correta": 1,
-  "explicacao": "Make + object + bare infinitive."
+  "explicacao": "Make + object + bare infinitive.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44489",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9940,12 +10428,13 @@
    "Hardly had he arrived when it started to rain."
   ],
   "correta": 4,
-  "explicacao": "Inversion after hardly: had he arrived."
+  "explicacao": "Inversion after hardly: had he arrived.",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44490",
   "materia": "Inglês",
-  "assunto": "Grammar",
+  "assunto": "Gramática",
   "concursos": [
    "afa",
    "aman",
@@ -9961,12 +10450,13 @@
   ],
   "correta": 2,
   "explicacao": "Subject is 'students' (plural).",
-  "imagem": "imagens/MIL-q44490.png"
+  "imagem": "imagens/MIL-q44490.png",
+  "termos": "Grammar Gramática e sintaxe Gramática normativa I Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q44491",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -9981,12 +10471,13 @@
    "7 de setembro de 1822"
   ],
   "correta": 2,
-  "explicacao": "Deodoro proclamou a República em 1889."
+  "explicacao": "Deodoro proclamou a República em 1889.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44492",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10001,12 +10492,13 @@
    "1500"
   ],
   "correta": 2,
-  "explicacao": "O Grito do Ipiranga foi em 1822."
+  "explicacao": "O Grito do Ipiranga foi em 1822.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44493",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10022,12 +10514,13 @@
   ],
   "correta": 1,
   "explicacao": "Lei Áurea, 13 de maio de 1888.",
-  "imagem": "imagens/MIL-q44493.png"
+  "imagem": "imagens/MIL-q44493.png",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44494",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10042,12 +10535,13 @@
    "A Revolta da Vacina"
   ],
   "correta": 0,
-  "explicacao": "Fugiam do avanço napoleônico."
+  "explicacao": "Fugiam do avanço napoleônico.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44495",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10062,12 +10556,13 @@
    "Uruguai e Bolívia"
   ],
   "correta": 1,
-  "explicacao": "A Tríplice Aliança venceu o Paraguai."
+  "explicacao": "A Tríplice Aliança venceu o Paraguai.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44496",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10083,12 +10578,13 @@
   ],
   "correta": 4,
   "explicacao": "A Revolução de 1930 levou Vargas ao poder.",
-  "imagem": "imagens/MIL-q44496.png"
+  "imagem": "imagens/MIL-q44496.png",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44497",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10103,12 +10599,13 @@
    "Parlamentarista de Jânio Quadros"
   ],
   "correta": 1,
-  "explicacao": "Vargas implantou o Estado Novo em 1937."
+  "explicacao": "Vargas implantou o Estado Novo em 1937.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44498",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10123,12 +10620,13 @@
    "1950, no governo de Vargas"
   ],
   "correta": 2,
-  "explicacao": "JK inaugurou Brasília em 21/04/1960."
+  "explicacao": "JK inaugurou Brasília em 21/04/1960.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44499",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10144,12 +10642,13 @@
   ],
   "correta": 0,
   "explicacao": "31 de março/1º de abril de 1964.",
-  "imagem": "imagens/MIL-q44499.png"
+  "imagem": "imagens/MIL-q44499.png",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44500",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10164,12 +10663,13 @@
    "1824"
   ],
   "correta": 3,
-  "explicacao": "A Constituição Cidadã é de 1988."
+  "explicacao": "A Constituição Cidadã é de 1988.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44501",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10184,12 +10684,13 @@
    "1950"
   ],
   "correta": 0,
-  "explicacao": "A guerra acabou em 1945."
+  "explicacao": "A guerra acabou em 1945.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44502",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10205,12 +10706,13 @@
   ],
   "correta": 1,
   "explicacao": "Iniciou-se em 1914.",
-  "imagem": "imagens/MIL-q44502.png"
+  "imagem": "imagens/MIL-q44502.png",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44503",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10225,12 +10727,13 @@
    "1789"
   ],
   "correta": 4,
-  "explicacao": "Tomada da Bastilha em 1789."
+  "explicacao": "Tomada da Bastilha em 1789.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44504",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10245,12 +10748,13 @@
    "1989"
   ],
   "correta": 1,
-  "explicacao": "Revolução de Outubro de 1917."
+  "explicacao": "Revolução de Outubro de 1917.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44505",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10266,12 +10770,13 @@
   ],
   "correta": 2,
   "explicacao": "O muro caiu em novembro de 1989.",
-  "imagem": "imagens/MIL-q44505.png"
+  "imagem": "imagens/MIL-q44505.png",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44506",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10286,12 +10791,13 @@
    "Pará"
   ],
   "correta": 2,
-  "explicacao": "Ouro de Minas Gerais no século XVIII."
+  "explicacao": "Ouro de Minas Gerais no século XVIII.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44507",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10306,12 +10812,13 @@
    "José Bonifácio"
   ],
   "correta": 1,
-  "explicacao": "Tiradentes foi executado em 1792."
+  "explicacao": "Tiradentes foi executado em 1792.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44508",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10327,12 +10834,13 @@
   ],
   "correta": 0,
   "explicacao": "Revolta separatista pernambucana de 1824.",
-  "imagem": "imagens/MIL-q44508.png"
+  "imagem": "imagens/MIL-q44508.png",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44509",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10347,12 +10855,13 @@
    "Pará"
   ],
   "correta": 0,
-  "explicacao": "Farrapos gaúchos, 1835-1845."
+  "explicacao": "Farrapos gaúchos, 1835-1845.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44510",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10367,12 +10876,13 @@
    "1990"
   ],
   "correta": 1,
-  "explicacao": "Plano Real em 1994, governo Itamar Franco."
+  "explicacao": "Plano Real em 1994, governo Itamar Franco.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44511",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10388,12 +10898,13 @@
   ],
   "correta": 2,
   "explicacao": "Carta de São Francisco, 1945.",
-  "imagem": "imagens/MIL-q44511.png"
+  "imagem": "imagens/MIL-q44511.png",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44512",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10408,12 +10919,13 @@
    "Inglaterra e Holanda"
   ],
   "correta": 3,
-  "explicacao": "Dividiu o mundo entre Portugal e Espanha."
+  "explicacao": "Dividiu o mundo entre Portugal e Espanha.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44513",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10428,12 +10940,13 @@
    "A economia açucareira e depois a mineração e o café"
   ],
   "correta": 4,
-  "explicacao": "Mão de obra escravizada sustentou açúcar, ouro e café."
+  "explicacao": "Mão de obra escravizada sustentou açúcar, ouro e café.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44514",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10449,12 +10962,13 @@
   ],
   "correta": 1,
   "explicacao": "Código Eleitoral de 1932.",
-  "imagem": "imagens/MIL-q44514.png"
+  "imagem": "imagens/MIL-q44514.png",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44515",
   "materia": "História",
-  "assunto": "História do Brasil e geral",
+  "assunto": "História do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10469,12 +10983,13 @@
    "Lei Áurea"
   ],
   "correta": 3,
-  "explicacao": "CLT promulgada em 1943."
+  "explicacao": "CLT promulgada em 1943.",
+  "termos": "História do Brasil História do Brasil e geral"
  },
  {
   "id": "q44516",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10489,12 +11004,13 @@
    "Rio Negro"
   ],
   "correta": 0,
-  "explicacao": "O Amazonas é o maior em volume e extensão."
+  "explicacao": "O Amazonas é o maior em volume e extensão.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44517",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10510,12 +11026,13 @@
   ],
   "correta": 3,
   "explicacao": "Belém é a capital paraense.",
-  "imagem": "imagens/MIL-q44517.png"
+  "imagem": "imagens/MIL-q44517.png",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44518",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10530,12 +11047,13 @@
    "Pantanal"
   ],
   "correta": 1,
-  "explicacao": "Caatinga é o bioma do sertão nordestino."
+  "explicacao": "Caatinga é o bioma do sertão nordestino.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44519",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10550,12 +11068,13 @@
    "A savana brasileira, berço de grandes bacias hidrográficas"
   ],
   "correta": 4,
-  "explicacao": "Cerrado abriga nascentes de grandes rios."
+  "explicacao": "Cerrado abriga nascentes de grandes rios.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44520",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10571,12 +11090,13 @@
   ],
   "correta": 4,
   "explicacao": "Itaipu, no rio Paraná, é a maior em capacidade.",
-  "imagem": "imagens/MIL-q44520.png"
+  "imagem": "imagens/MIL-q44520.png",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44521",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10591,12 +11111,13 @@
    "São Paulo"
   ],
   "correta": 4,
-  "explicacao": "São Paulo concentra a maior população."
+  "explicacao": "São Paulo concentra a maior população.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44522",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10611,12 +11132,13 @@
    "Nordeste apenas"
   ],
   "correta": 0,
-  "explicacao": "Passa por estados do Norte, como Amapá e Amazonas."
+  "explicacao": "Passa por estados do Norte, como Amapá e Amazonas.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44523",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10632,12 +11154,13 @@
   ],
   "correta": 3,
   "explicacao": "Altas temperaturas e chuvas abundantes.",
-  "imagem": "imagens/MIL-q44523.png"
+  "imagem": "imagens/MIL-q44523.png",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44524",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10652,12 +11175,13 @@
    "Floresta de coníferas"
   ],
   "correta": 2,
-  "explicacao": "Maior planície alagável do mundo."
+  "explicacao": "Maior planície alagável do mundo.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44525",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10672,12 +11196,13 @@
    "Centro-Oeste pantaneira"
   ],
   "correta": 3,
-  "explicacao": "Acompanha o litoral do Sudeste/Sul."
+  "explicacao": "Acompanha o litoral do Sudeste/Sul.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44526",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10693,12 +11218,13 @@
   ],
   "correta": 3,
   "explicacao": "O 'Velho Chico' corta o sertão.",
-  "imagem": "imagens/MIL-q44526.png"
+  "imagem": "imagens/MIL-q44526.png",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44527",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10713,12 +11239,13 @@
    "Nordeste"
   ],
   "correta": 1,
-  "explicacao": "Distrito Federal, no Centro-Oeste."
+  "explicacao": "Distrito Federal, no Centro-Oeste.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44528",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10733,12 +11260,13 @@
    "Pico da Bandeira"
   ],
   "correta": 2,
-  "explicacao": "Pico da Neblina, no Amazonas, ~2.995 m."
+  "explicacao": "Pico da Neblina, no Amazonas, ~2.995 m.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44529",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10754,12 +11282,13 @@
   ],
   "correta": 4,
   "explicacao": "Floresta costeira atlântica.",
-  "imagem": "imagens/MIL-q44529.png"
+  "imagem": "imagens/MIL-q44529.png",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44530",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10774,12 +11303,13 @@
    "Aumento de geleiras polares"
   ],
   "correta": 3,
-  "explicacao": "El Niño aquece o Pacífico equatorial."
+  "explicacao": "El Niño aquece o Pacífico equatorial.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44531",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10794,12 +11324,13 @@
    "Longe do território, pois o Brasil está no interior da placa Sul-Americana"
   ],
   "correta": 4,
-  "explicacao": "O Brasil é geologicamente estável, intraplaca."
+  "explicacao": "O Brasil é geologicamente estável, intraplaca.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44532",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10815,12 +11346,13 @@
   ],
   "correta": 3,
   "explicacao": "A bacia Amazônica é a maior do mundo.",
-  "imagem": "imagens/MIL-q44532.png"
+  "imagem": "imagens/MIL-q44532.png",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44533",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10835,12 +11367,13 @@
    "Palmas"
   ],
   "correta": 1,
-  "explicacao": "Campo Grande é a capital do MS."
+  "explicacao": "Campo Grande é a capital do MS.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44534",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10855,12 +11388,13 @@
    "Sudeste (4 estados)"
   ],
   "correta": 3,
-  "explicacao": "O Nordeste tem nove estados."
+  "explicacao": "O Nordeste tem nove estados.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44535",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10876,12 +11410,13 @@
   ],
   "correta": 0,
   "explicacao": "Horário oficial de Brasília: UTC-3.",
-  "imagem": "imagens/MIL-q44535.png"
+  "imagem": "imagens/MIL-q44535.png",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44536",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10896,12 +11431,13 @@
    "Áreas costeiras de transição entre rio e mar"
   ],
   "correta": 4,
-  "explicacao": "Manguezais ficam em estuários e costas."
+  "explicacao": "Manguezais ficam em estuários e costas.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44537",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10916,12 +11452,13 @@
    "A Amazônia ocidental apenas"
   ],
   "correta": 0,
-  "explicacao": "Grande reservatório subterrâneo do Cone Sul."
+  "explicacao": "Grande reservatório subterrâneo do Cone Sul.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44538",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10937,12 +11474,13 @@
   ],
   "correta": 0,
   "explicacao": "Indústria atraiu população do campo.",
-  "imagem": "imagens/MIL-q44538.png"
+  "imagem": "imagens/MIL-q44538.png",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44539",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10957,12 +11495,13 @@
    "Bahia e Pernambuco"
   ],
   "correta": 2,
-  "explicacao": "Passa pelo Sudeste/Sul."
+  "explicacao": "Passa pelo Sudeste/Sul.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  },
  {
   "id": "q44540",
   "materia": "Geografia",
-  "assunto": "Geografia do Brasil e geral",
+  "assunto": "Geografia do Brasil",
   "concursos": [
    "afa",
    "aman",
@@ -10977,6 +11516,7 @@
    "Golfo do México"
   ],
   "correta": 2,
-  "explicacao": "Deságua no Atlântico, junto ao Amapá/Pará."
+  "explicacao": "Deságua no Atlântico, junto ao Amapá/Pará.",
+  "termos": "Geografia do Brasil Geografia do Brasil e geral Geopolítica"
  }
 ]

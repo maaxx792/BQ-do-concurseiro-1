@@ -16,7 +16,8 @@
   ],
   "correta": 0,
   "explicacao": "BB é sociedade de economia mista controlada pela União, listada em bolsa. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37401.png"
+  "imagem": "imagens/BAN-q37401.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37402",
@@ -34,7 +35,8 @@
    "isenção permanente de encargos"
   ],
   "correta": 1,
-  "explicacao": "Pagar o mínimo financia o restante no rotativo, modalidade cara; deve-se alertar o cliente. Gabarito: alternativa B."
+  "explicacao": "Pagar o mínimo financia o restante no rotativo, modalidade cara; deve-se alertar o cliente. Gabarito: alternativa B.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37403",
@@ -52,7 +54,8 @@
    "Banco Central do Brasil (BCB)"
   ],
   "correta": 2,
-  "explicacao": "O CMN é o órgão normativo máximo do SFN; BCB e CVM executam/supervisionam em suas áreas. Gabarito: alternativa C."
+  "explicacao": "O CMN é o órgão normativo máximo do SFN; BCB e CVM executam/supervisionam em suas áreas. Gabarito: alternativa C.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37404",
@@ -71,7 +74,8 @@
   ],
   "correta": 3,
   "explicacao": "Fundos têm gestão coletiva, cotas, taxas e risco; rentabilidade passada não garante futura. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37404.png"
+  "imagem": "imagens/BAN-q37404.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37405",
@@ -89,7 +93,8 @@
    "bancos ajustarem liquidez entre si, por operações de curtíssimo prazo"
   ],
   "correta": 4,
-  "explicacao": "Interbancário redistribui reservas/liquidez entre instituições. Gabarito: alternativa E."
+  "explicacao": "Interbancário redistribui reservas/liquidez entre instituições. Gabarito: alternativa E.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37406",
@@ -107,7 +112,8 @@
    "hipoteca de bem de terceiro sem anuência"
   ],
   "correta": 0,
-  "explicacao": "Garantias rurais incluem penhor da safra/bens e alienação fiduciária, formalizadas e registradas quando exigido. Gabarito: alternativa A."
+  "explicacao": "Garantias rurais incluem penhor da safra/bens e alienação fiduciária, formalizadas e registradas quando exigido. Gabarito: alternativa A.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37407",
@@ -126,7 +132,8 @@
   ],
   "correta": 1,
   "explicacao": "Governança exige transparência, accountability, controles e segregação de funções. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37407.png"
+  "imagem": "imagens/BAN-q37407.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37408",
@@ -144,7 +151,8 @@
    "prometer quitação sem base contratual"
   ],
   "correta": 2,
-  "explicacao": "Recuperação deve ser transparente, proporcional e respeitar o CDC. Gabarito: alternativa C."
+  "explicacao": "Recuperação deve ser transparente, proporcional e respeitar o CDC. Gabarito: alternativa C.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37409",
@@ -162,7 +170,8 @@
    "garantir lucros de bancos"
   ],
   "correta": 3,
-  "explicacao": "Títulos do Tesouro financiam o governo e são ativos de baixo risco de crédito soberano. Gabarito: alternativa D."
+  "explicacao": "Títulos do Tesouro financiam o governo e são ativos de baixo risco de crédito soberano. Gabarito: alternativa D.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37410",
@@ -181,7 +190,8 @@
   ],
   "correta": 4,
   "explicacao": "Consignado tem consignação em folha/benefício e margem consignável regulamentada. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37410.png"
+  "imagem": "imagens/BAN-q37410.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37411",
@@ -199,7 +209,8 @@
    "fiança bancária internacional apenas"
   ],
   "correta": 0,
-  "explicacao": "Penhor envolve bem móvel empenhado como garantia. Gabarito: alternativa A."
+  "explicacao": "Penhor envolve bem móvel empenhado como garantia. Gabarito: alternativa A.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37412",
@@ -217,7 +228,8 @@
    "crédito ilimitado sem análise"
   ],
   "correta": 1,
-  "explicacao": "Conta corrente movimenta recursos à vista; crédito associado depende de análise/contrato. Gabarito: alternativa B."
+  "explicacao": "Conta corrente movimenta recursos à vista; crédito associado depende de análise/contrato. Gabarito: alternativa B.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37413",
@@ -236,7 +248,8 @@
   ],
   "correta": 2,
   "explicacao": "Lavagem: colocar recursos ilícitos no sistema, ocultar origem e integrá-los como lícitos. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37413.png"
+  "imagem": "imagens/BAN-q37413.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37414",
@@ -254,7 +267,8 @@
    "mudar empregador"
   ],
   "correta": 3,
-  "explicacao": "Portabilidade é gratuita e automática após solicitação, conforme regulação. Gabarito: alternativa D."
+  "explicacao": "Portabilidade é gratuita e automática após solicitação, conforme regulação. Gabarito: alternativa D.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37415",
@@ -272,7 +286,8 @@
    "parte do prejuízo que fica a cargo do segurado em sinistro coberto, conforme apólice"
   ],
   "correta": 4,
-  "explicacao": "Franquia é participação do segurado no prejuízo; afeta prêmio e indenização. Gabarito: alternativa E."
+  "explicacao": "Franquia é participação do segurado no prejuízo; afeta prêmio e indenização. Gabarito: alternativa E.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37416",
@@ -291,7 +306,8 @@
   ],
   "correta": 0,
   "explicacao": "IPs são reguladas/supervisionadas pelo BCB conforme modalidade, mas não são bancos. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37416.png"
+  "imagem": "imagens/BAN-q37416.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37417",
@@ -309,7 +325,8 @@
    "o limite é ilimitado"
   ],
   "correta": 1,
-  "explicacao": "Débito usa saldo em conta; crédito usa limite e fatura posterior. Gabarito: alternativa B."
+  "explicacao": "Débito usa saldo em conta; crédito usa limite e fatura posterior. Gabarito: alternativa B.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37418",
@@ -327,7 +344,8 @@
    "rentabilidade garantida igual à Selic em qualquer cenário"
   ],
   "correta": 2,
-  "explicacao": "Poupança tem regra própria (TR + 0,5% a.m. ou 70% da Selic + TR, conforme Selic) e garantia do FGC até limites. Gabarito: alternativa C."
+  "explicacao": "Poupança tem regra própria (TR + 0,5% a.m. ou 70% da Selic + TR, conforme Selic) e garantia do FGC até limites. Gabarito: alternativa C.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37419",
@@ -346,7 +364,8 @@
   ],
   "correta": 3,
   "explicacao": "O BB é tradicional financiador do agro e do comércio exterior, além de banco de varejo. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37419.png"
+  "imagem": "imagens/BAN-q37419.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37420",
@@ -364,7 +383,8 @@
    "elevar padrões de conduta, transparência e relacionamento com consumidores além do mínimo legal"
   ],
   "correta": 4,
-  "explicacao": "SARB é autorregulação do setor, complementar à regulação estatal. Gabarito: alternativa E."
+  "explicacao": "SARB é autorregulação do setor, complementar à regulação estatal. Gabarito: alternativa E.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37421",
@@ -382,7 +402,8 @@
    "oferta de moeda e base monetária apenas"
   ],
   "correta": 0,
-  "explicacao": "Curva a termo mostra juros para diferentes maturidades. Gabarito: alternativa A."
+  "explicacao": "Curva a termo mostra juros para diferentes maturidades. Gabarito: alternativa A.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37422",
@@ -401,7 +422,8 @@
   ],
   "correta": 1,
   "explicacao": "Diferencial de juros atrai capital, mas prêmio de risco e expectativas também pesam. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37422.png"
+  "imagem": "imagens/BAN-q37422.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37423",
@@ -419,7 +441,8 @@
    "imobiliário"
   ],
   "correta": 2,
-  "explicacao": "Mercado monetário: operações de curto prazo, títulos públicos e liquidez bancária. Gabarito: alternativa C."
+  "explicacao": "Mercado monetário: operações de curto prazo, títulos públicos e liquidez bancária. Gabarito: alternativa C.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37424",
@@ -437,7 +460,8 @@
    "a garantia é apenas verbal"
   ],
   "correta": 3,
-  "explicacao": "Alienação fiduciária transfere propriedade resolúvel ao credor até quitação. Gabarito: alternativa D."
+  "explicacao": "Alienação fiduciária transfere propriedade resolúvel ao credor até quitação. Gabarito: alternativa D.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37425",
@@ -456,7 +480,8 @@
   ],
   "correta": 4,
   "explicacao": "Ética exige declarar conflito e não usar cargo/informação para vantagem indevida. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37425.png"
+  "imagem": "imagens/BAN-q37425.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37426",
@@ -474,7 +499,8 @@
    "dispensa assinatura"
   ],
   "correta": 0,
-  "explicacao": "Aval é garantia pessoal cambiária, solidária. Gabarito: alternativa A."
+  "explicacao": "Aval é garantia pessoal cambiária, solidária. Gabarito: alternativa A.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37427",
@@ -492,7 +518,8 @@
    "eliminar a inflação"
   ],
   "correta": 1,
-  "explicacao": "Real desvalorizado torna produto brasileiro mais barato lá fora e importado mais caro aqui. Gabarito: alternativa B."
+  "explicacao": "Real desvalorizado torna produto brasileiro mais barato lá fora e importado mais caro aqui. Gabarito: alternativa B.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37428",
@@ -511,7 +538,8 @@
   ],
   "correta": 2,
   "explicacao": "Juro real mede ganho acima da inflação: (1+nominal)/(1+inflação)-1. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37428.png"
+  "imagem": "imagens/BAN-q37428.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37429",
@@ -529,7 +557,8 @@
    "eliminar concorrência"
   ],
   "correta": 3,
-  "explicacao": "Capital é colchão para absorver perdas e proteger depositantes/sistema. Gabarito: alternativa D."
+  "explicacao": "Capital é colchão para absorver perdas e proteger depositantes/sistema. Gabarito: alternativa D.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37430",
@@ -547,7 +576,8 @@
    "de capitais"
   ],
   "correta": 4,
-  "explicacao": "Mercado de capitais financia empresas no longo prazo via valores mobiliários. Gabarito: alternativa E."
+  "explicacao": "Mercado de capitais financia empresas no longo prazo via valores mobiliários. Gabarito: alternativa E.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37431",
@@ -566,7 +596,8 @@
   ],
   "correta": 0,
   "explicacao": "IOF: Imposto sobre Operações Financeiras, alíquotas variam por operação. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37431.png"
+  "imagem": "imagens/BAN-q37431.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37432",
@@ -584,7 +615,8 @@
    "julgar recursos do cliente como ouvidoria"
   ],
   "correta": 1,
-  "explicacao": "Correspondentes ampliam atendimento sob responsabilidade da instituição contratante. Gabarito: alternativa B."
+  "explicacao": "Correspondentes ampliam atendimento sob responsabilidade da instituição contratante. Gabarito: alternativa B.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37433",
@@ -602,7 +634,8 @@
    "penhor de joias apenas"
   ],
   "correta": 2,
-  "explicacao": "Imóvel financiado costuma garantir a operação via alienação fiduciária/hipoteca. Gabarito: alternativa C."
+  "explicacao": "Imóvel financiado costuma garantir a operação via alienação fiduciária/hipoteca. Gabarito: alternativa C.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37434",
@@ -621,7 +654,8 @@
   ],
   "correta": 3,
   "explicacao": "Hipoteca é direito real de garantia sobre imóvel (e bens equiparados). Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37434.png"
+  "imagem": "imagens/BAN-q37434.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37435",
@@ -639,7 +673,8 @@
    "no PGBL o benefício fiscal pode incidir sobre aportes (com tributação no resgate sobre o total), e no VGBL a tributação recai sobre rendimentos"
   ],
   "correta": 4,
-  "explicacao": "PGBL: dedução limitada na declaração completa e IR sobre total no resgate; VGBL: IR só sobre rendimentos. Gabarito: alternativa E."
+  "explicacao": "PGBL: dedução limitada na declaração completa e IR sobre total no resgate; VGBL: IR só sobre rendimentos. Gabarito: alternativa E.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37436",
@@ -657,7 +692,8 @@
    "defesa do consumidor"
   ],
   "correta": 0,
-  "explicacao": "Lei 9.613/98 é a lei de prevenção e combate à lavagem de dinheiro. Gabarito: alternativa A."
+  "explicacao": "Lei 9.613/98 é a lei de prevenção e combate à lavagem de dinheiro. Gabarito: alternativa A.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37437",
@@ -676,7 +712,8 @@
   ],
   "correta": 1,
   "explicacao": "Crédito rural apoia o ciclo produtivo do agronegócio: custeio, investimento, comercialização e industrialização. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37437.png"
+  "imagem": "imagens/BAN-q37437.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37438",
@@ -694,7 +731,8 @@
    "moeda estrangeira"
   ],
   "correta": 2,
-  "explicacao": "Debênture é dívida corporativa; acionista é sócio, debenturista é credor. Gabarito: alternativa C."
+  "explicacao": "Debênture é dívida corporativa; acionista é sócio, debenturista é credor. Gabarito: alternativa C.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37439",
@@ -712,7 +750,8 @@
    "ignorar licenciamento para acelerar a venda"
   ],
   "correta": 3,
-  "explicacao": "Crédito responsável considera risco socioambiental e conformidade. Gabarito: alternativa D."
+  "explicacao": "Crédito responsável considera risco socioambiental e conformidade. Gabarito: alternativa D.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37440",
@@ -731,7 +770,8 @@
   ],
   "correta": 4,
   "explicacao": "A CVM disciplina e fiscaliza o mercado de capitais/valores mobiliários. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37440.png"
+  "imagem": "imagens/BAN-q37440.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37441",
@@ -749,7 +789,8 @@
    "assegurar lucro mínimo"
   ],
   "correta": 0,
-  "explicacao": "Seguro rural mitiga perdas por sinistros cobertos; não garante lucro nem preço. Gabarito: alternativa A."
+  "explicacao": "Seguro rural mitiga perdas por sinistros cobertos; não garante lucro nem preço. Gabarito: alternativa A.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37442",
@@ -767,7 +808,8 @@
    "somente a taxa Selic do dia"
   ],
   "correta": 1,
-  "explicacao": "Risco agro envolve clima, mercado, produção e garantias; fluxo de caixa é sazonal. Gabarito: alternativa B."
+  "explicacao": "Risco agro envolve clima, mercado, produção e garantias; fluxo de caixa é sazonal. Gabarito: alternativa B.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37443",
@@ -786,7 +828,8 @@
   ],
   "correta": 2,
   "explicacao": "Consórcio não tem juros de financiamento, mas tem taxa de administração e encargos contratuais. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37443.png"
+  "imagem": "imagens/BAN-q37443.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37444",
@@ -804,7 +847,8 @@
    "câmbio, cupom, carência e custódia apenas"
   ],
   "correta": 3,
-  "explicacao": "Análise de crédito avalia caráter, capacidade de pagamento, capital, condições e garantias. Gabarito: alternativa D."
+  "explicacao": "Análise de crédito avalia caráter, capacidade de pagamento, capital, condições e garantias. Gabarito: alternativa D.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37445",
@@ -822,7 +866,8 @@
    "responde pela obrigação do devedor principal se este não cumprir, nos termos do contrato"
   ],
   "correta": 4,
-  "explicacao": "Fiança é garantia pessoal acessória à obrigação principal. Gabarito: alternativa E."
+  "explicacao": "Fiança é garantia pessoal acessória à obrigação principal. Gabarito: alternativa E.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37446",
@@ -841,7 +886,8 @@
   ],
   "correta": 0,
   "explicacao": "LGPD exige base legal, princípios de finalidade/necessidade e proteção de dados. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37446.png"
+  "imagem": "imagens/BAN-q37446.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37447",
@@ -859,7 +905,8 @@
    "aquisição de ações"
   ],
   "correta": 1,
-  "explicacao": "Custeio financia os gastos correntes da safra; investimento financia bens duráveis. Gabarito: alternativa B."
+  "explicacao": "Custeio financia os gastos correntes da safra; investimento financia bens duráveis. Gabarito: alternativa B.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37448",
@@ -877,7 +924,8 @@
    "pagamento do valor mínimo do cartão"
   ],
   "correta": 2,
-  "explicacao": "Consórcio é autofinanciamento em grupo; contemplação por sorteio ou lance. Gabarito: alternativa C."
+  "explicacao": "Consórcio é autofinanciamento em grupo; contemplação por sorteio ou lance. Gabarito: alternativa C.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37449",
@@ -896,7 +944,8 @@
   ],
   "correta": 3,
   "explicacao": "Bancos comerciais/múltiplos operam depósitos e crédito junto ao público. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37449.png"
+  "imagem": "imagens/BAN-q37449.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37450",
@@ -914,7 +963,8 @@
    "limite de crédito rotativo vinculado à conta corrente, com juros sobre o valor utilizado"
   ],
   "correta": 4,
-  "explicacao": "Cheque especial é crédito emergencial caro; uso prolongado deve ser evitado/renegociado. Gabarito: alternativa E."
+  "explicacao": "Cheque especial é crédito emergencial caro; uso prolongado deve ser evitado/renegociado. Gabarito: alternativa E.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37451",
@@ -932,7 +982,8 @@
    "captar depósitos à vista"
   ],
   "correta": 0,
-  "explicacao": "CDC é financiamento ao consumo, geralmente com bem vinculado ou sem garantia, conforme contrato. Gabarito: alternativa A."
+  "explicacao": "CDC é financiamento ao consumo, geralmente com bem vinculado ou sem garantia, conforme contrato. Gabarito: alternativa A.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37452",
@@ -951,7 +1002,8 @@
   ],
   "correta": 1,
   "explicacao": "Crédito documentário reduz risco entre exportador e importador via bancos. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37452.png"
+  "imagem": "imagens/BAN-q37452.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37453",
@@ -969,7 +1021,8 @@
    "têm cobertura do FGC"
   ],
   "correta": 2,
-  "explicacao": "ON: voto; PN: preferência em dividendos/liquidação, geralmente sem voto ou voto restrito. Gabarito: alternativa C."
+  "explicacao": "ON: voto; PN: preferência em dividendos/liquidação, geralmente sem voto ou voto restrito. Gabarito: alternativa C.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37454",
@@ -987,7 +1040,8 @@
    "as cooperativas de crédito"
   ],
   "correta": 3,
-  "explicacao": "Previc: previdência complementar fechada; Susep: seguros, capitalização e previdência aberta. Gabarito: alternativa D."
+  "explicacao": "Previc: previdência complementar fechada; Susep: seguros, capitalização e previdência aberta. Gabarito: alternativa D.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37455",
@@ -1006,7 +1060,8 @@
   ],
   "correta": 4,
   "explicacao": "Prevenção à lavagem exige monitoramento, registro e comunicação ao Coaf via instituição, sem 'tipping off'. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37455.png"
+  "imagem": "imagens/BAN-q37455.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37456",
@@ -1024,7 +1079,8 @@
    "cobrança de tributos municipais"
   ],
   "correta": 0,
-  "explicacao": "Tesouraria administra caixa, funding e riscos; varejo atende pessoas físicas/empresas. Gabarito: alternativa A."
+  "explicacao": "Tesouraria administra caixa, funding e riscos; varejo atende pessoas físicas/empresas. Gabarito: alternativa A.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37457",
@@ -1042,7 +1098,8 @@
    "a inflação acumulada"
   ],
   "correta": 1,
-  "explicacao": "Câmbio nominal é a cotação; câmbio real ajusta por níveis de preços. Gabarito: alternativa B."
+  "explicacao": "Câmbio nominal é a cotação; câmbio real ajusta por níveis de preços. Gabarito: alternativa B.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37458",
@@ -1061,7 +1118,8 @@
   ],
   "correta": 2,
   "explicacao": "Portabilidade evita resgate e mantém histórico, observadas regras do plano. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37458.png"
+  "imagem": "imagens/BAN-q37458.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37459",
@@ -1079,7 +1137,8 @@
    "tarifa de conta"
   ],
   "correta": 3,
-  "explicacao": "Spread reflete custo de funding, risco, despesas e margem. Gabarito: alternativa D."
+  "explicacao": "Spread reflete custo de funding, risco, despesas e margem. Gabarito: alternativa D.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37460",
@@ -1097,7 +1156,8 @@
    "depósitos e investimentos elegíveis em caso de intervenção/liquidação da instituição"
   ],
   "correta": 4,
-  "explicacao": "FGC cobre créditos elegíveis até o teto por CPF/CNPJ por instituição, com teto global. Gabarito: alternativa E."
+  "explicacao": "FGC cobre créditos elegíveis até o teto por CPF/CNPJ por instituição, com teto global. Gabarito: alternativa E.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37461",
@@ -1116,7 +1176,8 @@
   ],
   "correta": 0,
   "explicacao": "Resultado primário exclui juros: receitas menos despesas não financeiras. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37461.png"
+  "imagem": "imagens/BAN-q37461.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37462",
@@ -1134,7 +1195,8 @@
    "substituir o contrato"
   ],
   "correta": 1,
-  "explicacao": "Recomendação deve ser adequada ao perfil; inadequação exige alerta/registro. Gabarito: alternativa B."
+  "explicacao": "Recomendação deve ser adequada ao perfil; inadequação exige alerta/registro. Gabarito: alternativa B.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37463",
@@ -1152,7 +1214,8 @@
    "proibição de crédito ao consumidor"
   ],
   "correta": 2,
-  "explicacao": "QE é política não convencional de compra maciça de títulos quando juros curtos já estão baixos. Gabarito: alternativa C."
+  "explicacao": "QE é política não convencional de compra maciça de títulos quando juros curtos já estão baixos. Gabarito: alternativa C.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37464",
@@ -1171,7 +1234,8 @@
   ],
   "correta": 3,
   "explicacao": "CET permite comparar operações pelo custo completo. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37464.png"
+  "imagem": "imagens/BAN-q37464.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37465",
@@ -1189,7 +1253,8 @@
    "atos lesivos contra a administração pública, nacional ou estrangeira"
   ],
   "correta": 4,
-  "explicacao": "Lei anticorrupção responsabiliza empresas por corrupção e fraudes contra o poder público. Gabarito: alternativa E."
+  "explicacao": "Lei anticorrupção responsabiliza empresas por corrupção e fraudes contra o poder público. Gabarito: alternativa E.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37466",
@@ -1207,7 +1272,8 @@
    "lavagem de dinheiro"
   ],
   "correta": 0,
-  "explicacao": "LC 105/2001 regula sigilo bancário e suas exceções legais. Gabarito: alternativa A."
+  "explicacao": "LC 105/2001 regula sigilo bancário e suas exceções legais. Gabarito: alternativa A.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37467",
@@ -1226,7 +1292,8 @@
   ],
   "correta": 1,
   "explicacao": "Arranjos (cartões, Pix) organizam regras entre emissores, credenciadores, usuários etc. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37467.png"
+  "imagem": "imagens/BAN-q37467.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37468",
@@ -1244,7 +1311,8 @@
    "aumentar artificialmente o lucro"
   ],
   "correta": 2,
-  "explicacao": "Provisões refletem perdas esperadas conforme risco/atraso. Gabarito: alternativa C."
+  "explicacao": "Provisões refletem perdas esperadas conforme risco/atraso. Gabarito: alternativa C.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37469",
@@ -1262,7 +1330,8 @@
    "a indenização paga em caso de sinistro"
   ],
   "correta": 3,
-  "explicacao": "Prêmio é o preço do seguro; indenização é paga no sinistro coberto. Gabarito: alternativa D."
+  "explicacao": "Prêmio é o preço do seguro; indenização é paga no sinistro coberto. Gabarito: alternativa D.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37470",
@@ -1281,7 +1350,8 @@
   ],
   "correta": 4,
   "explicacao": "ASG integra sustentabilidade, impacto social e governança às decisões. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37470.png"
+  "imagem": "imagens/BAN-q37470.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37471",
@@ -1299,7 +1369,8 @@
    "o índice Ibovespa"
   ],
   "correta": 0,
-  "explicacao": "Tesouro Selic é pós-fixado à Selic, usado como reserva de liquidez. Gabarito: alternativa A."
+  "explicacao": "Tesouro Selic é pós-fixado à Selic, usado como reserva de liquidez. Gabarito: alternativa A.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37472",
@@ -1317,7 +1388,8 @@
    "seguro de crédito"
   ],
   "correta": 1,
-  "explicacao": "CDB é dívida do banco emissor; pode ter cobertura do FGC dentro dos limites. Gabarito: alternativa B."
+  "explicacao": "CDB é dívida do banco emissor; pode ter cobertura do FGC dentro dos limites. Gabarito: alternativa B.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37473",
@@ -1336,7 +1408,8 @@
   ],
   "correta": 2,
   "explicacao": "No crédito, a instituição capta e empresta, assumindo o risco do tomador. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37473.png"
+  "imagem": "imagens/BAN-q37473.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37474",
@@ -1354,7 +1427,8 @@
    "cheque especial ilimitado gratuito"
   ],
   "correta": 3,
-  "explicacao": "Pacote essencial tem itens mínimos definidos pelo BCB; excedentes podem ser tarifados com transparência. Gabarito: alternativa D."
+  "explicacao": "Pacote essencial tem itens mínimos definidos pelo BCB; excedentes podem ser tarifados com transparência. Gabarito: alternativa D.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37475",
@@ -1372,7 +1446,8 @@
    "a instituição não consegue honrar saques/pagamentos no prazo sem perdas relevantes"
   ],
   "correta": 4,
-  "explicacao": "Liquidez é capacidade de pagar obrigações de curto prazo. Gabarito: alternativa E."
+  "explicacao": "Liquidez é capacidade de pagar obrigações de curto prazo. Gabarito: alternativa E.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37476",
@@ -1391,7 +1466,8 @@
   ],
   "correta": 0,
   "explicacao": "Sorteio é elemento aleatório; não deve ser vendido como certeza de retorno. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37476.png"
+  "imagem": "imagens/BAN-q37476.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37477",
@@ -1409,7 +1485,8 @@
    "se contrata seguro rural"
   ],
   "correta": 1,
-  "explicacao": "Operações cambiais formais são registradas em contrato de câmbio. Gabarito: alternativa B."
+  "explicacao": "Operações cambiais formais são registradas em contrato de câmbio. Gabarito: alternativa B.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37478",
@@ -1427,7 +1504,8 @@
    "fixar a taxa de câmbio"
   ],
   "correta": 2,
-  "explicacao": "Juros básicos mais altos encarecem o crédito e desestimulam consumo/investimento, contendo a inflação. Gabarito: alternativa C."
+  "explicacao": "Juros básicos mais altos encarecem o crédito e desestimulam consumo/investimento, contendo a inflação. Gabarito: alternativa C.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37479",
@@ -1446,7 +1524,8 @@
   ],
   "correta": 3,
   "explicacao": "Risco operacional nasce de processos, pessoas, sistemas e eventos externos. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37479.png"
+  "imagem": "imagens/BAN-q37479.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37480",
@@ -1464,7 +1543,8 @@
    "financiamento de trator, irrigação ou benfeitorias com prazo mais longo"
   ],
   "correta": 4,
-  "explicacao": "Investimento rural tem prazo maior e forma/aperfeiçoa capital fixo da propriedade. Gabarito: alternativa E."
+  "explicacao": "Investimento rural tem prazo maior e forma/aperfeiçoa capital fixo da propriedade. Gabarito: alternativa E.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37481",
@@ -1482,7 +1562,8 @@
    "risco pode ser eliminado por promessa verbal"
   ],
   "correta": 0,
-  "explicacao": "Não há retorno elevado sem risco; perfil do investidor deve orientar a recomendação (suitability). Gabarito: alternativa A."
+  "explicacao": "Não há retorno elevado sem risco; perfil do investidor deve orientar a recomendação (suitability). Gabarito: alternativa A.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37482",
@@ -1501,7 +1582,8 @@
   ],
   "correta": 1,
   "explicacao": "Capitalização combina reserva programada e sorteio; não é aplicação financeira típica — transparência é essencial. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37482.png"
+  "imagem": "imagens/BAN-q37482.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37483",
@@ -1519,7 +1601,8 @@
    "são proibidas para pessoa física"
   ],
   "correta": 2,
-  "explicacao": "LCI/LCA financiam setores imobiliário/agro e têm benefício fiscal para PF. Gabarito: alternativa C."
+  "explicacao": "LCI/LCA financiam setores imobiliário/agro e têm benefício fiscal para PF. Gabarito: alternativa C.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37484",
@@ -1537,7 +1620,8 @@
    "fixação diária por lei"
   ],
   "correta": 3,
-  "explicacao": "Flutuante: mercado define; BCB pode intervir para conter volatilidade excessiva. Gabarito: alternativa D."
+  "explicacao": "Flutuante: mercado define; BCB pode intervir para conter volatilidade excessiva. Gabarito: alternativa D.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37485",
@@ -1556,7 +1640,8 @@
   ],
   "correta": 4,
   "explicacao": "Garantia não substitui capacidade de pagamento demonstrada em fluxo de caixa. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37485.png"
+  "imagem": "imagens/BAN-q37485.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37486",
@@ -1574,7 +1659,8 @@
    "garantir cheque especial"
   ],
   "correta": 0,
-  "explicacao": "Conta salário recebe remuneração; portabilidade salarial é direito do trabalhador. Gabarito: alternativa A."
+  "explicacao": "Conta salário recebe remuneração; portabilidade salarial é direito do trabalhador. Gabarito: alternativa A.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37487",
@@ -1592,7 +1678,8 @@
    "aprovar o orçamento da União"
   ],
   "correta": 1,
-  "explicacao": "O BCB executa a política monetária, emite moeda e supervisiona instituições financeiras. Gabarito: alternativa B."
+  "explicacao": "O BCB executa a política monetária, emite moeda e supervisiona instituições financeiras. Gabarito: alternativa B.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37488",
@@ -1611,7 +1698,8 @@
   ],
   "correta": 2,
   "explicacao": "Risco de mercado: preços/taxas; risco de crédito: inadimplência; operacional: processos/sistemas/pessoas. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37488.png"
+  "imagem": "imagens/BAN-q37488.png",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37489",
@@ -1629,7 +1717,8 @@
    "regras de consórcio"
   ],
   "correta": 3,
-  "explicacao": "Res. 4.893/2021: segurança cibernética e nuvem nas instituições financeiras. Gabarito: alternativa D."
+  "explicacao": "Res. 4.893/2021: segurança cibernética e nuvem nas instituições financeiras. Gabarito: alternativa D.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37490",
@@ -1647,7 +1736,8 @@
    "regular a liquidez do sistema bancário no curto prazo"
   ],
   "correta": 4,
-  "explicacao": "Compromissadas vendem/compram títulos com compromisso de recompra para ajustar liquidez. Gabarito: alternativa E."
+  "explicacao": "Compromissadas vendem/compram títulos com compromisso de recompra para ajustar liquidez. Gabarito: alternativa E.",
+  "termos": "Conhecimentos Bancários e a Caixa Conhecimentos Bancários e o BASA Conhecimentos Bancários e o BNB"
  },
  {
   "id": "q37491",
@@ -1666,7 +1756,8 @@
   ],
   "correta": 0,
   "explicacao": "Conversão = ações desejadas / base exposta. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37491.png"
+  "imagem": "imagens/BAN-q37491.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37492",
@@ -1684,7 +1775,8 @@
    "capital de bancos"
   ],
   "correta": 1,
-  "explicacao": "Res. 4.949/2021: relacionamento com cliente, vedando práticas abusivas e exigindo tratamento justo. Gabarito: alternativa B."
+  "explicacao": "Res. 4.949/2021: relacionamento com cliente, vedando práticas abusivas e exigindo tratamento justo. Gabarito: alternativa B.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37493",
@@ -1702,7 +1794,8 @@
    "somente canal físico"
   ],
   "correta": 2,
-  "explicacao": "Nicho é segmento estreito e especializado (ex.: agro, MEIs). Gabarito: alternativa C."
+  "explicacao": "Nicho é segmento estreito e especializado (ex.: agro, MEIs). Gabarito: alternativa C.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37494",
@@ -1721,7 +1814,8 @@
   ],
   "correta": 3,
   "explicacao": "Venda cruzada legítima agrega valor; casada/oculta é abusiva. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37494.png"
+  "imagem": "imagens/BAN-q37494.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37495",
@@ -1739,7 +1833,8 @@
    "primeira proposta/valor influenciar percepção das propostas seguintes"
   ],
   "correta": 4,
-  "explicacao": "Âncora inicial afeta faixa de acordo; deve ser fundamentada e ética. Gabarito: alternativa E."
+  "explicacao": "Âncora inicial afeta faixa de acordo; deve ser fundamentada e ética. Gabarito: alternativa E.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37496",
@@ -1757,7 +1852,8 @@
    "eliminar preparação"
   ],
   "correta": 0,
-  "explicacao": "Conhecer alternativa evita aceitar acordo pior que ela. Gabarito: alternativa A."
+  "explicacao": "Conhecer alternativa evita aceitar acordo pior que ela. Gabarito: alternativa A.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37497",
@@ -1776,7 +1872,8 @@
   ],
   "correta": 1,
   "explicacao": "Confiança e competência percebida são centrais em serviços financeiros. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37497.png"
+  "imagem": "imagens/BAN-q37497.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37498",
@@ -1794,7 +1891,8 @@
    "apenas ações de marketing"
   ],
   "correta": 2,
-  "explicacao": "Sustentabilidade é perenidade com responsabilidade e governança. Gabarito: alternativa C."
+  "explicacao": "Sustentabilidade é perenidade com responsabilidade e governança. Gabarito: alternativa C.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37499",
@@ -1812,7 +1910,8 @@
    "venda consultiva"
   ],
   "correta": 3,
-  "explicacao": "Mis-selling viola ética, CDC e política de relacionamento. Gabarito: alternativa D."
+  "explicacao": "Mis-selling viola ética, CDC e política de relacionamento. Gabarito: alternativa D.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37500",
@@ -1831,7 +1930,8 @@
   ],
   "correta": 4,
   "explicacao": "CDC veda publicidade enganosa e abusiva. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37500.png"
+  "imagem": "imagens/BAN-q37500.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37501",
@@ -1849,7 +1949,8 @@
    "ocultar taxas em letras ilegíveis"
   ],
   "correta": 0,
-  "explicacao": "Copy persuasiva não pode ser enganosa; CDC veda publicidade enganosa/abusiva. Gabarito: alternativa A."
+  "explicacao": "Copy persuasiva não pode ser enganosa; CDC veda publicidade enganosa/abusiva. Gabarito: alternativa A.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37502",
@@ -1867,7 +1968,8 @@
    "compartilhar dados da carteira"
   ],
   "correta": 1,
-  "explicacao": "Carteira bem gerida gera valor contínuo e confiança. Gabarito: alternativa B."
+  "explicacao": "Carteira bem gerida gera valor contínuo e confiança. Gabarito: alternativa B.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37503",
@@ -1886,7 +1988,8 @@
   ],
   "correta": 2,
   "explicacao": "Horários ociosos de atendimento não se estocam; gestão de demanda/filas importa. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37503.png"
+  "imagem": "imagens/BAN-q37503.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37504",
@@ -1904,7 +2007,8 @@
    "promessa de retorno garantido"
   ],
   "correta": 3,
-  "explicacao": "Crédito responsável protege cliente e instituição. Gabarito: alternativa D."
+  "explicacao": "Crédito responsável protege cliente e instituição. Gabarito: alternativa D.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37505",
@@ -1922,7 +2026,8 @@
    "serviços não podem ser tocados/estocados como bens, exigindo evidências de qualidade e confiança"
   ],
   "correta": 4,
-  "explicacao": "Por serem intangíveis, reputação, ambiente e comunicação reduzem incerteza. Gabarito: alternativa E."
+  "explicacao": "Por serem intangíveis, reputação, ambiente e comunicação reduzem incerteza. Gabarito: alternativa E.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37506",
@@ -1941,7 +2046,8 @@
   ],
   "correta": 0,
   "explicacao": "Sondar antes de ofertar evita venda inadequada (mis-selling). Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37506.png"
+  "imagem": "imagens/BAN-q37506.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37507",
@@ -1959,7 +2065,8 @@
    "taxa de câmbio"
   ],
   "correta": 1,
-  "explicacao": "Tangíveis ajudam cliente a avaliar serviço intangível. Gabarito: alternativa B."
+  "explicacao": "Tangíveis ajudam cliente a avaliar serviço intangível. Gabarito: alternativa B.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37508",
@@ -1977,7 +2084,8 @@
    "acompanhar pós-venda"
   ],
   "correta": 2,
-  "explicacao": "Meta subordinada à ética, lei e adequação ao cliente. Gabarito: alternativa C."
+  "explicacao": "Meta subordinada à ética, lei e adequação ao cliente. Gabarito: alternativa C.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37509",
@@ -1996,7 +2104,8 @@
   ],
   "correta": 3,
   "explicacao": "Modelo SERVQUAL: confiabilidade, responsividade, segurança, empatia e tangíveis. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37509.png"
+  "imagem": "imagens/BAN-q37509.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37510",
@@ -2014,7 +2123,8 @@
    "acompanhar uso, resolver dúvidas, verificar satisfação e identificar novas necessidades legítimas"
   ],
   "correta": 4,
-  "explicacao": "Pós-venda sustenta confiança, retenção e indicação. Gabarito: alternativa E."
+  "explicacao": "Pós-venda sustenta confiança, retenção e indicação. Gabarito: alternativa E.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37511",
@@ -2032,7 +2142,8 @@
    "nenhum prazo"
   ],
   "correta": 0,
-  "explicacao": "Art. 49 do CDC: 7 dias para compras fora do estabelecimento. Gabarito: alternativa A."
+  "explicacao": "Art. 49 do CDC: 7 dias para compras fora do estabelecimento. Gabarito: alternativa A.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37512",
@@ -2051,7 +2162,8 @@
   ],
   "correta": 1,
   "explicacao": "Rapport e clareza abrem diálogo; pressão e engano violam ética/CDC. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37512.png"
+  "imagem": "imagens/BAN-q37512.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37513",
@@ -2069,7 +2181,8 @@
    "imitação total"
   ],
   "correta": 2,
-  "explicacao": "Diferenciação sustenta valor percebido e fidelidade. Gabarito: alternativa C."
+  "explicacao": "Diferenciação sustenta valor percebido e fidelidade. Gabarito: alternativa C.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37514",
@@ -2087,7 +2200,8 @@
    "arranjos de pagamento"
   ],
   "correta": 3,
-  "explicacao": "Ouvidoria é canal de última instância interna para reclamações não solucionadas. Gabarito: alternativa D."
+  "explicacao": "Ouvidoria é canal de última instância interna para reclamações não solucionadas. Gabarito: alternativa D.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37515",
@@ -2106,7 +2220,8 @@
   ],
   "correta": 4,
   "explicacao": "CDC protege contra cláusulas abusivas em contratos de adesão. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37515.png"
+  "imagem": "imagens/BAN-q37515.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37516",
@@ -2124,7 +2239,8 @@
    "eliminar histórico de reclamações"
   ],
   "correta": 0,
-  "explicacao": "CRM apoia relacionamento com dados tratados conforme LGPD. Gabarito: alternativa A."
+  "explicacao": "CRM apoia relacionamento com dados tratados conforme LGPD. Gabarito: alternativa A.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37517",
@@ -2142,7 +2258,8 @@
    "garantia bancária"
   ],
   "correta": 1,
-  "explicacao": "Rapport é conexão respeitosa, não truque para enganar. Gabarito: alternativa B."
+  "explicacao": "Rapport é conexão respeitosa, não truque para enganar. Gabarito: alternativa B.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37518",
@@ -2161,7 +2278,8 @@
   ],
   "correta": 2,
   "explicacao": "Pós-venda e informação reduzem arrependimento e cancelamento. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37518.png"
+  "imagem": "imagens/BAN-q37518.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37519",
@@ -2179,7 +2297,8 @@
    "somente altura do cliente"
   ],
   "correta": 3,
-  "explicacao": "Segmentação pode ser demográfica, geográfica, psicográfica e comportamental. Gabarito: alternativa D."
+  "explicacao": "Segmentação pode ser demográfica, geográfica, psicográfica e comportamental. Gabarito: alternativa D.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37520",
@@ -2197,7 +2316,8 @@
    "mapear jornada, reduzir atritos e garantir consistência em todos os pontos de contato"
   ],
   "correta": 4,
-  "explicacao": "Experiência abrange antes, durante e depois da compra, em todos os canais. Gabarito: alternativa E."
+  "explicacao": "Experiência abrange antes, durante e depois da compra, em todos os canais. Gabarito: alternativa E.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37521",
@@ -2216,7 +2336,8 @@
   ],
   "correta": 0,
   "explicacao": "Clareza é dever de informação e qualidade. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37521.png"
+  "imagem": "imagens/BAN-q37521.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37522",
@@ -2234,7 +2355,8 @@
    "ausência de concorrência"
   ],
   "correta": 1,
-  "explicacao": "Padronização, capacitação e monitoramento reduzem variabilidade indesejada. Gabarito: alternativa B."
+  "explicacao": "Padronização, capacitação e monitoramento reduzem variabilidade indesejada. Gabarito: alternativa B.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37523",
@@ -2252,7 +2374,8 @@
    "ligações insistentes sem consentimento"
   ],
   "correta": 2,
-  "explicacao": "Inbound atrai por valor/conteúdo e nutre relacionamento. Gabarito: alternativa C."
+  "explicacao": "Inbound atrai por valor/conteúdo e nutre relacionamento. Gabarito: alternativa C.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37524",
@@ -2271,7 +2394,8 @@
   ],
   "correta": 3,
   "explicacao": "LBI assegura acessibilidade e não discriminação; autonomia deve ser respeitada. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37524.png"
+  "imagem": "imagens/BAN-q37524.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37525",
@@ -2289,7 +2413,8 @@
    "fornecedor condiciona compra de produto/serviço à aquisição de outro sem justificativa legítima"
   ],
   "correta": 4,
-  "explicacao": "Condicionar venda é prática abusiva; oferta conjunta deve ser opcional e clara. Gabarito: alternativa E."
+  "explicacao": "Condicionar venda é prática abusiva; oferta conjunta deve ser opcional e clara. Gabarito: alternativa E.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37526",
@@ -2307,7 +2432,8 @@
    "comprar dados pessoais sem base legal"
   ],
   "correta": 0,
-  "explicacao": "Lead é potencial cliente; captação exige base legal e transparência. Gabarito: alternativa A."
+  "explicacao": "Lead é potencial cliente; captação exige base legal e transparência. Gabarito: alternativa A.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37527",
@@ -2326,7 +2452,8 @@
   ],
   "correta": 1,
   "explicacao": "Separar pessoas do problema e focar interesses amplia opções. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37527.png"
+  "imagem": "imagens/BAN-q37527.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37528",
@@ -2344,7 +2471,8 @@
    "canal não importa"
   ],
   "correta": 2,
-  "explicacao": "Atendimento bancário é produzido e consumido no encontro com o cliente. Gabarito: alternativa C."
+  "explicacao": "Atendimento bancário é produzido e consumido no encontro com o cliente. Gabarito: alternativa C.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37529",
@@ -2362,7 +2490,8 @@
    "impedir entrada de clientes"
   ],
   "correta": 3,
-  "explicacao": "Rivalidade, entrantes, substitutos, fornecedores e clientes moldam atratividade do setor. Gabarito: alternativa D."
+  "explicacao": "Rivalidade, entrantes, substitutos, fornecedores e clientes moldam atratividade do setor. Gabarito: alternativa D.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37530",
@@ -2381,7 +2510,8 @@
   ],
   "correta": 4,
   "explicacao": "SWOT: forças/fraquezas internas; oportunidades/ameaças externas. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37530.png"
+  "imagem": "imagens/BAN-q37530.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37531",
@@ -2399,7 +2529,8 @@
    "ignorar perfil"
   ],
   "correta": 0,
-  "explicacao": "Consultoria vende solução, não apenas produto. Gabarito: alternativa A."
+  "explicacao": "Consultoria vende solução, não apenas produto. Gabarito: alternativa A.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37532",
@@ -2417,7 +2548,8 @@
    "ignorar perfil do cliente"
   ],
   "correta": 1,
-  "explicacao": "Preparação aumenta relevância e reduz abordagem genérica. Gabarito: alternativa B."
+  "explicacao": "Preparação aumenta relevância e reduz abordagem genérica. Gabarito: alternativa B.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37533",
@@ -2436,7 +2568,8 @@
   ],
   "correta": 2,
   "explicacao": "Omnichannel integra jornada entre canais. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37533.png"
+  "imagem": "imagens/BAN-q37533.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37534",
@@ -2454,7 +2587,8 @@
    "funcionário que vendeu, sem registro"
   ],
   "correta": 3,
-  "explicacao": "Fluxo: atendimento inicial → SAC → ouvidoria → órgãos externos. Gabarito: alternativa D."
+  "explicacao": "Fluxo: atendimento inicial → SAC → ouvidoria → órgãos externos. Gabarito: alternativa D.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37535",
@@ -2472,7 +2606,8 @@
    "características a benefícios concretos para a necessidade identificada, com custos e riscos claros"
   ],
   "correta": 4,
-  "explicacao": "Característica → benefício, com transparência de custos/riscos. Gabarito: alternativa E."
+  "explicacao": "Característica → benefício, com transparência de custos/riscos. Gabarito: alternativa E.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37536",
@@ -2491,7 +2626,8 @@
   ],
   "correta": 0,
   "explicacao": "Identificar dores orienta melhorias de processo e atendimento. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37536.png"
+  "imagem": "imagens/BAN-q37536.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37537",
@@ -2509,7 +2645,8 @@
    "preço promocional"
   ],
   "correta": 1,
-  "explicacao": "Presteza é agilidade e boa vontade em atender. Gabarito: alternativa B."
+  "explicacao": "Presteza é agilidade e boa vontade em atender. Gabarito: alternativa B.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37538",
@@ -2527,7 +2664,8 @@
    "taxa de juros"
   ],
   "correta": 2,
-  "explicacao": "NPS é indicador de lealdade/satisfação, não de vendas diretas. Gabarito: alternativa C."
+  "explicacao": "NPS é indicador de lealdade/satisfação, não de vendas diretas. Gabarito: alternativa C.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37539",
@@ -2546,7 +2684,8 @@
   ],
   "correta": 3,
   "explicacao": "Qualidade combina cortesia, resolutividade e respeito a prioridades legais. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37539.png"
+  "imagem": "imagens/BAN-q37539.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37540",
@@ -2564,12 +2703,13 @@
    "planejadas, condicionadas e registradas, trocando valor por valor"
   ],
   "correta": 4,
-  "explicacao": "Conceder com critério preserva margem e confiança. Gabarito: alternativa E."
+  "explicacao": "Conceder com critério preserva margem e confiança. Gabarito: alternativa E.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37541",
   "materia": "Vendas e Negociação",
-  "assunto": "CDC — direito básico",
+  "assunto": "CDC — direito",
   "concursos": [
    "bb"
   ],
@@ -2582,7 +2722,8 @@
    "venda casada obrigatória"
   ],
   "correta": 0,
-  "explicacao": "CDC garante informação, proteção contra práticas abusivas e reparação. Gabarito: alternativa A."
+  "explicacao": "CDC garante informação, proteção contra práticas abusivas e reparação. Gabarito: alternativa A.",
+  "termos": "Atendimento e Vendas CDC — direito básico Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37542",
@@ -2601,7 +2742,8 @@
   ],
   "correta": 1,
   "explicacao": "Valor = benefícios menos sacrifícios percebidos. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37542.png"
+  "imagem": "imagens/BAN-q37542.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37543",
@@ -2619,7 +2761,8 @@
    "excluir clientes sem critério legal"
   ],
   "correta": 2,
-  "explicacao": "Segmentar permite personalizar oferta, canal e comunicação. Gabarito: alternativa C."
+  "explicacao": "Segmentar permite personalizar oferta, canal e comunicação. Gabarito: alternativa C.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37544",
@@ -2637,7 +2780,8 @@
    "prender cliente com cláusula abusiva"
   ],
   "correta": 3,
-  "explicacao": "Reter é entregar valor e resolver problemas, não criar barreiras abusivas. Gabarito: alternativa D."
+  "explicacao": "Reter é entregar valor e resolver problemas, não criar barreiras abusivas. Gabarito: alternativa D.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37545",
@@ -2656,7 +2800,8 @@
   ],
   "correta": 4,
   "explicacao": "Prioridades legais devem ser respeitadas independentemente de segmentação comercial. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37545.png"
+  "imagem": "imagens/BAN-q37545.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37546",
@@ -2674,7 +2819,8 @@
    "apenas clima"
   ],
   "correta": 0,
-  "explicacao": "Decisão de compra é multifatorial: social, pessoal e psicológica. Gabarito: alternativa A."
+  "explicacao": "Decisão de compra é multifatorial: social, pessoal e psicológica. Gabarito: alternativa A.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37547",
@@ -2692,7 +2838,8 @@
    "sucesso absoluto de vendas"
   ],
   "correta": 1,
-  "explicacao": "Medir evasão e motivos orienta correção de experiência/produto. Gabarito: alternativa B."
+  "explicacao": "Medir evasão e motivos orienta correção de experiência/produto. Gabarito: alternativa B.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37548",
@@ -2711,7 +2858,8 @@
   ],
   "correta": 2,
   "explicacao": "Funil: descoberta → consideração → decisão → retenção. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37548.png"
+  "imagem": "imagens/BAN-q37548.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37549",
@@ -2729,7 +2877,8 @@
    "dispensa de identificação"
   ],
   "correta": 3,
-  "explicacao": "Canal remoto não reduz deveres de segurança/transparência. Gabarito: alternativa D."
+  "explicacao": "Canal remoto não reduz deveres de segurança/transparência. Gabarito: alternativa D.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37550",
@@ -2747,7 +2896,8 @@
    "consentimento/base legal para contato, horários adequados e possibilidade de descadastro"
   ],
   "correta": 4,
-  "explicacao": "Prospecção respeita LGPD, CDC e política de relacionamento. Gabarito: alternativa E."
+  "explicacao": "Prospecção respeita LGPD, CDC e política de relacionamento. Gabarito: alternativa E.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37551",
@@ -2766,7 +2916,8 @@
   ],
   "correta": 0,
   "explicacao": "Transparência pré-contratual é dever legal e de autorregulação. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37551.png"
+  "imagem": "imagens/BAN-q37551.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37552",
@@ -2784,7 +2935,8 @@
    "copiar o concorrente"
   ],
   "correta": 1,
-  "explicacao": "Posicionamento é percepção diferenciada e relevante para o público-alvo. Gabarito: alternativa B."
+  "explicacao": "Posicionamento é percepção diferenciada e relevante para o público-alvo. Gabarito: alternativa B.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37553",
@@ -2802,7 +2954,8 @@
    "preço baixo isolado"
   ],
   "correta": 2,
-  "explicacao": "Reputação resulta de coerência entre discurso e prática. Gabarito: alternativa C."
+  "explicacao": "Reputação resulta de coerência entre discurso e prática. Gabarito: alternativa C.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37554",
@@ -2821,7 +2974,8 @@
   ],
   "correta": 3,
   "explicacao": "Fechar é confirmar decisão informada, não vencer resistência a qualquer custo. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37554.png"
+  "imagem": "imagens/BAN-q37554.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37555",
@@ -2839,7 +2993,8 @@
    "ouvir sem interromper, parafrasear e confirmar entendimento antes de responder"
   ],
   "correta": 4,
-  "explicacao": "Escutar bem revela interesses e reduz mal-entendidos. Gabarito: alternativa E."
+  "explicacao": "Escutar bem revela interesses e reduz mal-entendidos. Gabarito: alternativa E.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37556",
@@ -2857,7 +3012,8 @@
    "pune toda tentativa de melhoria"
   ],
   "correta": 0,
-  "explicacao": "Aprender com dados/feedback sustenta desempenho e sustentabilidade. Gabarito: alternativa A."
+  "explicacao": "Aprender com dados/feedback sustenta desempenho e sustentabilidade. Gabarito: alternativa A.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37557",
@@ -2876,7 +3032,8 @@
   ],
   "correta": 1,
   "explicacao": "Urgência falsa é prática abusiva e prejudica decisão informada. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37557.png"
+  "imagem": "imagens/BAN-q37557.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37558",
@@ -2894,7 +3051,8 @@
    "prometer desconto inexistente"
   ],
   "correta": 2,
-  "explicacao": "Objeção é informação; tratar com empatia e fatos. Gabarito: alternativa C."
+  "explicacao": "Objeção é informação; tratar com empatia e fatos. Gabarito: alternativa C.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37559",
@@ -2912,7 +3070,8 @@
    "informação sem valor"
   ],
   "correta": 3,
-  "explicacao": "Tratar reclamação com registro e solução fortalece confiança. Gabarito: alternativa D."
+  "explicacao": "Tratar reclamação com registro e solução fortalece confiança. Gabarito: alternativa D.",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37560",
@@ -2931,7 +3090,8 @@
   ],
   "correta": 4,
   "explicacao": "CET reúne encargos e permite comparação justa. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37560.png"
+  "imagem": "imagens/BAN-q37560.png",
+  "termos": "Atendimento e Vendas Negociação Vendas Vendas e Atendimento"
  },
  {
   "id": "q37561",
@@ -2949,7 +3109,8 @@
    "R$ 1.400,00"
   ],
   "correta": 0,
-  "explicacao": "Amortização=R$ 12.000,00/12=R$ 1.000,00; juros do 1º mês=R$ 120,00; prestação=R$ 1.120,00. No SAC, prestações decrescem. Gabarito: alternativa A."
+  "explicacao": "Amortização=R$ 12.000,00/12=R$ 1.000,00; juros do 1º mês=R$ 120,00; prestação=R$ 1.120,00. No SAC, prestações decrescem. Gabarito: alternativa A.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37562",
@@ -2967,7 +3128,8 @@
    "R$ 1.178,27"
   ],
   "correta": 1,
-  "explicacao": "PMT=P·i/[1-(1+i)^-n]=R$ 6.000,00·0.0200/[1-(1+0.0200)^-6]=R$ 1.071,15. Gabarito: alternativa B."
+  "explicacao": "PMT=P·i/[1-(1+i)^-n]=R$ 6.000,00·0.0200/[1-(1+0.0200)^-6]=R$ 1.071,15. Gabarito: alternativa B.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37563",
@@ -2986,7 +3148,8 @@
   ],
   "correta": 2,
   "explicacao": "PMT=P·i/[1-(1+i)^-n]=R$ 12.000,00·0.0100/[1-(1+0.0100)^-12]=R$ 1.066,19. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37563.png"
+  "imagem": "imagens/BAN-q37563.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37564",
@@ -3004,7 +3167,8 @@
    "14,58%"
   ],
   "correta": 3,
-  "explicacao": "(1+0.0100)^12-1=12,68% ao ano (não é simplesmente multiplicar por 12). Gabarito: alternativa D."
+  "explicacao": "(1+0.0100)^12-1=12,68% ao ano (não é simplesmente multiplicar por 12). Gabarito: alternativa D.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37565",
@@ -3022,7 +3186,8 @@
    "juros de cada período incidem sobre montante acumulado (juros sobre juros)"
   ],
   "correta": 4,
-  "explicacao": "Composta: base cresce; simples: base é o capital inicial. Gabarito: alternativa E."
+  "explicacao": "Composta: base cresce; simples: base é o capital inicial. Gabarito: alternativa E.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37566",
@@ -3041,7 +3206,8 @@
   ],
   "correta": 0,
   "explicacao": "Juro real exato: (1+nominal)/(1+inflação)-1=3,77%; subtração é aproximação. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37566.png"
+  "imagem": "imagens/BAN-q37566.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37567",
@@ -3059,12 +3225,13 @@
    "R$ 1.400,00"
   ],
   "correta": 1,
-  "explicacao": "Juros simples: J=C·i·n=R$ 1.000,00·0.0200·6=R$ 120,00; M=C+J=R$ 1.120,00. Gabarito: alternativa B."
+  "explicacao": "Juros simples: J=C·i·n=R$ 1.000,00·0.0200·6=R$ 120,00; M=C+J=R$ 1.120,00. Gabarito: alternativa B.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37568",
   "materia": "Matemática Financeira",
-  "assunto": "Juros simples — juros",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "bb"
   ],
@@ -3077,7 +3244,8 @@
    "R$ 2.112,00"
   ],
   "correta": 2,
-  "explicacao": "J=C·i·n=R$ 20.000,00·0.0080·12=R$ 1.920,00. Gabarito: alternativa C."
+  "explicacao": "J=C·i·n=R$ 20.000,00·0.0080·12=R$ 1.920,00. Gabarito: alternativa C.",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37569",
@@ -3096,12 +3264,13 @@
   ],
   "correta": 3,
   "explicacao": "Receber antes permite aplicar e evita perda inflacionária/risco. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37569.png"
+  "imagem": "imagens/BAN-q37569.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37570",
   "materia": "Matemática Financeira",
-  "assunto": "Juros compostos — juros",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "bb"
   ],
@@ -3114,12 +3283,13 @@
    "R$ 398,19"
   ],
   "correta": 4,
-  "explicacao": "M=R$ 2.500,00·(1+0.0300)^5=R$ 2.898,19; J=M-C=R$ 398,19. Gabarito: alternativa E."
+  "explicacao": "M=R$ 2.500,00·(1+0.0300)^5=R$ 2.898,19; J=M-C=R$ 398,19. Gabarito: alternativa E.",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37571",
   "materia": "Matemática Financeira",
-  "assunto": "Juros simples — juros",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "bb"
   ],
@@ -3132,7 +3302,8 @@
    "R$ 392,00"
   ],
   "correta": 0,
-  "explicacao": "J=C·i·n=R$ 3.500,00·0.0200·7=R$ 490,00. Gabarito: alternativa A."
+  "explicacao": "J=C·i·n=R$ 3.500,00·0.0200·7=R$ 490,00. Gabarito: alternativa A.",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37572",
@@ -3151,7 +3322,8 @@
   ],
   "correta": 1,
   "explicacao": "C=M/(1+i·n)=R$ 6.900,00/(1+0.0300·10)=R$ 5.307,69. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37572.png"
+  "imagem": "imagens/BAN-q37572.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37573",
@@ -3169,7 +3341,8 @@
    "R$ 800,00"
   ],
   "correta": 2,
-  "explicacao": "VP=VF/(1+i)^n=R$ 1.331,00/(1+0.1000)^3=R$ 1.000,00. Gabarito: alternativa C."
+  "explicacao": "VP=VF/(1+i)^n=R$ 1.331,00/(1+0.1000)^3=R$ 1.000,00. Gabarito: alternativa C.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37574",
@@ -3187,7 +3360,8 @@
    "0,60%"
   ],
   "correta": 3,
-  "explicacao": "i=(M/C-1)/n=(5750/5000-1)/15=1,00% ao mês. Gabarito: alternativa D."
+  "explicacao": "i=(M/C-1)/n=(5750/5000-1)/15=1,00% ao mês. Gabarito: alternativa D.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37575",
@@ -3206,12 +3380,13 @@
   ],
   "correta": 4,
   "explicacao": "Juros simples: J=C·i·n=R$ 12.000,00·0.0120·9=R$ 1.296,00; M=C+J=R$ 13.296,00. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37575.png"
+  "imagem": "imagens/BAN-q37575.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37576",
   "materia": "Matemática Financeira",
-  "assunto": "Juros simples — juros",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "bb"
   ],
@@ -3224,12 +3399,13 @@
    "R$ 150,00"
   ],
   "correta": 0,
-  "explicacao": "J=C·i·n=R$ 600,00·0.0500·4=R$ 120,00. Gabarito: alternativa A."
+  "explicacao": "J=C·i·n=R$ 600,00·0.0500·4=R$ 120,00. Gabarito: alternativa A.",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37577",
   "materia": "Matemática Financeira",
-  "assunto": "Juros compostos — juros",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "bb"
   ],
@@ -3242,7 +3418,8 @@
    "R$ 238,32"
   ],
   "correta": 1,
-  "explicacao": "M=R$ 800,00·(1+0.1000)^3=R$ 1.064,80; J=M-C=R$ 264,80. Gabarito: alternativa B."
+  "explicacao": "M=R$ 800,00·(1+0.1000)^3=R$ 1.064,80; J=M-C=R$ 264,80. Gabarito: alternativa B.",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37578",
@@ -3261,7 +3438,8 @@
   ],
   "correta": 2,
   "explicacao": "VP=VF/(1+i)^n=R$ 11.025,00/(1+0.0500)^2=R$ 10.000,00. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37578.png"
+  "imagem": "imagens/BAN-q37578.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37579",
@@ -3279,7 +3457,8 @@
    "3,75%"
   ],
   "correta": 3,
-  "explicacao": "i=(M/C-1)/n=(2600/2000-1)/12=2,50% ao mês. Gabarito: alternativa D."
+  "explicacao": "i=(M/C-1)/n=(2600/2000-1)/12=2,50% ao mês. Gabarito: alternativa D.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37580",
@@ -3297,7 +3476,8 @@
    "R$ 1.000,00"
   ],
   "correta": 4,
-  "explicacao": "VP=VF/(1+i)^n=R$ 1.210,00/(1+0.1000)^2=R$ 1.000,00. Gabarito: alternativa E."
+  "explicacao": "VP=VF/(1+i)^n=R$ 1.210,00/(1+0.1000)^2=R$ 1.000,00. Gabarito: alternativa E.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37581",
@@ -3316,7 +3496,8 @@
   ],
   "correta": 0,
   "explicacao": "Amortização=R$ 18.000,00/9=R$ 2.000,00; juros do 1º mês=R$ 360,00; prestação=R$ 2.360,00. No SAC, prestações decrescem. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37581.png"
+  "imagem": "imagens/BAN-q37581.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37582",
@@ -3334,7 +3515,8 @@
    "R$ 2.807,66"
   ],
   "correta": 1,
-  "explicacao": "M=C(1+i)^n=R$ 3.000,00·(1+0.0400)^4=R$ 3.509,58. Gabarito: alternativa B."
+  "explicacao": "M=C(1+i)^n=R$ 3.000,00·(1+0.0400)^4=R$ 3.509,58. Gabarito: alternativa B.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37583",
@@ -3352,12 +3534,13 @@
    "R$ 3.680,00"
   ],
   "correta": 2,
-  "explicacao": "Juros simples: J=C·i·n=R$ 4.000,00·0.0300·5=R$ 600,00; M=C+J=R$ 4.600,00. Gabarito: alternativa C."
+  "explicacao": "Juros simples: J=C·i·n=R$ 4.000,00·0.0300·5=R$ 600,00; M=C+J=R$ 4.600,00. Gabarito: alternativa C.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37584",
   "materia": "Matemática Financeira",
-  "assunto": "Juros simples — juros",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "bb"
   ],
@@ -3371,7 +3554,8 @@
   ],
   "correta": 3,
   "explicacao": "J=C·i·n=R$ 2.500,00·0.0150·8=R$ 300,00. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37584.png"
+  "imagem": "imagens/BAN-q37584.png",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37585",
@@ -3389,7 +3573,8 @@
    "19,56%"
   ],
   "correta": 4,
-  "explicacao": "(1+0.0150)^12-1=19,56% ao ano (não é simplesmente multiplicar por 12). Gabarito: alternativa E."
+  "explicacao": "(1+0.0150)^12-1=19,56% ao ano (não é simplesmente multiplicar por 12). Gabarito: alternativa E.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37586",
@@ -3407,12 +3592,13 @@
    "lucro e prejuízo contábil sempre"
   ],
   "correta": 0,
-  "explicacao": "Fluxo de caixa registra entradas/saídas no tempo para equivalência financeira. Gabarito: alternativa A."
+  "explicacao": "Fluxo de caixa registra entradas/saídas no tempo para equivalência financeira. Gabarito: alternativa A.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37587",
   "materia": "Matemática Financeira",
-  "assunto": "Juros simples — juros",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "bb"
   ],
@@ -3426,7 +3612,8 @@
   ],
   "correta": 1,
   "explicacao": "J=C·i·n=R$ 5.000,00·0.0180·5=R$ 450,00. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37587.png"
+  "imagem": "imagens/BAN-q37587.png",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37588",
@@ -3444,7 +3631,8 @@
    "R$ 1.422,41"
   ],
   "correta": 2,
-  "explicacao": "C=M/(1+i·n)=R$ 1.320,00/(1+0.0200·8)=R$ 1.137,93. Gabarito: alternativa C."
+  "explicacao": "C=M/(1+i·n)=R$ 1.320,00/(1+0.0200·8)=R$ 1.137,93. Gabarito: alternativa C.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37589",
@@ -3462,7 +3650,8 @@
    "R$ 8.000,00"
   ],
   "correta": 3,
-  "explicacao": "VP=VF/(1+i)^n=R$ 11.236,00/(1+0.0600)^2=R$ 10.000,00. Gabarito: alternativa D."
+  "explicacao": "VP=VF/(1+i)^n=R$ 11.236,00/(1+0.0600)^2=R$ 10.000,00. Gabarito: alternativa D.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37590",
@@ -3481,7 +3670,8 @@
   ],
   "correta": 4,
   "explicacao": "(1+0.0050)^12-1=6,17% ao ano (não é simplesmente multiplicar por 12). Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37590.png"
+  "imagem": "imagens/BAN-q37590.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37591",
@@ -3499,7 +3689,8 @@
    "não têm juros"
   ],
   "correta": 0,
-  "explicacao": "Equivalência compara valores em mesma data, à taxa considerada. Gabarito: alternativa A."
+  "explicacao": "Equivalência compara valores em mesma data, à taxa considerada. Gabarito: alternativa A.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37592",
@@ -3517,7 +3708,8 @@
    "R$ 15.207,65"
   ],
   "correta": 1,
-  "explicacao": "M=C(1+i)^n=R$ 15.000,00·(1+0.0150)^8=R$ 16.897,39. Gabarito: alternativa B."
+  "explicacao": "M=C(1+i)^n=R$ 15.000,00·(1+0.0150)^8=R$ 16.897,39. Gabarito: alternativa B.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37593",
@@ -3536,7 +3728,8 @@
   ],
   "correta": 2,
   "explicacao": "Juros simples: J=C·i·n=R$ 900,00·0.0400·6=R$ 216,00; M=C+J=R$ 1.116,00. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37593.png"
+  "imagem": "imagens/BAN-q37593.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37594",
@@ -3554,12 +3747,13 @@
    "3,00%"
   ],
   "correta": 3,
-  "explicacao": "i=(M/C-1)/n=(1200/1000-1)/10=2,00% ao mês. Gabarito: alternativa D."
+  "explicacao": "i=(M/C-1)/n=(1200/1000-1)/10=2,00% ao mês. Gabarito: alternativa D.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37595",
   "materia": "Matemática Financeira",
-  "assunto": "Desconto simples comercial",
+  "assunto": "Desconto comercial simples",
   "concursos": [
    "bb"
   ],
@@ -3572,7 +3766,8 @@
    "R$ 9.000,00"
   ],
   "correta": 4,
-  "explicacao": "Desconto=N·i·n=R$ 1.000,00; valor atual=N-desconto=R$ 9.000,00. Gabarito: alternativa E."
+  "explicacao": "Desconto=N·i·n=R$ 1.000,00; valor atual=N-desconto=R$ 9.000,00. Gabarito: alternativa E.",
+  "termos": "Desconto simples comercial Matemática Financeira e Matemática"
  },
  {
   "id": "q37596",
@@ -3591,7 +3786,8 @@
   ],
   "correta": 0,
   "explicacao": "Amortização=R$ 30.000,00/10=R$ 3.000,00; juros do 1º mês=R$ 300,00; prestação=R$ 3.300,00. No SAC, prestações decrescem. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37596.png"
+  "imagem": "imagens/BAN-q37596.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37597",
@@ -3609,7 +3805,8 @@
    "24,14%"
   ],
   "correta": 1,
-  "explicacao": "Taxa mensal=2,00%; efetiva=(1+0.0200)^12-1=26,82%. Gabarito: alternativa B."
+  "explicacao": "Taxa mensal=2,00%; efetiva=(1+0.0200)^12-1=26,82%. Gabarito: alternativa B.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37598",
@@ -3627,12 +3824,13 @@
    "R$ 2.500,00"
   ],
   "correta": 2,
-  "explicacao": "C=M/(1+i·n)=R$ 2.600,00/(1+0.0250·12)=R$ 2.000,00. Gabarito: alternativa C."
+  "explicacao": "C=M/(1+i·n)=R$ 2.600,00/(1+0.0250·12)=R$ 2.000,00. Gabarito: alternativa C.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37599",
   "materia": "Matemática Financeira",
-  "assunto": "Juros compostos — juros",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "bb"
   ],
@@ -3646,7 +3844,8 @@
   ],
   "correta": 3,
   "explicacao": "M=R$ 2.000,00·(1+0.0500)^3=R$ 2.315,25; J=M-C=R$ 315,25. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37599.png"
+  "imagem": "imagens/BAN-q37599.png",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37600",
@@ -3664,12 +3863,13 @@
    "R$ 1.210,00"
   ],
   "correta": 4,
-  "explicacao": "M=C(1+i)^n=R$ 1.000,00·(1+0.1000)^2=R$ 1.210,00. Gabarito: alternativa E."
+  "explicacao": "M=C(1+i)^n=R$ 1.000,00·(1+0.1000)^2=R$ 1.210,00. Gabarito: alternativa E.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37601",
   "materia": "Matemática Financeira",
-  "assunto": "Juros compostos — juros",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "bb"
   ],
@@ -3682,12 +3882,13 @@
    "R$ 1.141,43"
   ],
   "correta": 0,
-  "explicacao": "M=R$ 10.000,00·(1+0.0100)^12=R$ 11.268,25; J=M-C=R$ 1.268,25. Gabarito: alternativa A."
+  "explicacao": "M=R$ 10.000,00·(1+0.0100)^12=R$ 11.268,25; J=M-C=R$ 1.268,25. Gabarito: alternativa A.",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37602",
   "materia": "Matemática Financeira",
-  "assunto": "Desconto simples comercial",
+  "assunto": "Desconto comercial simples",
   "concursos": [
    "bb"
   ],
@@ -3701,7 +3902,8 @@
   ],
   "correta": 1,
   "explicacao": "Desconto=N·i·n=R$ 2.400,00; valor atual=N-desconto=R$ 17.600,00. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37602.png"
+  "imagem": "imagens/BAN-q37602.png",
+  "termos": "Desconto simples comercial Matemática Financeira e Matemática"
  },
  {
   "id": "q37603",
@@ -3719,7 +3921,8 @@
    "R$ 1.760,26"
   ],
   "correta": 2,
-  "explicacao": "PMT=P·i/[1-(1+i)^-n]=R$ 24.000,00·0.0150/[1-(1+0.0150)^-12]=R$ 2.200,32. Gabarito: alternativa C."
+  "explicacao": "PMT=P·i/[1-(1+i)^-n]=R$ 24.000,00·0.0150/[1-(1+0.0150)^-12]=R$ 2.200,32. Gabarito: alternativa C.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37604",
@@ -3737,7 +3940,8 @@
    "SAC tem prestação constante"
   ],
   "correta": 3,
-  "explicacao": "SAC amortiza mais cedo, reduzindo saldo e juros totais. Gabarito: alternativa D."
+  "explicacao": "SAC amortiza mais cedo, reduzindo saldo e juros totais. Gabarito: alternativa D.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37605",
@@ -3756,12 +3960,13 @@
   ],
   "correta": 4,
   "explicacao": "Taxa mensal=1,00%; efetiva=(1+0.0100)^12-1=12,68%. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37605.png"
+  "imagem": "imagens/BAN-q37605.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37606",
   "materia": "Matemática Financeira",
-  "assunto": "Juros simples — juros",
+  "assunto": "Juros simples e compostos",
   "concursos": [
    "bb"
   ],
@@ -3774,7 +3979,8 @@
    "R$ 562,50"
   ],
   "correta": 0,
-  "explicacao": "J=C·i·n=R$ 1.500,00·0.0250·12=R$ 450,00. Gabarito: alternativa A."
+  "explicacao": "J=C·i·n=R$ 1.500,00·0.0250·12=R$ 450,00. Gabarito: alternativa A.",
+  "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros Matemática Financeira e Matemática"
  },
  {
   "id": "q37607",
@@ -3792,7 +3998,8 @@
    "R$ 9.680,00"
   ],
   "correta": 1,
-  "explicacao": "Juros simples: J=C·i·n=R$ 8.000,00·0.0100·10=R$ 800,00; M=C+J=R$ 8.800,00. Gabarito: alternativa B."
+  "explicacao": "Juros simples: J=C·i·n=R$ 8.000,00·0.0100·10=R$ 800,00; M=C+J=R$ 8.800,00. Gabarito: alternativa B.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37608",
@@ -3811,7 +4018,8 @@
   ],
   "correta": 2,
   "explicacao": "M=C(1+i)^n=R$ 5.000,00·(1+0.0200)^6=R$ 5.630,81. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37608.png"
+  "imagem": "imagens/BAN-q37608.png",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37609",
@@ -3829,7 +4037,8 @@
    "R$ 1.218,75"
   ],
   "correta": 3,
-  "explicacao": "Juros simples: J=C·i·n=R$ 750,00·0.0300·10=R$ 225,00; M=C+J=R$ 975,00. Gabarito: alternativa D."
+  "explicacao": "Juros simples: J=C·i·n=R$ 750,00·0.0300·10=R$ 225,00; M=C+J=R$ 975,00. Gabarito: alternativa D.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37610",
@@ -3847,11 +4056,12 @@
    "26,82%"
   ],
   "correta": 4,
-  "explicacao": "(1+0.0200)^12-1=26,82% ao ano (não é simplesmente multiplicar por 12). Gabarito: alternativa E."
+  "explicacao": "(1+0.0200)^12-1=26,82% ao ano (não é simplesmente multiplicar por 12). Gabarito: alternativa E.",
+  "termos": "Matemática Financeira e Matemática"
  },
  {
   "id": "q37611",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Interpretação — inferência",
   "concursos": [
    "bb"
@@ -3866,11 +4076,12 @@
   ],
   "correta": 0,
   "explicacao": "Inferência direta da relação causa-efeito apresentada. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37611.png"
+  "imagem": "imagens/BAN-q37611.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37612",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Crase — locução",
   "concursos": [
    "bb"
@@ -3884,11 +4095,12 @@
    "à pé"
   ],
   "correta": 1,
-  "explicacao": "À medida que é locução com crase; a pé não tem crase. Gabarito: alternativa B."
+  "explicacao": "À medida que é locução com crase; a pé não tem crase. Gabarito: alternativa B.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37613",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Colocação pronominal",
   "concursos": [
    "bb"
@@ -3902,11 +4114,12 @@
    "crase"
   ],
   "correta": 2,
-  "explicacao": "Pronome no meio do verbo no futuro: mesóclise. Gabarito: alternativa C."
+  "explicacao": "Pronome no meio do verbo no futuro: mesóclise. Gabarito: alternativa C.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37614",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Verbos — modo",
   "concursos": [
    "bb"
@@ -3921,11 +4134,12 @@
   ],
   "correta": 3,
   "explicacao": "Após 'espero que', usa-se subjuntivo. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37614.png"
+  "imagem": "imagens/BAN-q37614.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37615",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Variação linguística",
   "concursos": [
    "bb"
@@ -3939,11 +4153,12 @@
    "norma culta clara e cortês, adaptada ao interlocutor"
   ],
   "correta": 4,
-  "explicacao": "Adequação ao contexto: formalidade com clareza. Gabarito: alternativa E."
+  "explicacao": "Adequação ao contexto: formalidade com clareza. Gabarito: alternativa E.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37616",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância verbal",
   "concursos": [
    "bb"
@@ -3957,12 +4172,13 @@
    "Nós aprovou o aplicativo."
   ],
   "correta": 0,
-  "explicacao": "Com 'maioria dos clientes', verbo pode concordar com maioria (singular) — forma correta apresentada. Gabarito: alternativa A."
+  "explicacao": "Com 'maioria dos clientes', verbo pode concordar com maioria (singular) — forma correta apresentada. Gabarito: alternativa A.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37617",
-  "materia": "Língua Portuguesa",
-  "assunto": "Compreensão de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "bb"
   ],
@@ -3976,11 +4192,12 @@
   ],
   "correta": 1,
   "explicacao": "Embora introduz concessão: fato contrário à expectativa. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37617.png"
+  "imagem": "imagens/BAN-q37617.png",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q37618",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Compreensão — tese",
   "concursos": [
    "bb"
@@ -3994,11 +4211,12 @@
    "idosos devem ser excluídos"
   ],
   "correta": 2,
-  "explicacao": "Tese combina avanço digital e inclusão. Gabarito: alternativa C."
+  "explicacao": "Tese combina avanço digital e inclusão. Gabarito: alternativa C.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37619",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe — predicativo",
   "concursos": [
    "bb"
@@ -4012,11 +4230,12 @@
    "vocativo"
   ],
   "correta": 3,
-  "explicacao": "Ficar é verbo de ligação; satisfeito qualifica o sujeito. Gabarito: alternativa D."
+  "explicacao": "Ficar é verbo de ligação; satisfeito qualifica o sujeito. Gabarito: alternativa D.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37620",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Verbos — particípio",
   "concursos": [
    "bb"
@@ -4031,11 +4250,12 @@
   ],
   "correta": 4,
   "explicacao": "Particípio de assinar: assinado. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37620.png"
+  "imagem": "imagens/BAN-q37620.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37621",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia",
   "concursos": [
    "bb"
@@ -4049,11 +4269,12 @@
    "análise, credito, público"
   ],
   "correta": 0,
-  "explicacao": "Proparoxítonas são sempre acentuadas: análise, crédito, público. Gabarito: alternativa A."
+  "explicacao": "Proparoxítonas são sempre acentuadas: análise, crédito, público. Gabarito: alternativa A.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37622",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classe de palavras",
   "concursos": [
    "bb"
@@ -4067,11 +4288,12 @@
    "adjetivo"
   ],
   "correta": 1,
-  "explicacao": "Rapidamente modifica o verbo atendeu: advérbio. Gabarito: alternativa B."
+  "explicacao": "Rapidamente modifica o verbo atendeu: advérbio. Gabarito: alternativa B.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37623",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância — haver",
   "concursos": [
    "bb"
@@ -4086,11 +4308,12 @@
   ],
   "correta": 2,
   "explicacao": "Haver indicando tempo decorrido é impessoal: há. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37623.png"
+  "imagem": "imagens/BAN-q37623.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37624",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Classe de palavras",
   "concursos": [
    "bb"
@@ -4104,11 +4327,12 @@
    "pronome"
   ],
   "correta": 3,
-  "explicacao": "Satisfeito qualifica 'cliente': adjetivo. Gabarito: alternativa D."
+  "explicacao": "Satisfeito qualifica 'cliente': adjetivo. Gabarito: alternativa D.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37625",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe — objeto",
   "concursos": [
    "bb"
@@ -4122,12 +4346,13 @@
    "objeto direto"
   ],
   "correta": 4,
-  "explicacao": "Aprovou o quê? O crédito: objeto direto. Gabarito: alternativa E."
+  "explicacao": "Aprovou o quê? O crédito: objeto direto. Gabarito: alternativa E.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37626",
-  "materia": "Língua Portuguesa",
-  "assunto": "Sintaxe — período",
+  "materia": "Português",
+  "assunto": "Sintaxe do período",
   "concursos": [
    "bb"
   ],
@@ -4141,11 +4366,12 @@
   ],
   "correta": 0,
   "explicacao": "Quando indica tempo. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37626.png"
+  "imagem": "imagens/BAN-q37626.png",
+  "termos": "Língua Portuguesa Sintaxe — período"
  },
  {
   "id": "q37627",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pronomes",
   "concursos": [
    "bb"
@@ -4159,11 +4385,12 @@
    "relativos"
   ],
   "correta": 1,
-  "explicacao": "Este/aquele indicam posição: demonstrativos. Meu/seu são possessivos. Gabarito: alternativa B."
+  "explicacao": "Este/aquele indicam posição: demonstrativos. Meu/seu são possessivos. Gabarito: alternativa B.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37628",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Figuras de linguagem",
   "concursos": [
    "bb"
@@ -4177,11 +4404,12 @@
    "metonímia"
   ],
   "correta": 2,
-  "explicacao": "Comparação implícita entre tempo e dinheiro: metáfora. Gabarito: alternativa C."
+  "explicacao": "Comparação implícita entre tempo e dinheiro: metáfora. Gabarito: alternativa C.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37629",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia — mau/mal",
   "concursos": [
    "bb"
@@ -4196,11 +4424,12 @@
   ],
   "correta": 3,
   "explicacao": "Mau = adjetivo (ruim); mal = advérbio/substantivo (contrário de bem). Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37629.png"
+  "imagem": "imagens/BAN-q37629.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37630",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Colocação — ênclise",
   "concursos": [
    "bb"
@@ -4214,11 +4443,12 @@
    "Entreguei-lhe o documento ontem."
   ],
   "correta": 4,
-  "explicacao": "Início de frase e ausência de atrativo: ênclise (entreguei-lhe). Gabarito: alternativa E."
+  "explicacao": "Início de frase e ausência de atrativo: ênclise (entreguei-lhe). Gabarito: alternativa E.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37631",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Coesão",
   "concursos": [
    "bb"
@@ -4232,12 +4462,13 @@
    "o pedido de demissão"
   ],
   "correta": 0,
-  "explicacao": "Ele retoma 'o cartão' (masculino singular, sentido de entrega). Gabarito: alternativa A."
+  "explicacao": "Ele retoma 'o cartão' (masculino singular, sentido de entrega). Gabarito: alternativa A.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37632",
-  "materia": "Língua Portuguesa",
-  "assunto": "Sintaxe — sujeito",
+  "materia": "Português",
+  "assunto": "Sintaxe: sujeito",
   "concursos": [
    "bb"
   ],
@@ -4251,11 +4482,12 @@
   ],
   "correta": 1,
   "explicacao": "Quem chegou? Os documentos do cliente (sujeito posposto). Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37632.png"
+  "imagem": "imagens/BAN-q37632.png",
+  "termos": "Língua Portuguesa Sintaxe — sujeito"
  },
  {
   "id": "q37633",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Regência verbal",
   "concursos": [
    "bb"
@@ -4269,11 +4501,12 @@
    "assistir para"
   ],
   "correta": 2,
-  "explicacao": "Assistir a = presenciar; assistir alguém = ajudar. Gabarito: alternativa C."
+  "explicacao": "Assistir a = presenciar; assistir alguém = ajudar. Gabarito: alternativa C.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37634",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Regência nominal",
   "concursos": [
    "bb"
@@ -4287,11 +4520,12 @@
    "Ele tem acesso com o aplicativo."
   ],
   "correta": 3,
-  "explicacao": "Acesso a algo: acesso ao aplicativo. Gabarito: alternativa D."
+  "explicacao": "Acesso a algo: acesso ao aplicativo. Gabarito: alternativa D.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37635",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância verbal",
   "concursos": [
    "bb"
@@ -4306,11 +4540,12 @@
   ],
   "correta": 4,
   "explicacao": "Haver impessoal (existir/tempo) fica no singular: havia, houve, faz. Existir concorda: existem. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37635.png"
+  "imagem": "imagens/BAN-q37635.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37636",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Acentuação",
   "concursos": [
    "bb"
@@ -4324,11 +4559,12 @@
    "é oxítona terminada em e"
   ],
   "correta": 0,
-  "explicacao": "Hiato com u tônico isolado: sa-ú-de. Gabarito: alternativa A."
+  "explicacao": "Hiato com u tônico isolado: sa-ú-de. Gabarito: alternativa A.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37637",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Acentuação — ditongo",
   "concursos": [
    "bb"
@@ -4342,11 +4578,12 @@
    "idéia, assembléia"
   ],
   "correta": 1,
-  "explicacao": "Ditongos abertos éi/éu/ói acentuam-se em oxítonas/monossílabos; ideia perdeu acento. Gabarito: alternativa B."
+  "explicacao": "Ditongos abertos éi/éu/ói acentuam-se em oxítonas/monossílabos; ideia perdeu acento. Gabarito: alternativa B.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37638",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Semântica — polissemia",
   "concursos": [
    "bb"
@@ -4361,11 +4598,12 @@
   ],
   "correta": 2,
   "explicacao": "Mesma palavra com sentidos relacionados/ distintos pelo contexto: polissemia. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37638.png"
+  "imagem": "imagens/BAN-q37638.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37639",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Crase",
   "concursos": [
    "bb"
@@ -4379,11 +4617,12 @@
    "Referiu-se à pessoas desconhecidas."
   ],
   "correta": 3,
-  "explicacao": "À agência = a + a (preposição + artigo). Antes de palavra masculina/pronome pessoal não há crase. Gabarito: alternativa D."
+  "explicacao": "À agência = a + a (preposição + artigo). Antes de palavra masculina/pronome pessoal não há crase. Gabarito: alternativa D.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37640",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Semântica — sinônimo",
   "concursos": [
    "bb"
@@ -4397,11 +4636,12 @@
    "aprovar/conceder"
   ],
   "correta": 4,
-  "explicacao": "Deferir = conceder; indeferir = negar. Gabarito: alternativa E."
+  "explicacao": "Deferir = conceder; indeferir = negar. Gabarito: alternativa E.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37641",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pronome relativo",
   "concursos": [
    "bb"
@@ -4416,11 +4656,12 @@
   ],
   "correta": 0,
   "explicacao": "Que retoma produto e introduz oração adjetiva: relativo. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37641.png"
+  "imagem": "imagens/BAN-q37641.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37642",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pontuação — dois-pontos",
   "concursos": [
    "bb"
@@ -4434,11 +4675,12 @@
    "marcar pergunta"
   ],
   "correta": 1,
-  "explicacao": "Dois-pontos anunciam enumeração/explicação/citação. Gabarito: alternativa B."
+  "explicacao": "Dois-pontos anunciam enumeração/explicação/citação. Gabarito: alternativa B.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37643",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Regência — chegar",
   "concursos": [
    "bb"
@@ -4452,11 +4694,12 @@
    "para a com crase obrigatória"
   ],
   "correta": 2,
-  "explicacao": "Chegar a lugar: chegamos à agência. Gabarito: alternativa C."
+  "explicacao": "Chegar a lugar: chegamos à agência. Gabarito: alternativa C.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37644",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia",
   "concursos": [
    "bb"
@@ -4471,12 +4714,13 @@
   ],
   "correta": 3,
   "explicacao": "Exceção escreve-se com 'xc' e 'ç'. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37644.png"
+  "imagem": "imagens/BAN-q37644.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37645",
-  "materia": "Língua Portuguesa",
-  "assunto": "Compreensão de texto",
+  "materia": "Português",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "bb"
   ],
@@ -4489,11 +4733,12 @@
    "tecnologia e relação humana se complementam no atendimento"
   ],
   "correta": 4,
-  "explicacao": "O 'mas' contrapõe ampliação de acesso e permanência da confiança humana: complementaridade. Gabarito: alternativa E."
+  "explicacao": "O 'mas' contrapõe ampliação de acesso e permanência da confiança humana: complementaridade. Gabarito: alternativa E.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
   "id": "q37646",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Semântica — antônimo",
   "concursos": [
    "bb"
@@ -4507,11 +4752,12 @@
    "caloteiro"
   ],
   "correta": 0,
-  "explicacao": "Adimplente cumpre obrigações; inadimplente não cumpre. Gabarito: alternativa A."
+  "explicacao": "Adimplente cumpre obrigações; inadimplente não cumpre. Gabarito: alternativa A.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37647",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pontuação — vírgula",
   "concursos": [
    "bb"
@@ -4526,11 +4772,12 @@
   ],
   "correta": 1,
   "explicacao": "Vírgula não separa sujeito de predicado nem verbo de complemento. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37647.png"
+  "imagem": "imagens/BAN-q37647.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37648",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Verbos — tempo",
   "concursos": [
    "bb"
@@ -4544,11 +4791,12 @@
    "infinitivo pessoal"
   ],
   "correta": 2,
-  "explicacao": "Iria expressa hipótese/condição: futuro do pretérito. Gabarito: alternativa C."
+  "explicacao": "Iria expressa hipótese/condição: futuro do pretérito. Gabarito: alternativa C.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37649",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância — porcentagem",
   "concursos": [
    "bb"
@@ -4562,11 +4810,12 @@
    "uso"
   ],
   "correta": 3,
-  "explicacao": "Com porcentagem + especificador plural, concordância pode ser com o especificador. Gabarito: alternativa D."
+  "explicacao": "Com porcentagem + especificador plural, concordância pode ser com o especificador. Gabarito: alternativa D.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37650",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Regência verbal",
   "concursos": [
    "bb"
@@ -4581,11 +4830,12 @@
   ],
   "correta": 4,
   "explicacao": "Preferir X a Y; não se usa 'mais...do que' com preferir. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37650.png"
+  "imagem": "imagens/BAN-q37650.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37651",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Concordância nominal",
   "concursos": [
    "bb"
@@ -4599,11 +4849,12 @@
    "É proibido a entrada de animais."
   ],
   "correta": 0,
-  "explicacao": "Com artigo definido, 'proibida a entrada'; anexo concorda; obrigada (fem.); meio cansada. Gabarito: alternativa A."
+  "explicacao": "Com artigo definido, 'proibida a entrada'; anexo concorda; obrigada (fem.); meio cansada. Gabarito: alternativa A.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37652",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Sintaxe — aposto",
   "concursos": [
    "bb"
@@ -4617,11 +4868,12 @@
    "vocativo"
   ],
   "correta": 1,
-  "explicacao": "Aposto explica Brasília, entre vírgulas. Gabarito: alternativa B."
+  "explicacao": "Aposto explica Brasília, entre vírgulas. Gabarito: alternativa B.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37653",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Colocação pronominal",
   "concursos": [
    "bb"
@@ -4636,11 +4888,12 @@
   ],
   "correta": 2,
   "explicacao": "Palavra negativa atrai próclise: não me entregaram. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37653.png"
+  "imagem": "imagens/BAN-q37653.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37654",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia — porquês",
   "concursos": [
    "bb"
@@ -4654,11 +4907,12 @@
    "Ele faltou por quê estava doente."
   ],
   "correta": 3,
-  "explicacao": "Por que (pergunta), porque (resposta/causa), por quê (fim de frase), porquê (substantivo). Gabarito: alternativa D."
+  "explicacao": "Por que (pergunta), porque (resposta/causa), por quê (fim de frase), porquê (substantivo). Gabarito: alternativa D.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37655",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Crase",
   "concursos": [
    "bb"
@@ -4672,11 +4926,12 @@
    "à"
   ],
   "correta": 4,
-  "explicacao": "Retornar a + a agência = à agência. Gabarito: alternativa E."
+  "explicacao": "Retornar a + a agência = à agência. Gabarito: alternativa E.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37656",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Interpretação — pressuposto",
   "concursos": [
    "bb"
@@ -4691,11 +4946,12 @@
   ],
   "correta": 0,
   "explicacao": "'Voltou a' pressupõe ocorrência anterior. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37656.png"
+  "imagem": "imagens/BAN-q37656.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37657",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Funções da linguagem",
   "concursos": [
    "bb"
@@ -4709,11 +4965,12 @@
    "fática"
   ],
   "correta": 1,
-  "explicacao": "Função conativa foca o receptor e a persuasão (imperativos, vocativos). Gabarito: alternativa B."
+  "explicacao": "Função conativa foca o receptor e a persuasão (imperativos, vocativos). Gabarito: alternativa B.",
+  "termos": "Figuras e funções da linguagem Língua Portuguesa"
  },
  {
   "id": "q37658",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Ortografia — hífen",
   "concursos": [
    "bb"
@@ -4727,11 +4984,12 @@
    "auto-escola"
   ],
   "correta": 2,
-  "explicacao": "Micro-ondas mantém hífen; autoescola, antissocial, contrarregra sem hífen. Gabarito: alternativa C."
+  "explicacao": "Micro-ondas mantém hífen; autoescola, antissocial, contrarregra sem hífen. Gabarito: alternativa C.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37659",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Pontuação",
   "concursos": [
    "bb"
@@ -4746,11 +5004,12 @@
   ],
   "correta": 3,
   "explicacao": "Adjunto adverbial deslocado entre vírgulas; não separar sujeito do verbo nem verbo do objeto. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37659.png"
+  "imagem": "imagens/BAN-q37659.png",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37660",
-  "materia": "Língua Portuguesa",
+  "materia": "Português",
   "assunto": "Parônimos",
   "concursos": [
    "bb"
@@ -4764,7 +5023,8 @@
    "Ele ratificou (confirmou) o acordo; depois retificou (corrigiu) um dado."
   ],
   "correta": 4,
-  "explicacao": "Ratificar=confirmar; retificar=corrigir. Discriminar=distinguir; descriminar=absolver. Gabarito: alternativa E."
+  "explicacao": "Ratificar=confirmar; retificar=corrigir. Discriminar=distinguir; descriminar=absolver. Gabarito: alternativa E.",
+  "termos": "Língua Portuguesa"
  },
  {
   "id": "q37661",
@@ -4782,7 +5042,8 @@
    "atribuir senha"
   ],
   "correta": 0,
-  "explicacao": "DNS é a 'lista telefônica' da internet. Gabarito: alternativa A."
+  "explicacao": "DNS é a 'lista telefônica' da internet. Gabarito: alternativa A.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37662",
@@ -4801,7 +5062,8 @@
   ],
   "correta": 1,
   "explicacao": "Teams integra reuniões, chat e arquivos para trabalho híbrido/remoto. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37662.png"
+  "imagem": "imagens/BAN-q37662.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37663",
@@ -4819,7 +5081,8 @@
    "converter em planilha"
   ],
   "correta": 2,
-  "explicacao": "Slide mestre padroniza layout da apresentação. Gabarito: alternativa C."
+  "explicacao": "Slide mestre padroniza layout da apresentação. Gabarito: alternativa C.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37664",
@@ -4837,7 +5100,8 @@
    "encaminhar a todos"
   ],
   "correta": 3,
-  "explicacao": "Anexos inesperados são vetor comum de malware/phishing. Gabarito: alternativa D."
+  "explicacao": "Anexos inesperados são vetor comum de malware/phishing. Gabarito: alternativa D.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37665",
@@ -4856,7 +5120,8 @@
   ],
   "correta": 4,
   "explicacao": "Backup resiliente protege contra falha, roubo e ransomware. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37665.png"
+  "imagem": "imagens/BAN-q37665.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37666",
@@ -4874,7 +5139,8 @@
    "apenas venda por telefone"
   ],
   "correta": 0,
-  "explicacao": "BI transforma dados em dashboards/indicadores para decisão. Gabarito: alternativa A."
+  "explicacao": "BI transforma dados em dashboards/indicadores para decisão. Gabarito: alternativa A.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37667",
@@ -4892,7 +5158,8 @@
    "proibição de tutor"
   ],
   "correta": 1,
-  "explicacao": "EaD pode ser síncrona/assíncrona, com tutoria e avaliação. Gabarito: alternativa B."
+  "explicacao": "EaD pode ser síncrona/assíncrona, com tutoria e avaliação. Gabarito: alternativa B.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37668",
@@ -4911,7 +5178,8 @@
   ],
   "correta": 2,
   "explicacao": "Cco oculta destinatários; Cc expõe. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37668.png"
+  "imagem": "imagens/BAN-q37668.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37669",
@@ -4929,7 +5197,8 @@
    "fechar janela"
   ],
   "correta": 3,
-  "explicacao": "Ctrl+Z desfaz; Ctrl+Y refaz em muitos programas. Gabarito: alternativa D."
+  "explicacao": "Ctrl+Z desfaz; Ctrl+Y refaz em muitos programas. Gabarito: alternativa D.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37670",
@@ -4947,7 +5216,8 @@
    "gerenciar hardware, arquivos, processos e interface com usuário/aplicativos"
   ],
   "correta": 4,
-  "explicacao": "SO é camada entre hardware e aplicativos (Windows, Linux). Gabarito: alternativa E."
+  "explicacao": "SO é camada entre hardware e aplicativos (Windows, Linux). Gabarito: alternativa E.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
  {
   "id": "q37671",
@@ -4966,7 +5236,8 @@
   ],
   "correta": 0,
   "explicacao": "SE testa condição e retorna valor se verdadeiro/falso. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37671.png"
+  "imagem": "imagens/BAN-q37671.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37672",
@@ -4984,7 +5255,8 @@
    "PROCV"
   ],
   "correta": 1,
-  "explicacao": "MÉDIA calcula média; MÁXIMO maior valor; SE condicional. Gabarito: alternativa B."
+  "explicacao": "MÉDIA calcula média; MÁXIMO maior valor; SE condicional. Gabarito: alternativa B.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37673",
@@ -5002,7 +5274,8 @@
    "apenas nome de usuário"
   ],
   "correta": 2,
-  "explicacao": "MFA reduz impacto de senha vazada. Gabarito: alternativa C."
+  "explicacao": "MFA reduz impacto de senha vazada. Gabarito: alternativa C.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37674",
@@ -5021,7 +5294,8 @@
   ],
   "correta": 3,
   "explicacao": "Senhas únicas/longas + MFA reduzem risco de comprometimento. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37674.png"
+  "imagem": "imagens/BAN-q37674.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37675",
@@ -5039,7 +5313,8 @@
    "manter sessão/preferências e, em alguns casos, rastreamento"
   ],
   "correta": 4,
-  "explicacao": "Cookies guardam estado; devem ser gerenciados por privacidade. Gabarito: alternativa E."
+  "explicacao": "Cookies guardam estado; devem ser gerenciados por privacidade. Gabarito: alternativa E.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37676",
@@ -5057,7 +5332,8 @@
    "cd apenas"
   ],
   "correta": 0,
-  "explicacao": "ls lista; cd muda diretório; pwd mostra caminho; mkdir cria pasta. Gabarito: alternativa A."
+  "explicacao": "ls lista; cd muda diretório; pwd mostra caminho; mkdir cria pasta. Gabarito: alternativa A.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37677",
@@ -5076,7 +5352,8 @@
   ],
   "correta": 1,
   "explicacao": "SOMA com intervalo soma todas as células do intervalo. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37677.png"
+  "imagem": "imagens/BAN-q37677.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37678",
@@ -5094,7 +5371,8 @@
    "acelera o computador"
   ],
   "correta": 2,
-  "explicacao": "Ransomware sequestra dados; backup isolado e prevenção são essenciais. Gabarito: alternativa C."
+  "explicacao": "Ransomware sequestra dados; backup isolado e prevenção são essenciais. Gabarito: alternativa C.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37679",
@@ -5112,7 +5390,8 @@
    "eliminar senhas"
   ],
   "correta": 3,
-  "explicacao": "USB pode introduzir malware ou exfiltrar dados; políticas restringem uso. Gabarito: alternativa D."
+  "explicacao": "USB pode introduzir malware ou exfiltrar dados; políticas restringem uso. Gabarito: alternativa D.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37680",
@@ -5131,7 +5410,8 @@
   ],
   "correta": 4,
   "explicacao": "Revisão rastreia mudanças e comentários. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37680.png"
+  "imagem": "imagens/BAN-q37680.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37681",
@@ -5149,7 +5429,8 @@
    "comentário"
   ],
   "correta": 0,
-  "explicacao": "$ fixa coluna/linha ao copiar fórmula. Gabarito: alternativa A."
+  "explicacao": "$ fixa coluna/linha ao copiar fórmula. Gabarito: alternativa A.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37682",
@@ -5167,7 +5448,8 @@
    "salvar tudo na área de trabalho"
   ],
   "correta": 1,
-  "explicacao": "Organização facilita busca, colaboração e segurança. Gabarito: alternativa B."
+  "explicacao": "Organização facilita busca, colaboração e segurança. Gabarito: alternativa B.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37683",
@@ -5186,7 +5468,8 @@
   ],
   "correta": 2,
   "explicacao": "Atacante manipula pessoas; verificação por canal independente ajuda. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37683.png"
+  "imagem": "imagens/BAN-q37683.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37684",
@@ -5204,7 +5487,8 @@
    "criptografar senhas do usuário"
   ],
   "correta": 3,
-  "explicacao": "Firewall controla entrada/saída de rede; antimalware detecta software malicioso. Gabarito: alternativa D."
+  "explicacao": "Firewall controla entrada/saída de rede; antimalware detecta software malicioso. Gabarito: alternativa D.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37685",
@@ -5222,7 +5506,8 @@
    "rede interna privada de uma organização, com acesso restrito"
   ],
   "correta": 4,
-  "explicacao": "Intranet usa tecnologias web dentro da organização. Gabarito: alternativa E."
+  "explicacao": "Intranet usa tecnologias web dentro da organização. Gabarito: alternativa E.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37686",
@@ -5241,7 +5526,8 @@
   ],
   "correta": 0,
   "explicacao": "Pivot resume grandes bases por dimensões/medidas. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37686.png"
+  "imagem": "imagens/BAN-q37686.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37687",
@@ -5259,7 +5545,8 @@
    "Ctrl+X"
   ],
   "correta": 1,
-  "explicacao": "Ctrl+C copia; Ctrl+V cola; Ctrl+X recorta; Ctrl+Z desfaz. Gabarito: alternativa B."
+  "explicacao": "Ctrl+C copia; Ctrl+V cola; Ctrl+X recorta; Ctrl+Z desfaz. Gabarito: alternativa B.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37688",
@@ -5277,7 +5564,8 @@
    "planilha"
   ],
   "correta": 2,
-  "explicacao": "MP4: vídeo; MP3: áudio; JPG/PNG: imagem. Gabarito: alternativa C."
+  "explicacao": "MP4: vídeo; MP3: áudio; JPG/PNG: imagem. Gabarito: alternativa C.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37689",
@@ -5296,7 +5584,8 @@
   ],
   "correta": 3,
   "explicacao": ".docx Word, .xlsx Excel, .pptx PowerPoint, .pdf PDF. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37689.png"
+  "imagem": "imagens/BAN-q37689.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37690",
@@ -5314,7 +5603,8 @@
    "sistema operacional de código aberto, com distribuições como SUSE, Ubuntu e Debian"
   ],
   "correta": 4,
-  "explicacao": "Linux é núcleo/sistema; distribuições agregam ferramentas. Gabarito: alternativa E."
+  "explicacao": "Linux é núcleo/sistema; distribuições agregam ferramentas. Gabarito: alternativa E.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37691",
@@ -5332,7 +5622,8 @@
    "abrir todas as portas"
   ],
   "correta": 0,
-  "explicacao": "Endurecer configuração diminui vulnerabilidades. Gabarito: alternativa A."
+  "explicacao": "Endurecer configuração diminui vulnerabilidades. Gabarito: alternativa A.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37692",
@@ -5351,7 +5642,8 @@
   ],
   "correta": 1,
   "explicacao": "Phishing usa e-mails/sites falsos para roubar credenciais. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37692.png"
+  "imagem": "imagens/BAN-q37692.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37693",
@@ -5369,7 +5661,8 @@
    "amplitude apenas"
   ],
   "correta": 2,
-  "explicacao": "Mediana é menos sensível a outliers que a média. Gabarito: alternativa C."
+  "explicacao": "Mediana é menos sensível a outliers que a média. Gabarito: alternativa C.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37694",
@@ -5387,7 +5680,8 @@
    "antivírus gratuito"
   ],
   "correta": 3,
-  "explicacao": "Nuvem oferece infraestrutura/plataforma/software como serviço. Gabarito: alternativa D."
+  "explicacao": "Nuvem oferece infraestrutura/plataforma/software como serviço. Gabarito: alternativa D.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37695",
@@ -5406,7 +5700,8 @@
   ],
   "correta": 4,
   "explicacao": "Defesa em camadas: antimalware, atualização, backup, cautela. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37695.png"
+  "imagem": "imagens/BAN-q37695.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37696",
@@ -5424,7 +5719,8 @@
    "dispensar certificado"
   ],
   "correta": 0,
-  "explicacao": "HTTPS protege trânsito, mas não garante idoneidade do site. Gabarito: alternativa A."
+  "explicacao": "HTTPS protege trânsito, mas não garante idoneidade do site. Gabarito: alternativa A.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37697",
@@ -5442,7 +5738,8 @@
    "senha de Wi-Fi"
   ],
   "correta": 1,
-  "explicacao": "IP é endereço lógico de rede; DNS traduz nomes em IP. Gabarito: alternativa B."
+  "explicacao": "IP é endereço lógico de rede; DNS traduz nomes em IP. Gabarito: alternativa B.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37698",
@@ -5461,7 +5758,8 @@
   ],
   "correta": 2,
   "explicacao": "Conduta digital reflete imagem institucional e sigilo. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37698.png"
+  "imagem": "imagens/BAN-q37698.png",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37699",
@@ -5479,7 +5777,8 @@
    "videoconferência apenas"
   ],
   "correta": 3,
-  "explicacao": "Drive guarda/compartilha arquivos; permissão deve ser mínima necessária. Gabarito: alternativa D."
+  "explicacao": "Drive guarda/compartilha arquivos; permissão deve ser mínima necessária. Gabarito: alternativa D.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37700",
@@ -5497,11 +5796,12 @@
    "texto alternativo em imagens, contraste adequado e navegação por teclado/leitor de tela"
   ],
   "correta": 4,
-  "explicacao": "Acessibilidade digital atende LBI e amplia inclusão. Gabarito: alternativa E."
+  "explicacao": "Acessibilidade digital atende LBI e amplia inclusão. Gabarito: alternativa E.",
+  "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
   "id": "q37701",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Correspondentes",
   "concursos": [
    "bb"
@@ -5516,11 +5816,12 @@
   ],
   "correta": 0,
   "explicacao": "Correspondente é canal de atendimento contratado. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37701.png"
+  "imagem": "imagens/BAN-q37701.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37702",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Segmentação digital",
   "concursos": [
    "bb"
@@ -5534,11 +5835,12 @@
    "oferta inadequada por algoritmo sem controle"
   ],
   "correta": 1,
-  "explicacao": "Personalização exige LGPD, transparência e suitability. Gabarito: alternativa B."
+  "explicacao": "Personalização exige LGPD, transparência e suitability. Gabarito: alternativa B.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37703",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Cibersegurança financeira",
   "concursos": [
    "bb"
@@ -5552,11 +5854,12 @@
    "nenhum impacto ao cliente"
   ],
   "correta": 2,
-  "explicacao": "Resiliência cibernética é risco sistêmico e de confiança. Gabarito: alternativa C."
+  "explicacao": "Resiliência cibernética é risco sistêmico e de confiança. Gabarito: alternativa C.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37704",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Mobile banking",
   "concursos": [
    "bb"
@@ -5571,11 +5874,12 @@
   ],
   "correta": 3,
   "explicacao": "App bancário é principal canal de muitos clientes. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37704.png"
+  "imagem": "imagens/BAN-q37704.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37705",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Blockchain",
   "concursos": [
    "bb"
@@ -5589,11 +5893,12 @@
    "registro distribuído de transações, encadeado por criptografia, resistente a adulteração"
   ],
   "correta": 4,
-  "explicacao": "Livro-razão distribuído e imutável na prática, validado por rede. Gabarito: alternativa E."
+  "explicacao": "Livro-razão distribuído e imutável na prática, validado por rede. Gabarito: alternativa E.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37706",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Pagamentos por aproximação",
   "concursos": [
    "bb"
@@ -5607,11 +5912,12 @@
    "funcionar sem rede nunca"
   ],
   "correta": 0,
-  "explicacao": "NFC agiliza pagamentos com controles de limite/risco. Gabarito: alternativa A."
+  "explicacao": "NFC agiliza pagamentos com controles de limite/risco. Gabarito: alternativa A.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37707",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Shadow banking",
   "concursos": [
    "bb"
@@ -5626,11 +5932,12 @@
   ],
   "correta": 1,
   "explicacao": "Atividades tipo bancárias fora da regulação prudencial completa exigem monitoramento. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37707.png"
+  "imagem": "imagens/BAN-q37707.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37708",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Tendências — ESG digital",
   "concursos": [
    "bb"
@@ -5644,11 +5951,12 @@
    "marketing sem dados"
   ],
   "correta": 2,
-  "explicacao": "ASG exige métricas e verificação; greenwashing é alegação enganosa. Gabarito: alternativa C."
+  "explicacao": "ASG exige métricas e verificação; greenwashing é alegação enganosa. Gabarito: alternativa C.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37709",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Moeda e inflação",
   "concursos": [
    "bb"
@@ -5662,11 +5970,12 @@
    "chave Pix"
   ],
   "correta": 3,
-  "explicacao": "Inflação reduz poder de compra e distorce preços relativos. Gabarito: alternativa D."
+  "explicacao": "Inflação reduz poder de compra e distorce preços relativos. Gabarito: alternativa D.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37710",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Internet banking",
   "concursos": [
    "bb"
@@ -5681,11 +5990,12 @@
   ],
   "correta": 4,
   "explicacao": "Canal digital com autenticação segura. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37710.png"
+  "imagem": "imagens/BAN-q37710.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37711",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Funções da moeda",
   "concursos": [
    "bb"
@@ -5699,11 +6009,12 @@
    "garantia de lucro"
   ],
   "correta": 0,
-  "explicacao": "Moeda facilita trocas, mede preços e guarda valor (sujeita à inflação). Gabarito: alternativa A."
+  "explicacao": "Moeda facilita trocas, mede preços e guarda valor (sujeita à inflação). Gabarito: alternativa A.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37712",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Superendividamento",
   "concursos": [
    "bb"
@@ -5717,11 +6028,12 @@
    "eliminar juros de qualquer contrato"
   ],
   "correta": 1,
-  "explicacao": "Crédito responsável, informação e plano de pagamento protegem mínimo existencial. Gabarito: alternativa B."
+  "explicacao": "Crédito responsável, informação e plano de pagamento protegem mínimo existencial. Gabarito: alternativa B.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37713",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Open finance — consentimento",
   "concursos": [
    "bb"
@@ -5736,11 +6048,12 @@
   ],
   "correta": 2,
   "explicacao": "Cliente controla dados; consentimento tem prazo/finalidade. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37713.png"
+  "imagem": "imagens/BAN-q37713.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37714",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Fintechs",
   "concursos": [
    "bb"
@@ -5754,11 +6067,12 @@
    "serem sempre bancos múltiplos"
   ],
   "correta": 3,
-  "explicacao": "Fintechs inovam em pagamentos, crédito, investimentos etc., sob regulação aplicável. Gabarito: alternativa D."
+  "explicacao": "Fintechs inovam em pagamentos, crédito, investimentos etc., sob regulação aplicável. Gabarito: alternativa D.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37715",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Pix — segurança",
   "concursos": [
    "bb"
@@ -5772,11 +6086,12 @@
    "engenharia social para induzir vítima a transferir a fraudador, muitas vezes com falsa identidade/urgência"
   ],
   "correta": 4,
-  "explicacao": "Chave Pix não é senha; confirmar destinatário e desconfiar de urgência. Gabarito: alternativa E."
+  "explicacao": "Chave Pix não é senha; confirmar destinatário e desconfiar de urgência. Gabarito: alternativa E.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37716",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Inclusão financeira",
   "concursos": [
    "bb"
@@ -5791,11 +6106,12 @@
   ],
   "correta": 0,
   "explicacao": "Incluir é acesso com adequação, educação financeira e proteção. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37716.png"
+  "imagem": "imagens/BAN-q37716.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37717",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Big techs",
   "concursos": [
    "bb"
@@ -5809,11 +6125,12 @@
    "somente cor da marca"
   ],
   "correta": 1,
-  "explicacao": "Plataformas com muitos dados/usuários podem afetar concorrência e riscos. Gabarito: alternativa B."
+  "explicacao": "Plataformas com muitos dados/usuários podem afetar concorrência e riscos. Gabarito: alternativa B.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37718",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Novos modelos de negócio",
   "concursos": [
    "bb"
@@ -5827,11 +6144,12 @@
    "somente com espécie"
   ],
   "correta": 2,
-  "explicacao": "Modelo digital reduz custo de distribuição e foca experiência no app. Gabarito: alternativa C."
+  "explicacao": "Modelo digital reduz custo de distribuição e foca experiência no app. Gabarito: alternativa C.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37719",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Carteiras digitais",
   "concursos": [
    "bb"
@@ -5846,11 +6164,12 @@
   ],
   "correta": 3,
   "explicacao": "Wallets tokenizam cartões e exigem desbloqueio do dispositivo. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37719.png"
+  "imagem": "imagens/BAN-q37719.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37720",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Inteligência artificial",
   "concursos": [
    "bb"
@@ -5864,11 +6183,12 @@
    "viés algorítmico, explicabilidade, privacidade e supervisão humana"
   ],
   "correta": 4,
-  "explicacao": "IA deve ser governada, auditável e não discriminatória. Gabarito: alternativa E."
+  "explicacao": "IA deve ser governada, auditável e não discriminatória. Gabarito: alternativa E.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37721",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Transformação digital",
   "concursos": [
    "bb"
@@ -5882,11 +6202,12 @@
    "abandonar segurança"
   ],
   "correta": 0,
-  "explicacao": "Digitalização é mudança de processos/modelos, não só tecnologia. Gabarito: alternativa A."
+  "explicacao": "Digitalização é mudança de processos/modelos, não só tecnologia. Gabarito: alternativa A.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37722",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Moeda digital de banco central",
   "concursos": [
    "bb"
@@ -5901,11 +6222,12 @@
   ],
   "correta": 1,
   "explicacao": "CBDC é moeda soberana digital; Drex é projeto do BCB de plataforma/tokenização. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37722.png"
+  "imagem": "imagens/BAN-q37722.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37723",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Marketplace financeiro",
   "concursos": [
    "bb"
@@ -5919,11 +6241,12 @@
    "emite moeda"
   ],
   "correta": 2,
-  "explicacao": "Marketplaces ampliam comparação e distribuição digital. Gabarito: alternativa C."
+  "explicacao": "Marketplaces ampliam comparação e distribuição digital. Gabarito: alternativa C.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37724",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Arranjos de pagamento",
   "concursos": [
    "bb"
@@ -5937,11 +6260,12 @@
    "nenhuma supervisão"
   ],
   "correta": 3,
-  "explicacao": "Arranjos organizam pagamentos entre participantes. Gabarito: alternativa D."
+  "explicacao": "Arranjos organizam pagamentos entre participantes. Gabarito: alternativa D.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37725",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Educação financeira",
   "concursos": [
    "bb"
@@ -5956,11 +6280,12 @@
   ],
   "correta": 4,
   "explicacao": "Conhecimento financeiro melhora bem-estar e qualidade do crédito. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37725.png"
+  "imagem": "imagens/BAN-q37725.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37726",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Criptomoedas",
   "concursos": [
    "bb"
@@ -5974,11 +6299,12 @@
    "serem moeda oficial do Brasil"
   ],
   "correta": 0,
-  "explicacao": "Criptoativos têm risco elevado e não são moeda de curso forçado no Brasil. Gabarito: alternativa A."
+  "explicacao": "Criptoativos têm risco elevado e não são moeda de curso forçado no Brasil. Gabarito: alternativa A.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37727",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Pix",
   "concursos": [
    "bb"
@@ -5992,11 +6318,12 @@
    "apenas com cheque"
   ],
   "correta": 1,
-  "explicacao": "Pix, criado pelo BCB, é instantâneo e contínuo. Gabarito: alternativa B."
+  "explicacao": "Pix, criado pelo BCB, é instantâneo e contínuo. Gabarito: alternativa B.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37728",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Tokenização",
   "concursos": [
    "bb"
@@ -6011,11 +6338,12 @@
   ],
   "correta": 2,
   "explicacao": "Tokenizar pode fracionar e automatizar ativos, sob regulação. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37728.png"
+  "imagem": "imagens/BAN-q37728.png",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37729",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Open banking/finance",
   "concursos": [
    "bb"
@@ -6029,11 +6357,12 @@
    "venda livre de dados sem consentimento"
   ],
   "correta": 3,
-  "explicacao": "Consentimento e interoperabilidade são pilares do Open Finance. Gabarito: alternativa D."
+  "explicacao": "Consentimento e interoperabilidade são pilares do Open Finance. Gabarito: alternativa D.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37730",
-  "materia": "Atualidades do Mercado Financeiro",
+  "materia": "Atualidades",
   "assunto": "Era digital",
   "concursos": [
    "bb"
@@ -6047,11 +6376,12 @@
    "conciliar inovação, segurança, regulação e experiência do cliente"
   ],
   "correta": 4,
-  "explicacao": "Transformação digital exige inovação com confiança e conformidade. Gabarito: alternativa E."
+  "explicacao": "Transformação digital exige inovação com confiança e conformidade. Gabarito: alternativa E.",
+  "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
   "id": "q37731",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Vocabulário financeiro",
   "concursos": [
    "bb"
@@ -6066,11 +6396,12 @@
   ],
   "correta": 0,
   "explicacao": "Savings = poupança/economias. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37731.png"
+  "imagem": "imagens/BAN-q37731.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37732",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Vocabulário bancário",
   "concursos": [
    "bb"
@@ -6084,11 +6415,12 @@
    "palavra-chave de marketing"
   ],
   "correta": 1,
-  "explicacao": "Password é senha de acesso. Gabarito: alternativa B."
+  "explicacao": "Password é senha de acesso. Gabarito: alternativa B.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37733",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Gramática — comparativo",
   "concursos": [
    "bb"
@@ -6102,11 +6434,12 @@
    "fastest than"
   ],
   "correta": 2,
-  "explicacao": "Comparativo de fast: faster than. Gabarito: alternativa C."
+  "explicacao": "Comparativo de fast: faster than. Gabarito: alternativa C.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37734",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Modal verbs",
   "concursos": [
    "bb"
@@ -6121,11 +6454,12 @@
   ],
   "correta": 3,
   "explicacao": "Can I help you? é oferta educada de ajuda. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37734.png"
+  "imagem": "imagens/BAN-q37734.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37735",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Vocabulário",
   "concursos": [
    "bb"
@@ -6139,11 +6473,12 @@
    "data de vencimento"
   ],
   "correta": 4,
-  "explicacao": "Due date é vencimento de fatura/obrigação. Gabarito: alternativa E."
+  "explicacao": "Due date é vencimento de fatura/obrigação. Gabarito: alternativa E.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q37736",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Vocabulário — false friend",
   "concursos": [
    "bb"
@@ -6157,11 +6492,12 @@
    "finalmente"
   ],
   "correta": 0,
-  "explicacao": "Actually é falso cognato: na verdade. Currently = atualmente. Gabarito: alternativa A."
+  "explicacao": "Actually é falso cognato: na verdade. Currently = atualmente. Gabarito: alternativa A.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37737",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Vocabulário",
   "concursos": [
    "bb"
@@ -6176,11 +6512,12 @@
   ],
   "correta": 1,
   "explicacao": "Fee é tarifa/taxa de serviço; free é grátis. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37737.png"
+  "imagem": "imagens/BAN-q37737.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q37738",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Modal verbs",
   "concursos": [
    "bb"
@@ -6194,11 +6531,12 @@
    "might to"
   ],
   "correta": 2,
-  "explicacao": "Must expressa obrigação; modais não levam 'to' (exceto ought to). Gabarito: alternativa C."
+  "explicacao": "Must expressa obrigação; modais não levam 'to' (exceto ought to). Gabarito: alternativa C.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37739",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Gramática — there is/are",
   "concursos": [
    "bb"
@@ -6212,11 +6550,12 @@
    "There be"
   ],
   "correta": 3,
-  "explicacao": "Many customers (plural): there are. Gabarito: alternativa D."
+  "explicacao": "Many customers (plural): there are. Gabarito: alternativa D.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37740",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Artigos",
   "concursos": [
    "bb"
@@ -6231,11 +6570,12 @@
   ],
   "correta": 4,
   "explicacao": "Honest começa com som vocálico: an honest. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37740.png"
+  "imagem": "imagens/BAN-q37740.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37741",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Vocabulário",
   "concursos": [
    "bb"
@@ -6249,12 +6589,13 @@
    "ramo de árvore apenas"
   ],
   "correta": 0,
-  "explicacao": "Branch é agência/filial. Gabarito: alternativa A."
+  "explicacao": "Branch é agência/filial. Gabarito: alternativa A.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q37742",
-  "materia": "Língua Inglesa",
-  "assunto": "Compreensão de texto",
+  "materia": "Inglês",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "bb"
   ],
@@ -6267,11 +6608,12 @@
    "share your password"
   ],
   "correta": 1,
-  "explicacao": "Keep secret = manter em segredo. Gabarito: alternativa B."
+  "explicacao": "Keep secret = manter em segredo. Gabarito: alternativa B.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q37743",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Gramática — futuro",
   "concursos": [
    "bb"
@@ -6286,11 +6628,12 @@
   ],
   "correta": 2,
   "explicacao": "Will + verbo indica futuro. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37743.png"
+  "imagem": "imagens/BAN-q37743.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37744",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Compreensão — aviso",
   "concursos": [
    "bb"
@@ -6304,11 +6647,12 @@
    "cash is preferred"
   ],
   "correta": 3,
-  "explicacao": "Only card payments: só cartão. Gabarito: alternativa D."
+  "explicacao": "Only card payments: só cartão. Gabarito: alternativa D.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37745",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Vocabulário bancário",
   "concursos": [
    "bb"
@@ -6322,11 +6666,12 @@
    "empréstimo/financiamento"
   ],
   "correta": 4,
-  "explicacao": "Loan é empréstimo; savings é poupança. Gabarito: alternativa E."
+  "explicacao": "Loan é empréstimo; savings é poupança. Gabarito: alternativa E.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37746",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Vocabulário",
   "concursos": [
    "bb"
@@ -6341,12 +6686,13 @@
   ],
   "correta": 0,
   "explicacao": "Customer/client = cliente. Gabarito: alternativa A.",
-  "imagem": "imagens/BAN-q37746.png"
+  "imagem": "imagens/BAN-q37746.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q37747",
-  "materia": "Língua Inglesa",
-  "assunto": "Compreensão de texto",
+  "materia": "Inglês",
+  "assunto": "Compreensão e interpretação de textos",
   "concursos": [
    "bb"
   ],
@@ -6359,11 +6705,12 @@
    "avoid all payments"
   ],
   "correta": 1,
-  "explicacao": "Anytime = a qualquer hora. Gabarito: alternativa B."
+  "explicacao": "Anytime = a qualquer hora. Gabarito: alternativa B.",
+  "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
   "id": "q37748",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Gramática — question",
   "concursos": [
    "bb"
@@ -6377,11 +6724,12 @@
    "Nearest branch where is?"
   ],
   "correta": 2,
-  "explicacao": "Pergunta direta: Where is...? Gabarito: alternativa C."
+  "explicacao": "Pergunta direta: Where is...? Gabarito: alternativa C.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37749",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Gramática — passado",
   "concursos": [
    "bb"
@@ -6396,11 +6744,12 @@
   ],
   "correta": 3,
   "explicacao": "Yesterday pede passado: signed. Gabarito: alternativa D.",
-  "imagem": "imagens/BAN-q37749.png"
+  "imagem": "imagens/BAN-q37749.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37750",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Vocabulário bancário",
   "concursos": [
    "bb"
@@ -6414,11 +6763,12 @@
    "taxa de juros"
   ],
   "correta": 4,
-  "explicacao": "Interest = juros; rate = taxa. Gabarito: alternativa E."
+  "explicacao": "Interest = juros; rate = taxa. Gabarito: alternativa E.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37751",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Pronomes",
   "concursos": [
    "bb"
@@ -6432,11 +6782,12 @@
    "your"
   ],
   "correta": 0,
-  "explicacao": "Possessivo independente: yours. Gabarito: alternativa A."
+  "explicacao": "Possessivo independente: yours. Gabarito: alternativa A.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37752",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Gramática — conditional",
   "concursos": [
    "bb"
@@ -6451,11 +6802,12 @@
   ],
   "correta": 1,
   "explicacao": "Primeira condicional: If + presente, will + verbo. Gabarito: alternativa B.",
-  "imagem": "imagens/BAN-q37752.png"
+  "imagem": "imagens/BAN-q37752.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37753",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Gramática — presente simples",
   "concursos": [
    "bb"
@@ -6469,11 +6821,12 @@
    "to works"
   ],
   "correta": 2,
-  "explicacao": "Terceira pessoa singular no presente: works. Gabarito: alternativa C."
+  "explicacao": "Terceira pessoa singular no presente: works. Gabarito: alternativa C.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37754",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Vocabulário — false friend",
   "concursos": [
    "bb"
@@ -6487,11 +6840,12 @@
    "pretender/intencionar"
   ],
   "correta": 3,
-  "explicacao": "Pretend = fingir; intend = pretender. Gabarito: alternativa D."
+  "explicacao": "Pretend = fingir; intend = pretender. Gabarito: alternativa D.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37755",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Vocabulário bancário",
   "concursos": [
    "bb"
@@ -6506,11 +6860,12 @@
   ],
   "correta": 4,
   "explicacao": "Bank account = conta bancária. Gabarito: alternativa E.",
-  "imagem": "imagens/BAN-q37755.png"
+  "imagem": "imagens/BAN-q37755.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37756",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Gramática — superlativo",
   "concursos": [
    "bb"
@@ -6524,11 +6879,12 @@
    "low than"
   ],
   "correta": 0,
-  "explicacao": "Superlativo: the lowest. Gabarito: alternativa A."
+  "explicacao": "Superlativo: the lowest. Gabarito: alternativa A.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37757",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Preposições",
   "concursos": [
    "bb"
@@ -6542,11 +6898,12 @@
    "by at"
   ],
   "correta": 1,
-  "explicacao": "Arrive at + local específico; at 9 a.m. hora. Gabarito: alternativa B."
+  "explicacao": "Arrive at + local específico; at 9 a.m. hora. Gabarito: alternativa B.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37758",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Vocabulário",
   "concursos": [
    "bb"
@@ -6561,11 +6918,12 @@
   ],
   "correta": 2,
   "explicacao": "Free of charge = sem cobrança. Gabarito: alternativa C.",
-  "imagem": "imagens/BAN-q37758.png"
+  "imagem": "imagens/BAN-q37758.png",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
   "id": "q37759",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Preposições",
   "concursos": [
    "bb"
@@ -6579,11 +6937,12 @@
    "by Monday morning apenas sem sentido de dia"
   ],
   "correta": 3,
-  "explicacao": "Dias da semana: on Monday. Gabarito: alternativa D."
+  "explicacao": "Dias da semana: on Monday. Gabarito: alternativa D.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
   "id": "q37760",
-  "materia": "Língua Inglesa",
+  "materia": "Inglês",
   "assunto": "Vocabulário bancário",
   "concursos": [
    "bb"
@@ -6597,6 +6956,7 @@
    "saldo"
   ],
   "correta": 4,
-  "explicacao": "Account balance = saldo da conta. Gabarito: alternativa E."
+  "explicacao": "Account balance = saldo da conta. Gabarito: alternativa E.",
+  "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  }
 ]

@@ -1,7 +1,7 @@
 [
  {
   "id": "q42801",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Hierarquia",
   "concursos": [
    "pm"
@@ -16,11 +16,12 @@
   ],
   "correta": 0,
   "explicacao": "A caracterização apresentada descreve hierarquia militar.",
-  "imagem": "imagens/POL-q42801.png"
+  "imagem": "imagens/POL-q42801.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42802",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Hierarquia",
   "concursos": [
    "pm"
@@ -34,11 +35,12 @@
    "Militar que ocupa posto na hierarquia, exercendo funções de comando, chefia e direção"
   ],
   "correta": 1,
-  "explicacao": "Hierarquia militar: ordenação da autoridade em diferentes níveis dentro da estrutura militar, por postos e graduações"
+  "explicacao": "Hierarquia militar: ordenação da autoridade em diferentes níveis dentro da estrutura militar, por postos e graduações",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42803",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Disciplina",
   "concursos": [
    "pm"
@@ -52,11 +54,12 @@
    "Posto"
   ],
   "correta": 2,
-  "explicacao": "A caracterização apresentada descreve disciplina militar."
+  "explicacao": "A caracterização apresentada descreve disciplina militar.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42804",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Disciplina",
   "concursos": [
    "pm"
@@ -71,11 +74,12 @@
   ],
   "correta": 3,
   "explicacao": "Disciplina militar: rigorosa observância e acatamento integral das leis, regulamentos, normas e disposições que fundamentam o organismo militar",
-  "imagem": "imagens/POL-q42804.png"
+  "imagem": "imagens/POL-q42804.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42805",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Hierarquia",
   "concursos": [
    "pm"
@@ -89,11 +93,12 @@
    "Subordinação"
   ],
   "correta": 4,
-  "explicacao": "A caracterização apresentada descreve subordinação."
+  "explicacao": "A caracterização apresentada descreve subordinação.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42806",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Hierarquia",
   "concursos": [
    "pm"
@@ -107,11 +112,12 @@
    "Grau hierárquico da praça, conferido pela autoridade militar competente"
   ],
   "correta": 0,
-  "explicacao": "Subordinação: relação de respeito e obediência funcional ao superior hierárquico, sem afetar a dignidade pessoal do subordinado"
+  "explicacao": "Subordinação: relação de respeito e obediência funcional ao superior hierárquico, sem afetar a dignidade pessoal do subordinado",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42807",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Comando",
   "concursos": [
    "pm"
@@ -126,11 +132,12 @@
   ],
   "correta": 1,
   "explicacao": "A caracterização apresentada descreve comando.",
-  "imagem": "imagens/POL-q42807.png"
+  "imagem": "imagens/POL-q42807.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42808",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Comando",
   "concursos": [
    "pm"
@@ -144,11 +151,12 @@
    "Obrigação do militar de servir à Pátria e à sociedade com dedicação, lealdade e disciplina"
   ],
   "correta": 2,
-  "explicacao": "Comando: soma de autoridade, deveres e responsabilidades de que o militar é investido para dirigir subordinados"
+  "explicacao": "Comando: soma de autoridade, deveres e responsabilidades de que o militar é investido para dirigir subordinados",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42809",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Precedência",
   "concursos": [
    "pm"
@@ -162,11 +170,12 @@
    "Civismo"
   ],
   "correta": 3,
-  "explicacao": "A caracterização apresentada descreve antiguidade."
+  "explicacao": "A caracterização apresentada descreve antiguidade.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42810",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Precedência",
   "concursos": [
    "pm"
@@ -181,11 +190,12 @@
   ],
   "correta": 4,
   "explicacao": "Antiguidade: tempo de permanência no posto ou graduação, critério de precedência entre militares do mesmo grau hierárquico",
-  "imagem": "imagens/POL-q42810.png"
+  "imagem": "imagens/POL-q42810.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42811",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Precedência",
   "concursos": [
    "pm"
@@ -199,11 +209,12 @@
    "Praça"
   ],
   "correta": 0,
-  "explicacao": "A caracterização apresentada descreve precedência hierárquica."
+  "explicacao": "A caracterização apresentada descreve precedência hierárquica.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42812",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Precedência",
   "concursos": [
    "pm"
@@ -217,11 +228,12 @@
    "Confiança e determinação no cumprimento da missão atribuída, mesmo diante de dificuldades"
   ],
   "correta": 1,
-  "explicacao": "Precedência hierárquica: ordem de prioridade entre militares, definida pelo posto ou graduação e, em igualdade, pela antiguidade"
+  "explicacao": "Precedência hierárquica: ordem de prioridade entre militares, definida pelo posto ou graduação e, em igualdade, pela antiguidade",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42813",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -236,11 +248,12 @@
   ],
   "correta": 2,
   "explicacao": "A caracterização apresentada descreve posto.",
-  "imagem": "imagens/POL-q42813.png"
+  "imagem": "imagens/POL-q42813.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42814",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -254,11 +267,12 @@
    "Cumprimento das ordens legais emanadas da autoridade competente, fundamento da disciplina"
   ],
   "correta": 3,
-  "explicacao": "Posto: grau hierárquico do oficial, conferido por ato da autoridade competente"
+  "explicacao": "Posto: grau hierárquico do oficial, conferido por ato da autoridade competente",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42815",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -272,11 +286,12 @@
    "Graduação"
   ],
   "correta": 4,
-  "explicacao": "A caracterização apresentada descreve graduação."
+  "explicacao": "A caracterização apresentada descreve graduação.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42816",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -291,11 +306,12 @@
   ],
   "correta": 0,
   "explicacao": "Graduação: grau hierárquico da praça, conferido pela autoridade militar competente",
-  "imagem": "imagens/POL-q42816.png"
+  "imagem": "imagens/POL-q42816.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42817",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -309,11 +325,12 @@
    "Continência"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve oficial."
+  "explicacao": "A caracterização apresentada descreve oficial.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42818",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -327,11 +344,12 @@
    "Agrupamento de postos ou graduações de mesma natureza, para fins de precedência e relacionamento"
   ],
   "correta": 2,
-  "explicacao": "Oficial: militar que ocupa posto na hierarquia, exercendo funções de comando, chefia e direção"
+  "explicacao": "Oficial: militar que ocupa posto na hierarquia, exercendo funções de comando, chefia e direção",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42819",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -346,11 +364,12 @@
   ],
   "correta": 3,
   "explicacao": "A caracterização apresentada descreve praça.",
-  "imagem": "imagens/POL-q42819.png"
+  "imagem": "imagens/POL-q42819.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42820",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -364,11 +383,12 @@
    "Militar que ocupa graduação na hierarquia, exercendo funções de execução e apoio ao comando"
   ],
   "correta": 4,
-  "explicacao": "Praça: militar que ocupa graduação na hierarquia, exercendo funções de execução e apoio ao comando"
+  "explicacao": "Praça: militar que ocupa graduação na hierarquia, exercendo funções de execução e apoio ao comando",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42821",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Valores militares",
   "concursos": [
    "pm"
@@ -382,11 +402,12 @@
    "Comando"
   ],
   "correta": 0,
-  "explicacao": "A caracterização apresentada descreve patriotismo."
+  "explicacao": "A caracterização apresentada descreve patriotismo.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42822",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Valores militares",
   "concursos": [
    "pm"
@@ -401,11 +422,12 @@
   ],
   "correta": 1,
   "explicacao": "Patriotismo: amor à Pátria e disposição de servi-la, valor essencial da vida militar",
-  "imagem": "imagens/POL-q42822.png"
+  "imagem": "imagens/POL-q42822.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42823",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Valores militares",
   "concursos": [
    "pm"
@@ -419,11 +441,12 @@
    "Círculo hierárquico"
   ],
   "correta": 2,
-  "explicacao": "A caracterização apresentada descreve civismo."
+  "explicacao": "A caracterização apresentada descreve civismo.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42824",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Valores militares",
   "concursos": [
    "pm"
@@ -437,11 +460,12 @@
    "Soma de autoridade, deveres e responsabilidades de que o militar é investido para dirigir subordinados"
   ],
   "correta": 3,
-  "explicacao": "Civismo: respeito aos símbolos nacionais, às instituições e ao bem comum, como valor do militar"
+  "explicacao": "Civismo: respeito aos símbolos nacionais, às instituições e ao bem comum, como valor do militar",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42825",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Valores militares",
   "concursos": [
    "pm"
@@ -456,11 +480,12 @@
   ],
   "correta": 4,
   "explicacao": "A caracterização apresentada descreve espírito de corpo.",
-  "imagem": "imagens/POL-q42825.png"
+  "imagem": "imagens/POL-q42825.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42826",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Valores militares",
   "concursos": [
    "pm"
@@ -474,11 +499,12 @@
    "Conjunto de valores e deveres que orienta a conduta do militar na vida pública e privada"
   ],
   "correta": 0,
-  "explicacao": "Espírito de corpo: sentimento de união, camaradagem e orgulho de pertencer à corporação e à unidade"
+  "explicacao": "Espírito de corpo: sentimento de união, camaradagem e orgulho de pertencer à corporação e à unidade",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42827",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Valores militares",
   "concursos": [
    "pm"
@@ -492,11 +518,12 @@
    "Continência"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve fé na missão."
+  "explicacao": "A caracterização apresentada descreve fé na missão.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42828",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Valores militares",
   "concursos": [
    "pm"
@@ -511,11 +538,12 @@
   ],
   "correta": 2,
   "explicacao": "Fé na missão: confiança e determinação no cumprimento da missão atribuída, mesmo diante de dificuldades",
-  "imagem": "imagens/POL-q42828.png"
+  "imagem": "imagens/POL-q42828.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42829",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Valores militares",
   "concursos": [
    "pm"
@@ -529,11 +557,12 @@
    "Espírito de corpo"
   ],
   "correta": 3,
-  "explicacao": "A caracterização apresentada descreve amor à profissão."
+  "explicacao": "A caracterização apresentada descreve amor à profissão.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42830",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Valores militares",
   "concursos": [
    "pm"
@@ -547,11 +576,12 @@
    "Dedicação e zelo pelo exercício da atividade militar, buscando aperfeiçoamento constante"
   ],
   "correta": 4,
-  "explicacao": "Amor à profissão: dedicação e zelo pelo exercício da atividade militar, buscando aperfeiçoamento constante"
+  "explicacao": "Amor à profissão: dedicação e zelo pelo exercício da atividade militar, buscando aperfeiçoamento constante",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42831",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Ética e deveres",
   "concursos": [
    "pm"
@@ -566,11 +596,12 @@
   ],
   "correta": 0,
   "explicacao": "A caracterização apresentada descreve ética militar.",
-  "imagem": "imagens/POL-q42831.png"
+  "imagem": "imagens/POL-q42831.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42832",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Ética e deveres",
   "concursos": [
    "pm"
@@ -584,11 +615,12 @@
    "Respeito aos símbolos nacionais, às instituições e ao bem comum, como valor do militar"
   ],
   "correta": 1,
-  "explicacao": "Ética militar: conjunto de valores e deveres que orienta a conduta do militar na vida pública e privada"
+  "explicacao": "Ética militar: conjunto de valores e deveres que orienta a conduta do militar na vida pública e privada",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42833",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Ética e deveres",
   "concursos": [
    "pm"
@@ -602,11 +634,12 @@
    "Comando"
   ],
   "correta": 2,
-  "explicacao": "A caracterização apresentada descreve dever militar."
+  "explicacao": "A caracterização apresentada descreve dever militar.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42834",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Ética e deveres",
   "concursos": [
    "pm"
@@ -621,11 +654,12 @@
   ],
   "correta": 3,
   "explicacao": "Dever militar: obrigação do militar de servir à Pátria e à sociedade com dedicação, lealdade e disciplina",
-  "imagem": "imagens/POL-q42834.png"
+  "imagem": "imagens/POL-q42834.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42835",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Cerimonial e sinais de respeito",
   "concursos": [
    "pm"
@@ -639,11 +673,12 @@
    "Continência"
   ],
   "correta": 4,
-  "explicacao": "A caracterização apresentada descreve continência."
+  "explicacao": "A caracterização apresentada descreve continência.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42836",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Cerimonial e sinais de respeito",
   "concursos": [
    "pm"
@@ -657,11 +692,12 @@
    "Rigorosa observância e acatamento integral das leis, regulamentos, normas e disposições que fundamentam o organismo militar"
   ],
   "correta": 0,
-  "explicacao": "Continência: sinal regulamentar de respeito e reconhecimento prestado entre militares, em especial ao superior"
+  "explicacao": "Continência: sinal regulamentar de respeito e reconhecimento prestado entre militares, em especial ao superior",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42837",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Ordem unida",
   "concursos": [
    "pm"
@@ -676,11 +712,12 @@
   ],
   "correta": 1,
   "explicacao": "A caracterização apresentada descreve ordem unida.",
-  "imagem": "imagens/POL-q42837.png"
+  "imagem": "imagens/POL-q42837.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42838",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Ordem unida",
   "concursos": [
    "pm"
@@ -694,11 +731,12 @@
    "Militar que ocupa graduação na hierarquia, exercendo funções de execução e apoio ao comando"
   ],
   "correta": 2,
-  "explicacao": "Ordem unida: conjunto de movimentos executados em conjunto, com precisão e sincronia, que desenvolve disciplina e coesão"
+  "explicacao": "Ordem unida: conjunto de movimentos executados em conjunto, com precisão e sincronia, que desenvolve disciplina e coesão",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42839",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Uniforme e apresentação",
   "concursos": [
    "pm"
@@ -712,11 +750,12 @@
    "Cerimonial militar"
   ],
   "correta": 3,
-  "explicacao": "A caracterização apresentada descreve uniforme."
+  "explicacao": "A caracterização apresentada descreve uniforme.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42840",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Uniforme e apresentação",
   "concursos": [
    "pm"
@@ -731,11 +770,12 @@
   ],
   "correta": 4,
   "explicacao": "Uniforme: vestimenta regulamentar que identifica o militar, seu posto ou graduação e a corporação a que pertence",
-  "imagem": "imagens/POL-q42840.png"
+  "imagem": "imagens/POL-q42840.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42841",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Disciplina",
   "concursos": [
    "pm"
@@ -749,11 +789,12 @@
    "Posto"
   ],
   "correta": 0,
-  "explicacao": "A caracterização apresentada descreve transgressão disciplinar."
+  "explicacao": "A caracterização apresentada descreve transgressão disciplinar.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42842",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Disciplina",
   "concursos": [
    "pm"
@@ -767,11 +808,12 @@
    "Tempo de permanência no posto ou graduação, critério de precedência entre militares do mesmo grau hierárquico"
   ],
   "correta": 1,
-  "explicacao": "Transgressão disciplinar: violação dos deveres e obrigações previstos em leis e regulamentos, apurada na esfera disciplinar"
+  "explicacao": "Transgressão disciplinar: violação dos deveres e obrigações previstos em leis e regulamentos, apurada na esfera disciplinar",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42843",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Recompensas e disciplina",
   "concursos": [
    "pm"
@@ -786,11 +828,12 @@
   ],
   "correta": 2,
   "explicacao": "A caracterização apresentada descreve elogio.",
-  "imagem": "imagens/POL-q42843.png"
+  "imagem": "imagens/POL-q42843.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42844",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Recompensas e disciplina",
   "concursos": [
    "pm"
@@ -804,11 +847,12 @@
    "Amor à Pátria e disposição de servi-la, valor essencial da vida militar"
   ],
   "correta": 3,
-  "explicacao": "Elogio: reconhecimento formal de ato meritório ou de desempenho exemplar do militar"
+  "explicacao": "Elogio: reconhecimento formal de ato meritório ou de desempenho exemplar do militar",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42845",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Recompensas e disciplina",
   "concursos": [
    "pm"
@@ -822,11 +866,12 @@
    "Punição disciplinar"
   ],
   "correta": 4,
-  "explicacao": "A caracterização apresentada descreve punição disciplinar."
+  "explicacao": "A caracterização apresentada descreve punição disciplinar.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42846",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Recompensas e disciplina",
   "concursos": [
    "pm"
@@ -841,11 +886,12 @@
   ],
   "correta": 0,
   "explicacao": "Punição disciplinar: sanção aplicada, após apuração, ao militar que comete transgressão disciplinar",
-  "imagem": "imagens/POL-q42846.png"
+  "imagem": "imagens/POL-q42846.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42847",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Prontidão",
   "concursos": [
    "pm"
@@ -859,11 +905,12 @@
    "Elogio"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve prontidão."
+  "explicacao": "A caracterização apresentada descreve prontidão.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42848",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Prontidão",
   "concursos": [
    "pm"
@@ -877,11 +924,12 @@
    "Grau hierárquico do oficial, conferido por ato da autoridade competente"
   ],
   "correta": 2,
-  "explicacao": "Prontidão: estado de preparo permanente do militar e da tropa para cumprir missões a qualquer tempo"
+  "explicacao": "Prontidão: estado de preparo permanente do militar e da tropa para cumprir missões a qualquer tempo",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42849",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Disciplina",
   "concursos": [
    "pm"
@@ -896,11 +944,12 @@
   ],
   "correta": 3,
   "explicacao": "A caracterização apresentada descreve obediência.",
-  "imagem": "imagens/POL-q42849.png"
+  "imagem": "imagens/POL-q42849.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42850",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Disciplina",
   "concursos": [
    "pm"
@@ -914,11 +963,12 @@
    "Cumprimento das ordens legais emanadas da autoridade competente, fundamento da disciplina"
   ],
   "correta": 4,
-  "explicacao": "Obediência: cumprimento das ordens legais emanadas da autoridade competente, fundamento da disciplina"
+  "explicacao": "Obediência: cumprimento das ordens legais emanadas da autoridade competente, fundamento da disciplina",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42851",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Ética e deveres",
   "concursos": [
    "pm"
@@ -932,11 +982,12 @@
    "Compromisso militar"
   ],
   "correta": 0,
-  "explicacao": "A caracterização apresentada descreve responsabilidade."
+  "explicacao": "A caracterização apresentada descreve responsabilidade.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42852",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Ética e deveres",
   "concursos": [
    "pm"
@@ -951,11 +1002,12 @@
   ],
   "correta": 1,
   "explicacao": "Responsabilidade: dever de responder pelos atos praticados e pelas consequências das decisões e ordens dadas",
-  "imagem": "imagens/POL-q42852.png"
+  "imagem": "imagens/POL-q42852.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42853",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Comando",
   "concursos": [
    "pm"
@@ -969,11 +1021,12 @@
    "Comando"
   ],
   "correta": 2,
-  "explicacao": "A caracterização apresentada descreve liderança militar."
+  "explicacao": "A caracterização apresentada descreve liderança militar.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42854",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Comando",
   "concursos": [
    "pm"
@@ -987,11 +1040,12 @@
    "Sentimento de união, camaradagem e orgulho de pertencer à corporação e à unidade"
   ],
   "correta": 3,
-  "explicacao": "Liderança militar: capacidade de influenciar e conduzir subordinados pelo exemplo, pela competência e pela confiança"
+  "explicacao": "Liderança militar: capacidade de influenciar e conduzir subordinados pelo exemplo, pela competência e pela confiança",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42855",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Cerimonial e sinais de respeito",
   "concursos": [
    "pm"
@@ -1006,11 +1060,12 @@
   ],
   "correta": 4,
   "explicacao": "A caracterização apresentada descreve cerimonial militar.",
-  "imagem": "imagens/POL-q42855.png"
+  "imagem": "imagens/POL-q42855.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42856",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Cerimonial e sinais de respeito",
   "concursos": [
    "pm"
@@ -1024,11 +1079,12 @@
    "Reconhecimento formal de ato meritório ou de desempenho exemplar do militar"
   ],
   "correta": 0,
-  "explicacao": "Cerimonial militar: conjunto de atos e formalidades regulamentares das solenidades e honras militares"
+  "explicacao": "Cerimonial militar: conjunto de atos e formalidades regulamentares das solenidades e honras militares",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42857",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Ética e deveres",
   "concursos": [
    "pm"
@@ -1042,11 +1098,12 @@
    "Prontidão"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve compromisso militar."
+  "explicacao": "A caracterização apresentada descreve compromisso militar.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42858",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Ética e deveres",
   "concursos": [
    "pm"
@@ -1061,11 +1118,12 @@
   ],
   "correta": 2,
   "explicacao": "Compromisso militar: juramento solene de cumprir os deveres militares e servir com lealdade à Pátria e à sociedade",
-  "imagem": "imagens/POL-q42858.png"
+  "imagem": "imagens/POL-q42858.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42859",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Hierarquia",
   "concursos": [
    "pm"
@@ -1079,11 +1137,12 @@
    "Disciplina militar"
   ],
   "correta": 3,
-  "explicacao": "A caracterização apresentada descreve círculo hierárquico."
+  "explicacao": "A caracterização apresentada descreve círculo hierárquico.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42860",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Hierarquia",
   "concursos": [
    "pm"
@@ -1097,11 +1156,12 @@
    "Agrupamento de postos ou graduações de mesma natureza, para fins de precedência e relacionamento"
   ],
   "correta": 4,
-  "explicacao": "Círculo hierárquico: agrupamento de postos ou graduações de mesma natureza, para fins de precedência e relacionamento"
+  "explicacao": "Círculo hierárquico: agrupamento de postos ou graduações de mesma natureza, para fins de precedência e relacionamento",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42861",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -1116,11 +1176,12 @@
   ],
   "correta": 0,
   "explicacao": "Imediatamente acima de Soldado está Cabo.",
-  "imagem": "imagens/POL-q42861.png"
+  "imagem": "imagens/POL-q42861.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42862",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -1134,11 +1195,12 @@
    "Soldado"
   ],
   "correta": 1,
-  "explicacao": "Imediatamente abaixo de Terceiro-Sargento está Cabo."
+  "explicacao": "Imediatamente abaixo de Terceiro-Sargento está Cabo.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42863",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -1152,11 +1214,12 @@
    "Coronel"
   ],
   "correta": 2,
-  "explicacao": "Imediatamente acima de Segundo-Sargento está Primeiro-Sargento."
+  "explicacao": "Imediatamente acima de Segundo-Sargento está Primeiro-Sargento.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42864",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -1171,11 +1234,12 @@
   ],
   "correta": 3,
   "explicacao": "Imediatamente abaixo de Subtenente está Primeiro-Sargento.",
-  "imagem": "imagens/POL-q42864.png"
+  "imagem": "imagens/POL-q42864.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42865",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -1189,11 +1253,12 @@
    "Segundo-Tenente"
   ],
   "correta": 4,
-  "explicacao": "Imediatamente acima de Subtenente está Segundo-Tenente."
+  "explicacao": "Imediatamente acima de Subtenente está Segundo-Tenente.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42866",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -1207,11 +1272,12 @@
    "Segundo-Sargento"
   ],
   "correta": 0,
-  "explicacao": "Imediatamente abaixo de Primeiro-Tenente está Segundo-Tenente."
+  "explicacao": "Imediatamente abaixo de Primeiro-Tenente está Segundo-Tenente.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42867",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -1226,11 +1292,12 @@
   ],
   "correta": 1,
   "explicacao": "Imediatamente acima de Primeiro-Tenente está Capitão.",
-  "imagem": "imagens/POL-q42867.png"
+  "imagem": "imagens/POL-q42867.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42868",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -1244,11 +1311,12 @@
    "Terceiro-Sargento"
   ],
   "correta": 2,
-  "explicacao": "Imediatamente abaixo de Major está Capitão."
+  "explicacao": "Imediatamente abaixo de Major está Capitão.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42869",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -1262,11 +1330,12 @@
    "Primeiro-Sargento"
   ],
   "correta": 3,
-  "explicacao": "Imediatamente acima de Major está Tenente-Coronel."
+  "explicacao": "Imediatamente acima de Major está Tenente-Coronel.",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42870",
-  "materia": "Hierarquia, Disciplina e Conceitos Militares",
+  "materia": "Hierarquia e Disciplina Militar",
   "assunto": "Postos e graduações",
   "concursos": [
    "pm"
@@ -1281,7 +1350,8 @@
   ],
   "correta": 4,
   "explicacao": "Imediatamente abaixo de Coronel está Tenente-Coronel.",
-  "imagem": "imagens/POL-q42870.png"
+  "imagem": "imagens/POL-q42870.png",
+  "termos": "Disciplina Militar Hierarquia Hierarquia, Disciplina e Conceitos Militares"
  },
  {
   "id": "q42871",
@@ -1299,7 +1369,8 @@
    "Interdependência"
   ],
   "correta": 0,
-  "explicacao": "A caracterização apresentada descreve dignidade da pessoa humana."
+  "explicacao": "A caracterização apresentada descreve dignidade da pessoa humana.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42872",
@@ -1317,7 +1388,8 @@
    "Proibição constitucional da pena de morte, salvo em caso de guerra declarada, nos termos da lei"
   ],
   "correta": 1,
-  "explicacao": "Dignidade da pessoa humana: valor supremo e fundamento da República que reconhece a cada pessoa um valor intrínseco, inviolável"
+  "explicacao": "Dignidade da pessoa humana: valor supremo e fundamento da República que reconhece a cada pessoa um valor intrínseco, inviolável",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42873",
@@ -1336,7 +1408,8 @@
   ],
   "correta": 2,
   "explicacao": "A caracterização apresentada descreve universalidade.",
-  "imagem": "imagens/POL-q42873.png"
+  "imagem": "imagens/POL-q42873.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42874",
@@ -1354,7 +1427,8 @@
    "Característica segundo a qual os direitos humanos formam um conjunto único, sem hierarquia entre eles"
   ],
   "correta": 3,
-  "explicacao": "Universalidade: característica segundo a qual os direitos humanos pertencem a todas as pessoas, sem distinção"
+  "explicacao": "Universalidade: característica segundo a qual os direitos humanos pertencem a todas as pessoas, sem distinção",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42875",
@@ -1372,7 +1446,8 @@
    "Indivisibilidade"
   ],
   "correta": 4,
-  "explicacao": "A caracterização apresentada descreve indivisibilidade."
+  "explicacao": "A caracterização apresentada descreve indivisibilidade.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42876",
@@ -1391,7 +1466,8 @@
   ],
   "correta": 0,
   "explicacao": "Indivisibilidade: característica segundo a qual os direitos humanos formam um conjunto único, sem hierarquia entre eles",
-  "imagem": "imagens/POL-q42876.png"
+  "imagem": "imagens/POL-q42876.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42877",
@@ -1409,7 +1485,8 @@
    "Vedação da tortura"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve inalienabilidade."
+  "explicacao": "A caracterização apresentada descreve inalienabilidade.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42878",
@@ -1427,7 +1504,8 @@
    "Característica segundo a qual os direitos humanos pertencem a todas as pessoas, sem distinção"
   ],
   "correta": 2,
-  "explicacao": "Inalienabilidade: característica segundo a qual os direitos humanos não podem ser transferidos, vendidos ou cedidos"
+  "explicacao": "Inalienabilidade: característica segundo a qual os direitos humanos não podem ser transferidos, vendidos ou cedidos",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42879",
@@ -1446,7 +1524,8 @@
   ],
   "correta": 3,
   "explicacao": "A caracterização apresentada descreve imprescritibilidade.",
-  "imagem": "imagens/POL-q42879.png"
+  "imagem": "imagens/POL-q42879.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42880",
@@ -1464,7 +1543,8 @@
    "Característica segundo a qual os direitos humanos não se perdem pelo decurso do tempo"
   ],
   "correta": 4,
-  "explicacao": "Imprescritibilidade: característica segundo a qual os direitos humanos não se perdem pelo decurso do tempo"
+  "explicacao": "Imprescritibilidade: característica segundo a qual os direitos humanos não se perdem pelo decurso do tempo",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42881",
@@ -1482,7 +1562,8 @@
    "Dignidade da pessoa humana"
   ],
   "correta": 0,
-  "explicacao": "A caracterização apresentada descreve irrenunciabilidade."
+  "explicacao": "A caracterização apresentada descreve irrenunciabilidade.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42882",
@@ -1501,7 +1582,8 @@
   ],
   "correta": 1,
   "explicacao": "Irrenunciabilidade: característica segundo a qual ninguém pode renunciar definitivamente aos seus direitos humanos",
-  "imagem": "imagens/POL-q42882.png"
+  "imagem": "imagens/POL-q42882.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42883",
@@ -1519,7 +1601,8 @@
    "Intimidade e vida privada"
   ],
   "correta": 2,
-  "explicacao": "A caracterização apresentada descreve historicidade."
+  "explicacao": "A caracterização apresentada descreve historicidade.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42884",
@@ -1537,7 +1620,8 @@
    "Característica segundo a qual a realização de um direito humano depende e reforça a dos demais"
   ],
   "correta": 3,
-  "explicacao": "Historicidade: característica segundo a qual os direitos humanos foram construídos e reconhecidos ao longo da história"
+  "explicacao": "Historicidade: característica segundo a qual os direitos humanos foram construídos e reconhecidos ao longo da história",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42885",
@@ -1556,7 +1640,8 @@
   ],
   "correta": 4,
   "explicacao": "A caracterização apresentada descreve interdependência.",
-  "imagem": "imagens/POL-q42885.png"
+  "imagem": "imagens/POL-q42885.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42886",
@@ -1574,7 +1659,8 @@
    "Direitos de fraternidade e solidariedade, como o meio ambiente equilibrado e a paz"
   ],
   "correta": 0,
-  "explicacao": "Interdependência: característica segundo a qual a realização de um direito humano depende e reforça a dos demais"
+  "explicacao": "Interdependência: característica segundo a qual a realização de um direito humano depende e reforça a dos demais",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42887",
@@ -1592,7 +1678,8 @@
    "Autodeterminação dos povos"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve declaração universal dos direitos humanos."
+  "explicacao": "A caracterização apresentada descreve declaração universal dos direitos humanos.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42888",
@@ -1611,7 +1698,8 @@
   ],
   "correta": 2,
   "explicacao": "Declaração Universal dos Direitos Humanos: documento adotado pela ONU em 1948 que proclama os direitos fundamentais de todas as pessoas",
-  "imagem": "imagens/POL-q42888.png"
+  "imagem": "imagens/POL-q42888.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42889",
@@ -1629,7 +1717,8 @@
    "Intimidade e vida privada"
   ],
   "correta": 3,
-  "explicacao": "A caracterização apresentada descreve direitos de primeira geração."
+  "explicacao": "A caracterização apresentada descreve direitos de primeira geração.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42890",
@@ -1647,7 +1736,8 @@
    "Direitos civis e políticos, como a liberdade e a participação política, que exigem abstenção do Estado"
   ],
   "correta": 4,
-  "explicacao": "Direitos de primeira geração: direitos civis e políticos, como a liberdade e a participação política, que exigem abstenção do Estado"
+  "explicacao": "Direitos de primeira geração: direitos civis e políticos, como a liberdade e a participação política, que exigem abstenção do Estado",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42891",
@@ -1666,7 +1756,8 @@
   ],
   "correta": 0,
   "explicacao": "A caracterização apresentada descreve direitos de segunda geração.",
-  "imagem": "imagens/POL-q42891.png"
+  "imagem": "imagens/POL-q42891.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42892",
@@ -1684,7 +1775,8 @@
    "Princípio pelo qual cada povo decide livremente seu destino político, econômico e cultural"
   ],
   "correta": 1,
-  "explicacao": "Direitos de segunda geração: direitos sociais, econômicos e culturais, como saúde e educação, que exigem atuação positiva do Estado"
+  "explicacao": "Direitos de segunda geração: direitos sociais, econômicos e culturais, como saúde e educação, que exigem atuação positiva do Estado",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42893",
@@ -1702,7 +1794,8 @@
    "Direito à vida"
   ],
   "correta": 2,
-  "explicacao": "A caracterização apresentada descreve direitos de terceira geração."
+  "explicacao": "A caracterização apresentada descreve direitos de terceira geração.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42894",
@@ -1721,7 +1814,8 @@
   ],
   "correta": 3,
   "explicacao": "Direitos de terceira geração: direitos de fraternidade e solidariedade, como o meio ambiente equilibrado e a paz",
-  "imagem": "imagens/POL-q42894.png"
+  "imagem": "imagens/POL-q42894.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42895",
@@ -1739,7 +1833,8 @@
    "Liberdade de expressão"
   ],
   "correta": 4,
-  "explicacao": "A caracterização apresentada descreve liberdade de expressão."
+  "explicacao": "A caracterização apresentada descreve liberdade de expressão.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42896",
@@ -1757,7 +1852,8 @@
    "Característica segundo a qual os direitos humanos foram construídos e reconhecidos ao longo da história"
   ],
   "correta": 0,
-  "explicacao": "Liberdade de expressão: direito de manifestar o pensamento, vedado o anonimato e assegurado o direito de resposta"
+  "explicacao": "Liberdade de expressão: direito de manifestar o pensamento, vedado o anonimato e assegurado o direito de resposta",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42897",
@@ -1776,7 +1872,8 @@
   ],
   "correta": 1,
   "explicacao": "A caracterização apresentada descreve presunção de inocência.",
-  "imagem": "imagens/POL-q42897.png"
+  "imagem": "imagens/POL-q42897.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42898",
@@ -1794,7 +1891,8 @@
    "Proibição absoluta de submeter qualquer pessoa a tortura ou a tratamento desumano ou degradante"
   ],
   "correta": 2,
-  "explicacao": "Presunção de inocência: garantia de que ninguém é considerado culpado até o trânsito em julgado de sentença penal condenatória"
+  "explicacao": "Presunção de inocência: garantia de que ninguém é considerado culpado até o trânsito em julgado de sentença penal condenatória",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42899",
@@ -1812,7 +1910,8 @@
    "Irrenunciabilidade"
   ],
   "correta": 3,
-  "explicacao": "A caracterização apresentada descreve devido processo legal."
+  "explicacao": "A caracterização apresentada descreve devido processo legal.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42900",
@@ -1831,7 +1930,8 @@
   ],
   "correta": 4,
   "explicacao": "Devido processo legal: garantia de que ninguém será privado da liberdade ou de bens sem processo justo previsto em lei",
-  "imagem": "imagens/POL-q42900.png"
+  "imagem": "imagens/POL-q42900.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42901",
@@ -1849,7 +1949,8 @@
    "Direitos de terceira geração"
   ],
   "correta": 0,
-  "explicacao": "A caracterização apresentada descreve contraditório e ampla defesa."
+  "explicacao": "A caracterização apresentada descreve contraditório e ampla defesa.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42902",
@@ -1867,7 +1968,8 @@
    "Proibição constitucional da pena de morte, salvo em caso de guerra declarada, nos termos da lei"
   ],
   "correta": 1,
-  "explicacao": "Contraditório e ampla defesa: garantia de ciência dos atos processuais e de poder se defender com todos os meios admitidos"
+  "explicacao": "Contraditório e ampla defesa: garantia de ciência dos atos processuais e de poder se defender com todos os meios admitidos",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42903",
@@ -1886,7 +1988,8 @@
   ],
   "correta": 2,
   "explicacao": "A caracterização apresentada descreve vedação da tortura.",
-  "imagem": "imagens/POL-q42903.png"
+  "imagem": "imagens/POL-q42903.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42904",
@@ -1904,7 +2007,8 @@
    "Característica segundo a qual os direitos humanos foram construídos e reconhecidos ao longo da história"
   ],
   "correta": 3,
-  "explicacao": "Vedação da tortura: proibição absoluta de submeter qualquer pessoa a tortura ou a tratamento desumano ou degradante"
+  "explicacao": "Vedação da tortura: proibição absoluta de submeter qualquer pessoa a tortura ou a tratamento desumano ou degradante",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42905",
@@ -1922,7 +2026,8 @@
    "Habeas corpus"
   ],
   "correta": 4,
-  "explicacao": "A caracterização apresentada descreve habeas corpus."
+  "explicacao": "A caracterização apresentada descreve habeas corpus.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42906",
@@ -1941,7 +2046,8 @@
   ],
   "correta": 0,
   "explicacao": "Habeas corpus: remédio constitucional que protege a liberdade de locomoção contra ilegalidade ou abuso de poder",
-  "imagem": "imagens/POL-q42906.png"
+  "imagem": "imagens/POL-q42906.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42907",
@@ -1959,7 +2065,8 @@
    "Direito à saúde"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve habeas data."
+  "explicacao": "A caracterização apresentada descreve habeas data.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42908",
@@ -1977,7 +2084,8 @@
    "Garantia de ciência dos atos processuais e de poder se defender com todos os meios admitidos"
   ],
   "correta": 2,
-  "explicacao": "Habeas data: remédio constitucional que assegura o conhecimento e a retificação de informações pessoais em registros públicos"
+  "explicacao": "Habeas data: remédio constitucional que assegura o conhecimento e a retificação de informações pessoais em registros públicos",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42909",
@@ -1996,7 +2104,8 @@
   ],
   "correta": 3,
   "explicacao": "A caracterização apresentada descreve mandado de segurança.",
-  "imagem": "imagens/POL-q42909.png"
+  "imagem": "imagens/POL-q42909.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42910",
@@ -2014,7 +2123,8 @@
    "Remédio constitucional que protege direito líquido e certo não amparado por habeas corpus ou habeas data"
   ],
   "correta": 4,
-  "explicacao": "Mandado de segurança: remédio constitucional que protege direito líquido e certo não amparado por habeas corpus ou habeas data"
+  "explicacao": "Mandado de segurança: remédio constitucional que protege direito líquido e certo não amparado por habeas corpus ou habeas data",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42911",
@@ -2032,7 +2142,8 @@
    "Direito à saúde"
   ],
   "correta": 0,
-  "explicacao": "A caracterização apresentada descreve direito à vida."
+  "explicacao": "A caracterização apresentada descreve direito à vida.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42912",
@@ -2051,7 +2162,8 @@
   ],
   "correta": 1,
   "explicacao": "Direito à vida: direito fundamental primordial, do qual decorrem os demais, protegido desde a concepção nos termos da lei",
-  "imagem": "imagens/POL-q42912.png"
+  "imagem": "imagens/POL-q42912.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42913",
@@ -2069,7 +2181,8 @@
    "Meio ambiente equilibrado"
   ],
   "correta": 2,
-  "explicacao": "A caracterização apresentada descreve intimidade e vida privada."
+  "explicacao": "A caracterização apresentada descreve intimidade e vida privada.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42914",
@@ -2087,7 +2200,8 @@
    "Direito fundamental primordial, do qual decorrem os demais, protegido desde a concepção nos termos da lei"
   ],
   "correta": 3,
-  "explicacao": "Intimidade e vida privada: direito à inviolabilidade da esfera pessoal, da honra e da imagem, com indenização por sua violação"
+  "explicacao": "Intimidade e vida privada: direito à inviolabilidade da esfera pessoal, da honra e da imagem, com indenização por sua violação",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42915",
@@ -2106,7 +2220,8 @@
   ],
   "correta": 4,
   "explicacao": "A caracterização apresentada descreve liberdade de locomoção.",
-  "imagem": "imagens/POL-q42915.png"
+  "imagem": "imagens/POL-q42915.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42916",
@@ -2124,7 +2239,8 @@
    "Direitos como educação, saúde, trabalho, moradia e segurança, previstos no art. 6º da Constituição"
   ],
   "correta": 0,
-  "explicacao": "Liberdade de locomoção: direito de ir, vir e permanecer no território nacional em tempo de paz, nos termos da lei"
+  "explicacao": "Liberdade de locomoção: direito de ir, vir e permanecer no território nacional em tempo de paz, nos termos da lei",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42917",
@@ -2142,7 +2258,8 @@
    "Interdependência"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve liberdade religiosa."
+  "explicacao": "A caracterização apresentada descreve liberdade religiosa.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42918",
@@ -2161,7 +2278,8 @@
   ],
   "correta": 2,
   "explicacao": "Liberdade religiosa: direito de crença e de culto, assegurado o livre exercício e a proteção aos locais de culto",
-  "imagem": "imagens/POL-q42918.png"
+  "imagem": "imagens/POL-q42918.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42919",
@@ -2179,7 +2297,8 @@
    "Autodeterminação dos povos"
   ],
   "correta": 3,
-  "explicacao": "A caracterização apresentada descreve direitos sociais."
+  "explicacao": "A caracterização apresentada descreve direitos sociais.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42920",
@@ -2197,7 +2316,8 @@
    "Direitos como educação, saúde, trabalho, moradia e segurança, previstos no art. 6º da Constituição"
   ],
   "correta": 4,
-  "explicacao": "Direitos sociais: direitos como educação, saúde, trabalho, moradia e segurança, previstos no art. 6º da Constituição"
+  "explicacao": "Direitos sociais: direitos como educação, saúde, trabalho, moradia e segurança, previstos no art. 6º da Constituição",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42921",
@@ -2216,7 +2336,8 @@
   ],
   "correta": 0,
   "explicacao": "A caracterização apresentada descreve direito à educação.",
-  "imagem": "imagens/POL-q42921.png"
+  "imagem": "imagens/POL-q42921.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42922",
@@ -2234,7 +2355,8 @@
    "Órgão jurisdicional do sistema interamericano que julga violações da Convenção Americana"
   ],
   "correta": 1,
-  "explicacao": "Direito à educação: direito de todos e dever do Estado e da família, visando ao pleno desenvolvimento da pessoa"
+  "explicacao": "Direito à educação: direito de todos e dever do Estado e da família, visando ao pleno desenvolvimento da pessoa",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42923",
@@ -2252,7 +2374,8 @@
    "Dignidade da pessoa humana"
   ],
   "correta": 2,
-  "explicacao": "A caracterização apresentada descreve direito à saúde."
+  "explicacao": "A caracterização apresentada descreve direito à saúde.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42924",
@@ -2271,7 +2394,8 @@
   ],
   "correta": 3,
   "explicacao": "Direito à saúde: direito de todos e dever do Estado, garantido por políticas que reduzam o risco de doença",
-  "imagem": "imagens/POL-q42924.png"
+  "imagem": "imagens/POL-q42924.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42925",
@@ -2289,7 +2413,8 @@
    "Meio ambiente equilibrado"
   ],
   "correta": 4,
-  "explicacao": "A caracterização apresentada descreve meio ambiente equilibrado."
+  "explicacao": "A caracterização apresentada descreve meio ambiente equilibrado.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42926",
@@ -2307,7 +2432,8 @@
    "Característica segundo a qual os direitos humanos foram construídos e reconhecidos ao longo da história"
   ],
   "correta": 0,
-  "explicacao": "Meio ambiente equilibrado: direito de todos ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo"
+  "explicacao": "Meio ambiente equilibrado: direito de todos ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42927",
@@ -2326,7 +2452,8 @@
   ],
   "correta": 1,
   "explicacao": "A caracterização apresentada descreve autodeterminação dos povos.",
-  "imagem": "imagens/POL-q42927.png"
+  "imagem": "imagens/POL-q42927.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42928",
@@ -2344,7 +2471,8 @@
    "Direitos de fraternidade e solidariedade, como o meio ambiente equilibrado e a paz"
   ],
   "correta": 2,
-  "explicacao": "Autodeterminação dos povos: princípio pelo qual cada povo decide livremente seu destino político, econômico e cultural"
+  "explicacao": "Autodeterminação dos povos: princípio pelo qual cada povo decide livremente seu destino político, econômico e cultural",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42929",
@@ -2362,7 +2490,8 @@
    "Autodeterminação dos povos"
   ],
   "correta": 3,
-  "explicacao": "A caracterização apresentada descreve convenção americana de direitos humanos."
+  "explicacao": "A caracterização apresentada descreve convenção americana de direitos humanos.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42930",
@@ -2381,7 +2510,8 @@
   ],
   "correta": 4,
   "explicacao": "Convenção Americana de Direitos Humanos: tratado conhecido como Pacto de San José da Costa Rica, de 1969, ratificado pelo Brasil",
-  "imagem": "imagens/POL-q42930.png"
+  "imagem": "imagens/POL-q42930.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42931",
@@ -2399,7 +2529,8 @@
    "Proibição de discriminação"
   ],
   "correta": 0,
-  "explicacao": "A caracterização apresentada descreve corte interamericana de direitos humanos."
+  "explicacao": "A caracterização apresentada descreve corte interamericana de direitos humanos.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42932",
@@ -2417,7 +2548,8 @@
    "Característica segundo a qual os direitos humanos foram construídos e reconhecidos ao longo da história"
   ],
   "correta": 1,
-  "explicacao": "Corte Interamericana de Direitos Humanos: órgão jurisdicional do sistema interamericano que julga violações da Convenção Americana"
+  "explicacao": "Corte Interamericana de Direitos Humanos: órgão jurisdicional do sistema interamericano que julga violações da Convenção Americana",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42933",
@@ -2436,7 +2568,8 @@
   ],
   "correta": 2,
   "explicacao": "A caracterização apresentada descreve comissão interamericana de direitos humanos.",
-  "imagem": "imagens/POL-q42933.png"
+  "imagem": "imagens/POL-q42933.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42934",
@@ -2454,7 +2587,8 @@
    "Característica segundo a qual os direitos humanos formam um conjunto único, sem hierarquia entre eles"
   ],
   "correta": 3,
-  "explicacao": "Comissão Interamericana de Direitos Humanos: órgão do sistema interamericano que recebe petições e promove a observância dos direitos humanos"
+  "explicacao": "Comissão Interamericana de Direitos Humanos: órgão do sistema interamericano que recebe petições e promove a observância dos direitos humanos",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42935",
@@ -2472,7 +2606,8 @@
    "Proibição de discriminação"
   ],
   "correta": 4,
-  "explicacao": "A caracterização apresentada descreve proibição de discriminação."
+  "explicacao": "A caracterização apresentada descreve proibição de discriminação.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42936",
@@ -2491,7 +2626,8 @@
   ],
   "correta": 0,
   "explicacao": "Proibição de discriminação: vedação de distinções por raça, sexo, idade ou qualquer outra forma discriminatória",
-  "imagem": "imagens/POL-q42936.png"
+  "imagem": "imagens/POL-q42936.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Inclusão e Acessibilidade"
  },
  {
   "id": "q42937",
@@ -2509,7 +2645,8 @@
    "Direitos de primeira geração"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve vedação da pena de morte."
+  "explicacao": "A caracterização apresentada descreve vedação da pena de morte.",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42938",
@@ -2527,7 +2664,8 @@
    "Característica segundo a qual os direitos humanos foram construídos e reconhecidos ao longo da história"
   ],
   "correta": 2,
-  "explicacao": "Vedação da pena de morte: proibição constitucional da pena de morte, salvo em caso de guerra declarada, nos termos da lei"
+  "explicacao": "Vedação da pena de morte: proibição constitucional da pena de morte, salvo em caso de guerra declarada, nos termos da lei",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42939",
@@ -2546,7 +2684,8 @@
   ],
   "correta": 3,
   "explicacao": "A caracterização apresentada descreve irretroatividade da lei penal.",
-  "imagem": "imagens/POL-q42939.png"
+  "imagem": "imagens/POL-q42939.png",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42940",
@@ -2564,11 +2703,12 @@
    "Regra de que a lei penal não retroage, salvo para beneficiar o réu"
   ],
   "correta": 4,
-  "explicacao": "Irretroatividade da lei penal: regra de que a lei penal não retroage, salvo para beneficiar o réu"
+  "explicacao": "Irretroatividade da lei penal: regra de que a lei penal não retroage, salvo para beneficiar o réu",
+  "termos": "Direitos Humanos e Acessibilidade Direitos Humanos e Direito Internacional do Trabalho Direitos Humanos e Grupos Vulneráveis Direitos Humanos e Segurança Prisional Direitos da Pessoa com Deficiência Direitos fundamentais Inclusão e Acessibilidade"
  },
  {
   "id": "q42941",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2582,11 +2722,12 @@
    "Estado de sítio"
   ],
   "correta": 0,
-  "explicacao": "A caracterização apresentada descreve segurança pública (art. 144 da cf)."
+  "explicacao": "A caracterização apresentada descreve segurança pública (art. 144 da cf).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42942",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2601,11 +2742,12 @@
   ],
   "correta": 1,
   "explicacao": "Segurança pública (art. 144 da CF): dever do Estado, direito e responsabilidade de todos, exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio",
-  "imagem": "imagens/POL-q42942.png"
+  "imagem": "imagens/POL-q42942.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42943",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2619,11 +2761,12 @@
    "Internação (ECA)"
   ],
   "correta": 2,
-  "explicacao": "A caracterização apresentada descreve polícia militar (art. 144 da cf)."
+  "explicacao": "A caracterização apresentada descreve polícia militar (art. 144 da cf).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42944",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2637,11 +2780,12 @@
    "Dever do Estado, direito e responsabilidade de todos, exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio"
   ],
   "correta": 3,
-  "explicacao": "Polícia Militar (art. 144 da CF): órgão estadual a que cabem a polícia ostensiva e a preservação da ordem pública"
+  "explicacao": "Polícia Militar (art. 144 da CF): órgão estadual a que cabem a polícia ostensiva e a preservação da ordem pública",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42945",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2656,11 +2800,12 @@
   ],
   "correta": 4,
   "explicacao": "A caracterização apresentada descreve polícia civil (art. 144 da cf).",
-  "imagem": "imagens/POL-q42945.png"
+  "imagem": "imagens/POL-q42945.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42946",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2674,11 +2819,12 @@
    "Pessoa com até 12 anos de idade incompletos, segundo o Estatuto da Criança e do Adolescente"
   ],
   "correta": 0,
-  "explicacao": "Polícia Civil (art. 144 da CF): órgão estadual a que cabem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares"
+  "explicacao": "Polícia Civil (art. 144 da CF): órgão estadual a que cabem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42947",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2692,11 +2838,12 @@
    "Uso diferenciado da força"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve polícia federal (art. 144 da cf)."
+  "explicacao": "A caracterização apresentada descreve polícia federal (art. 144 da cf).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42948",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2711,11 +2858,12 @@
   ],
   "correta": 2,
   "explicacao": "Polícia Federal (art. 144 da CF): órgão da União que apura infrações contra a ordem política e social e exerce funções de polícia marítima, aeroportuária e de fronteiras",
-  "imagem": "imagens/POL-q42948.png"
+  "imagem": "imagens/POL-q42948.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42949",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2729,11 +2877,12 @@
    "Audiência de custódia"
   ],
   "correta": 3,
-  "explicacao": "A caracterização apresentada descreve polícia rodoviária federal (art. 144 da cf)."
+  "explicacao": "A caracterização apresentada descreve polícia rodoviária federal (art. 144 da cf).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42950",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2747,11 +2896,12 @@
    "Órgão da União destinado ao patrulhamento ostensivo das rodovias federais"
   ],
   "correta": 4,
-  "explicacao": "Polícia Rodoviária Federal (art. 144 da CF): órgão da União destinado ao patrulhamento ostensivo das rodovias federais"
+  "explicacao": "Polícia Rodoviária Federal (art. 144 da CF): órgão da União destinado ao patrulhamento ostensivo das rodovias federais",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42951",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2766,11 +2916,12 @@
   ],
   "correta": 0,
   "explicacao": "A caracterização apresentada descreve polícia penal (art. 144 da cf).",
-  "imagem": "imagens/POL-q42951.png"
+  "imagem": "imagens/POL-q42951.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42952",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2784,11 +2935,12 @@
    "Prisão cautelar decretada pelo juiz, com fundamentação, para garantia da ordem pública, da instrução ou da aplicação da lei penal"
   ],
   "correta": 1,
-  "explicacao": "Polícia Penal (art. 144 da CF): órgão responsável pela segurança dos estabelecimentos penais, nos âmbitos federal, estadual e distrital"
+  "explicacao": "Polícia Penal (art. 144 da CF): órgão responsável pela segurança dos estabelecimentos penais, nos âmbitos federal, estadual e distrital",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42953",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2802,11 +2954,12 @@
    "Estado de defesa"
   ],
   "correta": 2,
-  "explicacao": "A caracterização apresentada descreve guardas municipais (art. 144 da cf)."
+  "explicacao": "A caracterização apresentada descreve guardas municipais (art. 144 da cf).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42954",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2821,11 +2974,12 @@
   ],
   "correta": 3,
   "explicacao": "Guardas municipais (art. 144 da CF): corporações municipais destinadas à proteção dos bens, serviços e instalações do município, conforme a lei",
-  "imagem": "imagens/POL-q42954.png"
+  "imagem": "imagens/POL-q42954.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42955",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2839,11 +2993,12 @@
    "Forças Armadas (art. 142 da CF)"
   ],
   "correta": 4,
-  "explicacao": "A caracterização apresentada descreve forças armadas (art. 142 da cf)."
+  "explicacao": "A caracterização apresentada descreve forças armadas (art. 142 da cf).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42956",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2857,11 +3012,12 @@
    "Emprego gradual e proporcional dos meios de força, conforme legalidade, necessidade, proporcionalidade, moderação e conveniência"
   ],
   "correta": 0,
-  "explicacao": "Forças Armadas (art. 142 da CF): marinha, Exército e Aeronáutica, instituições nacionais permanentes destinadas à defesa da Pátria e à garantia dos poderes constitucionais"
+  "explicacao": "Forças Armadas (art. 142 da CF): marinha, Exército e Aeronáutica, instituições nacionais permanentes destinadas à defesa da Pátria e à garantia dos poderes constitucionais",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42957",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2876,11 +3032,12 @@
   ],
   "correta": 1,
   "explicacao": "A caracterização apresentada descreve estado de defesa.",
-  "imagem": "imagens/POL-q42957.png"
+  "imagem": "imagens/POL-q42957.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42958",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2894,11 +3051,12 @@
    "Apresentação da pessoa presa ao juiz em até 24 horas, para controle da legalidade da prisão e de eventuais maus-tratos"
   ],
   "correta": 2,
-  "explicacao": "Estado de defesa: medida excepcional decretada pelo Presidente para preservar ou restabelecer a ordem pública ou a paz social ameaçadas"
+  "explicacao": "Estado de defesa: medida excepcional decretada pelo Presidente para preservar ou restabelecer a ordem pública ou a paz social ameaçadas",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42959",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2912,11 +3070,12 @@
    "Polícia Penal (art. 144 da CF)"
   ],
   "correta": 3,
-  "explicacao": "A caracterização apresentada descreve estado de sítio."
+  "explicacao": "A caracterização apresentada descreve estado de sítio.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42960",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2931,11 +3090,12 @@
   ],
   "correta": 4,
   "explicacao": "Estado de sítio: medida excepcional mais grave, decretada com autorização do Congresso em caso de guerra ou grave perturbação da ordem",
-  "imagem": "imagens/POL-q42960.png"
+  "imagem": "imagens/POL-q42960.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42961",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2949,11 +3109,12 @@
    "Porte de drogas para consumo pessoal (art. 28 da Lei nº 11.343/2006)"
   ],
   "correta": 0,
-  "explicacao": "A caracterização apresentada descreve intervenção federal."
+  "explicacao": "A caracterização apresentada descreve intervenção federal.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42962",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Constituição Federal",
   "concursos": [
    "pm"
@@ -2967,11 +3128,12 @@
    "Distinção entre querer o resultado ou assumir seu risco, de um lado, e causá-lo por imprudência, negligência ou imperícia, de outro"
   ],
   "correta": 1,
-  "explicacao": "Intervenção federal: medida excepcional da União em estado-membro para manter a integridade nacional e a ordem, nas hipóteses constitucionais"
+  "explicacao": "Intervenção federal: medida excepcional da União em estado-membro para manter a integridade nacional e a ordem, nas hipóteses constitucionais",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42963",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Lei de Abuso de Autoridade",
   "concursos": [
    "pm"
@@ -2986,11 +3148,12 @@
   ],
   "correta": 2,
   "explicacao": "A caracterização apresentada descreve abuso de autoridade (lei nº 13.869/2019).",
-  "imagem": "imagens/POL-q42963.png"
+  "imagem": "imagens/POL-q42963.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42964",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Lei de Abuso de Autoridade",
   "concursos": [
    "pm"
@@ -3004,11 +3167,12 @@
    "Uso moderado dos meios necessários para repelir injusta agressão, atual ou iminente, a direito próprio ou alheio"
   ],
   "correta": 3,
-  "explicacao": "Abuso de autoridade (Lei nº 13.869/2019): crime praticado por agente público que usa o cargo para prejudicar outrem, beneficiar a si ou a terceiro, ou por mero capricho ou satisfação pessoal"
+  "explicacao": "Abuso de autoridade (Lei nº 13.869/2019): crime praticado por agente público que usa o cargo para prejudicar outrem, beneficiar a si ou a terceiro, ou por mero capricho ou satisfação pessoal",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42965",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Uso da força",
   "concursos": [
    "pm"
@@ -3022,11 +3186,12 @@
    "Uso diferenciado da força"
   ],
   "correta": 4,
-  "explicacao": "A caracterização apresentada descreve uso diferenciado da força."
+  "explicacao": "A caracterização apresentada descreve uso diferenciado da força.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42966",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Uso da força",
   "concursos": [
    "pm"
@@ -3041,11 +3206,12 @@
   ],
   "correta": 0,
   "explicacao": "Uso diferenciado da força: emprego gradual e proporcional dos meios de força, conforme legalidade, necessidade, proporcionalidade, moderação e conveniência",
-  "imagem": "imagens/POL-q42966.png"
+  "imagem": "imagens/POL-q42966.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42967",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Uso da força",
   "concursos": [
    "pm"
@@ -3059,11 +3225,12 @@
    "Feminicídio"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve súmula vinculante nº 11 (algemas)."
+  "explicacao": "A caracterização apresentada descreve súmula vinculante nº 11 (algemas).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42968",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Uso da força",
   "concursos": [
    "pm"
@@ -3077,11 +3244,12 @@
    "Dever do Estado, direito e responsabilidade de todos, exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio"
   ],
   "correta": 2,
-  "explicacao": "Súmula Vinculante nº 11 (algemas): regra segundo a qual o uso de algemas só é lícito em resistência, fundado receio de fuga ou perigo à integridade física"
+  "explicacao": "Súmula Vinculante nº 11 (algemas): regra segundo a qual o uso de algemas só é lícito em resistência, fundado receio de fuga ou perigo à integridade física",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42969",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Processo penal",
   "concursos": [
    "pm"
@@ -3096,11 +3264,12 @@
   ],
   "correta": 3,
   "explicacao": "A caracterização apresentada descreve busca pessoal (art. 244 do cpp).",
-  "imagem": "imagens/POL-q42969.png"
+  "imagem": "imagens/POL-q42969.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42970",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Processo penal",
   "concursos": [
    "pm"
@@ -3114,11 +3283,12 @@
    "Diligência que independe de mandado quando há fundada suspeita de que a pessoa oculte arma proibida ou objetos de crime"
   ],
   "correta": 4,
-  "explicacao": "Busca pessoal (art. 244 do CPP): diligência que independe de mandado quando há fundada suspeita de que a pessoa oculte arma proibida ou objetos de crime"
+  "explicacao": "Busca pessoal (art. 244 do CPP): diligência que independe de mandado quando há fundada suspeita de que a pessoa oculte arma proibida ou objetos de crime",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42971",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Processo penal",
   "concursos": [
    "pm"
@@ -3132,11 +3302,12 @@
    "Busca pessoal (art. 244 do CPP)"
   ],
   "correta": 0,
-  "explicacao": "A caracterização apresentada descreve prisão em flagrante."
+  "explicacao": "A caracterização apresentada descreve prisão em flagrante.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42972",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Processo penal",
   "concursos": [
    "pm"
@@ -3151,11 +3322,12 @@
   ],
   "correta": 1,
   "explicacao": "Prisão em flagrante: prisão de quem está cometendo infração penal ou acaba de cometê-la, podendo ser efetuada por qualquer do povo",
-  "imagem": "imagens/POL-q42972.png"
+  "imagem": "imagens/POL-q42972.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42973",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Processo penal",
   "concursos": [
    "pm"
@@ -3169,11 +3341,12 @@
    "Estado de necessidade (art. 24 do CP)"
   ],
   "correta": 2,
-  "explicacao": "A caracterização apresentada descreve prisão preventiva."
+  "explicacao": "A caracterização apresentada descreve prisão preventiva.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42974",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Processo penal",
   "concursos": [
    "pm"
@@ -3187,11 +3360,12 @@
    "Dever do Estado, direito e responsabilidade de todos, exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio"
   ],
   "correta": 3,
-  "explicacao": "Prisão preventiva: prisão cautelar decretada pelo juiz, com fundamentação, para garantia da ordem pública, da instrução ou da aplicação da lei penal"
+  "explicacao": "Prisão preventiva: prisão cautelar decretada pelo juiz, com fundamentação, para garantia da ordem pública, da instrução ou da aplicação da lei penal",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42975",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Processo penal",
   "concursos": [
    "pm"
@@ -3206,11 +3380,12 @@
   ],
   "correta": 4,
   "explicacao": "A caracterização apresentada descreve audiência de custódia.",
-  "imagem": "imagens/POL-q42975.png"
+  "imagem": "imagens/POL-q42975.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42976",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Processo penal",
   "concursos": [
    "pm"
@@ -3224,11 +3399,12 @@
    "Diligência que independe de mandado quando há fundada suspeita de que a pessoa oculte arma proibida ou objetos de crime"
   ],
   "correta": 0,
-  "explicacao": "Audiência de custódia: apresentação da pessoa presa ao juiz em até 24 horas, para controle da legalidade da prisão e de eventuais maus-tratos"
+  "explicacao": "Audiência de custódia: apresentação da pessoa presa ao juiz em até 24 horas, para controle da legalidade da prisão e de eventuais maus-tratos",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42977",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "ECA",
   "concursos": [
    "pm"
@@ -3242,11 +3418,12 @@
    "Polícia Civil (art. 144 da CF)"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve criança (eca)."
+  "explicacao": "A caracterização apresentada descreve criança (eca).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42978",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "ECA",
   "concursos": [
    "pm"
@@ -3261,11 +3438,12 @@
   ],
   "correta": 2,
   "explicacao": "Criança (ECA): pessoa com até 12 anos de idade incompletos, segundo o Estatuto da Criança e do Adolescente",
-  "imagem": "imagens/POL-q42978.png"
+  "imagem": "imagens/POL-q42978.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42979",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "ECA",
   "concursos": [
    "pm"
@@ -3279,11 +3457,12 @@
    "Segurança pública (art. 144 da CF)"
   ],
   "correta": 3,
-  "explicacao": "A caracterização apresentada descreve adolescente (eca)."
+  "explicacao": "A caracterização apresentada descreve adolescente (eca).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42980",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "ECA",
   "concursos": [
    "pm"
@@ -3297,11 +3476,12 @@
    "Pessoa entre 12 e 18 anos de idade, segundo o Estatuto da Criança e do Adolescente"
   ],
   "correta": 4,
-  "explicacao": "Adolescente (ECA): pessoa entre 12 e 18 anos de idade, segundo o Estatuto da Criança e do Adolescente"
+  "explicacao": "Adolescente (ECA): pessoa entre 12 e 18 anos de idade, segundo o Estatuto da Criança e do Adolescente",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42981",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "ECA",
   "concursos": [
    "pm"
@@ -3316,11 +3496,12 @@
   ],
   "correta": 0,
   "explicacao": "A caracterização apresentada descreve ato infracional (eca).",
-  "imagem": "imagens/POL-q42981.png"
+  "imagem": "imagens/POL-q42981.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42982",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "ECA",
   "concursos": [
    "pm"
@@ -3334,11 +3515,12 @@
    "Corporações municipais destinadas à proteção dos bens, serviços e instalações do município, conforme a lei"
   ],
   "correta": 1,
-  "explicacao": "Ato infracional (ECA): conduta descrita como crime ou contravenção penal praticada por criança ou adolescente"
+  "explicacao": "Ato infracional (ECA): conduta descrita como crime ou contravenção penal praticada por criança ou adolescente",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42983",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "ECA",
   "concursos": [
    "pm"
@@ -3352,11 +3534,12 @@
    "Justiça Militar"
   ],
   "correta": 2,
-  "explicacao": "A caracterização apresentada descreve internação (eca)."
+  "explicacao": "A caracterização apresentada descreve internação (eca).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42984",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "ECA",
   "concursos": [
    "pm"
@@ -3371,11 +3554,12 @@
   ],
   "correta": 3,
   "explicacao": "Internação (ECA): medida socioeducativa privativa de liberdade, excepcional, com prazo máximo de três anos",
-  "imagem": "imagens/POL-q42984.png"
+  "imagem": "imagens/POL-q42984.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42985",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "ECA",
   "concursos": [
    "pm"
@@ -3389,11 +3573,12 @@
    "Proteção integral (ECA)"
   ],
   "correta": 4,
-  "explicacao": "A caracterização apresentada descreve proteção integral (eca)."
+  "explicacao": "A caracterização apresentada descreve proteção integral (eca).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42986",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "ECA",
   "concursos": [
    "pm"
@@ -3407,11 +3592,12 @@
    "Pessoa com até 12 anos de idade incompletos, segundo o Estatuto da Criança e do Adolescente"
   ],
   "correta": 0,
-  "explicacao": "Proteção integral (ECA): doutrina segundo a qual crianças e adolescentes são sujeitos de direitos, com prioridade absoluta"
+  "explicacao": "Proteção integral (ECA): doutrina segundo a qual crianças e adolescentes são sujeitos de direitos, com prioridade absoluta",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42987",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Lei Maria da Penha",
   "concursos": [
    "pm"
@@ -3426,11 +3612,12 @@
   ],
   "correta": 1,
   "explicacao": "A caracterização apresentada descreve violência doméstica (lei maria da penha).",
-  "imagem": "imagens/POL-q42987.png"
+  "imagem": "imagens/POL-q42987.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42988",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Lei Maria da Penha",
   "concursos": [
    "pm"
@@ -3444,11 +3631,12 @@
    "Uso moderado dos meios necessários para repelir injusta agressão, atual ou iminente, a direito próprio ou alheio"
   ],
   "correta": 2,
-  "explicacao": "Violência doméstica (Lei Maria da Penha): violência contra a mulher no âmbito doméstico e familiar, nas formas física, psicológica, sexual, patrimonial e moral"
+  "explicacao": "Violência doméstica (Lei Maria da Penha): violência contra a mulher no âmbito doméstico e familiar, nas formas física, psicológica, sexual, patrimonial e moral",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42989",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Lei Maria da Penha",
   "concursos": [
    "pm"
@@ -3462,11 +3650,12 @@
    "Legítima defesa (art. 25 do CP)"
   ],
   "correta": 3,
-  "explicacao": "A caracterização apresentada descreve medida protetiva de urgência."
+  "explicacao": "A caracterização apresentada descreve medida protetiva de urgência.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42990",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Lei Maria da Penha",
   "concursos": [
    "pm"
@@ -3481,11 +3670,12 @@
   ],
   "correta": 4,
   "explicacao": "Medida protetiva de urgência: medida judicial urgente da Lei Maria da Penha, como o afastamento do agressor do lar e a proibição de contato",
-  "imagem": "imagens/POL-q42990.png"
+  "imagem": "imagens/POL-q42990.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42991",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Código Penal",
   "concursos": [
    "pm"
@@ -3499,11 +3689,12 @@
    "Medida protetiva de urgência"
   ],
   "correta": 0,
-  "explicacao": "A caracterização apresentada descreve feminicídio."
+  "explicacao": "A caracterização apresentada descreve feminicídio.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42992",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Código Penal",
   "concursos": [
    "pm"
@@ -3517,11 +3708,12 @@
    "Prisão de quem está cometendo infração penal ou acaba de cometê-la, podendo ser efetuada por qualquer do povo"
   ],
   "correta": 1,
-  "explicacao": "Feminicídio: assassinato de mulher por razões da condição do sexo feminino, crime autônomo previsto no Código Penal"
+  "explicacao": "Feminicídio: assassinato de mulher por razões da condição do sexo feminino, crime autônomo previsto no Código Penal",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42993",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Direito Penal Militar",
   "concursos": [
    "pm"
@@ -3536,11 +3728,12 @@
   ],
   "correta": 2,
   "explicacao": "A caracterização apresentada descreve crime militar.",
-  "imagem": "imagens/POL-q42993.png"
+  "imagem": "imagens/POL-q42993.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42994",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Direito Penal Militar",
   "concursos": [
    "pm"
@@ -3554,11 +3747,12 @@
    "Uso moderado dos meios necessários para repelir injusta agressão, atual ou iminente, a direito próprio ou alheio"
   ],
   "correta": 3,
-  "explicacao": "Crime militar: infração penal prevista no Código Penal Militar, praticada nas condições nele estabelecidas"
+  "explicacao": "Crime militar: infração penal prevista no Código Penal Militar, praticada nas condições nele estabelecidas",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42995",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Direito Penal Militar",
   "concursos": [
    "pm"
@@ -3572,11 +3766,12 @@
    "Inquérito policial militar"
   ],
   "correta": 4,
-  "explicacao": "A caracterização apresentada descreve inquérito policial militar."
+  "explicacao": "A caracterização apresentada descreve inquérito policial militar.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42996",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Direito Penal Militar",
   "concursos": [
    "pm"
@@ -3591,11 +3786,12 @@
   ],
   "correta": 0,
   "explicacao": "Inquérito policial militar: procedimento de apuração sumária de fato que configure crime militar, previsto no Código de Processo Penal Militar",
-  "imagem": "imagens/POL-q42996.png"
+  "imagem": "imagens/POL-q42996.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42997",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Direito Penal Militar",
   "concursos": [
    "pm"
@@ -3609,11 +3805,12 @@
    "Medida protetiva de urgência"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve justiça militar."
+  "explicacao": "A caracterização apresentada descreve justiça militar.",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42998",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Direito Penal Militar",
   "concursos": [
    "pm"
@@ -3627,11 +3824,12 @@
    "Órgão estadual a que cabem a polícia ostensiva e a preservação da ordem pública"
   ],
   "correta": 2,
-  "explicacao": "Justiça Militar: ramo do Judiciário que processa e julga os crimes militares definidos em lei"
+  "explicacao": "Justiça Militar: ramo do Judiciário que processa e julga os crimes militares definidos em lei",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q42999",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Direito Penal Militar",
   "concursos": [
    "pm"
@@ -3646,11 +3844,12 @@
   ],
   "correta": 3,
   "explicacao": "A caracterização apresentada descreve deserção.",
-  "imagem": "imagens/POL-q42999.png"
+  "imagem": "imagens/POL-q42999.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43000",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Direito Penal Militar",
   "concursos": [
    "pm"
@@ -3664,11 +3863,12 @@
    "Crime militar de ausentar-se o militar, sem licença, da unidade ou do lugar onde deve permanecer, por mais de oito dias"
   ],
   "correta": 4,
-  "explicacao": "Deserção: crime militar de ausentar-se o militar, sem licença, da unidade ou do lugar onde deve permanecer, por mais de oito dias"
+  "explicacao": "Deserção: crime militar de ausentar-se o militar, sem licença, da unidade ou do lugar onde deve permanecer, por mais de oito dias",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43001",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Legislação especial",
   "concursos": [
    "pm"
@@ -3682,11 +3882,12 @@
    "Legítima defesa (art. 25 do CP)"
   ],
   "correta": 0,
-  "explicacao": "A caracterização apresentada descreve organização criminosa (lei nº 12.850/2013)."
+  "explicacao": "A caracterização apresentada descreve organização criminosa (lei nº 12.850/2013).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43002",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Legislação especial",
   "concursos": [
    "pm"
@@ -3701,11 +3902,12 @@
   ],
   "correta": 1,
   "explicacao": "Organização criminosa (Lei nº 12.850/2013): associação de quatro ou mais pessoas, estruturalmente ordenada, para obter vantagem mediante infrações penais graves",
-  "imagem": "imagens/POL-q43002.png"
+  "imagem": "imagens/POL-q43002.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43003",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Legislação especial",
   "concursos": [
    "pm"
@@ -3719,11 +3921,12 @@
    "Estado de defesa"
   ],
   "correta": 2,
-  "explicacao": "A caracterização apresentada descreve porte de drogas para consumo pessoal (art. 28 da lei nº 11.343/2006)."
+  "explicacao": "A caracterização apresentada descreve porte de drogas para consumo pessoal (art. 28 da lei nº 11.343/2006).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43004",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Legislação especial",
   "concursos": [
    "pm"
@@ -3737,11 +3940,12 @@
    "Medida excepcional da União em estado-membro para manter a integridade nacional e a ordem, nas hipóteses constitucionais"
   ],
   "correta": 3,
-  "explicacao": "Porte de drogas para consumo pessoal (art. 28 da Lei nº 11.343/2006): conduta de adquirir, guardar ou transportar droga para consumo pessoal, punida com penas alternativas, sem prisão"
+  "explicacao": "Porte de drogas para consumo pessoal (art. 28 da Lei nº 11.343/2006): conduta de adquirir, guardar ou transportar droga para consumo pessoal, punida com penas alternativas, sem prisão",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43005",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Legislação especial",
   "concursos": [
    "pm"
@@ -3756,11 +3960,12 @@
   ],
   "correta": 4,
   "explicacao": "A caracterização apresentada descreve estatuto do desarmamento (lei nº 10.826/2003).",
-  "imagem": "imagens/POL-q43005.png"
+  "imagem": "imagens/POL-q43005.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43006",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Legislação especial",
   "concursos": [
    "pm"
@@ -3774,11 +3979,12 @@
    "Uso moderado dos meios necessários para repelir injusta agressão, atual ou iminente, a direito próprio ou alheio"
   ],
   "correta": 0,
-  "explicacao": "Estatuto do Desarmamento (Lei nº 10.826/2003): lei federal que disciplina registro, posse e porte de armas de fogo e o Sistema Nacional de Armas"
+  "explicacao": "Estatuto do Desarmamento (Lei nº 10.826/2003): lei federal que disciplina registro, posse e porte de armas de fogo e o Sistema Nacional de Armas",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43007",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Legislação especial",
   "concursos": [
    "pm"
@@ -3792,11 +3998,12 @@
    "Crime doloso e culposo (art. 18 do CP)"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve crime de tortura (lei nº 9.455/1997)."
+  "explicacao": "A caracterização apresentada descreve crime de tortura (lei nº 9.455/1997).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43008",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Legislação especial",
   "concursos": [
    "pm"
@@ -3811,11 +4018,12 @@
   ],
   "correta": 2,
   "explicacao": "Crime de tortura (Lei nº 9.455/1997): constranger alguém com emprego de violência ou grave ameaça, causando sofrimento físico ou mental, para fins previstos em lei",
-  "imagem": "imagens/POL-q43008.png"
+  "imagem": "imagens/POL-q43008.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43009",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Legislação especial",
   "concursos": [
    "pm"
@@ -3829,11 +4037,12 @@
    "Medida protetiva de urgência"
   ],
   "correta": 3,
-  "explicacao": "A caracterização apresentada descreve crime de racismo (lei nº 7.716/1989)."
+  "explicacao": "A caracterização apresentada descreve crime de racismo (lei nº 7.716/1989).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43010",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Legislação especial",
   "concursos": [
    "pm"
@@ -3847,11 +4056,12 @@
    "Crime resultante de preconceito de raça ou de cor, imprescritível e inafiançável segundo a Constituição"
   ],
   "correta": 4,
-  "explicacao": "Crime de racismo (Lei nº 7.716/1989): crime resultante de preconceito de raça ou de cor, imprescritível e inafiançável segundo a Constituição"
+  "explicacao": "Crime de racismo (Lei nº 7.716/1989): crime resultante de preconceito de raça ou de cor, imprescritível e inafiançável segundo a Constituição",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43011",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Código Penal",
   "concursos": [
    "pm"
@@ -3866,11 +4076,12 @@
   ],
   "correta": 0,
   "explicacao": "A caracterização apresentada descreve legítima defesa (art. 25 do cp).",
-  "imagem": "imagens/POL-q43011.png"
+  "imagem": "imagens/POL-q43011.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43012",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Código Penal",
   "concursos": [
    "pm"
@@ -3884,11 +4095,12 @@
    "Diligência que independe de mandado quando há fundada suspeita de que a pessoa oculte arma proibida ou objetos de crime"
   ],
   "correta": 1,
-  "explicacao": "Legítima defesa (art. 25 do CP): uso moderado dos meios necessários para repelir injusta agressão, atual ou iminente, a direito próprio ou alheio"
+  "explicacao": "Legítima defesa (art. 25 do CP): uso moderado dos meios necessários para repelir injusta agressão, atual ou iminente, a direito próprio ou alheio",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43013",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Código Penal",
   "concursos": [
    "pm"
@@ -3902,11 +4114,12 @@
    "Legítima defesa (art. 25 do CP)"
   ],
   "correta": 2,
-  "explicacao": "A caracterização apresentada descreve estado de necessidade (art. 24 do cp)."
+  "explicacao": "A caracterização apresentada descreve estado de necessidade (art. 24 do cp).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43014",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Código Penal",
   "concursos": [
    "pm"
@@ -3921,11 +4134,12 @@
   ],
   "correta": 3,
   "explicacao": "Estado de necessidade (art. 24 do CP): prática de fato para salvar direito próprio ou alheio de perigo atual não provocado pelo agente",
-  "imagem": "imagens/POL-q43014.png"
+  "imagem": "imagens/POL-q43014.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43015",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Código Penal",
   "concursos": [
    "pm"
@@ -3939,11 +4153,12 @@
    "Estrito cumprimento do dever legal (art. 23 do CP)"
   ],
   "correta": 4,
-  "explicacao": "A caracterização apresentada descreve estrito cumprimento do dever legal (art. 23 do cp)."
+  "explicacao": "A caracterização apresentada descreve estrito cumprimento do dever legal (art. 23 do cp).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43016",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Código Penal",
   "concursos": [
    "pm"
@@ -3957,11 +4172,12 @@
    "Crime resultante de preconceito de raça ou de cor, imprescritível e inafiançável segundo a Constituição"
   ],
   "correta": 0,
-  "explicacao": "Estrito cumprimento do dever legal (art. 23 do CP): excludente de ilicitude de quem pratica o fato em cumprimento rigoroso de dever imposto por lei"
+  "explicacao": "Estrito cumprimento do dever legal (art. 23 do CP): excludente de ilicitude de quem pratica o fato em cumprimento rigoroso de dever imposto por lei",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43017",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Código Penal",
   "concursos": [
    "pm"
@@ -3976,11 +4192,12 @@
   ],
   "correta": 1,
   "explicacao": "A caracterização apresentada descreve excludentes de ilicitude (art. 23 do cp).",
-  "imagem": "imagens/POL-q43017.png"
+  "imagem": "imagens/POL-q43017.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43018",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Código Penal",
   "concursos": [
    "pm"
@@ -3994,11 +4211,12 @@
    "Violência contra a mulher no âmbito doméstico e familiar, nas formas física, psicológica, sexual, patrimonial e moral"
   ],
   "correta": 2,
-  "explicacao": "Excludentes de ilicitude (art. 23 do CP): hipóteses em que não há crime: estado de necessidade, legítima defesa, estrito cumprimento do dever legal e exercício regular de direito"
+  "explicacao": "Excludentes de ilicitude (art. 23 do CP): hipóteses em que não há crime: estado de necessidade, legítima defesa, estrito cumprimento do dever legal e exercício regular de direito",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43019",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Código Penal",
   "concursos": [
    "pm"
@@ -4012,11 +4230,12 @@
    "Busca pessoal (art. 244 do CPP)"
   ],
   "correta": 3,
-  "explicacao": "A caracterização apresentada descreve crime doloso e culposo (art. 18 do cp)."
+  "explicacao": "A caracterização apresentada descreve crime doloso e culposo (art. 18 do cp).",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43020",
-  "materia": "Legislação Federal Aplicável",
+  "materia": "Legislação Federal",
   "assunto": "Código Penal",
   "concursos": [
    "pm"
@@ -4031,11 +4250,12 @@
   ],
   "correta": 4,
   "explicacao": "Crime doloso e culposo (art. 18 do CP): distinção entre querer o resultado ou assumir seu risco, de um lado, e causá-lo por imprudência, negligência ou imperícia, de outro",
-  "imagem": "imagens/POL-q43020.png"
+  "imagem": "imagens/POL-q43020.png",
+  "termos": "Legislação Federal Aplicável Legislação Federal Correlata Legislação e Direito"
  },
  {
   "id": "q43021",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4049,11 +4269,12 @@
    "1864"
   ],
   "correta": 0,
-  "explicacao": "Chegada dos portugueses ao Brasil ocorreu em 1500."
+  "explicacao": "Chegada dos portugueses ao Brasil ocorreu em 1500.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43022",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4067,11 +4288,12 @@
    "Elevação a Reino Unido"
   ],
   "correta": 1,
-  "explicacao": "A descrição refere-se a: Chegada dos portugueses ao Brasil (1500)."
+  "explicacao": "A descrição refere-se a: Chegada dos portugueses ao Brasil (1500).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43023",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4086,11 +4308,12 @@
   ],
   "correta": 2,
   "explicacao": "Expedição de Martim Afonso de Sousa ocorreu em 1530.",
-  "imagem": "imagens/POL-q43023.png"
+  "imagem": "imagens/POL-q43023.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43024",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4104,11 +4327,12 @@
    "Fundação de São Paulo"
   ],
   "correta": 3,
-  "explicacao": "A descrição refere-se a: Expedição de Martim Afonso de Sousa (1530)."
+  "explicacao": "A descrição refere-se a: Expedição de Martim Afonso de Sousa (1530).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43025",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4122,11 +4346,12 @@
    "1534"
   ],
   "correta": 4,
-  "explicacao": "Capitanias hereditárias ocorreu em 1534."
+  "explicacao": "Capitanias hereditárias ocorreu em 1534.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43026",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4141,11 +4366,12 @@
   ],
   "correta": 0,
   "explicacao": "A descrição refere-se a: Capitanias hereditárias (1534).",
-  "imagem": "imagens/POL-q43026.png"
+  "imagem": "imagens/POL-q43026.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43027",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4159,11 +4385,12 @@
    "1888"
   ],
   "correta": 1,
-  "explicacao": "Governo-geral e fundação de Salvador ocorreu em 1549."
+  "explicacao": "Governo-geral e fundação de Salvador ocorreu em 1549.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43028",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4177,11 +4404,12 @@
    "Expedição de Martim Afonso de Sousa"
   ],
   "correta": 2,
-  "explicacao": "A descrição refere-se a: Governo-geral e fundação de Salvador (1549)."
+  "explicacao": "A descrição refere-se a: Governo-geral e fundação de Salvador (1549).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43029",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4196,11 +4424,12 @@
   ],
   "correta": 3,
   "explicacao": "Fundação de São Paulo ocorreu em 1554.",
-  "imagem": "imagens/POL-q43029.png"
+  "imagem": "imagens/POL-q43029.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43030",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4214,11 +4443,12 @@
    "Fundação de São Paulo"
   ],
   "correta": 4,
-  "explicacao": "A descrição refere-se a: Fundação de São Paulo (1554)."
+  "explicacao": "A descrição refere-se a: Fundação de São Paulo (1554).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43031",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4232,11 +4462,12 @@
    "1549"
   ],
   "correta": 0,
-  "explicacao": "Invasão holandesa de Pernambuco ocorreu em 1630."
+  "explicacao": "Invasão holandesa de Pernambuco ocorreu em 1630.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43032",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4251,11 +4482,12 @@
   ],
   "correta": 1,
   "explicacao": "A descrição refere-se a: Invasão holandesa de Pernambuco (1630).",
-  "imagem": "imagens/POL-q43032.png"
+  "imagem": "imagens/POL-q43032.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43033",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4269,11 +4501,12 @@
    "1864"
   ],
   "correta": 2,
-  "explicacao": "Expulsão dos holandeses ocorreu em 1654."
+  "explicacao": "Expulsão dos holandeses ocorreu em 1654.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43034",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4287,11 +4520,12 @@
    "Constituição Cidadã"
   ],
   "correta": 3,
-  "explicacao": "A descrição refere-se a: Expulsão dos holandeses (1654)."
+  "explicacao": "A descrição refere-se a: Expulsão dos holandeses (1654).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43035",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4306,11 +4540,12 @@
   ],
   "correta": 4,
   "explicacao": "Morte de Zumbi dos Palmares ocorreu em 1695.",
-  "imagem": "imagens/POL-q43035.png"
+  "imagem": "imagens/POL-q43035.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43036",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4324,11 +4559,12 @@
    "Início da Guerra do Paraguai"
   ],
   "correta": 0,
-  "explicacao": "A descrição refere-se a: Morte de Zumbi dos Palmares (1695)."
+  "explicacao": "A descrição refere-se a: Morte de Zumbi dos Palmares (1695).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43037",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4342,11 +4578,12 @@
    "1534"
   ],
   "correta": 1,
-  "explicacao": "Inconfidência Mineira ocorreu em 1789."
+  "explicacao": "Inconfidência Mineira ocorreu em 1789.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43038",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4361,11 +4598,12 @@
   ],
   "correta": 2,
   "explicacao": "A descrição refere-se a: Inconfidência Mineira (1789).",
-  "imagem": "imagens/POL-q43038.png"
+  "imagem": "imagens/POL-q43038.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43039",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4379,11 +4617,12 @@
    "1885"
   ],
   "correta": 3,
-  "explicacao": "Conjuração Baiana ocorreu em 1798."
+  "explicacao": "Conjuração Baiana ocorreu em 1798.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43040",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Colônia",
   "concursos": [
    "pm"
@@ -4397,11 +4636,12 @@
    "Conjuração Baiana"
   ],
   "correta": 4,
-  "explicacao": "A descrição refere-se a: Conjuração Baiana (1798)."
+  "explicacao": "A descrição refere-se a: Conjuração Baiana (1798).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43041",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Reino",
   "concursos": [
    "pm"
@@ -4416,11 +4656,12 @@
   ],
   "correta": 0,
   "explicacao": "Vinda da família real portuguesa ocorreu em 1808.",
-  "imagem": "imagens/POL-q43041.png"
+  "imagem": "imagens/POL-q43041.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43042",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Reino",
   "concursos": [
    "pm"
@@ -4434,11 +4675,12 @@
    "Revolta da Chibata"
   ],
   "correta": 1,
-  "explicacao": "A descrição refere-se a: Vinda da família real portuguesa (1808)."
+  "explicacao": "A descrição refere-se a: Vinda da família real portuguesa (1808).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43043",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Reino",
   "concursos": [
    "pm"
@@ -4452,11 +4694,12 @@
    "1554"
   ],
   "correta": 2,
-  "explicacao": "Elevação a Reino Unido ocorreu em 1815."
+  "explicacao": "Elevação a Reino Unido ocorreu em 1815.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43044",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Reino",
   "concursos": [
    "pm"
@@ -4471,11 +4714,12 @@
   ],
   "correta": 3,
   "explicacao": "A descrição refere-se a: Elevação a Reino Unido (1815).",
-  "imagem": "imagens/POL-q43044.png"
+  "imagem": "imagens/POL-q43044.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43045",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4489,11 +4733,12 @@
    "1822"
   ],
   "correta": 4,
-  "explicacao": "Independência do Brasil ocorreu em 1822."
+  "explicacao": "Independência do Brasil ocorreu em 1822.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43046",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4507,11 +4752,12 @@
    "Semana de Arte Moderna"
   ],
   "correta": 0,
-  "explicacao": "A descrição refere-se a: Independência do Brasil (1822)."
+  "explicacao": "A descrição refere-se a: Independência do Brasil (1822).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43047",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4526,11 +4772,12 @@
   ],
   "correta": 1,
   "explicacao": "Primeira Constituição brasileira ocorreu em 1824.",
-  "imagem": "imagens/POL-q43047.png"
+  "imagem": "imagens/POL-q43047.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43048",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4544,11 +4791,12 @@
    "Revolução Farroupilha"
   ],
   "correta": 2,
-  "explicacao": "A descrição refere-se a: Primeira Constituição brasileira (1824)."
+  "explicacao": "A descrição refere-se a: Primeira Constituição brasileira (1824).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43049",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4562,11 +4810,12 @@
    "1630"
   ],
   "correta": 3,
-  "explicacao": "Abdicação de D. Pedro I ocorreu em 1831."
+  "explicacao": "Abdicação de D. Pedro I ocorreu em 1831.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43050",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4581,11 +4830,12 @@
   ],
   "correta": 4,
   "explicacao": "A descrição refere-se a: Abdicação de D. Pedro I (1831).",
-  "imagem": "imagens/POL-q43050.png"
+  "imagem": "imagens/POL-q43050.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43051",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4599,11 +4849,12 @@
    "1840"
   ],
   "correta": 0,
-  "explicacao": "Revolução Farroupilha ocorreu em 1835."
+  "explicacao": "Revolução Farroupilha ocorreu em 1835.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43052",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4617,11 +4868,12 @@
    "Abolição da escravatura"
   ],
   "correta": 1,
-  "explicacao": "A descrição refere-se a: Revolução Farroupilha (1835)."
+  "explicacao": "A descrição refere-se a: Revolução Farroupilha (1835).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43053",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4636,11 +4888,12 @@
   ],
   "correta": 2,
   "explicacao": "Golpe da Maioridade ocorreu em 1840.",
-  "imagem": "imagens/POL-q43053.png"
+  "imagem": "imagens/POL-q43053.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43054",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4654,11 +4907,12 @@
    "Golpe militar"
   ],
   "correta": 3,
-  "explicacao": "A descrição refere-se a: Golpe da Maioridade (1840)."
+  "explicacao": "A descrição refere-se a: Golpe da Maioridade (1840).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43055",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4672,11 +4926,12 @@
    "1850"
   ],
   "correta": 4,
-  "explicacao": "Lei Eusébio de Queirós ocorreu em 1850."
+  "explicacao": "Lei Eusébio de Queirós ocorreu em 1850.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43056",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4691,11 +4946,12 @@
   ],
   "correta": 0,
   "explicacao": "A descrição refere-se a: Lei Eusébio de Queirós (1850).",
-  "imagem": "imagens/POL-q43056.png"
+  "imagem": "imagens/POL-q43056.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43057",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4709,11 +4965,12 @@
    "1994"
   ],
   "correta": 1,
-  "explicacao": "Início da Guerra do Paraguai ocorreu em 1864."
+  "explicacao": "Início da Guerra do Paraguai ocorreu em 1864.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43058",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4727,11 +4984,12 @@
    "Abolição da escravatura"
   ],
   "correta": 2,
-  "explicacao": "A descrição refere-se a: Início da Guerra do Paraguai (1864)."
+  "explicacao": "A descrição refere-se a: Início da Guerra do Paraguai (1864).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43059",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4746,11 +5004,12 @@
   ],
   "correta": 3,
   "explicacao": "Lei do Ventre Livre ocorreu em 1871.",
-  "imagem": "imagens/POL-q43059.png"
+  "imagem": "imagens/POL-q43059.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43060",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4764,11 +5023,12 @@
    "Lei do Ventre Livre"
   ],
   "correta": 4,
-  "explicacao": "A descrição refere-se a: Lei do Ventre Livre (1871)."
+  "explicacao": "A descrição refere-se a: Lei do Ventre Livre (1871).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43061",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4782,11 +5042,12 @@
    "1891"
   ],
   "correta": 0,
-  "explicacao": "Lei dos Sexagenários ocorreu em 1885."
+  "explicacao": "Lei dos Sexagenários ocorreu em 1885.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43062",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4801,11 +5062,12 @@
   ],
   "correta": 1,
   "explicacao": "A descrição refere-se a: Lei dos Sexagenários (1885).",
-  "imagem": "imagens/POL-q43062.png"
+  "imagem": "imagens/POL-q43062.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43063",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4819,11 +5081,12 @@
    "1937"
   ],
   "correta": 2,
-  "explicacao": "Abolição da escravatura ocorreu em 1888."
+  "explicacao": "Abolição da escravatura ocorreu em 1888.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43064",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil Império",
   "concursos": [
    "pm"
@@ -4837,11 +5100,12 @@
    "Conjuração Baiana"
   ],
   "correta": 3,
-  "explicacao": "A descrição refere-se a: Abolição da escravatura (1888)."
+  "explicacao": "A descrição refere-se a: Abolição da escravatura (1888).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43065",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil República",
   "concursos": [
    "pm"
@@ -4856,11 +5120,12 @@
   ],
   "correta": 4,
   "explicacao": "Proclamação da República ocorreu em 1889.",
-  "imagem": "imagens/POL-q43065.png"
+  "imagem": "imagens/POL-q43065.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43066",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil República",
   "concursos": [
    "pm"
@@ -4874,11 +5139,12 @@
    "Lei Eusébio de Queirós"
   ],
   "correta": 0,
-  "explicacao": "A descrição refere-se a: Proclamação da República (1889)."
+  "explicacao": "A descrição refere-se a: Proclamação da República (1889).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43067",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil República",
   "concursos": [
    "pm"
@@ -4892,11 +5158,12 @@
    "1964"
   ],
   "correta": 1,
-  "explicacao": "Primeira Constituição republicana ocorreu em 1891."
+  "explicacao": "Primeira Constituição republicana ocorreu em 1891.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43068",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil República",
   "concursos": [
    "pm"
@@ -4911,11 +5178,12 @@
   ],
   "correta": 2,
   "explicacao": "A descrição refere-se a: Primeira Constituição republicana (1891).",
-  "imagem": "imagens/POL-q43068.png"
+  "imagem": "imagens/POL-q43068.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43069",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil República",
   "concursos": [
    "pm"
@@ -4929,11 +5197,12 @@
    "1930"
   ],
   "correta": 3,
-  "explicacao": "Fim da Guerra de Canudos ocorreu em 1897."
+  "explicacao": "Fim da Guerra de Canudos ocorreu em 1897.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43070",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil República",
   "concursos": [
    "pm"
@@ -4947,11 +5216,12 @@
    "Fim da Guerra de Canudos"
   ],
   "correta": 4,
-  "explicacao": "A descrição refere-se a: Fim da Guerra de Canudos (1897)."
+  "explicacao": "A descrição refere-se a: Fim da Guerra de Canudos (1897).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43071",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil República",
   "concursos": [
    "pm"
@@ -4966,11 +5236,12 @@
   ],
   "correta": 0,
   "explicacao": "Revolta da Vacina ocorreu em 1904.",
-  "imagem": "imagens/POL-q43071.png"
+  "imagem": "imagens/POL-q43071.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43072",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil República",
   "concursos": [
    "pm"
@@ -4984,11 +5255,12 @@
    "Fim da Guerra de Canudos"
   ],
   "correta": 1,
-  "explicacao": "A descrição refere-se a: Revolta da Vacina (1904)."
+  "explicacao": "A descrição refere-se a: Revolta da Vacina (1904).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43073",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil República",
   "concursos": [
    "pm"
@@ -5002,11 +5274,12 @@
    "1885"
   ],
   "correta": 2,
-  "explicacao": "Revolta da Chibata ocorreu em 1910."
+  "explicacao": "Revolta da Chibata ocorreu em 1910.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43074",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil República",
   "concursos": [
    "pm"
@@ -5021,11 +5294,12 @@
   ],
   "correta": 3,
   "explicacao": "A descrição refere-se a: Revolta da Chibata (1910).",
-  "imagem": "imagens/POL-q43074.png"
+  "imagem": "imagens/POL-q43074.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43075",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil República",
   "concursos": [
    "pm"
@@ -5039,11 +5313,12 @@
    "1922"
   ],
   "correta": 4,
-  "explicacao": "Semana de Arte Moderna ocorreu em 1922."
+  "explicacao": "Semana de Arte Moderna ocorreu em 1922.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43076",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil República",
   "concursos": [
    "pm"
@@ -5057,11 +5332,12 @@
    "Inconfidência Mineira"
   ],
   "correta": 0,
-  "explicacao": "A descrição refere-se a: Semana de Arte Moderna (1922)."
+  "explicacao": "A descrição refere-se a: Semana de Arte Moderna (1922).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43077",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Era Vargas",
   "concursos": [
    "pm"
@@ -5076,11 +5352,12 @@
   ],
   "correta": 1,
   "explicacao": "Revolução de 1930 ocorreu em 1930.",
-  "imagem": "imagens/POL-q43077.png"
+  "imagem": "imagens/POL-q43077.png",
+  "termos": "A Era Vargas História do Brasil"
  },
  {
   "id": "q43078",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Era Vargas",
   "concursos": [
    "pm"
@@ -5094,11 +5371,12 @@
    "Lei dos Sexagenários"
   ],
   "correta": 2,
-  "explicacao": "A descrição refere-se a: Revolução de 1930 (1930)."
+  "explicacao": "A descrição refere-se a: Revolução de 1930 (1930).",
+  "termos": "A Era Vargas História do Brasil"
  },
  {
   "id": "q43079",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Era Vargas",
   "concursos": [
    "pm"
@@ -5112,11 +5390,12 @@
    "1530"
   ],
   "correta": 3,
-  "explicacao": "Revolução Constitucionalista ocorreu em 1932."
+  "explicacao": "Revolução Constitucionalista ocorreu em 1932.",
+  "termos": "A Era Vargas História do Brasil"
  },
  {
   "id": "q43080",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Era Vargas",
   "concursos": [
    "pm"
@@ -5131,11 +5410,12 @@
   ],
   "correta": 4,
   "explicacao": "A descrição refere-se a: Revolução Constitucionalista (1932).",
-  "imagem": "imagens/POL-q43080.png"
+  "imagem": "imagens/POL-q43080.png",
+  "termos": "A Era Vargas História do Brasil"
  },
  {
   "id": "q43081",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Era Vargas",
   "concursos": [
    "pm"
@@ -5149,11 +5429,12 @@
    "1994"
   ],
   "correta": 0,
-  "explicacao": "Estado Novo ocorreu em 1937."
+  "explicacao": "Estado Novo ocorreu em 1937.",
+  "termos": "A Era Vargas História do Brasil"
  },
  {
   "id": "q43082",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Era Vargas",
   "concursos": [
    "pm"
@@ -5167,11 +5448,12 @@
    "Início da Guerra do Paraguai"
   ],
   "correta": 1,
-  "explicacao": "A descrição refere-se a: Estado Novo (1937)."
+  "explicacao": "A descrição refere-se a: Estado Novo (1937).",
+  "termos": "A Era Vargas História do Brasil"
  },
  {
   "id": "q43083",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil República",
   "concursos": [
    "pm"
@@ -5186,11 +5468,12 @@
   ],
   "correta": 2,
   "explicacao": "Inauguração de Brasília ocorreu em 1960.",
-  "imagem": "imagens/POL-q43083.png"
+  "imagem": "imagens/POL-q43083.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43084",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil República",
   "concursos": [
    "pm"
@@ -5204,11 +5487,12 @@
    "Chegada dos portugueses ao Brasil"
   ],
   "correta": 3,
-  "explicacao": "A descrição refere-se a: Inauguração de Brasília (1960)."
+  "explicacao": "A descrição refere-se a: Inauguração de Brasília (1960).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43085",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Regime militar",
   "concursos": [
    "pm"
@@ -5222,11 +5506,12 @@
    "1964"
   ],
   "correta": 4,
-  "explicacao": "Golpe militar ocorreu em 1964."
+  "explicacao": "Golpe militar ocorreu em 1964.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43086",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Regime militar",
   "concursos": [
    "pm"
@@ -5241,11 +5526,12 @@
   ],
   "correta": 0,
   "explicacao": "A descrição refere-se a: Golpe militar (1964).",
-  "imagem": "imagens/POL-q43086.png"
+  "imagem": "imagens/POL-q43086.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43087",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Redemocratização",
   "concursos": [
    "pm"
@@ -5259,11 +5545,12 @@
    "1897"
   ],
   "correta": 1,
-  "explicacao": "Constituição Cidadã ocorreu em 1988."
+  "explicacao": "Constituição Cidadã ocorreu em 1988.",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43088",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Redemocratização",
   "concursos": [
    "pm"
@@ -5277,11 +5564,12 @@
    "Abolição da escravatura"
   ],
   "correta": 2,
-  "explicacao": "A descrição refere-se a: Constituição Cidadã (1988)."
+  "explicacao": "A descrição refere-se a: Constituição Cidadã (1988).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43089",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil contemporâneo",
   "concursos": [
    "pm"
@@ -5296,11 +5584,12 @@
   ],
   "correta": 3,
   "explicacao": "Plano Real ocorreu em 1994.",
-  "imagem": "imagens/POL-q43089.png"
+  "imagem": "imagens/POL-q43089.png",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43090",
-  "materia": "História do Brasil",
+  "materia": "História",
   "assunto": "Brasil contemporâneo",
   "concursos": [
    "pm"
@@ -5314,11 +5603,12 @@
    "Plano Real"
   ],
   "correta": 4,
-  "explicacao": "A descrição refere-se a: Plano Real (1994)."
+  "explicacao": "A descrição refere-se a: Plano Real (1994).",
+  "termos": "História do Brasil"
  },
  {
   "id": "q43091",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5332,11 +5622,12 @@
    "Brasília"
   ],
   "correta": 0,
-  "explicacao": "A capital é Rio Branco."
+  "explicacao": "A capital é Rio Branco.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43092",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5351,11 +5642,12 @@
   ],
   "correta": 1,
   "explicacao": "A capital é Macapá.",
-  "imagem": "imagens/POL-q43092.png"
+  "imagem": "imagens/POL-q43092.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43093",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5369,11 +5661,12 @@
    "São Paulo"
   ],
   "correta": 2,
-  "explicacao": "A capital é Manaus."
+  "explicacao": "A capital é Manaus.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43094",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5387,11 +5680,12 @@
    "Manaus"
   ],
   "correta": 3,
-  "explicacao": "A capital é Belém."
+  "explicacao": "A capital é Belém.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43095",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5406,11 +5700,12 @@
   ],
   "correta": 4,
   "explicacao": "A capital é Porto Velho.",
-  "imagem": "imagens/POL-q43095.png"
+  "imagem": "imagens/POL-q43095.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43096",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5424,11 +5719,12 @@
    "Rio de Janeiro"
   ],
   "correta": 0,
-  "explicacao": "A capital é Boa Vista."
+  "explicacao": "A capital é Boa Vista.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43097",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5442,11 +5738,12 @@
    "Vitória"
   ],
   "correta": 1,
-  "explicacao": "A capital é Palmas."
+  "explicacao": "A capital é Palmas.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43098",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5461,11 +5758,12 @@
   ],
   "correta": 2,
   "explicacao": "A capital é Maceió.",
-  "imagem": "imagens/POL-q43098.png"
+  "imagem": "imagens/POL-q43098.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43099",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5479,11 +5777,12 @@
    "São Luís"
   ],
   "correta": 3,
-  "explicacao": "A capital é Salvador."
+  "explicacao": "A capital é Salvador.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43100",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5497,11 +5796,12 @@
    "Fortaleza"
   ],
   "correta": 4,
-  "explicacao": "A capital é Fortaleza."
+  "explicacao": "A capital é Fortaleza.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43101",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5516,11 +5816,12 @@
   ],
   "correta": 0,
   "explicacao": "A capital é São Luís.",
-  "imagem": "imagens/POL-q43101.png"
+  "imagem": "imagens/POL-q43101.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43102",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5534,11 +5835,12 @@
    "Belo Horizonte"
   ],
   "correta": 1,
-  "explicacao": "A capital é João Pessoa."
+  "explicacao": "A capital é João Pessoa.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43103",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5552,11 +5854,12 @@
    "Porto Alegre"
   ],
   "correta": 2,
-  "explicacao": "A capital é Recife."
+  "explicacao": "A capital é Recife.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43104",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5571,11 +5874,12 @@
   ],
   "correta": 3,
   "explicacao": "A capital é Teresina.",
-  "imagem": "imagens/POL-q43104.png"
+  "imagem": "imagens/POL-q43104.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43105",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5589,11 +5893,12 @@
    "Natal"
   ],
   "correta": 4,
-  "explicacao": "A capital é Natal."
+  "explicacao": "A capital é Natal.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43106",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5607,11 +5912,12 @@
    "Belo Horizonte"
   ],
   "correta": 0,
-  "explicacao": "A capital é Aracaju."
+  "explicacao": "A capital é Aracaju.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43107",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5626,11 +5932,12 @@
   ],
   "correta": 1,
   "explicacao": "A capital é Brasília.",
-  "imagem": "imagens/POL-q43107.png"
+  "imagem": "imagens/POL-q43107.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43108",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5644,11 +5951,12 @@
    "Boa Vista"
   ],
   "correta": 2,
-  "explicacao": "A capital é Goiânia."
+  "explicacao": "A capital é Goiânia.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43109",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5662,11 +5970,12 @@
    "Macapá"
   ],
   "correta": 3,
-  "explicacao": "A capital é Cuiabá."
+  "explicacao": "A capital é Cuiabá.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43110",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5681,11 +5990,12 @@
   ],
   "correta": 4,
   "explicacao": "A capital é Campo Grande.",
-  "imagem": "imagens/POL-q43110.png"
+  "imagem": "imagens/POL-q43110.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43111",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5699,11 +6009,12 @@
    "Rio de Janeiro"
   ],
   "correta": 0,
-  "explicacao": "A capital é Vitória."
+  "explicacao": "A capital é Vitória.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43112",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5717,11 +6028,12 @@
    "Boa Vista"
   ],
   "correta": 1,
-  "explicacao": "A capital é Belo Horizonte."
+  "explicacao": "A capital é Belo Horizonte.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43113",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5736,11 +6048,12 @@
   ],
   "correta": 2,
   "explicacao": "A capital é Rio de Janeiro.",
-  "imagem": "imagens/POL-q43113.png"
+  "imagem": "imagens/POL-q43113.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43114",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5754,11 +6067,12 @@
    "Belo Horizonte"
   ],
   "correta": 3,
-  "explicacao": "A capital é São Paulo."
+  "explicacao": "A capital é São Paulo.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43115",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5772,11 +6086,12 @@
    "Curitiba"
   ],
   "correta": 4,
-  "explicacao": "A capital é Curitiba."
+  "explicacao": "A capital é Curitiba.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43116",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5791,11 +6106,12 @@
   ],
   "correta": 0,
   "explicacao": "A capital é Porto Alegre.",
-  "imagem": "imagens/POL-q43116.png"
+  "imagem": "imagens/POL-q43116.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43117",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Estados e capitais",
   "concursos": [
    "pm"
@@ -5809,11 +6125,12 @@
    "Boa Vista"
   ],
   "correta": 1,
-  "explicacao": "A capital é Florianópolis."
+  "explicacao": "A capital é Florianópolis.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43118",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -5827,11 +6144,12 @@
    "Sul"
   ],
   "correta": 2,
-  "explicacao": "Acre pertence à região Norte."
+  "explicacao": "Acre pertence à região Norte.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43119",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -5846,11 +6164,12 @@
   ],
   "correta": 3,
   "explicacao": "Amapá pertence à região Norte.",
-  "imagem": "imagens/POL-q43119.png"
+  "imagem": "imagens/POL-q43119.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43120",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -5864,11 +6183,12 @@
    "Norte"
   ],
   "correta": 4,
-  "explicacao": "Amazonas pertence à região Norte."
+  "explicacao": "Amazonas pertence à região Norte.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43121",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -5882,11 +6202,12 @@
    "Sul"
   ],
   "correta": 0,
-  "explicacao": "Pará pertence à região Norte."
+  "explicacao": "Pará pertence à região Norte.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43122",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -5901,11 +6222,12 @@
   ],
   "correta": 1,
   "explicacao": "Rondônia pertence à região Norte.",
-  "imagem": "imagens/POL-q43122.png"
+  "imagem": "imagens/POL-q43122.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43123",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -5919,11 +6241,12 @@
    "Sul"
   ],
   "correta": 2,
-  "explicacao": "Roraima pertence à região Norte."
+  "explicacao": "Roraima pertence à região Norte.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43124",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -5937,11 +6260,12 @@
    "Sul"
   ],
   "correta": 3,
-  "explicacao": "Tocantins pertence à região Norte."
+  "explicacao": "Tocantins pertence à região Norte.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43125",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -5956,11 +6280,12 @@
   ],
   "correta": 4,
   "explicacao": "Alagoas pertence à região Nordeste.",
-  "imagem": "imagens/POL-q43125.png"
+  "imagem": "imagens/POL-q43125.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43126",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -5974,11 +6299,12 @@
    "Sul"
   ],
   "correta": 0,
-  "explicacao": "Bahia pertence à região Nordeste."
+  "explicacao": "Bahia pertence à região Nordeste.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43127",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -5992,11 +6318,12 @@
    "Sul"
   ],
   "correta": 1,
-  "explicacao": "Ceará pertence à região Nordeste."
+  "explicacao": "Ceará pertence à região Nordeste.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43128",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6011,11 +6338,12 @@
   ],
   "correta": 2,
   "explicacao": "Maranhão pertence à região Nordeste.",
-  "imagem": "imagens/POL-q43128.png"
+  "imagem": "imagens/POL-q43128.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43129",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6029,11 +6357,12 @@
    "Sul"
   ],
   "correta": 3,
-  "explicacao": "Paraíba pertence à região Nordeste."
+  "explicacao": "Paraíba pertence à região Nordeste.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43130",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6047,11 +6376,12 @@
    "Nordeste"
   ],
   "correta": 4,
-  "explicacao": "Pernambuco pertence à região Nordeste."
+  "explicacao": "Pernambuco pertence à região Nordeste.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43131",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6066,11 +6396,12 @@
   ],
   "correta": 0,
   "explicacao": "Piauí pertence à região Nordeste.",
-  "imagem": "imagens/POL-q43131.png"
+  "imagem": "imagens/POL-q43131.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43132",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6084,11 +6415,12 @@
    "Sul"
   ],
   "correta": 1,
-  "explicacao": "Rio Grande do Norte pertence à região Nordeste."
+  "explicacao": "Rio Grande do Norte pertence à região Nordeste.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43133",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6102,11 +6434,12 @@
    "Sul"
   ],
   "correta": 2,
-  "explicacao": "Sergipe pertence à região Nordeste."
+  "explicacao": "Sergipe pertence à região Nordeste.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43134",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6121,11 +6454,12 @@
   ],
   "correta": 3,
   "explicacao": "Distrito Federal pertence à região Centro-Oeste.",
-  "imagem": "imagens/POL-q43134.png"
+  "imagem": "imagens/POL-q43134.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43135",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6139,11 +6473,12 @@
    "Centro-Oeste"
   ],
   "correta": 4,
-  "explicacao": "Goiás pertence à região Centro-Oeste."
+  "explicacao": "Goiás pertence à região Centro-Oeste.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43136",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6157,11 +6492,12 @@
    "Sul"
   ],
   "correta": 0,
-  "explicacao": "Mato Grosso pertence à região Centro-Oeste."
+  "explicacao": "Mato Grosso pertence à região Centro-Oeste.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43137",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6176,11 +6512,12 @@
   ],
   "correta": 1,
   "explicacao": "Mato Grosso do Sul pertence à região Centro-Oeste.",
-  "imagem": "imagens/POL-q43137.png"
+  "imagem": "imagens/POL-q43137.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43138",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6194,11 +6531,12 @@
    "Sul"
   ],
   "correta": 2,
-  "explicacao": "Espírito Santo pertence à região Sudeste."
+  "explicacao": "Espírito Santo pertence à região Sudeste.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43139",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6212,11 +6550,12 @@
    "Sul"
   ],
   "correta": 3,
-  "explicacao": "Minas Gerais pertence à região Sudeste."
+  "explicacao": "Minas Gerais pertence à região Sudeste.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43140",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6231,11 +6570,12 @@
   ],
   "correta": 4,
   "explicacao": "Rio de Janeiro pertence à região Sudeste.",
-  "imagem": "imagens/POL-q43140.png"
+  "imagem": "imagens/POL-q43140.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43141",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6249,11 +6589,12 @@
    "Sul"
   ],
   "correta": 0,
-  "explicacao": "São Paulo pertence à região Sudeste."
+  "explicacao": "São Paulo pertence à região Sudeste.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43142",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6267,11 +6608,12 @@
    "Sudeste"
   ],
   "correta": 1,
-  "explicacao": "Paraná pertence à região Sul."
+  "explicacao": "Paraná pertence à região Sul.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43143",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6286,11 +6628,12 @@
   ],
   "correta": 2,
   "explicacao": "Rio Grande do Sul pertence à região Sul.",
-  "imagem": "imagens/POL-q43143.png"
+  "imagem": "imagens/POL-q43143.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43144",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Regiões brasileiras",
   "concursos": [
    "pm"
@@ -6304,11 +6647,12 @@
    "Sudeste"
   ],
   "correta": 3,
-  "explicacao": "Santa Catarina pertence à região Sul."
+  "explicacao": "Santa Catarina pertence à região Sul.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43145",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Biomas",
   "concursos": [
    "pm"
@@ -6322,11 +6666,12 @@
    "Bioma Amazônia"
   ],
   "correta": 4,
-  "explicacao": "A caracterização apresentada descreve bioma amazônia."
+  "explicacao": "A caracterização apresentada descreve bioma amazônia.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43146",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Biomas",
   "concursos": [
    "pm"
@@ -6341,11 +6686,12 @@
   ],
   "correta": 0,
   "explicacao": "Bioma Amazônia: maior bioma brasileiro, de floresta equatorial úmida, predominante na Região Norte",
-  "imagem": "imagens/POL-q43146.png"
+  "imagem": "imagens/POL-q43146.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43147",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Biomas",
   "concursos": [
    "pm"
@@ -6359,11 +6705,12 @@
    "Bioma Amazônia"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve bioma cerrado."
+  "explicacao": "A caracterização apresentada descreve bioma cerrado.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43148",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Biomas",
   "concursos": [
    "pm"
@@ -6377,11 +6724,12 @@
    "Bioma de campos naturais predominante no Rio Grande do Sul"
   ],
   "correta": 2,
-  "explicacao": "Bioma Cerrado: bioma de savana do Brasil Central, com árvores retorcidas e estação seca bem definida"
+  "explicacao": "Bioma Cerrado: bioma de savana do Brasil Central, com árvores retorcidas e estação seca bem definida",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43149",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Biomas",
   "concursos": [
    "pm"
@@ -6396,11 +6744,12 @@
   ],
   "correta": 3,
   "explicacao": "A caracterização apresentada descreve bioma caatinga.",
-  "imagem": "imagens/POL-q43149.png"
+  "imagem": "imagens/POL-q43149.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43150",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Biomas",
   "concursos": [
    "pm"
@@ -6414,11 +6763,12 @@
    "Bioma exclusivamente brasileiro, de vegetação adaptada ao clima semiárido do Nordeste"
   ],
   "correta": 4,
-  "explicacao": "Bioma Caatinga: bioma exclusivamente brasileiro, de vegetação adaptada ao clima semiárido do Nordeste"
+  "explicacao": "Bioma Caatinga: bioma exclusivamente brasileiro, de vegetação adaptada ao clima semiárido do Nordeste",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43151",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Biomas",
   "concursos": [
    "pm"
@@ -6432,11 +6782,12 @@
    "Bioma Amazônia"
   ],
   "correta": 0,
-  "explicacao": "A caracterização apresentada descreve bioma mata atlântica."
+  "explicacao": "A caracterização apresentada descreve bioma mata atlântica.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43152",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Biomas",
   "concursos": [
    "pm"
@@ -6451,11 +6802,12 @@
   ],
   "correta": 1,
   "explicacao": "Bioma Mata Atlântica: bioma florestal do litoral brasileiro, hoje muito reduzido e com alta biodiversidade",
-  "imagem": "imagens/POL-q43152.png"
+  "imagem": "imagens/POL-q43152.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43153",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Biomas",
   "concursos": [
    "pm"
@@ -6469,11 +6821,12 @@
    "Bioma Mata Atlântica"
   ],
   "correta": 2,
-  "explicacao": "A caracterização apresentada descreve bioma pampa."
+  "explicacao": "A caracterização apresentada descreve bioma pampa.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43154",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Biomas",
   "concursos": [
    "pm"
@@ -6487,11 +6840,12 @@
    "Clima quente e seco, com chuvas escassas e irregulares, típico do sertão nordestino"
   ],
   "correta": 3,
-  "explicacao": "Bioma Pampa: bioma de campos naturais predominante no Rio Grande do Sul"
+  "explicacao": "Bioma Pampa: bioma de campos naturais predominante no Rio Grande do Sul",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43155",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Biomas",
   "concursos": [
    "pm"
@@ -6506,11 +6860,12 @@
   ],
   "correta": 4,
   "explicacao": "A caracterização apresentada descreve bioma pantanal.",
-  "imagem": "imagens/POL-q43155.png"
+  "imagem": "imagens/POL-q43155.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43156",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Biomas",
   "concursos": [
    "pm"
@@ -6524,11 +6879,12 @@
    "Clima quente e seco, com chuvas escassas e irregulares, típico do sertão nordestino"
   ],
   "correta": 0,
-  "explicacao": "Bioma Pantanal: maior planície alagável do mundo, localizada principalmente em Mato Grosso e Mato Grosso do Sul"
+  "explicacao": "Bioma Pantanal: maior planície alagável do mundo, localizada principalmente em Mato Grosso e Mato Grosso do Sul",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43157",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Climas",
   "concursos": [
    "pm"
@@ -6542,11 +6898,12 @@
    "Bioma Caatinga"
   ],
   "correta": 1,
-  "explicacao": "A caracterização apresentada descreve clima equatorial."
+  "explicacao": "A caracterização apresentada descreve clima equatorial.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43158",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Climas",
   "concursos": [
    "pm"
@@ -6561,11 +6918,12 @@
   ],
   "correta": 2,
   "explicacao": "Clima equatorial: clima quente e úmido, com chuvas abundantes o ano todo, típico da Amazônia",
-  "imagem": "imagens/POL-q43158.png"
+  "imagem": "imagens/POL-q43158.png",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43159",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Climas",
   "concursos": [
    "pm"
@@ -6579,11 +6937,12 @@
    "Bioma Mata Atlântica"
   ],
   "correta": 3,
-  "explicacao": "A caracterização apresentada descreve clima semiárido."
+  "explicacao": "A caracterização apresentada descreve clima semiárido.",
+  "termos": "Geografia do Brasil Geopolítica"
  },
  {
   "id": "q43160",
-  "materia": "Geografia do Brasil",
+  "materia": "Geografia",
   "assunto": "Climas",
   "concursos": [
    "pm"
@@ -6597,6 +6956,7 @@
    "Clima quente e seco, com chuvas escassas e irregulares, típico do sertão nordestino"
   ],
   "correta": 4,
-  "explicacao": "Clima semiárido: clima quente e seco, com chuvas escassas e irregulares, típico do sertão nordestino"
+  "explicacao": "Clima semiárido: clima quente e seco, com chuvas escassas e irregulares, típico do sertão nordestino",
+  "termos": "Geografia do Brasil Geopolítica"
  }
 ]

@@ -1,17 +1,5 @@
 [
   {
-    "id": "demo-geral",
-    "nome": "Simulado: conhecimentos gerais",
-    "banca": "Exemplo",
-    "arquivo": "questoes/demo-geral.json"
-  },
-  {
-    "id": "demo-censo",
-    "nome": "Simulado: IBGE",
-    "banca": "Exemplo",
-    "arquivo": "questoes/demo-censo.json"
-  },
-  {
     "id": "esa",
     "nome": "ESA - Área Geral, Saúde e Música",
     "banca": "ESA",
@@ -232,5 +220,71 @@
     "nome": "CBC - Corpo de Bombeiros Civil",
     "banca": "CBC",
     "arquivo": "questoes/cbc.json"
+  },
+  {
+    "id": "bb",
+    "nome": "BB - Banco do Brasil",
+    "banca": "BB",
+    "arquivo": "questoes/bb.json"
+  },
+  {
+    "id": "caixa",
+    "nome": "Caixa - Caixa Econômica Federal",
+    "banca": "Caixa",
+    "arquivo": "questoes/caixa.json"
+  },
+  {
+    "id": "bacen",
+    "nome": "Bacen - Banco Central do Brasil",
+    "banca": "Bacen",
+    "arquivo": "questoes/bacen.json"
+  },
+  {
+    "id": "bnb",
+    "nome": "BNB - Banco do Nordeste",
+    "banca": "BNB",
+    "arquivo": "questoes/bnb.json"
+  },
+  {
+    "id": "basa",
+    "nome": "BASA - Banco da Amazônia",
+    "banca": "BASA",
+    "arquivo": "questoes/basa.json"
+  },
+  {
+    "id": "petrobras",
+    "nome": "Petrobras - Petróleo Brasileiro S.A.",
+    "banca": "Petrobras",
+    "arquivo": "questoes/petrobras.json"
+  },
+  {
+    "id": "transpetro",
+    "nome": "Transpetro - Petrobras Transporte S.A.",
+    "banca": "Transpetro",
+    "arquivo": "questoes/transpetro.json"
+  },
+  {
+    "id": "eletrobras",
+    "nome": "Eletrobras - Centrais Elétricas Brasileiras",
+    "banca": "Eletrobras",
+    "arquivo": "questoes/eletrobras.json"
+  },
+  {
+    "id": "ibge",
+    "nome": "IBGE - Instituto Brasileiro de Geografia e Estatística",
+    "banca": "IBGE",
+    "arquivo": "questoes/ibge.json"
+  },
+  {
+    "id": "inss",
+    "nome": "INSS - Instituto Nacional do Seguro Social",
+    "banca": "INSS",
+    "arquivo": "questoes/inss.json"
+  },
+  {
+    "id": "correios",
+    "nome": "Correios - Empresa Brasileira de Correios e Telégrafos",
+    "banca": "Correios",
+    "arquivo": "questoes/correios.json"
   }
 ]

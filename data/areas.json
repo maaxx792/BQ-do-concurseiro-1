@@ -1,5 +1,15 @@
 [
  {
+  "id": "administrativa",
+  "nome": "Administrativa e Previdenciária",
+  "capa": "capas/administrativa.jpg",
+  "concursos": [
+   "correios",
+   "ibge",
+   "inss"
+  ]
+ },
+ {
   "id": "fiscal",
   "nome": "Área Fiscal",
   "capa": "capas/fiscal.jpg",
@@ -24,6 +34,18 @@
    "tre",
    "trf",
    "trt"
+  ]
+ },
+ {
+  "id": "bancarios",
+  "nome": "Bancários",
+  "capa": "capas/bancarios.jpg",
+  "concursos": [
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa"
   ]
  },
  {
@@ -81,12 +103,13 @@
   ]
  },
  {
-  "id": "simulados",
-  "nome": "Simulados",
-  "capa": "capas/simulados.jpg",
+  "id": "petroleo-energia",
+  "nome": "Petróleo e Energia",
+  "capa": "capas/petroleo-energia.jpg",
   "concursos": [
-   "demo-geral",
-   "demo-censo"
+   "eletrobras",
+   "petrobras",
+   "transpetro"
   ]
  }
 ]

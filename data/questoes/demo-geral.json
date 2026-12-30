@@ -1,6 +1,0 @@
-[
- {"id":"g1","materia":"Português","enunciado":"Em qual frase o uso da crase está correto?","alternativas":["Vou à escola.","Comecei à estudar.","Andamos à pé.","Entreguei à ele."],"correta":0,"explicacao":"O verbo ir pede a preposição “a” e “escola” aceita o artigo “a”."},
- {"id":"g2","materia":"Matemática","enunciado":"Quanto é 30% de 250?","alternativas":["65","70","75","80"],"correta":2,"explicacao":"250 × 0,30 = 75."},
- {"id":"g3","materia":"Direito Constitucional","enunciado":"São Poderes da União, segundo o art. 2º da Constituição:","alternativas":["Legislativo e Executivo","Legislativo, Executivo e Judiciário","Executivo, Judiciário e Ministério Público","Legislativo, Judiciário e Moderador"],"correta":1,"explicacao":"Os três Poderes são independentes e harmônicos entre si."},
- {"id":"g4","materia":"Informática","enunciado":"No Windows, qual atalho normalmente desfaz a última ação?","alternativas":["Ctrl+Y","Ctrl+X","Ctrl+Z","Ctrl+D"],"correta":2,"explicacao":"Ctrl+Z desfaz."}
-]

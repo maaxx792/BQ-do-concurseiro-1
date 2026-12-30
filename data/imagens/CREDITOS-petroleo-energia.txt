@@ -1,0 +1,1 @@
+Imagens PET-q*.png: esquemas autorais gerados por script (PIL) para o BQ do Concurseiro, fundo branco, sem material de terceiros.

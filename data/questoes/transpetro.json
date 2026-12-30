@@ -1,1 +1,6602 @@
-[]
+[
+ {
+  "id": "q47501",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em um oleoduto, a função principal das estações de bombeamento intermediárias é:",
+  "alternativas": [
+   "Repor a energia de pressão perdida por atrito ao longo do trecho",
+   "Resfriar o produto até a temperatura ambiente",
+   "Separar água e sedimentos do óleo",
+   "Converter o óleo em derivados mais leves",
+   "Armazenar todo o volume transportado"
+  ],
+  "correta": 0,
+  "explicacao": "O atrito reduz a pressão ao longo do duto; as estações intermediárias restauram a energia para manter o escoamento.",
+  "imagem": "imagens/PET-q47501.png"
+ },
+ {
+  "id": "q47502",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um gasoduto difere de um oleoduto, quanto ao fluido transportado, porque o gás natural:",
+  "alternativas": [
+   "Não sofre perda de carga por atrito",
+   "É compressível, e sua densidade varia sensivelmente com a pressão",
+   "Dispensa compressores em longas distâncias",
+   "Só pode ser transportado liquefeito",
+   "É incompressível em qualquer condição"
+  ],
+  "correta": 1,
+  "explicacao": "Gases são compressíveis; por isso usam-se estações de compressão e o controle de pressão é central no gasoduto."
+ },
+ {
+  "id": "q47503",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A faixa de servidão (faixa de dutos) é a área ao longo do traçado destinada a:",
+  "alternativas": [
+   "Estacionamento permanente de veículos pesados",
+   "Depósito de materiais inflamáveis",
+   "Permitir acesso, inspeção e manutenção, com restrições de ocupação sobre o duto",
+   "Plantio irrestrito de árvores de grande porte",
+   "Construção de moradias sobre a tubulação"
+  ],
+  "correta": 2,
+  "explicacao": "A faixa garante acesso operacional e segurança, restringindo construções e escavações não autorizadas."
+ },
+ {
+  "id": "q47504",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O 'pig' (dispositivo de passagem interna) em dutos é utilizado, entre outras finalidades, para:",
+  "alternativas": [
+   "Elevar o ponto de fulgor do combustível",
+   "Aumentar a viscosidade do produto",
+   "Substituir as válvulas de bloqueio",
+   "Limpeza interna e inspeção da integridade da parede do tubo",
+   "Medir a temperatura ambiente externa"
+  ],
+  "correta": 3,
+  "explicacao": "Pigs de limpeza removem depósitos e pigs instrumentados detectam perda de espessura, trincas e deformações.",
+  "imagem": "imagens/PET-q47504.png"
+ },
+ {
+  "id": "q47505",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "As válvulas de bloqueio em um duto têm como função principal:",
+  "alternativas": [
+   "Regular finamente a vazão de forma contínua",
+   "Aquecer o produto em trechos frios",
+   "Filtrar partículas sólidas do fluido",
+   "Medir a densidade do produto",
+   "Isolar trechos para manutenção ou em emergência, interrompendo o fluxo"
+  ],
+  "correta": 4,
+  "explicacao": "Válvulas de bloqueio (ex.: esfera) isolam segmentos; a regulagem fina é função de válvulas de controle."
+ },
+ {
+  "id": "q47506",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A perda de carga em um trecho de duto aumenta quando, mantidas as demais condições:",
+  "alternativas": [
+   "Aumenta a vazão escoada",
+   "Aumenta o diâmetro interno",
+   "Diminui a rugosidade da parede",
+   "Reduz-se a viscosidade do fluido",
+   "Diminui o comprimento do trecho"
+  ],
+  "correta": 0,
+  "explicacao": "A perda de carga cresce com a velocidade/vazão e com comprimento e rugosidade, e cai com maior diâmetro."
+ },
+ {
+  "id": "q47507",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em escoamento em dutos, o regime turbulento caracteriza-se por:",
+  "alternativas": [
+   "Ausência total de atrito com a parede",
+   "Movimento desordenado do fluido, com mistura intensa entre camadas",
+   "Pressão constante em qualquer ponto",
+   "Camadas deslizando sem qualquer mistura",
+   "Velocidade nula em toda a seção"
+  ],
+  "correta": 1,
+  "explicacao": "No regime turbulento há flutuações e mistura; no laminar, as camadas escoam de forma ordenada.",
+  "imagem": "imagens/PET-q47507.png"
+ },
+ {
+  "id": "q47508",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O número de Reynolds em um escoamento relaciona, essencialmente:",
+  "alternativas": [
+   "Tensão e deformação do aço",
+   "Pressão e temperatura do fluido",
+   "Forças de inércia e forças viscosas do fluido",
+   "Massa e volume do tubo",
+   "Calor e trabalho no sistema"
+  ],
+  "correta": 2,
+  "explicacao": "Re = ρvD/μ compara inércia e viscosidade e indica o regime de escoamento."
+ },
+ {
+  "id": "q47509",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A proteção catódica de um duto enterrado tem por objetivo:",
+  "alternativas": [
+   "Aumentar a pressão interna de operação",
+   "Impedir a formação de depósitos internos",
+   "Elevar a temperatura do produto",
+   "Reduzir a corrosão externa do aço, tornando-o o cátodo da célula eletroquímica",
+   "Substituir o revestimento anticorrosivo em todos os casos"
+  ],
+  "correta": 3,
+  "explicacao": "A proteção catódica complementa o revestimento, fornecendo corrente que suprime a corrosão do aço."
+ },
+ {
+  "id": "q47510",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O revestimento externo aplicado aos tubos de um duto enterrado serve principalmente para:",
+  "alternativas": [
+   "Reduzir a velocidade do fluido",
+   "Elevar a viscosidade do produto",
+   "Dispensar qualquer inspeção futura",
+   "Aumentar o diâmetro interno útil",
+   "Isolar o aço do meio corrosivo do solo"
+  ],
+  "correta": 4,
+  "explicacao": "O revestimento é a primeira barreira contra a corrosão externa; defeitos nele concentram a proteção catódica.",
+  "imagem": "imagens/PET-q47510.png"
+ },
+ {
+  "id": "q47511",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um vazamento em duto pode ser detectado por sistema de balanço de massa quando:",
+  "alternativas": [
+   "O volume que entra no trecho difere, além da tolerância, do que sai e do inventário",
+   "O produto muda de cor no tanque",
+   "A vazão é exatamente a programada",
+   "A temperatura ambiente sobe ao meio-dia",
+   "A pressão atmosférica varia ligeiramente"
+  ],
+  "correta": 0,
+  "explicacao": "Diferenças persistentes entre entrada, saída e variação de inventário indicam perda no trecho monitorado."
+ },
+ {
+  "id": "q47512",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A pressão máxima de operação admissível de um duto é limitada, entre outros fatores, por:",
+  "alternativas": [
+   "Distância até a cidade mais próxima",
+   "Espessura da parede, material do tubo e condições de projeto do trecho",
+   "Cor da pintura externa do tubo",
+   "Horário de operação da estação",
+   "Nome comercial do produto"
+  ],
+  "correta": 1,
+  "explicacao": "A pressão admissível decorre do projeto mecânico (material, espessura, diâmetro) e da integridade do trecho."
+ },
+ {
+  "id": "q47513",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em um poliduto, transportam-se produtos diferentes em sequência; a interface entre dois produtos é chamada de:",
+  "alternativas": [
+   "Emulsão estável permanente",
+   "Ponto de orvalho",
+   "Interface ou 'interfaceamento', cujo volume pode ser desviado para retrabalho",
+   "Zona de cavitação",
+   "Camada limite"
+  ],
+  "correta": 2,
+  "explicacao": "No poliduto, a zona de mistura entre bateladas é a interface, normalmente segregada ao chegar ao destino.",
+  "imagem": "imagens/PET-q47513.png"
+ },
+ {
+  "id": "q47514",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A batelada (batch) em operação dutoviária corresponde a:",
+  "alternativas": [
+   "O relatório diário de manutenção",
+   "A espessura mínima da parede do tubo",
+   "O tempo de parada programada",
+   "Um volume definido de um produto enviado em sequência no duto",
+   "O conjunto de válvulas de uma estação"
+  ],
+  "correta": 3,
+  "explicacao": "Bateladas permitem transportar produtos distintos no mesmo duto, em volumes programados."
+ },
+ {
+  "id": "q47515",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Aquecedores em oleodutos de óleo viscoso são empregados para:",
+  "alternativas": [
+   "Eliminar a necessidade de bombas",
+   "Elevar o teor de enxofre",
+   "Aumentar a densidade do óleo",
+   "Solidificar o produto no tubo",
+   "Reduzir a viscosidade e facilitar o escoamento"
+  ],
+  "correta": 4,
+  "explicacao": "Óleos pesados escoam melhor aquecidos, pois a viscosidade cai com a temperatura."
+ },
+ {
+  "id": "q47516",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O golpe de aríete em uma tubulação está associado a:",
+  "alternativas": [
+   "Variação brusca de velocidade do fluido, gerando onda de pressão",
+   "Variação sazonal da demanda",
+   "Aquecimento lento e uniforme do tubo",
+   "Pintura externa descascando",
+   "Ruído de pássaros sobre a faixa"
+  ],
+  "correta": 0,
+  "explicacao": "Fechamentos rápidos de válvula geram transientes de pressão (golpe de aríete) que podem danificar o duto.",
+  "imagem": "imagens/PET-q47516.png"
+ },
+ {
+  "id": "q47517",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Para mitigar transientes de pressão ao fechar uma válvula de bloqueio, recomenda-se:",
+  "alternativas": [
+   "Fechamento instantâneo sempre que possível",
+   "Fechamento em tempo controlado, conforme o projeto do sistema",
+   "Abertura simultânea de todas as válvulas",
+   "Elevação prévia da vazão ao máximo",
+   "Desligamento da proteção catódica"
+  ],
+  "correta": 1,
+  "explicacao": "Tempos de fechamento adequados limitam a sobrepressão do transiente."
+ },
+ {
+  "id": "q47518",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto que cruza um rio por travessia submersa exige atenção especial a:",
+  "alternativas": [
+   "Altura das árvores da margem",
+   "Tráfego de pedestres sobre o tubo",
+   "Erosão do leito, exposição do tubo e ancoragem/lastro",
+   "Iluminação pública da margem",
+   "Cor das boias de sinalização apenas"
+  ],
+  "correta": 2,
+  "explicacao": "Travessias hídricas sofrem erosão e empuxo; monitoram-se cobertura, lastro e integridade."
+ },
+ {
+  "id": "q47519",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A inspeção com pig instrumentado do tipo MFL (fluxo magnético) detecta principalmente:",
+  "alternativas": [
+   "Ruído elétrico da estação",
+   "Teor de água no solo",
+   "Variação da cor do produto",
+   "Perda de espessura da parede metálica",
+   "Umidade do ar na faixa"
+  ],
+  "correta": 3,
+  "explicacao": "O MFL magnetiza a parede e sensores captam anomalias associadas à perda de metal.",
+  "imagem": "imagens/PET-q47519.png"
+ },
+ {
+  "id": "q47520",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em um terminal, o lançador e o recebedor de pig são:",
+  "alternativas": [
+   "Filtros de sucção das bombas",
+   "Tanques de armazenamento do produto",
+   "Bombas principais da estação",
+   "Válvulas de alívio de pressão",
+   "Câmaras que permitem inserir e retirar o pig sem despressurizar todo o duto"
+  ],
+  "correta": 4,
+  "explicacao": "Câmaras lançadoras/recebedoras viabilizam a passagem de pigs com o duto em operação controlada."
+ },
+ {
+  "id": "q47521",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A válvula de alívio (segurança) em um sistema dutoviário atua quando:",
+  "alternativas": [
+   "A pressão ultrapassa o valor de ajuste, descarregando para local seguro",
+   "A vazão cai a zero por falta de energia",
+   "A temperatura ambiente diminui",
+   "O nível do tanque atinge o mínimo",
+   "O pig chega ao recebedor"
+  ],
+  "correta": 0,
+  "explicacao": "Válvulas de alívio protegem contra sobrepressão, abrindo no setpoint definido em projeto."
+ },
+ {
+  "id": "q47522",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O SCADA em uma rede de dutos permite ao centro de controle:",
+  "alternativas": [
+   "Eliminar a necessidade de válvulas",
+   "Supervisionar pressões, vazões e alarmes e comandar equipamentos à distância",
+   "Dispensar procedimentos de emergência",
+   "Medir a qualidade do ar urbano",
+   "Substituir todas as inspeções de campo"
+  ],
+  "correta": 1,
+  "explicacao": "O SCADA integra telemetria e telecomando, apoiando a operação centralizada e a resposta a alarmes.",
+  "imagem": "imagens/PET-q47522.png"
+ },
+ {
+  "id": "q47523",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um alarme de pressão baixa em um trecho de oleoduto em operação pode indicar, entre outras causas:",
+  "alternativas": [
+   "Redução da rugosidade interna",
+   "Elevação do nível do tanque de destino apenas",
+   "Vazamento, parada de bomba ou abertura indevida de válvula",
+   "Aumento da espessura da parede",
+   "Melhora do revestimento externo"
+  ],
+  "correta": 2,
+  "explicacao": "Queda anormal de pressão exige investigação imediata, pois pode sinalizar perda de contenção."
+ },
+ {
+  "id": "q47524",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A viscosidade de um óleo, ao aumentar, tende a:",
+  "alternativas": [
+   "Dispensar estações intermediárias",
+   "Reduzir o atrito com a parede",
+   "Aumentar a velocidade para a mesma pressão",
+   "Elevar a perda de carga e a energia necessária ao bombeamento",
+   "Eliminar o regime laminar"
+  ],
+  "correta": 3,
+  "explicacao": "Fluidos mais viscosos geram maior resistência ao escoamento."
+ },
+ {
+  "id": "q47525",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em um gasoduto, as estações de compressão têm função análoga, no oleoduto, às estações de:",
+  "alternativas": [
+   "Filtragem",
+   "Armazenamento",
+   "Medição fiscal apenas",
+   "Aquecimento",
+   "Bombeamento"
+  ],
+  "correta": 4,
+  "explicacao": "Compressores repõem a pressão do gás, como as bombas fazem com líquidos.",
+  "imagem": "imagens/PET-q47525.png"
+ },
+ {
+  "id": "q47526",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O odorizante adicionado ao gás natural distribuído tem a finalidade de:",
+  "alternativas": [
+   "Permitir a detecção de vazamentos pelo olfato, pois o gás é naturalmente inodoro",
+   "Reduzir a pressão de operação",
+   "Impedir a corrosão interna do tubo",
+   "Colorir a chama de azul",
+   "Aumentar o poder calorífico do gás"
+  ],
+  "correta": 0,
+  "explicacao": "A odorização é medida de segurança para percepção de vazamentos."
+ },
+ {
+  "id": "q47527",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Antes de uma intervenção com abertura de um trecho de duto, é essencial:",
+  "alternativas": [
+   "Desligar apenas o alarme sonoro",
+   "Isolar, despressurizar, drenar e purgar o trecho conforme procedimento",
+   "Remover a sinalização da faixa",
+   "Elevar a pressão para facilitar a abertura",
+   "Manter o fluxo durante todo o serviço"
+  ],
+  "correta": 1,
+  "explicacao": "Isolamento e preparação segura (bloqueio, drenagem, purga) precedem qualquer abertura de linha."
+ },
+ {
+  "id": "q47528",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A sinalização da faixa de dutos (marcos e placas) serve para:",
+  "alternativas": [
+   "Sinalizar rotas de ônibus",
+   "Indicar pontos de pesca no rio",
+   "Alertar terceiros sobre a presença do duto e evitar escavações indevidas",
+   "Marcar vagas de estacionamento",
+   "Delimitar áreas de plantio comercial"
+  ],
+  "correta": 2,
+  "explicacao": "Marcos e placas previnem danos de terceiros, causa relevante de acidentes em dutos.",
+  "imagem": "imagens/PET-q47528.png"
+ },
+ {
+  "id": "q47529",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em um duto de GLP, uma preocupação operacional típica é:",
+  "alternativas": [
+   "Evitar que o produto congele a 30 °C",
+   "Impedir a formação de gelo seco",
+   "Manter o produto em estado sólido",
+   "Manter pressão suficiente para o produto permanecer líquido na linha",
+   "Reduzir a pressão até vaporizar na linha"
+  ],
+  "correta": 3,
+  "explicacao": "O GLP é transportado liquefeito sob pressão; queda de pressão pode vaporizá-lo no duto."
+ },
+ {
+  "id": "q47530",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conceitos de dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O teste hidrostático de um duto consiste em:",
+  "alternativas": [
+   "Pintar o tubo com tinta anticorrosiva",
+   "Aquecer o produto até ferver",
+   "Inspecionar a faixa com drone",
+   "Medir a vazão com ultrassom",
+   "Pressurizar o trecho com água para verificar resistência e estanqueidade"
+  ],
+  "correta": 4,
+  "explicacao": "O teste hidrostático valida a integridade mecânica antes da operação ou após reparos relevantes."
+ },
+ {
+  "id": "q47531",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Vazão em dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto transporta óleo diesel com velocidade média de 1,2 m/s em seção interna de 0,05 m². A vazão volumétrica é:",
+  "alternativas": [
+   "0,06 m³/s",
+   "0,07 m³/s",
+   "0,12 m³/s",
+   "0,03 m³/s",
+   "0,05 m³/s"
+  ],
+  "correta": 0,
+  "explicacao": "Q = v·A = 1,2 × 0,05 = 0,06 m³/s.",
+  "imagem": "imagens/PET-q47531.png"
+ },
+ {
+  "id": "q47532",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Tempo de transferência",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Para transferir 3.600 m³ de óleo diesel por um duto com vazão constante de 0,5 m³/s, o tempo necessário é:",
+  "alternativas": [
+   "4 h",
+   "2 h",
+   "1 h",
+   "1,6 h",
+   "2,5 h"
+  ],
+  "correta": 1,
+  "explicacao": "t = V/Q = 3.600/0,5 = 7.200 s = 2 h."
+ },
+ {
+  "id": "q47533",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Volume de trecho de duto",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um trecho de duto de raio interno 0,25 m e comprimento 1.000 m está cheio de produto. Com π = 3,14, o volume interno do trecho é aproximadamente:",
+  "alternativas": [
+   "98,12 m³",
+   "157 m³",
+   "196,25 m³",
+   "245,31 m³",
+   "392,5 m³"
+  ],
+  "correta": 2,
+  "explicacao": "V = πr²L = 3,14 × 0,25² × 1.000 = 196,25 m³."
+ },
+ {
+  "id": "q47534",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Velocidade média",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em um oleoduto de óleo diesel, a vazão é 0,3 m³/s e a área interna é 0,15 m². A velocidade média do escoamento é:",
+  "alternativas": [
+   "1,6 m/s",
+   "2,5 m/s",
+   "4 m/s",
+   "2 m/s",
+   "1 m/s"
+  ],
+  "correta": 3,
+  "explicacao": "v = Q/A = 0,3/0,15 = 2 m/s.",
+  "imagem": "imagens/PET-q47534.png"
+ },
+ {
+  "id": "q47535",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Pressão hidrostática",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um produto de densidade 850 kg/m³ forma coluna de 10 m. Adotando g = 10 m/s², a pressão hidrostática na base, em kPa, é:",
+  "alternativas": [
+   "106,25 kPa",
+   "170 kPa",
+   "42,5 kPa",
+   "68 kPa",
+   "85 kPa"
+  ],
+  "correta": 4,
+  "explicacao": "p = ρgh = 850 × 10 × 10 = 85.000 Pa = 85 kPa."
+ },
+ {
+  "id": "q47536",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Número de Reynolds",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Para óleo diesel com ρ = 850 kg/m³, v = 2 m/s, D = 0,5 m e μ = 0,01 Pa·s, o número de Reynolds é:",
+  "alternativas": [
+   "85.000",
+   "170.000",
+   "42.500",
+   "68.000",
+   "106.250"
+  ],
+  "correta": 0,
+  "explicacao": "Re = ρvD/μ = 850×2×0,5/0,01 = 85.000."
+ },
+ {
+  "id": "q47537",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Perda de carga",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A perda de carga unitária em um duto de óleo diesel é 12 kPa/km. Para um trecho de 50 km, a perda de carga total é:",
+  "alternativas": [
+   "300 kPa",
+   "600 kPa",
+   "480 kPa",
+   "750 kPa",
+   "1.200 kPa"
+  ],
+  "correta": 1,
+  "explicacao": "Δp = 12 × 50 = 600 kPa.",
+  "imagem": "imagens/PET-q47537.png"
+ },
+ {
+  "id": "q47538",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Massa transportada",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um volume de 200 m³ de produto com densidade 850 kg/m³ corresponde à massa de:",
+  "alternativas": [
+   "136 t",
+   "212 t",
+   "170 t",
+   "340 t",
+   "85 t"
+  ],
+  "correta": 2,
+  "explicacao": "m = ρV = 850 × 200 = 170.000 kg = 170 t."
+ },
+ {
+  "id": "q47539",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conversão de unidades",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma vazão de 360 m³/h de óleo diesel equivale, em L/s, a:",
+  "alternativas": [
+   "125 L/s",
+   "200 L/s",
+   "50 L/s",
+   "100 L/s",
+   "80 L/s"
+  ],
+  "correta": 3,
+  "explicacao": "360 m³/h = 360.000 L/h ÷ 3.600 = 100 L/s."
+ },
+ {
+  "id": "q47540",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Vazão mássica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto escoa 0,4 m³/s de produto com densidade 850 kg/m³. A vazão mássica é:",
+  "alternativas": [
+   "680 kg/s",
+   "170 kg/s",
+   "272 kg/s",
+   "425 kg/s",
+   "340 kg/s"
+  ],
+  "correta": 4,
+  "explicacao": "ṁ = ρQ = 850 × 0,4 = 340 kg/s.",
+  "imagem": "imagens/PET-q47540.png"
+ },
+ {
+  "id": "q47541",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Área da seção do duto",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto de diâmetro interno 0,4 m tem área de seção transversal, com π = 3,14, aproximadamente igual a:",
+  "alternativas": [
+   "0,1256 m²",
+   "0,0628 m²",
+   "0,1005 m²",
+   "0,157 m²",
+   "0,2512 m²"
+  ],
+  "correta": 0,
+  "explicacao": "A = πD²/4 = 3,14 × 0,4²/4 = 0,13 m²."
+ },
+ {
+  "id": "q47542",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Diferença de pressão por desnível",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Entre dois pontos de um duto com produto de densidade 850 kg/m³ há desnível de 20 m. Com g = 10 m/s², a diferença de pressão hidrostática, em kPa, é:",
+  "alternativas": [
+   "136 kPa",
+   "170 kPa",
+   "212,5 kPa",
+   "340 kPa",
+   "85 kPa"
+  ],
+  "correta": 1,
+  "explicacao": "Δp = ρgΔh = 850 × 10 × 20 = 170 kPa."
+ },
+ {
+  "id": "q47543",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Vazão em dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto transporta gasolina com velocidade média de 1,5 m/s em seção interna de 0,08 m². A vazão volumétrica é:",
+  "alternativas": [
+   "0,15 m³/s",
+   "0,24 m³/s",
+   "0,12 m³/s",
+   "0,06 m³/s",
+   "0,1 m³/s"
+  ],
+  "correta": 2,
+  "explicacao": "Q = v·A = 1,5 × 0,08 = 0,12 m³/s.",
+  "imagem": "imagens/PET-q47543.png"
+ },
+ {
+  "id": "q47544",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Tempo de transferência",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Para transferir 7.200 m³ de gasolina por um duto com vazão constante de 0,8 m³/s, o tempo necessário é:",
+  "alternativas": [
+   "5 h",
+   "1,25 h",
+   "2 h",
+   "2,5 h",
+   "3,12 h"
+  ],
+  "correta": 3,
+  "explicacao": "t = V/Q = 7.200/0,8 = 9.000 s = 2,5 h."
+ },
+ {
+  "id": "q47545",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Volume de trecho de duto",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um trecho de duto de raio interno 0,3 m e comprimento 2.000 m está cheio de produto. Com π = 3,14, o volume interno do trecho é aproximadamente:",
+  "alternativas": [
+   "282,6 m³",
+   "452,16 m³",
+   "706,5 m³",
+   "1.130,4 m³",
+   "565,2 m³"
+  ],
+  "correta": 4,
+  "explicacao": "V = πr²L = 3,14 × 0,3² × 2.000 = 565,2 m³."
+ },
+ {
+  "id": "q47546",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Velocidade média",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em um oleoduto de gasolina, a vazão é 0,48 m³/s e a área interna é 0,16 m². A velocidade média do escoamento é:",
+  "alternativas": [
+   "3 m/s",
+   "2,4 m/s",
+   "3,75 m/s",
+   "6 m/s",
+   "1,5 m/s"
+  ],
+  "correta": 0,
+  "explicacao": "v = Q/A = 0,48/0,16 = 3 m/s.",
+  "imagem": "imagens/PET-q47546.png"
+ },
+ {
+  "id": "q47547",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Pressão hidrostática",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um produto de densidade 800 kg/m³ forma coluna de 20 m. Adotando g = 10 m/s², a pressão hidrostática na base, em kPa, é:",
+  "alternativas": [
+   "200 kPa",
+   "160 kPa",
+   "320 kPa",
+   "80 kPa",
+   "128 kPa"
+  ],
+  "correta": 1,
+  "explicacao": "p = ρgh = 800 × 10 × 20 = 160.000 Pa = 160 kPa."
+ },
+ {
+  "id": "q47548",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Número de Reynolds",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Para gasolina com ρ = 800 kg/m³, v = 1,5 m/s, D = 0,4 m e μ = 0,005 Pa·s, o número de Reynolds é:",
+  "alternativas": [
+   "192.000",
+   "48.000",
+   "96.000",
+   "76.800",
+   "120.000"
+  ],
+  "correta": 2,
+  "explicacao": "Re = ρvD/μ = 800×1,5×0,4/0,005 = 96.000."
+ },
+ {
+  "id": "q47549",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Perda de carga",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A perda de carga unitária em um duto de gasolina é 8 kPa/km. Para um trecho de 80 km, a perda de carga total é:",
+  "alternativas": [
+   "320 kPa",
+   "512 kPa",
+   "800 kPa",
+   "640 kPa",
+   "1.280 kPa"
+  ],
+  "correta": 3,
+  "explicacao": "Δp = 8 × 80 = 640 kPa.",
+  "imagem": "imagens/PET-q47549.png"
+ },
+ {
+  "id": "q47550",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Massa transportada",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um volume de 500 m³ de produto com densidade 800 kg/m³ corresponde à massa de:",
+  "alternativas": [
+   "320 t",
+   "500 t",
+   "800 t",
+   "200 t",
+   "400 t"
+  ],
+  "correta": 4,
+  "explicacao": "m = ρV = 800 × 500 = 400.000 kg = 400 t."
+ },
+ {
+  "id": "q47551",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conversão de unidades",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma vazão de 720 m³/h de gasolina equivale, em L/s, a:",
+  "alternativas": [
+   "200 L/s",
+   "250 L/s",
+   "400 L/s",
+   "100 L/s",
+   "160 L/s"
+  ],
+  "correta": 0,
+  "explicacao": "720 m³/h = 720.000 L/h ÷ 3.600 = 200 L/s."
+ },
+ {
+  "id": "q47552",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Vazão mássica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto escoa 0,6 m³/s de produto com densidade 800 kg/m³. A vazão mássica é:",
+  "alternativas": [
+   "960 kg/s",
+   "480 kg/s",
+   "240 kg/s",
+   "384 kg/s",
+   "600 kg/s"
+  ],
+  "correta": 1,
+  "explicacao": "ṁ = ρQ = 800 × 0,6 = 480 kg/s.",
+  "imagem": "imagens/PET-q47552.png"
+ },
+ {
+  "id": "q47553",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Área da seção do duto",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto de diâmetro interno 0,6 m tem área de seção transversal, com π = 3,14, aproximadamente igual a:",
+  "alternativas": [
+   "0,1413 m²",
+   "0,2261 m²",
+   "0,2826 m²",
+   "0,3532 m²",
+   "0,5652 m²"
+  ],
+  "correta": 2,
+  "explicacao": "A = πD²/4 = 3,14 × 0,6²/4 = 0,28 m²."
+ },
+ {
+  "id": "q47554",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Diferença de pressão por desnível",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Entre dois pontos de um duto com produto de densidade 900 kg/m³ há desnível de 10 m. Com g = 10 m/s², a diferença de pressão hidrostática, em kPa, é:",
+  "alternativas": [
+   "72 kPa",
+   "112,5 kPa",
+   "180 kPa",
+   "90 kPa",
+   "45 kPa"
+  ],
+  "correta": 3,
+  "explicacao": "Δp = ρgΔh = 900 × 10 × 10 = 90 kPa."
+ },
+ {
+  "id": "q47555",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Vazão em dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto transporta querosene de aviação com velocidade média de 2 m/s em seção interna de 0,1 m². A vazão volumétrica é:",
+  "alternativas": [
+   "0,25 m³/s",
+   "0,4 m³/s",
+   "0,1 m³/s",
+   "0,16 m³/s",
+   "0,2 m³/s"
+  ],
+  "correta": 4,
+  "explicacao": "Q = v·A = 2 × 0,1 = 0,2 m³/s.",
+  "imagem": "imagens/PET-q47555.png"
+ },
+ {
+  "id": "q47556",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Tempo de transferência",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Para transferir 5.400 m³ de querosene de aviação por um duto com vazão constante de 0,6 m³/s, o tempo necessário é:",
+  "alternativas": [
+   "2,5 h",
+   "5 h",
+   "1,25 h",
+   "2 h",
+   "3,12 h"
+  ],
+  "correta": 0,
+  "explicacao": "t = V/Q = 5.400/0,6 = 9.000 s = 2,5 h."
+ },
+ {
+  "id": "q47557",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Volume de trecho de duto",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um trecho de duto de raio interno 0,2 m e comprimento 5.000 m está cheio de produto. Com π = 3,14, o volume interno do trecho é aproximadamente:",
+  "alternativas": [
+   "314 m³",
+   "628 m³",
+   "502,4 m³",
+   "785 m³",
+   "1.256 m³"
+  ],
+  "correta": 1,
+  "explicacao": "V = πr²L = 3,14 × 0,2² × 5.000 = 628 m³."
+ },
+ {
+  "id": "q47558",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Velocidade média",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em um oleoduto de querosene de aviação, a vazão é 0,2 m³/s e a área interna é 0,1 m². A velocidade média do escoamento é:",
+  "alternativas": [
+   "1,6 m/s",
+   "2,5 m/s",
+   "2 m/s",
+   "4 m/s",
+   "1 m/s"
+  ],
+  "correta": 2,
+  "explicacao": "v = Q/A = 0,2/0,1 = 2 m/s.",
+  "imagem": "imagens/PET-q47558.png"
+ },
+ {
+  "id": "q47559",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Pressão hidrostática",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um produto de densidade 900 kg/m³ forma coluna de 15 m. Adotando g = 10 m/s², a pressão hidrostática na base, em kPa, é:",
+  "alternativas": [
+   "168,75 kPa",
+   "270 kPa",
+   "67,5 kPa",
+   "135 kPa",
+   "108 kPa"
+  ],
+  "correta": 3,
+  "explicacao": "p = ρgh = 900 × 10 × 15 = 135.000 Pa = 135 kPa."
+ },
+ {
+  "id": "q47560",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Número de Reynolds",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Para querosene de aviação com ρ = 900 kg/m³, v = 1 m/s, D = 0,6 m e μ = 0,02 Pa·s, o número de Reynolds é:",
+  "alternativas": [
+   "54.000",
+   "13.500",
+   "21.600",
+   "33.750",
+   "27.000"
+  ],
+  "correta": 4,
+  "explicacao": "Re = ρvD/μ = 900×1×0,6/0,02 = 27.000."
+ },
+ {
+  "id": "q47561",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Perda de carga",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A perda de carga unitária em um duto de querosene de aviação é 15 kPa/km. Para um trecho de 40 km, a perda de carga total é:",
+  "alternativas": [
+   "600 kPa",
+   "300 kPa",
+   "480 kPa",
+   "750 kPa",
+   "1.200 kPa"
+  ],
+  "correta": 0,
+  "explicacao": "Δp = 15 × 40 = 600 kPa.",
+  "imagem": "imagens/PET-q47561.png"
+ },
+ {
+  "id": "q47562",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Massa transportada",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um volume de 120 m³ de produto com densidade 900 kg/m³ corresponde à massa de:",
+  "alternativas": [
+   "86 t",
+   "108 t",
+   "135 t",
+   "216 t",
+   "54 t"
+  ],
+  "correta": 1,
+  "explicacao": "m = ρV = 900 × 120 = 108.000 kg = 108 t."
+ },
+ {
+  "id": "q47563",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conversão de unidades",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma vazão de 180 m³/h de querosene de aviação equivale, em L/s, a:",
+  "alternativas": [
+   "62,5 L/s",
+   "100 L/s",
+   "50 L/s",
+   "25 L/s",
+   "40 L/s"
+  ],
+  "correta": 2,
+  "explicacao": "180 m³/h = 180.000 L/h ÷ 3.600 = 50 L/s."
+ },
+ {
+  "id": "q47564",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Vazão mássica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto escoa 0,2 m³/s de produto com densidade 900 kg/m³. A vazão mássica é:",
+  "alternativas": [
+   "360 kg/s",
+   "90 kg/s",
+   "144 kg/s",
+   "180 kg/s",
+   "225 kg/s"
+  ],
+  "correta": 3,
+  "explicacao": "ṁ = ρQ = 900 × 0,2 = 180 kg/s.",
+  "imagem": "imagens/PET-q47564.png"
+ },
+ {
+  "id": "q47565",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Área da seção do duto",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto de diâmetro interno 0,8 m tem área de seção transversal, com π = 3,14, aproximadamente igual a:",
+  "alternativas": [
+   "0,2512 m²",
+   "0,4019 m²",
+   "0,628 m²",
+   "1,0048 m²",
+   "0,5024 m²"
+  ],
+  "correta": 4,
+  "explicacao": "A = πD²/4 = 3,14 × 0,8²/4 = 0,5 m²."
+ },
+ {
+  "id": "q47566",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Diferença de pressão por desnível",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Entre dois pontos de um duto com produto de densidade 800 kg/m³ há desnível de 30 m. Com g = 10 m/s², a diferença de pressão hidrostática, em kPa, é:",
+  "alternativas": [
+   "240 kPa",
+   "192 kPa",
+   "300 kPa",
+   "480 kPa",
+   "120 kPa"
+  ],
+  "correta": 0,
+  "explicacao": "Δp = ρgΔh = 800 × 10 × 30 = 240 kPa."
+ },
+ {
+  "id": "q47567",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Vazão em dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto transporta óleo combustível com velocidade média de 0,8 m/s em seção interna de 0,12 m². A vazão volumétrica é:",
+  "alternativas": [
+   "0,12 m³/s",
+   "0,1 m³/s",
+   "0,19 m³/s",
+   "0,05 m³/s",
+   "0,08 m³/s"
+  ],
+  "correta": 1,
+  "explicacao": "Q = v·A = 0,8 × 0,12 = 0,1 m³/s.",
+  "imagem": "imagens/PET-q47567.png"
+ },
+ {
+  "id": "q47568",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Tempo de transferência",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Para transferir 9.000 m³ de óleo combustível por um duto com vazão constante de 1 m³/s, o tempo necessário é:",
+  "alternativas": [
+   "5 h",
+   "1,25 h",
+   "2,5 h",
+   "2 h",
+   "3,12 h"
+  ],
+  "correta": 2,
+  "explicacao": "t = V/Q = 9.000/1 = 9.000 s = 2,5 h."
+ },
+ {
+  "id": "q47569",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Volume de trecho de duto",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um trecho de duto de raio interno 0,4 m e comprimento 800 m está cheio de produto. Com π = 3,14, o volume interno do trecho é aproximadamente:",
+  "alternativas": [
+   "200,96 m³",
+   "321,54 m³",
+   "502,4 m³",
+   "401,92 m³",
+   "803,84 m³"
+  ],
+  "correta": 3,
+  "explicacao": "V = πr²L = 3,14 × 0,4² × 800 = 401,92 m³."
+ },
+ {
+  "id": "q47570",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Velocidade média",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em um oleoduto de óleo combustível, a vazão é 0,72 m³/s e a área interna é 0,24 m². A velocidade média do escoamento é:",
+  "alternativas": [
+   "2,4 m/s",
+   "3,75 m/s",
+   "6 m/s",
+   "1,5 m/s",
+   "3 m/s"
+  ],
+  "correta": 4,
+  "explicacao": "v = Q/A = 0,72/0,24 = 3 m/s.",
+  "imagem": "imagens/PET-q47570.png"
+ },
+ {
+  "id": "q47571",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Pressão hidrostática",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um produto de densidade 1.000 kg/m³ forma coluna de 8 m. Adotando g = 10 m/s², a pressão hidrostática na base, em kPa, é:",
+  "alternativas": [
+   "80 kPa",
+   "100 kPa",
+   "160 kPa",
+   "40 kPa",
+   "64 kPa"
+  ],
+  "correta": 0,
+  "explicacao": "p = ρgh = 1.000 × 10 × 8 = 80.000 Pa = 80 kPa."
+ },
+ {
+  "id": "q47572",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Número de Reynolds",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Para óleo combustível com ρ = 1.000 kg/m³, v = 2,5 m/s, D = 0,3 m e μ = 0,001 Pa·s, o número de Reynolds é:",
+  "alternativas": [
+   "1.500.000",
+   "750.000",
+   "375.000",
+   "600.000",
+   "937.500"
+  ],
+  "correta": 1,
+  "explicacao": "Re = ρvD/μ = 1.000×2,5×0,3/0,001 = 750.000."
+ },
+ {
+  "id": "q47573",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Perda de carga",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A perda de carga unitária em um duto de óleo combustível é 10 kPa/km. Para um trecho de 120 km, a perda de carga total é:",
+  "alternativas": [
+   "600 kPa",
+   "960 kPa",
+   "1.200 kPa",
+   "1.500 kPa",
+   "2.400 kPa"
+  ],
+  "correta": 2,
+  "explicacao": "Δp = 10 × 120 = 1.200 kPa.",
+  "imagem": "imagens/PET-q47573.png"
+ },
+ {
+  "id": "q47574",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Massa transportada",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um volume de 400 m³ de produto com densidade 750 kg/m³ corresponde à massa de:",
+  "alternativas": [
+   "240 t",
+   "375 t",
+   "600 t",
+   "300 t",
+   "150 t"
+  ],
+  "correta": 3,
+  "explicacao": "m = ρV = 750 × 400 = 300.000 kg = 300 t."
+ },
+ {
+  "id": "q47575",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conversão de unidades",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma vazão de 540 m³/h de óleo combustível equivale, em L/s, a:",
+  "alternativas": [
+   "187,5 L/s",
+   "300 L/s",
+   "75 L/s",
+   "120 L/s",
+   "150 L/s"
+  ],
+  "correta": 4,
+  "explicacao": "540 m³/h = 540.000 L/h ÷ 3.600 = 150 L/s."
+ },
+ {
+  "id": "q47576",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Vazão mássica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto escoa 0,8 m³/s de produto com densidade 750 kg/m³. A vazão mássica é:",
+  "alternativas": [
+   "600 kg/s",
+   "1.200 kg/s",
+   "300 kg/s",
+   "480 kg/s",
+   "750 kg/s"
+  ],
+  "correta": 0,
+  "explicacao": "ṁ = ρQ = 750 × 0,8 = 600 kg/s.",
+  "imagem": "imagens/PET-q47576.png"
+ },
+ {
+  "id": "q47577",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Área da seção do duto",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto de diâmetro interno 0,5 m tem área de seção transversal, com π = 3,14, aproximadamente igual a:",
+  "alternativas": [
+   "0,0981 m²",
+   "0,1963 m²",
+   "0,157 m²",
+   "0,2453 m²",
+   "0,3925 m²"
+  ],
+  "correta": 1,
+  "explicacao": "A = πD²/4 = 3,14 × 0,5²/4 = 0,2 m²."
+ },
+ {
+  "id": "q47578",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Diferença de pressão por desnível",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Entre dois pontos de um duto com produto de densidade 1.000 kg/m³ há desnível de 5 m. Com g = 10 m/s², a diferença de pressão hidrostática, em kPa, é:",
+  "alternativas": [
+   "40 kPa",
+   "62,5 kPa",
+   "50 kPa",
+   "100 kPa",
+   "25 kPa"
+  ],
+  "correta": 2,
+  "explicacao": "Δp = ρgΔh = 1.000 × 10 × 5 = 50 kPa."
+ },
+ {
+  "id": "q47579",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Vazão em dutos",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto transporta nafta com velocidade média de 2,5 m/s em seção interna de 0,04 m². A vazão volumétrica é:",
+  "alternativas": [
+   "0,12 m³/s",
+   "0,2 m³/s",
+   "0,05 m³/s",
+   "0,1 m³/s",
+   "0,08 m³/s"
+  ],
+  "correta": 3,
+  "explicacao": "Q = v·A = 2,5 × 0,04 = 0,1 m³/s.",
+  "imagem": "imagens/PET-q47579.png"
+ },
+ {
+  "id": "q47580",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Tempo de transferência",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Para transferir 1.800 m³ de nafta por um duto com vazão constante de 0,25 m³/s, o tempo necessário é:",
+  "alternativas": [
+   "4 h",
+   "1 h",
+   "1,6 h",
+   "2,5 h",
+   "2 h"
+  ],
+  "correta": 4,
+  "explicacao": "t = V/Q = 1.800/0,25 = 7.200 s = 2 h."
+ },
+ {
+  "id": "q47581",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Volume de trecho de duto",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um trecho de duto de raio interno 0,15 m e comprimento 4.000 m está cheio de produto. Com π = 3,14, o volume interno do trecho é aproximadamente:",
+  "alternativas": [
+   "282,6 m³",
+   "141,3 m³",
+   "226,08 m³",
+   "353,25 m³",
+   "565,2 m³"
+  ],
+  "correta": 0,
+  "explicacao": "V = πr²L = 3,14 × 0,15² × 4.000 = 282,6 m³."
+ },
+ {
+  "id": "q47582",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Velocidade média",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em um oleoduto de nafta, a vazão é 0,15 m³/s e a área interna é 0,05 m². A velocidade média do escoamento é:",
+  "alternativas": [
+   "2,4 m/s",
+   "3 m/s",
+   "3,75 m/s",
+   "6 m/s",
+   "1,5 m/s"
+  ],
+  "correta": 1,
+  "explicacao": "v = Q/A = 0,15/0,05 = 3 m/s.",
+  "imagem": "imagens/PET-q47582.png"
+ },
+ {
+  "id": "q47583",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Pressão hidrostática",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um produto de densidade 750 kg/m³ forma coluna de 12 m. Adotando g = 10 m/s², a pressão hidrostática na base, em kPa, é:",
+  "alternativas": [
+   "112,5 kPa",
+   "180 kPa",
+   "90 kPa",
+   "45 kPa",
+   "72 kPa"
+  ],
+  "correta": 2,
+  "explicacao": "p = ρgh = 750 × 10 × 12 = 90.000 Pa = 90 kPa."
+ },
+ {
+  "id": "q47584",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Número de Reynolds",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Para nafta com ρ = 750 kg/m³, v = 2 m/s, D = 0,8 m e μ = 0,004 Pa·s, o número de Reynolds é:",
+  "alternativas": [
+   "600.000",
+   "150.000",
+   "240.000",
+   "300.000",
+   "375.000"
+  ],
+  "correta": 3,
+  "explicacao": "Re = ρvD/μ = 750×2×0,8/0,004 = 300.000."
+ },
+ {
+  "id": "q47585",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Perda de carga",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A perda de carga unitária em um duto de nafta é 20 kPa/km. Para um trecho de 30 km, a perda de carga total é:",
+  "alternativas": [
+   "300 kPa",
+   "480 kPa",
+   "750 kPa",
+   "1.200 kPa",
+   "600 kPa"
+  ],
+  "correta": 4,
+  "explicacao": "Δp = 20 × 30 = 600 kPa.",
+  "imagem": "imagens/PET-q47585.png"
+ },
+ {
+  "id": "q47586",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Massa transportada",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um volume de 80 m³ de produto com densidade 1.000 kg/m³ corresponde à massa de:",
+  "alternativas": [
+   "80 t",
+   "64 t",
+   "100 t",
+   "160 t",
+   "40 t"
+  ],
+  "correta": 0,
+  "explicacao": "m = ρV = 1.000 × 80 = 80.000 kg = 80 t."
+ },
+ {
+  "id": "q47587",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Conversão de unidades",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma vazão de 900 m³/h de nafta equivale, em L/s, a:",
+  "alternativas": [
+   "312,5 L/s",
+   "250 L/s",
+   "500 L/s",
+   "125 L/s",
+   "200 L/s"
+  ],
+  "correta": 1,
+  "explicacao": "900 m³/h = 900.000 L/h ÷ 3.600 = 250 L/s."
+ },
+ {
+  "id": "q47588",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Vazão mássica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto escoa 0,3 m³/s de produto com densidade 1.000 kg/m³. A vazão mássica é:",
+  "alternativas": [
+   "600 kg/s",
+   "150 kg/s",
+   "300 kg/s",
+   "240 kg/s",
+   "375 kg/s"
+  ],
+  "correta": 2,
+  "explicacao": "ṁ = ρQ = 1.000 × 0,3 = 300 kg/s.",
+  "imagem": "imagens/PET-q47588.png"
+ },
+ {
+  "id": "q47589",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Área da seção do duto",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um duto de diâmetro interno 1 m tem área de seção transversal, com π = 3,14, aproximadamente igual a:",
+  "alternativas": [
+   "0,3925 m²",
+   "0,628 m²",
+   "0,9813 m²",
+   "0,785 m²",
+   "1,57 m²"
+  ],
+  "correta": 3,
+  "explicacao": "A = πD²/4 = 3,14 × 1²/4 = 0,79 m²."
+ },
+ {
+  "id": "q47590",
+  "materia": "Transporte Dutoviário",
+  "assunto": "Diferença de pressão por desnível",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Entre dois pontos de um duto com produto de densidade 750 kg/m³ há desnível de 40 m. Com g = 10 m/s², a diferença de pressão hidrostática, em kPa, é:",
+  "alternativas": [
+   "240 kPa",
+   "375 kPa",
+   "600 kPa",
+   "150 kPa",
+   "300 kPa"
+  ],
+  "correta": 4,
+  "explicacao": "Δp = ρgΔh = 750 × 10 × 40 = 300 kPa."
+ },
+ {
+  "id": "q47591",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em um terminal aquaviário, o píer (cais) é a estrutura destinada a:",
+  "alternativas": [
+   "Atracação de navios para carga e descarga de produtos",
+   "Estacionamento de caminhões-tanque",
+   "Geração de energia elétrica",
+   "Armazenamento subterrâneo de gás",
+   "Manutenção de locomotivas"
+  ],
+  "correta": 0,
+  "explicacao": "No píer o navio atraca e se conecta aos braços/mangotes de carregamento do terminal.",
+  "imagem": "imagens/PET-q47591.png"
+ },
+ {
+  "id": "q47592",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O braço de carregamento marítimo (loading arm) é usado para:",
+  "alternativas": [
+   "Rebocar o navio até o berço",
+   "Conectar o navio ao sistema do terminal, transferindo o produto com articulações",
+   "Içar contêineres para o convés",
+   "Ancorar o navio ao fundo do mar",
+   "Medir a profundidade do canal"
+  ],
+  "correta": 1,
+  "explicacao": "Braços articulados acompanham os movimentos do navio durante a transferência."
+ },
+ {
+  "id": "q47593",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Antes do início da transferência navio-terminal, um procedimento essencial é:",
+  "alternativas": [
+   "Elevar a vazão ao máximo imediatamente",
+   "Desligar os alarmes de nível",
+   "Conferir alinhamento, comunicações, parada de emergência e condições de segurança acordadas",
+   "Remover as barreiras de contenção",
+   "Dispensar a conferência de documentos"
+  ],
+  "correta": 2,
+  "explicacao": "A conferência prévia (checklist navio/terra) reduz riscos de vazamento e de sobrepressão."
+ },
+ {
+  "id": "q47594",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O calado de um navio corresponde a:",
+  "alternativas": [
+   "Comprimento total do navio",
+   "Largura máxima do casco",
+   "Volume dos tanques de carga",
+   "Distância vertical entre a linha d'água e o ponto mais baixo da quilha",
+   "Altura do mastro acima do convés"
+  ],
+  "correta": 3,
+  "explicacao": "O calado limita a navegação em canais e berços de profundidade restrita.",
+  "imagem": "imagens/PET-q47594.png"
+ },
+ {
+  "id": "q47595",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A borda livre de uma embarcação é a distância entre:",
+  "alternativas": [
+   "O leme e a hélice",
+   "A proa e a popa",
+   "A quilha e o fundo do mar",
+   "Dois píeres vizinhos",
+   "A linha d'água e o convés principal"
+  ],
+  "correta": 4,
+  "explicacao": "A borda livre relaciona-se à reserva de flutuabilidade e à segurança da navegação."
+ },
+ {
+  "id": "q47596",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Lastro em navios-tanque é água embarcada para:",
+  "alternativas": [
+   "Dar estabilidade e calado adequado quando sem carga ou com carga parcial",
+   "Substituir o combustível de bordo",
+   "Lavar os tanques de carga com produto",
+   "Aumentar a velocidade máxima",
+   "Resfriar os motores principais"
+  ],
+  "correta": 0,
+  "explicacao": "O lastro ajusta estabilidade, trim e imersão da hélice; seu descarte é controlado ambientalmente."
+ },
+ {
+  "id": "q47597",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O tratamento/controle da água de lastro visa principalmente evitar:",
+  "alternativas": [
+   "Evaporação da água do mar",
+   "Introdução de organismos aquáticos exóticos em outro ecossistema",
+   "Formação de ondas no porto",
+   "Corrosão das boias de sinalização",
+   "Aumento da salinidade dos oceanos em geral"
+  ],
+  "correta": 1,
+  "explicacao": "Água de lastro pode transportar espécies invasoras; por isso há regras de gestão e tratamento.",
+  "imagem": "imagens/PET-q47597.png"
+ },
+ {
+  "id": "q47598",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em um terminal de granéis líquidos, a bacia de contenção (dique) ao redor dos tanques serve para:",
+  "alternativas": [
+   "Resfriar os tanques no verão",
+   "Servir de estacionamento de viaturas",
+   "Conter eventual vazamento, impedindo que o produto se espalhe pelo solo e drenagens",
+   "Elevar a pressão de descarga das bombas",
+   "Aumentar a capacidade de armazenamento"
+  ],
+  "correta": 2,
+  "explicacao": "A contenção secundária limita o impacto ambiental de vazamentos de tanque."
+ },
+ {
+  "id": "q47599",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque de teto flutuante é empregado sobretudo para:",
+  "alternativas": [
+   "Separar água do óleo por gravidade apenas",
+   "Medir a vazão de saída",
+   "Armazenar gases liquefeitos sob alta pressão",
+   "Reduzir perdas por evaporação e formação de vapor sobre o líquido",
+   "Aquecer produtos viscosos"
+  ],
+  "correta": 3,
+  "explicacao": "O teto flutua sobre o líquido, minimizando o espaço de vapor e as emissões."
+ },
+ {
+  "id": "q47600",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O respiro (vent) de um tanque atmosférico permite:",
+  "alternativas": [
+   "Aquecimento do produto armazenado",
+   "Descarga rápida de todo o produto",
+   "Injeção de nitrogênio obrigatória",
+   "Medição do nível do tanque",
+   "Entrada e saída de ar/vapor durante enchimento e esvaziamento, evitando sobrepressão ou vácuo"
+  ],
+  "correta": 4,
+  "explicacao": "Sem respiro, encher ou esvaziar o tanque geraria pressão ou vácuo capazes de danificá-lo.",
+  "imagem": "imagens/PET-q47600.png"
+ },
+ {
+  "id": "q47601",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A medição de nível por radar em tanques baseia-se em:",
+  "alternativas": [
+   "Tempo de voo de ondas eletromagnéticas refletidas na superfície do líquido",
+   "Variação da cor do produto",
+   "Peso do tanque sobre balança",
+   "Temperatura do teto do tanque",
+   "Ruído da bomba de transferência"
+  ],
+  "correta": 0,
+  "explicacao": "O radar mede a distância até a superfície e, conhecida a altura do tanque, obtém o nível."
+ },
+ {
+  "id": "q47602",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Ullage (espaço vazio) em um tanque é:",
+  "alternativas": [
+   "A espessura da parede do tanque",
+   "A distância/volume livre acima do líquido até o topo de referência",
+   "A vazão máxima de enchimento",
+   "O sedimento no fundo do tanque",
+   "O volume total do tanque"
+  ],
+  "correta": 1,
+  "explicacao": "O ullage indica quanto ainda cabe no tanque e é usado no controle de recebimento."
+ },
+ {
+  "id": "q47603",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A drenagem de água de fundo de um tanque de óleo é feita porque a água:",
+  "alternativas": [
+   "Impede qualquer corrosão interna",
+   "Eleva o ponto de fulgor do óleo",
+   "Separa-se por densidade e se acumula no fundo, devendo ser removida de forma controlada",
+   "Flutua sobre o óleo e evapora",
+   "Aumenta o valor comercial do produto"
+  ],
+  "correta": 2,
+  "explicacao": "Água livre no fundo favorece corrosão e contamina o produto; sua drenagem é operação controlada.",
+  "imagem": "imagens/PET-q47603.png"
+ },
+ {
+  "id": "q47604",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em operações de carregamento de navio, a taxa (vazão) inicial costuma ser reduzida para:",
+  "alternativas": [
+   "Reduzir o calado do navio",
+   "Economizar energia elétrica do terminal",
+   "Aquecer o produto nos tanques",
+   "Confirmar estanqueidade e alinhamento antes de elevar à vazão plena",
+   "Testar a sirene do navio"
+  ],
+  "correta": 3,
+  "explicacao": "Iniciar devagar permite detectar vazamentos e confirmar o caminho do produto com segurança."
+ },
+ {
+  "id": "q47605",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O sistema de parada de emergência (ESD) em um terminal permite:",
+  "alternativas": [
+   "Acelerar o carregamento do navio",
+   "Desligar a iluminação do píer",
+   "Abrir todas as válvulas simultaneamente",
+   "Cancelar os alarmes de nível alto",
+   "Interromper rapidamente a transferência e fechar válvulas em situação anormal"
+  ],
+  "correta": 4,
+  "explicacao": "O ESD é barreira de segurança para conter vazamentos e sobrepressões."
+ },
+ {
+  "id": "q47606",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Boias/barreiras de contenção flutuantes ao redor do navio durante a transferência servem para:",
+  "alternativas": [
+   "Conter eventual óleo derramado na água, facilitando seu recolhimento",
+   "Indicar a rota de navegação",
+   "Medir a correnteza do canal",
+   "Proteger o casco de ondas",
+   "Amarrar o navio ao píer"
+  ],
+  "correta": 0,
+  "explicacao": "Barreiras flutuantes limitam o espalhamento de óleo na superfície da água.",
+  "imagem": "imagens/PET-q47606.png"
+ },
+ {
+  "id": "q47607",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O skimmer é um equipamento usado em resposta a derramamentos para:",
+  "alternativas": [
+   "Içar mangotes de carregamento",
+   "Recolher óleo da superfície da água",
+   "Filtrar o ar da sala de controle",
+   "Bombear produto para o navio",
+   "Medir a espessura do casco"
+  ],
+  "correta": 1,
+  "explicacao": "Skimmers separam e recolhem o óleo flutuante em operações de limpeza."
+ },
+ {
+  "id": "q47608",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A amarração de um navio ao píer deve considerar, entre outros fatores:",
+  "alternativas": [
+   "Quantidade de contêineres no terminal vizinho",
+   "Cor do casco da embarcação",
+   "Vento, correnteza, maré e movimentação gerada por navios que passam",
+   "Horário de almoço da tripulação apenas",
+   "Nome do porto de origem"
+  ],
+  "correta": 2,
+  "explicacao": "Cabos de amarração devem suportar os esforços ambientais e manter o navio posicionado."
+ },
+ {
+  "id": "q47609",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O rebocador auxilia o navio principalmente em:",
+  "alternativas": [
+   "Transferência de carga líquida",
+   "Geração de energia para o terminal",
+   "Inspeção subaquática do casco",
+   "Manobras de atracação e desatracação em áreas restritas",
+   "Tratamento da água de lastro"
+  ],
+  "correta": 3,
+  "explicacao": "Rebocadores fornecem força e controle lateral em manobras portuárias.",
+  "imagem": "imagens/PET-q47609.png"
+ },
+ {
+  "id": "q47610",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A praticagem é o serviço de:",
+  "alternativas": [
+   "Inspeção de qualidade do produto",
+   "Segurança patrimonial do terminal",
+   "Limpeza dos tanques de carga",
+   "Manutenção dos motores do navio",
+   "Assessoria à navegação por profissional conhecedor das águas locais"
+  ],
+  "correta": 4,
+  "explicacao": "O prático orienta o comandante nas particularidades do canal e do porto."
+ },
+ {
+  "id": "q47611",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em um terminal, a praça de bombas concentra:",
+  "alternativas": [
+   "Bombas e válvulas que movimentam produtos entre tanques, dutos e píer",
+   "Subestação de energia apenas",
+   "Área de refeição dos operadores",
+   "Escritórios administrativos",
+   "Oficinas de veículos leves"
+  ],
+  "correta": 0,
+  "explicacao": "A casa/praça de bombas é o coração hidráulico das transferências do terminal."
+ },
+ {
+  "id": "q47612",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O manifold de um terminal é o conjunto de:",
+  "alternativas": [
+   "Geradores de emergência",
+   "Tubulações e válvulas que permite alinhar diferentes rotas de transferência",
+   "Cabos de amarração do píer",
+   "Sensores de vento do terminal",
+   "Tanques de água de incêndio"
+  ],
+  "correta": 1,
+  "explicacao": "Pelo manifold escolhe-se a rota produto-tanque-duto-navio por alinhamento de válvulas.",
+  "imagem": "imagens/PET-q47612.png"
+ },
+ {
+  "id": "q47613",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Produtos incompatíveis não devem ser misturados em um mesmo tanque porque podem:",
+  "alternativas": [
+   "Aumentar automaticamente de valor",
+   "Ficar mais claros e vendáveis",
+   "Reagir, formar depósitos ou perder especificação de qualidade",
+   "Reduzir a necessidade de medição",
+   "Eliminar o risco de vazamento"
+  ],
+  "correta": 2,
+  "explicacao": "Misturas indevidas comprometem qualidade e podem gerar riscos operacionais."
+ },
+ {
+  "id": "q47614",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A amostragem de produto em um terminal tem por finalidade:",
+  "alternativas": [
+   "Medir a pressão atmosférica",
+   "Testar a sirene de emergência",
+   "Calibrar o radar de nível",
+   "Verificar qualidade/especificação do produto recebido ou expedido",
+   "Reduzir o volume armazenado"
+  ],
+  "correta": 3,
+  "explicacao": "Amostras representativas sustentam o controle de qualidade e a medição fiscal/comercial."
+ },
+ {
+  "id": "q47615",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque com nível alto (high level alarm) durante recebimento exige:",
+  "alternativas": [
+   "Abrir o respiro manualmente",
+   "Transferir o alarme para outro tanque",
+   "Aumentar a vazão para terminar logo",
+   "Desligar o alarme e seguir sem ação",
+   "Reduzir ou interromper o recebimento e verificar o alinhamento, evitando transbordamento"
+  ],
+  "correta": 4,
+  "explicacao": "Alarme de nível alto é barreira contra transbordamento; a resposta deve ser imediata.",
+  "imagem": "imagens/PET-q47615.png"
+ },
+ {
+  "id": "q47616",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A compatibilidade entre mangote/braço e o manifold do navio é verificada para:",
+  "alternativas": [
+   "Garantir conexão estanque e adequada à pressão e ao produto transferido",
+   "Dispensar o checklist de segurança",
+   "Melhorar a estética do píer",
+   "Reduzir o tempo de refeição da equipe",
+   "Aumentar o calado do navio"
+  ],
+  "correta": 0,
+  "explicacao": "Conexões incompatíveis geram vazamentos e falhas durante a transferência."
+ },
+ {
+  "id": "q47617",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em terminais, áreas classificadas quanto a atmosferas explosivas exigem:",
+  "alternativas": [
+   "Uso irrestrito de ferramentas que produzem faísca",
+   "Equipamentos elétricos adequados e controle de fontes de ignição",
+   "Fumo liberado próximo aos tanques",
+   "Veículos comuns circulando sem controle",
+   "Iluminação improvisada sem certificação"
+  ],
+  "correta": 1,
+  "explicacao": "Em áreas classificadas, controlam-se ignição e especificam-se equipamentos apropriados."
+ },
+ {
+  "id": "q47618",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Terminais e operações portuárias",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O plano de emergência de um terminal aquaviário deve prever, entre outros:",
+  "alternativas": [
+   "Somente a escala de férias da equipe",
+   "Exclusivamente a pintura dos tanques",
+   "Resposta a vazamento no mar, incêndio e comunicação com autoridades e comunidade",
+   "Apenas o roteiro de visitas escolares",
+   "Apenas o cardápio do refeitório"
+  ],
+  "correta": 2,
+  "explicacao": "Planos de emergência organizam resposta, recursos e comunicação em cenários críticos.",
+  "imagem": "imagens/PET-q47618.png"
+ },
+ {
+  "id": "q47619",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Volume de tanque cilíndrico",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque cilíndrico de raio 10 m e altura útil 12 m tem capacidade, com π = 3,14, de aproximadamente:",
+  "alternativas": [
+   "4.710 m³",
+   "7.536 m³",
+   "1.884 m³",
+   "3.768 m³",
+   "3.014,4 m³"
+  ],
+  "correta": 3,
+  "explicacao": "V = πr²h = 3,14 × 10² × 12 = 3.768 m³."
+ },
+ {
+  "id": "q47620",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Tempo de carregamento de navio",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um navio receberá 24.000 m³ de óleo diesel à vazão média de 2.000 m³/h. O tempo de carregamento é:",
+  "alternativas": [
+   "24 h",
+   "6 h",
+   "10 h",
+   "15 h",
+   "12 h"
+  ],
+  "correta": 4,
+  "explicacao": "t = V/Q = 24.000/2.000 = 12 h."
+ },
+ {
+  "id": "q47621",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Massa da carga",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A carga de 10.000 m³ com densidade 850 kg/m³ tem massa de:",
+  "alternativas": [
+   "8.500 t",
+   "4.250 t",
+   "6.800 t",
+   "10.625 t",
+   "17.000 t"
+  ],
+  "correta": 0,
+  "explicacao": "m = ρV = 850 × 10.000 kg = 8.500 t.",
+  "imagem": "imagens/PET-q47621.png"
+ },
+ {
+  "id": "q47622",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Volume em tanque",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque de capacidade 5.000 m³ está com 60% de seu volume ocupado. O volume armazenado é:",
+  "alternativas": [
+   "2.400 m³",
+   "3.000 m³",
+   "3.750 m³",
+   "6.000 m³",
+   "1.500 m³"
+  ],
+  "correta": 1,
+  "explicacao": "60% de 5.000 = 3.000 m³."
+ },
+ {
+  "id": "q47623",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Ullage e recebimento",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque de 6.000 m³ contém 4.500 m³. O volume livre (ullage) disponível para recebimento é:",
+  "alternativas": [
+   "1.875 m³",
+   "3.000 m³",
+   "1.500 m³",
+   "750 m³",
+   "1.200 m³"
+  ],
+  "correta": 2,
+  "explicacao": "Ullage = 6.000 − 4.500 = 1.500 m³."
+ },
+ {
+  "id": "q47624",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Vazão média de operação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em uma descarga de 18.000 m³ de óleo diesel concluída em 9 h, a vazão média foi de:",
+  "alternativas": [
+   "4.000 m³/h",
+   "1.000 m³/h",
+   "1.600 m³/h",
+   "2.000 m³/h",
+   "2.500 m³/h"
+  ],
+  "correta": 3,
+  "explicacao": "Q = V/t = 18.000/9 = 2.000 m³/h.",
+  "imagem": "imagens/PET-q47624.png"
+ },
+ {
+  "id": "q47625",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Densidade do produto",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma massa de 4.250 t ocupa 5.000 m³ em um tanque. A densidade do produto é:",
+  "alternativas": [
+   "425 kg/m³",
+   "680 kg/m³",
+   "1.062 kg/m³",
+   "1.700 kg/m³",
+   "850 kg/m³"
+  ],
+  "correta": 4,
+  "explicacao": "ρ = m/V = 4.250.000/5.000 = 850 kg/m³."
+ },
+ {
+  "id": "q47626",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Nível em tanque cilíndrico",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque cilíndrico de raio 10 m contém 3.140 m³ de produto. Com π = 3,14, a altura do nível é:",
+  "alternativas": [
+   "10 m",
+   "8 m",
+   "12,5 m",
+   "20 m",
+   "5 m"
+  ],
+  "correta": 0,
+  "explicacao": "h = V/(πr²) = 3.140/(3,14 × 10²) = 10 m."
+ },
+ {
+  "id": "q47627",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Conversão de volume",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um volume de 1.000 m³ de óleo diesel corresponde, em litros, a:",
+  "alternativas": [
+   "1.250.000 L",
+   "1.000.000 L",
+   "2.000.000 L",
+   "500.000 L",
+   "800.000 L"
+  ],
+  "correta": 1,
+  "explicacao": "1 m³ = 1.000 L; logo, 1.000 m³ = 1.000.000 L.",
+  "imagem": "imagens/PET-q47627.png"
+ },
+ {
+  "id": "q47628",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Volume transferido",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Transferindo óleo diesel a 1.200 m³/h durante 5 h, o volume movimentado é:",
+  "alternativas": [
+   "12.000 m³",
+   "3.000 m³",
+   "6.000 m³",
+   "4.800 m³",
+   "7.500 m³"
+  ],
+  "correta": 2,
+  "explicacao": "V = Q·t = 1.200 × 5 = 6.000 m³."
+ },
+ {
+  "id": "q47629",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Percentual de ocupação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um terminal com capacidade total de 20.000 m³ armazena 5.000 m³. A ocupação percentual é:",
+  "alternativas": [
+   "5 %",
+   "15 %",
+   "35 %",
+   "25 %",
+   "30 %"
+  ],
+  "correta": 3,
+  "explicacao": "5.000/20.000 × 100 = 25%."
+ },
+ {
+  "id": "q47630",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Deslocamento e massa",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um volume submerso de 8.000 m³ em água de densidade 1.025 kg/m³ corresponde à massa deslocada de:",
+  "alternativas": [
+   "6.560 t",
+   "10.250 t",
+   "16.400 t",
+   "4.100 t",
+   "8.200 t"
+  ],
+  "correta": 4,
+  "explicacao": "m = ρV = 1.025 × 8.000 kg = 8.200 t.",
+  "imagem": "imagens/PET-q47630.png"
+ },
+ {
+  "id": "q47631",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Área da base do tanque",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A base circular de um tanque de diâmetro 20 m tem área, com π = 3,14, de aproximadamente:",
+  "alternativas": [
+   "314 m²",
+   "392,5 m²",
+   "628 m²",
+   "157 m²",
+   "251,2 m²"
+  ],
+  "correta": 0,
+  "explicacao": "A = π(D/2)² = 3,14 × 10² = 314 m²."
+ },
+ {
+  "id": "q47632",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Volume de tanque cilíndrico",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque cilíndrico de raio 15 m e altura útil 10 m tem capacidade, com π = 3,14, de aproximadamente:",
+  "alternativas": [
+   "14.130 m³",
+   "7.065 m³",
+   "3.532,5 m³",
+   "5.652 m³",
+   "8.831,25 m³"
+  ],
+  "correta": 1,
+  "explicacao": "V = πr²h = 3,14 × 15² × 10 = 7.065 m³."
+ },
+ {
+  "id": "q47633",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Tempo de carregamento de navio",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um navio receberá 36.000 m³ de gasolina à vazão média de 3.000 m³/h. O tempo de carregamento é:",
+  "alternativas": [
+   "6 h",
+   "10 h",
+   "12 h",
+   "15 h",
+   "24 h"
+  ],
+  "correta": 2,
+  "explicacao": "t = V/Q = 36.000/3.000 = 12 h.",
+  "imagem": "imagens/PET-q47633.png"
+ },
+ {
+  "id": "q47634",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Massa da carga",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A carga de 20.000 m³ com densidade 800 kg/m³ tem massa de:",
+  "alternativas": [
+   "12.800 t",
+   "20.000 t",
+   "32.000 t",
+   "16.000 t",
+   "8.000 t"
+  ],
+  "correta": 3,
+  "explicacao": "m = ρV = 800 × 20.000 kg = 16.000 t."
+ },
+ {
+  "id": "q47635",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Volume em tanque",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque de capacidade 8.000 m³ está com 75% de seu volume ocupado. O volume armazenado é:",
+  "alternativas": [
+   "7.500 m³",
+   "12.000 m³",
+   "3.000 m³",
+   "4.800 m³",
+   "6.000 m³"
+  ],
+  "correta": 4,
+  "explicacao": "75% de 8.000 = 6.000 m³."
+ },
+ {
+  "id": "q47636",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Ullage e recebimento",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque de 9.000 m³ contém 6.000 m³. O volume livre (ullage) disponível para recebimento é:",
+  "alternativas": [
+   "3.000 m³",
+   "6.000 m³",
+   "1.500 m³",
+   "2.400 m³",
+   "3.750 m³"
+  ],
+  "correta": 0,
+  "explicacao": "Ullage = 9.000 − 6.000 = 3.000 m³.",
+  "imagem": "imagens/PET-q47636.png"
+ },
+ {
+  "id": "q47637",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Vazão média de operação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em uma descarga de 24.000 m³ de gasolina concluída em 12 h, a vazão média foi de:",
+  "alternativas": [
+   "1.000 m³/h",
+   "2.000 m³/h",
+   "1.600 m³/h",
+   "2.500 m³/h",
+   "4.000 m³/h"
+  ],
+  "correta": 1,
+  "explicacao": "Q = V/t = 24.000/12 = 2.000 m³/h."
+ },
+ {
+  "id": "q47638",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Densidade do produto",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma massa de 6.400 t ocupa 8.000 m³ em um tanque. A densidade do produto é:",
+  "alternativas": [
+   "640 kg/m³",
+   "1.000 kg/m³",
+   "800 kg/m³",
+   "1.600 kg/m³",
+   "400 kg/m³"
+  ],
+  "correta": 2,
+  "explicacao": "ρ = m/V = 6.400.000/8.000 = 800 kg/m³."
+ },
+ {
+  "id": "q47639",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Nível em tanque cilíndrico",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque cilíndrico de raio 5 m contém 785 m³ de produto. Com π = 3,14, a altura do nível é:",
+  "alternativas": [
+   "12,5 m",
+   "20 m",
+   "5 m",
+   "10 m",
+   "8 m"
+  ],
+  "correta": 3,
+  "explicacao": "h = V/(πr²) = 785/(3,14 × 5²) = 10 m.",
+  "imagem": "imagens/PET-q47639.png"
+ },
+ {
+  "id": "q47640",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Conversão de volume",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um volume de 2.500 m³ de gasolina corresponde, em litros, a:",
+  "alternativas": [
+   "5.000.000 L",
+   "1.250.000 L",
+   "2.000.000 L",
+   "3.125.000 L",
+   "2.500.000 L"
+  ],
+  "correta": 4,
+  "explicacao": "1 m³ = 1.000 L; logo, 2.500 m³ = 2.500.000 L."
+ },
+ {
+  "id": "q47641",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Volume transferido",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Transferindo gasolina a 2.000 m³/h durante 6 h, o volume movimentado é:",
+  "alternativas": [
+   "12.000 m³",
+   "6.000 m³",
+   "9.600 m³",
+   "15.000 m³",
+   "24.000 m³"
+  ],
+  "correta": 0,
+  "explicacao": "V = Q·t = 2.000 × 6 = 12.000 m³."
+ },
+ {
+  "id": "q47642",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Percentual de ocupação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um terminal com capacidade total de 15.000 m³ armazena 9.000 m³. A ocupação percentual é:",
+  "alternativas": [
+   "50 %",
+   "60 %",
+   "70 %",
+   "65 %",
+   "40 %"
+  ],
+  "correta": 1,
+  "explicacao": "9.000/15.000 × 100 = 60%.",
+  "imagem": "imagens/PET-q47642.png"
+ },
+ {
+  "id": "q47643",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Deslocamento e massa",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um volume submerso de 12.000 m³ em água de densidade 1.000 kg/m³ corresponde à massa deslocada de:",
+  "alternativas": [
+   "15.000 t",
+   "24.000 t",
+   "12.000 t",
+   "6.000 t",
+   "9.600 t"
+  ],
+  "correta": 2,
+  "explicacao": "m = ρV = 1.000 × 12.000 kg = 12.000 t."
+ },
+ {
+  "id": "q47644",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Área da base do tanque",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A base circular de um tanque de diâmetro 30 m tem área, com π = 3,14, de aproximadamente:",
+  "alternativas": [
+   "1.413 m²",
+   "353,25 m²",
+   "565,2 m²",
+   "706,5 m²",
+   "883,12 m²"
+  ],
+  "correta": 3,
+  "explicacao": "A = π(D/2)² = 3,14 × 15² = 706,5 m²."
+ },
+ {
+  "id": "q47645",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Volume de tanque cilíndrico",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque cilíndrico de raio 8 m e altura útil 9 m tem capacidade, com π = 3,14, de aproximadamente:",
+  "alternativas": [
+   "904,32 m³",
+   "1.446,91 m³",
+   "2.260,8 m³",
+   "3.617,28 m³",
+   "1.808,64 m³"
+  ],
+  "correta": 4,
+  "explicacao": "V = πr²h = 3,14 × 8² × 9 = 1.808,64 m³.",
+  "imagem": "imagens/PET-q47645.png"
+ },
+ {
+  "id": "q47646",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Tempo de carregamento de navio",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um navio receberá 12.000 m³ de querosene de aviação à vazão média de 1.500 m³/h. O tempo de carregamento é:",
+  "alternativas": [
+   "8 h",
+   "6 h",
+   "10 h",
+   "16 h",
+   "4 h"
+  ],
+  "correta": 0,
+  "explicacao": "t = V/Q = 12.000/1.500 = 8 h."
+ },
+ {
+  "id": "q47647",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Massa da carga",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A carga de 5.000 m³ com densidade 900 kg/m³ tem massa de:",
+  "alternativas": [
+   "5.625 t",
+   "4.500 t",
+   "9.000 t",
+   "2.250 t",
+   "3.600 t"
+  ],
+  "correta": 1,
+  "explicacao": "m = ρV = 900 × 5.000 kg = 4.500 t."
+ },
+ {
+  "id": "q47648",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Volume em tanque",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque de capacidade 3.000 m³ está com 40% de seu volume ocupado. O volume armazenado é:",
+  "alternativas": [
+   "2.400 m³",
+   "600 m³",
+   "1.200 m³",
+   "960 m³",
+   "1.500 m³"
+  ],
+  "correta": 2,
+  "explicacao": "40% de 3.000 = 1.200 m³.",
+  "imagem": "imagens/PET-q47648.png"
+ },
+ {
+  "id": "q47649",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Ullage e recebimento",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque de 4.000 m³ contém 1.000 m³. O volume livre (ullage) disponível para recebimento é:",
+  "alternativas": [
+   "1.500 m³",
+   "2.400 m³",
+   "3.750 m³",
+   "3.000 m³",
+   "6.000 m³"
+  ],
+  "correta": 3,
+  "explicacao": "Ullage = 4.000 − 1.000 = 3.000 m³."
+ },
+ {
+  "id": "q47650",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Vazão média de operação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em uma descarga de 9.000 m³ de querosene de aviação concluída em 6 h, a vazão média foi de:",
+  "alternativas": [
+   "1.200 m³/h",
+   "1.875 m³/h",
+   "3.000 m³/h",
+   "750 m³/h",
+   "1.500 m³/h"
+  ],
+  "correta": 4,
+  "explicacao": "Q = V/t = 9.000/6 = 1.500 m³/h."
+ },
+ {
+  "id": "q47651",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Densidade do produto",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma massa de 2.700 t ocupa 3.000 m³ em um tanque. A densidade do produto é:",
+  "alternativas": [
+   "900 kg/m³",
+   "1.125 kg/m³",
+   "1.800 kg/m³",
+   "450 kg/m³",
+   "720 kg/m³"
+  ],
+  "correta": 0,
+  "explicacao": "ρ = m/V = 2.700.000/3.000 = 900 kg/m³.",
+  "imagem": "imagens/PET-q47651.png"
+ },
+ {
+  "id": "q47652",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Nível em tanque cilíndrico",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque cilíndrico de raio 20 m contém 6.280 m³ de produto. Com π = 3,14, a altura do nível é:",
+  "alternativas": [
+   "10 m",
+   "5 m",
+   "2,5 m",
+   "4 m",
+   "6,25 m"
+  ],
+  "correta": 1,
+  "explicacao": "h = V/(πr²) = 6.280/(3,14 × 20²) = 5 m."
+ },
+ {
+  "id": "q47653",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Conversão de volume",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um volume de 500 m³ de querosene de aviação corresponde, em litros, a:",
+  "alternativas": [
+   "250.000 L",
+   "400.000 L",
+   "500.000 L",
+   "625.000 L",
+   "1.000.000 L"
+  ],
+  "correta": 2,
+  "explicacao": "1 m³ = 1.000 L; logo, 500 m³ = 500.000 L."
+ },
+ {
+  "id": "q47654",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Volume transferido",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Transferindo querosene de aviação a 800 m³/h durante 4 h, o volume movimentado é:",
+  "alternativas": [
+   "2.560 m³",
+   "4.000 m³",
+   "6.400 m³",
+   "3.200 m³",
+   "1.600 m³"
+  ],
+  "correta": 3,
+  "explicacao": "V = Q·t = 800 × 4 = 3.200 m³.",
+  "imagem": "imagens/PET-q47654.png"
+ },
+ {
+  "id": "q47655",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Percentual de ocupação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um terminal com capacidade total de 8.000 m³ armazena 2.000 m³. A ocupação percentual é:",
+  "alternativas": [
+   "35 %",
+   "30 %",
+   "5 %",
+   "15 %",
+   "25 %"
+  ],
+  "correta": 4,
+  "explicacao": "2.000/8.000 × 100 = 25%."
+ },
+ {
+  "id": "q47656",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Deslocamento e massa",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um volume submerso de 6.000 m³ em água de densidade 850 kg/m³ corresponde à massa deslocada de:",
+  "alternativas": [
+   "5.100 t",
+   "10.200 t",
+   "2.550 t",
+   "4.080 t",
+   "6.375 t"
+  ],
+  "correta": 0,
+  "explicacao": "m = ρV = 850 × 6.000 kg = 5.100 t."
+ },
+ {
+  "id": "q47657",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Área da base do tanque",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A base circular de um tanque de diâmetro 16 m tem área, com π = 3,14, de aproximadamente:",
+  "alternativas": [
+   "100,48 m²",
+   "200,96 m²",
+   "160,77 m²",
+   "251,2 m²",
+   "401,92 m²"
+  ],
+  "correta": 1,
+  "explicacao": "A = π(D/2)² = 3,14 × 8² = 200,96 m².",
+  "imagem": "imagens/PET-q47657.png"
+ },
+ {
+  "id": "q47658",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Volume de tanque cilíndrico",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque cilíndrico de raio 20 m e altura útil 8 m tem capacidade, com π = 3,14, de aproximadamente:",
+  "alternativas": [
+   "8.038,4 m³",
+   "12.560 m³",
+   "10.048 m³",
+   "20.096 m³",
+   "5.024 m³"
+  ],
+  "correta": 2,
+  "explicacao": "V = πr²h = 3,14 × 20² × 8 = 10.048 m³."
+ },
+ {
+  "id": "q47659",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Tempo de carregamento de navio",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um navio receberá 48.000 m³ de óleo combustível à vazão média de 4.000 m³/h. O tempo de carregamento é:",
+  "alternativas": [
+   "15 h",
+   "24 h",
+   "6 h",
+   "12 h",
+   "10 h"
+  ],
+  "correta": 3,
+  "explicacao": "t = V/Q = 48.000/4.000 = 12 h."
+ },
+ {
+  "id": "q47660",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Massa da carga",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A carga de 15.000 m³ com densidade 1.000 kg/m³ tem massa de:",
+  "alternativas": [
+   "30.000 t",
+   "7.500 t",
+   "12.000 t",
+   "18.750 t",
+   "15.000 t"
+  ],
+  "correta": 4,
+  "explicacao": "m = ρV = 1.000 × 15.000 kg = 15.000 t.",
+  "imagem": "imagens/PET-q47660.png"
+ },
+ {
+  "id": "q47661",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Volume em tanque",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque de capacidade 10.000 m³ está com 80% de seu volume ocupado. O volume armazenado é:",
+  "alternativas": [
+   "8.000 m³",
+   "4.000 m³",
+   "6.400 m³",
+   "10.000 m³",
+   "16.000 m³"
+  ],
+  "correta": 0,
+  "explicacao": "80% de 10.000 = 8.000 m³."
+ },
+ {
+  "id": "q47662",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Ullage e recebimento",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque de 12.000 m³ contém 9.000 m³. O volume livre (ullage) disponível para recebimento é:",
+  "alternativas": [
+   "2.400 m³",
+   "3.000 m³",
+   "3.750 m³",
+   "6.000 m³",
+   "1.500 m³"
+  ],
+  "correta": 1,
+  "explicacao": "Ullage = 12.000 − 9.000 = 3.000 m³."
+ },
+ {
+  "id": "q47663",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Vazão média de operação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em uma descarga de 30.000 m³ de óleo combustível concluída em 10 h, a vazão média foi de:",
+  "alternativas": [
+   "3.750 m³/h",
+   "6.000 m³/h",
+   "3.000 m³/h",
+   "1.500 m³/h",
+   "2.400 m³/h"
+  ],
+  "correta": 2,
+  "explicacao": "Q = V/t = 30.000/10 = 3.000 m³/h.",
+  "imagem": "imagens/PET-q47663.png"
+ },
+ {
+  "id": "q47664",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Densidade do produto",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma massa de 7.500 t ocupa 10.000 m³ em um tanque. A densidade do produto é:",
+  "alternativas": [
+   "1.500 kg/m³",
+   "375 kg/m³",
+   "600 kg/m³",
+   "750 kg/m³",
+   "938 kg/m³"
+  ],
+  "correta": 3,
+  "explicacao": "ρ = m/V = 7.500.000/10.000 = 750 kg/m³."
+ },
+ {
+  "id": "q47665",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Nível em tanque cilíndrico",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque cilíndrico de raio 8 m contém 1.607,68 m³ de produto. Com π = 3,14, a altura do nível é:",
+  "alternativas": [
+   "4 m",
+   "6,4 m",
+   "10 m",
+   "16 m",
+   "8 m"
+  ],
+  "correta": 4,
+  "explicacao": "h = V/(πr²) = 1.607,68/(3,14 × 8²) = 8 m."
+ },
+ {
+  "id": "q47666",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Conversão de volume",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um volume de 4.000 m³ de óleo combustível corresponde, em litros, a:",
+  "alternativas": [
+   "4.000.000 L",
+   "3.200.000 L",
+   "5.000.000 L",
+   "8.000.000 L",
+   "2.000.000 L"
+  ],
+  "correta": 0,
+  "explicacao": "1 m³ = 1.000 L; logo, 4.000 m³ = 4.000.000 L.",
+  "imagem": "imagens/PET-q47666.png"
+ },
+ {
+  "id": "q47667",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Volume transferido",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Transferindo óleo combustível a 2.500 m³/h durante 8 h, o volume movimentado é:",
+  "alternativas": [
+   "25.000 m³",
+   "20.000 m³",
+   "40.000 m³",
+   "10.000 m³",
+   "16.000 m³"
+  ],
+  "correta": 1,
+  "explicacao": "V = Q·t = 2.500 × 8 = 20.000 m³."
+ },
+ {
+  "id": "q47668",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Percentual de ocupação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um terminal com capacidade total de 25.000 m³ armazena 10.000 m³. A ocupação percentual é:",
+  "alternativas": [
+   "45 %",
+   "20 %",
+   "40 %",
+   "30 %",
+   "50 %"
+  ],
+  "correta": 2,
+  "explicacao": "10.000/25.000 × 100 = 40%."
+ },
+ {
+  "id": "q47669",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Deslocamento e massa",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um volume submerso de 10.000 m³ em água de densidade 900 kg/m³ corresponde à massa deslocada de:",
+  "alternativas": [
+   "4.500 t",
+   "7.200 t",
+   "11.250 t",
+   "9.000 t",
+   "18.000 t"
+  ],
+  "correta": 3,
+  "explicacao": "m = ρV = 900 × 10.000 kg = 9.000 t.",
+  "imagem": "imagens/PET-q47669.png"
+ },
+ {
+  "id": "q47670",
+  "materia": "Transporte Marítimo e Terminais",
+  "assunto": "Área da base do tanque",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A base circular de um tanque de diâmetro 40 m tem área, com π = 3,14, de aproximadamente:",
+  "alternativas": [
+   "1.004,8 m²",
+   "1.570 m²",
+   "2.512 m²",
+   "628 m²",
+   "1.256 m²"
+  ],
+  "correta": 4,
+  "explicacao": "A = π(D/2)² = 3,14 × 20² = 1.256 m²."
+ },
+ {
+  "id": "q47671",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma bomba centrífuga transfere energia ao fluido principalmente por meio de:",
+  "alternativas": [
+   "Um rotor (impelidor) que acelera o líquido, convertendo velocidade em pressão",
+   "Um parafuso sem fim apenas",
+   "Aquecimento do fluido na carcaça",
+   "Um pistão que comprime o líquido",
+   "Engrenagens que aprisionam volumes fixos"
+  ],
+  "correta": 0,
+  "explicacao": "Na centrífuga, o rotor imprime energia cinética, convertida em pressão na voluta/difusor."
+ },
+ {
+  "id": "q47672",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Cavitação em uma bomba centrífuga ocorre quando:",
+  "alternativas": [
+   "A temperatura do líquido é baixa",
+   "A pressão na sucção cai a ponto de vaporizar o líquido, formando bolhas que colapsam",
+   "A vazão é exatamente a de projeto",
+   "O motor gira no sentido correto",
+   "O nível do tanque de sucção é alto"
+  ],
+  "correta": 1,
+  "explicacao": "Bolhas de vapor colapsam no rotor, causando ruído, vibração e erosão.",
+  "imagem": "imagens/PET-q47672.png"
+ },
+ {
+  "id": "q47673",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O NPSH disponível de um sistema deve ser, em relação ao NPSH requerido pela bomba:",
+  "alternativas": [
+   "Menor, para aumentar a vazão",
+   "Igual a zero",
+   "Maior, para evitar cavitação",
+   "Irrelevante para a operação",
+   "Sempre negativo"
+  ],
+  "correta": 2,
+  "explicacao": "Se o NPSH disponível for menor que o requerido, haverá cavitação."
+ },
+ {
+  "id": "q47674",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Bombas de deslocamento positivo (ex.: engrenagens, pistão) caracterizam-se por:",
+  "alternativas": [
+   "Depender apenas da gravidade",
+   "Operar somente com gases",
+   "Dispensar válvula de alívio na descarga",
+   "Deslocar volumes aproximadamente fixos por ciclo/rotação",
+   "Não gerar pressão em nenhuma condição"
+  ],
+  "correta": 3,
+  "explicacao": "Por deslocarem volume fixo, exigem alívio: fechar a descarga eleva a pressão perigosamente."
+ },
+ {
+  "id": "q47675",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um compressor centrífugo é tipicamente empregado para:",
+  "alternativas": [
+   "Medir a vazão de óleo",
+   "Aquecer água de processo",
+   "Pequenas vazões de líquido viscoso",
+   "Armazenar gás liquefeito",
+   "Grandes vazões de gás com elevação moderada de pressão por estágio"
+  ],
+  "correta": 4,
+  "explicacao": "Compressores centrífugos atendem grandes vazões gasosas em múltiplos estágios.",
+  "imagem": "imagens/PET-q47675.png"
+ },
+ {
+  "id": "q47676",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em um permutador casco-tubo, a troca térmica ocorre entre:",
+  "alternativas": [
+   "Um fluido que passa pelos tubos e outro que circula pelo casco",
+   "O vapor e a parede externa do prédio",
+   "Dois sólidos em contato direto",
+   "O fluido e o ar ambiente apenas",
+   "Apenas dentro de um único tubo"
+  ],
+  "correta": 0,
+  "explicacao": "Casco-tubo é o permutador clássico de processo, com fluidos separados pela parede dos tubos."
+ },
+ {
+  "id": "q47677",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma válvula de controle pneumática recebe sinal de atuação tipicamente em:",
+  "alternativas": [
+   "Água de resfriamento",
+   "Ar comprimido modulado (ex.: posicionador que ajusta a abertura)",
+   "Vapor de alta pressão apenas",
+   "Óleo lubrificante do motor",
+   "Gás natural de processo"
+  ],
+  "correta": 1,
+  "explicacao": "Atuadores pneumáticos usam ar de instrumento; o posicionador garante a abertura comandada."
+ },
+ {
+  "id": "q47678",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O transmissor de pressão em uma malha de controle tem a função de:",
+  "alternativas": [
+   "Gerar ar comprimido para o atuador",
+   "Armazenar o histórico de alarmes apenas",
+   "Medir a pressão e enviar sinal padronizado ao controlador/sistema",
+   "Aquecer o fluido do processo",
+   "Abrir e fechar a válvula diretamente"
+  ],
+  "correta": 2,
+  "explicacao": "Transmissores convertem a variável medida em sinal (ex.: 4-20 mA) para o sistema de controle.",
+  "imagem": "imagens/PET-q47678.png"
+ },
+ {
+  "id": "q47679",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em uma malha de controle em malha fechada (feedback):",
+  "alternativas": [
+   "O setpoint é irrelevante",
+   "A ação independe do processo",
+   "Não há medição da variável controlada",
+   "A variável medida é comparada ao setpoint e o erro orienta a ação de controle",
+   "O atuador nunca se move"
+  ],
+  "correta": 3,
+  "explicacao": "Realimentação é a essência da malha fechada: medir, comparar e corrigir."
+ },
+ {
+  "id": "q47680",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O sinal analógico padronizado 4-20 mA é usado em instrumentação porque:",
+  "alternativas": [
+   "Elimina a necessidade de transmissor",
+   "Consome mais energia que sinais digitais",
+   "Dispensa qualquer calibração",
+   "Só funciona em distâncias curtas de centímetros",
+   "O 4 mA vivo permite distinguir zero de medição de falha/circuito aberto"
+  ],
+  "correta": 4,
+  "explicacao": "Com zero vivo em 4 mA, 0 mA indica falha, não medição mínima."
+ },
+ {
+  "id": "q47681",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um manômetro do tipo Bourdon mede pressão por:",
+  "alternativas": [
+   "Deformação de um tubo curvo que tende a se endireitar com a pressão",
+   "Variação da resistência elétrica de um fio apenas",
+   "Tempo de voo de ultrassom",
+   "Mudança de cor de um reagente",
+   "Peso de uma coluna de areia"
+  ],
+  "correta": 0,
+  "explicacao": "O tubo de Bourdon converte pressão em deslocamento mecânico do ponteiro.",
+  "imagem": "imagens/PET-q47681.png"
+ },
+ {
+  "id": "q47682",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A medição de vazão por placa de orifício baseia-se em:",
+  "alternativas": [
+   "Variação da temperatura do tubo",
+   "Queda de pressão gerada pela restrição, relacionada à vazão",
+   "Peso do fluido acumulado",
+   "Velocidade do som no ar",
+   "Contagem de gotas por minuto"
+  ],
+  "correta": 1,
+  "explicacao": "Elementos de pressão diferencial inferem a vazão a partir do ΔP na restrição."
+ },
+ {
+  "id": "q47683",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um medidor de vazão ultrassônico não intrusivo mede, em essência:",
+  "alternativas": [
+   "O nível do reservatório",
+   "A vibração da bomba",
+   "Diferença de tempo de trânsito do som a favor e contra o escoamento",
+   "A cor do fluido na tubulação",
+   "A pressão estática do tanque"
+  ],
+  "correta": 2,
+  "explicacao": "O tempo de trânsito ultrassônico varia com a velocidade do fluido."
+ },
+ {
+  "id": "q47684",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A calibração de um instrumento consiste em:",
+  "alternativas": [
+   "Desligar o instrumento por um dia",
+   "Pintar o instrumento com cor padronizada",
+   "Trocar o instrumento por um novo sempre",
+   "Comparar suas indicações com um padrão rastreável e ajustar/registrar desvios",
+   "Elevar o setpoint do processo"
+  ],
+  "correta": 3,
+  "explicacao": "Calibrar garante confiabilidade metrológica das medições.",
+  "imagem": "imagens/PET-q47684.png"
+ },
+ {
+  "id": "q47685",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em metrologia, rastreabilidade significa que a medição pode ser relacionada a:",
+  "alternativas": [
+   "Opinião do operador mais experiente",
+   "Média de leituras sem registro",
+   "Valor nominal de placa do equipamento",
+   "Última leitura do turno anterior",
+   "Padrões reconhecidos por cadeia ininterrupta de comparações documentadas"
+  ],
+  "correta": 4,
+  "explicacao": "Rastreabilidade liga o resultado a padrões nacionais/internacionais com incertezas conhecidas."
+ },
+ {
+  "id": "q47686",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A incerteza de medição expressa:",
+  "alternativas": [
+   "A faixa de valores que razoavelmente pode ser atribuída ao mensurando",
+   "A certeza absoluta do valor verdadeiro",
+   "O preço do instrumento",
+   "O tempo entre calibrações",
+   "O erro grosseiro do operador"
+  ],
+  "correta": 0,
+  "explicacao": "Nenhuma medição é exata; a incerteza quantifica a dispersão esperada dos valores."
+ },
+ {
+  "id": "q47687",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um sistema instrumentado de segurança (SIS) tem por função:",
+  "alternativas": [
+   "Eliminar todos os alarmes da planta",
+   "Levar o processo a estado seguro quando limites perigosos são atingidos, independentemente do controle básico",
+   "Dispensar válvulas de alívio em qualquer caso",
+   "Aumentar a produção acima do projeto",
+   "Substituir os procedimentos operacionais"
+  ],
+  "correta": 1,
+  "explicacao": "O SIS é camada de proteção independente, atuando em demanda para evitar acidentes.",
+  "imagem": "imagens/PET-q47687.png"
+ },
+ {
+  "id": "q47688",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Válvulas que, na falta de ar/energia, assumem posição segura são chamadas de:",
+  "alternativas": [
+   "Válvulas de agulha",
+   "Válvulas de retenção",
+   "Falha-segura (fail-safe), ex.: falha-fechada ou falha-aberta conforme o risco",
+   "Válvulas globo",
+   "Válvulas borboleta apenas"
+  ],
+  "correta": 2,
+  "explicacao": "A posição de falha é definida pela análise de risco do processo."
+ },
+ {
+  "id": "q47689",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A válvula de retenção (check) permite escoamento:",
+  "alternativas": [
+   "Nos dois sentidos igualmente",
+   "Apenas quando acionada manualmente",
+   "Somente com gás, nunca com líquido",
+   "Em um único sentido, bloqueando o retorno do fluido",
+   "Sem qualquer perda de carga"
+  ],
+  "correta": 3,
+  "explicacao": "Retenções protegem bombas e evitam refluxo e golpes associados."
+ },
+ {
+  "id": "q47690",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um filtro na sucção de uma bomba serve para:",
+  "alternativas": [
+   "Elevar a pressão de descarga",
+   "Resfriar o motor elétrico",
+   "Medir a vazão do sistema",
+   "Aumentar a viscosidade do fluido",
+   "Reter sólidos que danificariam o rotor e selos"
+  ],
+  "correta": 4,
+  "explicacao": "Filtros protegem o equipamento; seu entupimento eleva a perda de carga na sucção.",
+  "imagem": "imagens/PET-q47690.png"
+ },
+ {
+  "id": "q47691",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A selagem mecânica de uma bomba centrífuga tem a função de:",
+  "alternativas": [
+   "Impedir vazamento do produto pelo eixo rotativo",
+   "Medir a temperatura do mancal",
+   "Lubrificar o acoplamento apenas",
+   "Aumentar a rotação do rotor",
+   "Filtrar o fluido bombeado"
+  ],
+  "correta": 0,
+  "explicacao": "Selos mecânicos contêm o fluido no eixo; sua falha é causa comum de vazamentos."
+ },
+ {
+  "id": "q47692",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Vibração excessiva em um conjunto motor-bomba pode indicar:",
+  "alternativas": [
+   "Pressão atmosférica elevada",
+   "Desalinhamento, desbalanceamento, cavitação ou desgaste de rolamentos",
+   "Operação perfeitamente normal sempre",
+   "Nível alto no tanque de destino",
+   "Boa calibração dos instrumentos"
+  ],
+  "correta": 1,
+  "explicacao": "Análise de vibração é ferramenta clássica de manutenção preditiva."
+ },
+ {
+  "id": "q47693",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A manutenção preditiva baseia-se em:",
+  "alternativas": [
+   "Trocar peças apenas após a quebra",
+   "Calendário fixo sem qualquer medição",
+   "Monitorar condição (vibração, temperatura, óleo) para intervir antes da falha",
+   "Opinião sem dados do equipamento",
+   "Parar a planta todos os dias"
+  ],
+  "correta": 2,
+  "explicacao": "Preditiva usa indicadores de condição para planejar intervenções.",
+  "imagem": "imagens/PET-q47693.png"
+ },
+ {
+  "id": "q47694",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em um motor elétrico, a corrente de partida é tipicamente:",
+  "alternativas": [
+   "Sempre igual a zero",
+   "Igual à corrente de um LED",
+   "Independente da tensão aplicada",
+   "Bem maior que a corrente nominal de regime",
+   "Menor que a corrente em vazio"
+  ],
+  "correta": 3,
+  "explicacao": "Partidas diretas geram correntes elevadas; por isso usam-se métodos de partida suave quando necessário."
+ },
+ {
+  "id": "q47695",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O aterramento de equipamentos e tubulações em área de inflamáveis visa:",
+  "alternativas": [
+   "Dispensar o uso de EPI",
+   "Melhorar a pintura externa",
+   "Aumentar a resistência elétrica do solo",
+   "Elevar a temperatura do produto",
+   "Dissipar cargas eletrostáticas e reduzir risco de faísca"
+  ],
+  "correta": 4,
+  "explicacao": "Eletricidade estática é fonte de ignição relevante em transferência de inflamáveis."
+ },
+ {
+  "id": "q47696",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um termopar mede temperatura a partir de:",
+  "alternativas": [
+   "Tensão gerada na junção de dois metais diferentes submetida a gradiente térmico",
+   "Resistência de um fio de platina exclusivamente",
+   "Expansão de um líquido em capilar apenas",
+   "Mudança de cor de uma fita",
+   "Pressão de vapor de um gás confinado somente"
+  ],
+  "correta": 0,
+  "explicacao": "Termopares usam o efeito Seebeck; já a termorresistência (RTD) usa variação de resistência.",
+  "imagem": "imagens/PET-q47696.png"
+ },
+ {
+  "id": "q47697",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A manutenção preventiva difere da corretiva porque a preventiva:",
+  "alternativas": [
+   "Só acontece após a quebra do equipamento",
+   "É planejada para evitar falhas, antes que ocorram",
+   "Dispensa qualquer planejamento",
+   "Não usa peças de reposição",
+   "É feita apenas por terceiros"
+  ],
+  "correta": 1,
+  "explicacao": "Preventiva segue planos e periodicidades; corretiva responde à falha já ocorrida."
+ },
+ {
+  "id": "q47698",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Equipamentos e instrumentação",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Ao alinhar uma rota de transferência, o operador deve confirmar:",
+  "alternativas": [
+   "Somente o horário do turno",
+   "Apenas o nível do tanque de origem",
+   "Válvulas abertas/fechadas conforme o plano, destino correto e caminho livre até o tanque/navio",
+   "Somente a pressão atmosférica",
+   "Apenas a cor das tubulações"
+  ],
+  "correta": 2,
+  "explicacao": "Erro de alinhamento causa mistura de produtos, transbordamento e vazamentos."
+ },
+ {
+  "id": "q47699",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma bomba eleva produto de densidade 850 kg/m³ com vazão 0,2 m³/s e altura manométrica de 50 m. Com g = 10 m/s², a potência hidráulica é:",
+  "alternativas": [
+   "106,25 kW",
+   "170 kW",
+   "42,5 kW",
+   "85 kW",
+   "68 kW"
+  ],
+  "correta": 3,
+  "explicacao": "P = ρgQH = 850 × 10 × 0,2 × 50 = 85.000 W = 85 kW.",
+  "imagem": "imagens/PET-q47699.png"
+ },
+ {
+  "id": "q47700",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Conversão de temperatura",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um sensor indica 20 °C no processo. Essa temperatura, em kelvin, é:",
+  "alternativas": [
+   "586 K",
+   "146 K",
+   "234 K",
+   "366 K",
+   "293 K"
+  ],
+  "correta": 4,
+  "explicacao": "T(K) = 20 + 273 = 293 K."
+ },
+ {
+  "id": "q47701",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um resistor de 10 Ω é percorrido por corrente de 2 A. A tensão sobre ele é:",
+  "alternativas": [
+   "20 V",
+   "10 V",
+   "16 V",
+   "25 V",
+   "40 V"
+  ],
+  "correta": 0,
+  "explicacao": "V = R·I = 10 × 2 = 20 V."
+ },
+ {
+  "id": "q47702",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um motor alimentado a 220 V consome 10 A (considerando fator de potência unitário). Sua potência elétrica é:",
+  "alternativas": [
+   "1,76 kW",
+   "2,2 kW",
+   "2,75 kW",
+   "4,4 kW",
+   "1,1 kW"
+  ],
+  "correta": 1,
+  "explicacao": "P = V·I = 220 × 10 = 2.200 W = 2,2 kW.",
+  "imagem": "imagens/PET-q47702.png"
+ },
+ {
+  "id": "q47703",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Energia consumida",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um equipamento de 50 kW opera por 8 h. A energia consumida é:",
+  "alternativas": [
+   "500 kWh",
+   "800 kWh",
+   "400 kWh",
+   "200 kWh",
+   "320 kWh"
+  ],
+  "correta": 2,
+  "explicacao": "E = P·t = 50 × 8 = 400 kWh."
+ },
+ {
+  "id": "q47704",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Eficiência",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma máquina entrega 80 kW úteis consumindo 100 kW. Sua eficiência é:",
+  "alternativas": [
+   "85 %",
+   "60 %",
+   "70 %",
+   "80 %",
+   "90 %"
+  ],
+  "correta": 3,
+  "explicacao": "η = 80/100 × 100 = 80%."
+ },
+ {
+  "id": "q47705",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Pressão absoluta",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um manômetro indica 300 kPa e a pressão atmosférica local é 100 kPa. A pressão absoluta é:",
+  "alternativas": [
+   "200 kPa",
+   "320 kPa",
+   "500 kPa",
+   "800 kPa",
+   "400 kPa"
+  ],
+  "correta": 4,
+  "explicacao": "p_abs = p_man + p_atm = 300 + 100 = 400 kPa.",
+  "imagem": "imagens/PET-q47705.png"
+ },
+ {
+  "id": "q47706",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Transmissão por engrenagens",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma engrenagem motora de 20 dentes gira a 1.800 rpm e aciona outra de 40 dentes. A rotação da engrenagem movida é:",
+  "alternativas": [
+   "900 rpm",
+   "720 rpm",
+   "1.125 rpm",
+   "1.800 rpm",
+   "450 rpm"
+  ],
+  "correta": 0,
+  "explicacao": "n2 = n1·z1/z2 = 1.800 × 20/40 = 900 rpm."
+ },
+ {
+  "id": "q47707",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Conversão de vazão",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A vazão de uma bomba é 36 m³/h. Em L/s, ela equivale a:",
+  "alternativas": [
+   "12,5 L/s",
+   "10 L/s",
+   "20 L/s",
+   "5 L/s",
+   "8 L/s"
+  ],
+  "correta": 1,
+  "explicacao": "36 m³/h = 36.000 L/h ÷ 3.600 = 10 L/s."
+ },
+ {
+  "id": "q47708",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Tempo de enchimento",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque deve receber 120 m³ à vazão de 20 m³/h. O tempo de enchimento é:",
+  "alternativas": [
+   "12 h",
+   "3 h",
+   "6 h",
+   "4,8 h",
+   "7,5 h"
+  ],
+  "correta": 2,
+  "explicacao": "t = V/Q = 120/20 = 6 h.",
+  "imagem": "imagens/PET-q47708.png"
+ },
+ {
+  "id": "q47709",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Sinal 4-20 mA",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um transmissor com faixa de 0 a 20 bar envia 12 mA (sinal 4-20 mA). A pressão medida é:",
+  "alternativas": [
+   "5 bar",
+   "8 bar",
+   "12,5 bar",
+   "10 bar",
+   "20 bar"
+  ],
+  "correta": 3,
+  "explicacao": "Valor = (12−4)/16 × 20 = 10 bar."
+ },
+ {
+  "id": "q47710",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Tensão mecânica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma barra sofre força axial de 5.000 N em seção de 0,05 m². A tensão normal média é:",
+  "alternativas": [
+   "80 kPa",
+   "125 kPa",
+   "200 kPa",
+   "50 kPa",
+   "100 kPa"
+  ],
+  "correta": 4,
+  "explicacao": "σ = F/A = 5.000/0,05 = 100.000 Pa = 100 kPa."
+ },
+ {
+  "id": "q47711",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Calor sensível",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Aquecer 100 kg de um fluido com calor específico de 2 kJ/(kg·°C) em 30 °C requer, sem perdas, a energia de:",
+  "alternativas": [
+   "6.000 kJ",
+   "7.500 kJ",
+   "12.000 kJ",
+   "3.000 kJ",
+   "4.800 kJ"
+  ],
+  "correta": 0,
+  "explicacao": "Q = m·c·ΔT = 100 × 2 × 30 = 6.000 kJ.",
+  "imagem": "imagens/PET-q47711.png"
+ },
+ {
+  "id": "q47712",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma bomba eleva produto de densidade 1.000 kg/m³ com vazão 0,1 m³/s e altura manométrica de 80 m. Com g = 10 m/s², a potência hidráulica é:",
+  "alternativas": [
+   "160 kW",
+   "80 kW",
+   "40 kW",
+   "64 kW",
+   "100 kW"
+  ],
+  "correta": 1,
+  "explicacao": "P = ρgQH = 1.000 × 10 × 0,1 × 80 = 80.000 W = 80 kW."
+ },
+ {
+  "id": "q47713",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Conversão de temperatura",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um sensor indica 35 °C no processo. Essa temperatura, em kelvin, é:",
+  "alternativas": [
+   "154 K",
+   "246 K",
+   "308 K",
+   "385 K",
+   "616 K"
+  ],
+  "correta": 2,
+  "explicacao": "T(K) = 35 + 273 = 308 K."
+ },
+ {
+  "id": "q47714",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um resistor de 20 Ω é percorrido por corrente de 3 A. A tensão sobre ele é:",
+  "alternativas": [
+   "48 V",
+   "75 V",
+   "120 V",
+   "60 V",
+   "30 V"
+  ],
+  "correta": 3,
+  "explicacao": "V = R·I = 20 × 3 = 60 V.",
+  "imagem": "imagens/PET-q47714.png"
+ },
+ {
+  "id": "q47715",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um motor alimentado a 380 V consome 20 A (considerando fator de potência unitário). Sua potência elétrica é:",
+  "alternativas": [
+   "9,5 kW",
+   "15,2 kW",
+   "3,8 kW",
+   "6,08 kW",
+   "7,6 kW"
+  ],
+  "correta": 4,
+  "explicacao": "P = V·I = 380 × 20 = 7.600 W = 7,6 kW."
+ },
+ {
+  "id": "q47716",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Energia consumida",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um equipamento de 100 kW opera por 10 h. A energia consumida é:",
+  "alternativas": [
+   "1.000 kWh",
+   "2.000 kWh",
+   "500 kWh",
+   "800 kWh",
+   "1.250 kWh"
+  ],
+  "correta": 0,
+  "explicacao": "E = P·t = 100 × 10 = 1.000 kWh."
+ },
+ {
+  "id": "q47717",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Eficiência",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma máquina entrega 90 kW úteis consumindo 120 kW. Sua eficiência é:",
+  "alternativas": [
+   "55 %",
+   "75 %",
+   "65 %",
+   "85 %",
+   "80 %"
+  ],
+  "correta": 1,
+  "explicacao": "η = 90/120 × 100 = 75%.",
+  "imagem": "imagens/PET-q47717.png"
+ },
+ {
+  "id": "q47718",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Pressão absoluta",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um manômetro indica 450 kPa e a pressão atmosférica local é 100 kPa. A pressão absoluta é:",
+  "alternativas": [
+   "440 kPa",
+   "688 kPa",
+   "550 kPa",
+   "1.100 kPa",
+   "275 kPa"
+  ],
+  "correta": 2,
+  "explicacao": "p_abs = p_man + p_atm = 450 + 100 = 550 kPa."
+ },
+ {
+  "id": "q47719",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Transmissão por engrenagens",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma engrenagem motora de 15 dentes gira a 1.200 rpm e aciona outra de 30 dentes. A rotação da engrenagem movida é:",
+  "alternativas": [
+   "750 rpm",
+   "1.200 rpm",
+   "300 rpm",
+   "600 rpm",
+   "480 rpm"
+  ],
+  "correta": 3,
+  "explicacao": "n2 = n1·z1/z2 = 1.200 × 15/30 = 600 rpm."
+ },
+ {
+  "id": "q47720",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Conversão de vazão",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A vazão de uma bomba é 72 m³/h. Em L/s, ela equivale a:",
+  "alternativas": [
+   "40 L/s",
+   "10 L/s",
+   "16 L/s",
+   "25 L/s",
+   "20 L/s"
+  ],
+  "correta": 4,
+  "explicacao": "72 m³/h = 72.000 L/h ÷ 3.600 = 20 L/s.",
+  "imagem": "imagens/PET-q47720.png"
+ },
+ {
+  "id": "q47721",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Tempo de enchimento",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque deve receber 300 m³ à vazão de 50 m³/h. O tempo de enchimento é:",
+  "alternativas": [
+   "6 h",
+   "3 h",
+   "4,8 h",
+   "7,5 h",
+   "12 h"
+  ],
+  "correta": 0,
+  "explicacao": "t = V/Q = 300/50 = 6 h."
+ },
+ {
+  "id": "q47722",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Sinal 4-20 mA",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um transmissor com faixa de 0 a 20 bar envia 8 mA (sinal 4-20 mA). A pressão medida é:",
+  "alternativas": [
+   "4 bar",
+   "5 bar",
+   "6,25 bar",
+   "10 bar",
+   "2,5 bar"
+  ],
+  "correta": 1,
+  "explicacao": "Valor = (8−4)/16 × 20 = 5 bar."
+ },
+ {
+  "id": "q47723",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Tensão mecânica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma barra sofre força axial de 12.000 N em seção de 0,1 m². A tensão normal média é:",
+  "alternativas": [
+   "150 kPa",
+   "240 kPa",
+   "120 kPa",
+   "60 kPa",
+   "96 kPa"
+  ],
+  "correta": 2,
+  "explicacao": "σ = F/A = 12.000/0,1 = 120.000 Pa = 120 kPa.",
+  "imagem": "imagens/PET-q47723.png"
+ },
+ {
+  "id": "q47724",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Calor sensível",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Aquecer 50 kg de um fluido com calor específico de 4 kJ/(kg·°C) em 20 °C requer, sem perdas, a energia de:",
+  "alternativas": [
+   "8.000 kJ",
+   "2.000 kJ",
+   "3.200 kJ",
+   "4.000 kJ",
+   "5.000 kJ"
+  ],
+  "correta": 3,
+  "explicacao": "Q = m·c·ΔT = 50 × 4 × 20 = 4.000 kJ."
+ },
+ {
+  "id": "q47725",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma bomba eleva produto de densidade 800 kg/m³ com vazão 0,3 m³/s e altura manométrica de 40 m. Com g = 10 m/s², a potência hidráulica é:",
+  "alternativas": [
+   "48 kW",
+   "76,8 kW",
+   "120 kW",
+   "192 kW",
+   "96 kW"
+  ],
+  "correta": 4,
+  "explicacao": "P = ρgQH = 800 × 10 × 0,3 × 40 = 96.000 W = 96 kW."
+ },
+ {
+  "id": "q47726",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Conversão de temperatura",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um sensor indica 60 °C no processo. Essa temperatura, em kelvin, é:",
+  "alternativas": [
+   "333 K",
+   "266 K",
+   "416 K",
+   "666 K",
+   "166 K"
+  ],
+  "correta": 0,
+  "explicacao": "T(K) = 60 + 273 = 333 K.",
+  "imagem": "imagens/PET-q47726.png"
+ },
+ {
+  "id": "q47727",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um resistor de 5 Ω é percorrido por corrente de 4 A. A tensão sobre ele é:",
+  "alternativas": [
+   "25 V",
+   "20 V",
+   "40 V",
+   "10 V",
+   "16 V"
+  ],
+  "correta": 1,
+  "explicacao": "V = R·I = 5 × 4 = 20 V."
+ },
+ {
+  "id": "q47728",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um motor alimentado a 110 V consome 5 A (considerando fator de potência unitário). Sua potência elétrica é:",
+  "alternativas": [
+   "1,1 kW",
+   "0,28 kW",
+   "0,55 kW",
+   "0,44 kW",
+   "0,69 kW"
+  ],
+  "correta": 2,
+  "explicacao": "P = V·I = 110 × 5 = 550 W = 0,55 kW."
+ },
+ {
+  "id": "q47729",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Energia consumida",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um equipamento de 75 kW opera por 6 h. A energia consumida é:",
+  "alternativas": [
+   "225 kWh",
+   "360 kWh",
+   "562 kWh",
+   "450 kWh",
+   "900 kWh"
+  ],
+  "correta": 3,
+  "explicacao": "E = P·t = 75 × 6 = 450 kWh.",
+  "imagem": "imagens/PET-q47729.png"
+ },
+ {
+  "id": "q47730",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Eficiência",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma máquina entrega 75 kW úteis consumindo 100 kW. Sua eficiência é:",
+  "alternativas": [
+   "65 %",
+   "85 %",
+   "80 %",
+   "55 %",
+   "75 %"
+  ],
+  "correta": 4,
+  "explicacao": "η = 75/100 × 100 = 75%."
+ },
+ {
+  "id": "q47731",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Pressão absoluta",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um manômetro indica 200 kPa e a pressão atmosférica local é 100 kPa. A pressão absoluta é:",
+  "alternativas": [
+   "300 kPa",
+   "375 kPa",
+   "600 kPa",
+   "150 kPa",
+   "240 kPa"
+  ],
+  "correta": 0,
+  "explicacao": "p_abs = p_man + p_atm = 200 + 100 = 300 kPa."
+ },
+ {
+  "id": "q47732",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Transmissão por engrenagens",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma engrenagem motora de 10 dentes gira a 3.600 rpm e aciona outra de 50 dentes. A rotação da engrenagem movida é:",
+  "alternativas": [
+   "1.440 rpm",
+   "720 rpm",
+   "360 rpm",
+   "576 rpm",
+   "900 rpm"
+  ],
+  "correta": 1,
+  "explicacao": "n2 = n1·z1/z2 = 3.600 × 10/50 = 720 rpm.",
+  "imagem": "imagens/PET-q47732.png"
+ },
+ {
+  "id": "q47733",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Conversão de vazão",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A vazão de uma bomba é 18 m³/h. Em L/s, ela equivale a:",
+  "alternativas": [
+   "2,5 L/s",
+   "4 L/s",
+   "5 L/s",
+   "6,25 L/s",
+   "10 L/s"
+  ],
+  "correta": 2,
+  "explicacao": "18 m³/h = 18.000 L/h ÷ 3.600 = 5 L/s."
+ },
+ {
+  "id": "q47734",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Tempo de enchimento",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque deve receber 80 m³ à vazão de 16 m³/h. O tempo de enchimento é:",
+  "alternativas": [
+   "4 h",
+   "6,25 h",
+   "10 h",
+   "5 h",
+   "2,5 h"
+  ],
+  "correta": 3,
+  "explicacao": "t = V/Q = 80/16 = 5 h."
+ },
+ {
+  "id": "q47735",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Sinal 4-20 mA",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um transmissor com faixa de 0 a 20 bar envia 16 mA (sinal 4-20 mA). A pressão medida é:",
+  "alternativas": [
+   "18,75 bar",
+   "30 bar",
+   "7,5 bar",
+   "12 bar",
+   "15 bar"
+  ],
+  "correta": 4,
+  "explicacao": "Valor = (16−4)/16 × 20 = 15 bar.",
+  "imagem": "imagens/PET-q47735.png"
+ },
+ {
+  "id": "q47736",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Tensão mecânica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma barra sofre força axial de 3.000 N em seção de 0,03 m². A tensão normal média é:",
+  "alternativas": [
+   "100 kPa",
+   "200 kPa",
+   "50 kPa",
+   "80 kPa",
+   "125 kPa"
+  ],
+  "correta": 0,
+  "explicacao": "σ = F/A = 3.000/0,03 = 100.000 Pa = 100 kPa."
+ },
+ {
+  "id": "q47737",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Calor sensível",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Aquecer 200 kg de um fluido com calor específico de 1 kJ/(kg·°C) em 50 °C requer, sem perdas, a energia de:",
+  "alternativas": [
+   "5.000 kJ",
+   "10.000 kJ",
+   "8.000 kJ",
+   "12.500 kJ",
+   "20.000 kJ"
+  ],
+  "correta": 1,
+  "explicacao": "Q = m·c·ΔT = 200 × 1 × 50 = 10.000 kJ."
+ },
+ {
+  "id": "q47738",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma bomba eleva produto de densidade 900 kg/m³ com vazão 0,15 m³/s e altura manométrica de 60 m. Com g = 10 m/s², a potência hidráulica é:",
+  "alternativas": [
+   "64,8 kW",
+   "101,25 kW",
+   "81 kW",
+   "162 kW",
+   "40,5 kW"
+  ],
+  "correta": 2,
+  "explicacao": "P = ρgQH = 900 × 10 × 0,15 × 60 = 81.000 W = 81 kW.",
+  "imagem": "imagens/PET-q47738.png"
+ },
+ {
+  "id": "q47739",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Conversão de temperatura",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um sensor indica 100 °C no processo. Essa temperatura, em kelvin, é:",
+  "alternativas": [
+   "466 K",
+   "746 K",
+   "186 K",
+   "373 K",
+   "298 K"
+  ],
+  "correta": 3,
+  "explicacao": "T(K) = 100 + 273 = 373 K."
+ },
+ {
+  "id": "q47740",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um resistor de 40 Ω é percorrido por corrente de 1,5 A. A tensão sobre ele é:",
+  "alternativas": [
+   "120 V",
+   "30 V",
+   "48 V",
+   "75 V",
+   "60 V"
+  ],
+  "correta": 4,
+  "explicacao": "V = R·I = 40 × 1,5 = 60 V."
+ },
+ {
+  "id": "q47741",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um motor alimentado a 440 V consome 15 A (considerando fator de potência unitário). Sua potência elétrica é:",
+  "alternativas": [
+   "6,6 kW",
+   "3,3 kW",
+   "5,28 kW",
+   "8,25 kW",
+   "13,2 kW"
+  ],
+  "correta": 0,
+  "explicacao": "P = V·I = 440 × 15 = 6.600 W = 6,6 kW.",
+  "imagem": "imagens/PET-q47741.png"
+ },
+ {
+  "id": "q47742",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Energia consumida",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um equipamento de 200 kW opera por 5 h. A energia consumida é:",
+  "alternativas": [
+   "800 kWh",
+   "1.000 kWh",
+   "1.250 kWh",
+   "2.000 kWh",
+   "500 kWh"
+  ],
+  "correta": 1,
+  "explicacao": "E = P·t = 200 × 5 = 1.000 kWh."
+ },
+ {
+  "id": "q47743",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Eficiência",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma máquina entrega 60 kW úteis consumindo 80 kW. Sua eficiência é:",
+  "alternativas": [
+   "85 %",
+   "80 %",
+   "75 %",
+   "55 %",
+   "65 %"
+  ],
+  "correta": 2,
+  "explicacao": "η = 60/80 × 100 = 75%."
+ },
+ {
+  "id": "q47744",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Pressão absoluta",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um manômetro indica 600 kPa e a pressão atmosférica local é 100 kPa. A pressão absoluta é:",
+  "alternativas": [
+   "1.400 kPa",
+   "350 kPa",
+   "560 kPa",
+   "700 kPa",
+   "875 kPa"
+  ],
+  "correta": 3,
+  "explicacao": "p_abs = p_man + p_atm = 600 + 100 = 700 kPa.",
+  "imagem": "imagens/PET-q47744.png"
+ },
+ {
+  "id": "q47745",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Transmissão por engrenagens",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma engrenagem motora de 24 dentes gira a 900 rpm e aciona outra de 36 dentes. A rotação da engrenagem movida é:",
+  "alternativas": [
+   "300 rpm",
+   "480 rpm",
+   "750 rpm",
+   "1.200 rpm",
+   "600 rpm"
+  ],
+  "correta": 4,
+  "explicacao": "n2 = n1·z1/z2 = 900 × 24/36 = 600 rpm."
+ },
+ {
+  "id": "q47746",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Conversão de vazão",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A vazão de uma bomba é 90 m³/h. Em L/s, ela equivale a:",
+  "alternativas": [
+   "25 L/s",
+   "20 L/s",
+   "31,25 L/s",
+   "50 L/s",
+   "12,5 L/s"
+  ],
+  "correta": 0,
+  "explicacao": "90 m³/h = 90.000 L/h ÷ 3.600 = 25 L/s."
+ },
+ {
+  "id": "q47747",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Tempo de enchimento",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um tanque deve receber 500 m³ à vazão de 100 m³/h. O tempo de enchimento é:",
+  "alternativas": [
+   "6,25 h",
+   "5 h",
+   "10 h",
+   "2,5 h",
+   "4 h"
+  ],
+  "correta": 1,
+  "explicacao": "t = V/Q = 500/100 = 5 h.",
+  "imagem": "imagens/PET-q47747.png"
+ },
+ {
+  "id": "q47748",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Sinal 4-20 mA",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um transmissor com faixa de 0 a 20 bar envia 6 mA (sinal 4-20 mA). A pressão medida é:",
+  "alternativas": [
+   "5 bar",
+   "1,25 bar",
+   "2,5 bar",
+   "2 bar",
+   "3,12 bar"
+  ],
+  "correta": 2,
+  "explicacao": "Valor = (6−4)/16 × 20 = 2,5 bar."
+ },
+ {
+  "id": "q47749",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Tensão mecânica",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma barra sofre força axial de 20.000 N em seção de 0,2 m². A tensão normal média é:",
+  "alternativas": [
+   "50 kPa",
+   "80 kPa",
+   "125 kPa",
+   "100 kPa",
+   "200 kPa"
+  ],
+  "correta": 3,
+  "explicacao": "σ = F/A = 20.000/0,2 = 100.000 Pa = 100 kPa."
+ },
+ {
+  "id": "q47750",
+  "materia": "Operação e Equipamentos",
+  "assunto": "Calor sensível",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Aquecer 80 kg de um fluido com calor específico de 2,5 kJ/(kg·°C) em 40 °C requer, sem perdas, a energia de:",
+  "alternativas": [
+   "6.400 kJ",
+   "10.000 kJ",
+   "16.000 kJ",
+   "4.000 kJ",
+   "8.000 kJ"
+  ],
+  "correta": 4,
+  "explicacao": "Q = m·c·ΔT = 80 × 2,5 × 40 = 8.000 kJ.",
+  "imagem": "imagens/PET-q47750.png"
+ },
+ {
+  "id": "q47751",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Na hierarquia de controles de risco, a medida mais eficaz, em geral, é:",
+  "alternativas": [
+   "Eliminar o perigo na fonte",
+   "Treinar sem mudar o processo",
+   "Aumentar o ritmo de trabalho",
+   "Fornecer EPI ao trabalhador",
+   "Colocar placa de aviso"
+  ],
+  "correta": 0,
+  "explicacao": "Eliminar/substituir vem antes de controles de engenharia, administrativos e EPI."
+ },
+ {
+  "id": "q47752",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O EPI é considerado, na hierarquia de controles:",
+  "alternativas": [
+   "Medida que elimina o perigo na fonte",
+   "Última barreira, complementar às medidas coletivas e de engenharia",
+   "Primeira e única medida necessária",
+   "Substituto da ventilação adequada",
+   "Dispensa de treinamento"
+  ],
+  "correta": 1,
+  "explicacao": "EPI protege o indivíduo, mas não elimina o perigo; por isso é a última linha."
+ },
+ {
+  "id": "q47753",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A permissão de trabalho (PT) em área industrial serve para:",
+  "alternativas": [
+   "Liberar férias da equipe",
+   "Autorizar compra de materiais",
+   "Autorizar e controlar atividades de risco, com condições e responsáveis definidos",
+   "Registrar o ponto dos funcionários",
+   "Aprovar o orçamento anual"
+  ],
+  "correta": 2,
+  "explicacao": "A PT formaliza análise de risco, isolamentos, validade e responsáveis pela tarefa.",
+  "imagem": "imagens/PET-q47753.png"
+ },
+ {
+  "id": "q47754",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Trabalho a quente (solda, corte) em área com inflamáveis exige, entre outros:",
+  "alternativas": [
+   "Dispensa de extintor próximo",
+   "Trabalhar sozinho sem comunicação",
+   "Elevar a vazão de produto na área",
+   "Teste de atmosfera, remoção/proteção de inflamáveis e vigilância contra incêndio",
+   "Apenas óculos de sol"
+  ],
+  "correta": 3,
+  "explicacao": "Fontes de ignição em área classificada demandam controles rigorosos e liberação formal."
+ },
+ {
+  "id": "q47755",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Espaço confinado é caracterizado, entre outros, por:",
+  "alternativas": [
+   "Pátio externo sem cobertura",
+   "Sala de reunião climatizada",
+   "Área ampla e bem ventilada",
+   "Escritório com janelas abertas",
+   "Acesso limitado e ventilação desfavorável, com risco de atmosfera perigosa"
+  ],
+  "correta": 4,
+  "explicacao": "Tanques e vasos são exemplos típicos; entrada exige permissão, teste e resgate planejado."
+ },
+ {
+  "id": "q47756",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Antes da entrada em espaço confinado, a atmosfera deve ser testada quanto a:",
+  "alternativas": [
+   "Oxigênio, gases inflamáveis e gases tóxicos",
+   "Somente luminosidade",
+   "Apenas umidade do ar",
+   "Somente temperatura ambiente",
+   "Apenas ruído do local"
+  ],
+  "correta": 0,
+  "explicacao": "O teste atmosférico verifica O2, inflamáveis e tóxicos antes e durante a entrada.",
+  "imagem": "imagens/PET-q47756.png"
+ },
+ {
+  "id": "q47757",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O bloqueio e etiquetagem (lockout/tagout) de um equipamento visa:",
+  "alternativas": [
+   "Acelerar a partida do motor",
+   "Impedir energização/partida inesperada durante manutenção",
+   "Identificar o dono da ferramenta apenas",
+   "Melhorar a pintura do equipamento",
+   "Reduzir o consumo de energia em operação"
+  ],
+  "correta": 1,
+  "explicacao": "Bloqueio de fontes de energia protege quem mantém o equipamento."
+ },
+ {
+  "id": "q47758",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A FISPQ/FDS de um produto químico informa, entre outros:",
+  "alternativas": [
+   "Escala de trabalho da planta",
+   "Histórico de vendas da empresa",
+   "Perigos, medidas de controle, primeiros socorros e manuseio seguro",
+   "Nome dos clientes do terminal",
+   "Preço de venda do produto"
+  ],
+  "correta": 2,
+  "explicacao": "A ficha de segurança orienta manuseio, armazenamento, emergência e descarte."
+ },
+ {
+  "id": "q47759",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O ponto de fulgor de um líquido inflamável é a temperatura mínima em que:",
+  "alternativas": [
+   "O vapor se condensa totalmente",
+   "A pressão do tanque dobra",
+   "O líquido ferve completamente",
+   "Seus vapores podem inflamar-se na presença de fonte de ignição, nas condições do ensaio",
+   "O líquido congela"
+  ],
+  "correta": 3,
+  "explicacao": "Ponto de fulgor classifica inflamabilidade e orienta controles de ignição.",
+  "imagem": "imagens/PET-q47759.png"
+ },
+ {
+  "id": "q47760",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma atmosfera é considerada inflamável/explosiva quando a concentração de vapor está:",
+  "alternativas": [
+   "Somente na presença de água",
+   "Abaixo de qualquer concentração detectável",
+   "Sempre acima do limite superior, sem risco",
+   "Apenas em ambiente refrigerado",
+   "Entre o limite inferior e o limite superior de inflamabilidade, com oxigênio e ignição possíveis"
+  ],
+  "correta": 4,
+  "explicacao": "Entre LIE e LSE a mistura pode inflamar; fora dessa faixa, não propaga chama."
+ },
+ {
+  "id": "q47761",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em caso de vazamento de produto inflamável, uma ação inicial adequada é:",
+  "alternativas": [
+   "Eliminar fontes de ignição, isolar a área e acionar o plano de emergência",
+   "Ligar equipamentos elétricos comuns na área",
+   "Fumar para avaliar o odor do produto",
+   "Lavar o produto para a drenagem pluvial",
+   "Aguardar sem comunicar ninguém"
+  ],
+  "correta": 0,
+  "explicacao": "Controlar ignição, isolar e comunicar são respostas imediatas a vazamentos."
+ },
+ {
+  "id": "q47762",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O plano de atendimento a emergências (PAE) deve ser:",
+  "alternativas": [
+   "Aplicado apenas em horário comercial",
+   "Conhecido, treinado em simulados e atualizado com recursos e contatos",
+   "Restrito ao setor administrativo",
+   "Substituído por improvisação no evento",
+   "Guardado sem divulgação à equipe"
+  ],
+  "correta": 1,
+  "explicacao": "Simulados e atualização mantêm o plano eficaz quando a emergência ocorre.",
+  "imagem": "imagens/PET-q47762.png"
+ },
+ {
+  "id": "q47763",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Resíduos oleosos gerados em um terminal devem ser:",
+  "alternativas": [
+   "Misturados ao lixo comum sem controle",
+   "Enterrados na faixa de dutos",
+   "Segregados, armazenados adequadamente e destinados por rota licenciada",
+   "Descartados na rede de águas pluviais",
+   "Queimados a céu aberto no pátio"
+  ],
+  "correta": 2,
+  "explicacao": "Resíduos perigosos exigem segregação, identificação e destinação ambientalmente adequada."
+ },
+ {
+  "id": "q47764",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A licença ambiental de um empreendimento estabelece, entre outros:",
+  "alternativas": [
+   "Nome comercial do terminal",
+   "Preço dos produtos vendidos",
+   "Escala de turnos dos operadores",
+   "Condicionantes de operação, monitoramento e limites de emissão/efluentes",
+   "Cor dos uniformes da equipe"
+  ],
+  "correta": 3,
+  "explicacao": "O licenciamento fixa condições para prevenir e controlar impactos ambientais."
+ },
+ {
+  "id": "q47765",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Efluentes líquidos de um terminal devem passar, antes do descarte, por:",
+  "alternativas": [
+   "Diluição simples com água limpa sem controle",
+   "Descarte direto no corpo hídrico",
+   "Evaporação forçada sem monitoramento",
+   "Mistura com resíduos sólidos",
+   "Tratamento que atenda aos padrões de lançamento aplicáveis"
+  ],
+  "correta": 4,
+  "explicacao": "Separadores água-óleo e tratamento garantem conformidade do efluente.",
+  "imagem": "imagens/PET-q47765.png"
+ },
+ {
+  "id": "q47766",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O separador água-óleo (SAO) funciona principalmente por:",
+  "alternativas": [
+   "Diferença de densidade, permitindo que o óleo flutue e seja removido",
+   "Filtragem magnética do óleo",
+   "Congelamento da mistura",
+   "Evaporação instantânea da água",
+   "Combustão do óleo na água"
+  ],
+  "correta": 0,
+  "explicacao": "No SAO, o óleo menos denso sobe e é escumado; a água tratada segue para descarte controlado."
+ },
+ {
+  "id": "q47767",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Ruído ocupacional elevado e contínuo pode causar:",
+  "alternativas": [
+   "Aumento da visão periférica",
+   "Perda auditiva induzida, prevenível com controle na fonte e proteção auditiva",
+   "Nenhum efeito se houver EPI visual",
+   "Melhora da audição com o tempo",
+   "Apenas desconforto sem efeito à saúde"
+  ],
+  "correta": 1,
+  "explicacao": "Exposição a ruído acima dos limites exige programa de conservação auditiva."
+ },
+ {
+  "id": "q47768",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A análise preliminar de riscos (APR) de uma tarefa tem por objetivo:",
+  "alternativas": [
+   "Aprovar compras de emergência",
+   "Registrar apenas o horário da tarefa",
+   "Identificar perigos, avaliar riscos e definir controles antes da execução",
+   "Substituir todos os procedimentos",
+   "Eliminar a necessidade de EPI sempre"
+  ],
+  "correta": 2,
+  "explicacao": "A APR antecipa cenários e barreiras para execução segura.",
+  "imagem": "imagens/PET-q47768.png"
+ },
+ {
+  "id": "q47769",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Incidentes sem lesão (quase-acidentes) devem ser reportados porque:",
+  "alternativas": [
+   "Geram apenas burocracia sem utilidade",
+   "Devem ser escondidos para não prejudicar indicadores",
+   "Só importam se houver dano material elevado",
+   "Revelam falhas de barreira antes que causem dano maior, permitindo correção",
+   "Não têm relação com acidentes futuros"
+  ],
+  "correta": 3,
+  "explicacao": "Aprender com quase-acidentes é base da prevenção proativa."
+ },
+ {
+  "id": "q47770",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A sinalização de segurança em uma planta industrial serve para:",
+  "alternativas": [
+   "Substituir o treinamento da equipe",
+   "Indicar vagas de estacionamento apenas",
+   "Dispensar procedimentos escritos",
+   "Decorar as paredes da unidade",
+   "Alertar sobre perigos, obrigações e rotas/equipamentos de emergência"
+  ],
+  "correta": 4,
+  "explicacao": "Sinalização complementa treinamento e procedimentos, não os substitui."
+ },
+ {
+  "id": "q47771",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Para trabalho em altura, uma medida fundamental é:",
+  "alternativas": [
+   "Usar sistema de proteção contra quedas ancorado adequadamente, com inspeção prévia",
+   "Dispensar avaliação do local",
+   "Carregar ferramentas soltas nas mãos ao subir",
+   "Trabalhar sem cinto para ganhar agilidade",
+   "Apoiar escada em superfície instável"
+  ],
+  "correta": 0,
+  "explicacao": "Proteção contra quedas exige planejamento, ancoragem e equipamentos inspecionados.",
+  "imagem": "imagens/PET-q47771.png"
+ },
+ {
+  "id": "q47772",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Produtos químicos incompatíveis devem ser armazenados:",
+  "alternativas": [
+   "Em área sem ventilação e com ignição",
+   "Segregados, conforme suas classes de perigo e recomendações da FDS",
+   "Misturados para economizar espaço",
+   "Junto a alimentos e bebidas",
+   "Sem identificação nos recipientes"
+  ],
+  "correta": 1,
+  "explicacao": "Segregação evita reações perigosas em caso de vazamento ou incêndio."
+ },
+ {
+  "id": "q47773",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O extintor adequado para incêndio em líquidos inflamáveis (classe B) inclui, tipicamente:",
+  "alternativas": [
+   "Água em jato pleno sobre o líquido em chamas sempre",
+   "Areia molhada apenas",
+   "Espuma mecânica ou pó químico, conforme o cenário e treinamento",
+   "Gelo seco doméstico em qualquer quantidade",
+   "Nenhum agente, apenas aguardar"
+  ],
+  "correta": 2,
+  "explicacao": "Espuma forma manta sobre o líquido; água em jato pode espalhar o incêndio classe B."
+ },
+ {
+  "id": "q47774",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A brigada de emergência de uma instalação deve:",
+  "alternativas": [
+   "Substituir o corpo de bombeiros em qualquer cenário",
+   "Trabalhar sem simulados periódicos",
+   "Desconhecer o plano de emergência",
+   "Ser treinada e equipada para primeira resposta a incêndio, vazamento e primeiros socorros",
+   "Atuar apenas em festas da empresa"
+  ],
+  "correta": 3,
+  "explicacao": "A brigada é a primeira resposta interna, integrada ao PAE e a órgãos externos.",
+  "imagem": "imagens/PET-q47774.png"
+ },
+ {
+  "id": "q47775",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em saúde ocupacional, exames médicos periódicos servem para:",
+  "alternativas": [
+   "Dispensar medidas de higiene ocupacional",
+   "Autorizar trabalho sem EPI",
+   "Substituir o controle de exposição na fonte",
+   "Apenas cumprir formalidade sem uso dos resultados",
+   "Monitorar efeitos da exposição e aptidão para as atividades exercidas"
+  ],
+  "correta": 4,
+  "explicacao": "Vigilância médica complementa, mas não substitui, o controle das exposições."
+ },
+ {
+  "id": "q47776",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A higiene ocupacional atua, em essência, no reconhecimento, avaliação e controle de:",
+  "alternativas": [
+   "Agentes físicos, químicos e biológicos que podem afetar a saúde do trabalhador",
+   "Apenas do transporte dos funcionários",
+   "Apenas da limpeza dos escritórios",
+   "Somente do cardápio do refeitório",
+   "Exclusivamente da ergonomia de cadeiras"
+  ],
+  "correta": 0,
+  "explicacao": "Higiene ocupacional antecipa e controla exposições no ambiente de trabalho."
+ },
+ {
+  "id": "q47777",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um vazamento de óleo no mar deve ser comunicado e respondido com prioridade para:",
+  "alternativas": [
+   "Dispersar o óleo sem avaliação em qualquer área",
+   "Conter a mancha, proteger áreas sensíveis e recolher o produto",
+   "Aguardar a maré levar o produto",
+   "Ocultar o fato das autoridades",
+   "Lavar o píer para o mar"
+  ],
+  "correta": 1,
+  "explicacao": "Resposta rápida com barreiras e recolhimento reduz dano ambiental.",
+  "imagem": "imagens/PET-q47777.png"
+ },
+ {
+  "id": "q47778",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A gestão de mudanças (MOC) em uma planta serve para:",
+  "alternativas": [
+   "Apenas registrar troca de uniformes",
+   "Substituir a manutenção preventiva",
+   "Avaliar riscos de alterações em processo, equipamento ou procedimento antes de implantá-las",
+   "Eliminar a necessidade de treinamento",
+   "Autorizar mudanças sem análise para ganhar tempo"
+  ],
+  "correta": 2,
+  "explicacao": "Mudanças não avaliadas são causa conhecida de acidentes de processo."
+ },
+ {
+  "id": "q47779",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Barreiras de segurança em profundidade (defesa em profundidade) significam:",
+  "alternativas": [
+   "Confiar somente no operador",
+   "Eliminar alarmes redundantes",
+   "Uma única barreira muito cara",
+   "Múltiplas camadas independentes de proteção, de modo que uma falha não cause o acidente",
+   "Apenas EPI reforçado"
+  ],
+  "correta": 3,
+  "explicacao": "Camadas independentes (projeto, controle, alarme, SIS, alívio, contenção) reduzem o risco residual."
+ },
+ {
+  "id": "q47780",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Segurança do trabalho e meio ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O descarte de água oleosa de drenagem de tanques deve ser feito:",
+  "alternativas": [
+   "Em vala comum sem controle",
+   "Na rede pluvial sem tratamento",
+   "No solo da bacia de contenção para infiltrar",
+   "No mar durante a maré vazante",
+   "Para sistema de tratamento/contenção apropriado, nunca diretamente ao meio ambiente"
+  ],
+  "correta": 4,
+  "explicacao": "Águas oleosas exigem tratamento antes de qualquer lançamento.",
+  "imagem": "imagens/PET-q47780.png"
+ },
+ {
+  "id": "q47781",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Contenção secundária",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma bacia de contenção deve reter 100% do volume do maior tanque, de 5.000 m³. O volume mínimo de contenção, nesse critério, é:",
+  "alternativas": [
+   "5.000 m³",
+   "2.500 m³",
+   "4.000 m³",
+   "6.250 m³",
+   "10.000 m³"
+  ],
+  "correta": 0,
+  "explicacao": "100% de 5.000 = 5.000 m³."
+ },
+ {
+  "id": "q47782",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Ventilação de ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um ambiente de 200 m³ deve ter 6 renovações de ar por hora. A vazão de ventilação necessária é:",
+  "alternativas": [
+   "960 m³/h",
+   "1.200 m³/h",
+   "1.500 m³/h",
+   "2.400 m³/h",
+   "600 m³/h"
+  ],
+  "correta": 1,
+  "explicacao": "Q = 200 × 6 = 1.200 m³/h."
+ },
+ {
+  "id": "q47783",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Concentração",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma massa de 500 g de contaminante está dispersa em 50 m³ de ar. A concentração média é:",
+  "alternativas": [
+   "12.500 mg/m³",
+   "20.000 mg/m³",
+   "10.000 mg/m³",
+   "5.000 mg/m³",
+   "8.000 mg/m³"
+  ],
+  "correta": 2,
+  "explicacao": "C = 500.000 mg/50 m³ = 10.000 mg/m³.",
+  "imagem": "imagens/PET-q47783.png"
+ },
+ {
+  "id": "q47784",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Massa derramada",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um vazamento de 2 m³ de produto com densidade 850 kg/m³ corresponde à massa de:",
+  "alternativas": [
+   "3.400 kg",
+   "850 kg",
+   "1.360 kg",
+   "1.700 kg",
+   "2.125 kg"
+  ],
+  "correta": 3,
+  "explicacao": "m = ρV = 850 × 2 = 1.700 kg."
+ },
+ {
+  "id": "q47785",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Área de contenção",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma bacia retangular de 40 m por 25 m tem área de:",
+  "alternativas": [
+   "500 m²",
+   "800 m²",
+   "1.250 m²",
+   "2.000 m²",
+   "1.000 m²"
+  ],
+  "correta": 4,
+  "explicacao": "A = 40 × 25 = 1.000 m²."
+ },
+ {
+  "id": "q47786",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Percentual do limite de inflamabilidade",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um detector indica concentração equivalente a 10% do limite inferior de explosividade (LIE). Se o LIE do gás é 100 unidades de concentração, a concentração medida é:",
+  "alternativas": [
+   "10 unidades",
+   "8 unidades",
+   "12 unidades",
+   "20 unidades",
+   "5 unidades"
+  ],
+  "correta": 0,
+  "explicacao": "10% de 100 = 10 unidades.",
+  "imagem": "imagens/PET-q47786.png"
+ },
+ {
+  "id": "q47787",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Taxa de frequência de acidentes",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Com 3 acidentes em 100.000 horas-homem trabalhadas, a taxa por milhão de horas-homem é:",
+  "alternativas": [
+   "38 acidentes por milhão de HHT",
+   "30 acidentes por milhão de HHT",
+   "60 acidentes por milhão de HHT",
+   "15 acidentes por milhão de HHT",
+   "24 acidentes por milhão de HHT"
+  ],
+  "correta": 1,
+  "explicacao": "Taxa = 3/100.000 × 1.000.000 = 30."
+ },
+ {
+  "id": "q47788",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Volume vazado",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um vazamento com vazão de 0,5 m³/min persiste por 20 min até o isolamento. O volume vazado é:",
+  "alternativas": [
+   "20 m³",
+   "5 m³",
+   "10 m³",
+   "8 m³",
+   "12,5 m³"
+  ],
+  "correta": 2,
+  "explicacao": "V = Q·t = 0,5 × 20 = 10 m³."
+ },
+ {
+  "id": "q47789",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Cobertura de treinamento",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "De 120 trabalhadores, 90 concluíram o treinamento de segurança. O percentual treinado é:",
+  "alternativas": [
+   "55 %",
+   "65 %",
+   "85 %",
+   "75 %",
+   "80 %"
+  ],
+  "correta": 3,
+  "explicacao": "90/120 × 100 = 75%.",
+  "imagem": "imagens/PET-q47789.png"
+ },
+ {
+  "id": "q47790",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Tempo de exposição",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um trabalhador permanece 4 h em área ruidosa e depois 2 h em outra área ruidosa no mesmo turno. O tempo total de exposição ao ruído no turno é:",
+  "alternativas": [
+   "5 h",
+   "8 h",
+   "12 h",
+   "3 h",
+   "6 h"
+  ],
+  "correta": 4,
+  "explicacao": "4 + 2 = 6 h."
+ },
+ {
+  "id": "q47791",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Contenção secundária",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma bacia de contenção deve reter 110% do volume do maior tanque, de 8.000 m³. O volume mínimo de contenção, nesse critério, é:",
+  "alternativas": [
+   "8.800 m³",
+   "11.000 m³",
+   "17.600 m³",
+   "4.400 m³",
+   "7.040 m³"
+  ],
+  "correta": 0,
+  "explicacao": "110% de 8.000 = 8.800 m³."
+ },
+ {
+  "id": "q47792",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Ventilação de ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um ambiente de 500 m³ deve ter 4 renovações de ar por hora. A vazão de ventilação necessária é:",
+  "alternativas": [
+   "4.000 m³/h",
+   "2.000 m³/h",
+   "1.000 m³/h",
+   "1.600 m³/h",
+   "2.500 m³/h"
+  ],
+  "correta": 1,
+  "explicacao": "Q = 500 × 4 = 2.000 m³/h.",
+  "imagem": "imagens/PET-q47792.png"
+ },
+ {
+  "id": "q47793",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Concentração",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma massa de 1.200 g de contaminante está dispersa em 100 m³ de ar. A concentração média é:",
+  "alternativas": [
+   "6.000 mg/m³",
+   "9.600 mg/m³",
+   "12.000 mg/m³",
+   "15.000 mg/m³",
+   "24.000 mg/m³"
+  ],
+  "correta": 2,
+  "explicacao": "C = 1.200.000 mg/100 m³ = 12.000 mg/m³."
+ },
+ {
+  "id": "q47794",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Massa derramada",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um vazamento de 5 m³ de produto com densidade 900 kg/m³ corresponde à massa de:",
+  "alternativas": [
+   "3.600 kg",
+   "5.625 kg",
+   "9.000 kg",
+   "4.500 kg",
+   "2.250 kg"
+  ],
+  "correta": 3,
+  "explicacao": "m = ρV = 900 × 5 = 4.500 kg."
+ },
+ {
+  "id": "q47795",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Área de contenção",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma bacia retangular de 60 m por 20 m tem área de:",
+  "alternativas": [
+   "1.500 m²",
+   "2.400 m²",
+   "600 m²",
+   "960 m²",
+   "1.200 m²"
+  ],
+  "correta": 4,
+  "explicacao": "A = 60 × 20 = 1.200 m².",
+  "imagem": "imagens/PET-q47795.png"
+ },
+ {
+  "id": "q47796",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Percentual do limite de inflamabilidade",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um detector indica concentração equivalente a 25% do limite inferior de explosividade (LIE). Se o LIE do gás é 100 unidades de concentração, a concentração medida é:",
+  "alternativas": [
+   "25 unidades",
+   "50 unidades",
+   "12 unidades",
+   "20 unidades",
+   "31 unidades"
+  ],
+  "correta": 0,
+  "explicacao": "25% de 100 = 25 unidades."
+ },
+ {
+  "id": "q47797",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Taxa de frequência de acidentes",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Com 5 acidentes em 200.000 horas-homem trabalhadas, a taxa por milhão de horas-homem é:",
+  "alternativas": [
+   "12 acidentes por milhão de HHT",
+   "25 acidentes por milhão de HHT",
+   "20 acidentes por milhão de HHT",
+   "31 acidentes por milhão de HHT",
+   "50 acidentes por milhão de HHT"
+  ],
+  "correta": 1,
+  "explicacao": "Taxa = 5/200.000 × 1.000.000 = 25."
+ },
+ {
+  "id": "q47798",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Volume vazado",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um vazamento com vazão de 1,2 m³/min persiste por 10 min até o isolamento. O volume vazado é:",
+  "alternativas": [
+   "9,6 m³",
+   "15 m³",
+   "12 m³",
+   "24 m³",
+   "6 m³"
+  ],
+  "correta": 2,
+  "explicacao": "V = Q·t = 1,2 × 10 = 12 m³.",
+  "imagem": "imagens/PET-q47798.png"
+ },
+ {
+  "id": "q47799",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Cobertura de treinamento",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "De 80 trabalhadores, 60 concluíram o treinamento de segurança. O percentual treinado é:",
+  "alternativas": [
+   "85 %",
+   "80 %",
+   "55 %",
+   "75 %",
+   "65 %"
+  ],
+  "correta": 3,
+  "explicacao": "60/80 × 100 = 75%."
+ },
+ {
+  "id": "q47800",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Tempo de exposição",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um trabalhador permanece 8 h em área ruidosa e depois 4 h em outra área ruidosa no mesmo turno. O tempo total de exposição ao ruído no turno é:",
+  "alternativas": [
+   "24 h",
+   "6 h",
+   "10 h",
+   "15 h",
+   "12 h"
+  ],
+  "correta": 4,
+  "explicacao": "8 + 4 = 12 h."
+ },
+ {
+  "id": "q47801",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Contenção secundária",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma bacia de contenção deve reter 100% do volume do maior tanque, de 3.000 m³. O volume mínimo de contenção, nesse critério, é:",
+  "alternativas": [
+   "3.000 m³",
+   "1.500 m³",
+   "2.400 m³",
+   "3.750 m³",
+   "6.000 m³"
+  ],
+  "correta": 0,
+  "explicacao": "100% de 3.000 = 3.000 m³.",
+  "imagem": "imagens/PET-q47801.png"
+ },
+ {
+  "id": "q47802",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Ventilação de ambiente",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um ambiente de 120 m³ deve ter 10 renovações de ar por hora. A vazão de ventilação necessária é:",
+  "alternativas": [
+   "960 m³/h",
+   "1.200 m³/h",
+   "1.500 m³/h",
+   "2.400 m³/h",
+   "600 m³/h"
+  ],
+  "correta": 1,
+  "explicacao": "Q = 120 × 10 = 1.200 m³/h."
+ },
+ {
+  "id": "q47803",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Concentração",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma massa de 300 g de contaminante está dispersa em 25 m³ de ar. A concentração média é:",
+  "alternativas": [
+   "15.000 mg/m³",
+   "24.000 mg/m³",
+   "12.000 mg/m³",
+   "6.000 mg/m³",
+   "9.600 mg/m³"
+  ],
+  "correta": 2,
+  "explicacao": "C = 300.000 mg/25 m³ = 12.000 mg/m³."
+ },
+ {
+  "id": "q47804",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Massa derramada",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um vazamento de 1,5 m³ de produto com densidade 800 kg/m³ corresponde à massa de:",
+  "alternativas": [
+   "2.400 kg",
+   "600 kg",
+   "960 kg",
+   "1.200 kg",
+   "1.500 kg"
+  ],
+  "correta": 3,
+  "explicacao": "m = ρV = 800 × 1,5 = 1.200 kg.",
+  "imagem": "imagens/PET-q47804.png"
+ },
+ {
+  "id": "q47805",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Área de contenção",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma bacia retangular de 30 m por 20 m tem área de:",
+  "alternativas": [
+   "300 m²",
+   "480 m²",
+   "750 m²",
+   "1.200 m²",
+   "600 m²"
+  ],
+  "correta": 4,
+  "explicacao": "A = 30 × 20 = 600 m²."
+ },
+ {
+  "id": "q47806",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Percentual do limite de inflamabilidade",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um detector indica concentração equivalente a 50% do limite inferior de explosividade (LIE). Se o LIE do gás é 100 unidades de concentração, a concentração medida é:",
+  "alternativas": [
+   "50 unidades",
+   "40 unidades",
+   "62 unidades",
+   "100 unidades",
+   "25 unidades"
+  ],
+  "correta": 0,
+  "explicacao": "50% de 100 = 50 unidades."
+ },
+ {
+  "id": "q47807",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Taxa de frequência de acidentes",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Com 2 acidentes em 50.000 horas-homem trabalhadas, a taxa por milhão de horas-homem é:",
+  "alternativas": [
+   "50 acidentes por milhão de HHT",
+   "40 acidentes por milhão de HHT",
+   "80 acidentes por milhão de HHT",
+   "20 acidentes por milhão de HHT",
+   "32 acidentes por milhão de HHT"
+  ],
+  "correta": 1,
+  "explicacao": "Taxa = 2/50.000 × 1.000.000 = 40.",
+  "imagem": "imagens/PET-q47807.png"
+ },
+ {
+  "id": "q47808",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Volume vazado",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um vazamento com vazão de 0,25 m³/min persiste por 40 min até o isolamento. O volume vazado é:",
+  "alternativas": [
+   "20 m³",
+   "5 m³",
+   "10 m³",
+   "8 m³",
+   "12,5 m³"
+  ],
+  "correta": 2,
+  "explicacao": "V = Q·t = 0,25 × 40 = 10 m³."
+ },
+ {
+  "id": "q47809",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Cobertura de treinamento",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "De 200 trabalhadores, 150 concluíram o treinamento de segurança. O percentual treinado é:",
+  "alternativas": [
+   "55 %",
+   "65 %",
+   "85 %",
+   "75 %",
+   "80 %"
+  ],
+  "correta": 3,
+  "explicacao": "150/200 × 100 = 75%."
+ },
+ {
+  "id": "q47810",
+  "materia": "Segurança, SMS e Meio Ambiente",
+  "assunto": "Tempo de exposição",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um trabalhador permanece 2 h em área ruidosa e depois 1 h em outra área ruidosa no mesmo turno. O tempo total de exposição ao ruído no turno é:",
+  "alternativas": [
+   "4 h",
+   "5 h",
+   "6 h",
+   "2 h",
+   "3 h"
+  ],
+  "correta": 4,
+  "explicacao": "2 + 1 = 3 h.",
+  "imagem": "imagens/PET-q47810.png"
+ },
+ {
+  "id": "q47811",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Na cadeia de suprimento de combustíveis, o terminal de distribuição cumpre o papel de:",
+  "alternativas": [
+   "Receber, armazenar e expedir produtos para atender à demanda regional",
+   "Fabricar veículos de transporte",
+   "Gerar energia elétrica para a rede",
+   "Refinar petróleo bruto em derivados",
+   "Extrair petróleo de reservatórios"
+  ],
+  "correta": 0,
+  "explicacao": "Terminais são elos logísticos entre refinarias/portos e o mercado consumidor."
+ },
+ {
+  "id": "q47812",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Estoque de segurança é mantido para:",
+  "alternativas": [
+   "Dispensar controle de qualidade",
+   "Absorver variações de demanda e de prazo de reposição, evitando ruptura",
+   "Aumentar o custo de armazenagem sem benefício",
+   "Substituir o planejamento de demanda",
+   "Eliminar a necessidade de transporte"
+  ],
+  "correta": 1,
+  "explicacao": "Estoque de segurança protege o nível de serviço contra incertezas."
+ },
+ {
+  "id": "q47813",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O ponto de pedido (ponto de ressuprimento) considera, essencialmente:",
+  "alternativas": [
+   "Apenas o preço do produto",
+   "Somente a capacidade do tanque",
+   "Demanda durante o lead time somada ao estoque de segurança",
+   "Apenas o número de funcionários",
+   "Somente a distância ao fornecedor"
+  ],
+  "correta": 2,
+  "explicacao": "Ao atingir o ponto de pedido, dispara-se a reposição para não faltar produto.",
+  "imagem": "imagens/PET-q47813.png"
+ },
+ {
+  "id": "q47814",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Lead time logístico é:",
+  "alternativas": [
+   "Vida útil do equipamento",
+   "Prazo de validade do produto apenas",
+   "Tempo de pintura do tanque",
+   "Tempo total entre o pedido/disparo e a disponibilidade do produto no destino",
+   "Tempo de almoço da equipe"
+  ],
+  "correta": 3,
+  "explicacao": "Lead time inclui processamento, transporte e recebimento/conferência."
+ },
+ {
+  "id": "q47815",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A programação de bateladas em um poliduto busca, entre outros objetivos:",
+  "alternativas": [
+   "Maximizar o volume de interface",
+   "Ignorar a capacidade dos tanques de destino",
+   "Misturar todos os produtos intencionalmente",
+   "Parar o duto a cada hora",
+   "Atender demandas de produtos minimizando interfaces e custos de movimentação"
+  ],
+  "correta": 4,
+  "explicacao": "Sequenciar bateladas reduz contaminação entre produtos e otimiza o uso do duto e dos tanques."
+ },
+ {
+  "id": "q47816",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O modal dutoviário é especialmente vantajoso para:",
+  "alternativas": [
+   "Grandes volumes contínuos de líquidos/gases em rotas fixas de longa distância",
+   "Entregas com múltiplas paradas diárias",
+   "Pequenas encomendas urgentes porta a porta",
+   "Transporte de passageiros em área urbana",
+   "Cargas perecíveis de baixo volume"
+  ],
+  "correta": 0,
+  "explicacao": "Dutos têm alto investimento inicial e baixo custo variável para fluxos contínuos.",
+  "imagem": "imagens/PET-q47816.png"
+ },
+ {
+  "id": "q47817",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O modal aquaviário destaca-se por:",
+  "alternativas": [
+   "Maior velocidade porta a porta",
+   "Alta capacidade de carga e baixo custo por tonelada-quilômetro em longas distâncias",
+   "Flexibilidade total de rotas terrestres",
+   "Dispensa de terminais e portos",
+   "Menor capacidade que o rodoviário"
+  ],
+  "correta": 1,
+  "explicacao": "Navios movem grandes volumes com custo unitário baixo, mas exigem infraestrutura portuária."
+ },
+ {
+  "id": "q47818",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Indicador de giro de estoque relaciona:",
+  "alternativas": [
+   "Número de funcionários ao volume vendido",
+   "Distância percorrida ao tempo de viagem",
+   "Consumo/vendas no período ao estoque médio mantido",
+   "Capacidade do tanque ao seu diâmetro",
+   "Preço de venda ao custo de compra apenas"
+  ],
+  "correta": 2,
+  "explicacao": "Giro alto indica estoque que se renova rapidamente; giro baixo pode sinalizar excesso."
+ },
+ {
+  "id": "q47819",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Acuracidade de inventário mede:",
+  "alternativas": [
+   "Temperatura média do terminal",
+   "Número de alarmes por turno",
+   "Velocidade de carregamento do navio",
+   "Concordância entre o estoque físico contado e o registro no sistema",
+   "Qualidade química do produto"
+  ],
+  "correta": 3,
+  "explicacao": "Divergências de inventário afetam planejamento, medição e controle de perdas.",
+  "imagem": "imagens/PET-q47819.png"
+ },
+ {
+  "id": "q47820",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Perdas e sobras no manuseio de combustíveis devem ser investigadas porque podem indicar:",
+  "alternativas": [
+   "Somente feriados prolongados",
+   "Apenas variação do câmbio",
+   "Somente mudança de turno",
+   "Apenas pintura recente do tanque",
+   "Vazamento, erro de medição, evaporação anormal ou desvio de produto"
+  ],
+  "correta": 4,
+  "explicacao": "Controle de perdas é ferramenta de segurança, meio ambiente e resultado financeiro."
+ },
+ {
+  "id": "q47821",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A medição fiscal/comercial de produto transferido exige:",
+  "alternativas": [
+   "Instrumentos calibrados e procedimentos padronizados de apuração de volume/massa",
+   "Estimativa visual sem registro",
+   "Apenas a palavra do transportador",
+   "Medição sem correção de temperatura quando aplicável",
+   "Dispensa de documentos de transferência"
+  ],
+  "correta": 0,
+  "explicacao": "Medição confiável sustenta faturamento, impostos e balanço de estoque."
+ },
+ {
+  "id": "q47822",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Correção de volume por temperatura em combustíveis é necessária porque:",
+  "alternativas": [
+   "O produto evapora instantaneamente ao medir",
+   "O volume do líquido varia com a temperatura, afetando a quantidade apurada",
+   "A pressão atmosférica altera a composição química",
+   "O nível do tanque independe da temperatura",
+   "A massa do produto muda com a cor do tanque"
+  ],
+  "correta": 1,
+  "explicacao": "Volumes são referidos a temperatura padrão para comparabilidade comercial.",
+  "imagem": "imagens/PET-q47822.png"
+ },
+ {
+  "id": "q47823",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A densidade/API de um derivado é usada, entre outras finalidades, para:",
+  "alternativas": [
+   "Definir a cor do uniforme",
+   "Programar férias do terminal",
+   "Converter volume em massa e verificar conformidade do produto",
+   "Medir a velocidade do navio",
+   "Calcular o salário da equipe"
+  ],
+  "correta": 2,
+  "explicacao": "Densidade liga volume e massa e é parâmetro de especificação."
+ },
+ {
+  "id": "q47824",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um plano de contingência logística para interrupção de um duto pode incluir:",
+  "alternativas": [
+   "Desligar os sistemas de medição",
+   "Aguardar sem comunicar clientes",
+   "Esvaziar todos os tanques imediatamente",
+   "Rotas alternativas (navio/caminhão), estoques em terminais e priorização de demanda",
+   "Cancelar o controle de qualidade"
+  ],
+  "correta": 3,
+  "explicacao": "Contingência mantém abastecimento essencial durante indisponibilidades."
+ },
+ {
+  "id": "q47825",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A janela de atracação (laytime) em operação portuária refere-se a:",
+  "alternativas": [
+   "Horário de abertura do refeitório do porto",
+   "Tempo de pintura do casco",
+   "Período de férias da tripulação",
+   "Intervalo entre marés altas apenas",
+   "Tempo acordado para carga/descarga do navio sem custos adicionais de estadia"
+  ],
+  "correta": 4,
+  "explicacao": "Exceder o laytime gera demurrage (sobre-estadia) ao afretador.",
+  "imagem": "imagens/PET-q47825.png"
+ },
+ {
+  "id": "q47826",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Demurrage é o custo associado a:",
+  "alternativas": [
+   "Permanência do navio além do tempo acordado para a operação",
+   "Desconto por rapidez no carregamento",
+   "Taxa de praticagem padrão",
+   "Seguro do casco do navio",
+   "Combustível economizado na viagem"
+  ],
+  "correta": 0,
+  "explicacao": "Sobre-estadia penaliza atrasos na carga/descarga; rapidez pode gerar prêmio (despatch) conforme contrato."
+ },
+ {
+  "id": "q47827",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "No planejamento de tancagem, é essencial considerar:",
+  "alternativas": [
+   "Apenas a altura do para-raios",
+   "Capacidade útil, segregação de produtos, lastro operacional e margem de segurança de nível",
+   "Somente o nome do terminal",
+   "Apenas a cor dos tanques",
+   "Somente o número de escadas de acesso"
+  ],
+  "correta": 1,
+  "explicacao": "Tancagem bem planejada evita mistura, transbordamento e ruptura de abastecimento."
+ },
+ {
+  "id": "q47828",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O custo logístico total de uma operação inclui, além do frete:",
+  "alternativas": [
+   "Somente o custo de marketing",
+   "Apenas o salário do gerente",
+   "Armazenagem, manuseio, perdas, capital imobilizado em estoque e custos de indisponibilidade",
+   "Somente a pintura dos tanques",
+   "Apenas o imposto de renda da empresa"
+  ],
+  "correta": 2,
+  "explicacao": "Decisões logísticas comparam custo total, não apenas o frete.",
+  "imagem": "imagens/PET-q47828.png"
+ },
+ {
+  "id": "q47829",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Sistemas de informação logística (ex.: controle de estoque em tempo real) permitem:",
+  "alternativas": [
+   "Eliminar a necessidade de conferência física para sempre",
+   "Dispensar procedimentos de segurança",
+   "Substituir a medição calibrada por estimativas",
+   "Visibilidade de saldos, movimentos e previsões para decidir reposição e expedição",
+   "Ignorar divergências de inventário"
+  ],
+  "correta": 3,
+  "explicacao": "Visibilidade de dados melhora planejamento e resposta a desvios."
+ },
+ {
+  "id": "q47830",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A roteirização de entregas rodoviárias busca:",
+  "alternativas": [
+   "Ignorar restrições de horário do cliente",
+   "Carregar acima da capacidade legal",
+   "Evitar qualquer planejamento prévio",
+   "Maximizar quilômetros rodados",
+   "Sequenciar paradas e rotas minimizando distância/tempo respeitando janelas e capacidade"
+  ],
+  "correta": 4,
+  "explicacao": "Roteirização reduz custo e melhora nível de serviço nas entregas."
+ },
+ {
+  "id": "q47831",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Em gestão de materiais, a curva ABC classifica itens por:",
+  "alternativas": [
+   "Importância/valor de consumo, priorizando controle dos itens mais relevantes",
+   "Data de nascimento do fornecedor",
+   "Tamanho físico apenas, sem valor",
+   "Ordem alfabética do nome",
+   "Cor da embalagem"
+  ],
+  "correta": 0,
+  "explicacao": "Itens A merecem controle mais rigoroso que itens C.",
+  "imagem": "imagens/PET-q47831.png"
+ },
+ {
+  "id": "q47832",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A manutenção de estoques de sobressalentes críticos considera:",
+  "alternativas": [
+   "Somente a cor da peça",
+   "Criticidade do equipamento, prazo de reposição e custo da indisponibilidade",
+   "Apenas o preço da peça",
+   "Somente o espaço na prateleira",
+   "Apenas a preferência do almoxarife"
+  ],
+  "correta": 1,
+  "explicacao": "Faltar sobressalente crítico pode parar a operação por longo período."
+ },
+ {
+  "id": "q47833",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um indicador de nível de serviço logístico pode ser:",
+  "alternativas": [
+   "Número de reuniões realizadas",
+   "Quantidade de e-mails enviados",
+   "Percentual de pedidos atendidos completos e no prazo",
+   "Temperatura média do escritório",
+   "Altura dos tanques do terminal"
+  ],
+  "correta": 2,
+  "explicacao": "OTIF (on time in full) é exemplo clássico de nível de serviço."
+ },
+ {
+  "id": "q47834",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Logística e gestão de operações",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "A integração entre operação, manutenção e segurança em um terminal é importante porque:",
+  "alternativas": [
+   "Segurança só importa após acidentes",
+   "Manutenção nunca afeta a operação",
+   "Operação dispensa planejamento conjunto",
+   "Decisões de uma área afetam risco, disponibilidade e desempenho das demais",
+   "Cada área deve ignorar as outras para ganhar autonomia"
+  ],
+  "correta": 3,
+  "explicacao": "Gestão integrada evita conflitos entre produção, integridade e segurança.",
+  "imagem": "imagens/PET-q47834.png"
+ },
+ {
+  "id": "q47835",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Estoque de segurança",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um terminal consome 500 m³/dia de óleo diesel e mantém estoque de segurança para 6 dias. Esse estoque é de:",
+  "alternativas": [
+   "3.750 m³",
+   "6.000 m³",
+   "1.500 m³",
+   "2.400 m³",
+   "3.000 m³"
+  ],
+  "correta": 4,
+  "explicacao": "500 × 6 = 3.000 m³."
+ },
+ {
+  "id": "q47836",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Ponto de pedido",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Com demanda de 400 m³/dia, lead time de 5 dias e estoque de segurança de 800 m³, o ponto de pedido é:",
+  "alternativas": [
+   "2.800 m³",
+   "5.600 m³",
+   "1.400 m³",
+   "2.240 m³",
+   "3.500 m³"
+  ],
+  "correta": 0,
+  "explicacao": "PP = 400 × 5 + 800 = 2.800 m³."
+ },
+ {
+  "id": "q47837",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Giro de estoque",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um terminal movimentou 12.000 m³ no período com estoque médio de 3.000 m³. O giro de estoque no período é:",
+  "alternativas": [
+   "2 vezes",
+   "4 vezes",
+   "3,2 vezes",
+   "5 vezes",
+   "8 vezes"
+  ],
+  "correta": 1,
+  "explicacao": "Giro = 12.000/3.000 = 4 vezes.",
+  "imagem": "imagens/PET-q47837.png"
+ },
+ {
+  "id": "q47838",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Custo de transporte",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Transportar 1.000 t por 300 km à tarifa de R$ 0,2 por t·km custa:",
+  "alternativas": [
+   "48.000 reais",
+   "75.000 reais",
+   "60.000 reais",
+   "120.000 reais",
+   "30.000 reais"
+  ],
+  "correta": 2,
+  "explicacao": "Custo = 1.000 × 300 × 0,2 = R$ 60.000."
+ },
+ {
+  "id": "q47839",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Número de viagens",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Para movimentar 900 m³ com veículos de 30 m³ por viagem, o número mínimo de viagens é:",
+  "alternativas": [
+   "38 viagens",
+   "60 viagens",
+   "15 viagens",
+   "30 viagens",
+   "24 viagens"
+  ],
+  "correta": 3,
+  "explicacao": "900/30 = 30 viagens."
+ },
+ {
+  "id": "q47840",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Nível de serviço",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "De 200 pedidos, 190 foram atendidos completos e no prazo. O nível de serviço (OTIF) é:",
+  "alternativas": [
+   "90 %",
+   "75 %",
+   "85 %",
+   "100 %",
+   "95 %"
+  ],
+  "correta": 4,
+  "explicacao": "190/200 × 100 = 95%.",
+  "imagem": "imagens/PET-q47840.png"
+ },
+ {
+  "id": "q47841",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Acuracidade de inventário",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O inventário físico apurou 4.950 m³ e o sistema registra 5.000 m³. A acuracidade, como razão físico/sistema, é:",
+  "alternativas": [
+   "99 %",
+   "79 %",
+   "89 %",
+   "94 %",
+   "84 %"
+  ],
+  "correta": 0,
+  "explicacao": "4.950/5.000 × 100 = 99%."
+ },
+ {
+  "id": "q47842",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Custo logístico unitário",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um custo logístico total de R$ 60.000 para movimentar 3.000 m³ resulta em custo unitário de:",
+  "alternativas": [
+   "16 reais por m³",
+   "20 reais por m³",
+   "25 reais por m³",
+   "40 reais por m³",
+   "10 reais por m³"
+  ],
+  "correta": 1,
+  "explicacao": "60.000/3.000 = R$ 20 por m³."
+ },
+ {
+  "id": "q47843",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Cobertura de estoque",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Com estoque de 6.000 m³ e consumo de 500 m³/dia, a cobertura de estoque é de:",
+  "alternativas": [
+   "15 dias",
+   "24 dias",
+   "12 dias",
+   "6 dias",
+   "10 dias"
+  ],
+  "correta": 2,
+  "explicacao": "6.000/500 = 12 dias.",
+  "imagem": "imagens/PET-q47843.png"
+ },
+ {
+  "id": "q47844",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Tempo de viagem",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um veículo percorre 600 km à velocidade média de 50 km/h. O tempo de viagem, sem paradas, é:",
+  "alternativas": [
+   "24 h",
+   "6 h",
+   "10 h",
+   "12 h",
+   "15 h"
+  ],
+  "correta": 3,
+  "explicacao": "t = 600/50 = 12 h."
+ },
+ {
+  "id": "q47845",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Valor do estoque",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um estoque de 2.000 m³ avaliado a R$ 5 por m³ vale:",
+  "alternativas": [
+   "5.000 reais",
+   "8.000 reais",
+   "12.500 reais",
+   "20.000 reais",
+   "10.000 reais"
+  ],
+  "correta": 4,
+  "explicacao": "2.000 × R$ 5 = R$ 10.000."
+ },
+ {
+  "id": "q47846",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Ocupação de tancagem",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma tancagem de 10.000 m³ está com 7.000 m³ ocupados. A ocupação é de:",
+  "alternativas": [
+   "70 %",
+   "60 %",
+   "80 %",
+   "75 %",
+   "50 %"
+  ],
+  "correta": 0,
+  "explicacao": "7.000/10.000 × 100 = 70%.",
+  "imagem": "imagens/PET-q47846.png"
+ },
+ {
+  "id": "q47847",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Utilização de capacidade",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma instalação com capacidade de 1.000 m³/dia processa 800 m³/dia. A utilização da capacidade é:",
+  "alternativas": [
+   "90 %",
+   "80 %",
+   "85 %",
+   "60 %",
+   "70 %"
+  ],
+  "correta": 1,
+  "explicacao": "800/1.000 × 100 = 80%."
+ },
+ {
+  "id": "q47848",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Estoque de segurança",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um terminal consome 1.200 m³/dia de gasolina e mantém estoque de segurança para 5 dias. Esse estoque é de:",
+  "alternativas": [
+   "12.000 m³",
+   "3.000 m³",
+   "6.000 m³",
+   "4.800 m³",
+   "7.500 m³"
+  ],
+  "correta": 2,
+  "explicacao": "1.200 × 5 = 6.000 m³."
+ },
+ {
+  "id": "q47849",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Ponto de pedido",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Com demanda de 900 m³/dia, lead time de 4 dias e estoque de segurança de 1.500 m³, o ponto de pedido é:",
+  "alternativas": [
+   "2.550 m³",
+   "4.080 m³",
+   "6.375 m³",
+   "5.100 m³",
+   "10.200 m³"
+  ],
+  "correta": 3,
+  "explicacao": "PP = 900 × 4 + 1.500 = 5.100 m³.",
+  "imagem": "imagens/PET-q47849.png"
+ },
+ {
+  "id": "q47850",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Giro de estoque",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um terminal movimentou 30.000 m³ no período com estoque médio de 5.000 m³. O giro de estoque no período é:",
+  "alternativas": [
+   "4,8 vezes",
+   "7,5 vezes",
+   "12 vezes",
+   "3 vezes",
+   "6 vezes"
+  ],
+  "correta": 4,
+  "explicacao": "Giro = 30.000/5.000 = 6 vezes."
+ },
+ {
+  "id": "q47851",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Custo de transporte",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Transportar 2.500 t por 200 km à tarifa de R$ 0,15 por t·km custa:",
+  "alternativas": [
+   "75.000 reais",
+   "93.750 reais",
+   "150.000 reais",
+   "37.500 reais",
+   "60.000 reais"
+  ],
+  "correta": 0,
+  "explicacao": "Custo = 2.500 × 200 × 0,15 = R$ 75.000."
+ },
+ {
+  "id": "q47852",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Número de viagens",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Para movimentar 2.000 m³ com veículos de 40 m³ por viagem, o número mínimo de viagens é:",
+  "alternativas": [
+   "100 viagens",
+   "50 viagens",
+   "25 viagens",
+   "40 viagens",
+   "62 viagens"
+  ],
+  "correta": 1,
+  "explicacao": "2.000/40 = 50 viagens.",
+  "imagem": "imagens/PET-q47852.png"
+ },
+ {
+  "id": "q47853",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Nível de serviço",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "De 500 pedidos, 460 foram atendidos completos e no prazo. O nível de serviço (OTIF) é:",
+  "alternativas": [
+   "72 %",
+   "82 %",
+   "92 %",
+   "97 %",
+   "87 %"
+  ],
+  "correta": 2,
+  "explicacao": "460/500 × 100 = 92%."
+ },
+ {
+  "id": "q47854",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Acuracidade de inventário",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "O inventário físico apurou 9.800 m³ e o sistema registra 10.000 m³. A acuracidade, como razão físico/sistema, é:",
+  "alternativas": [
+   "88 %",
+   "93 %",
+   "83 %",
+   "98 %",
+   "78 %"
+  ],
+  "correta": 3,
+  "explicacao": "9.800/10.000 × 100 = 98%."
+ },
+ {
+  "id": "q47855",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Custo logístico unitário",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um custo logístico total de R$ 150.000 para movimentar 5.000 m³ resulta em custo unitário de:",
+  "alternativas": [
+   "37,5 reais por m³",
+   "60 reais por m³",
+   "15 reais por m³",
+   "24 reais por m³",
+   "30 reais por m³"
+  ],
+  "correta": 4,
+  "explicacao": "150.000/5.000 = R$ 30 por m³.",
+  "imagem": "imagens/PET-q47855.png"
+ },
+ {
+  "id": "q47856",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Cobertura de estoque",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Com estoque de 9.000 m³ e consumo de 750 m³/dia, a cobertura de estoque é de:",
+  "alternativas": [
+   "12 dias",
+   "24 dias",
+   "6 dias",
+   "10 dias",
+   "15 dias"
+  ],
+  "correta": 0,
+  "explicacao": "9.000/750 = 12 dias."
+ },
+ {
+  "id": "q47857",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Tempo de viagem",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um veículo percorre 450 km à velocidade média de 45 km/h. O tempo de viagem, sem paradas, é:",
+  "alternativas": [
+   "5 h",
+   "10 h",
+   "8 h",
+   "12 h",
+   "20 h"
+  ],
+  "correta": 1,
+  "explicacao": "t = 450/45 = 10 h."
+ },
+ {
+  "id": "q47858",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Valor do estoque",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Um estoque de 3.500 m³ avaliado a R$ 4 por m³ vale:",
+  "alternativas": [
+   "11.200 reais",
+   "17.500 reais",
+   "14.000 reais",
+   "28.000 reais",
+   "7.000 reais"
+  ],
+  "correta": 2,
+  "explicacao": "3.500 × R$ 4 = R$ 14.000.",
+  "imagem": "imagens/PET-q47858.png"
+ },
+ {
+  "id": "q47859",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Ocupação de tancagem",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma tancagem de 16.000 m³ está com 12.000 m³ ocupados. A ocupação é de:",
+  "alternativas": [
+   "85 %",
+   "80 %",
+   "55 %",
+   "75 %",
+   "65 %"
+  ],
+  "correta": 3,
+  "explicacao": "12.000/16.000 × 100 = 75%."
+ },
+ {
+  "id": "q47860",
+  "materia": "Conhecimentos Específicos e Logística",
+  "assunto": "Utilização de capacidade",
+  "concursos": [
+   "transpetro"
+  ],
+  "enunciado": "Uma instalação com capacidade de 2.000 m³/dia processa 1.500 m³/dia. A utilização da capacidade é:",
+  "alternativas": [
+   "80 %",
+   "55 %",
+   "65 %",
+   "85 %",
+   "75 %"
+  ],
+  "correta": 4,
+  "explicacao": "1.500/2.000 × 100 = 75%."
+ }
+]

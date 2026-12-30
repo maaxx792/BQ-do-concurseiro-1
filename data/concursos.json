@@ -345,19 +345,28 @@
     "id": "petrobras",
     "nome": "Petrobras - Petróleo Brasileiro S.A.",
     "banca": "Petrobras",
-    "arquivo": "questoes/petrobras.json"
+    "arquivo": "questoes/petrobras.json",
+    "compartilhados": [
+      "questoes/comum-petroleo-energia.json"
+    ]
   },
   {
     "id": "transpetro",
     "nome": "Transpetro - Petrobras Transporte S.A.",
     "banca": "Transpetro",
-    "arquivo": "questoes/transpetro.json"
+    "arquivo": "questoes/transpetro.json",
+    "compartilhados": [
+      "questoes/comum-petroleo-energia.json"
+    ]
   },
   {
     "id": "eletrobras",
     "nome": "Eletrobras - Centrais Elétricas Brasileiras",
     "banca": "Eletrobras",
-    "arquivo": "questoes/eletrobras.json"
+    "arquivo": "questoes/eletrobras.json",
+    "compartilhados": [
+      "questoes/comum-petroleo-energia.json"
+    ]
   },
   {
     "id": "ibge",

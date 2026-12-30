@@ -1,1 +1,6602 @@
-[]
+[
+ {
+  "id": "q46601",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Matriz elétrica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em uma usina hidrelétrica, a função principal da turbina é:",
+  "alternativas": [
+   "converter a energia hidráulica da água em energia mecânica de rotação",
+   "converter energia elétrica em energia térmica",
+   "elevar a tensão para transmissão",
+   "armazenar energia em baterias",
+   "regular a frequência da rede"
+  ],
+  "correta": 0,
+  "explicacao": "A água em movimento gira a turbina; o gerador acoplado converte essa rotação em eletricidade.",
+  "imagem": "imagens/PET-q46601.png"
+ },
+ {
+  "id": "q46602",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Gerador síncrono",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "No gerador síncrono, a frequência da tensão gerada depende diretamente de:",
+  "alternativas": [
+   "apenas da tensão do barramento",
+   "da velocidade de rotação e do número de polos da máquina",
+   "da resistência do enrolamento do estator",
+   "do fator de potência da carga",
+   "apenas da corrente de carga"
+  ],
+  "correta": 1,
+  "explicacao": "f = p·n/120, com p = número de polos e n em rpm."
+ },
+ {
+  "id": "q46603",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Gerador síncrono",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A excitação de um gerador síncrono tem como função principal:",
+  "alternativas": [
+   "sincronizar mecanicamente o eixo",
+   "filtrar harmônicos da rede",
+   "criar o campo magnético do rotor e controlar a tensão terminal",
+   "aumentar a velocidade da turbina",
+   "reduzir as perdas no ferro do estator"
+  ],
+  "correta": 2,
+  "explicacao": "A corrente de excitação magnetiza o rotor; seu ajuste regula tensão e potência reativa."
+ },
+ {
+  "id": "q46604",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "SIN",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O Sistema Interligado Nacional (SIN) caracteriza-se por:",
+  "alternativas": [
+   "funcionar sem coordenação central",
+   "atender apenas consumidores industriais",
+   "operar somente em corrente contínua",
+   "interligar usinas e cargas de grande parte do país por linhas de transmissão",
+   "dispensar o uso de subestações"
+  ],
+  "correta": 3,
+  "explicacao": "A interligação permite compartilhar geração entre regiões e aumentar a confiabilidade.",
+  "imagem": "imagens/PET-q46604.png"
+ },
+ {
+  "id": "q46605",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "ONS",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "No Brasil, a coordenação e o controle da operação do SIN são atribuição do:",
+  "alternativas": [
+   "Banco Central",
+   "INMETRO",
+   "Conselho Federal de Técnicos",
+   "Departamento Nacional de Infraestrutura de Transportes",
+   "Operador Nacional do Sistema Elétrico (ONS)"
+  ],
+  "correta": 4,
+  "explicacao": "O ONS coordena a operação da geração e transmissão do SIN."
+ },
+ {
+  "id": "q46606",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "ANEEL",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A regulação e fiscalização do setor elétrico brasileiro cabem principalmente à:",
+  "alternativas": [
+   "ANEEL",
+   "EPE apenas na operação em tempo real",
+   "Petrobras",
+   "ABNT",
+   "ONS"
+  ],
+  "correta": 0,
+  "explicacao": "A ANEEL é a agência reguladora do setor elétrico."
+ },
+ {
+  "id": "q46607",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Tipos de usina",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina termelétrica a gás em ciclo combinado aproveita:",
+  "alternativas": [
+   "a fissão do urânio",
+   "o calor dos gases de exaustão da turbina a gás para gerar vapor e acionar uma turbina a vapor",
+   "a energia das marés",
+   "apenas a energia cinética do vento",
+   "o desnível de um reservatório"
+  ],
+  "correta": 1,
+  "explicacao": "O ciclo combinado eleva o rendimento ao reaproveitar o calor residual.",
+  "imagem": "imagens/PET-q46607.png"
+ },
+ {
+  "id": "q46608",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Tipos de usina",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em uma usina nuclear do tipo PWR, o circuito primário:",
+  "alternativas": [
+   "opera sem material físsil",
+   "gera vapor diretamente nas turbinas sem trocador de calor",
+   "mantém a água pressurizada para não ferver no núcleo do reator",
+   "usa ar como fluido de resfriamento do núcleo",
+   "dispensa qualquer sistema de contenção"
+  ],
+  "correta": 2,
+  "explicacao": "No PWR, a água do primário fica pressurizada e transfere calor ao gerador de vapor."
+ },
+ {
+  "id": "q46609",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Energia solar",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Nos módulos fotovoltaicos, a conversão de luz em eletricidade ocorre:",
+  "alternativas": [
+   "pela combustão de biomassa",
+   "pela rotação de uma turbina a vapor",
+   "pelo aquecimento de água em coletores apenas",
+   "no efeito fotovoltaico em material semicondutor",
+   "pela fissão nuclear"
+  ],
+  "correta": 3,
+  "explicacao": "Fótons liberam portadores de carga no semicondutor, gerando corrente contínua."
+ },
+ {
+  "id": "q46610",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Energia eólica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em um aerogerador, o conversor de frequência permite:",
+  "alternativas": [
+   "funcionar sem vento",
+   "elevar a tensão para 500 kV diretamente",
+   "substituir o transformador da subestação coletora em qualquer caso",
+   "eliminar a necessidade de pás",
+   "entregar à rede energia na frequência adequada mesmo com rotação variável do rotor"
+  ],
+  "correta": 4,
+  "explicacao": "A eletrônica de potência desacopla a rotação do rotor da frequência da rede.",
+  "imagem": "imagens/PET-q46610.png"
+ },
+ {
+  "id": "q46611",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Reservatório",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O volume útil de um reservatório hidrelétrico é:",
+  "alternativas": [
+   "a parcela do volume que pode ser usada para geração entre os níveis mínimo e máximo operativos",
+   "o volume ocupado pelos sedimentos",
+   "o volume da casa de força",
+   "todo o volume abaixo da cota da soleira",
+   "apenas o volume de espera para cheias"
+  ],
+  "correta": 0,
+  "explicacao": "É o volume entre o nível mínimo operativo e o máximo normal."
+ },
+ {
+  "id": "q46612",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Fio d'água",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina hidrelétrica a fio d'água caracteriza-se por:",
+  "alternativas": [
+   "gerar apenas em corrente contínua",
+   "ter pouca ou nenhuma capacidade de regularização do reservatório",
+   "armazenar água por vários anos",
+   "operar somente no período seco",
+   "não utilizar turbinas"
+  ],
+  "correta": 1,
+  "explicacao": "Sem grande reservatório, a geração acompanha a vazão afluente."
+ },
+ {
+  "id": "q46613",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Turbinas",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Turbinas Francis são tipicamente aplicadas em quedas:",
+  "alternativas": [
+   "apenas em quedas de poucos centímetros",
+   "exclusivamente em usinas eólicas",
+   "médias, sendo muito usadas em grandes hidrelétricas brasileiras",
+   "somente em motores de combustão",
+   "apenas em microgeração solar"
+  ],
+  "correta": 2,
+  "explicacao": "A Francis é uma turbina de reação adequada a quedas médias e altas vazões.",
+  "imagem": "imagens/PET-q46613.png"
+ },
+ {
+  "id": "q46614",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Turbinas",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A turbina Pelton é mais indicada para:",
+  "alternativas": [
+   "usinas maremotrizes",
+   "geradores fotovoltaicos",
+   "compressores de ar",
+   "grandes quedas e vazões relativamente baixas",
+   "quedas muito baixas e vazões enormes"
+  ],
+  "correta": 3,
+  "explicacao": "Os jatos de alta velocidade atingem as conchas do rotor Pelton."
+ },
+ {
+  "id": "q46615",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Turbinas",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A turbina Kaplan, de pás ajustáveis, é adequada para:",
+  "alternativas": [
+   "geração geotérmica apenas",
+   "sistemas de baterias",
+   "altíssimas quedas",
+   "usinas termelétricas a carvão",
+   "baixas quedas e grandes vazões"
+  ],
+  "correta": 4,
+  "explicacao": "Pás orientáveis mantêm bom rendimento em baixas quedas."
+ },
+ {
+  "id": "q46616",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Potência",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Potência instalada de uma usina é:",
+  "alternativas": [
+   "a soma das potências nominais de suas unidades geradoras",
+   "a demanda máxima dos consumidores",
+   "a energia produzida em um ano",
+   "a potência média consumida pela usina",
+   "a potência de curto-circuito do barramento"
+  ],
+  "correta": 0,
+  "explicacao": "É a capacidade nominal total instalada, em MW.",
+  "imagem": "imagens/PET-q46616.png"
+ },
+ {
+  "id": "q46617",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Potência",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O fator de capacidade de uma usina relaciona:",
+  "alternativas": [
+   "a tensão de saída com a tensão nominal",
+   "a energia efetivamente gerada em um período com a que seria gerada operando sempre na potência nominal",
+   "o número de polos com a frequência",
+   "a corrente de excitação com a de armadura",
+   "a queda bruta com a queda líquida"
+  ],
+  "correta": 1,
+  "explicacao": "FC = energia real / (potência nominal × horas do período)."
+ },
+ {
+  "id": "q46618",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Sincronização",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Antes de sincronizar um gerador à rede, devem coincidir, entre outros:",
+  "alternativas": [
+   "somente a temperatura do enrolamento",
+   "apenas a pressão do óleo do mancal",
+   "tensão, frequência, sequência de fases e ângulo de fase",
+   "somente o nível do reservatório",
+   "apenas a cor dos cabos de saída"
+  ],
+  "correta": 2,
+  "explicacao": "Fechar o disjuntor fora de fase pode causar esforços mecânicos e elétricos severos."
+ },
+ {
+  "id": "q46619",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Regulação",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O regulador de velocidade de uma unidade geradora atua para:",
+  "alternativas": [
+   "medir a energia faturada",
+   "resfriar o enrolamento do estator",
+   "regular apenas a tensão terminal",
+   "controlar a rotação e, consequentemente, a frequência e a potência ativa",
+   "proteger contra surtos atmosféricos"
+  ],
+  "correta": 3,
+  "explicacao": "Ele comanda o distribuidor/válvulas conforme a carga e a frequência.",
+  "imagem": "imagens/PET-q46619.png"
+ },
+ {
+  "id": "q46620",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Regulação",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O regulador automático de tensão (RAT) de um gerador controla:",
+  "alternativas": [
+   "a pressão da caldeira apenas",
+   "a abertura do distribuidor da turbina",
+   "a vazão do rio",
+   "a velocidade do vento",
+   "a corrente de excitação para manter a tensão terminal"
+  ],
+  "correta": 4,
+  "explicacao": "O RAT ajusta a excitação conforme a tensão medida."
+ },
+ {
+  "id": "q46621",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Proteção",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A proteção diferencial de um gerador detecta principalmente:",
+  "alternativas": [
+   "faltas internas comparando as correntes de entrada e saída do enrolamento",
+   "sobrecarga mecânica do eixo apenas",
+   "nível baixo do reservatório",
+   "vibração do mancal guia",
+   "temperatura ambiente da casa de força"
+  ],
+  "correta": 0,
+  "explicacao": "Diferença entre correntes indica falta dentro da zona protegida."
+ },
+ {
+  "id": "q46622",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Serviços auxiliares",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Os serviços auxiliares de uma usina alimentam:",
+  "alternativas": [
+   "apenas a linha de transmissão",
+   "bombas, ventiladores, iluminação, comando e proteção da própria usina",
+   "exclusivamente o sistema de faturamento",
+   "somente as comportas do vertedouro",
+   "somente os consumidores residenciais da cidade"
+  ],
+  "correta": 1,
+  "explicacao": "São cargas internas essenciais à operação da planta.",
+  "imagem": "imagens/PET-q46622.png"
+ },
+ {
+  "id": "q46623",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Baterias",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O banco de baterias de uma usina/subestação é importante porque:",
+  "alternativas": [
+   "corrige o fator de potência da rede",
+   "armazena a água do reservatório",
+   "alimenta comando, proteção e sinalização mesmo sem tensão alternada",
+   "eleva a potência instalada da usina",
+   "substitui o gerador principal"
+  ],
+  "correta": 2,
+  "explicacao": "A corrente contínua garante atuação de relés e disjuntores em emergência."
+ },
+ {
+  "id": "q46624",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Vertedouro",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O vertedouro de uma barragem serve para:",
+  "alternativas": [
+   "resfriar os geradores",
+   "gerar energia em horário de ponta",
+   "filtrar a água turbinada",
+   "escoar com segurança o excedente de água das cheias",
+   "elevar a tensão de geração"
+  ],
+  "correta": 3,
+  "explicacao": "Ele protege a barragem contra galgamento em cheias."
+ },
+ {
+  "id": "q46625",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Casa de força",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Na casa de força de uma hidrelétrica ficam instalados principalmente:",
+  "alternativas": [
+   "apenas transformadores elevadores ao ar livre",
+   "somente as linhas de transmissão",
+   "apenas o vertedouro",
+   "exclusivamente os painéis solares",
+   "turbinas, geradores e equipamentos auxiliares"
+  ],
+  "correta": 4,
+  "explicacao": "É o edifício que abriga as unidades geradoras.",
+  "imagem": "imagens/PET-q46625.png"
+ },
+ {
+  "id": "q46626",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Transformador elevador",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Junto aos geradores, o transformador elevador tem a função de:",
+  "alternativas": [
+   "elevar a tensão de geração para o nível de transmissão, reduzindo a corrente",
+   "converter corrente alternada em contínua",
+   "aumentar a vazão turbinada",
+   "proteger contra descargas atmosféricas apenas",
+   "reduzir a frequência para 50 Hz"
+  ],
+  "correta": 0,
+  "explicacao": "Tensão maior implica corrente menor para a mesma potência, reduzindo perdas."
+ },
+ {
+  "id": "q46627",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Carga",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A curva de carga diária de um sistema elétrico representa:",
+  "alternativas": [
+   "a temperatura dos enrolamentos",
+   "a variação da demanda de potência ao longo do dia",
+   "a impedância das linhas",
+   "a tensão em cada barramento",
+   "o nível do reservatório ao longo do ano"
+  ],
+  "correta": 1,
+  "explicacao": "Ela mostra horários de ponta e de vale de consumo."
+ },
+ {
+  "id": "q46628",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Despacho",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O despacho econômico de geração busca:",
+  "alternativas": [
+   "maximizar o vertimento",
+   "operar todas as usinas sempre na potência máxima",
+   "atender à carga com o menor custo total, respeitando restrições operativas",
+   "desligar as usinas mais eficientes",
+   "ignorar limites de transmissão"
+  ],
+  "correta": 2,
+  "explicacao": "Coordena quais usinas geram e quanto, otimizando custos e segurança.",
+  "imagem": "imagens/PET-q46628.png"
+ },
+ {
+  "id": "q46629",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Reserva",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A reserva girante de um sistema é:",
+  "alternativas": [
+   "água armazenada por anos no reservatório",
+   "energia em baterias descarregadas",
+   "capacidade de linhas desligadas",
+   "potência disponível em unidades sincronizadas, pronta para assumir carga rapidamente",
+   "combustível estocado no pátio"
+  ],
+  "correta": 3,
+  "explicacao": "Ela cobre perda súbita de geração ou aumento de carga."
+ },
+ {
+  "id": "q46630",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Perdas",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "As perdas no ferro de um gerador/transformador estão associadas principalmente a:",
+  "alternativas": [
+   "atrito nos mancais",
+   "vazamento de óleo",
+   "resistência de aterramento",
+   "resistência dos cabos de saída apenas",
+   "histerese e correntes parasitas no núcleo magnético"
+  ],
+  "correta": 4,
+  "explicacao": "São perdas magnéticas, presentes mesmo sem carga."
+ },
+ {
+  "id": "q46631",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Perdas",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "As perdas no cobre de uma máquina elétrica crescem com:",
+  "alternativas": [
+   "o quadrado da corrente nos enrolamentos",
+   "a frequência de forma linear sempre",
+   "o nível do reservatório",
+   "a tensão aplicada ao quadrado apenas",
+   "o número de polos"
+  ],
+  "correta": 0,
+  "explicacao": "Perda Joule: P = R·I².",
+  "imagem": "imagens/PET-q46631.png"
+ },
+ {
+  "id": "q46632",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Biomassa",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina a biomassa de cana-de-açúcar gera eletricidade principalmente:",
+  "alternativas": [
+   "pela maré dos rios próximos",
+   "queimando o bagaço em caldeira para produzir vapor que aciona turbina",
+   "pelo efeito fotovoltaico",
+   "pela fissão do bagaço",
+   "pelo vento gerado nas plantações"
+  ],
+  "correta": 1,
+  "explicacao": "É cogeração: vapor para processo industrial e para geração elétrica."
+ },
+ {
+  "id": "q46633",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma unidade hidrelétrica (unidade 1) turbinada vazão de 50 m³/s sob queda líquida de 80 m, com rendimento global de 90%. Adotando massa específica da água de 1.000 kg/m³ e g = 9,81 m/s², a potência gerada é aproximadamente:",
+  "alternativas": [
+   "28,25 MW",
+   "44,15 MW",
+   "35,32 MW",
+   "17,66 MW",
+   "70,63 MW"
+  ],
+  "correta": 2,
+  "explicacao": "P = η·ρ·g·Q·H = 0,9·1.000·9,81·50·80 ≈ 35,32 MW."
+ },
+ {
+  "id": "q46634",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma unidade hidrelétrica (unidade 2) turbinada vazão de 120 m³/s sob queda líquida de 60 m, com rendimento global de 92%. Adotando massa específica da água de 1.000 kg/m³ e g = 9,81 m/s², a potência gerada é aproximadamente:",
+  "alternativas": [
+   "81,23 MW",
+   "32,49 MW",
+   "129,96 MW",
+   "64,98 MW",
+   "51,99 MW"
+  ],
+  "correta": 3,
+  "explicacao": "P = η·ρ·g·Q·H = 0,92·1.000·9,81·120·60 ≈ 64,98 MW.",
+  "imagem": "imagens/PET-q46634.png"
+ },
+ {
+  "id": "q46635",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma unidade hidrelétrica (unidade 3) turbinada vazão de 30 m³/s sob queda líquida de 120 m, com rendimento global de 88%. Adotando massa específica da água de 1.000 kg/m³ e g = 9,81 m/s², a potência gerada é aproximadamente:",
+  "alternativas": [
+   "15,54 MW",
+   "62,16 MW",
+   "24,86 MW",
+   "38,85 MW",
+   "31,08 MW"
+  ],
+  "correta": 4,
+  "explicacao": "P = η·ρ·g·Q·H = 0,88·1.000·9,81·30·120 ≈ 31,08 MW."
+ },
+ {
+  "id": "q46636",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma unidade hidrelétrica (unidade 4) turbinada vazão de 200 m³/s sob queda líquida de 45 m, com rendimento global de 93%. Adotando massa específica da água de 1.000 kg/m³ e g = 9,81 m/s², a potência gerada é aproximadamente:",
+  "alternativas": [
+   "82,11 MW",
+   "164,22 MW",
+   "65,69 MW",
+   "102,64 MW",
+   "41,05 MW"
+  ],
+  "correta": 0,
+  "explicacao": "P = η·ρ·g·Q·H = 0,93·1.000·9,81·200·45 ≈ 82,11 MW."
+ },
+ {
+  "id": "q46637",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma unidade hidrelétrica (unidade 5) turbinada vazão de 75 m³/s sob queda líquida de 100 m, com rendimento global de 90%. Adotando massa específica da água de 1.000 kg/m³ e g = 9,81 m/s², a potência gerada é aproximadamente:",
+  "alternativas": [
+   "52,97 MW",
+   "66,22 MW",
+   "82,77 MW",
+   "33,11 MW",
+   "132,44 MW"
+  ],
+  "correta": 1,
+  "explicacao": "P = η·ρ·g·Q·H = 0,9·1.000·9,81·75·100 ≈ 66,22 MW.",
+  "imagem": "imagens/PET-q46637.png"
+ },
+ {
+  "id": "q46638",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma unidade hidrelétrica (unidade 6) turbinada vazão de 40 m³/s sob queda líquida de 150 m, com rendimento global de 91%. Adotando massa específica da água de 1.000 kg/m³ e g = 9,81 m/s², a potência gerada é aproximadamente:",
+  "alternativas": [
+   "66,95 MW",
+   "26,78 MW",
+   "53,56 MW",
+   "107,13 MW",
+   "42,85 MW"
+  ],
+  "correta": 2,
+  "explicacao": "P = η·ρ·g·Q·H = 0,91·1.000·9,81·40·150 ≈ 53,56 MW."
+ },
+ {
+  "id": "q46639",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma unidade hidrelétrica (unidade 7) turbinada vazão de 90 m³/s sob queda líquida de 70 m, com rendimento global de 89%. Adotando massa específica da água de 1.000 kg/m³ e g = 9,81 m/s², a potência gerada é aproximadamente:",
+  "alternativas": [
+   "27,5 MW",
+   "110,01 MW",
+   "44 MW",
+   "55 MW",
+   "68,76 MW"
+  ],
+  "correta": 3,
+  "explicacao": "P = η·ρ·g·Q·H = 0,89·1.000·9,81·90·70 ≈ 55 MW."
+ },
+ {
+  "id": "q46640",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma unidade hidrelétrica (unidade 8) turbinada vazão de 15 m³/s sob queda líquida de 200 m, com rendimento global de 90%. Adotando massa específica da água de 1.000 kg/m³ e g = 9,81 m/s², a potência gerada é aproximadamente:",
+  "alternativas": [
+   "52,97 MW",
+   "21,19 MW",
+   "33,11 MW",
+   "13,24 MW",
+   "26,49 MW"
+  ],
+  "correta": 4,
+  "explicacao": "P = η·ρ·g·Q·H = 0,9·1.000·9,81·15·200 ≈ 26,49 MW.",
+  "imagem": "imagens/PET-q46640.png"
+ },
+ {
+  "id": "q46641",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma unidade hidrelétrica (unidade 9) turbinada vazão de 160 m³/s sob queda líquida de 55 m, com rendimento global de 92%. Adotando massa específica da água de 1.000 kg/m³ e g = 9,81 m/s², a potência gerada é aproximadamente:",
+  "alternativas": [
+   "79,42 MW",
+   "63,54 MW",
+   "99,28 MW",
+   "39,71 MW",
+   "158,84 MW"
+  ],
+  "correta": 0,
+  "explicacao": "P = η·ρ·g·Q·H = 0,92·1.000·9,81·160·55 ≈ 79,42 MW."
+ },
+ {
+  "id": "q46642",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma unidade hidrelétrica (unidade 10) turbinada vazão de 60 m³/s sob queda líquida de 90 m, com rendimento global de 87%. Adotando massa específica da água de 1.000 kg/m³ e g = 9,81 m/s², a potência gerada é aproximadamente:",
+  "alternativas": [
+   "57,61 MW",
+   "46,09 MW",
+   "23,04 MW",
+   "92,17 MW",
+   "36,87 MW"
+  ],
+  "correta": 1,
+  "explicacao": "P = η·ρ·g·Q·H = 0,87·1.000·9,81·60·90 ≈ 46,09 MW."
+ },
+ {
+  "id": "q46643",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma unidade hidrelétrica (unidade 11) turbinada vazão de 25 m³/s sob queda líquida de 180 m, com rendimento global de 90%. Adotando massa específica da água de 1.000 kg/m³ e g = 9,81 m/s², a potência gerada é aproximadamente:",
+  "alternativas": [
+   "19,87 MW",
+   "79,46 MW",
+   "39,73 MW",
+   "31,78 MW",
+   "49,66 MW"
+  ],
+  "correta": 2,
+  "explicacao": "P = η·ρ·g·Q·H = 0,9·1.000·9,81·25·180 ≈ 39,73 MW.",
+  "imagem": "imagens/PET-q46643.png"
+ },
+ {
+  "id": "q46644",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Potência hidráulica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma unidade hidrelétrica (unidade 12) turbinada vazão de 110 m³/s sob queda líquida de 65 m, com rendimento global de 91%. Adotando massa específica da água de 1.000 kg/m³ e g = 9,81 m/s², a potência gerada é aproximadamente:",
+  "alternativas": [
+   "127,66 MW",
+   "51,06 MW",
+   "79,79 MW",
+   "63,83 MW",
+   "31,91 MW"
+  ],
+  "correta": 3,
+  "explicacao": "P = η·ρ·g·Q·H = 0,91·1.000·9,81·110·65 ≈ 63,83 MW."
+ },
+ {
+  "id": "q46645",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Energia gerada",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina do bloco 1 opera com potência média de 300 MW durante 24 h. A energia gerada nesse período é:",
+  "alternativas": [
+   "5.760 MWh",
+   "9.000 MWh",
+   "3.600 MWh",
+   "14.400 MWh",
+   "7.200 MWh"
+  ],
+  "correta": 4,
+  "explicacao": "E = P·t = 300·24 = 7.200 MWh."
+ },
+ {
+  "id": "q46646",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Energia gerada",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina do bloco 2 opera com potência média de 150 MW durante 720 h. A energia gerada nesse período é:",
+  "alternativas": [
+   "108.000 MWh",
+   "135.000 MWh",
+   "54.000 MWh",
+   "216.000 MWh",
+   "86.400 MWh"
+  ],
+  "correta": 0,
+  "explicacao": "E = P·t = 150·720 = 108.000 MWh.",
+  "imagem": "imagens/PET-q46646.png"
+ },
+ {
+  "id": "q46647",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Energia gerada",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina do bloco 3 opera com potência média de 500 MW durante 12 h. A energia gerada nesse período é:",
+  "alternativas": [
+   "3.000 MWh",
+   "6.000 MWh",
+   "12.000 MWh",
+   "4.800 MWh",
+   "7.500 MWh"
+  ],
+  "correta": 1,
+  "explicacao": "E = P·t = 500·12 = 6.000 MWh."
+ },
+ {
+  "id": "q46648",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Energia gerada",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina do bloco 4 opera com potência média de 80 MW durante 168 h. A energia gerada nesse período é:",
+  "alternativas": [
+   "26.880 MWh",
+   "10.752 MWh",
+   "13.440 MWh",
+   "16.800 MWh",
+   "6.720 MWh"
+  ],
+  "correta": 2,
+  "explicacao": "E = P·t = 80·168 = 13.440 MWh."
+ },
+ {
+  "id": "q46649",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Energia gerada",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina do bloco 5 opera com potência média de 1000 MW durante 24 h. A energia gerada nesse período é:",
+  "alternativas": [
+   "19.200 MWh",
+   "30.000 MWh",
+   "12.000 MWh",
+   "24.000 MWh",
+   "48.000 MWh"
+  ],
+  "correta": 3,
+  "explicacao": "E = P·t = 1000·24 = 24.000 MWh.",
+  "imagem": "imagens/PET-q46649.png"
+ },
+ {
+  "id": "q46650",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Energia gerada",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina do bloco 6 opera com potência média de 45 MW durante 720 h. A energia gerada nesse período é:",
+  "alternativas": [
+   "40.500 MWh",
+   "16.200 MWh",
+   "64.800 MWh",
+   "25.920 MWh",
+   "32.400 MWh"
+  ],
+  "correta": 4,
+  "explicacao": "E = P·t = 45·720 = 32.400 MWh."
+ },
+ {
+  "id": "q46651",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Energia gerada",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina do bloco 7 opera com potência média de 220 MW durante 360 h. A energia gerada nesse período é:",
+  "alternativas": [
+   "79.200 MWh",
+   "39.600 MWh",
+   "158.400 MWh",
+   "63.360 MWh",
+   "99.000 MWh"
+  ],
+  "correta": 0,
+  "explicacao": "E = P·t = 220·360 = 79.200 MWh."
+ },
+ {
+  "id": "q46652",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Energia gerada",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina do bloco 8 opera com potência média de 600 MW durante 8 h. A energia gerada nesse período é:",
+  "alternativas": [
+   "9.600 MWh",
+   "4.800 MWh",
+   "3.840 MWh",
+   "6.000 MWh",
+   "2.400 MWh"
+  ],
+  "correta": 1,
+  "explicacao": "E = P·t = 600·8 = 4.800 MWh.",
+  "imagem": "imagens/PET-q46652.png"
+ },
+ {
+  "id": "q46653",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Energia gerada",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina do bloco 9 opera com potência média de 120 MW durante 730 h. A energia gerada nesse período é:",
+  "alternativas": [
+   "70.080 MWh",
+   "109.500 MWh",
+   "87.600 MWh",
+   "43.800 MWh",
+   "175.200 MWh"
+  ],
+  "correta": 2,
+  "explicacao": "E = P·t = 120·730 = 87.600 MWh."
+ },
+ {
+  "id": "q46654",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Energia gerada",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina do bloco 10 opera com potência média de 350 MW durante 48 h. A energia gerada nesse período é:",
+  "alternativas": [
+   "21.000 MWh",
+   "8.400 MWh",
+   "33.600 MWh",
+   "16.800 MWh",
+   "13.440 MWh"
+  ],
+  "correta": 3,
+  "explicacao": "E = P·t = 350·48 = 16.800 MWh."
+ },
+ {
+  "id": "q46655",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Energia gerada",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina do bloco 11 opera com potência média de 90 MW durante 24 h. A energia gerada nesse período é:",
+  "alternativas": [
+   "1.080 MWh",
+   "4.320 MWh",
+   "1.728 MWh",
+   "2.700 MWh",
+   "2.160 MWh"
+  ],
+  "correta": 4,
+  "explicacao": "E = P·t = 90·24 = 2.160 MWh.",
+  "imagem": "imagens/PET-q46655.png"
+ },
+ {
+  "id": "q46656",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Energia gerada",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina do bloco 12 opera com potência média de 750 MW durante 168 h. A energia gerada nesse período é:",
+  "alternativas": [
+   "126.000 MWh",
+   "252.000 MWh",
+   "100.800 MWh",
+   "157.500 MWh",
+   "63.000 MWh"
+  ],
+  "correta": 0,
+  "explicacao": "E = P·t = 750·168 = 126.000 MWh."
+ },
+ {
+  "id": "q46657",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Velocidade síncrona",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um gerador síncrono de 12 polos (máquina 1) deve gerar frequência de 60 Hz. Sua velocidade de rotação deve ser:",
+  "alternativas": [
+   "480 rpm",
+   "600 rpm",
+   "750 rpm",
+   "300 rpm",
+   "1.200 rpm"
+  ],
+  "correta": 1,
+  "explicacao": "n = 120·f/p = 120·60/12 = 600 rpm."
+ },
+ {
+  "id": "q46658",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Velocidade síncrona",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um gerador síncrono de 20 polos (máquina 2) deve gerar frequência de 60 Hz. Sua velocidade de rotação deve ser:",
+  "alternativas": [
+   "450 rpm",
+   "180 rpm",
+   "360 rpm",
+   "720 rpm",
+   "288 rpm"
+  ],
+  "correta": 2,
+  "explicacao": "n = 120·f/p = 120·60/20 = 360 rpm.",
+  "imagem": "imagens/PET-q46658.png"
+ },
+ {
+  "id": "q46659",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Velocidade síncrona",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um gerador síncrono de 40 polos (máquina 3) deve gerar frequência de 60 Hz. Sua velocidade de rotação deve ser:",
+  "alternativas": [
+   "90 rpm",
+   "360 rpm",
+   "144 rpm",
+   "180 rpm",
+   "225 rpm"
+  ],
+  "correta": 3,
+  "explicacao": "n = 120·f/p = 120·60/40 = 180 rpm."
+ },
+ {
+  "id": "q46660",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Velocidade síncrona",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um gerador síncrono de 6 polos (máquina 4) deve gerar frequência de 60 Hz. Sua velocidade de rotação deve ser:",
+  "alternativas": [
+   "2.400 rpm",
+   "960 rpm",
+   "1.500 rpm",
+   "600 rpm",
+   "1.200 rpm"
+  ],
+  "correta": 4,
+  "explicacao": "n = 120·f/p = 120·60/6 = 1.200 rpm."
+ },
+ {
+  "id": "q46661",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Velocidade síncrona",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um gerador síncrono de 24 polos (máquina 5) deve gerar frequência de 60 Hz. Sua velocidade de rotação deve ser:",
+  "alternativas": [
+   "300 rpm",
+   "240 rpm",
+   "375 rpm",
+   "150 rpm",
+   "600 rpm"
+  ],
+  "correta": 0,
+  "explicacao": "n = 120·f/p = 120·60/24 = 300 rpm.",
+  "imagem": "imagens/PET-q46661.png"
+ },
+ {
+  "id": "q46662",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Velocidade síncrona",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um gerador síncrono de 10 polos (máquina 6) deve gerar frequência de 60 Hz. Sua velocidade de rotação deve ser:",
+  "alternativas": [
+   "900 rpm",
+   "720 rpm",
+   "360 rpm",
+   "1.440 rpm",
+   "576 rpm"
+  ],
+  "correta": 1,
+  "explicacao": "n = 120·f/p = 120·60/10 = 720 rpm."
+ },
+ {
+  "id": "q46663",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Velocidade síncrona",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um gerador síncrono de 30 polos (máquina 7) deve gerar frequência de 60 Hz. Sua velocidade de rotação deve ser:",
+  "alternativas": [
+   "120 rpm",
+   "480 rpm",
+   "240 rpm",
+   "192 rpm",
+   "300 rpm"
+  ],
+  "correta": 2,
+  "explicacao": "n = 120·f/p = 120·60/30 = 240 rpm."
+ },
+ {
+  "id": "q46664",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Velocidade síncrona",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um gerador síncrono de 8 polos (máquina 8) deve gerar frequência de 60 Hz. Sua velocidade de rotação deve ser:",
+  "alternativas": [
+   "1.800 rpm",
+   "720 rpm",
+   "1.125 rpm",
+   "900 rpm",
+   "450 rpm"
+  ],
+  "correta": 3,
+  "explicacao": "n = 120·f/p = 120·60/8 = 900 rpm.",
+  "imagem": "imagens/PET-q46664.png"
+ },
+ {
+  "id": "q46665",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Velocidade síncrona",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um gerador síncrono de 36 polos (máquina 9) deve gerar frequência de 60 Hz. Sua velocidade de rotação deve ser:",
+  "alternativas": [
+   "160 rpm",
+   "250 rpm",
+   "100 rpm",
+   "400 rpm",
+   "200 rpm"
+  ],
+  "correta": 4,
+  "explicacao": "n = 120·f/p = 120·60/36 = 200 rpm."
+ },
+ {
+  "id": "q46666",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Velocidade síncrona",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um gerador síncrono de 4 polos (máquina 10) deve gerar frequência de 60 Hz. Sua velocidade de rotação deve ser:",
+  "alternativas": [
+   "1.800 rpm",
+   "2.250 rpm",
+   "900 rpm",
+   "3.600 rpm",
+   "1.440 rpm"
+  ],
+  "correta": 0,
+  "explicacao": "n = 120·f/p = 120·60/4 = 1.800 rpm."
+ },
+ {
+  "id": "q46667",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Velocidade síncrona",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um gerador síncrono de 48 polos (máquina 11) deve gerar frequência de 60 Hz. Sua velocidade de rotação deve ser:",
+  "alternativas": [
+   "75 rpm",
+   "150 rpm",
+   "300 rpm",
+   "120 rpm",
+   "188 rpm"
+  ],
+  "correta": 1,
+  "explicacao": "n = 120·f/p = 120·60/48 = 150 rpm.",
+  "imagem": "imagens/PET-q46667.png"
+ },
+ {
+  "id": "q46668",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Velocidade síncrona",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um gerador síncrono de 16 polos (máquina 12) deve gerar frequência de 60 Hz. Sua velocidade de rotação deve ser:",
+  "alternativas": [
+   "900 rpm",
+   "360 rpm",
+   "450 rpm",
+   "562 rpm",
+   "225 rpm"
+  ],
+  "correta": 2,
+  "explicacao": "n = 120·f/p = 120·60/16 = 450 rpm."
+ },
+ {
+  "id": "q46669",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Fator de capacidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina de potência nominal 200 MW gerou 100.000 MWh em um mês de 720 h (registro 1). Seu fator de capacidade no mês foi de aproximadamente:",
+  "alternativas": [
+   "55,6 %",
+   "86,8 %",
+   "34,7 %",
+   "69,4 %",
+   "138,9 %"
+  ],
+  "correta": 3,
+  "explicacao": "FC = 100.000/(200·720) ≈ 69,4%."
+ },
+ {
+  "id": "q46670",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Fator de capacidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina de potência nominal 500 MW gerou 300.000 MWh em um mês de 720 h (registro 2). Seu fator de capacidade no mês foi de aproximadamente:",
+  "alternativas": [
+   "104,2 %",
+   "41,7 %",
+   "166,7 %",
+   "66,7 %",
+   "83,3 %"
+  ],
+  "correta": 4,
+  "explicacao": "FC = 300.000/(500·720) ≈ 83,3%.",
+  "imagem": "imagens/PET-q46670.png"
+ },
+ {
+  "id": "q46671",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Fator de capacidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina de potência nominal 100 MW gerou 50.000 MWh em um mês de 720 h (registro 3). Seu fator de capacidade no mês foi de aproximadamente:",
+  "alternativas": [
+   "69,4 %",
+   "34,7 %",
+   "138,9 %",
+   "55,6 %",
+   "86,8 %"
+  ],
+  "correta": 0,
+  "explicacao": "FC = 50.000/(100·720) ≈ 69,4%."
+ },
+ {
+  "id": "q46672",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Fator de capacidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina de potência nominal 1000 MW gerou 600.000 MWh em um mês de 720 h (registro 4). Seu fator de capacidade no mês foi de aproximadamente:",
+  "alternativas": [
+   "166,7 %",
+   "83,3 %",
+   "66,7 %",
+   "104,2 %",
+   "41,7 %"
+  ],
+  "correta": 1,
+  "explicacao": "FC = 600.000/(1000·720) ≈ 83,3%."
+ },
+ {
+  "id": "q46673",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Fator de capacidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina de potência nominal 80 MW gerou 40.000 MWh em um mês de 720 h (registro 5). Seu fator de capacidade no mês foi de aproximadamente:",
+  "alternativas": [
+   "55,6 %",
+   "86,8 %",
+   "69,4 %",
+   "34,7 %",
+   "138,9 %"
+  ],
+  "correta": 2,
+  "explicacao": "FC = 40.000/(80·720) ≈ 69,4%.",
+  "imagem": "imagens/PET-q46673.png"
+ },
+ {
+  "id": "q46674",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Fator de capacidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina de potência nominal 300 MW gerou 180.000 MWh em um mês de 720 h (registro 6). Seu fator de capacidade no mês foi de aproximadamente:",
+  "alternativas": [
+   "104,2 %",
+   "41,7 %",
+   "166,7 %",
+   "83,3 %",
+   "66,7 %"
+  ],
+  "correta": 3,
+  "explicacao": "FC = 180.000/(300·720) ≈ 83,3%."
+ },
+ {
+  "id": "q46675",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Fator de capacidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina de potência nominal 150 MW gerou 90.000 MWh em um mês de 720 h (registro 7). Seu fator de capacidade no mês foi de aproximadamente:",
+  "alternativas": [
+   "41,7 %",
+   "166,7 %",
+   "66,7 %",
+   "104,2 %",
+   "83,3 %"
+  ],
+  "correta": 4,
+  "explicacao": "FC = 90.000/(150·720) ≈ 83,3%."
+ },
+ {
+  "id": "q46676",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Fator de capacidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina de potência nominal 600 MW gerou 360.000 MWh em um mês de 720 h (registro 8). Seu fator de capacidade no mês foi de aproximadamente:",
+  "alternativas": [
+   "83,3 %",
+   "166,7 %",
+   "66,7 %",
+   "104,2 %",
+   "41,7 %"
+  ],
+  "correta": 0,
+  "explicacao": "FC = 360.000/(600·720) ≈ 83,3%.",
+  "imagem": "imagens/PET-q46676.png"
+ },
+ {
+  "id": "q46677",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Fator de capacidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina de potência nominal 250 MW gerou 120.000 MWh em um mês de 720 h (registro 9). Seu fator de capacidade no mês foi de aproximadamente:",
+  "alternativas": [
+   "53,3 %",
+   "66,7 %",
+   "83,3 %",
+   "33,3 %",
+   "133,3 %"
+  ],
+  "correta": 1,
+  "explicacao": "FC = 120.000/(250·720) ≈ 66,7%."
+ },
+ {
+  "id": "q46678",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Fator de capacidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina de potência nominal 400 MW gerou 240.000 MWh em um mês de 720 h (registro 10). Seu fator de capacidade no mês foi de aproximadamente:",
+  "alternativas": [
+   "104,2 %",
+   "41,7 %",
+   "83,3 %",
+   "166,7 %",
+   "66,7 %"
+  ],
+  "correta": 2,
+  "explicacao": "FC = 240.000/(400·720) ≈ 83,3%."
+ },
+ {
+  "id": "q46679",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Fator de capacidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina de potência nominal 120 MW gerou 60.000 MWh em um mês de 720 h (registro 11). Seu fator de capacidade no mês foi de aproximadamente:",
+  "alternativas": [
+   "34,7 %",
+   "138,9 %",
+   "55,6 %",
+   "69,4 %",
+   "86,8 %"
+  ],
+  "correta": 3,
+  "explicacao": "FC = 60.000/(120·720) ≈ 69,4%.",
+  "imagem": "imagens/PET-q46679.png"
+ },
+ {
+  "id": "q46680",
+  "materia": "Sistema Elétrico e Geração",
+  "assunto": "Fator de capacidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma usina de potência nominal 900 MW gerou 540.000 MWh em um mês de 720 h (registro 12). Seu fator de capacidade no mês foi de aproximadamente:",
+  "alternativas": [
+   "166,7 %",
+   "66,7 %",
+   "104,2 %",
+   "41,7 %",
+   "83,3 %"
+  ],
+  "correta": 4,
+  "explicacao": "FC = 540.000/(900·720) ≈ 83,3%."
+ },
+ {
+  "id": "q46681",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Linhas de transmissão",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Elevar a tensão de transmissão reduz as perdas nas linhas porque:",
+  "alternativas": [
+   "para a mesma potência, a corrente diminui e as perdas variam com I²",
+   "a resistência dos condutores desaparece",
+   "a frequência da rede aumenta",
+   "o fator de potência torna-se zero",
+   "a reatância indutiva é eliminada"
+  ],
+  "correta": 0,
+  "explicacao": "P = √3·V·I·cosφ; maior V, menor I e menores perdas Joule."
+ },
+ {
+  "id": "q46682",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Condutores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Cabos ACSR (CAA) combinam:",
+  "alternativas": [
+   "aço condutor e capa de chumbo",
+   "alumínio condutor com alma de aço para resistência mecânica",
+   "fibra óptica e alumínio apenas",
+   "alumínio e isolamento em papel impregnado",
+   "cobre maciço e isolamento de borracha"
+  ],
+  "correta": 1,
+  "explicacao": "O aço suporta tração; o alumínio conduz a corrente.",
+  "imagem": "imagens/PET-q46682.png"
+ },
+ {
+  "id": "q46683",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Efeito corona",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O efeito corona em linhas de alta tensão é:",
+  "alternativas": [
+   "a corrosão das torres",
+   "o rompimento das cadeias de isoladores",
+   "a ionização do ar ao redor do condutor, causando perdas e ruído",
+   "a fusão do condutor por sobrecarga",
+   "o aquecimento dos isoladores pelo sol"
+  ],
+  "correta": 2,
+  "explicacao": "Ocorre quando o campo elétrico na superfície do condutor é intenso."
+ },
+ {
+  "id": "q46684",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Isoladores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Cadeias de isoladores de suspensão servem para:",
+  "alternativas": [
+   "aterrar o condutor",
+   "aumentar a corrente da linha",
+   "proteger contra curto-circuito entre fases apenas",
+   "isolar eletricamente o condutor da estrutura e suportar seu peso",
+   "medir a tensão da linha"
+  ],
+  "correta": 3,
+  "explicacao": "Isolam e sustentam mecanicamente os condutores."
+ },
+ {
+  "id": "q46685",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Para-raios",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Os cabos para-raios (guarda) no topo das torres:",
+  "alternativas": [
+   "transportam a potência principal da linha",
+   "substituem os isoladores",
+   "regulam a tensão no fim da linha",
+   "aumentam a capacitância útil da linha",
+   "interceptam descargas atmosféricas e as conduzem à terra"
+  ],
+  "correta": 4,
+  "explicacao": "Protegem os condutores de fase contra raios diretos.",
+  "imagem": "imagens/PET-q46685.png"
+ },
+ {
+  "id": "q46686",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Subestação",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em uma subestação, o disjuntor tem a função de:",
+  "alternativas": [
+   "interromper correntes normais e de falta sob comando da proteção",
+   "medir energia consumida",
+   "elevar a tensão da rede",
+   "compensar potência reativa",
+   "apenas isolar visualmente o circuito sem carga"
+  ],
+  "correta": 0,
+  "explicacao": "Ele abre o circuito mesmo em curto-circuito."
+ },
+ {
+  "id": "q46687",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Subestação",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A chave seccionadora deve, em regra, ser operada:",
+  "alternativas": [
+   "somente com o disjuntor fechado em falta",
+   "sem carga, pois não é projetada para interromper corrente de falta",
+   "para regular a tensão sob carga",
+   "sempre em curto-circuito",
+   "apenas durante tempestades"
+  ],
+  "correta": 1,
+  "explicacao": "Serve para isolamento visível em manobras e manutenção."
+ },
+ {
+  "id": "q46688",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Transformadores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em um transformador ideal, a relação de tensões é igual:",
+  "alternativas": [
+   "ao fator de potência da carga",
+   "ao quadrado da corrente primária",
+   "à relação entre os números de espiras dos enrolamentos",
+   "à soma das resistências dos enrolamentos",
+   "à frequência da rede dividida por dois"
+  ],
+  "correta": 2,
+  "explicacao": "V1/V2 = N1/N2.",
+  "imagem": "imagens/PET-q46688.png"
+ },
+ {
+  "id": "q46689",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Transformadores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O óleo mineral em transformadores de potência serve para:",
+  "alternativas": [
+   "lubrificar os contatos do disjuntor",
+   "aumentar a resistência dos enrolamentos",
+   "gerar potência reativa",
+   "isolar e refrigerar os enrolamentos e o núcleo",
+   "substituir o aterramento"
+  ],
+  "correta": 3,
+  "explicacao": "Óleo é meio isolante e de transferência de calor."
+ },
+ {
+  "id": "q46690",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Transformadores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O relé Buchholz, em transformadores com conservador, detecta:",
+  "alternativas": [
+   "nível alto de água no pátio",
+   "vibração da fundação",
+   "temperatura ambiente",
+   "sobretensão atmosférica apenas",
+   "gases gerados por faltas internas e fluxo brusco de óleo"
+  ],
+  "correta": 4,
+  "explicacao": "Gás acumulado indica decomposição do óleo/isolamento por falta interna."
+ },
+ {
+  "id": "q46691",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Comutador",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O comutador de derivações sob carga (OLTC) permite:",
+  "alternativas": [
+   "ajustar a relação de transformação e regular a tensão sem desligar o transformador",
+   "desligar a proteção diferencial",
+   "aumentar a potência nominal do núcleo",
+   "trocar o óleo do transformador em operação",
+   "inverter a sequência de fases"
+  ],
+  "correta": 0,
+  "explicacao": "Muda o tap mantendo o fornecimento.",
+  "imagem": "imagens/PET-q46691.png"
+ },
+ {
+  "id": "q46692",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Proteção",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um relé de sobrecorrente atua quando:",
+  "alternativas": [
+   "a frequência fica exatamente nominal",
+   "a corrente supera o valor ajustado por tempo definido pela sua curva",
+   "a tensão cai a zero em condições normais",
+   "a temperatura ambiente sobe",
+   "o fator de potência melhora"
+  ],
+  "correta": 1,
+  "explicacao": "É a proteção básica contra sobrecargas e curtos."
+ },
+ {
+  "id": "q46693",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Proteção",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A seletividade da proteção significa:",
+  "alternativas": [
+   "desligar toda a subestação em qualquer falta",
+   "atuar sempre instantaneamente sem coordenação",
+   "desligar apenas o trecho em falta, mantendo o restante do sistema energizado",
+   "proteger somente contra raios",
+   "eliminar a necessidade de disjuntores"
+  ],
+  "correta": 2,
+  "explicacao": "Coordenação tempo-corrente isola só o elemento faltoso."
+ },
+ {
+  "id": "q46694",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Religamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O religamento automático em linhas aéreas é usado porque:",
+  "alternativas": [
+   "elimina a necessidade de manutenção",
+   "aumenta a tensão da linha",
+   "substitui o aterramento",
+   "muitas faltas são transitórias, como descargas atmosféricas e contatos momentâneos",
+   "todas as faltas são permanentes"
+  ],
+  "correta": 3,
+  "explicacao": "Após a abertura, a linha pode voltar ao serviço se a falta desapareceu.",
+  "imagem": "imagens/PET-q46694.png"
+ },
+ {
+  "id": "q46695",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Distribuição",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Na distribuição urbana, a tensão primária típica das redes é da ordem de:",
+  "alternativas": [
+   "69 V",
+   "1.500 kV",
+   "127 V apenas",
+   "500 kV",
+   "13,8 kV (média tensão), conforme a concessionária"
+  ],
+  "correta": 4,
+  "explicacao": "Redes primárias de distribuição operam em média tensão, como 13,8 kV."
+ },
+ {
+  "id": "q46696",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Distribuição",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O transformador de distribuição no poste reduz a tensão para:",
+  "alternativas": [
+   "o nível de utilização dos consumidores, como 220/127 V",
+   "69 kV para subtransmissão",
+   "500 kV para transmissão",
+   "13,8 kV para a rede primária",
+   "apenas corrente contínua de 48 V"
+  ],
+  "correta": 0,
+  "explicacao": "Entrega baixa tensão às unidades consumidoras."
+ },
+ {
+  "id": "q46697",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Neutro",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em sistema trifásico estrela com neutro aterrado, a tensão fase-neutro é:",
+  "alternativas": [
+   "igual à tensão de linha",
+   "a tensão de linha dividida por √3",
+   "a tensão de linha multiplicada por √3",
+   "sempre zero",
+   "o dobro da tensão de linha"
+  ],
+  "correta": 1,
+  "explicacao": "Vf = Vl/√3 na ligação em estrela.",
+  "imagem": "imagens/PET-q46697.png"
+ },
+ {
+  "id": "q46698",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Aterramento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A malha de terra de uma subestação tem por finalidade:",
+  "alternativas": [
+   "substituir os para-raios de linha",
+   "elevar a tensão de operação",
+   "escoar correntes de falta e limitar tensões de toque e passo",
+   "isolar os equipamentos do solo",
+   "aumentar a impedância de falta ao máximo"
+  ],
+  "correta": 2,
+  "explicacao": "Segurança de pessoas e escoamento de faltas."
+ },
+ {
+  "id": "q46699",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Tensão de passo",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Tensão de passo é a diferença de potencial:",
+  "alternativas": [
+   "no enrolamento primário do transformador",
+   "entre o neutro e a carcaça de um motor desligado",
+   "entre fase e neutro no quadro",
+   "entre os dois pés de uma pessoa sobre o solo durante uma falta à terra",
+   "entre dois condutores de fases distintas"
+  ],
+  "correta": 3,
+  "explicacao": "Gradiente de potencial no solo pode eletrocutar quem caminha no local."
+ },
+ {
+  "id": "q46700",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Compensação",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Bancos de capacitores na rede servem principalmente para:",
+  "alternativas": [
+   "gerar harmônicos úteis",
+   "aumentar a corrente de curto-circuito apenas",
+   "absorver potência ativa da carga",
+   "substituir transformadores de potência",
+   "fornecer potência reativa e melhorar o fator de potência e o perfil de tensão"
+  ],
+  "correta": 4,
+  "explicacao": "Compensam reativo indutivo das cargas e linhas.",
+  "imagem": "imagens/PET-q46700.png"
+ },
+ {
+  "id": "q46701",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Reatores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Reatores em derivação (shunt) são usados em linhas longas para:",
+  "alternativas": [
+   "absorver o excesso de potência reativa capacitiva e controlar sobretensões",
+   "elevar a corrente de carga",
+   "corrigir fator de potência indutivo de motores",
+   "proteger contra raios",
+   "medir energia reativa"
+  ],
+  "correta": 0,
+  "explicacao": "Linhas longas pouco carregadas geram reativo capacitivo (efeito Ferranti)."
+ },
+ {
+  "id": "q46702",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Ferranti",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O efeito Ferranti caracteriza-se por:",
+  "alternativas": [
+   "aquecimento dos condutores pelo sol",
+   "elevação da tensão no terminal receptor de linha longa em vazio ou carga leve",
+   "corrosão eletrolítica das torres",
+   "perda de sincronismo dos geradores",
+   "queda de tensão por sobrecarga"
+  ],
+  "correta": 1,
+  "explicacao": "A capacitância da linha injeta reativo e eleva a tensão."
+ },
+ {
+  "id": "q46703",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "HVDC",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Sistemas HVDC transmitem energia em:",
+  "alternativas": [
+   "corrente contínua de 12 V",
+   "frequência variável sem conversão",
+   "corrente contínua em alta tensão, úteis para longas distâncias e interligação assíncrona",
+   "corrente alternada de 25 Hz apenas",
+   "baixa tensão residencial"
+  ],
+  "correta": 2,
+  "explicacao": "Conversores retificam e invertem a energia nos terminais.",
+  "imagem": "imagens/PET-q46703.png"
+ },
+ {
+  "id": "q46704",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Qualidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Harmônicos na rede são:",
+  "alternativas": [
+   "variações sazonais de carga",
+   "sobretensões de manobra apenas",
+   "faltas fase-terra permanentes",
+   "componentes de frequência múltipla da fundamental, gerados por cargas não lineares",
+   "oscilações mecânicas das torres"
+  ],
+  "correta": 3,
+  "explicacao": "Retificadores e inversores são fontes típicas de harmônicos."
+ },
+ {
+  "id": "q46705",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Medida",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Transformadores de corrente (TC) são usados para:",
+  "alternativas": [
+   "elevar a tensão de transmissão",
+   "compensar potência reativa",
+   "aterrar o neutro do sistema",
+   "limitar a corrente de falta como reator série",
+   "reduzir a corrente a valores padronizados para medição e proteção"
+  ],
+  "correta": 4,
+  "explicacao": "Secundário típico de 5 A ou 1 A, isolado do primário."
+ },
+ {
+  "id": "q46706",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Medida",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Transformadores de potencial (TP) fornecem:",
+  "alternativas": [
+   "uma tensão secundária proporcional e isolada para medição e proteção",
+   "potência para alimentar cargas industriais",
+   "aterramento do sistema",
+   "compensação série da linha",
+   "corrente contínua para baterias"
+  ],
+  "correta": 0,
+  "explicacao": "Secundário típico em torno de 115 V.",
+  "imagem": "imagens/PET-q46706.png"
+ },
+ {
+  "id": "q46707",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Fusíveis",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em redes de distribuição, chaves fusíveis protegem ramais e transformadores:",
+  "alternativas": [
+   "medindo o consumo dos clientes",
+   "fundindo o elo fusível quando a corrente de falta persiste",
+   "aterrando a rede",
+   "abrindo automaticamente e religando sozinhas",
+   "regulando a tensão sob carga"
+  ],
+  "correta": 1,
+  "explicacao": "O elo se funde e a cartucho cai, indicando a atuação."
+ },
+ {
+  "id": "q46708",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Regulador",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Reguladores de tensão em redes de distribuição:",
+  "alternativas": [
+   "eliminam harmônicos da rede",
+   "protegem contra curto-circuito fase-terra apenas",
+   "ajustam a tensão ao longo do alimentador conforme a carga",
+   "convertem CA em CC",
+   "substituem os transformadores de distribuição"
+  ],
+  "correta": 2,
+  "explicacao": "Mantêm a tensão dentro da faixa adequada aos consumidores."
+ },
+ {
+  "id": "q46709",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Perdas técnicas",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Perdas técnicas na distribuição são:",
+  "alternativas": [
+   "furto de energia por ligação clandestina",
+   "erro de leitura de medidores apenas",
+   "inadimplência dos consumidores",
+   "a energia dissipada em condutores e transformadores no transporte da energia",
+   "multas aplicadas pela agência reguladora"
+  ],
+  "correta": 3,
+  "explicacao": "São perdas físicas do sistema, como efeito Joule.",
+  "imagem": "imagens/PET-q46709.png"
+ },
+ {
+  "id": "q46710",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Perdas não técnicas",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Perdas não técnicas incluem principalmente:",
+  "alternativas": [
+   "perdas no ferro dos transformadores",
+   "efeito corona nas linhas",
+   "perdas por histerese magnética",
+   "perdas Joule nos condutores",
+   "furtos, fraudes e erros de medição/faturamento"
+  ],
+  "correta": 4,
+  "explicacao": "Não decorrem do transporte físico da energia."
+ },
+ {
+  "id": "q46711",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Alimentador",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um alimentador de distribuição é:",
+  "alternativas": [
+   "o circuito que sai da subestação e distribui energia a uma área de carga",
+   "a bateria de comando da subestação",
+   "o fio terra de uma residência",
+   "o cabo que liga o gerador à turbina",
+   "o enrolamento primário de um motor"
+  ],
+  "correta": 0,
+  "explicacao": "Parte da subestação em média tensão atendendo vários transformadores."
+ },
+ {
+  "id": "q46712",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Seccionamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Equipamentos de seccionamento e religadores telecomandados na distribuição permitem:",
+  "alternativas": [
+   "operar a rede sem aterramento",
+   "isolar trechos em falta e restabelecer rapidamente os trechos sãos",
+   "eliminar a necessidade de equipes de campo em qualquer situação",
+   "aumentar a tensão nominal da rede",
+   "dispensar proteção contra sobrecorrente"
+  ],
+  "correta": 1,
+  "explicacao": "Automação reduz tempo de interrupção aos consumidores.",
+  "imagem": "imagens/PET-q46712.png"
+ },
+ {
+  "id": "q46713",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potência trifásica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica de 230 kV (circuito 1) transporta corrente de 500 A por fase, com fator de potência 0,95. A potência ativa transportada é aproximadamente:",
+  "alternativas": [
+   "151,4 MW",
+   "236,5 MW",
+   "189,2 MW",
+   "94,6 MW",
+   "378,5 MW"
+  ],
+  "correta": 2,
+  "explicacao": "P = √3·V·I·cosφ = √3·230·500·0,95 ≈ 189,2 MW."
+ },
+ {
+  "id": "q46714",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potência trifásica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica de 138 kV (circuito 2) transporta corrente de 400 A por fase, com fator de potência 0,92. A potência ativa transportada é aproximadamente:",
+  "alternativas": [
+   "110 MW",
+   "44 MW",
+   "175,9 MW",
+   "88 MW",
+   "70,4 MW"
+  ],
+  "correta": 3,
+  "explicacao": "P = √3·V·I·cosφ = √3·138·400·0,92 ≈ 88 MW."
+ },
+ {
+  "id": "q46715",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potência trifásica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica de 500 kV (circuito 3) transporta corrente de 1000 A por fase, com fator de potência 0,98. A potência ativa transportada é aproximadamente:",
+  "alternativas": [
+   "424,4 MW",
+   "1.697,4 MW",
+   "679 MW",
+   "1.060,9 MW",
+   "848,7 MW"
+  ],
+  "correta": 4,
+  "explicacao": "P = √3·V·I·cosφ = √3·500·1000·0,98 ≈ 848,7 MW.",
+  "imagem": "imagens/PET-q46715.png"
+ },
+ {
+  "id": "q46716",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potência trifásica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica de 69 kV (circuito 4) transporta corrente de 300 A por fase, com fator de potência 0,9. A potência ativa transportada é aproximadamente:",
+  "alternativas": [
+   "32,3 MW",
+   "64,5 MW",
+   "25,8 MW",
+   "40,3 MW",
+   "16,1 MW"
+  ],
+  "correta": 0,
+  "explicacao": "P = √3·V·I·cosφ = √3·69·300·0,9 ≈ 32,3 MW."
+ },
+ {
+  "id": "q46717",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potência trifásica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica de 345 kV (circuito 5) transporta corrente de 800 A por fase, com fator de potência 0,96. A potência ativa transportada é aproximadamente:",
+  "alternativas": [
+   "367,1 MW",
+   "458,9 MW",
+   "573,7 MW",
+   "229,5 MW",
+   "917,8 MW"
+  ],
+  "correta": 1,
+  "explicacao": "P = √3·V·I·cosφ = √3·345·800·0,96 ≈ 458,9 MW."
+ },
+ {
+  "id": "q46718",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potência trifásica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica de 230 kV (circuito 6) transporta corrente de 750 A por fase, com fator de potência 0,94. A potência ativa transportada é aproximadamente:",
+  "alternativas": [
+   "351,1 MW",
+   "140,4 MW",
+   "280,9 MW",
+   "561,7 MW",
+   "224,7 MW"
+  ],
+  "correta": 2,
+  "explicacao": "P = √3·V·I·cosφ = √3·230·750·0,94 ≈ 280,9 MW.",
+  "imagem": "imagens/PET-q46718.png"
+ },
+ {
+  "id": "q46719",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potência trifásica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica de 138 kV (circuito 7) transporta corrente de 600 A por fase, com fator de potência 0,93. A potência ativa transportada é aproximadamente:",
+  "alternativas": [
+   "66,7 MW",
+   "266,7 MW",
+   "106,7 MW",
+   "133,4 MW",
+   "166,7 MW"
+  ],
+  "correta": 3,
+  "explicacao": "P = √3·V·I·cosφ = √3·138·600·0,93 ≈ 133,4 MW."
+ },
+ {
+  "id": "q46720",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potência trifásica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica de 500 kV (circuito 8) transporta corrente de 1200 A por fase, com fator de potência 0,97. A potência ativa transportada é aproximadamente:",
+  "alternativas": [
+   "2.016,1 MW",
+   "806,4 MW",
+   "1.260,1 MW",
+   "504 MW",
+   "1.008,1 MW"
+  ],
+  "correta": 4,
+  "explicacao": "P = √3·V·I·cosφ = √3·500·1200·0,97 ≈ 1.008,1 MW."
+ },
+ {
+  "id": "q46721",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potência trifásica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica de 69 kV (circuito 9) transporta corrente de 450 A por fase, com fator de potência 0,91. A potência ativa transportada é aproximadamente:",
+  "alternativas": [
+   "48,9 MW",
+   "39,2 MW",
+   "61,2 MW",
+   "24,5 MW",
+   "97,9 MW"
+  ],
+  "correta": 0,
+  "explicacao": "P = √3·V·I·cosφ = √3·69·450·0,91 ≈ 48,9 MW.",
+  "imagem": "imagens/PET-q46721.png"
+ },
+ {
+  "id": "q46722",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potência trifásica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica de 230 kV (circuito 10) transporta corrente de 350 A por fase, com fator de potência 0,95. A potência ativa transportada é aproximadamente:",
+  "alternativas": [
+   "165,6 MW",
+   "132,5 MW",
+   "66,2 MW",
+   "264,9 MW",
+   "106 MW"
+  ],
+  "correta": 1,
+  "explicacao": "P = √3·V·I·cosφ = √3·230·350·0,95 ≈ 132,5 MW."
+ },
+ {
+  "id": "q46723",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Perdas em linha",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica (trecho 1) tem resistência de 5 Ω por fase e conduz 400 A por fase. As perdas Joule totais nas três fases são:",
+  "alternativas": [
+   "1,2 MW",
+   "4,8 MW",
+   "2,4 MW",
+   "1,92 MW",
+   "3 MW"
+  ],
+  "correta": 2,
+  "explicacao": "Perdas = 3·R·I² = 3·5·400² ≈ 2,4 MW."
+ },
+ {
+  "id": "q46724",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Perdas em linha",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica (trecho 2) tem resistência de 3 Ω por fase e conduz 600 A por fase. As perdas Joule totais nas três fases são:",
+  "alternativas": [
+   "6,48 MW",
+   "2,59 MW",
+   "4,05 MW",
+   "3,24 MW",
+   "1,62 MW"
+  ],
+  "correta": 3,
+  "explicacao": "Perdas = 3·R·I² = 3·3·600² ≈ 3,24 MW.",
+  "imagem": "imagens/PET-q46724.png"
+ },
+ {
+  "id": "q46725",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Perdas em linha",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica (trecho 3) tem resistência de 10 Ω por fase e conduz 200 A por fase. As perdas Joule totais nas três fases são:",
+  "alternativas": [
+   "0,96 MW",
+   "1,5 MW",
+   "0,6 MW",
+   "2,4 MW",
+   "1,2 MW"
+  ],
+  "correta": 4,
+  "explicacao": "Perdas = 3·R·I² = 3·10·200² ≈ 1,2 MW."
+ },
+ {
+  "id": "q46726",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Perdas em linha",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica (trecho 4) tem resistência de 2 Ω por fase e conduz 800 A por fase. As perdas Joule totais nas três fases são:",
+  "alternativas": [
+   "3,84 MW",
+   "4,8 MW",
+   "1,92 MW",
+   "7,68 MW",
+   "3,07 MW"
+  ],
+  "correta": 0,
+  "explicacao": "Perdas = 3·R·I² = 3·2·800² ≈ 3,84 MW."
+ },
+ {
+  "id": "q46727",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Perdas em linha",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica (trecho 5) tem resistência de 8 Ω por fase e conduz 300 A por fase. As perdas Joule totais nas três fases são:",
+  "alternativas": [
+   "1,08 MW",
+   "2,16 MW",
+   "4,32 MW",
+   "1,73 MW",
+   "2,7 MW"
+  ],
+  "correta": 1,
+  "explicacao": "Perdas = 3·R·I² = 3·8·300² ≈ 2,16 MW.",
+  "imagem": "imagens/PET-q46727.png"
+ },
+ {
+  "id": "q46728",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Perdas em linha",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica (trecho 6) tem resistência de 4 Ω por fase e conduz 500 A por fase. As perdas Joule totais nas três fases são:",
+  "alternativas": [
+   "6 MW",
+   "2,4 MW",
+   "3 MW",
+   "3,75 MW",
+   "1,5 MW"
+  ],
+  "correta": 2,
+  "explicacao": "Perdas = 3·R·I² = 3·4·500² ≈ 3 MW."
+ },
+ {
+  "id": "q46729",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Perdas em linha",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica (trecho 7) tem resistência de 1,5 Ω por fase e conduz 1000 A por fase. As perdas Joule totais nas três fases são:",
+  "alternativas": [
+   "3,6 MW",
+   "5,62 MW",
+   "2,25 MW",
+   "4,5 MW",
+   "9 MW"
+  ],
+  "correta": 3,
+  "explicacao": "Perdas = 3·R·I² = 3·1,5·1000² ≈ 4,5 MW."
+ },
+ {
+  "id": "q46730",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Perdas em linha",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma linha trifásica (trecho 8) tem resistência de 12 Ω por fase e conduz 250 A por fase. As perdas Joule totais nas três fases são:",
+  "alternativas": [
+   "2,81 MW",
+   "1,12 MW",
+   "4,5 MW",
+   "1,8 MW",
+   "2,25 MW"
+  ],
+  "correta": 4,
+  "explicacao": "Perdas = 3·R·I² = 3·12·250² ≈ 2,25 MW.",
+  "imagem": "imagens/PET-q46730.png"
+ },
+ {
+  "id": "q46731",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potências",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma subestação (SE 1) alimenta carga aparente de 100 MVA com fator de potência 0,8 indutivo. A potência ativa fornecida é:",
+  "alternativas": [
+   "80 MW",
+   "40 MW",
+   "160 MW",
+   "64 MW",
+   "100 MW"
+  ],
+  "correta": 0,
+  "explicacao": "P = S·cosφ = 100·0,8 = 80 MW."
+ },
+ {
+  "id": "q46732",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potências",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma subestação (SE 2) alimenta carga aparente de 50 MVA com fator de potência 0,9 indutivo. A potência reativa absorvida pela carga é aproximadamente:",
+  "alternativas": [
+   "43,6 Mvar",
+   "21,8 Mvar",
+   "17,4 Mvar",
+   "27,2 Mvar",
+   "10,9 Mvar"
+  ],
+  "correta": 1,
+  "explicacao": "Q = S·senφ = 50·√(1−0,9²) ≈ 21,8 Mvar."
+ },
+ {
+  "id": "q46733",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potências",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma subestação (SE 3) alimenta carga aparente de 200 MVA com fator de potência 0,85 indutivo. A potência ativa fornecida é:",
+  "alternativas": [
+   "136 MW",
+   "212,5 MW",
+   "170 MW",
+   "85 MW",
+   "340 MW"
+  ],
+  "correta": 2,
+  "explicacao": "P = S·cosφ = 200·0,85 = 170 MW.",
+  "imagem": "imagens/PET-q46733.png"
+ },
+ {
+  "id": "q46734",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potências",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma subestação (SE 4) alimenta carga aparente de 30 MVA com fator de potência 0,95 indutivo. A potência reativa absorvida pela carga é aproximadamente:",
+  "alternativas": [
+   "11,7 Mvar",
+   "4,7 Mvar",
+   "18,7 Mvar",
+   "9,4 Mvar",
+   "7,5 Mvar"
+  ],
+  "correta": 3,
+  "explicacao": "Q = S·senφ = 30·√(1−0,95²) ≈ 9,4 Mvar."
+ },
+ {
+  "id": "q46735",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potências",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma subestação (SE 5) alimenta carga aparente de 75 MVA com fator de potência 0,88 indutivo. A potência ativa fornecida é:",
+  "alternativas": [
+   "33 MW",
+   "132 MW",
+   "52,8 MW",
+   "82,5 MW",
+   "66 MW"
+  ],
+  "correta": 4,
+  "explicacao": "P = S·cosφ = 75·0,88 = 66 MW."
+ },
+ {
+  "id": "q46736",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potências",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma subestação (SE 6) alimenta carga aparente de 120 MVA com fator de potência 0,92 indutivo. A potência reativa absorvida pela carga é aproximadamente:",
+  "alternativas": [
+   "47 Mvar",
+   "94,1 Mvar",
+   "37,6 Mvar",
+   "58,8 Mvar",
+   "23,5 Mvar"
+  ],
+  "correta": 0,
+  "explicacao": "Q = S·senφ = 120·√(1−0,92²) ≈ 47 Mvar.",
+  "imagem": "imagens/PET-q46736.png"
+ },
+ {
+  "id": "q46737",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potências",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma subestação (SE 7) alimenta carga aparente de 40 MVA com fator de potência 0,8 indutivo. A potência ativa fornecida é:",
+  "alternativas": [
+   "25,6 MW",
+   "32 MW",
+   "40 MW",
+   "16 MW",
+   "64 MW"
+  ],
+  "correta": 1,
+  "explicacao": "P = S·cosφ = 40·0,8 = 32 MW."
+ },
+ {
+  "id": "q46738",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Potências",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Uma subestação (SE 8) alimenta carga aparente de 250 MVA com fator de potência 0,9 indutivo. A potência reativa absorvida pela carga é aproximadamente:",
+  "alternativas": [
+   "136,2 Mvar",
+   "54,5 Mvar",
+   "109 Mvar",
+   "217,9 Mvar",
+   "87,2 Mvar"
+  ],
+  "correta": 2,
+  "explicacao": "Q = S·senφ = 250·√(1−0,9²) ≈ 109 Mvar."
+ },
+ {
+  "id": "q46739",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Tensão fase-neutro",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em um sistema trifásico estrela de tensão de linha 13.800 V (alimentador 1), a tensão fase-neutro é aproximadamente:",
+  "alternativas": [
+   "3.984 V",
+   "15.935 V",
+   "6.374 V",
+   "7.967 V",
+   "9.959 V"
+  ],
+  "correta": 3,
+  "explicacao": "Vf = Vl/√3 = 13.800/√3 ≈ 7.967 V.",
+  "imagem": "imagens/PET-q46739.png"
+ },
+ {
+  "id": "q46740",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Carregamento de transformador",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um transformador de 40 MVA (unidade 2) opera com carga de 32 MVA. Seu carregamento percentual é:",
+  "alternativas": [
+   "160 %",
+   "64 %",
+   "100 %",
+   "40 %",
+   "80 %"
+  ],
+  "correta": 4,
+  "explicacao": "Carregamento = 32/40·100 = 80%."
+ },
+ {
+  "id": "q46741",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Tensão fase-neutro",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em um sistema trifásico estrela de tensão de linha 69.000 V (alimentador 3), a tensão fase-neutro é aproximadamente:",
+  "alternativas": [
+   "39.837 V",
+   "31.870 V",
+   "49.796 V",
+   "19.919 V",
+   "79.674 V"
+  ],
+  "correta": 0,
+  "explicacao": "Vf = Vl/√3 = 69.000/√3 ≈ 39.837 V."
+ },
+ {
+  "id": "q46742",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Carregamento de transformador",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um transformador de 100 MVA (unidade 4) opera com carga de 75 MVA. Seu carregamento percentual é:",
+  "alternativas": [
+   "93,8 %",
+   "75 %",
+   "37,5 %",
+   "150 %",
+   "60 %"
+  ],
+  "correta": 1,
+  "explicacao": "Carregamento = 75/100·100 = 75%.",
+  "imagem": "imagens/PET-q46742.png"
+ },
+ {
+  "id": "q46743",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Tensão fase-neutro",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em um sistema trifásico estrela de tensão de linha 13.800 V (alimentador 5), a tensão fase-neutro é aproximadamente:",
+  "alternativas": [
+   "3.984 V",
+   "15.935 V",
+   "7.967 V",
+   "6.374 V",
+   "9.959 V"
+  ],
+  "correta": 2,
+  "explicacao": "Vf = Vl/√3 = 13.800/√3 ≈ 7.967 V."
+ },
+ {
+  "id": "q46744",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Carregamento de transformador",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um transformador de 25 MVA (unidade 6) opera com carga de 20 MVA. Seu carregamento percentual é:",
+  "alternativas": [
+   "160 %",
+   "64 %",
+   "100 %",
+   "80 %",
+   "40 %"
+  ],
+  "correta": 3,
+  "explicacao": "Carregamento = 20/25·100 = 80%."
+ },
+ {
+  "id": "q46745",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Regulação de tensão",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em um alimentador (circuito 1), a tensão no início é 13.800 V e no fim, sob carga, 13.110 V. A queda percentual em relação à tensão no fim é aproximadamente:",
+  "alternativas": [
+   "4,2 %",
+   "6,6 %",
+   "2,6 %",
+   "10,5 %",
+   "5,3 %"
+  ],
+  "correta": 4,
+  "explicacao": "Queda% = (13.800−13.110)/13.110·100 ≈ 5,3%.",
+  "imagem": "imagens/PET-q46745.png"
+ },
+ {
+  "id": "q46746",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Regulação de tensão",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em um alimentador (circuito 2), a tensão no início é 230.000 V e no fim, sob carga, 218.500 V. A queda percentual em relação à tensão no fim é aproximadamente:",
+  "alternativas": [
+   "5,3 %",
+   "6,6 %",
+   "2,6 %",
+   "10,5 %",
+   "4,2 %"
+  ],
+  "correta": 0,
+  "explicacao": "Queda% = (230.000−218.500)/218.500·100 ≈ 5,3%."
+ },
+ {
+  "id": "q46747",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Regulação de tensão",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em um alimentador (circuito 3), a tensão no início é 69.000 V e no fim, sob carga, 65.550 V. A queda percentual em relação à tensão no fim é aproximadamente:",
+  "alternativas": [
+   "2,6 %",
+   "5,3 %",
+   "10,5 %",
+   "4,2 %",
+   "6,6 %"
+  ],
+  "correta": 1,
+  "explicacao": "Queda% = (69.000−65.550)/65.550·100 ≈ 5,3%."
+ },
+ {
+  "id": "q46748",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Regulação de tensão",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em um alimentador (circuito 4), a tensão no início é 13.800 V e no fim, sob carga, 12.420 V. A queda percentual em relação à tensão no fim é aproximadamente:",
+  "alternativas": [
+   "22,2 %",
+   "8,9 %",
+   "11,1 %",
+   "13,9 %",
+   "5,6 %"
+  ],
+  "correta": 2,
+  "explicacao": "Queda% = (13.800−12.420)/12.420·100 ≈ 11,1%.",
+  "imagem": "imagens/PET-q46748.png"
+ },
+ {
+  "id": "q46749",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Regulação de tensão",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em um alimentador (circuito 5), a tensão no início é 345.000 V e no fim, sob carga, 331.200 V. A queda percentual em relação à tensão no fim é aproximadamente:",
+  "alternativas": [
+   "3,3 %",
+   "5,2 %",
+   "2,1 %",
+   "4,2 %",
+   "8,3 %"
+  ],
+  "correta": 3,
+  "explicacao": "Queda% = (345.000−331.200)/331.200·100 ≈ 4,2%."
+ },
+ {
+  "id": "q46750",
+  "materia": "Transmissão e Distribuição",
+  "assunto": "Regulação de tensão",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em um alimentador (circuito 6), a tensão no início é 69.000 V e no fim, sob carga, 62.100 V. A queda percentual em relação à tensão no fim é aproximadamente:",
+  "alternativas": [
+   "13,9 %",
+   "5,6 %",
+   "22,2 %",
+   "8,9 %",
+   "11,1 %"
+  ],
+  "correta": 4,
+  "explicacao": "Queda% = (69.000−62.100)/62.100·100 ≈ 11,1%."
+ },
+ {
+  "id": "q46751",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A lei de Ohm relaciona tensão, corrente e resistência por:",
+  "alternativas": [
+   "V = R·I",
+   "I = V·R",
+   "R = V·I²",
+   "P = V/I²",
+   "V = R/I"
+  ],
+  "correta": 0,
+  "explicacao": "Tensão é o produto da resistência pela corrente.",
+  "imagem": "imagens/PET-q46751.png"
+ },
+ {
+  "id": "q46752",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Associação",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em resistores em série, a corrente é:",
+  "alternativas": [
+   "igual à soma das correntes de cada um",
+   "a mesma em todos os resistores",
+   "dividida igualmente sempre, mesmo com resistências diferentes",
+   "zero no resistor maior",
+   "inversamente proporcional à tensão total apenas"
+  ],
+  "correta": 1,
+  "explicacao": "Série: mesma corrente, tensões se somam."
+ },
+ {
+  "id": "q46753",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Associação",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em resistores em paralelo, a tensão é:",
+  "alternativas": [
+   "proporcional à resistência de cada ramo",
+   "zero no ramo de menor resistência",
+   "a mesma em todos os ramos",
+   "igual à soma das tensões dos ramos",
+   "sempre o dobro da fonte"
+  ],
+  "correta": 2,
+  "explicacao": "Paralelo: mesma tensão, correntes se somam."
+ },
+ {
+  "id": "q46754",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Kirchhoff",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A lei de Kirchhoff das correntes afirma que, em um nó:",
+  "alternativas": [
+   "a potência gerada é nula",
+   "a resistência equivalente é a soma dos inversos",
+   "a corrente é igual em todos os ramos",
+   "a soma das correntes que entram é igual à soma das que saem",
+   "a soma das tensões é sempre zero"
+  ],
+  "correta": 3,
+  "explicacao": "Conservação da carga elétrica no nó.",
+  "imagem": "imagens/PET-q46754.png"
+ },
+ {
+  "id": "q46755",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Kirchhoff",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A lei de Kirchhoff das tensões afirma que, em uma malha fechada:",
+  "alternativas": [
+   "a potência dissipada é nula",
+   "a tensão da fonte é sempre o dobro",
+   "a soma das correntes é igual a zero",
+   "a resistência total é zero",
+   "a soma algébrica das tensões é igual a zero"
+  ],
+  "correta": 4,
+  "explicacao": "Conservação da energia ao longo da malha."
+ },
+ {
+  "id": "q46756",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Potência",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A potência elétrica dissipada em um resistor pode ser calculada por:",
+  "alternativas": [
+   "P = V·I = R·I² = V²/R",
+   "P = V²·R",
+   "P = V/I apenas",
+   "P = R/I²",
+   "P = I/R"
+  ],
+  "correta": 0,
+  "explicacao": "Formas equivalentes usando a lei de Ohm."
+ },
+ {
+  "id": "q46757",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Capacitor",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um capacitor em corrente contínua, após carregado e em regime permanente, comporta-se como:",
+  "alternativas": [
+   "um curto-circuito",
+   "um circuito aberto",
+   "um resistor de valor fixo",
+   "uma fonte de corrente alternada",
+   "um indutor ideal"
+  ],
+  "correta": 1,
+  "explicacao": "Sem variação de tensão, não há corrente no capacitor ideal.",
+  "imagem": "imagens/PET-q46757.png"
+ },
+ {
+  "id": "q46758",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Indutor",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um indutor ideal em corrente contínua, em regime permanente, comporta-se como:",
+  "alternativas": [
+   "um capacitor carregado",
+   "uma fonte de tensão",
+   "um curto-circuito (resistência nula)",
+   "um resistor variável",
+   "um circuito aberto"
+  ],
+  "correta": 2,
+  "explicacao": "Sem variação de corrente, a tensão no indutor ideal é nula."
+ },
+ {
+  "id": "q46759",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Reatância",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A reatância indutiva aumenta quando:",
+  "alternativas": [
+   "a resistência aumenta",
+   "a tensão diminui",
+   "a frequência diminui",
+   "a frequência ou a indutância aumentam",
+   "a capacitância aumenta"
+  ],
+  "correta": 3,
+  "explicacao": "XL = 2πfL."
+ },
+ {
+  "id": "q46760",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Reatância",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A reatância capacitiva diminui quando:",
+  "alternativas": [
+   "a corrente é contínua",
+   "a frequência diminui",
+   "a indutância aumenta",
+   "a resistência diminui",
+   "a frequência ou a capacitância aumentam"
+  ],
+  "correta": 4,
+  "explicacao": "XC = 1/(2πfC).",
+  "imagem": "imagens/PET-q46760.png"
+ },
+ {
+  "id": "q46761",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Ressonância",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Na ressonância série RLC, ocorre:",
+  "alternativas": [
+   "XL = XC e a impedância é mínima, igual à resistência",
+   "impedância infinita",
+   "corrente nula sempre",
+   "fator de potência zero",
+   "tensão da fonte nula"
+  ],
+  "correta": 0,
+  "explicacao": "Reatâncias se cancelam e a corrente é máxima."
+ },
+ {
+  "id": "q46762",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Fator de potência",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Fator de potência é a relação entre:",
+  "alternativas": [
+   "tensão e corrente",
+   "potência ativa e potência aparente",
+   "energia e tempo",
+   "resistência e reatância apenas",
+   "potência reativa e ativa"
+  ],
+  "correta": 1,
+  "explicacao": "FP = P/S = cosφ em regime senoidal."
+ },
+ {
+  "id": "q46763",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Potências",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A potência aparente S, ativa P e reativa Q relacionam-se por:",
+  "alternativas": [
+   "Q = P·S",
+   "S = P/Q",
+   "S² = P² + Q²",
+   "S = P − Q sempre",
+   "P² = S² + Q²"
+  ],
+  "correta": 2,
+  "explicacao": "Triângulo de potências.",
+  "imagem": "imagens/PET-q46763.png"
+ },
+ {
+  "id": "q46764",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Trifásico",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em ligação triângulo (delta), a corrente de linha é:",
+  "alternativas": [
+   "sempre zero",
+   "igual à corrente de fase",
+   "a corrente de fase dividida por √3",
+   "√3 vezes a corrente de fase",
+   "o triplo da corrente de fase"
+  ],
+  "correta": 3,
+  "explicacao": "Il = √3·If no delta equilibrado."
+ },
+ {
+  "id": "q46765",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Trifásico",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em ligação estrela equilibrada, a corrente de neutro é:",
+  "alternativas": [
+   "igual à maior corrente de fase",
+   "o triplo da corrente de fase",
+   "sempre igual à corrente de linha somada",
+   "infinita",
+   "aproximadamente zero"
+  ],
+  "correta": 4,
+  "explicacao": "As três correntes defasadas de 120° se anulam no neutro."
+ },
+ {
+  "id": "q46766",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Valor eficaz",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O valor eficaz (RMS) de uma senóide é:",
+  "alternativas": [
+   "o valor de pico dividido por √2",
+   "o valor médio do ciclo completo",
+   "o dobro do valor de pico",
+   "sempre igual ao valor de pico",
+   "o valor de pico multiplicado por √2"
+  ],
+  "correta": 0,
+  "explicacao": "Vrms = Vp/√2 ≈ 0,707·Vp.",
+  "imagem": "imagens/PET-q46766.png"
+ },
+ {
+  "id": "q46767",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Frequência",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O período de uma forma de onda é:",
+  "alternativas": [
+   "igual à frequência em hertz",
+   "o inverso da frequência, T = 1/f",
+   "o tempo de dois ciclos completos",
+   "o produto da frequência pela amplitude",
+   "a metade da frequência"
+  ],
+  "correta": 1,
+  "explicacao": "T em segundos, f em hertz."
+ },
+ {
+  "id": "q46768",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Semicondutores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um diodo ideal conduz corrente:",
+  "alternativas": [
+   "nunca, pois é um isolante",
+   "nos dois sentidos igualmente",
+   "apenas em um sentido, quando polarizado diretamente",
+   "somente em corrente alternada de alta frequência",
+   "apenas quando aquecido"
+  ],
+  "correta": 2,
+  "explicacao": "Polarização direta permite condução; reversa bloqueia."
+ },
+ {
+  "id": "q46769",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Semicondutores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A principal função de um retificador é:",
+  "alternativas": [
+   "elevar a frequência da rede",
+   "converter corrente contínua em alternada",
+   "regular a tensão de transmissão",
+   "converter corrente alternada em corrente contínua",
+   "armazenar energia magnética"
+  ],
+  "correta": 3,
+  "explicacao": "Usa diodos ou tiristores em ponte.",
+  "imagem": "imagens/PET-q46769.png"
+ },
+ {
+  "id": "q46770",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Semicondutores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um inversor de frequência para motor trifásico controla principalmente:",
+  "alternativas": [
+   "somente o fator de potência da rede",
+   "a resistência do enrolamento do motor",
+   "o número de polos físicos do motor",
+   "apenas a corrente de partida do disjuntor",
+   "a frequência e a tensão aplicadas ao motor, variando sua velocidade"
+  ],
+  "correta": 4,
+  "explicacao": "Variando f, varia a velocidade síncrona do motor."
+ },
+ {
+  "id": "q46771",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Medidas",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um amperímetro deve ser ligado ao circuito:",
+  "alternativas": [
+   "em série com o ramo cuja corrente se quer medir",
+   "em série com um capacitor apenas",
+   "desligado do circuito",
+   "em paralelo com a fonte",
+   "entre fase e terra sempre"
+  ],
+  "correta": 0,
+  "explicacao": "Ele mede a corrente que o atravessa."
+ },
+ {
+  "id": "q46772",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Medidas",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um voltímetro deve ser ligado:",
+  "alternativas": [
+   "em série com o amperímetro sempre",
+   "em paralelo com o elemento cuja tensão se quer medir",
+   "em série com a carga",
+   "em curto com a fonte",
+   "apenas entre neutro e terra"
+  ],
+  "correta": 1,
+  "explicacao": "Ele mede a diferença de potencial entre dois pontos.",
+  "imagem": "imagens/PET-q46772.png"
+ },
+ {
+  "id": "q46773",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Medidas",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Para medir resistência com multímetro, o circuito deve estar:",
+  "alternativas": [
+   "energizado em 220 V",
+   "em curto-circuito com a rede",
+   "desenergizado e, preferencialmente, com o componente isolado",
+   "ligado a um gerador em operação",
+   "sob carga máxima"
+  ],
+  "correta": 2,
+  "explicacao": "Medir resistência em circuito energizado danifica o instrumento e oferece risco."
+ },
+ {
+  "id": "q46774",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Transformador",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em um transformador, se a tensão do secundário é maior que a do primário, ele é:",
+  "alternativas": [
+   "isolador de relação unitária necessariamente",
+   "um autotransformador obrigatoriamente",
+   "um transformador de corrente",
+   "elevador, com mais espiras no secundário",
+   "abaixador, com menos espiras no secundário"
+  ],
+  "correta": 3,
+  "explicacao": "V2/V1 = N2/N1 > 1."
+ },
+ {
+  "id": "q46775",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um resistor de 44 Ω (circuito 1) é ligado a uma fonte de 220 V. A corrente que o atravessa é:",
+  "alternativas": [
+   "2,5 A",
+   "10 A",
+   "4 A",
+   "6,25 A",
+   "5 A"
+  ],
+  "correta": 4,
+  "explicacao": "I = V/R = 220/44 = 5 A.",
+  "imagem": "imagens/PET-q46775.png"
+ },
+ {
+  "id": "q46776",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um resistor de 63,5 Ω (circuito 2) é ligado a uma fonte de 127 V. A corrente que o atravessa é:",
+  "alternativas": [
+   "2 A",
+   "4 A",
+   "1,6 A",
+   "2,5 A",
+   "1 A"
+  ],
+  "correta": 0,
+  "explicacao": "I = V/R = 127/63,5 = 2 A."
+ },
+ {
+  "id": "q46777",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um resistor de 95 Ω (circuito 3) é ligado a uma fonte de 380 V. A corrente que o atravessa é:",
+  "alternativas": [
+   "3,2 A",
+   "4 A",
+   "5 A",
+   "2 A",
+   "8 A"
+  ],
+  "correta": 1,
+  "explicacao": "I = V/R = 380/95 = 4 A."
+ },
+ {
+  "id": "q46778",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um resistor de 22 Ω (circuito 4) é ligado a uma fonte de 220 V. A corrente que o atravessa é:",
+  "alternativas": [
+   "12,5 A",
+   "5 A",
+   "10 A",
+   "20 A",
+   "8 A"
+  ],
+  "correta": 2,
+  "explicacao": "I = V/R = 220/22 = 10 A.",
+  "imagem": "imagens/PET-q46778.png"
+ },
+ {
+  "id": "q46779",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um resistor de 55 Ω (circuito 5) é ligado a uma fonte de 110 V. A corrente que o atravessa é:",
+  "alternativas": [
+   "1 A",
+   "4 A",
+   "1,6 A",
+   "2 A",
+   "2,5 A"
+  ],
+  "correta": 3,
+  "explicacao": "I = V/R = 110/55 = 2 A."
+ },
+ {
+  "id": "q46780",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um resistor de 80 Ω (circuito 6) é ligado a uma fonte de 240 V. A corrente que o atravessa é:",
+  "alternativas": [
+   "6 A",
+   "2,4 A",
+   "3,75 A",
+   "1,5 A",
+   "3 A"
+  ],
+  "correta": 4,
+  "explicacao": "I = V/R = 240/80 = 3 A."
+ },
+ {
+  "id": "q46781",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um resistor de 110 Ω (circuito 7) é ligado a uma fonte de 220 V. A corrente que o atravessa é:",
+  "alternativas": [
+   "2 A",
+   "1,6 A",
+   "2,5 A",
+   "1 A",
+   "4 A"
+  ],
+  "correta": 0,
+  "explicacao": "I = V/R = 220/110 = 2 A.",
+  "imagem": "imagens/PET-q46781.png"
+ },
+ {
+  "id": "q46782",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um resistor de 25,4 Ω (circuito 8) é ligado a uma fonte de 127 V. A corrente que o atravessa é:",
+  "alternativas": [
+   "6,25 A",
+   "5 A",
+   "2,5 A",
+   "10 A",
+   "4 A"
+  ],
+  "correta": 1,
+  "explicacao": "I = V/R = 127/25,4 = 5 A."
+ },
+ {
+  "id": "q46783",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um resistor de 190 Ω (circuito 9) é ligado a uma fonte de 380 V. A corrente que o atravessa é:",
+  "alternativas": [
+   "1 A",
+   "4 A",
+   "2 A",
+   "1,6 A",
+   "2,5 A"
+  ],
+  "correta": 2,
+  "explicacao": "I = V/R = 380/190 = 2 A."
+ },
+ {
+  "id": "q46784",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um resistor de 55 Ω (circuito 10) é ligado a uma fonte de 220 V. A corrente que o atravessa é:",
+  "alternativas": [
+   "8 A",
+   "3,2 A",
+   "5 A",
+   "4 A",
+   "2 A"
+  ],
+  "correta": 3,
+  "explicacao": "I = V/R = 220/55 = 4 A.",
+  "imagem": "imagens/PET-q46784.png"
+ },
+ {
+  "id": "q46785",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um resistor de 22 Ω (circuito 11) é ligado a uma fonte de 110 V. A corrente que o atravessa é:",
+  "alternativas": [
+   "4 A",
+   "6,25 A",
+   "2,5 A",
+   "10 A",
+   "5 A"
+  ],
+  "correta": 4,
+  "explicacao": "I = V/R = 110/22 = 5 A."
+ },
+ {
+  "id": "q46786",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Lei de Ohm",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um resistor de 48 Ω (circuito 12) é ligado a uma fonte de 240 V. A corrente que o atravessa é:",
+  "alternativas": [
+   "5 A",
+   "6,25 A",
+   "2,5 A",
+   "10 A",
+   "4 A"
+  ],
+  "correta": 0,
+  "explicacao": "I = V/R = 240/48 = 5 A."
+ },
+ {
+  "id": "q46787",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Associação de resistores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Dois resistores de 10 Ω e 20 Ω são ligados em série (montagem 1). A resistência equivalente é:",
+  "alternativas": [
+   "15 Ω",
+   "30 Ω",
+   "60 Ω",
+   "24 Ω",
+   "38 Ω"
+  ],
+  "correta": 1,
+  "explicacao": "Série: Req = 10+20 = 30 Ω.",
+  "imagem": "imagens/PET-q46787.png"
+ },
+ {
+  "id": "q46788",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Associação de resistores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Dois resistores de 30 Ω e 60 Ω são ligados em paralelo (montagem 2). A resistência equivalente é:",
+  "alternativas": [
+   "40 Ω",
+   "16 Ω",
+   "20 Ω",
+   "25 Ω",
+   "10 Ω"
+  ],
+  "correta": 2,
+  "explicacao": "Paralelo: Req = (30·60)/(30+60) = 20 Ω."
+ },
+ {
+  "id": "q46789",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Associação de resistores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Dois resistores de 100 Ω e 100 Ω são ligados em série (montagem 3). A resistência equivalente é:",
+  "alternativas": [
+   "160 Ω",
+   "250 Ω",
+   "100 Ω",
+   "200 Ω",
+   "400 Ω"
+  ],
+  "correta": 3,
+  "explicacao": "Série: Req = 100+100 = 200 Ω."
+ },
+ {
+  "id": "q46790",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Associação de resistores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Dois resistores de 47 Ω e 53 Ω são ligados em paralelo (montagem 4). A resistência equivalente é:",
+  "alternativas": [
+   "31,14 Ω",
+   "12,46 Ω",
+   "49,82 Ω",
+   "19,93 Ω",
+   "24,91 Ω"
+  ],
+  "correta": 4,
+  "explicacao": "Paralelo: Req = (47·53)/(47+53) = 24,91 Ω.",
+  "imagem": "imagens/PET-q46790.png"
+ },
+ {
+  "id": "q46791",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Associação de resistores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Dois resistores de 15 Ω e 35 Ω são ligados em série (montagem 5). A resistência equivalente é:",
+  "alternativas": [
+   "50 Ω",
+   "25 Ω",
+   "100 Ω",
+   "40 Ω",
+   "62 Ω"
+  ],
+  "correta": 0,
+  "explicacao": "Série: Req = 15+35 = 50 Ω."
+ },
+ {
+  "id": "q46792",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Associação de resistores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Dois resistores de 200 Ω e 300 Ω são ligados em paralelo (montagem 6). A resistência equivalente é:",
+  "alternativas": [
+   "240 Ω",
+   "120 Ω",
+   "96 Ω",
+   "150 Ω",
+   "60 Ω"
+  ],
+  "correta": 1,
+  "explicacao": "Paralelo: Req = (200·300)/(200+300) = 120 Ω."
+ },
+ {
+  "id": "q46793",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Associação de resistores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Dois resistores de 12 Ω e 18 Ω são ligados em série (montagem 7). A resistência equivalente é:",
+  "alternativas": [
+   "24 Ω",
+   "38 Ω",
+   "30 Ω",
+   "15 Ω",
+   "60 Ω"
+  ],
+  "correta": 2,
+  "explicacao": "Série: Req = 12+18 = 30 Ω.",
+  "imagem": "imagens/PET-q46793.png"
+ },
+ {
+  "id": "q46794",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Associação de resistores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Dois resistores de 40 Ω e 60 Ω são ligados em paralelo (montagem 8). A resistência equivalente é:",
+  "alternativas": [
+   "30 Ω",
+   "12 Ω",
+   "48 Ω",
+   "24 Ω",
+   "19,2 Ω"
+  ],
+  "correta": 3,
+  "explicacao": "Paralelo: Req = (40·60)/(40+60) = 24 Ω."
+ },
+ {
+  "id": "q46795",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Associação de resistores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Dois resistores de 25 Ω e 75 Ω são ligados em série (montagem 9). A resistência equivalente é:",
+  "alternativas": [
+   "50 Ω",
+   "200 Ω",
+   "80 Ω",
+   "125 Ω",
+   "100 Ω"
+  ],
+  "correta": 4,
+  "explicacao": "Série: Req = 25+75 = 100 Ω."
+ },
+ {
+  "id": "q46796",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Associação de resistores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Dois resistores de 8 Ω e 24 Ω são ligados em paralelo (montagem 10). A resistência equivalente é:",
+  "alternativas": [
+   "6 Ω",
+   "12 Ω",
+   "4,8 Ω",
+   "7,5 Ω",
+   "3 Ω"
+  ],
+  "correta": 0,
+  "explicacao": "Paralelo: Req = (8·24)/(8+24) = 6 Ω.",
+  "imagem": "imagens/PET-q46796.png"
+ },
+ {
+  "id": "q46797",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Associação de resistores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Dois resistores de 150 Ω e 50 Ω são ligados em série (montagem 11). A resistência equivalente é:",
+  "alternativas": [
+   "160 Ω",
+   "200 Ω",
+   "250 Ω",
+   "100 Ω",
+   "400 Ω"
+  ],
+  "correta": 1,
+  "explicacao": "Série: Req = 150+50 = 200 Ω."
+ },
+ {
+  "id": "q46798",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Associação de resistores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Dois resistores de 60 Ω e 90 Ω são ligados em paralelo (montagem 12). A resistência equivalente é:",
+  "alternativas": [
+   "45 Ω",
+   "18 Ω",
+   "36 Ω",
+   "72 Ω",
+   "28,8 Ω"
+  ],
+  "correta": 2,
+  "explicacao": "Paralelo: Req = (60·90)/(60+90) = 36 Ω."
+ },
+ {
+  "id": "q46799",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento monofásico (carga 1) opera em 220 V absorvendo 10 A com fator de potência unitário. Sua potência é:",
+  "alternativas": [
+   "1.100 W",
+   "4.400 W",
+   "1.760 W",
+   "2.200 W",
+   "2.750 W"
+  ],
+  "correta": 3,
+  "explicacao": "P = V·I = 220·10 = 2.200 W.",
+  "imagem": "imagens/PET-q46799.png"
+ },
+ {
+  "id": "q46800",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento monofásico (carga 2) opera em 127 V absorvendo 5 A com fator de potência unitário. Sua potência é:",
+  "alternativas": [
+   "1.270 W",
+   "508 W",
+   "794 W",
+   "318 W",
+   "635 W"
+  ],
+  "correta": 4,
+  "explicacao": "P = V·I = 127·5 = 635 W."
+ },
+ {
+  "id": "q46801",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento monofásico (carga 3) opera em 380 V absorvendo 20 A com fator de potência unitário. Sua potência é:",
+  "alternativas": [
+   "7.600 W",
+   "6.080 W",
+   "9.500 W",
+   "3.800 W",
+   "15.200 W"
+  ],
+  "correta": 0,
+  "explicacao": "P = V·I = 380·20 = 7.600 W."
+ },
+ {
+  "id": "q46802",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento monofásico (carga 4) opera em 220 V absorvendo 15 A com fator de potência unitário. Sua potência é:",
+  "alternativas": [
+   "4.125 W",
+   "3.300 W",
+   "1.650 W",
+   "6.600 W",
+   "2.640 W"
+  ],
+  "correta": 1,
+  "explicacao": "P = V·I = 220·15 = 3.300 W.",
+  "imagem": "imagens/PET-q46802.png"
+ },
+ {
+  "id": "q46803",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento monofásico (carga 5) opera em 110 V absorvendo 8 A com fator de potência unitário. Sua potência é:",
+  "alternativas": [
+   "440 W",
+   "1.760 W",
+   "880 W",
+   "704 W",
+   "1.100 W"
+  ],
+  "correta": 2,
+  "explicacao": "P = V·I = 110·8 = 880 W."
+ },
+ {
+  "id": "q46804",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento monofásico (carga 6) opera em 240 V absorvendo 12 A com fator de potência unitário. Sua potência é:",
+  "alternativas": [
+   "5.760 W",
+   "2.304 W",
+   "3.600 W",
+   "2.880 W",
+   "1.440 W"
+  ],
+  "correta": 3,
+  "explicacao": "P = V·I = 240·12 = 2.880 W."
+ },
+ {
+  "id": "q46805",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento monofásico (carga 7) opera em 220 V absorvendo 25 A com fator de potência unitário. Sua potência é:",
+  "alternativas": [
+   "4.400 W",
+   "6.875 W",
+   "2.750 W",
+   "11.000 W",
+   "5.500 W"
+  ],
+  "correta": 4,
+  "explicacao": "P = V·I = 220·25 = 5.500 W.",
+  "imagem": "imagens/PET-q46805.png"
+ },
+ {
+  "id": "q46806",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento monofásico (carga 8) opera em 127 V absorvendo 10 A com fator de potência unitário. Sua potência é:",
+  "alternativas": [
+   "1.270 W",
+   "1.588 W",
+   "635 W",
+   "2.540 W",
+   "1.016 W"
+  ],
+  "correta": 0,
+  "explicacao": "P = V·I = 127·10 = 1.270 W."
+ },
+ {
+  "id": "q46807",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento monofásico (carga 9) opera em 380 V absorvendo 16 A com fator de potência unitário. Sua potência é:",
+  "alternativas": [
+   "3.040 W",
+   "6.080 W",
+   "12.160 W",
+   "4.864 W",
+   "7.600 W"
+  ],
+  "correta": 1,
+  "explicacao": "P = V·I = 380·16 = 6.080 W."
+ },
+ {
+  "id": "q46808",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento monofásico (carga 10) opera em 220 V absorvendo 6 A com fator de potência unitário. Sua potência é:",
+  "alternativas": [
+   "2.640 W",
+   "1.056 W",
+   "1.320 W",
+   "1.650 W",
+   "660 W"
+  ],
+  "correta": 2,
+  "explicacao": "P = V·I = 220·6 = 1.320 W.",
+  "imagem": "imagens/PET-q46808.png"
+ },
+ {
+  "id": "q46809",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento monofásico (carga 11) opera em 110 V absorvendo 20 A com fator de potência unitário. Sua potência é:",
+  "alternativas": [
+   "1.760 W",
+   "2.750 W",
+   "1.100 W",
+   "2.200 W",
+   "4.400 W"
+  ],
+  "correta": 3,
+  "explicacao": "P = V·I = 110·20 = 2.200 W."
+ },
+ {
+  "id": "q46810",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Potência elétrica",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento monofásico (carga 12) opera em 240 V absorvendo 5 A com fator de potência unitário. Sua potência é:",
+  "alternativas": [
+   "1.500 W",
+   "600 W",
+   "2.400 W",
+   "960 W",
+   "1.200 W"
+  ],
+  "correta": 4,
+  "explicacao": "P = V·I = 240·5 = 1.200 W."
+ },
+ {
+  "id": "q46811",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Energia e custo",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento de 2 kW (item 1) funciona 5 h por dia durante 30 dias, com tarifa de R$ 0,8 por kWh. O custo de energia no período é:",
+  "alternativas": [
+   "240 reais",
+   "120 reais",
+   "480 reais",
+   "192 reais",
+   "300 reais"
+  ],
+  "correta": 0,
+  "explicacao": "Energia = 2·5·30 = 300 kWh; custo = 300·0,8 = R$ 240.",
+  "imagem": "imagens/PET-q46811.png"
+ },
+ {
+  "id": "q46812",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Energia e custo",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento de 1,5 kW (item 2) funciona 8 h por dia durante 30 dias, com tarifa de R$ 0,75 por kWh. O custo de energia no período é:",
+  "alternativas": [
+   "540 reais",
+   "270 reais",
+   "216 reais",
+   "337,5 reais",
+   "135 reais"
+  ],
+  "correta": 1,
+  "explicacao": "Energia = 1,5·8·30 = 360 kWh; custo = 360·0,75 = R$ 270."
+ },
+ {
+  "id": "q46813",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Energia e custo",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento de 3 kW (item 3) funciona 4 h por dia durante 30 dias, com tarifa de R$ 0,9 por kWh. O custo de energia no período é:",
+  "alternativas": [
+   "259,2 reais",
+   "405 reais",
+   "324 reais",
+   "162 reais",
+   "648 reais"
+  ],
+  "correta": 2,
+  "explicacao": "Energia = 3·4·30 = 360 kWh; custo = 360·0,9 = R$ 324."
+ },
+ {
+  "id": "q46814",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Energia e custo",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento de 0,5 kW (item 4) funciona 24 h por dia durante 30 dias, com tarifa de R$ 0,7 por kWh. O custo de energia no período é:",
+  "alternativas": [
+   "315 reais",
+   "126 reais",
+   "504 reais",
+   "252 reais",
+   "201,6 reais"
+  ],
+  "correta": 3,
+  "explicacao": "Energia = 0,5·24·30 = 360 kWh; custo = 360·0,7 = R$ 252.",
+  "imagem": "imagens/PET-q46814.png"
+ },
+ {
+  "id": "q46815",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Energia e custo",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento de 2,2 kW (item 5) funciona 6 h por dia durante 30 dias, com tarifa de R$ 0,85 por kWh. O custo de energia no período é:",
+  "alternativas": [
+   "168,3 reais",
+   "673,2 reais",
+   "269,28 reais",
+   "420,75 reais",
+   "336,6 reais"
+  ],
+  "correta": 4,
+  "explicacao": "Energia = 2,2·6·30 = 396 kWh; custo = 396·0,85 = R$ 336,6."
+ },
+ {
+  "id": "q46816",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Energia e custo",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento de 1 kW (item 6) funciona 10 h por dia durante 30 dias, com tarifa de R$ 0,8 por kWh. O custo de energia no período é:",
+  "alternativas": [
+   "240 reais",
+   "480 reais",
+   "192 reais",
+   "300 reais",
+   "120 reais"
+  ],
+  "correta": 0,
+  "explicacao": "Energia = 1·10·30 = 300 kWh; custo = 300·0,8 = R$ 240."
+ },
+ {
+  "id": "q46817",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Reatância indutiva",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um indutor de 100 mH (bobina 1) é alimentado em 60 Hz. Sua reatância indutiva é aproximadamente:",
+  "alternativas": [
+   "30,2 Ω",
+   "37,7 Ω",
+   "47,1 Ω",
+   "18,8 Ω",
+   "75,4 Ω"
+  ],
+  "correta": 1,
+  "explicacao": "XL = 2πfL = 2π·60·0,1 ≈ 37,7 Ω.",
+  "imagem": "imagens/PET-q46817.png"
+ },
+ {
+  "id": "q46818",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Reatância indutiva",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um indutor de 50 mH (bobina 2) é alimentado em 60 Hz. Sua reatância indutiva é aproximadamente:",
+  "alternativas": [
+   "23,6 Ω",
+   "9,4 Ω",
+   "18,8 Ω",
+   "37,7 Ω",
+   "15,1 Ω"
+  ],
+  "correta": 2,
+  "explicacao": "XL = 2πfL = 2π·60·0,05 ≈ 18,8 Ω."
+ },
+ {
+  "id": "q46819",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Reatância capacitiva",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um capacitor de 100 µF (banco 1) é alimentado em 60 Hz. Sua reatância capacitiva é aproximadamente:",
+  "alternativas": [
+   "13,3 Ω",
+   "53,1 Ω",
+   "21,2 Ω",
+   "26,5 Ω",
+   "33,2 Ω"
+  ],
+  "correta": 3,
+  "explicacao": "XC = 1/(2πfC) = 1/(2π·60·100·10⁻⁶) ≈ 26,5 Ω."
+ },
+ {
+  "id": "q46820",
+  "materia": "Eletricidade Aplicada e Circuitos",
+  "assunto": "Reatância capacitiva",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um capacitor de 50 µF (banco 2) é alimentado em 60 Hz. Sua reatância capacitiva é aproximadamente:",
+  "alternativas": [
+   "106,1 Ω",
+   "42,4 Ω",
+   "66,3 Ω",
+   "26,5 Ω",
+   "53,1 Ω"
+  ],
+  "correta": 4,
+  "explicacao": "XC = 1/(2πfC) = 1/(2π·60·50·10⁻⁶) ≈ 53,1 Ω.",
+  "imagem": "imagens/PET-q46820.png"
+ },
+ {
+  "id": "q46821",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Âmbito",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A NR-10 estabelece requisitos e condições mínimas para:",
+  "alternativas": [
+   "a segurança e saúde dos trabalhadores que interagem com instalações elétricas e serviços com eletricidade",
+   "apenas o faturamento de energia elétrica",
+   "somente o projeto de linhas de transmissão",
+   "exclusivamente a fabricação de cabos",
+   "apenas o trabalho em altura"
+  ],
+  "correta": 0,
+  "explicacao": "Aplica-se às fases de geração, transmissão, distribuição e consumo, entre outras."
+ },
+ {
+  "id": "q46822",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Aplicabilidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A NR-10 aplica-se, entre outras, às fases de:",
+  "alternativas": [
+   "somente geração nuclear",
+   "geração, transmissão, distribuição e consumo de energia elétrica",
+   "exclusivamente transmissão em corrente contínua",
+   "apenas manutenção predial",
+   "apenas consumo residencial"
+  ],
+  "correta": 1,
+  "explicacao": "Abrange todo o ciclo da energia elétrica e trabalhos nas proximidades."
+ },
+ {
+  "id": "q46823",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Definições",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Para a NR-10, alta tensão é aquela superior a:",
+  "alternativas": [
+   "13,8 kV em qualquer caso",
+   "500 V em corrente contínua",
+   "1.000 V em corrente alternada ou 1.500 V em corrente contínua, entre fases ou entre fase e terra",
+   "50 V em corrente alternada",
+   "220 V em corrente alternada"
+  ],
+  "correta": 2,
+  "explicacao": "Acima desses limites considera-se alta tensão.",
+  "imagem": "imagens/PET-q46823.png"
+ },
+ {
+  "id": "q46824",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Definições",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Extra-baixa tensão, segundo a NR-10, é a tensão não superior a:",
+  "alternativas": [
+   "12 V em qualquer caso",
+   "220 V em corrente alternada",
+   "1.000 V em corrente alternada",
+   "50 V em corrente alternada ou 120 V em corrente contínua",
+   "380 V em corrente contínua"
+  ],
+  "correta": 3,
+  "explicacao": "Limites de 50 V CA e 120 V CC."
+ },
+ {
+  "id": "q46825",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Definições",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Baixa tensão, para a NR-10, é a tensão:",
+  "alternativas": [
+   "sempre igual a 127 V",
+   "superior a 69 kV",
+   "apenas a de baterias de 12 V",
+   "somente a tensão de comando",
+   "igual ou inferior a 1.000 V em CA ou 1.500 V em CC, acima da extra-baixa"
+  ],
+  "correta": 4,
+  "explicacao": "Faixa entre extra-baixa e alta tensão."
+ },
+ {
+  "id": "q46826",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Profissional qualificado",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Profissional qualificado, na NR-10, é aquele que:",
+  "alternativas": [
+   "comprova conclusão de curso específico na área elétrica reconhecido pelo sistema oficial de ensino",
+   "possui carteira de motorista categoria B",
+   "trabalha há mais de dez anos na empresa",
+   "concluiu curso de informática",
+   "tem apenas experiência prática sem comprovação"
+  ],
+  "correta": 0,
+  "explicacao": "Exige formação específica comprovada.",
+  "imagem": "imagens/PET-q46826.png"
+ },
+ {
+  "id": "q46827",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Profissional habilitado",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Profissional legalmente habilitado é o profissional qualificado que:",
+  "alternativas": [
+   "concluiu apenas o treinamento básico da NR-10",
+   "possui registro no respectivo conselho de classe",
+   "tem mais de 18 anos",
+   "foi autorizado verbalmente pelo encarregado",
+   "usa todos os EPIs corretamente"
+  ],
+  "correta": 1,
+  "explicacao": "Qualificação mais registro no conselho profissional."
+ },
+ {
+  "id": "q46828",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Profissional capacitado",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Profissional capacitado é aquele que:",
+  "alternativas": [
+   "é autorizado a projetar subestações",
+   "possui registro no conselho de classe obrigatoriamente",
+   "recebe capacitação sob orientação e responsabilidade de profissional habilitado e autorizado",
+   "concluiu curso superior de engenharia elétrica",
+   "trabalha sozinho sem supervisão"
+  ],
+  "correta": 2,
+  "explicacao": "Capacitação supervisionada por profissional habilitado e autorizado."
+ },
+ {
+  "id": "q46829",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Profissional autorizado",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Trabalhador autorizado, na NR-10, é o capacitado, qualificado ou habilitado que:",
+  "alternativas": [
+   "se apresenta voluntariamente para o serviço",
+   "possui apenas o certificado do curso básico",
+   "trabalha na empresa há mais de um ano",
+   "recebe anuência formal da empresa para executar os serviços",
+   "usa uniforme da empresa"
+  ],
+  "correta": 3,
+  "explicacao": "A autorização formal da empresa é indispensável.",
+  "imagem": "imagens/PET-q46829.png"
+ },
+ {
+  "id": "q46830",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Autorização",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A autorização para trabalhos em instalações elétricas deve ser:",
+  "alternativas": [
+   "dispensável para profissionais experientes",
+   "válida para qualquer empresa automaticamente",
+   "concedida pelo próprio trabalhador",
+   "apenas verbal, sem registro",
+   "formal e constar de sistema de identificação do trabalhador"
+  ],
+  "correta": 4,
+  "explicacao": "A empresa formaliza e identifica os autorizados."
+ },
+ {
+  "id": "q46831",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Medidas de controle",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "As medidas de proteção coletiva em serviços com eletricidade devem priorizar:",
+  "alternativas": [
+   "a desenergização elétrica e, na impossibilidade, o emprego de tensão de segurança",
+   "o trabalho rápido para reduzir exposição",
+   "a redução do número de trabalhadores",
+   "o uso de luvas isolantes como primeira medida",
+   "a sinalização como única medida"
+  ],
+  "correta": 0,
+  "explicacao": "Desenergizar é a medida prioritária."
+ },
+ {
+  "id": "q46832",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Medidas de controle",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Não sendo possível desenergizar nem usar tensão de segurança, devem ser adotadas, entre outras:",
+  "alternativas": [
+   "apenas a presença de um observador",
+   "isolação das partes vivas, barreiras, invólucros, obstáculos e sinalização",
+   "apenas o uso de capacete",
+   "somente a redução da jornada",
+   "exclusivamente o aterramento do trabalhador"
+  ],
+  "correta": 1,
+  "explicacao": "Medidas coletivas alternativas previstas na norma.",
+  "imagem": "imagens/PET-q46832.png"
+ },
+ {
+  "id": "q46833",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Desenergização",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A desenergização de uma instalação somente é considerada efetiva após, entre outros procedimentos:",
+  "alternativas": [
+   "apenas desligar o disjuntor",
+   "somente abrir a chave seccionadora",
+   "seccionamento, impedimento de reenergização e constatação da ausência de tensão",
+   "apenas sinalizar o painel",
+   "somente retirar os fusíveis"
+  ],
+  "correta": 2,
+  "explicacao": "É um conjunto sequencial de procedimentos."
+ },
+ {
+  "id": "q46834",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Desenergização",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Na sequência de desenergização, após constatar a ausência de tensão, deve-se:",
+  "alternativas": [
+   "religar o disjuntor para teste",
+   "remover o bloqueio da chave",
+   "dispensar o uso de EPI",
+   "instalar aterramento temporário com equipotencialização dos condutores",
+   "retirar a sinalização"
+  ],
+  "correta": 3,
+  "explicacao": "O aterramento temporário protege contra reenergização acidental/induzida."
+ },
+ {
+  "id": "q46835",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Desenergização",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A instalação de sinalização de impedimento de reenergização serve para:",
+  "alternativas": [
+   "permitir o religamento por qualquer pessoa",
+   "identificar o fabricante do equipamento",
+   "indicar a tensão nominal do circuito apenas",
+   "substituir o aterramento temporário",
+   "advertir que o circuito está em manutenção e não deve ser religado"
+  ],
+  "correta": 4,
+  "explicacao": "Sinalização é parte do procedimento de desenergização.",
+  "imagem": "imagens/PET-q46835.png"
+ },
+ {
+  "id": "q46836",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Bloqueio",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O impedimento de reenergização pode ser feito por:",
+  "alternativas": [
+   "bloqueio mecânico, travamento e etiquetagem dos dispositivos de manobra",
+   "aumento da tensão do circuito",
+   "apenas aviso verbal à equipe",
+   "somente desligar a iluminação do local",
+   "retirada do EPI do operador"
+  ],
+  "correta": 0,
+  "explicacao": "Bloqueio e etiquetagem (lockout/tagout) evitam religamento indevido."
+ },
+ {
+  "id": "q46837",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Ausência de tensão",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A constatação da ausência de tensão deve ser feita:",
+  "alternativas": [
+   "apenas visualmente, olhando os condutores",
+   "com detector de tensão adequado, testado antes e depois do uso",
+   "tocando rapidamente no condutor",
+   "somente pelo silêncio do transformador",
+   "apenas consultando o diagrama unifilar"
+  ],
+  "correta": 1,
+  "explicacao": "Detector apropriado à tensão e verificado."
+ },
+ {
+  "id": "q46838",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Aterramento temporário",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O aterramento temporário em manutenção tem a função de:",
+  "alternativas": [
+   "substituir o disjuntor de proteção",
+   "permitir trabalho sem EPI",
+   "manter os condutores no potencial de terra e escoar correntes de reenergização acidental ou induzida",
+   "elevar a corrente de carga",
+   "aumentar a tensão do circuito"
+  ],
+  "correta": 2,
+  "explicacao": "Equipotencializa e protege a equipe.",
+  "imagem": "imagens/PET-q46838.png"
+ },
+ {
+  "id": "q46839",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Zona de risco",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A zona de risco é o entorno de parte condutora energizada:",
+  "alternativas": [
+   "reservada para armazenamento de materiais",
+   "onde o campo elétrico é sempre nulo",
+   "onde qualquer pessoa pode circular livremente",
+   "não segregada, acessível inclusive acidentalmente, cuja aproximação só é permitida a profissionais autorizados com técnicas e instrumentos apropriados",
+   "destinada apenas ao estacionamento de veículos"
+  ],
+  "correta": 3,
+  "explicacao": "Acesso restrito e controlado."
+ },
+ {
+  "id": "q46840",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Zona controlada",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A zona controlada é o entorno de parte condutora energizada:",
+  "alternativas": [
+   "destinada a escritórios",
+   "de acesso livre ao público",
+   "onde não há risco elétrico algum",
+   "exclusiva para visitantes sem orientação",
+   "não segregada, acessível a profissionais autorizados e a pessoas advertidas"
+  ],
+  "correta": 4,
+  "explicacao": "Fica entre a zona livre e a zona de risco."
+ },
+ {
+  "id": "q46841",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Zona livre",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A zona livre é aquela:",
+  "alternativas": [
+   "onde não há risco elétrico de aproximação às partes energizadas nas condições estabelecidas",
+   "dentro do painel energizado",
+   "entre os condutores de uma linha de 500 kV",
+   "no interior de uma subestação sem barreiras",
+   "sobre a estrutura de uma torre energizada"
+  ],
+  "correta": 0,
+  "explicacao": "Área segura quanto à aproximação elétrica.",
+  "imagem": "imagens/PET-q46841.png"
+ },
+ {
+  "id": "q46842",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Trabalho em proximidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Trabalho em proximidade é aquele realizado:",
+  "alternativas": [
+   "em escritório afastado da instalação",
+   "em zona controlada, com possibilidade de invasão acidental da zona de risco",
+   "apenas em circuitos desenergizados e aterrados",
+   "somente em extra-baixa tensão",
+   "dentro da zona de risco com contato direto"
+  ],
+  "correta": 1,
+  "explicacao": "Exige planejamento e medidas de controle."
+ },
+ {
+  "id": "q46843",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "EPI",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Quanto aos EPIs para serviços com eletricidade, a NR-10 exige, entre outros cuidados:",
+  "alternativas": [
+   "uso de adornos metálicos para aterramento",
+   "luvas de tecido comum para alta tensão",
+   "vestimentas adequadas às atividades, contemplando condutibilidade, inflamabilidade e influências eletromagnéticas",
+   "uso de roupas sintéticas soltas",
+   "dispensa de capacete em subestações"
+  ],
+  "correta": 2,
+  "explicacao": "Vestimenta deve proteger contra arco elétrico e choque."
+ },
+ {
+  "id": "q46844",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "EPI",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Nos trabalhos com eletricidade, é vedado o uso de:",
+  "alternativas": [
+   "calçado de segurança",
+   "capacete de segurança",
+   "luvas isolantes adequadas à tensão",
+   "adornos pessoais, como anéis e pulseiras, nos trabalhos com instalações elétricas",
+   "óculos de proteção"
+  ],
+  "correta": 3,
+  "explicacao": "Adornos podem conduzir corrente e prender-se em equipamentos.",
+  "imagem": "imagens/PET-q46844.png"
+ },
+ {
+  "id": "q46845",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "EPC",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "São exemplos de equipamentos de proteção coletiva em eletricidade:",
+  "alternativas": [
+   "luvas isolantes e capacete",
+   "óculos e protetor auricular",
+   "cinto de segurança apenas",
+   "botina de segurança",
+   "barreiras, invólucros, obstáculos, sinalização e aterramento temporário"
+  ],
+  "correta": 4,
+  "explicacao": "Protegem o conjunto dos trabalhadores no local."
+ },
+ {
+  "id": "q46846",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Ferramentas",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Ferramentas utilizadas em serviços com eletricidade devem ser:",
+  "alternativas": [
+   "eletricamente isoladas e adequadas à tensão envolvida, quando aplicável",
+   "apenas de madeira",
+   "dispensadas de inspeção",
+   "compartilhadas sem controle",
+   "sempre metálicas sem isolamento"
+  ],
+  "correta": 0,
+  "explicacao": "Isolação compatível com o nível de tensão."
+ },
+ {
+  "id": "q46847",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Escadas",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Escadas usadas em serviços com eletricidade devem ser:",
+  "alternativas": [
+   "usadas sem fixação em qualquer situação",
+   "não condutoras ou com características adequadas ao risco elétrico",
+   "metálicas e aterradas ao condutor energizado",
+   "sempre de alumínio sem isolamento",
+   "apoiadas diretamente nos condutores"
+  ],
+  "correta": 1,
+  "explicacao": "Evitar caminho condutor para o trabalhador.",
+  "imagem": "imagens/PET-q46847.png"
+ },
+ {
+  "id": "q46848",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Treinamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O treinamento básico de segurança em instalações e serviços com eletricidade (NR-10) tem carga horária mínima de:",
+  "alternativas": [
+   "120 horas",
+   "8 horas",
+   "40 horas",
+   "16 horas",
+   "20 horas"
+  ],
+  "correta": 2,
+  "explicacao": "Curso básico de 40 h."
+ },
+ {
+  "id": "q46849",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Treinamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O treinamento complementar para trabalhos em instalações elétricas energizadas do SEP tem carga horária mínima de:",
+  "alternativas": [
+   "4 horas",
+   "10 horas",
+   "20 horas",
+   "40 horas",
+   "200 horas"
+  ],
+  "correta": 3,
+  "explicacao": "Complementar do Sistema Elétrico de Potência: 40 h."
+ },
+ {
+  "id": "q46850",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Treinamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A reciclagem do treinamento da NR-10 deve ocorrer, entre outras situações:",
+  "alternativas": [
+   "a cada dez anos obrigatoriamente",
+   "somente após acidente fatal",
+   "apenas se o trabalhador solicitar",
+   "apenas na admissão, nunca mais",
+   "bienalmente e quando houver troca de função, mudança de empresa ou retorno de afastamento prolongado"
+  ],
+  "correta": 4,
+  "explicacao": "Reciclagem periódica e nas mudanças previstas.",
+  "imagem": "imagens/PET-q46850.png"
+ },
+ {
+  "id": "q46851",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "SEP",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "SEP, na NR-10, significa:",
+  "alternativas": [
+   "Sistema Elétrico de Potência",
+   "Setor de Energia Provisória",
+   "Sistema Eletrônico de Potência apenas",
+   "Sistema de Emergência Predial",
+   "Serviço Especial de Proteção"
+  ],
+  "correta": 0,
+  "explicacao": "Conjunto de instalações de geração, transmissão e distribuição."
+ },
+ {
+  "id": "q46852",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Prontuário",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O Prontuário de Instalações Elétricas é exigido para estabelecimentos com carga instalada superior a:",
+  "alternativas": [
+   "1 MW",
+   "75 kW",
+   "10 kW",
+   "25 kW",
+   "500 kW"
+  ],
+  "correta": 1,
+  "explicacao": "Acima de 75 kW deve-se manter o prontuário."
+ },
+ {
+  "id": "q46853",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Prontuário",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O Prontuário de Instalações Elétricas deve conter, entre outros:",
+  "alternativas": [
+   "apenas notas fiscais de materiais",
+   "somente a lista de funcionários",
+   "diagramas unifilares atualizados, procedimentos, especificações de proteção e laudos",
+   "exclusivamente o projeto arquitetônico",
+   "apenas contas de energia elétrica"
+  ],
+  "correta": 2,
+  "explicacao": "Documentação completa e atualizada da instalação.",
+  "imagem": "imagens/PET-q46853.png"
+ },
+ {
+  "id": "q46854",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Diagramas",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Os diagramas unifilares das instalações elétricas devem ser mantidos:",
+  "alternativas": [
+   "sem necessidade de atualização",
+   "somente em papel, sem acesso à equipe",
+   "apenas durante a construção",
+   "atualizados, com especificações do sistema de aterramento e demais equipamentos",
+   "apenas na memória do eletricista"
+  ],
+  "correta": 3,
+  "explicacao": "Informação confiável para operação e manutenção seguras."
+ },
+ {
+  "id": "q46855",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Responsabilidades",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "É responsabilidade do empregador, segundo a NR-10:",
+  "alternativas": [
+   "permitir trabalho energizado sem procedimento",
+   "omitir informações sobre riscos",
+   "transferir todo o risco ao trabalhador",
+   "dispensar treinamento dos autorizados",
+   "implementar medidas de controle e sistemas preventivos de segurança e saúde no trabalho elétrico"
+  ],
+  "correta": 4,
+  "explicacao": "Cabe à empresa garantir condições seguras."
+ },
+ {
+  "id": "q46856",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Responsabilidades",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "É responsabilidade do trabalhador, segundo a NR-10:",
+  "alternativas": [
+   "zelar pela sua segurança e saúde e a de outras pessoas que possam ser afetadas por suas ações",
+   "dispensar o uso de EPI quando experiente",
+   "projetar a instalação elétrica",
+   "definir sozinho os procedimentos da empresa",
+   "autorizar o próprio trabalho em alta tensão"
+  ],
+  "correta": 0,
+  "explicacao": "Cada um responde por seus atos e omissões.",
+  "imagem": "imagens/PET-q46856.png"
+ },
+ {
+  "id": "q46857",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Direito de recusa",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Diante de risco grave e iminente para sua segurança, o trabalhador pode:",
+  "alternativas": [
+   "continuar o serviço para não atrasar a obra",
+   "interromper suas tarefas e comunicar o fato ao superior hierárquico",
+   "religar o circuito em manutenção",
+   "retirar o aterramento temporário",
+   "dispensar a equipe de apoio"
+  ],
+  "correta": 1,
+  "explicacao": "Direito de recusa previsto na norma."
+ },
+ {
+  "id": "q46858",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Procedimentos",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Serviços em instalações elétricas devem ser planejados e executados conforme:",
+  "alternativas": [
+   "instruções verbais informais",
+   "o prazo da obra, sem análise de risco",
+   "procedimentos de trabalho específicos, padronizados e com descrição detalhada das tarefas",
+   "ordens de pessoas não autorizadas",
+   "apenas a experiência do executante"
+  ],
+  "correta": 2,
+  "explicacao": "Procedimento escrito, conhecido e cumprido pela equipe."
+ },
+ {
+  "id": "q46859",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Análise de risco",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Antes de serviços em instalações elétricas, deve-se realizar:",
+  "alternativas": [
+   "exclusivamente a medição de temperatura",
+   "apenas a limpeza da área",
+   "apenas a compra dos materiais",
+   "análise de risco e, quando aplicável, emissão de ordem de serviço e permissão de trabalho",
+   "somente o registro fotográfico do local"
+  ],
+  "correta": 3,
+  "explicacao": "Identificar perigos e definir controles antes de começar.",
+  "imagem": "imagens/PET-q46859.png"
+ },
+ {
+  "id": "q46860",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Ordem de serviço",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A ordem de serviço para trabalho elétrico deve conter, entre outros:",
+  "alternativas": [
+   "apenas a previsão do tempo",
+   "apenas o valor do serviço",
+   "somente o nome do cliente",
+   "exclusivamente a lista de ferramentas",
+   "tipo, data, local, responsável e trabalhadores envolvidos"
+  ],
+  "correta": 4,
+  "explicacao": "Formaliza o planejamento e os responsáveis."
+ },
+ {
+  "id": "q46861",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Instalações energizadas",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Trabalhos em instalações elétricas energizadas em alta tensão somente podem ser realizados:",
+  "alternativas": [
+   "por profissionais autorizados, com procedimentos, técnicas e equipamentos adequados",
+   "por qualquer trabalhador experiente",
+   "sem comunicação com o centro de operação",
+   "apenas com luvas de raspa",
+   "sem treinamento complementar do SEP"
+  ],
+  "correta": 0,
+  "explicacao": "Exigência máxima de qualificação e controle."
+ },
+ {
+  "id": "q46862",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Comunicação",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Trabalhos em instalações energizadas do SEP exigem, entre outros:",
+  "alternativas": [
+   "desligamento do rádio para evitar distração",
+   "comunicação permanente com o centro de operação do sistema",
+   "apenas aviso ao final do serviço",
+   "dispensa de supervisor",
+   "trabalho isolado sem comunicação"
+  ],
+  "correta": 1,
+  "explicacao": "Coordenação com a operação do sistema.",
+  "imagem": "imagens/PET-q46862.png"
+ },
+ {
+  "id": "q46863",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Método ao potencial",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "No método de trabalho ao potencial em linhas energizadas, o trabalhador:",
+  "alternativas": [
+   "usa apenas escada metálica comum",
+   "dispensa vestimenta condutiva apropriada",
+   "fica no mesmo potencial do condutor, isolado da terra e de outras fases",
+   "fica aterrado e toca o condutor com as mãos nuas",
+   "trabalha sem qualquer isolamento"
+  ],
+  "correta": 2,
+  "explicacao": "Equipotencialização com o condutor e isolamento do restante."
+ },
+ {
+  "id": "q46864",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Método a distância",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "No método a distância (hot stick), o trabalhador:",
+  "alternativas": [
+   "dispensa análise de risco",
+   "toca diretamente o condutor energizado",
+   "fica no potencial da linha",
+   "mantém distância segura e usa bastões isolantes para executar o serviço",
+   "trabalha sem luvas isolantes"
+  ],
+  "correta": 3,
+  "explicacao": "Ferramentas isolantes mantêm o afastamento."
+ },
+ {
+  "id": "q46865",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Arco elétrico",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O arco elétrico em uma falta pode causar:",
+  "alternativas": [
+   "apenas ruído leve",
+   "somente interferência em rádios",
+   "apenas aquecimento do condutor",
+   "exclusivamente dano ao medidor",
+   "queimaduras graves, projeção de metal fundido e onda de pressão"
+  ],
+  "correta": 4,
+  "explicacao": "Energia incidente elevada exige vestimenta e distância adequadas.",
+  "imagem": "imagens/PET-q46865.png"
+ },
+ {
+  "id": "q46866",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Choque elétrico",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A gravidade do choque elétrico depende, entre outros fatores, de:",
+  "alternativas": [
+   "intensidade da corrente, trajeto no corpo e tempo de exposição",
+   "somente da marca do equipamento",
+   "exclusivamente da umidade do ar",
+   "apenas da tensão nominal da cidade",
+   "apenas da cor do condutor"
+  ],
+  "correta": 0,
+  "explicacao": "Corrente pelo tórax e maior duração agravam o quadro."
+ },
+ {
+  "id": "q46867",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Primeiros socorros",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Ao socorrer uma vítima de choque elétrico ainda em contato com a fonte, deve-se primeiro:",
+  "alternativas": [
+   "tocar no condutor para verificar a tensão",
+   "desligar a fonte ou afastar a vítima com material isolante, sem tocar diretamente nela",
+   "retirar o EPI da vítima antes de qualquer ação",
+   "puxar a vítima pelas mãos imediatamente",
+   "jogar água sobre a vítima"
+  ],
+  "correta": 1,
+  "explicacao": "Não se tornar uma segunda vítima."
+ },
+ {
+  "id": "q46868",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Sinalização",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A sinalização de segurança em instalações elétricas deve:",
+  "alternativas": [
+   "ser removida durante a manutenção",
+   "ser apenas decorativa",
+   "advertir sobre riscos, identificar circuitos e impedir acionamentos indevidos",
+   "substituir todas as proteções coletivas",
+   "ficar escondida para não poluir o ambiente"
+  ],
+  "correta": 2,
+  "explicacao": "Comunica riscos e estado dos equipamentos.",
+  "imagem": "imagens/PET-q46868.png"
+ },
+ {
+  "id": "q46869",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Incêndio",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em incêndio em equipamento elétrico energizado, o agente extintor adequado é, em regra:",
+  "alternativas": [
+   "água em jato pleno",
+   "espuma condutora sobre o painel energizado",
+   "areia molhada sobre condutores",
+   "CO₂ ou pó químico seco, nunca água sobre partes energizadas",
+   "apenas ventilação do local"
+  ],
+  "correta": 3,
+  "explicacao": "Água conduz eletricidade e agrava o risco."
+ },
+ {
+  "id": "q46870",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Áreas classificadas",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em áreas classificadas com atmosfera explosiva, os equipamentos elétricos devem ser:",
+  "alternativas": [
+   "apenas pintados de amarelo",
+   "instalados sem aterramento",
+   "operados sempre energizados em manutenção",
+   "comuns, sem qualquer certificação",
+   "adequados e certificados para o tipo de área e substância presente"
+  ],
+  "correta": 4,
+  "explicacao": "Proteção contra ignição de atmosferas explosivas."
+ },
+ {
+  "id": "q46871",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Proteção contra surtos",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Dispositivos de proteção contra surtos (DPS) protegem a instalação contra:",
+  "alternativas": [
+   "sobretensões transitórias, como as de descargas atmosféricas e manobras",
+   "queda de tensão da rede",
+   "fator de potência baixo",
+   "sobrecarga permanente de motores",
+   "curto-circuito fase-neutro apenas"
+  ],
+  "correta": 0,
+  "explicacao": "Limitam a sobretensão desviando a corrente de surto.",
+  "imagem": "imagens/PET-q46871.png"
+ },
+ {
+  "id": "q46872",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "DR",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O dispositivo diferencial residual (DR) protege principalmente contra:",
+  "alternativas": [
+   "harmônicos da rede",
+   "choques elétricos por fuga de corrente à terra",
+   "sobrecarga de condutores apenas",
+   "sobretensão atmosférica",
+   "curto-circuito entre fases exclusivamente"
+  ],
+  "correta": 1,
+  "explicacao": "Detecta desequilíbrio entre correntes e desliga rapidamente."
+ },
+ {
+  "id": "q46873",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Aterramento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O condutor de proteção (terra) em uma instalação serve para:",
+  "alternativas": [
+   "transportar a corrente normal de carga",
+   "substituir o condutor neutro em qualquer caso",
+   "ligar massas metálicas ao sistema de aterramento e facilitar a atuação da proteção em faltas",
+   "elevar a tensão de utilização",
+   "alimentar cargas monofásicas"
+  ],
+  "correta": 2,
+  "explicacao": "Caminho seguro para corrente de falta."
+ },
+ {
+  "id": "q46874",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Equipotencialização",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A equipotencialização tem por objetivo:",
+  "alternativas": [
+   "isolar completamente o neutro da terra em todos os sistemas",
+   "eliminar a necessidade de disjuntores",
+   "aumentar a corrente de curto-circuito",
+   "reduzir diferenças de potencial entre massas e elementos condutores acessíveis",
+   "aumentar a tensão entre equipamentos"
+  ],
+  "correta": 3,
+  "explicacao": "Ligações equipotenciais limitam tensões de toque.",
+  "imagem": "imagens/PET-q46874.png"
+ },
+ {
+  "id": "q46875",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Inspeção",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Ferramentas, EPIs e equipamentos de trabalho elétrico devem ser:",
+  "alternativas": [
+   "guardados sem qualquer controle",
+   "compartilhados sem higienização ou registro",
+   "usados até a falha completa",
+   "testados apenas na compra",
+   "inspecionados e testados periodicamente, conforme procedimentos e normas aplicáveis"
+  ],
+  "correta": 4,
+  "explicacao": "Ensaios dielétricos periódicos em luvas e bastões, por exemplo."
+ },
+ {
+  "id": "q46876",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Luvas isolantes",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Luvas isolantes de borracha para trabalho elétrico devem ser:",
+  "alternativas": [
+   "adequadas à classe de tensão, inspecionadas e ensaiadas periodicamente",
+   "substituídas por luvas de tecido",
+   "usadas sem luva de cobertura quando houver risco mecânico",
+   "guardadas dobradas e expostas ao sol",
+   "usadas mesmo com furos visíveis"
+  ],
+  "correta": 0,
+  "explicacao": "Classe de tensão e integridade são essenciais."
+ },
+ {
+  "id": "q46877",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Capacete",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O capacete para trabalhos com eletricidade deve ser:",
+  "alternativas": [
+   "metálico para maior resistência",
+   "adequado ao risco, com isolação elétrica quando aplicável e jugular em trabalho em altura",
+   "dispensável em subestações",
+   "usado apenas em dias de chuva",
+   "substituído por boné comum"
+  ],
+  "correta": 1,
+  "explicacao": "Proteção contra impacto e contato elétrico.",
+  "imagem": "imagens/PET-q46877.png"
+ },
+ {
+  "id": "q46878",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Projeto",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O projeto de instalações elétricas deve considerar, entre outros:",
+  "alternativas": [
+   "somente o menor custo inicial",
+   "exclusivamente a cor dos cabos",
+   "proteção contra choques, sobrecorrentes, sobretensões e efeitos térmicos",
+   "apenas a potência das lâmpadas",
+   "apenas a estética do quadro elétrico"
+  ],
+  "correta": 2,
+  "explicacao": "Segurança desde a concepção da instalação."
+ },
+ {
+  "id": "q46879",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Construção e montagem",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Na construção e montagem de instalações elétricas, devem ser observados:",
+  "alternativas": [
+   "exclusivamente o manual do fabricante do cabo",
+   "apenas a disponibilidade de materiais",
+   "apenas prazos de entrega",
+   "procedimentos, supervisão de profissional autorizado e normas técnicas aplicáveis",
+   "somente a experiência dos montadores"
+  ],
+  "correta": 3,
+  "explicacao": "Execução controlada e conforme projeto."
+ },
+ {
+  "id": "q46880",
+  "materia": "NR-10 e Segurança em Eletricidade",
+  "assunto": "Manutenção",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A manutenção em instalações elétricas deve ser executada:",
+  "alternativas": [
+   "apenas quando houver acidente",
+   "por qualquer pessoa disponível",
+   "sempre com a instalação energizada",
+   "sem registro das intervenções",
+   "por trabalhadores autorizados, com procedimentos e medidas de controle de risco"
+  ],
+  "correta": 4,
+  "explicacao": "Planejamento, autorização e registro.",
+  "imagem": "imagens/PET-q46880.png"
+ },
+ {
+  "id": "q46881",
+  "materia": "Operação e Manutenção",
+  "assunto": "Manutenção preventiva",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Manutenção preventiva é aquela realizada:",
+  "alternativas": [
+   "em intervalos planejados, para reduzir a probabilidade de falha",
+   "somente após a quebra do equipamento",
+   "apenas quando há acidente",
+   "exclusivamente em feriados",
+   "sem qualquer planejamento"
+  ],
+  "correta": 0,
+  "explicacao": "Inspeções e trocas programadas por tempo ou uso."
+ },
+ {
+  "id": "q46882",
+  "materia": "Operação e Manutenção",
+  "assunto": "Manutenção preditiva",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Manutenção preditiva baseia-se em:",
+  "alternativas": [
+   "reparo apenas após a falha total",
+   "monitoramento de parâmetros, como vibração e temperatura, para prever falhas",
+   "desligamento permanente do equipamento",
+   "substituição completa da planta",
+   "troca de peças sempre em datas fixas sem inspeção"
+  ],
+  "correta": 1,
+  "explicacao": "Técnicas como termografia e análise de vibração."
+ },
+ {
+  "id": "q46883",
+  "materia": "Operação e Manutenção",
+  "assunto": "Manutenção corretiva",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Manutenção corretiva é executada:",
+  "alternativas": [
+   "sem necessidade de diagnóstico",
+   "exclusivamente por calendário",
+   "após a ocorrência de falha, para restabelecer a função do equipamento",
+   "antes de qualquer sinal de desgaste",
+   "apenas em equipamentos novos"
+  ],
+  "correta": 2,
+  "explicacao": "Pode ser planejada ou emergencial, conforme a falha.",
+  "imagem": "imagens/PET-q46883.png"
+ },
+ {
+  "id": "q46884",
+  "materia": "Operação e Manutenção",
+  "assunto": "Termografia",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A termografia infravermelha em painéis elétricos detecta principalmente:",
+  "alternativas": [
+   "pressão de gases isolantes",
+   "nível de óleo em transformadores",
+   "vibração de mancais",
+   "pontos quentes por mau contato, sobrecarga ou desequilíbrio",
+   "qualidade do aterramento apenas"
+  ],
+  "correta": 3,
+  "explicacao": "Aquecimento anormal indica problema em conexões e componentes."
+ },
+ {
+  "id": "q46885",
+  "materia": "Operação e Manutenção",
+  "assunto": "Análise de óleo",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A análise físico-química e cromatográfica do óleo de transformador permite avaliar:",
+  "alternativas": [
+   "apenas a cor do tanque",
+   "somente o nível de ruído do transformador",
+   "exclusivamente a pintura externa",
+   "apenas a resistência de aterramento",
+   "condição do isolamento e presença de gases de faltas internas"
+  ],
+  "correta": 4,
+  "explicacao": "Gases dissolvidos indicam defeitos incipientes."
+ },
+ {
+  "id": "q46886",
+  "materia": "Operação e Manutenção",
+  "assunto": "Resistência de isolamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O ensaio de resistência de isolamento com megômetro avalia:",
+  "alternativas": [
+   "a condição do isolamento entre enrolamentos e massa",
+   "a corrente de curto-circuito da rede",
+   "o fator de potência da carga",
+   "a velocidade do motor",
+   "a resistência de aterramento da malha apenas"
+  ],
+  "correta": 0,
+  "explicacao": "Valores baixos indicam umidade ou degradação do isolamento.",
+  "imagem": "imagens/PET-q46886.png"
+ },
+ {
+  "id": "q46887",
+  "materia": "Operação e Manutenção",
+  "assunto": "Resistência de aterramento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A medição da resistência de aterramento é comumente feita pelo método:",
+  "alternativas": [
+   "do amperímetro em série com a fase",
+   "da queda de potencial, com eletrodos auxiliares de corrente e potencial",
+   "da termografia infravermelha",
+   "do voltímetro em paralelo apenas",
+   "da ponte de Wheatstone em circuito energizado"
+  ],
+  "correta": 1,
+  "explicacao": "Método dos três pontos com terrômetro."
+ },
+ {
+  "id": "q46888",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O escorregamento de um motor de indução é:",
+  "alternativas": [
+   "o aquecimento do enrolamento",
+   "a queda de tensão na partida",
+   "a diferença relativa entre a velocidade síncrona e a velocidade do rotor",
+   "o deslizamento da correia apenas",
+   "a diferença entre tensão de linha e de fase"
+  ],
+  "correta": 2,
+  "explicacao": "s = (ns − n)/ns."
+ },
+ {
+  "id": "q46889",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Na partida direta de motor de indução, a corrente de partida é tipicamente:",
+  "alternativas": [
+   "igual à corrente em vazio",
+   "sempre menor que a nominal",
+   "nula até atingir a rotação nominal",
+   "várias vezes a corrente nominal, podendo causar queda de tensão na rede",
+   "igual à corrente do neutro"
+  ],
+  "correta": 3,
+  "explicacao": "Por isso usam-se métodos de partida reduzida em motores maiores.",
+  "imagem": "imagens/PET-q46889.png"
+ },
+ {
+  "id": "q46890",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A partida estrela-triângulo reduz a corrente de partida porque:",
+  "alternativas": [
+   "aumenta a resistência do rotor permanentemente",
+   "reduz a frequência da rede",
+   "inverte o sentido de rotação",
+   "desliga uma das fases do motor",
+   "na ligação estrela, a tensão por enrolamento é menor (Vl/√3)"
+  ],
+  "correta": 4,
+  "explicacao": "Também reduz o torque de partida."
+ },
+ {
+  "id": "q46891",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O soft-starter controla a partida do motor:",
+  "alternativas": [
+   "elevando gradualmente a tensão aplicada por meio de tiristores",
+   "inserindo resistências no rotor de gaiola",
+   "reduzindo a frequência da rede de alimentação",
+   "variando o número de polos do motor",
+   "trocando a ligação estrela-triângulo mecanicamente"
+  ],
+  "correta": 0,
+  "explicacao": "Partida suave, com menor esforço mecânico e elétrico."
+ },
+ {
+  "id": "q46892",
+  "materia": "Operação e Manutenção",
+  "assunto": "Proteção de motores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O relé térmico protege o motor principalmente contra:",
+  "alternativas": [
+   "inversão de fases apenas",
+   "sobrecarga prolongada que aquece os enrolamentos",
+   "curto-circuito instantâneo de alta intensidade apenas",
+   "sobretensão atmosférica",
+   "falta à terra de alta impedância exclusivamente"
+  ],
+  "correta": 1,
+  "explicacao": "Simula o aquecimento do motor pela corrente.",
+  "imagem": "imagens/PET-q46892.png"
+ },
+ {
+  "id": "q46893",
+  "materia": "Operação e Manutenção",
+  "assunto": "Contator",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O contator é um dispositivo de manobra usado para:",
+  "alternativas": [
+   "proteger contra curto-circuito como fusível",
+   "medir energia consumida",
+   "ligar e desligar circuitos de potência sob comando, com alta frequência de operação",
+   "regular a tensão da rede",
+   "aterrar o motor"
+  ],
+  "correta": 2,
+  "explicacao": "Comando eletromagnético de cargas como motores."
+ },
+ {
+  "id": "q46894",
+  "materia": "Operação e Manutenção",
+  "assunto": "Disjuntor motor",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O disjuntor-motor combina, em um só equipamento:",
+  "alternativas": [
+   "somente medição de corrente",
+   "exclusivamente partida estrela-triângulo",
+   "apenas compensação de reativos",
+   "proteção contra sobrecarga e curto-circuito e função de manobra do motor",
+   "apenas sinalização luminosa"
+  ],
+  "correta": 3,
+  "explicacao": "Proteção e seccionamento do circuito do motor."
+ },
+ {
+  "id": "q46895",
+  "materia": "Operação e Manutenção",
+  "assunto": "Rolamentos",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Ruído e aquecimento excessivo em mancal de rolamento podem indicar:",
+  "alternativas": [
+   "falha no relé de proteção apenas",
+   "nível alto do reservatório",
+   "fator de potência baixo",
+   "sobretensão na rede",
+   "falta ou excesso de lubrificação, desgaste ou desalinhamento"
+  ],
+  "correta": 4,
+  "explicacao": "Inspeção e lubrificação adequadas evitam falha do mancal.",
+  "imagem": "imagens/PET-q46895.png"
+ },
+ {
+  "id": "q46896",
+  "materia": "Operação e Manutenção",
+  "assunto": "Lubrificação",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O excesso de graxa em rolamentos pode causar:",
+  "alternativas": [
+   "aquecimento por batimento da graxa e dano às vedações",
+   "aumento da resistência de isolamento",
+   "melhora ilimitada do desempenho",
+   "redução da corrente do motor a zero",
+   "eliminação da vibração em qualquer caso"
+  ],
+  "correta": 0,
+  "explicacao": "Quantidade e tipo corretos de lubrificante são essenciais."
+ },
+ {
+  "id": "q46897",
+  "materia": "Operação e Manutenção",
+  "assunto": "Alinhamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O desalinhamento entre motor e carga acionada provoca principalmente:",
+  "alternativas": [
+   "melhora do fator de potência",
+   "vibração, desgaste de acoplamento e mancais e aumento de consumo",
+   "redução da temperatura dos mancais",
+   "aumento da vida útil do acoplamento",
+   "eliminação de harmônicos"
+  ],
+  "correta": 1,
+  "explicacao": "Alinhamento a laser é técnica comum de correção."
+ },
+ {
+  "id": "q46898",
+  "materia": "Operação e Manutenção",
+  "assunto": "Vibração",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A análise de vibração em máquinas rotativas permite detectar:",
+  "alternativas": [
+   "somente sobretensão transitória",
+   "exclusivamente erro de medição de energia",
+   "desbalanceamento, desalinhamento e defeitos em rolamentos",
+   "apenas corrosão da carcaça",
+   "apenas falta de aterramento"
+  ],
+  "correta": 2,
+  "explicacao": "Espectro de vibração indica a origem do defeito.",
+  "imagem": "imagens/PET-q46898.png"
+ },
+ {
+  "id": "q46899",
+  "materia": "Operação e Manutenção",
+  "assunto": "Operação",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em manobra de subestação, a sequência correta de desligamento de um circuito é, em regra:",
+  "alternativas": [
+   "retirar os fusíveis com o circuito em carga sem equipamento apropriado",
+   "desligar primeiro o sistema de proteção",
+   "abrir as seccionadoras sob carga e depois o disjuntor",
+   "abrir o disjuntor e depois as seccionadoras",
+   "aterrar o circuito ainda energizado"
+  ],
+  "correta": 3,
+  "explicacao": "Seccionadora não interrompe corrente de carga/falta."
+ },
+ {
+  "id": "q46900",
+  "materia": "Operação e Manutenção",
+  "assunto": "Operação",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Antes de religar um circuito após manutenção, deve-se verificar:",
+  "alternativas": [
+   "apenas o nível de óleo do transformador",
+   "apenas se o disjuntor está fechado",
+   "somente a tensão da bateria",
+   "exclusivamente a iluminação do pátio",
+   "retirada de aterramentos temporários, ferramentas e pessoal da área, e normalização das proteções"
+  ],
+  "correta": 4,
+  "explicacao": "Checklist de normalização evita acidentes e danos."
+ },
+ {
+  "id": "q46901",
+  "materia": "Operação e Manutenção",
+  "assunto": "Operação",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O paralelismo de transformadores exige, entre outras condições:",
+  "alternativas": [
+   "mesma relação de transformação, grupo de ligação compatível e impedâncias percentuais próximas",
+   "apenas mesma cor do tanque",
+   "somente mesma potência nominal obrigatoriamente",
+   "exclusivamente mesmo fabricante",
+   "apenas mesma tensão primária, sem outros cuidados"
+  ],
+  "correta": 0,
+  "explicacao": "Diferenças geram correntes circulantes e má divisão de carga.",
+  "imagem": "imagens/PET-q46901.png"
+ },
+ {
+  "id": "q46902",
+  "materia": "Operação e Manutenção",
+  "assunto": "Operação",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A divisão de carga entre transformadores em paralelo é determinada principalmente por:",
+  "alternativas": [
+   "somente pela temperatura ambiente",
+   "suas impedâncias percentuais em relação às potências nominais",
+   "exclusivamente pelo comprimento dos cabos de comando",
+   "apenas pela pintura dos tanques",
+   "apenas pela ordem de ligação"
+  ],
+  "correta": 1,
+  "explicacao": "Menor impedância relativa assume maior parcela da carga."
+ },
+ {
+  "id": "q46903",
+  "materia": "Operação e Manutenção",
+  "assunto": "SF6",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O gás SF₆ é usado em disjuntores e subestações isoladas a gás por:",
+  "alternativas": [
+   "aumentar a corrente de curto-circuito",
+   "resfriar o óleo do transformador",
+   "sua excelente capacidade isolante e de extinção do arco elétrico",
+   "ser um bom condutor elétrico",
+   "lubrificar os contatos móveis"
+  ],
+  "correta": 2,
+  "explicacao": "Exige controle de vazamentos por ser gás de efeito estufa potente."
+ },
+ {
+  "id": "q46904",
+  "materia": "Operação e Manutenção",
+  "assunto": "Vácuo",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Disjuntores a vácuo são muito usados em:",
+  "alternativas": [
+   "geradores fotovoltaicos",
+   "transmissão de 500 kV exclusivamente",
+   "circuitos de corrente contínua de baterias apenas",
+   "média tensão, com extinção do arco no vácuo da ampola",
+   "redes residenciais de baixa tensão somente"
+  ],
+  "correta": 3,
+  "explicacao": "Compactos e com baixa manutenção dos contatos.",
+  "imagem": "imagens/PET-q46904.png"
+ },
+ {
+  "id": "q46905",
+  "materia": "Operação e Manutenção",
+  "assunto": "Baterias",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em bancos de baterias estacionárias, a manutenção inclui:",
+  "alternativas": [
+   "apenas pintura dos elementos",
+   "somente troca anual de todos os elementos",
+   "exclusivamente medição de vibração",
+   "apenas aperto dos cabos de potência da subestação",
+   "verificação de tensão, nível e densidade do eletrólito (quando aplicável) e limpeza dos terminais"
+  ],
+  "correta": 4,
+  "explicacao": "Garante autonomia do sistema de corrente contínua."
+ },
+ {
+  "id": "q46906",
+  "materia": "Operação e Manutenção",
+  "assunto": "Carregador",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O retificador/carregador de baterias de uma subestação:",
+  "alternativas": [
+   "mantém as baterias carregadas e alimenta as cargas de corrente contínua",
+   "compensa a potência reativa da rede",
+   "protege contra descargas atmosféricas",
+   "sincroniza geradores",
+   "eleva a tensão de transmissão"
+  ],
+  "correta": 0,
+  "explicacao": "Flutuação e carga de equalização conforme o tipo de bateria."
+ },
+ {
+  "id": "q46907",
+  "materia": "Operação e Manutenção",
+  "assunto": "UPS",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um UPS (nobreak) tem a função de:",
+  "alternativas": [
+   "substituir o transformador de potência",
+   "fornecer energia ininterrupta a cargas críticas durante falhas da rede",
+   "aterrar o sistema elétrico",
+   "aumentar a potência instalada da subestação",
+   "corrigir o fator de potência de grandes motores"
+  ],
+  "correta": 1,
+  "explicacao": "Baterias e inversor mantêm a alimentação.",
+  "imagem": "imagens/PET-q46907.png"
+ },
+ {
+  "id": "q46908",
+  "materia": "Operação e Manutenção",
+  "assunto": "Comando",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Em diagramas de comando, um contato NA (normalmente aberto) é aquele que:",
+  "alternativas": [
+   "não pode ser usado em intertravamentos",
+   "está sempre fechado",
+   "está aberto com o dispositivo desenergizado e fecha ao ser acionado",
+   "fecha apenas em curto-circuito",
+   "é usado somente em circuitos de potência"
+  ],
+  "correta": 2,
+  "explicacao": "NA = aberto em repouso; NF = fechado em repouso."
+ },
+ {
+  "id": "q46909",
+  "materia": "Operação e Manutenção",
+  "assunto": "Intertravamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Intertravamentos em subestações servem para:",
+  "alternativas": [
+   "aumentar a velocidade das manobras sem controle",
+   "dispensar procedimentos de operação",
+   "eliminar a necessidade de treinamento",
+   "impedir manobras incorretas, como abrir seccionadora sob carga ou aterrar circuito energizado",
+   "permitir acesso livre ao pátio"
+  ],
+  "correta": 3,
+  "explicacao": "Segurança operacional por lógica mecânica/elétrica."
+ },
+ {
+  "id": "q46910",
+  "materia": "Operação e Manutenção",
+  "assunto": "SCADA",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um sistema SCADA em subestações permite:",
+  "alternativas": [
+   "somente controlar a iluminação pública",
+   "exclusivamente projetar linhas de transmissão",
+   "apenas treinar operadores sem dados reais",
+   "apenas emitir faturas de energia",
+   "supervisionar, comandar e registrar eventos e medidas remotamente"
+  ],
+  "correta": 4,
+  "explicacao": "Supervisão e aquisição de dados em tempo real.",
+  "imagem": "imagens/PET-q46910.png"
+ },
+ {
+  "id": "q46911",
+  "materia": "Operação e Manutenção",
+  "assunto": "Eventos",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O registro de eventos e oscilografia em relés digitais ajuda a:",
+  "alternativas": [
+   "analisar faltas, tempos de atuação e grandezas durante perturbações",
+   "eliminar a necessidade de proteção",
+   "medir o consumo mensal dos clientes",
+   "aumentar a corrente de curto-circuito",
+   "dispensar a manutenção preventiva"
+  ],
+  "correta": 0,
+  "explicacao": "Fundamental para investigação de ocorrências."
+ },
+ {
+  "id": "q46912",
+  "materia": "Operação e Manutenção",
+  "assunto": "Calibração",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Instrumentos de medição usados em manutenção devem ser:",
+  "alternativas": [
+   "substituídos a cada uso",
+   "calibrados periodicamente, com rastreabilidade metrológica",
+   "usados indefinidamente sem verificação",
+   "calibrados apenas após acidente",
+   "ajustados pelo próprio usuário sem padrão"
+  ],
+  "correta": 1,
+  "explicacao": "Medição confiável exige calibração."
+ },
+ {
+  "id": "q46913",
+  "materia": "Operação e Manutenção",
+  "assunto": "Torque",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O aperto de conexões elétricas com torque especificado evita:",
+  "alternativas": [
+   "aumento da resistência de isolamento",
+   "melhora do fator de potência",
+   "mau contato, aquecimento e afrouxamento por vibração e ciclos térmicos",
+   "redução da corrente de carga",
+   "eliminação de harmônicos"
+  ],
+  "correta": 2,
+  "explicacao": "Torque insuficiente ou excessivo causa problemas.",
+  "imagem": "imagens/PET-q46913.png"
+ },
+ {
+  "id": "q46914",
+  "materia": "Operação e Manutenção",
+  "assunto": "Corrosão",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A corrosão em conexões de alumínio e cobre pode ser reduzida por:",
+  "alternativas": [
+   "exposição permanente à umidade",
+   "uso de fita isolante comum sobre a conexão",
+   "eliminação do aterramento",
+   "uso de conectores bimetálicos adequados e pasta antioxidante, quando especificado",
+   "aperto excessivo sem limite"
+  ],
+  "correta": 3,
+  "explicacao": "Metais dissimilares geram corrosão galvânica."
+ },
+ {
+  "id": "q46915",
+  "materia": "Operação e Manutenção",
+  "assunto": "Limpeza",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A limpeza de isoladores em áreas com poluição salina ou industrial visa evitar:",
+  "alternativas": [
+   "redução da corrente de carga",
+   "desgaste dos condutores",
+   "aumento da tensão da linha",
+   "melhora do fator de potência",
+   "correntes de fuga e descargas superficiais (flashover)"
+  ],
+  "correta": 4,
+  "explicacao": "Contaminação reduz a suportabilidade do isolamento."
+ },
+ {
+  "id": "q46916",
+  "materia": "Operação e Manutenção",
+  "assunto": "Planejamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um plano de manutenção bem estruturado deve conter:",
+  "alternativas": [
+   "tarefas, periodicidades, responsáveis, materiais e critérios de aceitação",
+   "apenas fotos dos equipamentos",
+   "apenas a lista de funcionários",
+   "somente datas de feriados",
+   "exclusivamente o orçamento anual"
+  ],
+  "correta": 0,
+  "explicacao": "Organiza e registra as intervenções.",
+  "imagem": "imagens/PET-q46916.png"
+ },
+ {
+  "id": "q46917",
+  "materia": "Operação e Manutenção",
+  "assunto": "Indicadores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O MTBF de um equipamento representa:",
+  "alternativas": [
+   "o tempo médio de reparo",
+   "o tempo médio entre falhas",
+   "a potência média consumida",
+   "o tempo de partida do motor",
+   "a vida útil garantida pelo fabricante em qualquer condição"
+  ],
+  "correta": 1,
+  "explicacao": "Indicador de confiabilidade."
+ },
+ {
+  "id": "q46918",
+  "materia": "Operação e Manutenção",
+  "assunto": "Indicadores",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "O MTTR representa:",
+  "alternativas": [
+   "a temperatura média do enrolamento",
+   "o tempo de atuação do relé",
+   "o tempo médio necessário para reparar e restabelecer o equipamento",
+   "a média mensal de consumo",
+   "o tempo médio entre falhas"
+  ],
+  "correta": 2,
+  "explicacao": "Indicador de manutenibilidade."
+ },
+ {
+  "id": "q46919",
+  "materia": "Operação e Manutenção",
+  "assunto": "Disponibilidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "A disponibilidade de um equipamento aumenta quando:",
+  "alternativas": [
+   "a manutenção preventiva é abandonada",
+   "o equipamento fica desligado sem necessidade",
+   "aumenta o número de falhas",
+   "aumenta o tempo entre falhas e diminui o tempo de reparo",
+   "o reparo demora mais"
+  ],
+  "correta": 3,
+  "explicacao": "Disponibilidade ≈ MTBF/(MTBF+MTTR).",
+  "imagem": "imagens/PET-q46919.png"
+ },
+ {
+  "id": "q46920",
+  "materia": "Operação e Manutenção",
+  "assunto": "Segurança operacional",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Antes de iniciar manutenção em máquina rotativa, além do bloqueio elétrico, deve-se:",
+  "alternativas": [
+   "confiar apenas no botão de parada sem bloqueio",
+   "iniciar o serviço com a máquina girando lentamente",
+   "retirar apenas a proteção do acoplamento",
+   "desligar somente a iluminação local",
+   "aguardar a parada completa e dissipar energias armazenadas (mecânica, pneumática, hidráulica)"
+  ],
+  "correta": 4,
+  "explicacao": "Energias residuais também causam acidentes."
+ },
+ {
+  "id": "q46921",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motor de indução",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução de 2 polos (motor 1) é alimentado em 60 Hz. Sua velocidade síncrona é:",
+  "alternativas": [
+   "3.600 rpm",
+   "2.880 rpm",
+   "4.500 rpm",
+   "1.800 rpm",
+   "7.200 rpm"
+  ],
+  "correta": 0,
+  "explicacao": "ns = 120·60/2 = 3.600 rpm."
+ },
+ {
+  "id": "q46922",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motor de indução",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução de 4 polos (motor 2) é alimentado em 60 Hz. Sua velocidade síncrona é:",
+  "alternativas": [
+   "2.250 rpm",
+   "1.800 rpm",
+   "900 rpm",
+   "3.600 rpm",
+   "1.440 rpm"
+  ],
+  "correta": 1,
+  "explicacao": "ns = 120·60/4 = 1.800 rpm.",
+  "imagem": "imagens/PET-q46922.png"
+ },
+ {
+  "id": "q46923",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motor de indução",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução de 6 polos (motor 3) é alimentado em 60 Hz. Sua velocidade síncrona é:",
+  "alternativas": [
+   "600 rpm",
+   "2.400 rpm",
+   "1.200 rpm",
+   "960 rpm",
+   "1.500 rpm"
+  ],
+  "correta": 2,
+  "explicacao": "ns = 120·60/6 = 1.200 rpm."
+ },
+ {
+  "id": "q46924",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motor de indução",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução de 8 polos (motor 4) é alimentado em 60 Hz. Sua velocidade síncrona é:",
+  "alternativas": [
+   "1.800 rpm",
+   "720 rpm",
+   "1.125 rpm",
+   "900 rpm",
+   "450 rpm"
+  ],
+  "correta": 3,
+  "explicacao": "ns = 120·60/8 = 900 rpm."
+ },
+ {
+  "id": "q46925",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motor de indução",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução de 2 polos (motor 5) é alimentado em 60 Hz. Sua velocidade síncrona é:",
+  "alternativas": [
+   "2.880 rpm",
+   "4.500 rpm",
+   "1.800 rpm",
+   "7.200 rpm",
+   "3.600 rpm"
+  ],
+  "correta": 4,
+  "explicacao": "ns = 120·60/2 = 3.600 rpm.",
+  "imagem": "imagens/PET-q46925.png"
+ },
+ {
+  "id": "q46926",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motor de indução",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução de 4 polos (motor 6) é alimentado em 60 Hz. Sua velocidade síncrona é:",
+  "alternativas": [
+   "1.800 rpm",
+   "2.250 rpm",
+   "900 rpm",
+   "3.600 rpm",
+   "1.440 rpm"
+  ],
+  "correta": 0,
+  "explicacao": "ns = 120·60/4 = 1.800 rpm."
+ },
+ {
+  "id": "q46927",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motor de indução",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução de 6 polos (motor 7) é alimentado em 60 Hz. Sua velocidade síncrona é:",
+  "alternativas": [
+   "600 rpm",
+   "1.200 rpm",
+   "2.400 rpm",
+   "960 rpm",
+   "1.500 rpm"
+  ],
+  "correta": 1,
+  "explicacao": "ns = 120·60/6 = 1.200 rpm."
+ },
+ {
+  "id": "q46928",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motor de indução",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução de 12 polos (motor 8) é alimentado em 60 Hz. Sua velocidade síncrona é:",
+  "alternativas": [
+   "1.200 rpm",
+   "480 rpm",
+   "600 rpm",
+   "750 rpm",
+   "300 rpm"
+  ],
+  "correta": 2,
+  "explicacao": "ns = 120·60/12 = 600 rpm.",
+  "imagem": "imagens/PET-q46928.png"
+ },
+ {
+  "id": "q46929",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motor de indução",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução de 4 polos (motor 9) é alimentado em 60 Hz. Sua velocidade síncrona é:",
+  "alternativas": [
+   "1.440 rpm",
+   "2.250 rpm",
+   "900 rpm",
+   "1.800 rpm",
+   "3.600 rpm"
+  ],
+  "correta": 3,
+  "explicacao": "ns = 120·60/4 = 1.800 rpm."
+ },
+ {
+  "id": "q46930",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motor de indução",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução de 6 polos (motor 10) é alimentado em 60 Hz. Sua velocidade síncrona é:",
+  "alternativas": [
+   "1.500 rpm",
+   "600 rpm",
+   "2.400 rpm",
+   "960 rpm",
+   "1.200 rpm"
+  ],
+  "correta": 4,
+  "explicacao": "ns = 120·60/6 = 1.200 rpm."
+ },
+ {
+  "id": "q46931",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motor de indução",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução de 8 polos (motor 11) é alimentado em 60 Hz. Sua velocidade síncrona é:",
+  "alternativas": [
+   "900 rpm",
+   "450 rpm",
+   "1.800 rpm",
+   "720 rpm",
+   "1.125 rpm"
+  ],
+  "correta": 0,
+  "explicacao": "ns = 120·60/8 = 900 rpm.",
+  "imagem": "imagens/PET-q46931.png"
+ },
+ {
+  "id": "q46932",
+  "materia": "Operação e Manutenção",
+  "assunto": "Motor de indução",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução de 2 polos (motor 12) é alimentado em 60 Hz. Sua velocidade síncrona é:",
+  "alternativas": [
+   "7.200 rpm",
+   "3.600 rpm",
+   "2.880 rpm",
+   "4.500 rpm",
+   "1.800 rpm"
+  ],
+  "correta": 1,
+  "explicacao": "ns = 120·60/2 = 3.600 rpm."
+ },
+ {
+  "id": "q46933",
+  "materia": "Operação e Manutenção",
+  "assunto": "Escorregamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução (unidade 1) tem velocidade síncrona de 1800 rpm e gira a 1710 rpm sob carga. Seu escorregamento é:",
+  "alternativas": [
+   "4 %",
+   "6,2 %",
+   "5 %",
+   "2,5 %",
+   "10 %"
+  ],
+  "correta": 2,
+  "explicacao": "s = (1800−1710)/1800·100 = 5%."
+ },
+ {
+  "id": "q46934",
+  "materia": "Operação e Manutenção",
+  "assunto": "Escorregamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução (unidade 2) tem velocidade síncrona de 3600 rpm e gira a 3420 rpm sob carga. Seu escorregamento é:",
+  "alternativas": [
+   "6,2 %",
+   "2,5 %",
+   "10 %",
+   "5 %",
+   "4 %"
+  ],
+  "correta": 3,
+  "explicacao": "s = (3600−3420)/3600·100 = 5%.",
+  "imagem": "imagens/PET-q46934.png"
+ },
+ {
+  "id": "q46935",
+  "materia": "Operação e Manutenção",
+  "assunto": "Escorregamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução (unidade 3) tem velocidade síncrona de 1200 rpm e gira a 1140 rpm sob carga. Seu escorregamento é:",
+  "alternativas": [
+   "2,5 %",
+   "10 %",
+   "4 %",
+   "6,2 %",
+   "5 %"
+  ],
+  "correta": 4,
+  "explicacao": "s = (1200−1140)/1200·100 = 5%."
+ },
+ {
+  "id": "q46936",
+  "materia": "Operação e Manutenção",
+  "assunto": "Escorregamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução (unidade 4) tem velocidade síncrona de 900 rpm e gira a 855 rpm sob carga. Seu escorregamento é:",
+  "alternativas": [
+   "5 %",
+   "10 %",
+   "4 %",
+   "6,2 %",
+   "2,5 %"
+  ],
+  "correta": 0,
+  "explicacao": "s = (900−855)/900·100 = 5%."
+ },
+ {
+  "id": "q46937",
+  "materia": "Operação e Manutenção",
+  "assunto": "Escorregamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução (unidade 5) tem velocidade síncrona de 1800 rpm e gira a 1755 rpm sob carga. Seu escorregamento é:",
+  "alternativas": [
+   "2 %",
+   "2,5 %",
+   "3,1 %",
+   "1,2 %",
+   "5 %"
+  ],
+  "correta": 1,
+  "explicacao": "s = (1800−1755)/1800·100 = 2,5%.",
+  "imagem": "imagens/PET-q46937.png"
+ },
+ {
+  "id": "q46938",
+  "materia": "Operação e Manutenção",
+  "assunto": "Escorregamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução (unidade 6) tem velocidade síncrona de 3600 rpm e gira a 3510 rpm sob carga. Seu escorregamento é:",
+  "alternativas": [
+   "3,1 %",
+   "1,2 %",
+   "2,5 %",
+   "5 %",
+   "2 %"
+  ],
+  "correta": 2,
+  "explicacao": "s = (3600−3510)/3600·100 = 2,5%."
+ },
+ {
+  "id": "q46939",
+  "materia": "Operação e Manutenção",
+  "assunto": "Escorregamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução (unidade 7) tem velocidade síncrona de 1200 rpm e gira a 1170 rpm sob carga. Seu escorregamento é:",
+  "alternativas": [
+   "1,2 %",
+   "5 %",
+   "2 %",
+   "2,5 %",
+   "3,1 %"
+  ],
+  "correta": 3,
+  "explicacao": "s = (1200−1170)/1200·100 = 2,5%."
+ },
+ {
+  "id": "q46940",
+  "materia": "Operação e Manutenção",
+  "assunto": "Escorregamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução (unidade 8) tem velocidade síncrona de 900 rpm e gira a 870 rpm sob carga. Seu escorregamento é:",
+  "alternativas": [
+   "6,7 %",
+   "2,7 %",
+   "4,2 %",
+   "1,7 %",
+   "3,3 %"
+  ],
+  "correta": 4,
+  "explicacao": "s = (900−870)/900·100 = 3,3%.",
+  "imagem": "imagens/PET-q46940.png"
+ },
+ {
+  "id": "q46941",
+  "materia": "Operação e Manutenção",
+  "assunto": "Escorregamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução (unidade 9) tem velocidade síncrona de 1800 rpm e gira a 1728 rpm sob carga. Seu escorregamento é:",
+  "alternativas": [
+   "4 %",
+   "3,2 %",
+   "5 %",
+   "2 %",
+   "8 %"
+  ],
+  "correta": 0,
+  "explicacao": "s = (1800−1728)/1800·100 = 4%."
+ },
+ {
+  "id": "q46942",
+  "materia": "Operação e Manutenção",
+  "assunto": "Escorregamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução (unidade 10) tem velocidade síncrona de 3600 rpm e gira a 3456 rpm sob carga. Seu escorregamento é:",
+  "alternativas": [
+   "5 %",
+   "4 %",
+   "2 %",
+   "8 %",
+   "3,2 %"
+  ],
+  "correta": 1,
+  "explicacao": "s = (3600−3456)/3600·100 = 4%."
+ },
+ {
+  "id": "q46943",
+  "materia": "Operação e Manutenção",
+  "assunto": "Escorregamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução (unidade 11) tem velocidade síncrona de 1200 rpm e gira a 1152 rpm sob carga. Seu escorregamento é:",
+  "alternativas": [
+   "2 %",
+   "8 %",
+   "4 %",
+   "3,2 %",
+   "5 %"
+  ],
+  "correta": 2,
+  "explicacao": "s = (1200−1152)/1200·100 = 4%.",
+  "imagem": "imagens/PET-q46943.png"
+ },
+ {
+  "id": "q46944",
+  "materia": "Operação e Manutenção",
+  "assunto": "Escorregamento",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor de indução (unidade 12) tem velocidade síncrona de 600 rpm e gira a 570 rpm sob carga. Seu escorregamento é:",
+  "alternativas": [
+   "10 %",
+   "4 %",
+   "6,2 %",
+   "5 %",
+   "2,5 %"
+  ],
+  "correta": 3,
+  "explicacao": "s = (600−570)/600·100 = 5%."
+ },
+ {
+  "id": "q46945",
+  "materia": "Operação e Manutenção",
+  "assunto": "Disponibilidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento (ativo 1) apresenta MTBF de 900 h e MTTR de 100 h. Sua disponibilidade aproximada é:",
+  "alternativas": [
+   "72 %",
+   "112,5 %",
+   "45 %",
+   "180 %",
+   "90 %"
+  ],
+  "correta": 4,
+  "explicacao": "Disponibilidade = 900/(900+100)·100 ≈ 90%."
+ },
+ {
+  "id": "q46946",
+  "materia": "Operação e Manutenção",
+  "assunto": "Disponibilidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento (ativo 2) apresenta MTBF de 1900 h e MTTR de 100 h. Sua disponibilidade aproximada é:",
+  "alternativas": [
+   "95 %",
+   "118,8 %",
+   "47,5 %",
+   "190 %",
+   "76 %"
+  ],
+  "correta": 0,
+  "explicacao": "Disponibilidade = 1900/(1900+100)·100 ≈ 95%.",
+  "imagem": "imagens/PET-q46946.png"
+ },
+ {
+  "id": "q46947",
+  "materia": "Operação e Manutenção",
+  "assunto": "Disponibilidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento (ativo 3) apresenta MTBF de 490 h e MTTR de 10 h. Sua disponibilidade aproximada é:",
+  "alternativas": [
+   "49 %",
+   "98 %",
+   "196 %",
+   "78,4 %",
+   "122,5 %"
+  ],
+  "correta": 1,
+  "explicacao": "Disponibilidade = 490/(490+10)·100 ≈ 98%."
+ },
+ {
+  "id": "q46948",
+  "materia": "Operação e Manutenção",
+  "assunto": "Disponibilidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento (ativo 4) apresenta MTBF de 990 h e MTTR de 10 h. Sua disponibilidade aproximada é:",
+  "alternativas": [
+   "198 %",
+   "79,2 %",
+   "99 %",
+   "123,8 %",
+   "49,5 %"
+  ],
+  "correta": 2,
+  "explicacao": "Disponibilidade = 990/(990+10)·100 ≈ 99%."
+ },
+ {
+  "id": "q46949",
+  "materia": "Operação e Manutenção",
+  "assunto": "Disponibilidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento (ativo 5) apresenta MTBF de 800 h e MTTR de 200 h. Sua disponibilidade aproximada é:",
+  "alternativas": [
+   "64 %",
+   "100 %",
+   "40 %",
+   "80 %",
+   "160 %"
+  ],
+  "correta": 3,
+  "explicacao": "Disponibilidade = 800/(800+200)·100 ≈ 80%.",
+  "imagem": "imagens/PET-q46949.png"
+ },
+ {
+  "id": "q46950",
+  "materia": "Operação e Manutenção",
+  "assunto": "Disponibilidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento (ativo 6) apresenta MTBF de 450 h e MTTR de 50 h. Sua disponibilidade aproximada é:",
+  "alternativas": [
+   "112,5 %",
+   "45 %",
+   "180 %",
+   "72 %",
+   "90 %"
+  ],
+  "correta": 4,
+  "explicacao": "Disponibilidade = 450/(450+50)·100 ≈ 90%."
+ },
+ {
+  "id": "q46951",
+  "materia": "Operação e Manutenção",
+  "assunto": "Disponibilidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento (ativo 7) apresenta MTBF de 1800 h e MTTR de 200 h. Sua disponibilidade aproximada é:",
+  "alternativas": [
+   "90 %",
+   "45 %",
+   "180 %",
+   "72 %",
+   "112,5 %"
+  ],
+  "correta": 0,
+  "explicacao": "Disponibilidade = 1800/(1800+200)·100 ≈ 90%."
+ },
+ {
+  "id": "q46952",
+  "materia": "Operação e Manutenção",
+  "assunto": "Disponibilidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento (ativo 8) apresenta MTBF de 950 h e MTTR de 50 h. Sua disponibilidade aproximada é:",
+  "alternativas": [
+   "190 %",
+   "95 %",
+   "76 %",
+   "118,8 %",
+   "47,5 %"
+  ],
+  "correta": 1,
+  "explicacao": "Disponibilidade = 950/(950+50)·100 ≈ 95%.",
+  "imagem": "imagens/PET-q46952.png"
+ },
+ {
+  "id": "q46953",
+  "materia": "Operação e Manutenção",
+  "assunto": "Disponibilidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento (ativo 9) apresenta MTBF de 700 h e MTTR de 300 h. Sua disponibilidade aproximada é:",
+  "alternativas": [
+   "56 %",
+   "87,5 %",
+   "70 %",
+   "35 %",
+   "140 %"
+  ],
+  "correta": 2,
+  "explicacao": "Disponibilidade = 700/(700+300)·100 ≈ 70%."
+ },
+ {
+  "id": "q46954",
+  "materia": "Operação e Manutenção",
+  "assunto": "Disponibilidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento (ativo 10) apresenta MTBF de 2400 h e MTTR de 100 h. Sua disponibilidade aproximada é:",
+  "alternativas": [
+   "120 %",
+   "48 %",
+   "192 %",
+   "96 %",
+   "76,8 %"
+  ],
+  "correta": 3,
+  "explicacao": "Disponibilidade = 2400/(2400+100)·100 ≈ 96%."
+ },
+ {
+  "id": "q46955",
+  "materia": "Operação e Manutenção",
+  "assunto": "Disponibilidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento (ativo 11) apresenta MTBF de 360 h e MTTR de 40 h. Sua disponibilidade aproximada é:",
+  "alternativas": [
+   "45 %",
+   "180 %",
+   "72 %",
+   "112,5 %",
+   "90 %"
+  ],
+  "correta": 4,
+  "explicacao": "Disponibilidade = 360/(360+40)·100 ≈ 90%.",
+  "imagem": "imagens/PET-q46955.png"
+ },
+ {
+  "id": "q46956",
+  "materia": "Operação e Manutenção",
+  "assunto": "Disponibilidade",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um equipamento (ativo 12) apresenta MTBF de 1200 h e MTTR de 300 h. Sua disponibilidade aproximada é:",
+  "alternativas": [
+   "80 %",
+   "160 %",
+   "64 %",
+   "100 %",
+   "40 %"
+  ],
+  "correta": 0,
+  "explicacao": "Disponibilidade = 1200/(1200+300)·100 ≈ 80%."
+ },
+ {
+  "id": "q46957",
+  "materia": "Operação e Manutenção",
+  "assunto": "Potência no eixo",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor trifásico (acionamento 1) opera em 380 V, absorve 50 A, com fator de potência 0,85 e rendimento 90%. A potência mecânica no eixo é aproximadamente:",
+  "alternativas": [
+   "20,1 kW",
+   "25,2 kW",
+   "31,5 kW",
+   "12,6 kW",
+   "50,4 kW"
+  ],
+  "correta": 1,
+  "explicacao": "P_eixo = √3·380·50·0,85·0,9 ≈ 25,2 kW."
+ },
+ {
+  "id": "q46958",
+  "materia": "Operação e Manutenção",
+  "assunto": "Potência no eixo",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor trifásico (acionamento 2) opera em 220 V, absorve 30 A, com fator de potência 0,82 e rendimento 88%. A potência mecânica no eixo é aproximadamente:",
+  "alternativas": [
+   "10,3 kW",
+   "4,1 kW",
+   "8,2 kW",
+   "16,5 kW",
+   "6,6 kW"
+  ],
+  "correta": 2,
+  "explicacao": "P_eixo = √3·220·30·0,82·0,88 ≈ 8,2 kW.",
+  "imagem": "imagens/PET-q46958.png"
+ },
+ {
+  "id": "q46959",
+  "materia": "Operação e Manutenção",
+  "assunto": "Potência no eixo",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor trifásico (acionamento 3) opera em 440 V, absorve 80 A, com fator de potência 0,87 e rendimento 92%. A potência mecânica no eixo é aproximadamente:",
+  "alternativas": [
+   "24,4 kW",
+   "97,6 kW",
+   "39 kW",
+   "48,8 kW",
+   "61 kW"
+  ],
+  "correta": 3,
+  "explicacao": "P_eixo = √3·440·80·0,87·0,92 ≈ 48,8 kW."
+ },
+ {
+  "id": "q46960",
+  "materia": "Operação e Manutenção",
+  "assunto": "Potência no eixo",
+  "concursos": [
+   "eletrobras"
+  ],
+  "enunciado": "Um motor trifásico (acionamento 4) opera em 380 V, absorve 100 A, com fator de potência 0,86 e rendimento 91%. A potência mecânica no eixo é aproximadamente:",
+  "alternativas": [
+   "103 kW",
+   "41,2 kW",
+   "64,4 kW",
+   "25,8 kW",
+   "51,5 kW"
+  ],
+  "correta": 4,
+  "explicacao": "P_eixo = √3·380·100·0,86·0,91 ≈ 51,5 kW."
+ }
+]

@@ -1,0 +1,151 @@
+## creditos-bacen.txt
+Créditos — bloco Bacen (q36601–q37060)
+Questões autorais geradas para o BQ do Concurseiro, com cálculos conferidos em Python.
+Imagens: gráficos e esquemas gerados por script (matplotlib/PIL), fundo branco, sem material de terceiros.
+Referência de edital: Edital nº 1 – BCB, de 2024 (Cebraspe), Analista do Banco Central; ver verticalizado-bacen.md.
+Normas citadas: CF/1988, Lei 4.595/1964, LC 179/2021, Lei 14.133/2021, Lei 12.527/2011, Lei 13.709/2018.
+
+
+## creditos-basa.txt
+Créditos das imagens — bloco BASA (banco Bancários)
+Todas as 87 imagens (BAN-q<ID>.png) foram geradas por script próprio em Python (matplotlib/Pillow), fundo branco, sem uso de imagens de terceiros.
+Gráficos e tabelas com valores de crédito, atendimentos, funil de vendas e preços usam dados hipotéticos de exercício, identificados como tal no enunciado e/ou no título da imagem; não representam estatísticas oficiais do banco.
+Tabelas de produtos/serviços e de atalhos de teclado resumem características gerais de conhecimento público.
+
+
+## creditos-bb.txt
+Créditos — bloco BB (q37401-q37760)
+Questões autorais produzidas para o BQ do Concurseiro a partir do programa público do edital BB/Cesgranrio 2022/2023 (Agente Comercial).
+Imagens: diagramas/tabelas/gráficos gerados por script (PIL) pelo próprio projeto, fundo branco, sem material de terceiros — sem necessidade de crédito externo.
+Fontes de referência do programa: edital BB Cesgranrio 2022/2023 e normas públicas citadas nas questões (CDC, LGPD, LBI, Lei 9.613/98, LC 105/2001, Resoluções CMN 4.949/2021, 4.860/2020 e 4.893/2021).
+
+
+## creditos-bnb.txt
+Créditos das imagens — bloco BNB (banco Bancários)
+Todas as 87 imagens (BAN-q<ID>.png) foram geradas por script próprio em Python (matplotlib/Pillow), fundo branco, sem uso de imagens de terceiros.
+Gráficos e tabelas com valores de crédito, atendimentos, funil de vendas e preços usam dados hipotéticos de exercício, identificados como tal no enunciado e/ou no título da imagem; não representam estatísticas oficiais do banco.
+Tabelas de produtos/serviços e de atalhos de teclado resumem características gerais de conhecimento público.
+
+
+## creditos-caixa.txt
+Bloco Caixa (q38101-q38460) - creditos e fontes
+Questoes autorais elaboradas para o BQ do Concurseiro a partir do Edital Caixa n. 01/2024/NM (Cesgranrio, Tecnico Bancario Novo) e de normas consolidadas: Lei 14.601/2023 (Bolsa Familia), Lei 14.620/2023 (Minha Casa Minha Vida), Lei 8.036/1990 (FGTS), LC 7/1970 (PIS), Lei 7.998/1990 (seguro-desemprego/abono), CDC (Lei 8.078/1990) e LGPD (Lei 13.709/2018).
+Imagens: diagramas, fluxos e tabelas gerados por script (PIL) pelo proprio projeto, fundo branco, sem uso de imagens de terceiros; nao requerem credito externo.
+Sem valores vigentes de beneficios sociais; apenas regras consolidadas.
+
+
+## creditos-nucleo-banc-atual.txt
+Créditos — bloco núcleo Conhecimentos Bancários + Atualidades (q36286–q36420)
+Questões: elaboração própria para o BQ do Concurseiro, calibradas pelos conteúdos programáticos públicos dos editais BB 2023, Caixa 2024 (01/2024/NM) e Bacen 2024, sem reprodução de questões de prova.
+Imagens (45): diagramas/tabelas gerados por script próprio (PIL), fundo branco, em data/imagens/BAN-q<ID>.png. Sem imagens de terceiros.
+Fontes normativas citadas de forma consolidada: Lei 4.595/1964 (SFN), Lei 6.385/1976 (CVM), LC 105/2001 (sigilo), LC 179/2021 (autonomia do BCB), Lei 9.613/1998 (lavagem de dinheiro), Lei 13.709/2018 (LGPD), Lei 14.181/2021 (superendividamento), Lei 14.478/2022 (ativos virtuais), Lei 14.690/2023 (teto do rotativo).
+
+
+## creditos-nucleo-info-vendas.txt
+Créditos das imagens — núcleo Informática+Vendas (q36421–q36540)
+Todas as imagens foram geradas por script próprio (PIL) a partir do conteúdo das questões; nenhuma imagem externa foi utilizada.
+
+BAN-q36421.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36424.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36428.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36431.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36434.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36437.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36440.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36443.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36446.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36449.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36452.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36456.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36459.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36462.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36465.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36468.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36471.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36474.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36477.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36481.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36484.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36487.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36490.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36493.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36496.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36499.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36501.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36504.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36507.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36510.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36513.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36516.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36519.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36522.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36524.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36526.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36529.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36531.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36534.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36536.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36539.png — diagrama/tabela gerado por script (PIL) para esta questão; sem fonte externa.
+
+
+## creditos-nucleo-matfin-rlm.txt
+Créditos — bloco núcleo Matemática Financeira + RLM (q36136–q36285)
+
+Questões: originais, geradas por script próprio (gerar_nucleo.py) com fórmulas
+calculadas em Python; nenhum enunciado copiado de prova ou material de terceiros.
+Conteúdo programático calibrado pelos editais públicos BB 2023 (Cesgranrio),
+Caixa nº 01/2024/NM (Cesgranrio) e Bacen nº 2/2026 (FGV), apenas como referência
+de tópicos.
+Imagens (50): geradas por script PIL (tabelas/gráficos próprios), sem imagens
+de terceiros; fonte DejaVu Sans (licença livre). Nenhum crédito externo devido.
+
+
+## creditos-nucleo-port-ing.txt
+Créditos das imagens — bloco núcleo Português+Inglês (Bancários)
+Todas as imagens são tabelas/esquemas autorais gerados por script PIL a partir dos dados das próprias questões; nenhum material de terceiros foi utilizado.
+
+BAN-q36001.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36004.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36007.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36010.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36013.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36016.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36019.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36022.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36025.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36027.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36030.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36033.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36036.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36039.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36042.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36045.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36048.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36051.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36054.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36057.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36060.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36063.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36066.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36069.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36072.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36075.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36078.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36081.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36084.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36087.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36090.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36093.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36096.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36099.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36102.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36105.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36108.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36111.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36114.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36117.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36123.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36126.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36129.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36132.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.
+BAN-q36135.png — esquema/tabela autoral gerado por script (PIL) para esta questão; sem fonte externa.

@@ -1,1 +1,4769 @@
-[]
+[
+ {
+  "id": "q37101",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Garantias",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Belém (PA), Lucas atende um produtor de açaí e surge a dúvida: A garantia fidejussória é aquela baseada:",
+  "alternativas": [
+   "na obrigação pessoal de um terceiro, como aval ou fiança",
+   "em um bem imóvel dado em hipoteca",
+   "na posse de um bem móvel empenhado",
+   "na transferência da propriedade ao credor",
+   "no depósito de títulos em custódia"
+  ],
+  "correta": 0,
+  "explicacao": "Aval e fiança são garantias pessoais (fidejussórias); hipoteca e penhor são garantias reais."
+ },
+ {
+  "id": "q37102",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Garantias",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Manaus (AM), Marina atende uma extrativista de castanha-do-pará e surge a dúvida: Na alienação fiduciária de bem móvel, enquanto durar o financiamento:",
+  "alternativas": [
+   "o devedor é proprietário pleno desde a assinatura",
+   "a propriedade resolúvel do bem fica com o credor, e o devedor detém a posse direta",
+   "o bem não pode ser usado pelo devedor",
+   "o credor é obrigado a vender o bem imediatamente",
+   "não há garantia vinculada à operação"
+  ],
+  "correta": 1,
+  "explicacao": "O devedor usa o bem, mas a propriedade fiduciária é do credor até a quitação."
+ },
+ {
+  "id": "q37103",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Garantias",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Porto Velho (RO), Nelson atende um pescador artesanal e surge a dúvida: A hipoteca recai, em regra, sobre:",
+  "alternativas": [
+   "bem móvel entregue ao credor",
+   "salário futuro do devedor",
+   "bem imóvel, que permanece na posse do devedor",
+   "cotas de fundo de investimento",
+   "mercadorias em estoque, com entrega ao banco"
+  ],
+  "correta": 2,
+  "explicacao": "Na hipoteca o imóvel garante a dívida sem transferência de posse ao credor."
+ },
+ {
+  "id": "q37104",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Fundo Garantidor de Créditos",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Rio Branco (AC), Olívia atende uma agricultora familiar e surge a dúvida: O limite ordinário de cobertura do FGC por CPF e por instituição ou conglomerado financeiro é de:",
+  "alternativas": [
+   "R$ 50 mil",
+   "R$ 100 mil",
+   "R$ 500 mil",
+   "R$ 250 mil",
+   "R$ 1 milhão"
+  ],
+  "correta": 3,
+  "explicacao": "O FGC cobre até R$ 250 mil por CPF/CNPJ por instituição ou conglomerado, com teto global de R$ 1 milhão em quatro anos."
+ },
+ {
+  "id": "q37105",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Macapá (AP), Paulo atende um pequeno pecuarista e surge a dúvida: O risco de crédito de uma operação bancária refere-se à possibilidade de:",
+  "alternativas": [
+   "a taxa de juros de mercado variar",
+   "o banco ficar sem caixa para saques imediatos",
+   "falhas de sistemas e processos internos",
+   "o câmbio oscilar desfavoravelmente",
+   "o tomador não honrar o pagamento nas condições pactuadas"
+  ],
+  "correta": 4,
+  "explicacao": "Risco de crédito é o de inadimplência do tomador; os demais são riscos de mercado, liquidez, operacional e cambial."
+ },
+ {
+  "id": "q37106",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Boa Vista (RR), Queila atende uma artesã ribeirinha e surge a dúvida: O risco de liquidez ocorre quando a instituição:",
+  "alternativas": [
+   "não consegue honrar obrigações de curto prazo sem perdas relevantes",
+   "empresta a cliente sem capacidade de pagamento",
+   "sofre ataque cibernético aos seus sistemas",
+   "vende um título abaixo do preço de compra",
+   "paga multa por descumprir uma norma"
+  ],
+  "correta": 0,
+  "explicacao": "Liquidez é a capacidade de cumprir compromissos imediatos; faltar caixa caracteriza esse risco."
+ },
+ {
+  "id": "q37107",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Palmas (TO), Rafael atende um produtor de cacau e surge a dúvida: Na análise de crédito, o cadastro do cliente serve principalmente para:",
+  "alternativas": [
+   "garantir automaticamente a aprovação do empréstimo",
+   "conhecer o cliente, sua renda, patrimônio e histórico, subsidiando a decisão de crédito",
+   "substituir a análise da capacidade de pagamento",
+   "dispensar a formalização do contrato",
+   "impedir qualquer consulta a bureaus de crédito"
+  ],
+  "correta": 1,
+  "explicacao": "Cadastro atualizado é base do conhecimento do cliente (KYC) e da avaliação de risco."
+ },
+ {
+  "id": "q37108",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Santarém (PA), Sônia atende uma comerciante de feira livre e surge a dúvida: O Custo Efetivo Total (CET) de uma operação de crédito deve incluir:",
+  "alternativas": [
+   "apenas a taxa de juros nominal",
+   "somente o valor das parcelas",
+   "juros, tributos, tarifas, seguros e demais encargos da operação",
+   "apenas o IOF incidente",
+   "exclusivamente a tarifa de cadastro"
+  ],
+  "correta": 2,
+  "explicacao": "O CET expressa o custo completo da operação, permitindo comparar propostas."
+ },
+ {
+  "id": "q37109",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito rural",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Marabá (PA), Tiago atende um produtor de açaí e surge a dúvida: O crédito rural tem como finalidade principal:",
+  "alternativas": [
+   "financiar apenas a compra de imóveis urbanos",
+   "substituir o capital de giro do comércio varejista",
+   "pagar despesas pessoais sem vínculo produtivo",
+   "financiar atividades agropecuárias e afins, como custeio, investimento e comercialização",
+   "financiar exclusivamente exportações de minério"
+  ],
+  "correta": 3,
+  "explicacao": "Custeio, investimento, comercialização e industrialização da produção são modalidades típicas do crédito rural."
+ },
+ {
+  "id": "q37110",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito rural",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Cuiabá (MT), Ana atende uma extrativista de castanha-do-pará e surge a dúvida: O Pronaf é um programa voltado ao financiamento de:",
+  "alternativas": [
+   "grandes empresas de mineração",
+   "companhias aéreas regionais",
+   "bancos de investimento estrangeiros",
+   "construtoras de shopping centers",
+   "agricultores familiares e empreendedores familiares rurais"
+  ],
+  "correta": 4,
+  "explicacao": "O Programa Nacional de Fortalecimento da Agricultura Familiar apoia a produção familiar com condições diferenciadas."
+ },
+ {
+  "id": "q37111",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Prevenção à lavagem de dinheiro",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Belém (PA), Bruno atende um pescador artesanal e surge a dúvida: A Lei nº 9.613/1998 trata do crime de:",
+  "alternativas": [
+   "lavagem de dinheiro e da prevenção ao uso do sistema financeiro para ocultar bens ilícitos",
+   "sonegação de imposto de renda de pessoa física",
+   "emissão de cheque sem fundos",
+   "concorrência desleal entre bancos",
+   "falência de instituições financeiras"
+  ],
+  "correta": 0,
+  "explicacao": "A lei tipifica a lavagem de dinheiro e impõe deveres de identificação e comunicação às instituições."
+ },
+ {
+  "id": "q37112",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Prevenção à lavagem de dinheiro",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Manaus (AM), Carla atende uma agricultora familiar e surge a dúvida: Conhecer o cliente (KYC) e monitorar operações atípicas são práticas de:",
+  "alternativas": [
+   "marketing de relacionamento",
+   "prevenção à lavagem de dinheiro e ao financiamento do terrorismo",
+   "gestão de filas na agência",
+   "auditoria de qualidade do atendimento",
+   "segmentação comercial de clientes"
+  ],
+  "correta": 1,
+  "explicacao": "Identificação, cadastro e monitoramento são pilares da PLD/FT nas instituições financeiras."
+ },
+ {
+  "id": "q37113",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Sigilo bancário",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Porto Velho (RO), Diego atende um pequeno pecuarista e surge a dúvida: O sigilo bancário, previsto na Lei Complementar nº 105/2001, significa que:",
+  "alternativas": [
+   "nenhuma autoridade pode jamais acessar dados bancários",
+   "o cliente não pode consultar o próprio extrato",
+   "as instituições devem guardar sigilo sobre operações e serviços prestados aos clientes, com exceções legais",
+   "os bancos devem publicar os saldos dos clientes",
+   "o sigilo vale apenas para contas de poupança"
+  ],
+  "correta": 2,
+  "explicacao": "O sigilo protege o cliente, mas a lei prevê hipóteses de quebra por ordem judicial e órgãos competentes."
+ },
+ {
+  "id": "q37114",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Direitos do consumidor",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Rio Branco (AC), Elisa atende uma artesã ribeirinha e surge a dúvida: Pelo Código de Defesa do Consumidor, a venda casada — condicionar um produto à compra de outro sem justificativa — é:",
+  "alternativas": [
+   "permitida se o cliente for antigo",
+   "obrigatória em operações de crédito",
+   "permitida apenas para pessoa jurídica",
+   "prática abusiva, proibida",
+   "livre quando há meta comercial"
+  ],
+  "correta": 3,
+  "explicacao": "O CDC veda condicionar o fornecimento de produto ou serviço a outro sem justa causa."
+ },
+ {
+  "id": "q37115",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Canais de atendimento",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Macapá (AP), Fábio atende um produtor de cacau e surge a dúvida: Correspondentes bancários são empresas contratadas para:",
+  "alternativas": [
+   "emitir moeda em nome do BCB",
+   "fiscalizar outras instituições financeiras",
+   "julgar reclamações de consumidores",
+   "definir a taxa Selic",
+   "prestar serviços bancários em nome da instituição, como recebimentos e pagamentos"
+  ],
+  "correta": 4,
+  "explicacao": "Correspondentes ampliam a capilaridade, atuando por conta e ordem da instituição contratante."
+ },
+ {
+  "id": "q37116",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Open Finance",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Boa Vista (RR), Gisele atende uma comerciante de feira livre e surge a dúvida: O Open Finance (sistema financeiro aberto) permite, com consentimento do cliente:",
+  "alternativas": [
+   "compartilhar dados e serviços entre instituições financeiras participantes",
+   "que qualquer empresa acesse dados sem autorização",
+   "eliminar a necessidade de senhas e autenticação",
+   "transferir a conta automaticamente para outro banco",
+   "publicar o extrato do cliente em rede social"
+  ],
+  "correta": 0,
+  "explicacao": "O compartilhamento depende de consentimento expresso e pode ser revogado pelo cliente."
+ },
+ {
+  "id": "q37117",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Taxas de juros",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Palmas (TO), Heitor atende um produtor de açaí e surge a dúvida: A taxa Selic meta é definida:",
+  "alternativas": [
+   "pelo Conselho Monetário Nacional, diariamente",
+   "pelo Comitê de Política Monetária (Copom) do Banco Central",
+   "pela Comissão de Valores Mobiliários",
+   "pelos bancos comerciais em reunião mensal",
+   "pelo Congresso Nacional, a cada ano"
+  ],
+  "correta": 1,
+  "explicacao": "O Copom define a meta da Selic, referência básica da política monetária."
+ },
+ {
+  "id": "q37118",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Taxas de juros",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Santarém (PA), Iara atende uma extrativista de castanha-do-pará e surge a dúvida: O CDI é uma taxa de referência associada a:",
+  "alternativas": [
+   "financiamentos habitacionais subsidiados",
+   "remuneração obrigatória da poupança",
+   "operações de empréstimo entre instituições financeiras",
+   "tarifas de conta corrente",
+   "multas por atraso no cartão"
+  ],
+  "correta": 2,
+  "explicacao": "O CDI reflete operações interbancárias e serve de referência para muitos investimentos de renda fixa."
+ },
+ {
+  "id": "q37119",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Cartões",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Marabá (PA), João atende um pescador artesanal e surge a dúvida: No cartão de crédito, pagar apenas o valor mínimo da fatura implica:",
+  "alternativas": [
+   "quitar integralmente a dívida sem encargos",
+   "cancelar automaticamente o cartão",
+   "transformar o saldo em empréstimo sem juros",
+   "financiar o saldo restante com incidência de juros do crédito rotativo",
+   "receber desconto sobre o saldo devedor"
+  ],
+  "correta": 3,
+  "explicacao": "O saldo não pago entra no rotativo, que tem juros elevados; o mínimo não quita a fatura."
+ },
+ {
+  "id": "q37120",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Conta corrente",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Cuiabá (MT), Karina atende uma agricultora familiar e surge a dúvida: A conta-salário destina-se a:",
+  "alternativas": [
+   "aplicar em ações com isenção de corretagem",
+   "movimentar recursos de empresa exportadora",
+   "guardar valores sem identificação do titular",
+   "substituir a conta de poupança em todos os casos",
+   "receber salários e proventos, sem cobrança de tarifa pela manutenção básica prevista em norma"
+  ],
+  "correta": 4,
+  "explicacao": "A conta-salário recebe a remuneração do trabalhador e tem serviços essenciais sem tarifa."
+ },
+ {
+  "id": "q37121",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Seguros",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Belém (PA), Lucas atende um pequeno pecuarista e surge a dúvida: Em um seguro, o prêmio é:",
+  "alternativas": [
+   "o valor pago pelo segurado à seguradora pela cobertura contratada",
+   "a indenização paga em caso de sinistro",
+   "a multa por atraso no pagamento",
+   "o valor máximo da cobertura",
+   "a comissão do corretor, necessariamente"
+  ],
+  "correta": 0,
+  "explicacao": "Prêmio é o preço do seguro; indenização é o que a seguradora paga no sinistro coberto."
+ },
+ {
+  "id": "q37122",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Previdência",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Manaus (AM), Marina atende uma artesã ribeirinha e surge a dúvida: Planos de previdência complementar têm como objetivo principal:",
+  "alternativas": [
+   "substituir o seguro de automóvel",
+   "acumular recursos para complementar a renda futura, especialmente na aposentadoria",
+   "garantir crédito imediato sem análise",
+   "pagar contas de consumo mensalmente",
+   "financiar a compra de mercadorias"
+  ],
+  "correta": 1,
+  "explicacao": "Previdência complementar é poupança de longo prazo para renda futura."
+ },
+ {
+  "id": "q37123",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Mercado de capitais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Porto Velho (RO), Nelson atende um produtor de cacau e surge a dúvida: Uma debênture é um título de dívida emitido por:",
+  "alternativas": [
+   "banco central para controlar a liquidez",
+   "pessoa física para financiar consumo",
+   "companhia (empresa) para captar recursos de investidores",
+   "prefeitura para pagar fornecedores",
+   "cooperativa de crédito para seus sócios, apenas"
+  ],
+  "correta": 2,
+  "explicacao": "Debêntures são valores mobiliários de dívida emitidos por sociedades por ações."
+ },
+ {
+  "id": "q37124",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Mercado de capitais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Rio Branco (AC), Olívia atende uma comerciante de feira livre e surge a dúvida: Quem compra uma ação de uma companhia torna-se:",
+  "alternativas": [
+   "credor com juros garantidos",
+   "fiador das dívidas da empresa",
+   "cliente preferencial dos produtos",
+   "sócio, detentor de fração do capital social, sujeito a ganhos e perdas",
+   "funcionário com vínculo empregatício"
+  ],
+  "correta": 3,
+  "explicacao": "Ação é participação societária; não há promessa de retorno."
+ },
+ {
+  "id": "q37125",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Câmbio",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Macapá (AP), Paulo atende um produtor de açaí e surge a dúvida: No mercado de câmbio, a taxa de câmbio expressa:",
+  "alternativas": [
+   "a tarifa cobrada por transferências internacionais",
+   "o imposto sobre importações",
+   "a taxa de juros de empréstimos externos",
+   "o limite de compra no exterior",
+   "o preço de uma moeda estrangeira em termos da moeda nacional (ou vice-versa)"
+  ],
+  "correta": 4,
+  "explicacao": "A cotação indica quantas unidades de uma moeda equivalem a outra."
+ },
+ {
+  "id": "q37126",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Sistema Financeiro Nacional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Boa Vista (RR), Queila atende uma extrativista de castanha-do-pará e surge a dúvida: Qual órgão é a autoridade monetária responsável por executar a política monetária e supervisionar instituições financeiras no Brasil?",
+  "alternativas": [
+   "Banco Central do Brasil (BCB)",
+   "Conselho Monetário Nacional (CMN)",
+   "Comissão de Valores Mobiliários (CVM)",
+   "Superintendência de Seguros Privados (SUSEP)",
+   "Banco Nacional de Desenvolvimento Econômico e Social (BNDES)"
+  ],
+  "correta": 0,
+  "explicacao": "O BCB executa a política monetária, emite moeda e supervisiona bancos; o CMN formula diretrizes."
+ },
+ {
+  "id": "q37127",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Sistema Financeiro Nacional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Palmas (TO), Rafael atende um pescador artesanal e surge a dúvida: Qual é a função principal do Conselho Monetário Nacional (CMN)?",
+  "alternativas": [
+   "Fiscalizar corretoras de valores mobiliários",
+   "Formular as diretrizes da política monetária, creditícia e cambial",
+   "Emitir cédulas e moedas em circulação",
+   "Administrar o Fundo Garantidor de Créditos",
+   "Operar diretamente contas correntes do público"
+  ],
+  "correta": 1,
+  "explicacao": "O CMN é órgão normativo de cúpula do SFN; a execução cabe sobretudo ao BCB."
+ },
+ {
+  "id": "q37128",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Sistema Financeiro Nacional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Santarém (PA), Sônia atende uma agricultora familiar e surge a dúvida: A Comissão de Valores Mobiliários (CVM) regula e fiscaliza principalmente:",
+  "alternativas": [
+   "o mercado de seguros e previdência aberta",
+   "as cooperativas de crédito rural",
+   "o mercado de valores mobiliários, como ações e debêntures",
+   "o sistema de pagamentos instantâneos",
+   "as contas de poupança"
+  ],
+  "correta": 2,
+  "explicacao": "A CVM disciplina o mercado de capitais; seguros/previdência aberta são da SUSEP."
+ },
+ {
+  "id": "q37129",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Sistema Financeiro Nacional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Marabá (PA), Tiago atende um pequeno pecuarista e surge a dúvida: A SUSEP é a autarquia responsável por supervisionar:",
+  "alternativas": [
+   "bancos comerciais e de desenvolvimento",
+   "fundos de pensão fechados",
+   "bolsas de valores",
+   "seguros, previdência complementar aberta e capitalização",
+   "instituições de pagamento"
+  ],
+  "correta": 3,
+  "explicacao": "Seguros e previdência aberta ficam com a SUSEP; previdência fechada, com a Previc."
+ },
+ {
+  "id": "q37130",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Meios de pagamento",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Cuiabá (MT), Ana atende uma artesã ribeirinha e surge a dúvida: Sobre o Pix, é correto afirmar que ele:",
+  "alternativas": [
+   "só funciona em dias úteis, no horário bancário",
+   "exige talão de cheques para ser utilizado",
+   "é um tipo de cartão de crédito internacional",
+   "só pode ser usado entre pessoas jurídicas",
+   "permite transferências e pagamentos instantâneos, 24 horas por dia, todos os dias"
+  ],
+  "correta": 4,
+  "explicacao": "O Pix, criado pelo BCB, funciona em tempo real, inclusive fins de semana e feriados."
+ },
+ {
+  "id": "q37131",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Meios de pagamento",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Belém (PA), Bruno atende um produtor de cacau e surge a dúvida: A TED (Transferência Eletrônica Disponível) caracteriza-se por:",
+  "alternativas": [
+   "creditar o valor na conta de destino no mesmo dia útil, se feita dentro do horário limite",
+   "levar dois dias úteis para compensar, sempre",
+   "ser exclusiva para pagamento de tributos",
+   "não permitir transferência entre bancos diferentes",
+   "exigir saque em espécie na agência de destino"
+  ],
+  "correta": 0,
+  "explicacao": "A TED é transferência interbancária com crédito no mesmo dia útil dentro do horário estabelecido."
+ },
+ {
+  "id": "q37132",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Produtos de captação",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Manaus (AM), Carla atende uma comerciante de feira livre e surge a dúvida: Na caderneta de poupança de pessoa física, a remuneração é creditada:",
+  "alternativas": [
+   "todos os dias, proporcionalmente",
+   "na data de aniversário mensal do depósito",
+   "apenas no encerramento da conta",
+   "somente após cinco anos de aplicação",
+   "semestralmente, em junho e dezembro"
+  ],
+  "correta": 1,
+  "explicacao": "A poupança rende por período mensal completo, creditado no aniversário do depósito."
+ },
+ {
+  "id": "q37133",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Produtos de captação",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Porto Velho (RO), Diego atende um produtor de açaí e surge a dúvida: Um CDB (Certificado de Depósito Bancário) representa:",
+  "alternativas": [
+   "uma ação da instituição financeira",
+   "um empréstimo tomado pelo cliente junto ao banco",
+   "um título de renda fixa emitido por banco para captar recursos do investidor",
+   "uma cota de fundo de investimento imobiliário",
+   "um seguro de vida com cobertura por morte"
+  ],
+  "correta": 2,
+  "explicacao": "No CDB o investidor empresta ao banco e recebe remuneração pactuada; há cobertura do FGC nos limites legais."
+ },
+ {
+  "id": "q37134",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Produtos de captação",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Rio Branco (AC), Elisa atende uma extrativista de castanha-do-pará e surge a dúvida: LCI e LCA diferenciam-se principalmente porque os recursos captados são direcionados, respectivamente, a:",
+  "alternativas": [
+   "crédito consignado e cartão de crédito",
+   "financiamento de veículos e de eletrodomésticos",
+   "comércio exterior e turismo",
+   "crédito imobiliário e crédito do agronegócio",
+   "microcrédito e crédito estudantil"
+  ],
+  "correta": 3,
+  "explicacao": "LCI lastreia-se em crédito imobiliário e LCA em crédito do agronegócio; para pessoa física, o rendimento é isento de IR."
+ },
+ {
+  "id": "q37135",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Investimentos",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Macapá (AP), Fábio atende um pescador artesanal e surge a dúvida: Em um fundo de investimento, o cotista:",
+  "alternativas": [
+   "tem rentabilidade garantida pelo administrador",
+   "é credor com garantia do FGC sobre as cotas",
+   "pode escolher individualmente cada ativo da carteira",
+   "recebe juros fixos mensais obrigatórios",
+   "detém cotas e compartilha ganhos e perdas da carteira, sem garantia de rentabilidade"
+  ],
+  "correta": 4,
+  "explicacao": "Fundos reúnem recursos de vários cotistas; o resultado varia conforme a carteira e não é coberto pelo FGC."
+ },
+ {
+  "id": "q37136",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Investimentos",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Boa Vista (RR), Gisele atende uma agricultora familiar e surge a dúvida: O Tesouro Direto permite ao investidor pessoa física:",
+  "alternativas": [
+   "comprar títulos públicos federais pela internet",
+   "comprar ações de empresas estatais sem corretora",
+   "emitir debêntures em nome próprio",
+   "tomar empréstimo do Tesouro Nacional",
+   "operar câmbio sem instituição financeira"
+  ],
+  "correta": 0,
+  "explicacao": "Pelo Tesouro Direto compram-se títulos da dívida pública federal, com diferentes prazos e indexadores."
+ },
+ {
+  "id": "q37137",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "FNO",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No contexto de crédito para a safra de açaí, em Boa Vista (RR), considere: Os fundos constitucionais de financiamento foram previstos na Constituição de 1988 e regulamentados, entre outras, pela Lei nº 7.827/1989. O fundo voltado à Região Norte é o:",
+  "alternativas": [
+   "Fundo Constitucional de Financiamento do Nordeste (FNE)",
+   "Fundo Constitucional de Financiamento do Norte (FNO)",
+   "Fundo Constitucional de Financiamento do Centro-Oeste (FCO)",
+   "Fundo de Amparo ao Trabalhador (FAT)",
+   "Fundo Garantidor de Créditos (FGC)"
+  ],
+  "correta": 1,
+  "explicacao": "O FNO financia o desenvolvimento da Região Norte; FNE e FCO atendem Nordeste e Centro-Oeste."
+ },
+ {
+  "id": "q37138",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "FNO",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No contexto de financiamento de um barco de pesca, em Palmas (TO), considere: Na repartição constitucional dos recursos dos fundos de financiamento, a parcela destinada ao FNO corresponde a:",
+  "alternativas": [
+   "1,8% da arrecadação do IR e do IPI",
+   "3% da arrecadação do ICMS",
+   "0,6% da arrecadação do IR e do IPI",
+   "0,6% da arrecadação do ISS",
+   "5% da arrecadação do IR e do IPI"
+  ],
+  "correta": 2,
+  "explicacao": "Dos 3% do IR/IPI, 1,8% vão ao FNE e 0,6% a cada um de FNO e FCO."
+ },
+ {
+  "id": "q37139",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Banco da Amazônia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No contexto de capital de giro para uma cooperativa extrativista, em Santarém (PA), considere: O Banco da Amazônia S.A. é uma instituição financeira federal cuja atuação se volta principalmente a:",
+  "alternativas": [
+   "fiscalizar o mercado de valores mobiliários",
+   "emitir a moeda nacional",
+   "regular o setor de seguros",
+   "promover o desenvolvimento sustentável da Amazônia Legal",
+   "administrar a dívida pública federal"
+  ],
+  "correta": 3,
+  "explicacao": "Banco de desenvolvimento regional, o BASA financia atividades produtivas na Amazônia Legal."
+ },
+ {
+  "id": "q37140",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Banco da Amazônia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No contexto de crédito para recuperação de pastagem, em Marabá (PA), considere: A sede do Banco da Amazônia fica em:",
+  "alternativas": [
+   "Manaus, no Amazonas",
+   "Brasília, no Distrito Federal",
+   "Porto Velho, em Rondônia",
+   "Palmas, no Tocantins",
+   "Belém, no Pará"
+  ],
+  "correta": 4,
+  "explicacao": "A matriz do BASA está localizada em Belém (PA)."
+ },
+ {
+  "id": "q37141",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Amazônia Legal",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No contexto de financiamento de uma casa de farinha, em Cuiabá (MT), considere: A Amazônia Legal é composta por quantos estados brasileiros?",
+  "alternativas": [
+   "Nove estados",
+   "Sete estados",
+   "Cinco estados",
+   "Dez estados",
+   "Doze estados"
+  ],
+  "correta": 0,
+  "explicacao": "São Acre, Amapá, Amazonas, Maranhão, Mato Grosso, Pará, Rondônia, Roraima e Tocantins."
+ },
+ {
+  "id": "q37142",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Amazônia Legal",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No contexto de crédito para a safra de açaí, em Belém (PA), considere: Qual destes estados NÃO integra a Amazônia Legal?",
+  "alternativas": [
+   "Acre",
+   "Goiás",
+   "Amapá",
+   "Tocantins",
+   "Rondônia"
+  ],
+  "correta": 1,
+  "explicacao": "Goiás está no Centro-Oeste e não faz parte da Amazônia Legal; os demais integram a região."
+ },
+ {
+  "id": "q37143",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito rural e fomento",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No contexto de financiamento de um barco de pesca, em Manaus (AM), considere: Ao financiar o manejo florestal sustentável e a bioeconomia, um banco de desenvolvimento regional busca:",
+  "alternativas": [
+   "estimular o desmatamento para ampliar pastagens",
+   "substituir a fiscalização ambiental",
+   "gerar renda mantendo a floresta em pé e respeitando normas ambientais",
+   "financiar atividades sem licenciamento quando exigido",
+   "priorizar apenas grandes empreendimentos urbanos"
+  ],
+  "correta": 2,
+  "explicacao": "Fomento sustentável concilia produção, conservação e conformidade socioambiental."
+ },
+ {
+  "id": "q37144",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito rural e fomento",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No contexto de capital de giro para uma cooperativa extrativista, em Porto Velho (RO), considere: Para um produtor de açaí que precisa de recursos antes da colheita para mão de obra e insumos, a modalidade de crédito rural mais adequada é:",
+  "alternativas": [
+   "investimento em imóvel urbano",
+   "financiamento de veículo de passeio",
+   "crédito consignado em folha",
+   "custeio",
+   "capitalização programada"
+  ],
+  "correta": 3,
+  "explicacao": "Custeio financia despesas do ciclo produtivo, como insumos e serviços da safra."
+ },
+ {
+  "id": "q37145",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito rural e fomento",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No contexto de crédito para recuperação de pastagem, em Rio Branco (AC), considere: A compra de uma máquina de beneficiamento de castanha, com pagamento em vários anos, enquadra-se tipicamente como crédito rural de:",
+  "alternativas": [
+   "custeio de safra",
+   "comercialização imediata",
+   "desconto de duplicatas",
+   "cheque especial",
+   "investimento"
+  ],
+  "correta": 4,
+  "explicacao": "Investimento financia bens e melhorias de uso duradouro na atividade produtiva."
+ },
+ {
+  "id": "q37146",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Socioambiental",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No contexto de financiamento de uma casa de farinha, em Macapá (AP), considere: A análise socioambiental em operações de crédito de um banco de desenvolvimento serve para:",
+  "alternativas": [
+   "identificar riscos e impactos ambientais e sociais e exigir conformidade legal",
+   "dispensar garantias em qualquer operação",
+   "substituir a análise de capacidade de pagamento",
+   "aprovar projetos sem documentação",
+   "fixar a taxa de juros do mercado"
+  ],
+  "correta": 0,
+  "explicacao": "Risco socioambiental integra a decisão de crédito, sem substituir as demais análises."
+ },
+ {
+  "id": "q37147",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Banco da Amazônia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No contexto de crédito para a safra de açaí, em Boa Vista (RR), considere: Como agente financeiro do FNO, o Banco da Amazônia:",
+  "alternativas": [
+   "define sozinho a Constituição Federal",
+   "aplica os recursos do fundo em financiamentos a atividades produtivas da região",
+   "arrecada o imposto de renda nacional",
+   "fiscaliza as bolsas de valores",
+   "emite títulos da dívida pública"
+  ],
+  "correta": 1,
+  "explicacao": "O BASA operacionaliza o FNO concedendo crédito conforme as diretrizes do fundo."
+ },
+ {
+  "id": "q37148",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito rural e fomento",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No contexto de financiamento de um barco de pesca, em Palmas (TO), considere: A sazonalidade da renda de produtores rurais recomenda, no desenho do financiamento:",
+  "alternativas": [
+   "parcelas iguais sem considerar a colheita",
+   "vencimento único antes da produção",
+   "prazos e parcelas compatíveis com o ciclo da safra e o fluxo de caixa",
+   "pagamento apenas em espécie na agência",
+   "ausência de contrato formal"
+  ],
+  "correta": 2,
+  "explicacao": "Adequar o cronograma ao ciclo produtivo reduz inadimplência e risco."
+ },
+ {
+  "id": "q37149",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Amazônia Legal",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No contexto de capital de giro para uma cooperativa extrativista, em Santarém (PA), considere: Atividades típicas financiáveis na Amazônia Legal incluem:",
+  "alternativas": [
+   "apenas indústria automobilística",
+   "somente mineração sem licenciamento",
+   "exclusivamente comércio de importados",
+   "agricultura familiar, extrativismo sustentável, pesca e agroindústria regional",
+   "apenas serviços financeiros digitais"
+  ],
+  "correta": 3,
+  "explicacao": "A vocação regional combina produção rural, extrativismo, pesca e beneficiamento local."
+ },
+ {
+  "id": "q37150",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Socioambiental",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No contexto de crédito para recuperação de pastagem, em Marabá (PA), considere: O extrativismo sustentável, como a coleta de castanha-do-pará, caracteriza-se por:",
+  "alternativas": [
+   "derrubar a floresta para plantar monocultura",
+   "queimar a área após cada coleta",
+   "explorar sem qualquer limite ou manejo",
+   "substituir espécies nativas por exóticas",
+   "retirar produtos da floresta sem destruí-la, mantendo sua capacidade de regeneração"
+  ],
+  "correta": 4,
+  "explicacao": "Coleta manejada de produtos florestais não madeireiros preserva a floresta em pé."
+ },
+ {
+  "id": "q37151",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem mostra, em dados hipotéticos de exercício, a distribuição de crédito de uma agência do BASA em Porto Velho (RO) (em R$ mil). Qual setor recebeu o maior valor?",
+  "alternativas": [
+   "Pesca",
+   "Agricultura familiar",
+   "Extrativismo",
+   "Agroindústria",
+   "Comércio local"
+  ],
+  "correta": 0,
+  "explicacao": "Pelo gráfico, o maior valor é o de Pesca, com R$ 57 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37151.png"
+ },
+ {
+  "id": "q37152",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem mostra, em dados hipotéticos de exercício, valores de crédito por setor numa agência do BASA em Rio Branco (AC) (em R$ mil). Qual o total concedido aos cinco setores?",
+  "alternativas": [
+   "R$ 180 mil",
+   "R$ 200 mil",
+   "R$ 220 mil",
+   "R$ 160 mil",
+   "R$ 250 mil"
+  ],
+  "correta": 1,
+  "explicacao": "Somando os setores: 38 + 51 + 24 + 37 + 50 = 200, ou seja, R$ 200 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37152.png"
+ },
+ {
+  "id": "q37153",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a imagem com dados hipotéticos de crédito por setor em Macapá (AP) (em R$ mil), no âmbito do BASA. Qual a diferença entre o maior e o menor valor?",
+  "alternativas": [
+   "R$ 24 mil",
+   "R$ 30 mil",
+   "R$ 27 mil",
+   "R$ 22 mil",
+   "R$ 34 mil"
+  ],
+  "correta": 2,
+  "explicacao": "Maior valor = R$ 58 mil; menor = R$ 31 mil. Diferença = R$ 27 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37153.png"
+ },
+ {
+  "id": "q37154",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Observe a imagem de dados hipotéticos de crédito por setor de uma agência do BASA em Boa Vista (RR) (em R$ mil). Qual setor recebeu o menor valor?",
+  "alternativas": [
+   "Agricultura familiar",
+   "Extrativismo",
+   "Pesca",
+   "Comércio local",
+   "Agroindústria"
+  ],
+  "correta": 3,
+  "explicacao": "Pelo gráfico, o menor valor é o de Comércio local, com R$ 24 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37154.png"
+ },
+ {
+  "id": "q37155",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem mostra, em dados hipotéticos de exercício, a distribuição de crédito de uma agência do BASA em Palmas (TO) (em R$ mil). Qual setor recebeu o maior valor?",
+  "alternativas": [
+   "Extrativismo",
+   "Pesca",
+   "Agroindústria",
+   "Comércio local",
+   "Agricultura familiar"
+  ],
+  "correta": 4,
+  "explicacao": "Pelo gráfico, o maior valor é o de Agricultura familiar, com R$ 59 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37155.png"
+ },
+ {
+  "id": "q37156",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem mostra, em dados hipotéticos de exercício, valores de crédito por setor numa agência do BASA em Santarém (PA) (em R$ mil). Qual o total concedido aos cinco setores?",
+  "alternativas": [
+   "R$ 180 mil",
+   "R$ 162 mil",
+   "R$ 198 mil",
+   "R$ 144 mil",
+   "R$ 225 mil"
+  ],
+  "correta": 0,
+  "explicacao": "Somando os setores: 26 + 39 + 52 + 25 + 38 = 180, ou seja, R$ 180 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37156.png"
+ },
+ {
+  "id": "q37157",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a imagem com dados hipotéticos de crédito por setor em Marabá (PA) (em R$ mil), no âmbito do BASA. Qual a diferença entre o maior e o menor valor?",
+  "alternativas": [
+   "R$ 24 mil",
+   "R$ 27 mil",
+   "R$ 30 mil",
+   "R$ 22 mil",
+   "R$ 34 mil"
+  ],
+  "correta": 1,
+  "explicacao": "Maior valor = R$ 59 mil; menor = R$ 32 mil. Diferença = R$ 27 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37157.png"
+ },
+ {
+  "id": "q37158",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Observe a imagem de dados hipotéticos de crédito por setor de uma agência do BASA em Cuiabá (MT) (em R$ mil). Qual setor recebeu o menor valor?",
+  "alternativas": [
+   "Agricultura familiar",
+   "Extrativismo",
+   "Pesca",
+   "Agroindústria",
+   "Comércio local"
+  ],
+  "correta": 2,
+  "explicacao": "Pelo gráfico, o menor valor é o de Pesca, com R$ 26 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37158.png"
+ },
+ {
+  "id": "q37159",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem mostra, em dados hipotéticos de exercício, a distribuição de crédito de uma agência do BASA em Belém (PA) (em R$ mil). Qual setor recebeu o maior valor?",
+  "alternativas": [
+   "Agricultura familiar",
+   "Extrativismo",
+   "Pesca",
+   "Comércio local",
+   "Agroindústria"
+  ],
+  "correta": 3,
+  "explicacao": "Pelo gráfico, o maior valor é o de Comércio local, com R$ 59 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37159.png"
+ },
+ {
+  "id": "q37160",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem mostra, em dados hipotéticos de exercício, valores de crédito por setor numa agência do BASA em Manaus (AM) (em R$ mil). Qual o total concedido aos cinco setores?",
+  "alternativas": [
+   "R$ 180 mil",
+   "R$ 220 mil",
+   "R$ 160 mil",
+   "R$ 250 mil",
+   "R$ 200 mil"
+  ],
+  "correta": 4,
+  "explicacao": "Somando os setores: 54 + 27 + 40 + 53 + 26 = 200, ou seja, R$ 200 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37160.png"
+ },
+ {
+  "id": "q37161",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a uma comerciante de feira livre numa agência do BASA em Santarém (PA). Qual produto ou serviço corresponde à característica 'depósitos com rendimento no aniversário mensal'?",
+  "alternativas": [
+   "Poupança",
+   "CDB",
+   "LCI",
+   "LCA",
+   "Pix"
+  ],
+  "correta": 0,
+  "explicacao": "Na tabela, 'depósitos com rendimento no aniversário mensal' é a característica de Poupança.",
+  "imagem": "imagens/BAN-q37161.png"
+ },
+ {
+  "id": "q37162",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a um produtor de açaí numa agência do BASA em Marabá (PA). Qual produto ou serviço corresponde à característica 'lastro em crédito imobiliário'?",
+  "alternativas": [
+   "CDB",
+   "LCI",
+   "LCA",
+   "Pix",
+   "TED"
+  ],
+  "correta": 1,
+  "explicacao": "Na tabela, 'lastro em crédito imobiliário' é a característica de LCI.",
+  "imagem": "imagens/BAN-q37162.png"
+ },
+ {
+  "id": "q37163",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a uma extrativista de castanha-do-pará numa agência do BASA em Cuiabá (MT). Qual produto ou serviço corresponde à característica 'transferência instantânea, 24 horas por dia'?",
+  "alternativas": [
+   "LCI",
+   "LCA",
+   "Pix",
+   "TED",
+   "Cartão de crédito"
+  ],
+  "correta": 2,
+  "explicacao": "Na tabela, 'transferência instantânea, 24 horas por dia' é a característica de Pix.",
+  "imagem": "imagens/BAN-q37163.png"
+ },
+ {
+  "id": "q37164",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a um pescador artesanal numa agência do BASA em Belém (PA). Qual produto ou serviço corresponde à característica 'pagamento posterior, com fatura mensal'?",
+  "alternativas": [
+   "LCA",
+   "Pix",
+   "TED",
+   "Cartão de crédito",
+   "Seguro"
+  ],
+  "correta": 3,
+  "explicacao": "Na tabela, 'pagamento posterior, com fatura mensal' é a característica de Cartão de crédito.",
+  "imagem": "imagens/BAN-q37164.png"
+ },
+ {
+  "id": "q37165",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a uma agricultora familiar numa agência do BASA em Manaus (AM). Qual produto ou serviço corresponde à característica 'depósitos com rendimento no aniversário mensal'?",
+  "alternativas": [
+   "Pix",
+   "TED",
+   "Cartão de crédito",
+   "Seguro",
+   "Poupança"
+  ],
+  "correta": 4,
+  "explicacao": "Na tabela, 'depósitos com rendimento no aniversário mensal' é a característica de Poupança.",
+  "imagem": "imagens/BAN-q37165.png"
+ },
+ {
+  "id": "q37166",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a um pequeno pecuarista numa agência do BASA em Porto Velho (RO). Qual produto ou serviço corresponde à característica 'transferência interbancária no mesmo dia útil'?",
+  "alternativas": [
+   "TED",
+   "Cartão de crédito",
+   "Seguro",
+   "Poupança",
+   "CDB"
+  ],
+  "correta": 0,
+  "explicacao": "Na tabela, 'transferência interbancária no mesmo dia útil' é a característica de TED.",
+  "imagem": "imagens/BAN-q37166.png"
+ },
+ {
+  "id": "q37167",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a uma artesã ribeirinha numa agência do BASA em Rio Branco (AC). Qual produto ou serviço corresponde à característica 'cobertura contra riscos mediante prêmio'?",
+  "alternativas": [
+   "Cartão de crédito",
+   "Seguro",
+   "Poupança",
+   "CDB",
+   "LCI"
+  ],
+  "correta": 1,
+  "explicacao": "Na tabela, 'cobertura contra riscos mediante prêmio' é a característica de Seguro.",
+  "imagem": "imagens/BAN-q37167.png"
+ },
+ {
+  "id": "q37168",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a um produtor de cacau numa agência do BASA em Macapá (AP). Qual produto ou serviço corresponde à característica 'título de renda fixa emitido por banco'?",
+  "alternativas": [
+   "Seguro",
+   "Poupança",
+   "CDB",
+   "LCI",
+   "LCA"
+  ],
+  "correta": 2,
+  "explicacao": "Na tabela, 'título de renda fixa emitido por banco' é a característica de CDB.",
+  "imagem": "imagens/BAN-q37168.png"
+ },
+ {
+  "id": "q37169",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a uma comerciante de feira livre numa agência do BASA em Boa Vista (RR). Qual produto ou serviço corresponde à característica 'lastro em crédito do agronegócio'?",
+  "alternativas": [
+   "Poupança",
+   "CDB",
+   "LCI",
+   "LCA",
+   "Pix"
+  ],
+  "correta": 3,
+  "explicacao": "Na tabela, 'lastro em crédito do agronegócio' é a característica de LCA.",
+  "imagem": "imagens/BAN-q37169.png"
+ },
+ {
+  "id": "q37170",
+  "materia": "Conhecimentos Bancários e o BASA",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a um produtor de açaí numa agência do BASA em Palmas (TO). Qual produto ou serviço corresponde à característica 'transferência interbancária no mesmo dia útil'?",
+  "alternativas": [
+   "CDB",
+   "LCI",
+   "LCA",
+   "Pix",
+   "TED"
+  ],
+  "correta": 4,
+  "explicacao": "Na tabela, 'transferência interbancária no mesmo dia útil' é a característica de TED.",
+  "imagem": "imagens/BAN-q37170.png"
+ },
+ {
+  "id": "q37171",
+  "materia": "Língua Portuguesa",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Rio Branco (AC), assinale a frase correta quanto à concordância verbal:",
+  "alternativas": [
+   "Os documentos foram entregues pelos clientes na agência.",
+   "Os documentos foi entregue pelos clientes na agência.",
+   "Os documentos foram entregue pelos clientes na agência.",
+   "Os documentos foi entregues pelos clientes na agência.",
+   "Os documentos entregou pelos clientes na agência."
+  ],
+  "correta": 0,
+  "explicacao": "Sujeito plural 'documentos' exige verbo e particípio no plural: foram entregues."
+ },
+ {
+  "id": "q37172",
+  "materia": "Língua Portuguesa",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Paulo redigiu um aviso em Macapá (AP). A concordância está correta em:",
+  "alternativas": [
+   "Fazem dois anos que a agência atende neste endereço.",
+   "Faz dois anos que a agência atende neste endereço.",
+   "Faz dois ano que a agência atende neste endereço.",
+   "Fazem dois ano que a agência atende neste endereço.",
+   "Fazem dois anos que a agência atendem neste endereço."
+  ],
+  "correta": 1,
+  "explicacao": "O verbo 'fazer' indicando tempo decorrido é impessoal: faz dois anos."
+ },
+ {
+  "id": "q37173",
+  "materia": "Língua Portuguesa",
+  "assunto": "Concordância nominal",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Boa Vista (RR), Queila revisa um comunicado. Assinale a alternativa com concordância nominal correta:",
+  "alternativas": [
+   "Seguem anexo as cópias dos contratos assinados.",
+   "Seguem anexos as cópias dos contratos assinados.",
+   "Seguem anexas as cópias dos contratos assinados.",
+   "Segue anexas as cópias dos contratos assinados.",
+   "Seguem anexa as cópias dos contratos assinados."
+  ],
+  "correta": 2,
+  "explicacao": "'Anexas' concorda com 'cópias' (feminino plural) e o verbo com o sujeito plural."
+ },
+ {
+  "id": "q37174",
+  "materia": "Língua Portuguesa",
+  "assunto": "Crase",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Palmas (TO), o uso da crase está correto em:",
+  "alternativas": [
+   "Rafael foi a agência para atualizar o cadastro.",
+   "Rafael foi à uma agência para atualizar o cadastro.",
+   "Rafael chegou à pé à agência.",
+   "Rafael foi à agência para atualizar o cadastro.",
+   "Rafael entregou o formulário à ele."
+  ],
+  "correta": 3,
+  "explicacao": "Há preposição 'a' + artigo 'a' antes de 'agência'; não há crase antes de artigo indefinido, palavra masculina ou pronome pessoal."
+ },
+ {
+  "id": "q37175",
+  "materia": "Língua Portuguesa",
+  "assunto": "Crase",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Santarém (PA), Sônia revisa um comunicado. Assinale a frase em que a crase é obrigatória:",
+  "alternativas": [
+   "O atendimento começa as nove horas em Santarém (PA).",
+   "O atendimento começa à nove horas em Santarém (PA).",
+   "O atendimento começa as nove hora em Santarém (PA).",
+   "O atendimento começa à partir das nove horas.",
+   "O atendimento começa às nove horas em Santarém (PA)."
+  ],
+  "correta": 4,
+  "explicacao": "Indicação de hora determinada pede crase: às nove horas; 'a partir de' não leva crase."
+ },
+ {
+  "id": "q37176",
+  "materia": "Língua Portuguesa",
+  "assunto": "Ortografia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Marabá (PA), Tiago revisa um comunicado. Assinale a palavra grafada corretamente, em contexto bancário:",
+  "alternativas": [
+   "financiamento",
+   "financiamente",
+   "finansiamento",
+   "financiamentoo",
+   "financiamemto"
+  ],
+  "correta": 0,
+  "explicacao": "A grafia correta é 'financiamento', com c e sem duplicações indevidas."
+ },
+ {
+  "id": "q37177",
+  "materia": "Língua Portuguesa",
+  "assunto": "Ortografia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Cuiabá (MT), Ana revisa um comunicado. A palavra corretamente acentuada é:",
+  "alternativas": [
+   "credíto",
+   "crédito",
+   "créditto",
+   "creditó",
+   "crèdito"
+  ],
+  "correta": 1,
+  "explicacao": " 'Crédito' é proparoxítona e, portanto, acentuada na antepenúltima sílaba."
+ },
+ {
+  "id": "q37178",
+  "materia": "Língua Portuguesa",
+  "assunto": "Acentuação",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Belém (PA), Bruno revisa um comunicado. Assinale a alternativa em que todas as palavras estão acentuadas corretamente:",
+  "alternativas": [
+   "analise, índice, agência",
+   "análise, indice, agência",
+   "análise, índice, agência",
+   "análise, índice, agencia",
+   "análize, índice, agência"
+  ],
+  "correta": 2,
+  "explicacao": "Análise e índice são proparoxítonas; agência é paroxítona com ditongo aberto acentuado."
+ },
+ {
+  "id": "q37179",
+  "materia": "Língua Portuguesa",
+  "assunto": "Pontuação",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Manaus (AM), a pontuação está correta em:",
+  "alternativas": [
+   "Carla gerente da agência, atendeu os clientes.",
+   "Carla, gerente da agência atendeu, os clientes.",
+   "Carla gerente, da agência atendeu os clientes.",
+   "Carla, gerente da agência, atendeu os clientes.",
+   "Carla, gerente, da agência, atendeu os clientes."
+  ],
+  "correta": 3,
+  "explicacao": "O aposto explicativo 'gerente da agência' fica entre vírgulas."
+ },
+ {
+  "id": "q37180",
+  "materia": "Língua Portuguesa",
+  "assunto": "Pontuação",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Porto Velho (RO), Diego revisa um comunicado. Assinale a frase pontuada corretamente:",
+  "alternativas": [
+   "Se o cliente trouxer os documentos a conta, será aberta hoje.",
+   "Se o cliente, trouxer os documentos a conta será aberta hoje.",
+   "Se o cliente trouxer, os documentos, a conta será aberta hoje.",
+   "Se o cliente trouxer os documentos, a conta, será aberta hoje.",
+   "Se o cliente trouxer os documentos, a conta será aberta hoje."
+  ],
+  "correta": 4,
+  "explicacao": "A oração condicional anteposta é separada por vírgula da oração principal."
+ },
+ {
+  "id": "q37181",
+  "materia": "Língua Portuguesa",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Rio Branco (AC), Elisa revisa um comunicado. A regência verbal está correta em:",
+  "alternativas": [
+   "Elisa assistiu à palestra sobre crédito rural em Rio Branco (AC).",
+   "Elisa assistiu a palestra sobre crédito rural em Rio Branco (AC).",
+   "Elisa assistiu na palestra sobre crédito rural em Rio Branco (AC).",
+   "Elisa assistiu pela palestra sobre crédito rural em Rio Branco (AC).",
+   "Elisa assistiu com a palestra sobre crédito rural em Rio Branco (AC)."
+  ],
+  "correta": 0,
+  "explicacao": "Assistir no sentido de presenciar é transitivo indireto: assistiu à palestra."
+ },
+ {
+  "id": "q37182",
+  "materia": "Língua Portuguesa",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Macapá (AP), Fábio revisa um comunicado. Assinale a frase com regência adequada:",
+  "alternativas": [
+   "Os clientes preferem atendimento digital do que filas longas.",
+   "Os clientes preferem atendimento digital a filas longas.",
+   "Os clientes preferem mais atendimento digital que filas longas.",
+   "Os clientes preferem atendimento digital sobre filas longas.",
+   "Os clientes preferem atendimento digital ante filas longas."
+  ],
+  "correta": 1,
+  "explicacao": "Preferir constrói-se com 'a': prefere X a Y, sem 'mais' nem 'do que'."
+ },
+ {
+  "id": "q37183",
+  "materia": "Língua Portuguesa",
+  "assunto": "Colocação pronominal",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Boa Vista (RR), Gisele revisa um comunicado. A colocação pronominal está correta em:",
+  "alternativas": [
+   "Não esqueça-se de assinar o contrato, Gisele.",
+   "Não se esqueça de assinar-lhe o contrato, Gisele.",
+   "Não se esqueça de assinar o contrato, Gisele.",
+   "Esqueça não se de assinar o contrato, Gisele.",
+   "Não esqueça se de assinar o contrato, Gisele."
+  ],
+  "correta": 2,
+  "explicacao": "Palavra negativa atrai o pronome para antes do verbo: não se esqueça."
+ },
+ {
+  "id": "q37184",
+  "materia": "Língua Portuguesa",
+  "assunto": "Pronomes",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Palmas (TO), Heitor revisa um comunicado. Em 'Heitor entregou o formulário ao gerente e pediu-lhe um recibo', o pronome 'lhe' refere-se:",
+  "alternativas": [
+   "ao formulário",
+   "a Heitor",
+   "ao recibo",
+   "ao gerente",
+   "à agência"
+  ],
+  "correta": 3,
+  "explicacao": " 'Lhe' substitui 'ao gerente', objeto indireto de 'pediu'."
+ },
+ {
+  "id": "q37185",
+  "materia": "Língua Portuguesa",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Santarém (PA), Iara revisa um comunicado. Na frase 'O atendimento digital é rápido', a palavra 'rápido' é:",
+  "alternativas": [
+   "advérbio",
+   "substantivo",
+   "preposição",
+   "conjunção",
+   "adjetivo"
+  ],
+  "correta": 4,
+  "explicacao": " 'Rápido' qualifica 'atendimento', logo é adjetivo."
+ },
+ {
+  "id": "q37186",
+  "materia": "Língua Portuguesa",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Marabá (PA), João revisa um comunicado. Na frase 'A agência abriu cedo hoje', a palavra 'cedo' é:",
+  "alternativas": [
+   "advérbio de tempo",
+   "adjetivo",
+   "verbo",
+   "pronome",
+   "artigo"
+  ],
+  "correta": 0,
+  "explicacao": " 'Cedo' modifica o verbo 'abriu', indicando tempo: advérbio."
+ },
+ {
+  "id": "q37187",
+  "materia": "Língua Portuguesa",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Cuiabá (MT), Karina revisa um comunicado. Na frase 'Os clientes aprovaram a proposta', o sujeito é:",
+  "alternativas": [
+   "a proposta",
+   "Os clientes",
+   "aprovaram",
+   "a proposta dos clientes",
+   "inexistente"
+  ],
+  "correta": 1,
+  "explicacao": "Quem pratica a ação de aprovar são 'os clientes', sujeito simples."
+ },
+ {
+  "id": "q37188",
+  "materia": "Língua Portuguesa",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na frase 'Entregaram os contratos ontem em Belém (PA)', o sujeito é:",
+  "alternativas": [
+   "os contratos",
+   "ontem",
+   "indeterminado",
+   "Belém (PA)",
+   "nós"
+  ],
+  "correta": 2,
+  "explicacao": "Verbo na terceira pessoa do plural sem referente expresso indica sujeito indeterminado."
+ },
+ {
+  "id": "q37189",
+  "materia": "Língua Portuguesa",
+  "assunto": "Voz verbal",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Manaus (AM), Marina revisa um comunicado. A frase 'O contrato foi assinado pelo cliente' está na voz:",
+  "alternativas": [
+   "ativa",
+   "reflexiva",
+   "passiva sintética",
+   "passiva analítica",
+   "impessoal"
+  ],
+  "correta": 3,
+  "explicacao": "Há verbo ser + particípio e agente da passiva: voz passiva analítica."
+ },
+ {
+  "id": "q37190",
+  "materia": "Língua Portuguesa",
+  "assunto": "Voz verbal",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Porto Velho (RO), Nelson revisa um comunicado. Transpondo 'A gerente aprovou o crédito' para a voz passiva, obtém-se:",
+  "alternativas": [
+   "O crédito aprovou a gerente.",
+   "A gerente foi aprovada pelo crédito.",
+   "Aprovou-se a gerente o crédito.",
+   "O crédito tinha aprovado a gerente.",
+   "O crédito foi aprovado pela gerente."
+  ],
+  "correta": 4,
+  "explicacao": "O objeto direto vira sujeito e o sujeito vira agente da passiva."
+ },
+ {
+  "id": "q37191",
+  "materia": "Língua Portuguesa",
+  "assunto": "Semântica",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Rio Branco (AC), Olívia revisa um comunicado. Na frase 'A taxa é alta, mas o prazo é longo', a conjunção 'mas' expressa ideia de:",
+  "alternativas": [
+   "oposição",
+   "causa",
+   "conclusão",
+   "adição",
+   "condição"
+  ],
+  "correta": 0,
+  "explicacao": " 'Mas' é conjunção adversativa, de oposição."
+ },
+ {
+  "id": "q37192",
+  "materia": "Língua Portuguesa",
+  "assunto": "Semântica",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Macapá (AP), Paulo revisa um comunicado. Assinale a frase em que 'banco' é usado em sentido denotativo (literal):",
+  "alternativas": [
+   "Ele guardou as mágoas no banco da memória.",
+   "Paulo abriu uma conta no banco de Macapá (AP).",
+   "Sentou-se no banco da praça para descansar.",
+   "O banco de dados foi atualizado ontem.",
+   "Ela tem um banco de paciência inesgotável."
+  ],
+  "correta": 1,
+  "explicacao": "Denotativo é o sentido literal: instituição financeira. Nas demais há sentido figurado ou outro referente."
+ },
+ {
+  "id": "q37193",
+  "materia": "Língua Portuguesa",
+  "assunto": "Sinonímia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Boa Vista (RR), Queila revisa um comunicado. Um sinônimo adequado de 'deferir', em 'deferir o pedido de crédito', é:",
+  "alternativas": [
+   "indeferir",
+   "arquivar",
+   "aprovar",
+   "recorrer",
+   "anular"
+  ],
+  "correta": 2,
+  "explicacao": "Deferir significa conceder, aprovar o pedido."
+ },
+ {
+  "id": "q37194",
+  "materia": "Língua Portuguesa",
+  "assunto": "Antonímia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Palmas (TO), Rafael revisa um comunicado. O antônimo de 'inadimplente' é:",
+  "alternativas": [
+   "devedor",
+   "moroso",
+   "insolvente",
+   "adimplente",
+   "caloteiro"
+  ],
+  "correta": 3,
+  "explicacao": "Adimplente é quem cumpre as obrigações; inadimplente, quem não cumpre."
+ },
+ {
+  "id": "q37195",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Leia: 'Em Santarém (PA), o atendimento digital cresceu, mas muitos clientes ainda preferem a agência para operações complexas.' O texto afirma que:",
+  "alternativas": [
+   "todos os clientes abandonaram as agências",
+   "o atendimento digital foi proibido",
+   "operações complexas só podem ser feitas por aplicativo",
+   "a agência de Santarém (PA) será fechada",
+   "o digital cresceu sem eliminar a preferência pela agência em casos complexos"
+  ],
+  "correta": 4,
+  "explicacao": "O 'mas' contrapõe o crescimento digital à permanência da preferência presencial em operações complexas."
+ },
+ {
+  "id": "q37196",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Marabá (PA), Tiago revisa um comunicado. Leia: 'Embora a safra tenha sido boa, Tiago manteve reserva para os meses de entressafra.' Depreende-se que Tiago:",
+  "alternativas": [
+   "agiu com cautela financeira apesar da boa safra",
+   "gastou todo o resultado da safra",
+   "teve prejuízo com a safra",
+   "não vendeu a produção",
+   "abandonou a atividade rural"
+  ],
+  "correta": 0,
+  "explicacao": " 'Embora' introduz concessão: mesmo com boa safra, houve prudência."
+ },
+ {
+  "id": "q37197",
+  "materia": "Língua Portuguesa",
+  "assunto": "Tipologia textual",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Cuiabá (MT), Ana revisa um comunicado. Um texto que apresenta instruções passo a passo para abrir uma conta é predominantemente:",
+  "alternativas": [
+   "narrativo",
+   "injuntivo (instrucional)",
+   "descritivo literário",
+   "argumentativo opinativo",
+   "poético"
+  ],
+  "correta": 1,
+  "explicacao": "Textos injuntivos orientam ações, como manuais e tutoriais."
+ },
+ {
+  "id": "q37198",
+  "materia": "Língua Portuguesa",
+  "assunto": "Coesão textual",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Belém (PA), Bruno revisa um comunicado. Em 'Bruno chegou à agência. Ele trazia os documentos.', o pronome 'Ele' garante coesão por:",
+  "alternativas": [
+   "introduzir um personagem novo",
+   "indicar lugar",
+   "retomar o referente Bruno",
+   "expressar oposição",
+   "marcar tempo futuro"
+  ],
+  "correta": 2,
+  "explicacao": "O pronome retoma o termo anterior, evitando repetição e mantendo a coesão referencial."
+ },
+ {
+  "id": "q37199",
+  "materia": "Língua Portuguesa",
+  "assunto": "Formação de palavras",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Manaus (AM), Carla revisa um comunicado. A palavra 'desbloquear' é formada por:",
+  "alternativas": [
+   "sufixação apenas",
+   "composição por justaposição",
+   "redução vocabular",
+   "prefixação (des-) sobre 'bloquear'",
+   "onomatopeia"
+  ],
+  "correta": 3,
+  "explicacao": "O prefixo des- indica ação contrária, acrescentado ao verbo bloquear."
+ },
+ {
+  "id": "q37200",
+  "materia": "Língua Portuguesa",
+  "assunto": "Formação de palavras",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Porto Velho (RO), Diego revisa um comunicado. 'Agência' e 'agente' compartilham o mesmo radical, relacionado a:",
+  "alternativas": [
+   "água",
+   "campo",
+   "tempo",
+   "medida",
+   "agir / fazer"
+  ],
+  "correta": 4,
+  "explicacao": "Ambas derivam do latim agere (agir): agente é quem age; agência, onde se age/presta serviço."
+ },
+ {
+  "id": "q37201",
+  "materia": "Língua Portuguesa",
+  "assunto": "Verbos",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Rio Branco (AC), Elisa revisa um comunicado. Assinale a forma verbal correta: 'Se Elisa ______ os documentos, abriremos a conta.'",
+  "alternativas": [
+   "trouxer",
+   "trazesse",
+   "traria",
+   "trouxe",
+   "traga"
+  ],
+  "correta": 0,
+  "explicacao": "Futuro do subjuntivo de 'trazer' é 'trouxer', usado após 'se' condicional."
+ },
+ {
+  "id": "q37202",
+  "materia": "Língua Portuguesa",
+  "assunto": "Verbos",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A forma 'houve' em 'Houve muitas solicitações em Macapá (AP)' está correta porque o verbo haver, no sentido de existir, é:",
+  "alternativas": [
+   "pessoal e concorda com 'solicitações'",
+   "impessoal e fica na terceira pessoa do singular",
+   "reflexivo",
+   "auxiliar de futuro",
+   "defectivo sem pretérito"
+  ],
+  "correta": 1,
+  "explicacao": "Haver existencial é impessoal: houve muitas solicitações."
+ },
+ {
+  "id": "q37203",
+  "materia": "Língua Portuguesa",
+  "assunto": "Plural",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Boa Vista (RR), Gisele revisa um comunicado. O plural correto de 'cidadão' é:",
+  "alternativas": [
+   "cidadões",
+   "cidadães",
+   "cidadãos",
+   "cidadãoszinhos",
+   "cidadano"
+  ],
+  "correta": 2,
+  "explicacao": "Cidadão faz plural em -ãos: cidadãos."
+ },
+ {
+  "id": "q37204",
+  "materia": "Língua Portuguesa",
+  "assunto": "Plural",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Palmas (TO), Heitor revisa um comunicado. O plural correto de 'contrato-modelo' é:",
+  "alternativas": [
+   "contrato-modelos",
+   "contratos-modelos",
+   "contratoes-modelo",
+   "contratos-modelo",
+   "contratos-modeloes"
+  ],
+  "correta": 3,
+  "explicacao": "Em compostos com substantivo + substantivo que especifica, em geral só o primeiro flexiona: contratos-modelo."
+ },
+ {
+  "id": "q37205",
+  "materia": "Língua Portuguesa",
+  "assunto": "Uso do hífen",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Santarém (PA), Iara revisa um comunicado. Assinale a grafia correta segundo o Acordo Ortográfico:",
+  "alternativas": [
+   "micro-crédito",
+   "micro credito",
+   "microcréditoo",
+   "microcrèdito",
+   "microcrédito"
+  ],
+  "correta": 4,
+  "explicacao": "Prefixo micro- junta-se sem hífen quando a palavra seguinte não começa por h nem pela mesma vogal: microcrédito."
+ },
+ {
+  "id": "q37206",
+  "materia": "Língua Portuguesa",
+  "assunto": "Uso do hífen",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Marabá (PA), João revisa um comunicado. A grafia correta é:",
+  "alternativas": [
+   "bem-estar",
+   "bem estar",
+   "bemestar",
+   "bem-éstár",
+   "ben-estar"
+  ],
+  "correta": 0,
+  "explicacao": " 'Bem-estar' é substantivo composto grafado com hífen."
+ },
+ {
+  "id": "q37207",
+  "materia": "Língua Portuguesa",
+  "assunto": "Redação oficial",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Cuiabá (MT), Karina revisa um comunicado. Segundo o Manual de Redação da Presidência da República, um ofício deve primar por:",
+  "alternativas": [
+   "linguagem coloquial e gírias",
+   "clareza, concisão, formalidade e impessoalidade",
+   "opiniões pessoais do redator",
+   "frases longas e rebuscadas",
+   "uso de emojis para aproximar o leitor"
+  ],
+  "correta": 1,
+  "explicacao": "A redação oficial exige padrão culto, claro, conciso e impessoal."
+ },
+ {
+  "id": "q37208",
+  "materia": "Língua Portuguesa",
+  "assunto": "Redação oficial",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Belém (PA), Lucas revisa um comunicado. Em correspondência oficial, o fecho adequado para autoridade de mesma hierarquia é:",
+  "alternativas": [
+   "Com carinho,",
+   "Valeu,",
+   "Atenciosamente,",
+   "Beijos,",
+   "Até mais,"
+  ],
+  "correta": 2,
+  "explicacao": " 'Atenciosamente' é o fecho padrão para autoridades de igual ou menor hierarquia; 'Respeitosamente', para hierarquia superior."
+ },
+ {
+  "id": "q37209",
+  "materia": "Língua Portuguesa",
+  "assunto": "Ambiguidade",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Manaus (AM), Marina revisa um comunicado. A frase 'O gerente viu o cliente com o binóculo' é ambígua porque não se sabe:",
+  "alternativas": [
+   "se o gerente existe",
+   "se o cliente foi visto",
+   "onde fica a agência",
+   "quem estava com o binóculo",
+   "quando ocorreu o fato"
+  ],
+  "correta": 3,
+  "explicacao": "O adjunto 'com o binóculo' pode ligar-se ao gerente ou ao cliente, gerando ambiguidade."
+ },
+ {
+  "id": "q37210",
+  "materia": "Língua Portuguesa",
+  "assunto": "Paralelismo",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa agência do BASA em Porto Velho (RO), Nelson revisa um comunicado. Assinale a frase com paralelismo sintático adequado:",
+  "alternativas": [
+   "Nelson gosta de atender, orientação e negociar com clientes.",
+   "Nelson gosta de atendimento, orientar e negociação.",
+   "Nelson gosta de atender, de orientação e negociando.",
+   "Nelson gosta atender, orientar e de negociar.",
+   "Nelson gosta de atender, orientar e negociar com clientes."
+  ],
+  "correta": 4,
+  "explicacao": "Os três verbos no infinitivo mantêm estrutura paralela após 'gosta de'."
+ },
+ {
+  "id": "q37211",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros simples",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Manaus (AM), Marina aplicou R$ 2.110,00 a juros simples de 1% ao mês durante 6 meses. Qual o montante ao final do período?",
+  "alternativas": [
+   "R$ 2.236,60",
+   "R$ 2.012,94",
+   "R$ 2.460,26",
+   "R$ 1.789,28",
+   "R$ 2.795,75"
+  ],
+  "correta": 0,
+  "explicacao": "J = C·i·n = R$ 2.110,00 × 1% × 6 = R$ 126,60. Montante = R$ 2.110,00 + R$ 126,60 = R$ 2.236,60.",
+  "imagem": "imagens/BAN-q37211.png"
+ },
+ {
+  "id": "q37212",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros compostos",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Marina, de Manaus (AM), investiu R$ 2.055,00 a juros compostos de 10% ao ano por 2 anos. Qual o montante, desconsiderados impostos e taxas?",
+  "alternativas": [
+   "R$ 2.237,90",
+   "R$ 2.486,55",
+   "R$ 2.735,21",
+   "R$ 1.989,24",
+   "R$ 3.108,19"
+  ],
+  "correta": 1,
+  "explicacao": "M = C(1+i)^n = R$ 2.055,00 × (1+10%)^2 = R$ 2.486,55.",
+  "imagem": "imagens/BAN-q37212.png"
+ },
+ {
+  "id": "q37213",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Desconto comercial simples",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Uma duplicata de R$ 5.000,00, ligada a financiamento de um barco de pesca em Manaus (AM), foi descontada comercialmente (por fora) a 2% ao mês, 3 meses antes do vencimento. Qual o valor recebido?",
+  "alternativas": [
+   "R$ 4.230,00",
+   "R$ 5.170,00",
+   "R$ 4.700,00",
+   "R$ 3.760,00",
+   "R$ 5.875,00"
+  ],
+  "correta": 2,
+  "explicacao": "Desconto = N·d·n = R$ 5.000,00 × 2% × 3 = R$ 300,00. Valor atual = R$ 5.000,00 − R$ 300,00 = R$ 4.700,00.",
+  "imagem": "imagens/BAN-q37213.png"
+ },
+ {
+  "id": "q37214",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Manaus (AM), o preço de um equipamento usado por uma extrativista de castanha-do-pará era R$ 811,00 e sofreu aumento de 5%. Qual o novo preço?",
+  "alternativas": [
+   "R$ 766,40",
+   "R$ 936,71",
+   "R$ 681,24",
+   "R$ 851,55",
+   "R$ 1.064,44"
+  ],
+  "correta": 3,
+  "explicacao": "Aumento = 5% de R$ 811,00 = R$ 40,55. Novo preço = R$ 851,55.",
+  "imagem": "imagens/BAN-q37214.png"
+ },
+ {
+  "id": "q37215",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Marina comprou, em Manaus (AM), um bem de R$ 1.200,00 com desconto de 10% à vista. Quanto pagou?",
+  "alternativas": [
+   "R$ 972,00",
+   "R$ 1.188,00",
+   "R$ 864,00",
+   "R$ 1.350,00",
+   "R$ 1.080,00"
+  ],
+  "correta": 4,
+  "explicacao": "Desconto = 10% de R$ 1.200,00 = R$ 120,00. Pagou R$ 1.200,00 − R$ 120,00 = R$ 1.080,00.",
+  "imagem": "imagens/BAN-q37215.png"
+ },
+ {
+  "id": "q37216",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Regra de três simples",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Manaus (AM), 4 agentes atendem 60 clientes por dia, mantido o ritmo. Quantos clientes 6 agentes atenderiam por dia?",
+  "alternativas": [
+   "90 clientes",
+   "81 clientes",
+   "99 clientes",
+   "72 clientes",
+   "112 clientes"
+  ],
+  "correta": 0,
+  "explicacao": "Proporção direta: x = 60 × 6 / 4 = 90 clientes.",
+  "imagem": "imagens/BAN-q37216.png"
+ },
+ {
+  "id": "q37217",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Média ponderada",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa avaliação interna em Manaus (AM), Marina obteve notas 6, 8 e 7, com pesos 1, 2 e 3, respectivamente. Qual a média ponderada?",
+  "alternativas": [
+   "6,45",
+   "7,17",
+   "7,88",
+   "6,09",
+   "8,24"
+  ],
+  "correta": 1,
+  "explicacao": "Média = (6×1 + 8×2 + 7×3)/6 = 43/6 = 7,17.",
+  "imagem": "imagens/BAN-q37217.png"
+ },
+ {
+  "id": "q37218",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa urna de sorteio promocional em Manaus (AM) há 3 bolas vermelhas e 5 azuis, todas iguais. Retirando uma ao acaso, qual a probabilidade de sair vermelha?",
+  "alternativas": [
+   "30,0%",
+   "45,0%",
+   "37,5%",
+   "22,5%",
+   "52,5%"
+  ],
+  "correta": 2,
+  "explicacao": "P = casos favoráveis/total = 3/8 = 37,5%.",
+  "imagem": "imagens/BAN-q37218.png"
+ },
+ {
+  "id": "q37219",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Amortização (SAC)",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Marina financiou R$ 60.000,00 pelo SAC em 12 parcelas mensais, com juros de 1% ao mês sobre o saldo devedor. Qual o valor da primeira prestação?",
+  "alternativas": [
+   "R$ 5.040,00",
+   "R$ 6.160,00",
+   "R$ 4.480,00",
+   "R$ 5.600,00",
+   "R$ 7.000,00"
+  ],
+  "correta": 3,
+  "explicacao": "Amortização = R$ 60.000,00/12 = R$ 5.000,00. Juros do 1º mês = 1% de R$ 60.000,00 = R$ 600,00. Prestação = R$ 5.600,00.",
+  "imagem": "imagens/BAN-q37219.png"
+ },
+ {
+  "id": "q37220",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Divisão proporcional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Manaus (AM), um bônus de R$ 1.800,00 será dividido entre Marina e um colega na razão de 2 para 3. Quanto recebe Marina, a quem cabe a menor parte?",
+  "alternativas": [
+   "R$ 648,00",
+   "R$ 792,00",
+   "R$ 576,00",
+   "R$ 900,00",
+   "R$ 720,00"
+  ],
+  "correta": 4,
+  "explicacao": "Soma das partes = 5. Parte de Marina = R$ 1.800,00 × 2/5 = R$ 720,00.",
+  "imagem": "imagens/BAN-q37220.png"
+ },
+ {
+  "id": "q37221",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros simples",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Macapá (AP), Paulo aplicou R$ 3.110,00 a juros simples de 2% ao mês durante 8 meses. Qual o montante ao final do período?",
+  "alternativas": [
+   "R$ 3.607,60",
+   "R$ 3.246,84",
+   "R$ 3.968,36",
+   "R$ 2.886,08",
+   "R$ 4.509,50"
+  ],
+  "correta": 0,
+  "explicacao": "J = C·i·n = R$ 3.110,00 × 2% × 8 = R$ 497,60. Montante = R$ 3.110,00 + R$ 497,60 = R$ 3.607,60.",
+  "imagem": "imagens/BAN-q37221.png"
+ },
+ {
+  "id": "q37222",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros compostos",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Paulo, de Macapá (AP), investiu R$ 3.055,00 a juros compostos de 5% ao ano por 2 anos. Qual o montante, desconsiderados impostos e taxas?",
+  "alternativas": [
+   "R$ 3.031,32",
+   "R$ 3.368,14",
+   "R$ 3.704,95",
+   "R$ 2.694,51",
+   "R$ 4.210,17"
+  ],
+  "correta": 1,
+  "explicacao": "M = C(1+i)^n = R$ 3.055,00 × (1+5%)^2 = R$ 3.368,14.",
+  "imagem": "imagens/BAN-q37222.png"
+ },
+ {
+  "id": "q37223",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Desconto comercial simples",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Uma duplicata de R$ 6.500,00, ligada a financiamento de uma casa de farinha em Macapá (AP), foi descontada comercialmente (por fora) a 3% ao mês, 4 meses antes do vencimento. Qual o valor recebido?",
+  "alternativas": [
+   "R$ 5.148,00",
+   "R$ 6.292,00",
+   "R$ 5.720,00",
+   "R$ 4.576,00",
+   "R$ 7.150,00"
+  ],
+  "correta": 2,
+  "explicacao": "Desconto = N·d·n = R$ 6.500,00 × 3% × 4 = R$ 780,00. Valor atual = R$ 6.500,00 − R$ 780,00 = R$ 5.720,00.",
+  "imagem": "imagens/BAN-q37223.png"
+ },
+ {
+  "id": "q37224",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Macapá (AP), o preço de um equipamento usado por um pequeno pecuarista era R$ 1.211,00 e sofreu aumento de 10%. Qual o novo preço?",
+  "alternativas": [
+   "R$ 1.198,89",
+   "R$ 1.465,31",
+   "R$ 1.065,68",
+   "R$ 1.332,10",
+   "R$ 1.665,13"
+  ],
+  "correta": 3,
+  "explicacao": "Aumento = 10% de R$ 1.211,00 = R$ 121,10. Novo preço = R$ 1.332,10.",
+  "imagem": "imagens/BAN-q37224.png"
+ },
+ {
+  "id": "q37225",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Paulo comprou, em Macapá (AP), um bem de R$ 1.800,00 com desconto de 15% à vista. Quanto pagou?",
+  "alternativas": [
+   "R$ 1.377,00",
+   "R$ 1.683,00",
+   "R$ 1.224,00",
+   "R$ 1.912,50",
+   "R$ 1.530,00"
+  ],
+  "correta": 4,
+  "explicacao": "Desconto = 15% de R$ 1.800,00 = R$ 270,00. Pagou R$ 1.800,00 − R$ 270,00 = R$ 1.530,00.",
+  "imagem": "imagens/BAN-q37225.png"
+ },
+ {
+  "id": "q37226",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Regra de três simples",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Macapá (AP), 6 agentes atendem 80 clientes por dia, mantido o ritmo. Quantos clientes 8 agentes atenderiam por dia?",
+  "alternativas": [
+   "107 clientes",
+   "96 clientes",
+   "117 clientes",
+   "85 clientes",
+   "133 clientes"
+  ],
+  "correta": 0,
+  "explicacao": "Proporção direta: x = 80 × 8 / 6 = 107 clientes.",
+  "imagem": "imagens/BAN-q37226.png"
+ },
+ {
+  "id": "q37227",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Média ponderada",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa avaliação interna em Macapá (AP), Paulo obteve notas 7, 8 e 8, com pesos 1, 2 e 3, respectivamente. Qual a média ponderada?",
+  "alternativas": [
+   "7,05",
+   "7,83",
+   "8,62",
+   "6,66",
+   "9,01"
+  ],
+  "correta": 1,
+  "explicacao": "Média = (7×1 + 8×2 + 8×3)/6 = 47/6 = 7,83.",
+  "imagem": "imagens/BAN-q37227.png"
+ },
+ {
+  "id": "q37228",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa urna de sorteio promocional em Macapá (AP) há 4 bolas vermelhas e 5 azuis, todas iguais. Retirando uma ao acaso, qual a probabilidade de sair vermelha?",
+  "alternativas": [
+   "35,6%",
+   "53,3%",
+   "44,4%",
+   "26,7%",
+   "62,2%"
+  ],
+  "correta": 2,
+  "explicacao": "P = casos favoráveis/total = 4/9 = 44,4%.",
+  "imagem": "imagens/BAN-q37228.png"
+ },
+ {
+  "id": "q37229",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Amortização (SAC)",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Paulo financiou R$ 80.000,00 pelo SAC em 12 parcelas mensais, com juros de 1% ao mês sobre o saldo devedor. Qual o valor da primeira prestação?",
+  "alternativas": [
+   "R$ 6.720,00",
+   "R$ 8.213,33",
+   "R$ 5.973,33",
+   "R$ 7.466,67",
+   "R$ 9.333,33"
+  ],
+  "correta": 3,
+  "explicacao": "Amortização = R$ 80.000,00/12 = R$ 6.666,67. Juros do 1º mês = 1% de R$ 80.000,00 = R$ 800,00. Prestação = R$ 7.466,67.",
+  "imagem": "imagens/BAN-q37229.png"
+ },
+ {
+  "id": "q37230",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Divisão proporcional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Macapá (AP), um bônus de R$ 2.700,00 será dividido entre Paulo e um colega na razão de 2 para 3. Quanto recebe Paulo, a quem cabe a menor parte?",
+  "alternativas": [
+   "R$ 972,00",
+   "R$ 1.188,00",
+   "R$ 864,00",
+   "R$ 1.350,00",
+   "R$ 1.080,00"
+  ],
+  "correta": 4,
+  "explicacao": "Soma das partes = 5. Parte de Paulo = R$ 2.700,00 × 2/5 = R$ 1.080,00.",
+  "imagem": "imagens/BAN-q37230.png"
+ },
+ {
+  "id": "q37231",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros simples",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Santarém (PA), Sônia aplicou R$ 4.110,00 a juros simples de 3% ao mês durante 10 meses. Qual o montante ao final do período?",
+  "alternativas": [
+   "R$ 5.343,00",
+   "R$ 4.808,70",
+   "R$ 5.877,30",
+   "R$ 4.274,40",
+   "R$ 6.678,75"
+  ],
+  "correta": 0,
+  "explicacao": "J = C·i·n = R$ 4.110,00 × 3% × 10 = R$ 1.233,00. Montante = R$ 4.110,00 + R$ 1.233,00 = R$ 5.343,00.",
+  "imagem": "imagens/BAN-q37231.png"
+ },
+ {
+  "id": "q37232",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros compostos",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Sônia, de Santarém (PA), investiu R$ 4.055,00 a juros compostos de 20% ao ano por 2 anos. Qual o montante, desconsiderados impostos e taxas?",
+  "alternativas": [
+   "R$ 5.255,28",
+   "R$ 5.839,20",
+   "R$ 6.423,12",
+   "R$ 4.671,36",
+   "R$ 7.299,00"
+  ],
+  "correta": 1,
+  "explicacao": "M = C(1+i)^n = R$ 4.055,00 × (1+20%)^2 = R$ 5.839,20.",
+  "imagem": "imagens/BAN-q37232.png"
+ },
+ {
+  "id": "q37233",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Desconto comercial simples",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Uma duplicata de R$ 8.000,00, ligada a capital de giro para uma cooperativa extrativista em Santarém (PA), foi descontada comercialmente (por fora) a 4% ao mês, 5 meses antes do vencimento. Qual o valor recebido?",
+  "alternativas": [
+   "R$ 5.760,00",
+   "R$ 7.040,00",
+   "R$ 6.400,00",
+   "R$ 5.120,00",
+   "R$ 8.000,00"
+  ],
+  "correta": 2,
+  "explicacao": "Desconto = N·d·n = R$ 8.000,00 × 4% × 5 = R$ 1.600,00. Valor atual = R$ 8.000,00 − R$ 1.600,00 = R$ 6.400,00.",
+  "imagem": "imagens/BAN-q37233.png"
+ },
+ {
+  "id": "q37234",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Santarém (PA), o preço de um equipamento usado por uma comerciante de feira livre era R$ 1.611,00 e sofreu aumento de 15%. Qual o novo preço?",
+  "alternativas": [
+   "R$ 1.667,38",
+   "R$ 2.037,91",
+   "R$ 1.482,12",
+   "R$ 1.852,65",
+   "R$ 2.315,81"
+  ],
+  "correta": 3,
+  "explicacao": "Aumento = 15% de R$ 1.611,00 = R$ 241,65. Novo preço = R$ 1.852,65.",
+  "imagem": "imagens/BAN-q37234.png"
+ },
+ {
+  "id": "q37235",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Sônia comprou, em Santarém (PA), um bem de R$ 2.400,00 com desconto de 20% à vista. Quanto pagou?",
+  "alternativas": [
+   "R$ 1.728,00",
+   "R$ 2.112,00",
+   "R$ 1.536,00",
+   "R$ 2.400,00",
+   "R$ 1.920,00"
+  ],
+  "correta": 4,
+  "explicacao": "Desconto = 20% de R$ 2.400,00 = R$ 480,00. Pagou R$ 2.400,00 − R$ 480,00 = R$ 1.920,00.",
+  "imagem": "imagens/BAN-q37235.png"
+ },
+ {
+  "id": "q37236",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Regra de três simples",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Santarém (PA), 8 agentes atendem 100 clientes por dia, mantido o ritmo. Quantos clientes 10 agentes atenderiam por dia?",
+  "alternativas": [
+   "125 clientes",
+   "112 clientes",
+   "138 clientes",
+   "100 clientes",
+   "156 clientes"
+  ],
+  "correta": 0,
+  "explicacao": "Proporção direta: x = 100 × 10 / 8 = 125 clientes.",
+  "imagem": "imagens/BAN-q37236.png"
+ },
+ {
+  "id": "q37237",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Média ponderada",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa avaliação interna em Santarém (PA), Sônia obteve notas 8, 8 e 9, com pesos 1, 2 e 3, respectivamente. Qual a média ponderada?",
+  "alternativas": [
+   "7,65",
+   "8,50",
+   "9,35",
+   "7,22",
+   "9,77"
+  ],
+  "correta": 1,
+  "explicacao": "Média = (8×1 + 8×2 + 9×3)/6 = 51/6 = 8,50.",
+  "imagem": "imagens/BAN-q37237.png"
+ },
+ {
+  "id": "q37238",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa urna de sorteio promocional em Santarém (PA) há 5 bolas vermelhas e 5 azuis, todas iguais. Retirando uma ao acaso, qual a probabilidade de sair vermelha?",
+  "alternativas": [
+   "40,0%",
+   "60,0%",
+   "50,0%",
+   "30,0%",
+   "70,0%"
+  ],
+  "correta": 2,
+  "explicacao": "P = casos favoráveis/total = 5/10 = 50,0%.",
+  "imagem": "imagens/BAN-q37238.png"
+ },
+ {
+  "id": "q37239",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Amortização (SAC)",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Sônia financiou R$ 100.000,00 pelo SAC em 12 parcelas mensais, com juros de 1% ao mês sobre o saldo devedor. Qual o valor da primeira prestação?",
+  "alternativas": [
+   "R$ 8.400,00",
+   "R$ 10.266,67",
+   "R$ 7.466,67",
+   "R$ 9.333,33",
+   "R$ 11.666,67"
+  ],
+  "correta": 3,
+  "explicacao": "Amortização = R$ 100.000,00/12 = R$ 8.333,33. Juros do 1º mês = 1% de R$ 100.000,00 = R$ 1.000,00. Prestação = R$ 9.333,33.",
+  "imagem": "imagens/BAN-q37239.png"
+ },
+ {
+  "id": "q37240",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Divisão proporcional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Santarém (PA), um bônus de R$ 3.600,00 será dividido entre Sônia e um colega na razão de 2 para 3. Quanto recebe Sônia, a quem cabe a menor parte?",
+  "alternativas": [
+   "R$ 1.296,00",
+   "R$ 1.584,00",
+   "R$ 1.152,00",
+   "R$ 1.800,00",
+   "R$ 1.440,00"
+  ],
+  "correta": 4,
+  "explicacao": "Soma das partes = 5. Parte de Sônia = R$ 3.600,00 × 2/5 = R$ 1.440,00.",
+  "imagem": "imagens/BAN-q37240.png"
+ },
+ {
+  "id": "q37241",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros simples",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Belém (PA), Bruno aplicou R$ 5.110,00 a juros simples de 4% ao mês durante 12 meses. Qual o montante ao final do período?",
+  "alternativas": [
+   "R$ 7.562,80",
+   "R$ 6.806,52",
+   "R$ 8.319,08",
+   "R$ 6.050,24",
+   "R$ 9.453,50"
+  ],
+  "correta": 0,
+  "explicacao": "J = C·i·n = R$ 5.110,00 × 4% × 12 = R$ 2.452,80. Montante = R$ 5.110,00 + R$ 2.452,80 = R$ 7.562,80.",
+  "imagem": "imagens/BAN-q37241.png"
+ },
+ {
+  "id": "q37242",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros compostos",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Bruno, de Belém (PA), investiu R$ 5.055,00 a juros compostos de 10% ao ano por 3 anos. Qual o montante, desconsiderados impostos e taxas?",
+  "alternativas": [
+   "R$ 6.055,38",
+   "R$ 6.728,21",
+   "R$ 7.401,03",
+   "R$ 5.382,56",
+   "R$ 8.410,26"
+  ],
+  "correta": 1,
+  "explicacao": "M = C(1+i)^n = R$ 5.055,00 × (1+10%)^3 = R$ 6.728,21.",
+  "imagem": "imagens/BAN-q37242.png"
+ },
+ {
+  "id": "q37243",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Desconto comercial simples",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Uma duplicata de R$ 9.500,00, ligada a crédito para a safra de açaí em Belém (PA), foi descontada comercialmente (por fora) a 5% ao mês, 6 meses antes do vencimento. Qual o valor recebido?",
+  "alternativas": [
+   "R$ 5.985,00",
+   "R$ 7.315,00",
+   "R$ 6.650,00",
+   "R$ 5.320,00",
+   "R$ 8.312,50"
+  ],
+  "correta": 2,
+  "explicacao": "Desconto = N·d·n = R$ 9.500,00 × 5% × 6 = R$ 2.850,00. Valor atual = R$ 9.500,00 − R$ 2.850,00 = R$ 6.650,00.",
+  "imagem": "imagens/BAN-q37243.png"
+ },
+ {
+  "id": "q37244",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Belém (PA), o preço de um equipamento usado por um pescador artesanal era R$ 2.011,00 e sofreu aumento de 20%. Qual o novo preço?",
+  "alternativas": [
+   "R$ 2.171,88",
+   "R$ 2.654,52",
+   "R$ 1.930,56",
+   "R$ 2.413,20",
+   "R$ 3.016,50"
+  ],
+  "correta": 3,
+  "explicacao": "Aumento = 20% de R$ 2.011,00 = R$ 402,20. Novo preço = R$ 2.413,20.",
+  "imagem": "imagens/BAN-q37244.png"
+ },
+ {
+  "id": "q37245",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Bruno comprou, em Belém (PA), um bem de R$ 3.000,00 com desconto de 25% à vista. Quanto pagou?",
+  "alternativas": [
+   "R$ 2.025,00",
+   "R$ 2.475,00",
+   "R$ 1.800,00",
+   "R$ 2.812,50",
+   "R$ 2.250,00"
+  ],
+  "correta": 4,
+  "explicacao": "Desconto = 25% de R$ 3.000,00 = R$ 750,00. Pagou R$ 3.000,00 − R$ 750,00 = R$ 2.250,00.",
+  "imagem": "imagens/BAN-q37245.png"
+ },
+ {
+  "id": "q37246",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Regra de três simples",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Belém (PA), 10 agentes atendem 120 clientes por dia, mantido o ritmo. Quantos clientes 12 agentes atenderiam por dia?",
+  "alternativas": [
+   "144 clientes",
+   "130 clientes",
+   "158 clientes",
+   "115 clientes",
+   "180 clientes"
+  ],
+  "correta": 0,
+  "explicacao": "Proporção direta: x = 120 × 12 / 10 = 144 clientes.",
+  "imagem": "imagens/BAN-q37246.png"
+ },
+ {
+  "id": "q37247",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Média ponderada",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa avaliação interna em Belém (PA), Bruno obteve notas 9, 8 e 10, com pesos 1, 2 e 3, respectivamente. Qual a média ponderada?",
+  "alternativas": [
+   "8,25",
+   "9,17",
+   "10,08",
+   "7,79",
+   "10,54"
+  ],
+  "correta": 1,
+  "explicacao": "Média = (9×1 + 8×2 + 10×3)/6 = 55/6 = 9,17.",
+  "imagem": "imagens/BAN-q37247.png"
+ },
+ {
+  "id": "q37248",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Numa urna de sorteio promocional em Belém (PA) há 6 bolas vermelhas e 5 azuis, todas iguais. Retirando uma ao acaso, qual a probabilidade de sair vermelha?",
+  "alternativas": [
+   "43,6%",
+   "65,5%",
+   "54,5%",
+   "32,7%",
+   "76,4%"
+  ],
+  "correta": 2,
+  "explicacao": "P = casos favoráveis/total = 6/11 = 54,5%.",
+  "imagem": "imagens/BAN-q37248.png"
+ },
+ {
+  "id": "q37249",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Amortização (SAC)",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Bruno financiou R$ 120.000,00 pelo SAC em 12 parcelas mensais, com juros de 1% ao mês sobre o saldo devedor. Qual o valor da primeira prestação?",
+  "alternativas": [
+   "R$ 10.080,00",
+   "R$ 12.320,00",
+   "R$ 8.960,00",
+   "R$ 11.200,00",
+   "R$ 14.000,00"
+  ],
+  "correta": 3,
+  "explicacao": "Amortização = R$ 120.000,00/12 = R$ 10.000,00. Juros do 1º mês = 1% de R$ 120.000,00 = R$ 1.200,00. Prestação = R$ 11.200,00.",
+  "imagem": "imagens/BAN-q37249.png"
+ },
+ {
+  "id": "q37250",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Divisão proporcional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em Belém (PA), um bônus de R$ 4.500,00 será dividido entre Bruno e um colega na razão de 2 para 3. Quanto recebe Bruno, a quem cabe a menor parte?",
+  "alternativas": [
+   "R$ 1.620,00",
+   "R$ 1.980,00",
+   "R$ 1.440,00",
+   "R$ 2.250,00",
+   "R$ 1.800,00"
+  ],
+  "correta": 4,
+  "explicacao": "Soma das partes = 5. Parte de Bruno = R$ 4.500,00 × 2/5 = R$ 1.800,00.",
+  "imagem": "imagens/BAN-q37250.png"
+ },
+ {
+  "id": "q37251",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Acessibilidade",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Macapá (AP), ao atender um pequeno pecuarista, Paulo reflete: Garantir acessibilidade no atendimento bancário inclui:",
+  "alternativas": [
+   "rampas, sinalização adequada e canais acessíveis a pessoas com deficiência",
+   "atender apenas por escadas",
+   "exigir acompanhante de todos os clientes",
+   "usar apenas letras pequenas nos contratos",
+   "eliminar o atendimento presencial"
+  ],
+  "correta": 0,
+  "explicacao": "Acessibilidade é direito e requisito de inclusão nos serviços."
+ },
+ {
+  "id": "q37252",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Qualidade",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Boa Vista (RR), ao atender uma artesã ribeirinha, Queila reflete: O indicador NPS (Net Promoter Score) mede:",
+  "alternativas": [
+   "o lucro líquido da agência",
+   "a propensão dos clientes a recomendar a empresa",
+   "a taxa de inadimplência",
+   "o tempo médio de fila",
+   "o número de contas abertas"
+  ],
+  "correta": 1,
+  "explicacao": "NPS classifica promotores, neutros e detratores a partir da intenção de recomendação."
+ },
+ {
+  "id": "q37253",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Fidelização",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Palmas (TO), ao atender um produtor de cacau, Rafael reflete: Churn é a taxa que indica:",
+  "alternativas": [
+   "novos clientes captados",
+   "vendas por funcionário",
+   "o percentual de clientes que deixam de usar o serviço em um período",
+   "reclamações resolvidas",
+   "produtos por cliente"
+  ],
+  "correta": 2,
+  "explicacao": "Churn mede evasão de clientes; reduzi-lo é objetivo de retenção."
+ },
+ {
+  "id": "q37254",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Vendas",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Santarém (PA), ao atender uma comerciante de feira livre, Sônia reflete: Cross-selling (venda cruzada) é:",
+  "alternativas": [
+   "vender o mesmo produto duas vezes sem necessidade",
+   "trocar o produto por um mais barato",
+   "vender apenas para novos clientes",
+   "oferecer produto complementar ao que o cliente já possui, quando adequado",
+   "cancelar produtos do cliente"
+  ],
+  "correta": 3,
+  "explicacao": "Venda cruzada oferece complementos pertinentes, respeitada a necessidade do cliente."
+ },
+ {
+  "id": "q37255",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Vendas",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Marabá (PA), ao atender um produtor de açaí, Tiago reflete: Up-selling consiste em:",
+  "alternativas": [
+   "oferecer produto inferior sem avisar",
+   "vender para a concorrência",
+   "reduzir o limite do cliente",
+   "cobrar tarifa adicional oculta",
+   "sugerir versão superior ou mais completa do produto, com benefício claro ao cliente"
+  ],
+  "correta": 4,
+  "explicacao": "Up-selling propõe upgrade vantajoso e transparente."
+ },
+ {
+  "id": "q37256",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Negociação",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Cuiabá (MT), ao atender uma extrativista de castanha-do-pará, Ana reflete: Numa negociação ganha-ganha, busca-se:",
+  "alternativas": [
+   "acordo que atenda aos interesses das duas partes de forma sustentável",
+   "vencer a qualquer custo, mesmo prejudicando o cliente",
+   "esconder informações relevantes",
+   "impor condições sem diálogo",
+   "adiar indefinidamente a decisão"
+  ],
+  "correta": 0,
+  "explicacao": "Negociação integrativa cria valor e preserva o relacionamento."
+ },
+ {
+  "id": "q37257",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Comunicação",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Belém (PA), ao atender um pescador artesanal, Bruno reflete: Linguagem clara ao explicar um contrato de crédito significa:",
+  "alternativas": [
+   "usar apenas termos técnicos em inglês",
+   "apresentar taxas, prazos e encargos em termos compreensíveis, sem jargão desnecessário",
+   "ler o contrato rapidamente sem pausas",
+   "omitir o custo efetivo total",
+   "entregar o contrato só após a assinatura"
+  ],
+  "correta": 1,
+  "explicacao": "Clareza e transparência são deveres na oferta de crédito."
+ },
+ {
+  "id": "q37258",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Reclamações",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Manaus (AM), ao atender uma agricultora familiar, Carla reflete: Ao receber uma reclamação, a primeira atitude adequada é:",
+  "alternativas": [
+   "culpar o cliente pelo problema",
+   "ignorar até o cliente desistir",
+   "ouvir, registrar, apurar e dar retorno ao cliente no prazo informado",
+   "transferir sem registrar o caso",
+   "oferecer produto para compensar sem apurar"
+  ],
+  "correta": 2,
+  "explicacao": "Escuta, registro e solução com retorno são o fluxo correto de tratamento."
+ },
+ {
+  "id": "q37259",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Ouvidoria",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Porto Velho (RO), ao atender um pequeno pecuarista, Diego reflete: A ouvidoria de uma instituição financeira atua como:",
+  "alternativas": [
+   "primeiro canal de vendas da agência",
+   "setor de cobrança judicial",
+   "fiscal do Banco Central",
+   "canal de última instância interna para demandas não resolvidas nos canais primários",
+   "cartório de protestos"
+  ],
+  "correta": 3,
+  "explicacao": "A ouvidoria revisa casos não solucionados no atendimento comum."
+ },
+ {
+  "id": "q37260",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Experiência do cliente",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Rio Branco (AC), ao atender uma artesã ribeirinha, Elisa reflete: Mapear a jornada do cliente ajuda a:",
+  "alternativas": [
+   "aumentar a burocracia",
+   "eliminar canais digitais",
+   "padronizar senhas dos clientes",
+   "reduzir a equipe de atendimento",
+   "identificar pontos de contato e atritos, melhorando a experiência"
+  ],
+  "correta": 4,
+  "explicacao": "A jornada revela onde o cliente encontra dificuldades e oportunidades de melhoria."
+ },
+ {
+  "id": "q37261",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Valor percebido",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Macapá (AP), ao atender um produtor de cacau, Fábio reflete: Valor percebido pelo cliente resulta principalmente de:",
+  "alternativas": [
+   "benefícios percebidos em relação aos custos e esforços envolvidos",
+   "apenas do menor preço",
+   "somente da propaganda",
+   "do tamanho da agência",
+   "da quantidade de tarifas"
+  ],
+  "correta": 0,
+  "explicacao": "Valor é a relação entre benefícios recebidos e sacrifícios feitos."
+ },
+ {
+  "id": "q37262",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Prospecção",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Boa Vista (RR), ao atender uma comerciante de feira livre, Gisele reflete: Uma abordagem de prospecção responsável deve respeitar:",
+  "alternativas": [
+   "o envio ilimitado de mensagens a qualquer horário",
+   "o consentimento e a privacidade do potencial cliente, conforme a LGPD",
+   "o uso de dados comprados sem origem lícita",
+   "a insistência após recusa expressa",
+   "a ocultação da identidade da empresa"
+  ],
+  "correta": 1,
+  "explicacao": "Prospecção deve observar privacidade, consentimento e boas práticas."
+ },
+ {
+  "id": "q37263",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Metas",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Palmas (TO), ao atender um produtor de açaí, Heitor reflete: Metas comerciais saudáveis devem ser:",
+  "alternativas": [
+   "inatingíveis para pressionar a equipe",
+   "cumpridas mesmo com venda inadequada",
+   "claras, alcançáveis e compatíveis com a conduta ética e a necessidade do cliente",
+   "secretas para os funcionários",
+   "baseadas só em quantidade, sem qualidade"
+  ],
+  "correta": 2,
+  "explicacao": "Meta sem ética gera venda indevida e risco reputacional e regulatório."
+ },
+ {
+  "id": "q37264",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Atendimento digital",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Santarém (PA), ao atender uma extrativista de castanha-do-pará, Iara reflete: No atendimento por canais digitais, é essencial:",
+  "alternativas": [
+   "pedir a senha completa por e-mail",
+   "compartilhar dados em redes sociais",
+   "dispensar qualquer identificação",
+   "autenticar o cliente e proteger seus dados durante a interação",
+   "enviar contratos sem registro"
+  ],
+  "correta": 3,
+  "explicacao": "Segurança e autenticação protegem cliente e instituição no digital."
+ },
+ {
+  "id": "q37265",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Gestão de carteira",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Marabá (PA), ao atender um pescador artesanal, João reflete: Revisar periodicamente a carteira de clientes permite:",
+  "alternativas": [
+   "apagar cadastros antigos sem critério",
+   "aumentar tarifas automaticamente",
+   "cancelar contas sem aviso",
+   "substituir o cadastro do cliente",
+   "identificar necessidades, riscos e oportunidades de relacionamento"
+  ],
+  "correta": 4,
+  "explicacao": "Gestão ativa da carteira sustenta relacionamento e resultado."
+ },
+ {
+  "id": "q37266",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Argumentação",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Cuiabá (MT), ao atender uma agricultora familiar, Karina reflete: Uma boa argumentação de vendas conecta:",
+  "alternativas": [
+   "características do produto aos benefícios concretos para aquele cliente",
+   "apenas slogans publicitários",
+   "comparações falsas com concorrentes",
+   "pressão por tempo limitado inventada",
+   "promessas de retorno garantido em investimento de risco"
+  ],
+  "correta": 0,
+  "explicacao": "Argumentar é traduzir atributos em benefícios reais e comprováveis."
+ },
+ {
+  "id": "q37267",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Precificação",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Belém (PA), ao atender um pequeno pecuarista, Lucas reflete: Ao apresentar o preço de um financiamento, deve-se destacar também:",
+  "alternativas": [
+   "apenas o valor da parcela",
+   "o custo efetivo total e o valor total a pagar",
+   "somente a primeira prestação",
+   "o desconto verbal sem registro",
+   "a taxa sem os demais encargos"
+  ],
+  "correta": 1,
+  "explicacao": "Transparência exige CET e montante total da operação."
+ },
+ {
+  "id": "q37268",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Diversidade",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Manaus (AM), ao atender uma artesã ribeirinha, Marina reflete: Atender com respeito à diversidade significa:",
+  "alternativas": [
+   "priorizar clientes por aparência",
+   "usar linguagem ofensiva com quem discorda",
+   "tratar todos os clientes sem discriminação, adaptando a comunicação às suas necessidades",
+   "recusar atendimento a grupos específicos",
+   "impor crenças pessoais ao cliente"
+  ],
+  "correta": 2,
+  "explicacao": "Respeito e não discriminação são bases do atendimento e da ética."
+ },
+ {
+  "id": "q37269",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Trabalho em equipe",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Porto Velho (RO), ao atender um produtor de cacau, Nelson reflete: Numa agência, compartilhar informações relevantes sobre um cliente com a equipe, respeitado o sigilo, ajuda a:",
+  "alternativas": [
+   "expor dados do cliente publicamente",
+   "duplicar vendas inadequadas",
+   "evitar qualquer registro formal",
+   "dar continuidade e qualidade ao atendimento",
+   "substituir a responsabilidade individual"
+  ],
+  "correta": 3,
+  "explicacao": "Colaboração interna, com sigilo, melhora a experiência do cliente."
+ },
+ {
+  "id": "q37270",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Gestão do tempo",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Rio Branco (AC), ao atender uma comerciante de feira livre, Olívia reflete: Priorizar tarefas comerciais por urgência e importância ajuda a:",
+  "alternativas": [
+   "adiar sempre o atendimento presencial",
+   "ignorar demandas de clientes antigos",
+   "trabalhar sem planejamento",
+   "acumular pendências sem registro",
+   "cumprir prazos e focar ações de maior impacto no cliente e no resultado"
+  ],
+  "correta": 4,
+  "explicacao": "Gestão de prioridades organiza a rotina comercial."
+ },
+ {
+  "id": "q37271",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Indicadores",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Macapá (AP), ao atender um produtor de açaí, Paulo reflete: Ticket médio é calculado por:",
+  "alternativas": [
+   "receita total dividida pelo número de vendas ou clientes no período",
+   "número de clientes dividido pela receita",
+   "lucro dividido pelo número de funcionários",
+   "vendas divididas pelos dias úteis, apenas",
+   "receita multiplicada pelo número de produtos"
+  ],
+  "correta": 0,
+  "explicacao": "Ticket médio = receita / quantidade de transações ou clientes."
+ },
+ {
+  "id": "q37272",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Boa Vista (RR), ao atender uma extrativista de castanha-do-pará, Queila reflete: No funil de vendas, a etapa de prospecção consiste em:",
+  "alternativas": [
+   "fechar contratos já assinados",
+   "identificar e abordar potenciais clientes com perfil para a oferta",
+   "cobrar clientes inadimplentes",
+   "arquivar propostas recusadas",
+   "treinar a equipe de caixa"
+  ],
+  "correta": 1,
+  "explicacao": "Prospecção é a busca ativa de novos clientes potenciais."
+ },
+ {
+  "id": "q37273",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Segmentação",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Palmas (TO), ao atender um pescador artesanal, Rafael reflete: Segmentar a carteira de clientes serve para:",
+  "alternativas": [
+   "tratar todos os clientes de forma idêntica",
+   "eliminar clientes de baixa renda",
+   "agrupar clientes por perfil e necessidades, oferecendo abordagens adequadas a cada grupo",
+   "aumentar tarifas sem aviso",
+   "reduzir o horário de atendimento"
+  ],
+  "correta": 2,
+  "explicacao": "Segmentação permite ofertas e comunicação mais relevantes por perfil."
+ },
+ {
+  "id": "q37274",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Marketing",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Santarém (PA), ao atender uma agricultora familiar, Sônia reflete: Os 4 Ps do marketing são:",
+  "alternativas": [
+   "pessoas, processo, prova e preço",
+   "produto, prazo, parcela e promoção",
+   "pesquisa, planejamento, produção e preço",
+   "produto, preço, praça (distribuição) e promoção",
+   "praça, público, propaganda e parcela"
+  ],
+  "correta": 3,
+  "explicacao": "Produto, preço, praça e promoção formam o composto clássico de marketing."
+ },
+ {
+  "id": "q37275",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Atendimento",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Marabá (PA), ao atender um pequeno pecuarista, Tiago reflete: Escuta ativa no atendimento significa:",
+  "alternativas": [
+   "falar sem interrupção até o cliente aceitar",
+   "encerrar a conversa rapidamente",
+   "oferecer o produto mais caro primeiro",
+   "evitar perguntas do cliente",
+   "ouvir com atenção, confirmar entendimento e responder às necessidades do cliente"
+  ],
+  "correta": 4,
+  "explicacao": "Escutar, parafrasear e confirmar gera confiança e soluções adequadas."
+ },
+ {
+  "id": "q37276",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Objeções",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Cuiabá (MT), ao atender uma artesã ribeirinha, Ana reflete: Diante da objeção 'a taxa está alta', a conduta adequada é:",
+  "alternativas": [
+   "ouvir, esclarecer o custo total e os benefícios, sem pressionar indevidamente",
+   "esconder encargos para fechar a venda",
+   "ameaçar cancelar a conta do cliente",
+   "oferecer desconto não autorizado",
+   "encerrar o atendimento imediatamente"
+  ],
+  "correta": 0,
+  "explicacao": "Tratar objeções com transparência e informação preserva a relação e a ética."
+ },
+ {
+  "id": "q37277",
+  "materia": "Vendas e Atendimento",
+  "assunto": "CRM",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Belém (PA), ao atender um produtor de cacau, Bruno reflete: Um sistema de CRM ajuda a equipe comercial principalmente a:",
+  "alternativas": [
+   "emitir moeda e controlar o caixa",
+   "registrar interações e acompanhar o relacionamento e as oportunidades com clientes",
+   "fiscalizar operações de câmbio",
+   "substituir a análise de crédito",
+   "definir a taxa Selic"
+  ],
+  "correta": 1,
+  "explicacao": "CRM organiza dados e histórico do cliente para gestão do relacionamento."
+ },
+ {
+  "id": "q37278",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Pós-venda",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Manaus (AM), ao atender uma comerciante de feira livre, Carla reflete: O pós-venda bem feito contribui para:",
+  "alternativas": [
+   "aumentar reclamações na ouvidoria",
+   "reduzir a confiança na instituição",
+   "fidelização, satisfação e novas oportunidades com o cliente",
+   "eliminar a necessidade de qualidade",
+   "dispensar o cumprimento do contrato"
+  ],
+  "correta": 2,
+  "explicacao": "Acompanhar após a venda fortalece o vínculo e a recompra."
+ },
+ {
+  "id": "q37279",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Adequação do produto",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Porto Velho (RO), ao atender um produtor de açaí, Diego reflete: Antes de oferecer um investimento, verificar perfil de risco, objetivos e prazo do cliente é prática de:",
+  "alternativas": [
+   "venda casada",
+   "prospecção fria",
+   "cobrança extrajudicial",
+   "adequação do produto ao perfil do cliente (suitability)",
+   "gestão de estoque"
+  ],
+  "correta": 3,
+  "explicacao": "Suitability garante que a recomendação combina com o perfil do investidor."
+ },
+ {
+  "id": "q37280",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Ética em vendas",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Rio Branco (AC), ao atender uma extrativista de castanha-do-pará, Elisa reflete: Oferecer produto que o cliente não precisa, apenas para bater meta, viola:",
+  "alternativas": [
+   "a regra de segmentação",
+   "o funil de vendas",
+   "o horário bancário",
+   "a política de senhas",
+   "a ética profissional e o dever de transparência com o consumidor"
+  ],
+  "correta": 4,
+  "explicacao": "Vender sem necessidade do cliente é conduta antiética e pode gerar sanções."
+ },
+ {
+  "id": "q37281",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Direitos do consumidor",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Macapá (AP), ao atender um pescador artesanal, Fábio reflete: Em compra feita fora do estabelecimento comercial (por telefone ou internet), o CDC assegura ao consumidor:",
+  "alternativas": [
+   "direito de arrependimento em até 7 dias do recebimento",
+   "prazo de 90 dias para desistir sem custo em qualquer caso",
+   "nenhum direito de desistência",
+   "troca apenas por produto mais caro",
+   "reembolso somente em mercadorias"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 49 do CDC prevê desistência em 7 dias nas contratações fora do estabelecimento."
+ },
+ {
+  "id": "q37282",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Atendimento prioritário",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Na agência do BASA em Boa Vista (RR), ao atender uma agricultora familiar, Gisele reflete: O atendimento prioritário em agências deve ser assegurado, entre outros, a:",
+  "alternativas": [
+   "clientes com maior saldo apenas",
+   "idosos, gestantes, pessoas com deficiência e pessoas com criança de colo",
+   "funcionários de outras empresas",
+   "quem chegar por aplicativo",
+   "somente correntistas antigos"
+  ],
+  "correta": 1,
+  "explicacao": "A legislação garante prioridade a grupos específicos no atendimento."
+ },
+ {
+  "id": "q37283",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem mostra o funil hipotético de uma campanha do BASA em Palmas (TO): 211 interessados e taxa de conversão de 10%. Quantas vendas resultaram?",
+  "alternativas": [
+   "19 vendas",
+   "23 vendas",
+   "21 vendas",
+   "17 vendas",
+   "26 vendas"
+  ],
+  "correta": 2,
+  "explicacao": "Vendas = 211 × 10% = 21 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37283.png"
+ },
+ {
+  "id": "q37284",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a imagem do funil hipotético em Santarém (PA) (BASA): 261 interessados, conversão de 15% e ticket médio de R$ 400,00. Qual a receita estimada da campanha?",
+  "alternativas": [
+   "R$ 14.040,00",
+   "R$ 17.160,00",
+   "R$ 12.480,00",
+   "R$ 15.600,00",
+   "R$ 19.500,00"
+  ],
+  "correta": 3,
+  "explicacao": "Vendas = 261 × 15% = 39. Receita = 39 × R$ 400,00 = R$ 15.600,00 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37284.png"
+ },
+ {
+  "id": "q37285",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem mostra o funil hipotético de uma campanha do BASA em Marabá (PA): 311 interessados e taxa de conversão de 20%. Quantas vendas resultaram?",
+  "alternativas": [
+   "56 vendas",
+   "68 vendas",
+   "50 vendas",
+   "78 vendas",
+   "62 vendas"
+  ],
+  "correta": 4,
+  "explicacao": "Vendas = 311 × 20% = 62 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37285.png"
+ },
+ {
+  "id": "q37286",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a imagem do funil hipotético em Cuiabá (MT) (BASA): 361 interessados, conversão de 25% e ticket médio de R$ 600,00. Qual a receita estimada da campanha?",
+  "alternativas": [
+   "R$ 54.000,00",
+   "R$ 48.600,00",
+   "R$ 59.400,00",
+   "R$ 43.200,00",
+   "R$ 67.500,00"
+  ],
+  "correta": 0,
+  "explicacao": "Vendas = 361 × 25% = 90. Receita = 90 × R$ 600,00 = R$ 54.000,00 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37286.png"
+ },
+ {
+  "id": "q37287",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem mostra o funil hipotético de uma campanha do BASA em Belém (PA): 411 interessados e taxa de conversão de 10%. Quantas vendas resultaram?",
+  "alternativas": [
+   "37 vendas",
+   "41 vendas",
+   "45 vendas",
+   "33 vendas",
+   "51 vendas"
+  ],
+  "correta": 1,
+  "explicacao": "Vendas = 411 × 10% = 41 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37287.png"
+ },
+ {
+  "id": "q37288",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a imagem do funil hipotético em Manaus (AM) (BASA): 461 interessados, conversão de 15% e ticket médio de R$ 800,00. Qual a receita estimada da campanha?",
+  "alternativas": [
+   "R$ 49.680,00",
+   "R$ 60.720,00",
+   "R$ 55.200,00",
+   "R$ 44.160,00",
+   "R$ 69.000,00"
+  ],
+  "correta": 2,
+  "explicacao": "Vendas = 461 × 15% = 69. Receita = 69 × R$ 800,00 = R$ 55.200,00 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37288.png"
+ },
+ {
+  "id": "q37289",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem mostra o funil hipotético de uma campanha do BASA em Porto Velho (RO): 511 interessados e taxa de conversão de 20%. Quantas vendas resultaram?",
+  "alternativas": [
+   "92 vendas",
+   "112 vendas",
+   "82 vendas",
+   "102 vendas",
+   "128 vendas"
+  ],
+  "correta": 3,
+  "explicacao": "Vendas = 511 × 20% = 102 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37289.png"
+ },
+ {
+  "id": "q37290",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a imagem do funil hipotético em Rio Branco (AC) (BASA): 561 interessados, conversão de 25% e ticket médio de R$ 1.000,00. Qual a receita estimada da campanha?",
+  "alternativas": [
+   "R$ 126.000,00",
+   "R$ 154.000,00",
+   "R$ 112.000,00",
+   "R$ 175.000,00",
+   "R$ 140.000,00"
+  ],
+  "correta": 4,
+  "explicacao": "Vendas = 561 × 25% = 140. Receita = 140 × R$ 1.000,00 = R$ 140.000,00 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37290.png"
+ },
+ {
+  "id": "q37291",
+  "materia": "Informática",
+  "assunto": "Editores de texto",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Marabá (PA), Tiago precisa saber: O atalho Ctrl+C, em editores usuais, serve para:",
+  "alternativas": [
+   "copiar o conteúdo selecionado",
+   "colar o conteúdo",
+   "desfazer a última ação",
+   "salvar o documento",
+   "imprimir a página"
+  ],
+  "correta": 0,
+  "explicacao": "Ctrl+C copia; Ctrl+V cola; Ctrl+Z desfaz; Ctrl+S salva (em muitos programas)."
+ },
+ {
+  "id": "q37292",
+  "materia": "Informática",
+  "assunto": "Editores de texto",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Cuiabá (MT), Ana precisa saber: Arquivos em formato PDF são amplamente usados porque:",
+  "alternativas": [
+   "só abrem no computador de origem",
+   "preservam a formatação e podem ser lidos em diferentes dispositivos",
+   "não permitem qualquer leitura",
+   "ocupam sempre mais espaço que vídeos",
+   "substituem bancos de dados"
+  ],
+  "correta": 1,
+  "explicacao": "PDF mantém layout fiel e é padrão para documentos e comprovantes."
+ },
+ {
+  "id": "q37293",
+  "materia": "Informática",
+  "assunto": "Navegadores",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Belém (PA), Bruno precisa saber: Cookies de navegação são:",
+  "alternativas": [
+   "vírus que apagam o disco rígido",
+   "programas de edição de imagem",
+   "pequenos arquivos que sites gravam para lembrar preferências e sessões",
+   "senhas mestras do navegador",
+   "cabos de conexão de rede"
+  ],
+  "correta": 2,
+  "explicacao": "Cookies guardam informações de sessão e preferências do usuário."
+ },
+ {
+  "id": "q37294",
+  "materia": "Informática",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Manaus (AM), Carla precisa saber: Computação em nuvem significa, em essência:",
+  "alternativas": [
+   "guardar arquivos apenas em pen drives",
+   "instalar programas sem licença",
+   "trabalhar sem energia elétrica",
+   "usar recursos e serviços de computação pela internet, sob demanda",
+   "usar somente computadores locais"
+  ],
+  "correta": 3,
+  "explicacao": "Nuvem oferece armazenamento e processamento remotos escaláveis."
+ },
+ {
+  "id": "q37295",
+  "materia": "Informática",
+  "assunto": "Hardware",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Porto Velho (RO), Diego precisa saber: A memória RAM de um computador:",
+  "alternativas": [
+   "guarda arquivos permanentemente como um HD",
+   "é o processador central da máquina",
+   "conecta o computador à impressora",
+   "substitui o sistema operacional",
+   "armazena temporariamente dados em uso, perdendo o conteúdo ao desligar"
+  ],
+  "correta": 4,
+  "explicacao": "RAM é memória volátil de trabalho; armazenamento permanente fica em SSD/HD."
+ },
+ {
+  "id": "q37296",
+  "materia": "Informática",
+  "assunto": "Hardware",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Rio Branco (AC), Elisa precisa saber: Um SSD diferencia-se de um HD tradicional principalmente por:",
+  "alternativas": [
+   "não ter partes móveis e ser, em geral, mais rápido",
+   "ter menor capacidade sempre",
+   "funcionar apenas com internet",
+   "ser um tipo de monitor",
+   "dispensar sistema operacional"
+  ],
+  "correta": 0,
+  "explicacao": "SSD usa memória flash, sem discos giratórios, com acesso mais veloz."
+ },
+ {
+  "id": "q37297",
+  "materia": "Informática",
+  "assunto": "Correio eletrônico",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Macapá (AP), Fábio precisa saber: Ao receber e-mail suspeito pedindo senha do banco, a conduta correta é:",
+  "alternativas": [
+   "responder com a senha para confirmar",
+   "não clicar em links nem informar dados, e verificar pelos canais oficiais",
+   "encaminhar a todos os colegas",
+   "baixar os anexos para conferir",
+   "ligar para o número indicado na mensagem suspeita"
+  ],
+  "correta": 1,
+  "explicacao": "Bancos não pedem senha por e-mail; confirme sempre nos canais oficiais."
+ },
+ {
+  "id": "q37298",
+  "materia": "Informática",
+  "assunto": "Assinatura digital",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Boa Vista (RR), Gisele precisa saber: A assinatura digital com certificado ICP-Brasil garante:",
+  "alternativas": [
+   "que o documento nunca será lido",
+   "isenção de impostos sobre o contrato",
+   "autenticidade, integridade e não repúdio do documento assinado",
+   "impressão automática em papel timbrado",
+   "tradução do documento para outros idiomas"
+  ],
+  "correta": 2,
+  "explicacao": "Certificado digital vincula a assinatura ao titular e detecta alterações."
+ },
+ {
+  "id": "q37299",
+  "materia": "Informática",
+  "assunto": "Software",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Palmas (TO), Heitor precisa saber: Software livre caracteriza-se por permitir, em geral:",
+  "alternativas": [
+   "uso sem qualquer licença ou regra",
+   "apenas uso comercial pago",
+   "proibição de cópias em qualquer caso",
+   "usar, estudar, modificar e redistribuir o programa conforme sua licença",
+   "funcionar sem computador"
+  ],
+  "correta": 3,
+  "explicacao": "Liberdades de uso e modificação definem o software livre, respeitada a licença."
+ },
+ {
+  "id": "q37300",
+  "materia": "Informática",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Santarém (PA), Iara precisa saber: Uma senha forte deve ser:",
+  "alternativas": [
+   "a data de nascimento do usuário",
+   "a mesma em todos os sites",
+   "apenas números sequenciais",
+   "o nome do banco",
+   "longa, única para cada serviço e difícil de adivinhar"
+  ],
+  "correta": 4,
+  "explicacao": "Senhas longas e exclusivas, com gerenciador, reduzem risco de invasão."
+ },
+ {
+  "id": "q37301",
+  "materia": "Informática",
+  "assunto": "Internet",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Marabá (PA), João precisa saber: O endereço IP de um dispositivo serve para:",
+  "alternativas": [
+   "identificá-lo e permitir sua comunicação em rede",
+   "guardar a senha do usuário",
+   "aumentar a memória do aparelho",
+   "traduzir textos automaticamente",
+   "fazer pagamentos sem conta"
+  ],
+  "correta": 0,
+  "explicacao": "IP é o identificador lógico do dispositivo na rede."
+ },
+ {
+  "id": "q37302",
+  "materia": "Informática",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Cuiabá (MT), Karina precisa saber: Em um banco de dados relacional, os dados são organizados principalmente em:",
+  "alternativas": [
+   "arquivos de imagem soltos",
+   "tabelas com linhas e colunas relacionadas",
+   "pastas de e-mail",
+   "planilhas sem estrutura",
+   "documentos de texto livre"
+  ],
+  "correta": 1,
+  "explicacao": "Tabelas relacionadas por chaves são a base do modelo relacional."
+ },
+ {
+  "id": "q37303",
+  "materia": "Informática",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Belém (PA), Lucas precisa saber: Phishing é um golpe que geralmente:",
+  "alternativas": [
+   "aumenta a velocidade da internet",
+   "faz backup automático dos arquivos",
+   "usa mensagens falsas para induzir a vítima a revelar dados ou clicar em links maliciosos",
+   "atualiza o antivírus do computador",
+   "criptografa legitimamente as senhas do usuário"
+  ],
+  "correta": 2,
+  "explicacao": "Phishing imita remetentes confiáveis para roubar credenciais e dados."
+ },
+ {
+  "id": "q37304",
+  "materia": "Informática",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Manaus (AM), Marina precisa saber: A autenticação em dois fatores (2FA) aumenta a segurança porque:",
+  "alternativas": [
+   "elimina a necessidade de senha forte",
+   "compartilha a senha com a equipe",
+   "dispensa atualizações do sistema",
+   "exige, além da senha, uma segunda comprovação de identidade",
+   "permite acesso sem identificação"
+  ],
+  "correta": 3,
+  "explicacao": "Um segundo fator dificulta o acesso mesmo se a senha vazar."
+ },
+ {
+  "id": "q37305",
+  "materia": "Informática",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Porto Velho (RO), Nelson precisa saber: Ransomware é um malware que:",
+  "alternativas": [
+   "acelera o processamento do computador",
+   "organiza fotos automaticamente",
+   "remove vírus do sistema",
+   "melhora a conexão de rede",
+   "criptografa arquivos da vítima e exige pagamento pelo resgate"
+  ],
+  "correta": 4,
+  "explicacao": "Ransomware sequestra dados mediante criptografia e extorsão."
+ },
+ {
+  "id": "q37306",
+  "materia": "Informática",
+  "assunto": "Backup",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Rio Branco (AC), Olívia precisa saber: A regra de backup 3-2-1 recomenda:",
+  "alternativas": [
+   "três cópias, em dois tipos de mídia, com uma fora do local principal",
+   "três senhas iguais em dois computadores",
+   "uma cópia a cada três anos",
+   "dois backups no mesmo disco, apenas",
+   "três usuários com a mesma senha"
+  ],
+  "correta": 0,
+  "explicacao": "Cópias múltiplas e uma externa protegem contra falhas e ataques."
+ },
+ {
+  "id": "q37307",
+  "materia": "Informática",
+  "assunto": "LGPD",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Macapá (AP), Paulo precisa saber: A Lei Geral de Proteção de Dados (LGPD) regula:",
+  "alternativas": [
+   "apenas o comércio eletrônico internacional",
+   "o tratamento de dados pessoais por empresas e órgãos públicos",
+   "o trânsito de veículos nas cidades",
+   "a emissão de moeda digital",
+   "o funcionamento das bolsas de valores"
+  ],
+  "correta": 1,
+  "explicacao": "A LGPD estabelece direitos dos titulares e deveres de quem trata dados pessoais."
+ },
+ {
+  "id": "q37308",
+  "materia": "Informática",
+  "assunto": "Redes",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Boa Vista (RR), Queila precisa saber: O protocolo HTTPS, usado em sites bancários, garante principalmente:",
+  "alternativas": [
+   "download mais rápido de arquivos",
+   "ausência total de vírus no site",
+   "comunicação criptografada entre navegador e servidor",
+   "acesso sem senha",
+   "publicidade personalizada"
+  ],
+  "correta": 2,
+  "explicacao": "O 'S' indica camada de segurança (TLS) que cifra os dados em trânsito."
+ },
+ {
+  "id": "q37309",
+  "materia": "Informática",
+  "assunto": "Redes",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Palmas (TO), Rafael precisa saber: A função do DNS na internet é:",
+  "alternativas": [
+   "armazenar senhas dos usuários",
+   "emitir certificados digitais",
+   "controlar o tráfego de veículos",
+   "traduzir nomes de domínio em endereços IP",
+   "fazer backup de sites"
+  ],
+  "correta": 3,
+  "explicacao": "DNS converte nomes legíveis, como o de um banco, no IP correspondente."
+ },
+ {
+  "id": "q37310",
+  "materia": "Informática",
+  "assunto": "Redes",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Santarém (PA), Sônia precisa saber: Uma rede local (LAN) caracteriza-se por:",
+  "alternativas": [
+   "cobrir vários países com cabos submarinos",
+   "ser exclusivamente sem fio",
+   "dispensar qualquer equipamento de rede",
+   "funcionar sem endereços IP",
+   "conectar dispositivos em área geograficamente limitada, como um escritório"
+  ],
+  "correta": 4,
+  "explicacao": "LAN é rede de curta distância, típica de empresas e residências."
+ },
+ {
+  "id": "q37311",
+  "materia": "Informática",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Marabá (PA), Tiago precisa saber: O sistema operacional de um computador é responsável por:",
+  "alternativas": [
+   "gerenciar hardware, arquivos e a execução dos programas",
+   "criar planilhas financeiras automaticamente",
+   "substituir todos os aplicativos",
+   "conectar a empresa à internet sozinho",
+   "imprimir documentos sem impressora"
+  ],
+  "correta": 0,
+  "explicacao": "Windows e Linux são exemplos de sistemas operacionais que gerenciam os recursos da máquina."
+ },
+ {
+  "id": "q37312",
+  "materia": "Informática",
+  "assunto": "Planilhas",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Cuiabá (MT), Ana precisa saber: Em uma planilha eletrônica, a função SOMA serve para:",
+  "alternativas": [
+   "calcular a média aritmética",
+   "somar os valores de um intervalo de células",
+   "contar células vazias",
+   "ordenar textos alfabeticamente",
+   "criar gráficos automaticamente"
+  ],
+  "correta": 1,
+  "explicacao": "SOMA(A1:A10), por exemplo, totaliza os valores do intervalo."
+ },
+ {
+  "id": "q37313",
+  "materia": "Informática",
+  "assunto": "Planilhas",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No trabalho diário na agência do BASA em Belém (PA), Bruno precisa saber: Para calcular a média dos valores de B2 até B11 em uma planilha, usa-se:",
+  "alternativas": [
+   "=SOMA(B2:B11)",
+   "=MÁXIMO(B2:B11)",
+   "=MÉDIA(B2:B11)",
+   "=CONTAR(B2:B11)",
+   "=SE(B2:B11)"
+  ],
+  "correta": 2,
+  "explicacao": "A função MÉDIA retorna a média aritmética do intervalo indicado."
+ },
+ {
+  "id": "q37314",
+  "materia": "Informática",
+  "assunto": "Atalhos de teclado",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela de atalhos da imagem, usada por Ana na agência do BASA em Cuiabá (MT). Qual atalho serve para copiar?",
+  "alternativas": [
+   "Ctrl+V",
+   "Ctrl+Z",
+   "Ctrl+S",
+   "Ctrl+C",
+   "Ctrl+P"
+  ],
+  "correta": 3,
+  "explicacao": "Na tabela, Ctrl+C corresponde a copiar.",
+  "imagem": "imagens/BAN-q37314.png"
+ },
+ {
+  "id": "q37315",
+  "materia": "Informática",
+  "assunto": "Atalhos de teclado",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela de atalhos da imagem, usada por Bruno na agência do BASA em Belém (PA). Qual atalho serve para desfazer?",
+  "alternativas": [
+   "Ctrl+V",
+   "Ctrl+S",
+   "Ctrl+P",
+   "Ctrl+F",
+   "Ctrl+Z"
+  ],
+  "correta": 4,
+  "explicacao": "Na tabela, Ctrl+Z corresponde a desfazer.",
+  "imagem": "imagens/BAN-q37315.png"
+ },
+ {
+  "id": "q37316",
+  "materia": "Informática",
+  "assunto": "Atalhos de teclado",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela de atalhos da imagem, usada por Carla na agência do BASA em Manaus (AM). Qual atalho serve para imprimir?",
+  "alternativas": [
+   "Ctrl+P",
+   "Ctrl+Z",
+   "Ctrl+S",
+   "Ctrl+F",
+   "Ctrl+X"
+  ],
+  "correta": 0,
+  "explicacao": "Na tabela, Ctrl+P corresponde a imprimir.",
+  "imagem": "imagens/BAN-q37316.png"
+ },
+ {
+  "id": "q37317",
+  "materia": "Informática",
+  "assunto": "Atalhos de teclado",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela de atalhos da imagem, usada por Diego na agência do BASA em Porto Velho (RO). Qual atalho serve para recortar?",
+  "alternativas": [
+   "Ctrl+S",
+   "Ctrl+X",
+   "Ctrl+P",
+   "Ctrl+F",
+   "Ctrl+A"
+  ],
+  "correta": 1,
+  "explicacao": "Na tabela, Ctrl+X corresponde a recortar.",
+  "imagem": "imagens/BAN-q37317.png"
+ },
+ {
+  "id": "q37318",
+  "materia": "Informática",
+  "assunto": "Atalhos de teclado",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela de atalhos da imagem, usada por Elisa na agência do BASA em Rio Branco (AC). Qual atalho serve para copiar?",
+  "alternativas": [
+   "Ctrl+P",
+   "Ctrl+F",
+   "Ctrl+C",
+   "Ctrl+X",
+   "Ctrl+A"
+  ],
+  "correta": 2,
+  "explicacao": "Na tabela, Ctrl+C corresponde a copiar.",
+  "imagem": "imagens/BAN-q37318.png"
+ },
+ {
+  "id": "q37319",
+  "materia": "Informática",
+  "assunto": "Atalhos de teclado",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela de atalhos da imagem, usada por Fábio na agência do BASA em Macapá (AP). Qual atalho serve para localizar/buscar?",
+  "alternativas": [
+   "Ctrl+X",
+   "Ctrl+A",
+   "Ctrl+C",
+   "Ctrl+F",
+   "Ctrl+V"
+  ],
+  "correta": 3,
+  "explicacao": "Na tabela, Ctrl+F corresponde a localizar/buscar.",
+  "imagem": "imagens/BAN-q37319.png"
+ },
+ {
+  "id": "q37320",
+  "materia": "Informática",
+  "assunto": "Atalhos de teclado",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a tabela de atalhos da imagem, usada por Gisele na agência do BASA em Boa Vista (RR). Qual atalho serve para selecionar tudo?",
+  "alternativas": [
+   "Ctrl+X",
+   "Ctrl+C",
+   "Ctrl+V",
+   "Ctrl+Z",
+   "Ctrl+A"
+  ],
+  "correta": 4,
+  "explicacao": "Na tabela, Ctrl+A corresponde a selecionar tudo.",
+  "imagem": "imagens/BAN-q37320.png"
+ },
+ {
+  "id": "q37321",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No atendimento do BASA em Belém (PA), Lucas consulta o mapa regional. Qual é a capital do estado do(a) Acre?",
+  "alternativas": [
+   "Rio Branco",
+   "Macapá",
+   "Manaus",
+   "São Luís",
+   "Cuiabá"
+  ],
+  "correta": 0,
+  "explicacao": "A capital de Acre é Rio Branco."
+ },
+ {
+  "id": "q37322",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No atendimento do BASA em Manaus (AM), Marina consulta o mapa regional. Qual é a capital do estado do(a) Amapá?",
+  "alternativas": [
+   "Manaus",
+   "Macapá",
+   "São Luís",
+   "Cuiabá",
+   "Belém"
+  ],
+  "correta": 1,
+  "explicacao": "A capital de Amapá é Macapá."
+ },
+ {
+  "id": "q37323",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No atendimento do BASA em Porto Velho (RO), Nelson consulta o mapa regional. Qual é a capital do estado do(a) Amazonas?",
+  "alternativas": [
+   "São Luís",
+   "Cuiabá",
+   "Manaus",
+   "Belém",
+   "Porto Velho"
+  ],
+  "correta": 2,
+  "explicacao": "A capital de Amazonas é Manaus."
+ },
+ {
+  "id": "q37324",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No atendimento do BASA em Rio Branco (AC), Olívia consulta o mapa regional. Qual é a capital do estado do(a) Maranhão?",
+  "alternativas": [
+   "Cuiabá",
+   "Belém",
+   "Porto Velho",
+   "São Luís",
+   "Boa Vista"
+  ],
+  "correta": 3,
+  "explicacao": "A capital de Maranhão é São Luís."
+ },
+ {
+  "id": "q37325",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No atendimento do BASA em Macapá (AP), Paulo consulta o mapa regional. Qual é a capital do estado do(a) Mato Grosso?",
+  "alternativas": [
+   "Belém",
+   "Porto Velho",
+   "Boa Vista",
+   "Palmas",
+   "Cuiabá"
+  ],
+  "correta": 4,
+  "explicacao": "A capital de Mato Grosso é Cuiabá."
+ },
+ {
+  "id": "q37326",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No atendimento do BASA em Boa Vista (RR), Queila consulta o mapa regional. Qual é a capital do estado do(a) Pará?",
+  "alternativas": [
+   "Belém",
+   "Porto Velho",
+   "Boa Vista",
+   "Palmas",
+   "Rio Branco"
+  ],
+  "correta": 0,
+  "explicacao": "A capital de Pará é Belém."
+ },
+ {
+  "id": "q37327",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No atendimento do BASA em Palmas (TO), Rafael consulta o mapa regional. Qual é a capital do estado do(a) Rondônia?",
+  "alternativas": [
+   "Boa Vista",
+   "Porto Velho",
+   "Palmas",
+   "Rio Branco",
+   "Macapá"
+  ],
+  "correta": 1,
+  "explicacao": "A capital de Rondônia é Porto Velho."
+ },
+ {
+  "id": "q37328",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No atendimento do BASA em Santarém (PA), Sônia consulta o mapa regional. Qual é a capital do estado do(a) Roraima?",
+  "alternativas": [
+   "Palmas",
+   "Rio Branco",
+   "Boa Vista",
+   "Macapá",
+   "Manaus"
+  ],
+  "correta": 2,
+  "explicacao": "A capital de Roraima é Boa Vista."
+ },
+ {
+  "id": "q37329",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "No atendimento do BASA em Marabá (PA), Tiago consulta o mapa regional. Qual é a capital do estado do(a) Tocantins?",
+  "alternativas": [
+   "Rio Branco",
+   "Macapá",
+   "Manaus",
+   "Palmas",
+   "São Luís"
+  ],
+  "correta": 3,
+  "explicacao": "A capital de Tocantins é Palmas."
+ },
+ {
+  "id": "q37330",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Geografia da Amazônia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Porto Velho (RO), pergunta-se: O maior estado brasileiro em extensão territorial, localizado na Amazônia Legal, é o:",
+  "alternativas": [
+   "Pará",
+   "Mato Grosso",
+   "Minas Gerais",
+   "Bahia",
+   "Amazonas"
+  ],
+  "correta": 4,
+  "explicacao": "O Amazonas é o maior estado do país em área."
+ },
+ {
+  "id": "q37331",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Geografia da Amazônia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Rio Branco (AC), pergunta-se: O Encontro das Águas, onde os rios Negro e Solimões correm lado a lado sem se misturar de imediato, fica próximo a:",
+  "alternativas": [
+   "Manaus (AM)",
+   "Belém (PA)",
+   "Porto Velho (RO)",
+   "Macapá (AP)",
+   "Palmas (TO)"
+  ],
+  "correta": 0,
+  "explicacao": "O fenômeno ocorre na confluência do Negro com o Solimões, perto de Manaus."
+ },
+ {
+  "id": "q37332",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Geografia da Amazônia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Macapá (AP), pergunta-se: A Zona Franca de Manaus é um modelo de desenvolvimento baseado em:",
+  "alternativas": [
+   "porto livre de impostos em todo o país",
+   "incentivos fiscais para indústria e comércio na capital amazonense",
+   "extração exclusiva de petróleo",
+   "turismo de neve",
+   "agricultura de clima temperado"
+  ],
+  "correta": 1,
+  "explicacao": "A Zona Franca atrai indústrias com incentivos fiscais na Amazônia Ocidental."
+ },
+ {
+  "id": "q37333",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Meio ambiente",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Boa Vista (RR), pergunta-se: O bioma predominante na maior parte da Amazônia Legal é a:",
+  "alternativas": [
+   "Caatinga",
+   "Pampa",
+   "Floresta Amazônica (floresta equatorial)",
+   "Mata de Araucárias",
+   "Restinga"
+  ],
+  "correta": 2,
+  "explicacao": "A floresta equatorial densa e úmida domina a região, com áreas de cerrado e pantanal nas bordas."
+ },
+ {
+  "id": "q37334",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Meio ambiente",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Palmas (TO), pergunta-se: Várzea, igapó e terra firme são tipos de:",
+  "alternativas": [
+   "solos do semiárido",
+   "correntes marítimas",
+   "formações de dunas",
+   "ambientes florestais amazônicos conforme a inundação",
+   "tipos de pastagem plantada"
+  ],
+  "correta": 3,
+  "explicacao": "Várzea e igapó são florestas inundáveis; terra firme não sofre inundação regular."
+ },
+ {
+  "id": "q37335",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Economia regional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Santarém (PA), pergunta-se: O açaí, fruto de grande importância econômica e alimentar, tem o Pará como:",
+  "alternativas": [
+   "menor produtor nacional",
+   "importador exclusivo",
+   "produtor apenas em estufa",
+   "estado sem produção registrada",
+   "principal produtor nacional"
+  ],
+  "correta": 4,
+  "explicacao": "O Pará lidera a produção brasileira de açaí, com destaque para o estuário amazônico."
+ },
+ {
+  "id": "q37336",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Economia regional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Marabá (PA), pergunta-se: A castanha-do-pará é produto típico do:",
+  "alternativas": [
+   "extrativismo florestal amazônico",
+   "cultivo irrigado do semiárido",
+   "litoral catarinense",
+   "pampa gaúcho",
+   "cerrado mineiro, exclusivamente"
+  ],
+  "correta": 0,
+  "explicacao": "A castanha é coletada de castanheiras nativas da floresta amazônica."
+ },
+ {
+  "id": "q37337",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "História regional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Cuiabá (MT), pergunta-se: O ciclo da borracha, no fim do século XIX e início do XX, enriqueceu principalmente as cidades de:",
+  "alternativas": [
+   "Fortaleza e Natal",
+   "Manaus e Belém",
+   "Goiânia e Palmas",
+   "Curitiba e Florianópolis",
+   "Salvador e Recife"
+  ],
+  "correta": 1,
+  "explicacao": "A exportação do látex financiou o apogeu de Manaus e Belém no período."
+ },
+ {
+  "id": "q37338",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Geografia da Amazônia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Belém (PA), pergunta-se: A Ilha de Marajó, uma das maiores ilhas fluviomarinhas do mundo, fica no estado do:",
+  "alternativas": [
+   "Amapá",
+   "Amazonas",
+   "Pará",
+   "Maranhão",
+   "Tocantins"
+  ],
+  "correta": 2,
+  "explicacao": "Marajó está na foz do Amazonas, no litoral paraense."
+ },
+ {
+  "id": "q37339",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Geografia da Amazônia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Manaus (AM), pergunta-se: O Parque Nacional dos Lençóis Maranhenses, de dunas e lagoas sazonais, fica no estado do:",
+  "alternativas": [
+   "Piauí",
+   "Ceará",
+   "Pará",
+   "Maranhão",
+   "Amapá"
+  ],
+  "correta": 3,
+  "explicacao": "Os Lençóis Maranhenses estão no litoral do Maranhão."
+ },
+ {
+  "id": "q37340",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Geografia da Amazônia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Porto Velho (RO), pergunta-se: O Jalapão, conhecido por dunas, fervedouros e chapadas, localiza-se no:",
+  "alternativas": [
+   "Goiás",
+   "Mato Grosso",
+   "Rondônia",
+   "Acre",
+   "Tocantins"
+  ],
+  "correta": 4,
+  "explicacao": "O Jalapão fica no leste do Tocantins."
+ },
+ {
+  "id": "q37341",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Geografia da Amazônia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Rio Branco (AC), pergunta-se: O estado brasileiro cortado pela Linha do Equador e que faz fronteira com a Guiana Francesa é o:",
+  "alternativas": [
+   "Amapá",
+   "Roraima",
+   "Amazonas",
+   "Pará",
+   "Acre"
+  ],
+  "correta": 0,
+  "explicacao": "O Amapá faz fronteira com a Guiana Francesa e é atravessado pelo Equador."
+ },
+ {
+  "id": "q37342",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Geografia da Amazônia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Macapá (AP), pergunta-se: O Acre faz fronteira internacional com:",
+  "alternativas": [
+   "Colômbia e Venezuela",
+   "Peru e Bolívia",
+   "Guiana e Suriname",
+   "Argentina e Paraguai",
+   "Uruguai e Bolívia"
+  ],
+  "correta": 1,
+  "explicacao": "O Acre limita-se com Peru e Bolívia, além de Amazonas e Rondônia."
+ },
+ {
+  "id": "q37343",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Energia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Boa Vista (RR), pergunta-se: A Usina Hidrelétrica de Belo Monte, uma das maiores do país, foi construída no rio Xingu, no estado do:",
+  "alternativas": [
+   "Rondônia",
+   "Tocantins",
+   "Pará",
+   "Mato Grosso",
+   "Amazonas"
+  ],
+  "correta": 2,
+  "explicacao": "Belo Monte está no rio Xingu, próximo a Altamira (PA)."
+ },
+ {
+  "id": "q37344",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Energia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Palmas (TO), pergunta-se: A Usina Hidrelétrica de Tucuruí localiza-se no rio Tocantins, no estado do:",
+  "alternativas": [
+   "Maranhão",
+   "Goiás",
+   "Tocantins",
+   "Pará",
+   "Amapá"
+  ],
+  "correta": 3,
+  "explicacao": "Tucuruí (PA) é uma das grandes hidrelétricas da Amazônia."
+ },
+ {
+  "id": "q37345",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Economia regional",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Santarém (PA), pergunta-se: Mato Grosso destaca-se nacionalmente na produção de:",
+  "alternativas": [
+   "uva e vinho de clima frio",
+   "trigo de inverno rigoroso",
+   "maçã de altitude",
+   "borracha de seringais nativos, apenas",
+   "soja e outros grãos do agronegócio"
+  ],
+  "correta": 4,
+  "explicacao": "MT lidera a produção brasileira de soja, milho e algodão."
+ },
+ {
+  "id": "q37346",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Meio ambiente",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Marabá (PA), pergunta-se: Bioeconomia na Amazônia refere-se a:",
+  "alternativas": [
+   "gerar valor econômico a partir da biodiversidade de forma sustentável",
+   "explorar a floresta sem limites",
+   "substituir espécies nativas por monoculturas",
+   "proibir qualquer atividade produtiva",
+   "importar produtos florestais de outros continentes"
+  ],
+  "correta": 0,
+  "explicacao": "Bioeconomia combina conservação, ciência e renda para populações locais."
+ },
+ {
+  "id": "q37347",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Geografia da Amazônia",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Cuiabá (MT), pergunta-se: Os rios Tocantins e Araguaia são fundamentais para o estado do Tocantins e deságuam em direção:",
+  "alternativas": [
+   "ao sul, rumo ao rio da Prata",
+   "ao norte, rumo ao estuário amazônico",
+   "ao leste, rumo ao Atlântico baiano",
+   "ao oeste, rumo ao Pacífico",
+   "ao sudeste, rumo ao rio Paraná"
+  ],
+  "correta": 1,
+  "explicacao": "Tocantins e Araguaia correm para o norte e formam grande bacia hidrográfica."
+ },
+ {
+  "id": "q37348",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Populações tradicionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BASA em Belém (PA), pergunta-se: Comunidades ribeirinhas amazônicas caracterizam-se por:",
+  "alternativas": [
+   "viver exclusivamente em grandes centros urbanos",
+   "dedicar-se apenas à mineração industrial",
+   "viver às margens dos rios, com economia ligada à pesca, ao extrativismo e à agricultura de várzea",
+   "não usar os rios para transporte",
+   "praticar somente pecuária extensiva em campos secos"
+  ],
+  "correta": 2,
+  "explicacao": "O rio é via de transporte, fonte de alimento e eixo da vida ribeirinha."
+ },
+ {
+  "id": "q37349",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem traz dados hipotéticos de atendimentos de educação financeira do BASA em cinco cidades da região, referentes a janeiro. Qual cidade registrou o maior número?",
+  "alternativas": [
+   "Belém",
+   "Manaus",
+   "Porto Velho",
+   "Rio Branco",
+   "Macapá"
+  ],
+  "correta": 3,
+  "explicacao": "Pelo gráfico, Rio Branco teve o maior valor, 92 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37349.png"
+ },
+ {
+  "id": "q37350",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a imagem com dados hipotéticos de atendimentos do BASA em cinco cidades da região Amazônia Legal, referentes a fevereiro. Qual o total de atendimentos?",
+  "alternativas": [
+   "261 atendimentos",
+   "319 atendimentos",
+   "232 atendimentos",
+   "362 atendimentos",
+   "290 atendimentos"
+  ],
+  "correta": 4,
+  "explicacao": "Somando as cidades: 52 + 69 + 86 + 33 + 50 = 290 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37350.png"
+ },
+ {
+  "id": "q37351",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Observe a imagem de dados hipotéticos de atendimentos do BASA em cinco cidades regionais, referentes a março. Qual a média de atendimentos por cidade?",
+  "alternativas": [
+   "69,0",
+   "62,1",
+   "75,9",
+   "55,2",
+   "86,2"
+  ],
+  "correta": 0,
+  "explicacao": "Média = (63 + 80 + 97 + 44 + 61)/5 = 345/5 = 69,0 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37351.png"
+ },
+ {
+  "id": "q37352",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem apresenta dados hipotéticos de atendimentos do BASA em cidades da região, referentes a abril. Qual a diferença entre a cidade com mais e a com menos atendimentos?",
+  "alternativas": [
+   "48 atendimentos",
+   "53 atendimentos",
+   "58 atendimentos",
+   "42 atendimentos",
+   "66 atendimentos"
+  ],
+  "correta": 1,
+  "explicacao": "Maior = 91; menor = 38. Diferença = 53 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37352.png"
+ },
+ {
+  "id": "q37353",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem traz dados hipotéticos de atendimentos de educação financeira do BASA em cinco cidades da região, referentes a maio. Qual cidade registrou o maior número?",
+  "alternativas": [
+   "Manaus",
+   "Porto Velho",
+   "Belém",
+   "Rio Branco",
+   "Macapá"
+  ],
+  "correta": 2,
+  "explicacao": "Pelo gráfico, Belém teve o maior valor, 85 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37353.png"
+ },
+ {
+  "id": "q37354",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a imagem com dados hipotéticos de atendimentos do BASA em cinco cidades da região Amazônia Legal, referentes a junho. Qual o total de atendimentos?",
+  "alternativas": [
+   "333 atendimentos",
+   "407 atendimentos",
+   "296 atendimentos",
+   "370 atendimentos",
+   "462 atendimentos"
+  ],
+  "correta": 3,
+  "explicacao": "Somando as cidades: 96 + 43 + 60 + 77 + 94 = 370 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37354.png"
+ },
+ {
+  "id": "q37355",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Observe a imagem de dados hipotéticos de atendimentos do BASA em cinco cidades regionais, referentes a julho. Qual a média de atendimentos por cidade?",
+  "alternativas": [
+   "51,3",
+   "62,7",
+   "45,6",
+   "71,2",
+   "57,0"
+  ],
+  "correta": 4,
+  "explicacao": "Média = (37 + 54 + 71 + 88 + 35)/5 = 285/5 = 57,0 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37355.png"
+ },
+ {
+  "id": "q37356",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem apresenta dados hipotéticos de atendimentos do BASA em cidades da região, referentes a agosto. Qual a diferença entre a cidade com mais e a com menos atendimentos?",
+  "alternativas": [
+   "53 atendimentos",
+   "48 atendimentos",
+   "58 atendimentos",
+   "42 atendimentos",
+   "66 atendimentos"
+  ],
+  "correta": 0,
+  "explicacao": "Maior = 99; menor = 46. Diferença = 53 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37356.png"
+ },
+ {
+  "id": "q37357",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem traz dados hipotéticos de atendimentos de educação financeira do BASA em cinco cidades da região, referentes a setembro. Qual cidade registrou o maior número?",
+  "alternativas": [
+   "Belém",
+   "Porto Velho",
+   "Manaus",
+   "Rio Branco",
+   "Macapá"
+  ],
+  "correta": 1,
+  "explicacao": "Pelo gráfico, Porto Velho teve o maior valor, 93 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37357.png"
+ },
+ {
+  "id": "q37358",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Considere a imagem com dados hipotéticos de atendimentos do BASA em cinco cidades da região Amazônia Legal, referentes a outubro. Qual o total de atendimentos?",
+  "alternativas": [
+   "279 atendimentos",
+   "341 atendimentos",
+   "310 atendimentos",
+   "248 atendimentos",
+   "388 atendimentos"
+  ],
+  "correta": 2,
+  "explicacao": "Somando as cidades: 70 + 87 + 34 + 51 + 68 = 310 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37358.png"
+ },
+ {
+  "id": "q37359",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "Observe a imagem de dados hipotéticos de atendimentos do BASA em cinco cidades regionais, referentes a novembro. Qual a média de atendimentos por cidade?",
+  "alternativas": [
+   "65,7",
+   "80,3",
+   "58,4",
+   "73,0",
+   "91,2"
+  ],
+  "correta": 3,
+  "explicacao": "Média = (81 + 98 + 45 + 62 + 79)/5 = 365/5 = 73,0 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37359.png"
+ },
+ {
+  "id": "q37360",
+  "materia": "Atualidades e conhecimentos da Amazônia",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "basa"
+  ],
+  "enunciado": "A imagem apresenta dados hipotéticos de atendimentos do BASA em cidades da região, referentes a dezembro. Qual a diferença entre a cidade com mais e a com menos atendimentos?",
+  "alternativas": [
+   "48 atendimentos",
+   "58 atendimentos",
+   "42 atendimentos",
+   "66 atendimentos",
+   "53 atendimentos"
+  ],
+  "correta": 4,
+  "explicacao": "Maior = 92; menor = 39. Diferença = 53 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37360.png"
+ }
+]

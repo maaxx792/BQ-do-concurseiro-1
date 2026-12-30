@@ -264,31 +264,46 @@
     "id": "bb",
     "nome": "BB - Banco do Brasil",
     "banca": "BB",
-    "arquivo": "questoes/bb.json"
+    "arquivo": "questoes/bb.json",
+    "compartilhados": [
+      "questoes/comum-bancarios.json"
+    ]
   },
   {
     "id": "caixa",
     "nome": "Caixa - Caixa Econômica Federal",
     "banca": "Caixa",
-    "arquivo": "questoes/caixa.json"
+    "arquivo": "questoes/caixa.json",
+    "compartilhados": [
+      "questoes/comum-bancarios.json"
+    ]
   },
   {
     "id": "bacen",
     "nome": "Bacen - Banco Central do Brasil",
     "banca": "Bacen",
-    "arquivo": "questoes/bacen.json"
+    "arquivo": "questoes/bacen.json",
+    "compartilhados": [
+      "questoes/comum-bancarios.json"
+    ]
   },
   {
     "id": "bnb",
     "nome": "BNB - Banco do Nordeste",
     "banca": "BNB",
-    "arquivo": "questoes/bnb.json"
+    "arquivo": "questoes/bnb.json",
+    "compartilhados": [
+      "questoes/comum-bancarios.json"
+    ]
   },
   {
     "id": "basa",
     "nome": "BASA - Banco da Amazônia",
     "banca": "BASA",
-    "arquivo": "questoes/basa.json"
+    "arquivo": "questoes/basa.json",
+    "compartilhados": [
+      "questoes/comum-bancarios.json"
+    ]
   },
   {
     "id": "petrobras",

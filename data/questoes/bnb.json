@@ -1,1 +1,4769 @@
-[]
+[
+ {
+  "id": "q37801",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Garantias",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Fortaleza (CE), Heitor atende uma feirante de confecções e surge a dúvida: A garantia fidejussória é aquela baseada:",
+  "alternativas": [
+   "na obrigação pessoal de um terceiro, como aval ou fiança",
+   "em um bem imóvel dado em hipoteca",
+   "na posse de um bem móvel empenhado",
+   "na transferência da propriedade ao credor",
+   "no depósito de títulos em custódia"
+  ],
+  "correta": 0,
+  "explicacao": "Aval e fiança são garantias pessoais (fidejussórias); hipoteca e penhor são garantias reais."
+ },
+ {
+  "id": "q37802",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Garantias",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Recife (PE), Iara atende um produtor de frutas irrigadas e surge a dúvida: Na alienação fiduciária de bem móvel, enquanto durar o financiamento:",
+  "alternativas": [
+   "o devedor é proprietário pleno desde a assinatura",
+   "a propriedade resolúvel do bem fica com o credor, e o devedor detém a posse direta",
+   "o bem não pode ser usado pelo devedor",
+   "o credor é obrigado a vender o bem imediatamente",
+   "não há garantia vinculada à operação"
+  ],
+  "correta": 1,
+  "explicacao": "O devedor usa o bem, mas a propriedade fiduciária é do credor até a quitação."
+ },
+ {
+  "id": "q37803",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Garantias",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Salvador (BA), João atende uma artesã de renda e surge a dúvida: A hipoteca recai, em regra, sobre:",
+  "alternativas": [
+   "bem móvel entregue ao credor",
+   "salário futuro do devedor",
+   "bem imóvel, que permanece na posse do devedor",
+   "cotas de fundo de investimento",
+   "mercadorias em estoque, com entrega ao banco"
+  ],
+  "correta": 2,
+  "explicacao": "Na hipoteca o imóvel garante a dívida sem transferência de posse ao credor."
+ },
+ {
+  "id": "q37804",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Fundo Garantidor de Créditos",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Natal (RN), Karina atende um criador de caprinos e surge a dúvida: O limite ordinário de cobertura do FGC por CPF e por instituição ou conglomerado financeiro é de:",
+  "alternativas": [
+   "R$ 50 mil",
+   "R$ 100 mil",
+   "R$ 500 mil",
+   "R$ 250 mil",
+   "R$ 1 milhão"
+  ],
+  "correta": 3,
+  "explicacao": "O FGC cobre até R$ 250 mil por CPF/CNPJ por instituição ou conglomerado, com teto global de R$ 1 milhão em quatro anos."
+ },
+ {
+  "id": "q37805",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em João Pessoa (PB), Lucas atende uma vendedora de cosméticos e surge a dúvida: O risco de crédito de uma operação bancária refere-se à possibilidade de:",
+  "alternativas": [
+   "a taxa de juros de mercado variar",
+   "o banco ficar sem caixa para saques imediatos",
+   "falhas de sistemas e processos internos",
+   "o câmbio oscilar desfavoravelmente",
+   "o tomador não honrar o pagamento nas condições pactuadas"
+  ],
+  "correta": 4,
+  "explicacao": "Risco de crédito é o de inadimplência do tomador; os demais são riscos de mercado, liquidez, operacional e cambial."
+ },
+ {
+  "id": "q37806",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Maceió (AL), Marina atende um pequeno comerciante do sertão e surge a dúvida: O risco de liquidez ocorre quando a instituição:",
+  "alternativas": [
+   "não consegue honrar obrigações de curto prazo sem perdas relevantes",
+   "empresta a cliente sem capacidade de pagamento",
+   "sofre ataque cibernético aos seus sistemas",
+   "vende um título abaixo do preço de compra",
+   "paga multa por descumprir uma norma"
+  ],
+  "correta": 0,
+  "explicacao": "Liquidez é a capacidade de cumprir compromissos imediatos; faltar caixa caracteriza esse risco."
+ },
+ {
+  "id": "q37807",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Aracaju (SE), Nelson atende uma produtora de castanha de caju e surge a dúvida: Na análise de crédito, o cadastro do cliente serve principalmente para:",
+  "alternativas": [
+   "garantir automaticamente a aprovação do empréstimo",
+   "conhecer o cliente, sua renda, patrimônio e histórico, subsidiando a decisão de crédito",
+   "substituir a análise da capacidade de pagamento",
+   "dispensar a formalização do contrato",
+   "impedir qualquer consulta a bureaus de crédito"
+  ],
+  "correta": 1,
+  "explicacao": "Cadastro atualizado é base do conhecimento do cliente (KYC) e da avaliação de risco."
+ },
+ {
+  "id": "q37808",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Teresina (PI), Olívia atende um dono de oficina mecânica e surge a dúvida: O Custo Efetivo Total (CET) de uma operação de crédito deve incluir:",
+  "alternativas": [
+   "apenas a taxa de juros nominal",
+   "somente o valor das parcelas",
+   "juros, tributos, tarifas, seguros e demais encargos da operação",
+   "apenas o IOF incidente",
+   "exclusivamente a tarifa de cadastro"
+  ],
+  "correta": 2,
+  "explicacao": "O CET expressa o custo completo da operação, permitindo comparar propostas."
+ },
+ {
+  "id": "q37809",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito rural",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em São Luís (MA), Paulo atende uma feirante de confecções e surge a dúvida: O crédito rural tem como finalidade principal:",
+  "alternativas": [
+   "financiar apenas a compra de imóveis urbanos",
+   "substituir o capital de giro do comércio varejista",
+   "pagar despesas pessoais sem vínculo produtivo",
+   "financiar atividades agropecuárias e afins, como custeio, investimento e comercialização",
+   "financiar exclusivamente exportações de minério"
+  ],
+  "correta": 3,
+  "explicacao": "Custeio, investimento, comercialização e industrialização da produção são modalidades típicas do crédito rural."
+ },
+ {
+  "id": "q37810",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito rural",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Petrolina (PE), Queila atende um produtor de frutas irrigadas e surge a dúvida: O Pronaf é um programa voltado ao financiamento de:",
+  "alternativas": [
+   "grandes empresas de mineração",
+   "companhias aéreas regionais",
+   "bancos de investimento estrangeiros",
+   "construtoras de shopping centers",
+   "agricultores familiares e empreendedores familiares rurais"
+  ],
+  "correta": 4,
+  "explicacao": "O Programa Nacional de Fortalecimento da Agricultura Familiar apoia a produção familiar com condições diferenciadas."
+ },
+ {
+  "id": "q37811",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Prevenção à lavagem de dinheiro",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Fortaleza (CE), Rafael atende uma artesã de renda e surge a dúvida: A Lei nº 9.613/1998 trata do crime de:",
+  "alternativas": [
+   "lavagem de dinheiro e da prevenção ao uso do sistema financeiro para ocultar bens ilícitos",
+   "sonegação de imposto de renda de pessoa física",
+   "emissão de cheque sem fundos",
+   "concorrência desleal entre bancos",
+   "falência de instituições financeiras"
+  ],
+  "correta": 0,
+  "explicacao": "A lei tipifica a lavagem de dinheiro e impõe deveres de identificação e comunicação às instituições."
+ },
+ {
+  "id": "q37812",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Prevenção à lavagem de dinheiro",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Recife (PE), Sônia atende um criador de caprinos e surge a dúvida: Conhecer o cliente (KYC) e monitorar operações atípicas são práticas de:",
+  "alternativas": [
+   "marketing de relacionamento",
+   "prevenção à lavagem de dinheiro e ao financiamento do terrorismo",
+   "gestão de filas na agência",
+   "auditoria de qualidade do atendimento",
+   "segmentação comercial de clientes"
+  ],
+  "correta": 1,
+  "explicacao": "Identificação, cadastro e monitoramento são pilares da PLD/FT nas instituições financeiras."
+ },
+ {
+  "id": "q37813",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Sigilo bancário",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Salvador (BA), Tiago atende uma vendedora de cosméticos e surge a dúvida: O sigilo bancário, previsto na Lei Complementar nº 105/2001, significa que:",
+  "alternativas": [
+   "nenhuma autoridade pode jamais acessar dados bancários",
+   "o cliente não pode consultar o próprio extrato",
+   "as instituições devem guardar sigilo sobre operações e serviços prestados aos clientes, com exceções legais",
+   "os bancos devem publicar os saldos dos clientes",
+   "o sigilo vale apenas para contas de poupança"
+  ],
+  "correta": 2,
+  "explicacao": "O sigilo protege o cliente, mas a lei prevê hipóteses de quebra por ordem judicial e órgãos competentes."
+ },
+ {
+  "id": "q37814",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Direitos do consumidor",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Natal (RN), Ana atende um pequeno comerciante do sertão e surge a dúvida: Pelo Código de Defesa do Consumidor, a venda casada — condicionar um produto à compra de outro sem justificativa — é:",
+  "alternativas": [
+   "permitida se o cliente for antigo",
+   "obrigatória em operações de crédito",
+   "permitida apenas para pessoa jurídica",
+   "prática abusiva, proibida",
+   "livre quando há meta comercial"
+  ],
+  "correta": 3,
+  "explicacao": "O CDC veda condicionar o fornecimento de produto ou serviço a outro sem justa causa."
+ },
+ {
+  "id": "q37815",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Canais de atendimento",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em João Pessoa (PB), Bruno atende uma produtora de castanha de caju e surge a dúvida: Correspondentes bancários são empresas contratadas para:",
+  "alternativas": [
+   "emitir moeda em nome do BCB",
+   "fiscalizar outras instituições financeiras",
+   "julgar reclamações de consumidores",
+   "definir a taxa Selic",
+   "prestar serviços bancários em nome da instituição, como recebimentos e pagamentos"
+  ],
+  "correta": 4,
+  "explicacao": "Correspondentes ampliam a capilaridade, atuando por conta e ordem da instituição contratante."
+ },
+ {
+  "id": "q37816",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Open Finance",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Maceió (AL), Carla atende um dono de oficina mecânica e surge a dúvida: O Open Finance (sistema financeiro aberto) permite, com consentimento do cliente:",
+  "alternativas": [
+   "compartilhar dados e serviços entre instituições financeiras participantes",
+   "que qualquer empresa acesse dados sem autorização",
+   "eliminar a necessidade de senhas e autenticação",
+   "transferir a conta automaticamente para outro banco",
+   "publicar o extrato do cliente em rede social"
+  ],
+  "correta": 0,
+  "explicacao": "O compartilhamento depende de consentimento expresso e pode ser revogado pelo cliente."
+ },
+ {
+  "id": "q37817",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Taxas de juros",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Aracaju (SE), Diego atende uma feirante de confecções e surge a dúvida: A taxa Selic meta é definida:",
+  "alternativas": [
+   "pelo Conselho Monetário Nacional, diariamente",
+   "pelo Comitê de Política Monetária (Copom) do Banco Central",
+   "pela Comissão de Valores Mobiliários",
+   "pelos bancos comerciais em reunião mensal",
+   "pelo Congresso Nacional, a cada ano"
+  ],
+  "correta": 1,
+  "explicacao": "O Copom define a meta da Selic, referência básica da política monetária."
+ },
+ {
+  "id": "q37818",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Taxas de juros",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Teresina (PI), Elisa atende um produtor de frutas irrigadas e surge a dúvida: O CDI é uma taxa de referência associada a:",
+  "alternativas": [
+   "financiamentos habitacionais subsidiados",
+   "remuneração obrigatória da poupança",
+   "operações de empréstimo entre instituições financeiras",
+   "tarifas de conta corrente",
+   "multas por atraso no cartão"
+  ],
+  "correta": 2,
+  "explicacao": "O CDI reflete operações interbancárias e serve de referência para muitos investimentos de renda fixa."
+ },
+ {
+  "id": "q37819",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Cartões",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em São Luís (MA), Fábio atende uma artesã de renda e surge a dúvida: No cartão de crédito, pagar apenas o valor mínimo da fatura implica:",
+  "alternativas": [
+   "quitar integralmente a dívida sem encargos",
+   "cancelar automaticamente o cartão",
+   "transformar o saldo em empréstimo sem juros",
+   "financiar o saldo restante com incidência de juros do crédito rotativo",
+   "receber desconto sobre o saldo devedor"
+  ],
+  "correta": 3,
+  "explicacao": "O saldo não pago entra no rotativo, que tem juros elevados; o mínimo não quita a fatura."
+ },
+ {
+  "id": "q37820",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Conta corrente",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Petrolina (PE), Gisele atende um criador de caprinos e surge a dúvida: A conta-salário destina-se a:",
+  "alternativas": [
+   "aplicar em ações com isenção de corretagem",
+   "movimentar recursos de empresa exportadora",
+   "guardar valores sem identificação do titular",
+   "substituir a conta de poupança em todos os casos",
+   "receber salários e proventos, sem cobrança de tarifa pela manutenção básica prevista em norma"
+  ],
+  "correta": 4,
+  "explicacao": "A conta-salário recebe a remuneração do trabalhador e tem serviços essenciais sem tarifa."
+ },
+ {
+  "id": "q37821",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Seguros",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Fortaleza (CE), Heitor atende uma vendedora de cosméticos e surge a dúvida: Em um seguro, o prêmio é:",
+  "alternativas": [
+   "o valor pago pelo segurado à seguradora pela cobertura contratada",
+   "a indenização paga em caso de sinistro",
+   "a multa por atraso no pagamento",
+   "o valor máximo da cobertura",
+   "a comissão do corretor, necessariamente"
+  ],
+  "correta": 0,
+  "explicacao": "Prêmio é o preço do seguro; indenização é o que a seguradora paga no sinistro coberto."
+ },
+ {
+  "id": "q37822",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Previdência",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Recife (PE), Iara atende um pequeno comerciante do sertão e surge a dúvida: Planos de previdência complementar têm como objetivo principal:",
+  "alternativas": [
+   "substituir o seguro de automóvel",
+   "acumular recursos para complementar a renda futura, especialmente na aposentadoria",
+   "garantir crédito imediato sem análise",
+   "pagar contas de consumo mensalmente",
+   "financiar a compra de mercadorias"
+  ],
+  "correta": 1,
+  "explicacao": "Previdência complementar é poupança de longo prazo para renda futura."
+ },
+ {
+  "id": "q37823",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Mercado de capitais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Salvador (BA), João atende uma produtora de castanha de caju e surge a dúvida: Uma debênture é um título de dívida emitido por:",
+  "alternativas": [
+   "banco central para controlar a liquidez",
+   "pessoa física para financiar consumo",
+   "companhia (empresa) para captar recursos de investidores",
+   "prefeitura para pagar fornecedores",
+   "cooperativa de crédito para seus sócios, apenas"
+  ],
+  "correta": 2,
+  "explicacao": "Debêntures são valores mobiliários de dívida emitidos por sociedades por ações."
+ },
+ {
+  "id": "q37824",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Mercado de capitais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Natal (RN), Karina atende um dono de oficina mecânica e surge a dúvida: Quem compra uma ação de uma companhia torna-se:",
+  "alternativas": [
+   "credor com juros garantidos",
+   "fiador das dívidas da empresa",
+   "cliente preferencial dos produtos",
+   "sócio, detentor de fração do capital social, sujeito a ganhos e perdas",
+   "funcionário com vínculo empregatício"
+  ],
+  "correta": 3,
+  "explicacao": "Ação é participação societária; não há promessa de retorno."
+ },
+ {
+  "id": "q37825",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Câmbio",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em João Pessoa (PB), Lucas atende uma feirante de confecções e surge a dúvida: No mercado de câmbio, a taxa de câmbio expressa:",
+  "alternativas": [
+   "a tarifa cobrada por transferências internacionais",
+   "o imposto sobre importações",
+   "a taxa de juros de empréstimos externos",
+   "o limite de compra no exterior",
+   "o preço de uma moeda estrangeira em termos da moeda nacional (ou vice-versa)"
+  ],
+  "correta": 4,
+  "explicacao": "A cotação indica quantas unidades de uma moeda equivalem a outra."
+ },
+ {
+  "id": "q37826",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Sistema Financeiro Nacional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Maceió (AL), Marina atende um produtor de frutas irrigadas e surge a dúvida: Qual órgão é a autoridade monetária responsável por executar a política monetária e supervisionar instituições financeiras no Brasil?",
+  "alternativas": [
+   "Banco Central do Brasil (BCB)",
+   "Conselho Monetário Nacional (CMN)",
+   "Comissão de Valores Mobiliários (CVM)",
+   "Superintendência de Seguros Privados (SUSEP)",
+   "Banco Nacional de Desenvolvimento Econômico e Social (BNDES)"
+  ],
+  "correta": 0,
+  "explicacao": "O BCB executa a política monetária, emite moeda e supervisiona bancos; o CMN formula diretrizes."
+ },
+ {
+  "id": "q37827",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Sistema Financeiro Nacional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Aracaju (SE), Nelson atende uma artesã de renda e surge a dúvida: Qual é a função principal do Conselho Monetário Nacional (CMN)?",
+  "alternativas": [
+   "Fiscalizar corretoras de valores mobiliários",
+   "Formular as diretrizes da política monetária, creditícia e cambial",
+   "Emitir cédulas e moedas em circulação",
+   "Administrar o Fundo Garantidor de Créditos",
+   "Operar diretamente contas correntes do público"
+  ],
+  "correta": 1,
+  "explicacao": "O CMN é órgão normativo de cúpula do SFN; a execução cabe sobretudo ao BCB."
+ },
+ {
+  "id": "q37828",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Sistema Financeiro Nacional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Teresina (PI), Olívia atende um criador de caprinos e surge a dúvida: A Comissão de Valores Mobiliários (CVM) regula e fiscaliza principalmente:",
+  "alternativas": [
+   "o mercado de seguros e previdência aberta",
+   "as cooperativas de crédito rural",
+   "o mercado de valores mobiliários, como ações e debêntures",
+   "o sistema de pagamentos instantâneos",
+   "as contas de poupança"
+  ],
+  "correta": 2,
+  "explicacao": "A CVM disciplina o mercado de capitais; seguros/previdência aberta são da SUSEP."
+ },
+ {
+  "id": "q37829",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Sistema Financeiro Nacional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em São Luís (MA), Paulo atende uma vendedora de cosméticos e surge a dúvida: A SUSEP é a autarquia responsável por supervisionar:",
+  "alternativas": [
+   "bancos comerciais e de desenvolvimento",
+   "fundos de pensão fechados",
+   "bolsas de valores",
+   "seguros, previdência complementar aberta e capitalização",
+   "instituições de pagamento"
+  ],
+  "correta": 3,
+  "explicacao": "Seguros e previdência aberta ficam com a SUSEP; previdência fechada, com a Previc."
+ },
+ {
+  "id": "q37830",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Meios de pagamento",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Petrolina (PE), Queila atende um pequeno comerciante do sertão e surge a dúvida: Sobre o Pix, é correto afirmar que ele:",
+  "alternativas": [
+   "só funciona em dias úteis, no horário bancário",
+   "exige talão de cheques para ser utilizado",
+   "é um tipo de cartão de crédito internacional",
+   "só pode ser usado entre pessoas jurídicas",
+   "permite transferências e pagamentos instantâneos, 24 horas por dia, todos os dias"
+  ],
+  "correta": 4,
+  "explicacao": "O Pix, criado pelo BCB, funciona em tempo real, inclusive fins de semana e feriados."
+ },
+ {
+  "id": "q37831",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Meios de pagamento",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Fortaleza (CE), Rafael atende uma produtora de castanha de caju e surge a dúvida: A TED (Transferência Eletrônica Disponível) caracteriza-se por:",
+  "alternativas": [
+   "creditar o valor na conta de destino no mesmo dia útil, se feita dentro do horário limite",
+   "levar dois dias úteis para compensar, sempre",
+   "ser exclusiva para pagamento de tributos",
+   "não permitir transferência entre bancos diferentes",
+   "exigir saque em espécie na agência de destino"
+  ],
+  "correta": 0,
+  "explicacao": "A TED é transferência interbancária com crédito no mesmo dia útil dentro do horário estabelecido."
+ },
+ {
+  "id": "q37832",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Produtos de captação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Recife (PE), Sônia atende um dono de oficina mecânica e surge a dúvida: Na caderneta de poupança de pessoa física, a remuneração é creditada:",
+  "alternativas": [
+   "todos os dias, proporcionalmente",
+   "na data de aniversário mensal do depósito",
+   "apenas no encerramento da conta",
+   "somente após cinco anos de aplicação",
+   "semestralmente, em junho e dezembro"
+  ],
+  "correta": 1,
+  "explicacao": "A poupança rende por período mensal completo, creditado no aniversário do depósito."
+ },
+ {
+  "id": "q37833",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Produtos de captação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Salvador (BA), Tiago atende uma feirante de confecções e surge a dúvida: Um CDB (Certificado de Depósito Bancário) representa:",
+  "alternativas": [
+   "uma ação da instituição financeira",
+   "um empréstimo tomado pelo cliente junto ao banco",
+   "um título de renda fixa emitido por banco para captar recursos do investidor",
+   "uma cota de fundo de investimento imobiliário",
+   "um seguro de vida com cobertura por morte"
+  ],
+  "correta": 2,
+  "explicacao": "No CDB o investidor empresta ao banco e recebe remuneração pactuada; há cobertura do FGC nos limites legais."
+ },
+ {
+  "id": "q37834",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Produtos de captação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Natal (RN), Ana atende um produtor de frutas irrigadas e surge a dúvida: LCI e LCA diferenciam-se principalmente porque os recursos captados são direcionados, respectivamente, a:",
+  "alternativas": [
+   "crédito consignado e cartão de crédito",
+   "financiamento de veículos e de eletrodomésticos",
+   "comércio exterior e turismo",
+   "crédito imobiliário e crédito do agronegócio",
+   "microcrédito e crédito estudantil"
+  ],
+  "correta": 3,
+  "explicacao": "LCI lastreia-se em crédito imobiliário e LCA em crédito do agronegócio; para pessoa física, o rendimento é isento de IR."
+ },
+ {
+  "id": "q37835",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Investimentos",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em João Pessoa (PB), Bruno atende uma artesã de renda e surge a dúvida: Em um fundo de investimento, o cotista:",
+  "alternativas": [
+   "tem rentabilidade garantida pelo administrador",
+   "é credor com garantia do FGC sobre as cotas",
+   "pode escolher individualmente cada ativo da carteira",
+   "recebe juros fixos mensais obrigatórios",
+   "detém cotas e compartilha ganhos e perdas da carteira, sem garantia de rentabilidade"
+  ],
+  "correta": 4,
+  "explicacao": "Fundos reúnem recursos de vários cotistas; o resultado varia conforme a carteira e não é coberto pelo FGC."
+ },
+ {
+  "id": "q37836",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Investimentos",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Maceió (AL), Carla atende um criador de caprinos e surge a dúvida: O Tesouro Direto permite ao investidor pessoa física:",
+  "alternativas": [
+   "comprar títulos públicos federais pela internet",
+   "comprar ações de empresas estatais sem corretora",
+   "emitir debêntures em nome próprio",
+   "tomar empréstimo do Tesouro Nacional",
+   "operar câmbio sem instituição financeira"
+  ],
+  "correta": 0,
+  "explicacao": "Pelo Tesouro Direto compram-se títulos da dívida pública federal, com diferentes prazos e indexadores."
+ },
+ {
+  "id": "q37837",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "FNE",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No contexto de microcrédito para o estoque da feira, em Maceió (AL), considere: Os fundos constitucionais de financiamento foram previstos na Constituição de 1988 e regulamentados, entre outras, pela Lei nº 7.827/1989. O fundo voltado à Região Nordeste é o:",
+  "alternativas": [
+   "Fundo Constitucional de Financiamento do Norte (FNO)",
+   "Fundo Constitucional de Financiamento do Nordeste (FNE)",
+   "Fundo Constitucional de Financiamento do Centro-Oeste (FCO)",
+   "Fundo de Amparo ao Trabalhador (FAT)",
+   "Fundo Garantidor de Créditos (FGC)"
+  ],
+  "correta": 1,
+  "explicacao": "O FNE financia o desenvolvimento do Nordeste; FNO e FCO atendem Norte e Centro-Oeste."
+ },
+ {
+  "id": "q37838",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "FNE",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No contexto de financiamento de irrigação por gotejamento, em Aracaju (SE), considere: Na repartição constitucional dos recursos dos fundos de financiamento, a parcela destinada ao FNE corresponde a:",
+  "alternativas": [
+   "0,6% da arrecadação do IR e do IPI",
+   "3% da arrecadação do ICMS",
+   "1,8% da arrecadação do IR e do IPI",
+   "1,8% da arrecadação do ISS",
+   "5% da arrecadação do IR e do IPI"
+  ],
+  "correta": 2,
+  "explicacao": "Dos 3% do IR/IPI, 1,8% vão ao FNE e 0,6% a cada um de FNO e FCO."
+ },
+ {
+  "id": "q37839",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Banco do Nordeste",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No contexto de capital de giro para uma confecção, em Teresina (PI), considere: O Banco do Nordeste do Brasil S.A. é uma instituição financeira federal cuja atuação se volta principalmente a:",
+  "alternativas": [
+   "fiscalizar o mercado de valores mobiliários",
+   "emitir a moeda nacional",
+   "regular o setor de seguros",
+   "promover o desenvolvimento sustentável da Região Nordeste",
+   "administrar a dívida pública federal"
+  ],
+  "correta": 3,
+  "explicacao": "Banco de desenvolvimento regional, o BNB financia atividades produtivas no Nordeste."
+ },
+ {
+  "id": "q37840",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Banco do Nordeste",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No contexto de crédito para compra de matrizes caprinas, em São Luís (MA), considere: A sede do Banco do Nordeste fica em:",
+  "alternativas": [
+   "Recife, em Pernambuco",
+   "Salvador, na Bahia",
+   "Brasília, no Distrito Federal",
+   "Natal, no Rio Grande do Norte",
+   "Fortaleza, no Ceará"
+  ],
+  "correta": 4,
+  "explicacao": "A matriz do BNB está localizada em Fortaleza (CE)."
+ },
+ {
+  "id": "q37841",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Área de atuação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No contexto de financiamento de equipamentos para a oficina, em Petrolina (PE), considere: Além dos nove estados nordestinos, a área de atuação do BNB alcança também:",
+  "alternativas": [
+   "o norte de Minas Gerais e do Espírito Santo",
+   "o sul do Pará e do Tocantins",
+   "todo o estado de Goiás",
+   "o norte do Paraná",
+   "todo o Mato Grosso"
+  ],
+  "correta": 0,
+  "explicacao": "A área de atuação inclui o Nordeste e municípios do norte mineiro e capixaba, na área da Sudene."
+ },
+ {
+  "id": "q37842",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Microcrédito",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No contexto de microcrédito para o estoque da feira, em Fortaleza (CE), considere: O Crediamigo, programa do Banco do Nordeste, é voltado a:",
+  "alternativas": [
+   "financiamento de grandes obras de infraestrutura",
+   "microcrédito produtivo orientado para pequenos empreendedores",
+   "crédito imobiliário de alto padrão",
+   "operações de câmbio para exportadores",
+   "empréstimos a governos estaduais"
+  ],
+  "correta": 1,
+  "explicacao": "O Crediamigo concede microcrédito com orientação a empreendedores de baixa renda."
+ },
+ {
+  "id": "q37843",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Microcrédito",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No contexto de financiamento de irrigação por gotejamento, em Recife (PE), considere: O microcrédito produtivo orientado diferencia-se do empréstimo comum porque:",
+  "alternativas": [
+   "dispensa qualquer análise do negócio",
+   "só atende grandes empresas",
+   "combina crédito de pequeno valor com acompanhamento e orientação ao empreendedor",
+   "não precisa ser pago se o negócio lucrar",
+   "exige imóvel em garantia sempre"
+  ],
+  "correta": 2,
+  "explicacao": "Crédito orientado avalia o negócio e acompanha o uso dos recursos."
+ },
+ {
+  "id": "q37844",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Microfinanças rurais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No contexto de capital de giro para uma confecção, em Salvador (BA), considere: O Agroamigo, do Banco do Nordeste, atende principalmente:",
+  "alternativas": [
+   "grandes frigoríficos exportadores",
+   "companhias de aviação",
+   "bancos de investimento",
+   "agricultores familiares, com microfinanças rurais",
+   "construtoras de rodovias"
+  ],
+  "correta": 3,
+  "explicacao": "O Agroamigo é o programa de microfinanças rurais voltado à agricultura familiar nordestina."
+ },
+ {
+  "id": "q37845",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Banco do Nordeste",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No contexto de crédito para compra de matrizes caprinas, em Natal (RN), considere: Como agente financeiro do FNE, o Banco do Nordeste:",
+  "alternativas": [
+   "define sozinho a Constituição Federal",
+   "arrecada o imposto de renda nacional",
+   "fiscaliza as bolsas de valores",
+   "emite títulos da dívida pública",
+   "aplica os recursos do fundo em financiamentos a atividades produtivas da região"
+  ],
+  "correta": 4,
+  "explicacao": "O BNB operacionaliza o FNE concedendo crédito conforme as diretrizes do fundo."
+ },
+ {
+  "id": "q37846",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito e fomento",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No contexto de financiamento de equipamentos para a oficina, em João Pessoa (PB), considere: Para um produtor de frutas irrigadas que precisa de recursos para insumos do ciclo atual, a modalidade de crédito rural mais adequada é:",
+  "alternativas": [
+   "custeio",
+   "investimento em imóvel urbano",
+   "financiamento de veículo de passeio",
+   "crédito consignado em folha",
+   "capitalização programada"
+  ],
+  "correta": 0,
+  "explicacao": "Custeio financia despesas do ciclo produtivo, como insumos e serviços da safra."
+ },
+ {
+  "id": "q37847",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito e fomento",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No contexto de microcrédito para o estoque da feira, em Maceió (AL), considere: A instalação de um sistema de irrigação por gotejamento, pago em vários anos, enquadra-se tipicamente como crédito rural de:",
+  "alternativas": [
+   "custeio de safra",
+   "investimento",
+   "comercialização imediata",
+   "desconto de duplicatas",
+   "cheque especial"
+  ],
+  "correta": 1,
+  "explicacao": "Investimento financia bens e melhorias duradouras, como sistemas de irrigação."
+ },
+ {
+  "id": "q37848",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Socioambiental",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No contexto de financiamento de irrigação por gotejamento, em Aracaju (SE), considere: A análise socioambiental em operações de crédito de um banco de desenvolvimento serve para:",
+  "alternativas": [
+   "dispensar garantias em qualquer operação",
+   "substituir a análise de capacidade de pagamento",
+   "identificar riscos e impactos ambientais e sociais e exigir conformidade legal",
+   "aprovar projetos sem documentação",
+   "fixar a taxa de juros do mercado"
+  ],
+  "correta": 2,
+  "explicacao": "Risco socioambiental integra a decisão de crédito, sem substituir as demais análises."
+ },
+ {
+  "id": "q37849",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Semiárido",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No contexto de capital de giro para uma confecção, em Teresina (PI), considere: No semiárido nordestino, financiar cisternas, irrigação eficiente e culturas adaptadas à seca contribui para:",
+  "alternativas": [
+   "aumentar o desperdício de água",
+   "substituir toda a agricultura por mineração",
+   "eliminar a necessidade de planejamento",
+   "convivência com o semiárido e maior segurança hídrica e produtiva",
+   "concentrar renda apenas nas capitais"
+  ],
+  "correta": 3,
+  "explicacao": "Tecnologias sociais e uso eficiente da água fortalecem a produção no semiárido."
+ },
+ {
+  "id": "q37850",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito e fomento",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No contexto de crédito para compra de matrizes caprinas, em São Luís (MA), considere: A sazonalidade da renda de pequenos produtores recomenda, no desenho do financiamento:",
+  "alternativas": [
+   "parcelas sem considerar a colheita",
+   "vencimento único antes da produção",
+   "pagamento apenas em espécie na agência",
+   "ausência de contrato formal",
+   "prazos e parcelas compatíveis com o ciclo produtivo e o fluxo de caixa"
+  ],
+  "correta": 4,
+  "explicacao": "Adequar o cronograma ao ciclo produtivo reduz inadimplência e risco."
+ },
+ {
+  "id": "q37851",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem mostra, em dados hipotéticos de exercício, a distribuição de crédito de uma agência do BNB em Salvador (BA) (em R$ mil). Qual setor recebeu o maior valor?",
+  "alternativas": [
+   "Comércio local",
+   "Microcrédito",
+   "Agricultura familiar",
+   "Indústria",
+   "Turismo"
+  ],
+  "correta": 0,
+  "explicacao": "Pelo gráfico, o maior valor é o de Comércio local, com R$ 53 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37851.png"
+ },
+ {
+  "id": "q37852",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem mostra, em dados hipotéticos de exercício, valores de crédito por setor numa agência do BNB em Natal (RN) (em R$ mil). Qual o total concedido aos cinco setores?",
+  "alternativas": [
+   "R$ 162 mil",
+   "R$ 180 mil",
+   "R$ 198 mil",
+   "R$ 144 mil",
+   "R$ 225 mil"
+  ],
+  "correta": 1,
+  "explicacao": "Somando os setores: 34 + 47 + 20 + 33 + 46 = 180, ou seja, R$ 180 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37852.png"
+ },
+ {
+  "id": "q37853",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a imagem com dados hipotéticos de crédito por setor em João Pessoa (PB) (em R$ mil), no âmbito do BNB. Qual a diferença entre o maior e o menor valor?",
+  "alternativas": [
+   "R$ 24 mil",
+   "R$ 30 mil",
+   "R$ 27 mil",
+   "R$ 22 mil",
+   "R$ 34 mil"
+  ],
+  "correta": 2,
+  "explicacao": "Maior valor = R$ 54 mil; menor = R$ 27 mil. Diferença = R$ 27 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37853.png"
+ },
+ {
+  "id": "q37854",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Observe a imagem de dados hipotéticos de crédito por setor de uma agência do BNB em Maceió (AL) (em R$ mil). Qual setor recebeu o menor valor?",
+  "alternativas": [
+   "Microcrédito",
+   "Agricultura familiar",
+   "Comércio local",
+   "Turismo",
+   "Indústria"
+  ],
+  "correta": 3,
+  "explicacao": "Pelo gráfico, o menor valor é o de Turismo, com R$ 20 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37854.png"
+ },
+ {
+  "id": "q37855",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem mostra, em dados hipotéticos de exercício, a distribuição de crédito de uma agência do BNB em Aracaju (SE) (em R$ mil). Qual setor recebeu o maior valor?",
+  "alternativas": [
+   "Agricultura familiar",
+   "Comércio local",
+   "Indústria",
+   "Turismo",
+   "Microcrédito"
+  ],
+  "correta": 4,
+  "explicacao": "Pelo gráfico, o maior valor é o de Microcrédito, com R$ 55 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37855.png"
+ },
+ {
+  "id": "q37856",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem mostra, em dados hipotéticos de exercício, valores de crédito por setor numa agência do BNB em Teresina (PI) (em R$ mil). Qual o total concedido aos cinco setores?",
+  "alternativas": [
+   "R$ 160 mil",
+   "R$ 144 mil",
+   "R$ 176 mil",
+   "R$ 128 mil",
+   "R$ 200 mil"
+  ],
+  "correta": 0,
+  "explicacao": "Somando os setores: 22 + 35 + 48 + 21 + 34 = 160, ou seja, R$ 160 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37856.png"
+ },
+ {
+  "id": "q37857",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a imagem com dados hipotéticos de crédito por setor em São Luís (MA) (em R$ mil), no âmbito do BNB. Qual a diferença entre o maior e o menor valor?",
+  "alternativas": [
+   "R$ 24 mil",
+   "R$ 27 mil",
+   "R$ 30 mil",
+   "R$ 22 mil",
+   "R$ 34 mil"
+  ],
+  "correta": 1,
+  "explicacao": "Maior valor = R$ 55 mil; menor = R$ 28 mil. Diferença = R$ 27 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37857.png"
+ },
+ {
+  "id": "q37858",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Observe a imagem de dados hipotéticos de crédito por setor de uma agência do BNB em Petrolina (PE) (em R$ mil). Qual setor recebeu o menor valor?",
+  "alternativas": [
+   "Microcrédito",
+   "Agricultura familiar",
+   "Comércio local",
+   "Indústria",
+   "Turismo"
+  ],
+  "correta": 2,
+  "explicacao": "Pelo gráfico, o menor valor é o de Comércio local, com R$ 22 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37858.png"
+ },
+ {
+  "id": "q37859",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem mostra, em dados hipotéticos de exercício, a distribuição de crédito de uma agência do BNB em Fortaleza (CE) (em R$ mil). Qual setor recebeu o maior valor?",
+  "alternativas": [
+   "Microcrédito",
+   "Comércio local",
+   "Indústria",
+   "Agricultura familiar",
+   "Turismo"
+  ],
+  "correta": 3,
+  "explicacao": "Pelo gráfico, o maior valor é o de Agricultura familiar, com R$ 56 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37859.png"
+ },
+ {
+  "id": "q37860",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Crédito e fomento regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem mostra, em dados hipotéticos de exercício, valores de crédito por setor numa agência do BNB em Recife (PE) (em R$ mil). Qual o total concedido aos cinco setores?",
+  "alternativas": [
+   "R$ 162 mil",
+   "R$ 198 mil",
+   "R$ 144 mil",
+   "R$ 225 mil",
+   "R$ 180 mil"
+  ],
+  "correta": 4,
+  "explicacao": "Somando os setores: 50 + 23 + 36 + 49 + 22 = 180, ou seja, R$ 180 mil (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37860.png"
+ },
+ {
+  "id": "q37861",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a um dono de oficina mecânica numa agência do BNB em Teresina (PI). Qual produto ou serviço corresponde à característica 'depósitos com rendimento no aniversário mensal'?",
+  "alternativas": [
+   "Poupança",
+   "CDB",
+   "LCI",
+   "LCA",
+   "Pix"
+  ],
+  "correta": 0,
+  "explicacao": "Na tabela, 'depósitos com rendimento no aniversário mensal' é a característica de Poupança.",
+  "imagem": "imagens/BAN-q37861.png"
+ },
+ {
+  "id": "q37862",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a uma feirante de confecções numa agência do BNB em São Luís (MA). Qual produto ou serviço corresponde à característica 'lastro em crédito imobiliário'?",
+  "alternativas": [
+   "CDB",
+   "LCI",
+   "LCA",
+   "Pix",
+   "TED"
+  ],
+  "correta": 1,
+  "explicacao": "Na tabela, 'lastro em crédito imobiliário' é a característica de LCI.",
+  "imagem": "imagens/BAN-q37862.png"
+ },
+ {
+  "id": "q37863",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a um produtor de frutas irrigadas numa agência do BNB em Petrolina (PE). Qual produto ou serviço corresponde à característica 'transferência instantânea, 24 horas por dia'?",
+  "alternativas": [
+   "LCI",
+   "LCA",
+   "Pix",
+   "TED",
+   "Cartão de crédito"
+  ],
+  "correta": 2,
+  "explicacao": "Na tabela, 'transferência instantânea, 24 horas por dia' é a característica de Pix.",
+  "imagem": "imagens/BAN-q37863.png"
+ },
+ {
+  "id": "q37864",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a uma artesã de renda numa agência do BNB em Fortaleza (CE). Qual produto ou serviço corresponde à característica 'pagamento posterior, com fatura mensal'?",
+  "alternativas": [
+   "LCA",
+   "Pix",
+   "TED",
+   "Cartão de crédito",
+   "Seguro"
+  ],
+  "correta": 3,
+  "explicacao": "Na tabela, 'pagamento posterior, com fatura mensal' é a característica de Cartão de crédito.",
+  "imagem": "imagens/BAN-q37864.png"
+ },
+ {
+  "id": "q37865",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a um criador de caprinos numa agência do BNB em Recife (PE). Qual produto ou serviço corresponde à característica 'depósitos com rendimento no aniversário mensal'?",
+  "alternativas": [
+   "Pix",
+   "TED",
+   "Cartão de crédito",
+   "Seguro",
+   "Poupança"
+  ],
+  "correta": 4,
+  "explicacao": "Na tabela, 'depósitos com rendimento no aniversário mensal' é a característica de Poupança.",
+  "imagem": "imagens/BAN-q37865.png"
+ },
+ {
+  "id": "q37866",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a uma vendedora de cosméticos numa agência do BNB em Salvador (BA). Qual produto ou serviço corresponde à característica 'transferência interbancária no mesmo dia útil'?",
+  "alternativas": [
+   "TED",
+   "Cartão de crédito",
+   "Seguro",
+   "Poupança",
+   "CDB"
+  ],
+  "correta": 0,
+  "explicacao": "Na tabela, 'transferência interbancária no mesmo dia útil' é a característica de TED.",
+  "imagem": "imagens/BAN-q37866.png"
+ },
+ {
+  "id": "q37867",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a um pequeno comerciante do sertão numa agência do BNB em Natal (RN). Qual produto ou serviço corresponde à característica 'cobertura contra riscos mediante prêmio'?",
+  "alternativas": [
+   "Cartão de crédito",
+   "Seguro",
+   "Poupança",
+   "CDB",
+   "LCI"
+  ],
+  "correta": 1,
+  "explicacao": "Na tabela, 'cobertura contra riscos mediante prêmio' é a característica de Seguro.",
+  "imagem": "imagens/BAN-q37867.png"
+ },
+ {
+  "id": "q37868",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a uma produtora de castanha de caju numa agência do BNB em João Pessoa (PB). Qual produto ou serviço corresponde à característica 'título de renda fixa emitido por banco'?",
+  "alternativas": [
+   "Seguro",
+   "Poupança",
+   "CDB",
+   "LCI",
+   "LCA"
+  ],
+  "correta": 2,
+  "explicacao": "Na tabela, 'título de renda fixa emitido por banco' é a característica de CDB.",
+  "imagem": "imagens/BAN-q37868.png"
+ },
+ {
+  "id": "q37869",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a um dono de oficina mecânica numa agência do BNB em Maceió (AL). Qual produto ou serviço corresponde à característica 'lastro em crédito do agronegócio'?",
+  "alternativas": [
+   "Poupança",
+   "CDB",
+   "LCI",
+   "LCA",
+   "Pix"
+  ],
+  "correta": 3,
+  "explicacao": "Na tabela, 'lastro em crédito do agronegócio' é a característica de LCA.",
+  "imagem": "imagens/BAN-q37869.png"
+ },
+ {
+  "id": "q37870",
+  "materia": "Conhecimentos Bancários e o BNB",
+  "assunto": "Produtos e serviços bancários",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela da imagem, apresentada a uma feirante de confecções numa agência do BNB em Aracaju (SE). Qual produto ou serviço corresponde à característica 'transferência interbancária no mesmo dia útil'?",
+  "alternativas": [
+   "CDB",
+   "LCI",
+   "LCA",
+   "Pix",
+   "TED"
+  ],
+  "correta": 4,
+  "explicacao": "Na tabela, 'transferência interbancária no mesmo dia útil' é a característica de TED.",
+  "imagem": "imagens/BAN-q37870.png"
+ },
+ {
+  "id": "q37871",
+  "materia": "Língua Portuguesa",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em Natal (RN), assinale a frase correta quanto à concordância verbal:",
+  "alternativas": [
+   "Os documentos foram entregues pelos clientes na agência.",
+   "Os documentos foi entregue pelos clientes na agência.",
+   "Os documentos foram entregue pelos clientes na agência.",
+   "Os documentos foi entregues pelos clientes na agência.",
+   "Os documentos entregou pelos clientes na agência."
+  ],
+  "correta": 0,
+  "explicacao": "Sujeito plural 'documentos' exige verbo e particípio no plural: foram entregues."
+ },
+ {
+  "id": "q37872",
+  "materia": "Língua Portuguesa",
+  "assunto": "Concordância verbal",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Lucas redigiu um aviso em João Pessoa (PB). A concordância está correta em:",
+  "alternativas": [
+   "Fazem dois anos que a agência atende neste endereço.",
+   "Faz dois anos que a agência atende neste endereço.",
+   "Faz dois ano que a agência atende neste endereço.",
+   "Fazem dois ano que a agência atende neste endereço.",
+   "Fazem dois anos que a agência atendem neste endereço."
+  ],
+  "correta": 1,
+  "explicacao": "O verbo 'fazer' indicando tempo decorrido é impessoal: faz dois anos."
+ },
+ {
+  "id": "q37873",
+  "materia": "Língua Portuguesa",
+  "assunto": "Concordância nominal",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Maceió (AL), Marina revisa um comunicado. Assinale a alternativa com concordância nominal correta:",
+  "alternativas": [
+   "Seguem anexo as cópias dos contratos assinados.",
+   "Seguem anexos as cópias dos contratos assinados.",
+   "Seguem anexas as cópias dos contratos assinados.",
+   "Segue anexas as cópias dos contratos assinados.",
+   "Seguem anexa as cópias dos contratos assinados."
+  ],
+  "correta": 2,
+  "explicacao": "'Anexas' concorda com 'cópias' (feminino plural) e o verbo com o sujeito plural."
+ },
+ {
+  "id": "q37874",
+  "materia": "Língua Portuguesa",
+  "assunto": "Crase",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em Aracaju (SE), o uso da crase está correto em:",
+  "alternativas": [
+   "Nelson foi a agência para atualizar o cadastro.",
+   "Nelson foi à uma agência para atualizar o cadastro.",
+   "Nelson chegou à pé à agência.",
+   "Nelson foi à agência para atualizar o cadastro.",
+   "Nelson entregou o formulário à ele."
+  ],
+  "correta": 3,
+  "explicacao": "Há preposição 'a' + artigo 'a' antes de 'agência'; não há crase antes de artigo indefinido, palavra masculina ou pronome pessoal."
+ },
+ {
+  "id": "q37875",
+  "materia": "Língua Portuguesa",
+  "assunto": "Crase",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Teresina (PI), Olívia revisa um comunicado. Assinale a frase em que a crase é obrigatória:",
+  "alternativas": [
+   "O atendimento começa as nove horas em Teresina (PI).",
+   "O atendimento começa à nove horas em Teresina (PI).",
+   "O atendimento começa as nove hora em Teresina (PI).",
+   "O atendimento começa à partir das nove horas.",
+   "O atendimento começa às nove horas em Teresina (PI)."
+  ],
+  "correta": 4,
+  "explicacao": "Indicação de hora determinada pede crase: às nove horas; 'a partir de' não leva crase."
+ },
+ {
+  "id": "q37876",
+  "materia": "Língua Portuguesa",
+  "assunto": "Ortografia",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em São Luís (MA), Paulo revisa um comunicado. Assinale a palavra grafada corretamente, em contexto bancário:",
+  "alternativas": [
+   "financiamento",
+   "financiamente",
+   "finansiamento",
+   "financiamentoo",
+   "financiamemto"
+  ],
+  "correta": 0,
+  "explicacao": "A grafia correta é 'financiamento', com c e sem duplicações indevidas."
+ },
+ {
+  "id": "q37877",
+  "materia": "Língua Portuguesa",
+  "assunto": "Ortografia",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Petrolina (PE), Queila revisa um comunicado. A palavra corretamente acentuada é:",
+  "alternativas": [
+   "credíto",
+   "crédito",
+   "créditto",
+   "creditó",
+   "crèdito"
+  ],
+  "correta": 1,
+  "explicacao": " 'Crédito' é proparoxítona e, portanto, acentuada na antepenúltima sílaba."
+ },
+ {
+  "id": "q37878",
+  "materia": "Língua Portuguesa",
+  "assunto": "Acentuação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Fortaleza (CE), Rafael revisa um comunicado. Assinale a alternativa em que todas as palavras estão acentuadas corretamente:",
+  "alternativas": [
+   "analise, índice, agência",
+   "análise, indice, agência",
+   "análise, índice, agência",
+   "análise, índice, agencia",
+   "análize, índice, agência"
+  ],
+  "correta": 2,
+  "explicacao": "Análise e índice são proparoxítonas; agência é paroxítona com ditongo aberto acentuado."
+ },
+ {
+  "id": "q37879",
+  "materia": "Língua Portuguesa",
+  "assunto": "Pontuação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em Recife (PE), a pontuação está correta em:",
+  "alternativas": [
+   "Sônia gerente da agência, atendeu os clientes.",
+   "Sônia, gerente da agência atendeu, os clientes.",
+   "Sônia gerente, da agência atendeu os clientes.",
+   "Sônia, gerente da agência, atendeu os clientes.",
+   "Sônia, gerente, da agência, atendeu os clientes."
+  ],
+  "correta": 3,
+  "explicacao": "O aposto explicativo 'gerente da agência' fica entre vírgulas."
+ },
+ {
+  "id": "q37880",
+  "materia": "Língua Portuguesa",
+  "assunto": "Pontuação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Salvador (BA), Tiago revisa um comunicado. Assinale a frase pontuada corretamente:",
+  "alternativas": [
+   "Se o cliente trouxer os documentos a conta, será aberta hoje.",
+   "Se o cliente, trouxer os documentos a conta será aberta hoje.",
+   "Se o cliente trouxer, os documentos, a conta será aberta hoje.",
+   "Se o cliente trouxer os documentos, a conta, será aberta hoje.",
+   "Se o cliente trouxer os documentos, a conta será aberta hoje."
+  ],
+  "correta": 4,
+  "explicacao": "A oração condicional anteposta é separada por vírgula da oração principal."
+ },
+ {
+  "id": "q37881",
+  "materia": "Língua Portuguesa",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Natal (RN), Ana revisa um comunicado. A regência verbal está correta em:",
+  "alternativas": [
+   "Ana assistiu à palestra sobre crédito rural em Natal (RN).",
+   "Ana assistiu a palestra sobre crédito rural em Natal (RN).",
+   "Ana assistiu na palestra sobre crédito rural em Natal (RN).",
+   "Ana assistiu pela palestra sobre crédito rural em Natal (RN).",
+   "Ana assistiu com a palestra sobre crédito rural em Natal (RN)."
+  ],
+  "correta": 0,
+  "explicacao": "Assistir no sentido de presenciar é transitivo indireto: assistiu à palestra."
+ },
+ {
+  "id": "q37882",
+  "materia": "Língua Portuguesa",
+  "assunto": "Regência verbal",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em João Pessoa (PB), Bruno revisa um comunicado. Assinale a frase com regência adequada:",
+  "alternativas": [
+   "Os clientes preferem atendimento digital do que filas longas.",
+   "Os clientes preferem atendimento digital a filas longas.",
+   "Os clientes preferem mais atendimento digital que filas longas.",
+   "Os clientes preferem atendimento digital sobre filas longas.",
+   "Os clientes preferem atendimento digital ante filas longas."
+  ],
+  "correta": 1,
+  "explicacao": "Preferir constrói-se com 'a': prefere X a Y, sem 'mais' nem 'do que'."
+ },
+ {
+  "id": "q37883",
+  "materia": "Língua Portuguesa",
+  "assunto": "Colocação pronominal",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Maceió (AL), Carla revisa um comunicado. A colocação pronominal está correta em:",
+  "alternativas": [
+   "Não esqueça-se de assinar o contrato, Carla.",
+   "Não se esqueça de assinar-lhe o contrato, Carla.",
+   "Não se esqueça de assinar o contrato, Carla.",
+   "Esqueça não se de assinar o contrato, Carla.",
+   "Não esqueça se de assinar o contrato, Carla."
+  ],
+  "correta": 2,
+  "explicacao": "Palavra negativa atrai o pronome para antes do verbo: não se esqueça."
+ },
+ {
+  "id": "q37884",
+  "materia": "Língua Portuguesa",
+  "assunto": "Pronomes",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Aracaju (SE), Diego revisa um comunicado. Em 'Diego entregou o formulário ao gerente e pediu-lhe um recibo', o pronome 'lhe' refere-se:",
+  "alternativas": [
+   "ao formulário",
+   "a Diego",
+   "ao recibo",
+   "ao gerente",
+   "à agência"
+  ],
+  "correta": 3,
+  "explicacao": " 'Lhe' substitui 'ao gerente', objeto indireto de 'pediu'."
+ },
+ {
+  "id": "q37885",
+  "materia": "Língua Portuguesa",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Teresina (PI), Elisa revisa um comunicado. Na frase 'O atendimento digital é rápido', a palavra 'rápido' é:",
+  "alternativas": [
+   "advérbio",
+   "substantivo",
+   "preposição",
+   "conjunção",
+   "adjetivo"
+  ],
+  "correta": 4,
+  "explicacao": " 'Rápido' qualifica 'atendimento', logo é adjetivo."
+ },
+ {
+  "id": "q37886",
+  "materia": "Língua Portuguesa",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em São Luís (MA), Fábio revisa um comunicado. Na frase 'A agência abriu cedo hoje', a palavra 'cedo' é:",
+  "alternativas": [
+   "advérbio de tempo",
+   "adjetivo",
+   "verbo",
+   "pronome",
+   "artigo"
+  ],
+  "correta": 0,
+  "explicacao": " 'Cedo' modifica o verbo 'abriu', indicando tempo: advérbio."
+ },
+ {
+  "id": "q37887",
+  "materia": "Língua Portuguesa",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Petrolina (PE), Gisele revisa um comunicado. Na frase 'Os clientes aprovaram a proposta', o sujeito é:",
+  "alternativas": [
+   "a proposta",
+   "Os clientes",
+   "aprovaram",
+   "a proposta dos clientes",
+   "inexistente"
+  ],
+  "correta": 1,
+  "explicacao": "Quem pratica a ação de aprovar são 'os clientes', sujeito simples."
+ },
+ {
+  "id": "q37888",
+  "materia": "Língua Portuguesa",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na frase 'Entregaram os contratos ontem em Fortaleza (CE)', o sujeito é:",
+  "alternativas": [
+   "os contratos",
+   "ontem",
+   "indeterminado",
+   "Fortaleza (CE)",
+   "nós"
+  ],
+  "correta": 2,
+  "explicacao": "Verbo na terceira pessoa do plural sem referente expresso indica sujeito indeterminado."
+ },
+ {
+  "id": "q37889",
+  "materia": "Língua Portuguesa",
+  "assunto": "Voz verbal",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Recife (PE), Iara revisa um comunicado. A frase 'O contrato foi assinado pelo cliente' está na voz:",
+  "alternativas": [
+   "ativa",
+   "reflexiva",
+   "passiva sintética",
+   "passiva analítica",
+   "impessoal"
+  ],
+  "correta": 3,
+  "explicacao": "Há verbo ser + particípio e agente da passiva: voz passiva analítica."
+ },
+ {
+  "id": "q37890",
+  "materia": "Língua Portuguesa",
+  "assunto": "Voz verbal",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Salvador (BA), João revisa um comunicado. Transpondo 'A gerente aprovou o crédito' para a voz passiva, obtém-se:",
+  "alternativas": [
+   "O crédito aprovou a gerente.",
+   "A gerente foi aprovada pelo crédito.",
+   "Aprovou-se a gerente o crédito.",
+   "O crédito tinha aprovado a gerente.",
+   "O crédito foi aprovado pela gerente."
+  ],
+  "correta": 4,
+  "explicacao": "O objeto direto vira sujeito e o sujeito vira agente da passiva."
+ },
+ {
+  "id": "q37891",
+  "materia": "Língua Portuguesa",
+  "assunto": "Semântica",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Natal (RN), Karina revisa um comunicado. Na frase 'A taxa é alta, mas o prazo é longo', a conjunção 'mas' expressa ideia de:",
+  "alternativas": [
+   "oposição",
+   "causa",
+   "conclusão",
+   "adição",
+   "condição"
+  ],
+  "correta": 0,
+  "explicacao": " 'Mas' é conjunção adversativa, de oposição."
+ },
+ {
+  "id": "q37892",
+  "materia": "Língua Portuguesa",
+  "assunto": "Semântica",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em João Pessoa (PB), Lucas revisa um comunicado. Assinale a frase em que 'banco' é usado em sentido denotativo (literal):",
+  "alternativas": [
+   "Ele guardou as mágoas no banco da memória.",
+   "Lucas abriu uma conta no banco de João Pessoa (PB).",
+   "Sentou-se no banco da praça para descansar.",
+   "O banco de dados foi atualizado ontem.",
+   "Ela tem um banco de paciência inesgotável."
+  ],
+  "correta": 1,
+  "explicacao": "Denotativo é o sentido literal: instituição financeira. Nas demais há sentido figurado ou outro referente."
+ },
+ {
+  "id": "q37893",
+  "materia": "Língua Portuguesa",
+  "assunto": "Sinonímia",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Maceió (AL), Marina revisa um comunicado. Um sinônimo adequado de 'deferir', em 'deferir o pedido de crédito', é:",
+  "alternativas": [
+   "indeferir",
+   "arquivar",
+   "aprovar",
+   "recorrer",
+   "anular"
+  ],
+  "correta": 2,
+  "explicacao": "Deferir significa conceder, aprovar o pedido."
+ },
+ {
+  "id": "q37894",
+  "materia": "Língua Portuguesa",
+  "assunto": "Antonímia",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Aracaju (SE), Nelson revisa um comunicado. O antônimo de 'inadimplente' é:",
+  "alternativas": [
+   "devedor",
+   "moroso",
+   "insolvente",
+   "adimplente",
+   "caloteiro"
+  ],
+  "correta": 3,
+  "explicacao": "Adimplente é quem cumpre as obrigações; inadimplente, quem não cumpre."
+ },
+ {
+  "id": "q37895",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Leia: 'Em Teresina (PI), o atendimento digital cresceu, mas muitos clientes ainda preferem a agência para operações complexas.' O texto afirma que:",
+  "alternativas": [
+   "todos os clientes abandonaram as agências",
+   "o atendimento digital foi proibido",
+   "operações complexas só podem ser feitas por aplicativo",
+   "a agência de Teresina (PI) será fechada",
+   "o digital cresceu sem eliminar a preferência pela agência em casos complexos"
+  ],
+  "correta": 4,
+  "explicacao": "O 'mas' contrapõe o crescimento digital à permanência da preferência presencial em operações complexas."
+ },
+ {
+  "id": "q37896",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em São Luís (MA), Paulo revisa um comunicado. Leia: 'Embora a safra tenha sido boa, Paulo manteve reserva para os meses de entressafra.' Depreende-se que Paulo:",
+  "alternativas": [
+   "agiu com cautela financeira apesar da boa safra",
+   "gastou todo o resultado da safra",
+   "teve prejuízo com a safra",
+   "não vendeu a produção",
+   "abandonou a atividade rural"
+  ],
+  "correta": 0,
+  "explicacao": " 'Embora' introduz concessão: mesmo com boa safra, houve prudência."
+ },
+ {
+  "id": "q37897",
+  "materia": "Língua Portuguesa",
+  "assunto": "Tipologia textual",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Petrolina (PE), Queila revisa um comunicado. Um texto que apresenta instruções passo a passo para abrir uma conta é predominantemente:",
+  "alternativas": [
+   "narrativo",
+   "injuntivo (instrucional)",
+   "descritivo literário",
+   "argumentativo opinativo",
+   "poético"
+  ],
+  "correta": 1,
+  "explicacao": "Textos injuntivos orientam ações, como manuais e tutoriais."
+ },
+ {
+  "id": "q37898",
+  "materia": "Língua Portuguesa",
+  "assunto": "Coesão textual",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Fortaleza (CE), Rafael revisa um comunicado. Em 'Rafael chegou à agência. Ele trazia os documentos.', o pronome 'Ele' garante coesão por:",
+  "alternativas": [
+   "introduzir um personagem novo",
+   "indicar lugar",
+   "retomar o referente Rafael",
+   "expressar oposição",
+   "marcar tempo futuro"
+  ],
+  "correta": 2,
+  "explicacao": "O pronome retoma o termo anterior, evitando repetição e mantendo a coesão referencial."
+ },
+ {
+  "id": "q37899",
+  "materia": "Língua Portuguesa",
+  "assunto": "Formação de palavras",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Recife (PE), Sônia revisa um comunicado. A palavra 'desbloquear' é formada por:",
+  "alternativas": [
+   "sufixação apenas",
+   "composição por justaposição",
+   "redução vocabular",
+   "prefixação (des-) sobre 'bloquear'",
+   "onomatopeia"
+  ],
+  "correta": 3,
+  "explicacao": "O prefixo des- indica ação contrária, acrescentado ao verbo bloquear."
+ },
+ {
+  "id": "q37900",
+  "materia": "Língua Portuguesa",
+  "assunto": "Formação de palavras",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Salvador (BA), Tiago revisa um comunicado. 'Agência' e 'agente' compartilham o mesmo radical, relacionado a:",
+  "alternativas": [
+   "água",
+   "campo",
+   "tempo",
+   "medida",
+   "agir / fazer"
+  ],
+  "correta": 4,
+  "explicacao": "Ambas derivam do latim agere (agir): agente é quem age; agência, onde se age/presta serviço."
+ },
+ {
+  "id": "q37901",
+  "materia": "Língua Portuguesa",
+  "assunto": "Verbos",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Natal (RN), Ana revisa um comunicado. Assinale a forma verbal correta: 'Se Ana ______ os documentos, abriremos a conta.'",
+  "alternativas": [
+   "trouxer",
+   "trazesse",
+   "traria",
+   "trouxe",
+   "traga"
+  ],
+  "correta": 0,
+  "explicacao": "Futuro do subjuntivo de 'trazer' é 'trouxer', usado após 'se' condicional."
+ },
+ {
+  "id": "q37902",
+  "materia": "Língua Portuguesa",
+  "assunto": "Verbos",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A forma 'houve' em 'Houve muitas solicitações em João Pessoa (PB)' está correta porque o verbo haver, no sentido de existir, é:",
+  "alternativas": [
+   "pessoal e concorda com 'solicitações'",
+   "impessoal e fica na terceira pessoa do singular",
+   "reflexivo",
+   "auxiliar de futuro",
+   "defectivo sem pretérito"
+  ],
+  "correta": 1,
+  "explicacao": "Haver existencial é impessoal: houve muitas solicitações."
+ },
+ {
+  "id": "q37903",
+  "materia": "Língua Portuguesa",
+  "assunto": "Plural",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Maceió (AL), Carla revisa um comunicado. O plural correto de 'cidadão' é:",
+  "alternativas": [
+   "cidadões",
+   "cidadães",
+   "cidadãos",
+   "cidadãoszinhos",
+   "cidadano"
+  ],
+  "correta": 2,
+  "explicacao": "Cidadão faz plural em -ãos: cidadãos."
+ },
+ {
+  "id": "q37904",
+  "materia": "Língua Portuguesa",
+  "assunto": "Plural",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Aracaju (SE), Diego revisa um comunicado. O plural correto de 'contrato-modelo' é:",
+  "alternativas": [
+   "contrato-modelos",
+   "contratos-modelos",
+   "contratoes-modelo",
+   "contratos-modelo",
+   "contratos-modeloes"
+  ],
+  "correta": 3,
+  "explicacao": "Em compostos com substantivo + substantivo que especifica, em geral só o primeiro flexiona: contratos-modelo."
+ },
+ {
+  "id": "q37905",
+  "materia": "Língua Portuguesa",
+  "assunto": "Uso do hífen",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Teresina (PI), Elisa revisa um comunicado. Assinale a grafia correta segundo o Acordo Ortográfico:",
+  "alternativas": [
+   "micro-crédito",
+   "micro credito",
+   "microcréditoo",
+   "microcrèdito",
+   "microcrédito"
+  ],
+  "correta": 4,
+  "explicacao": "Prefixo micro- junta-se sem hífen quando a palavra seguinte não começa por h nem pela mesma vogal: microcrédito."
+ },
+ {
+  "id": "q37906",
+  "materia": "Língua Portuguesa",
+  "assunto": "Uso do hífen",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em São Luís (MA), Fábio revisa um comunicado. A grafia correta é:",
+  "alternativas": [
+   "bem-estar",
+   "bem estar",
+   "bemestar",
+   "bem-éstár",
+   "ben-estar"
+  ],
+  "correta": 0,
+  "explicacao": " 'Bem-estar' é substantivo composto grafado com hífen."
+ },
+ {
+  "id": "q37907",
+  "materia": "Língua Portuguesa",
+  "assunto": "Redação oficial",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Petrolina (PE), Gisele revisa um comunicado. Segundo o Manual de Redação da Presidência da República, um ofício deve primar por:",
+  "alternativas": [
+   "linguagem coloquial e gírias",
+   "clareza, concisão, formalidade e impessoalidade",
+   "opiniões pessoais do redator",
+   "frases longas e rebuscadas",
+   "uso de emojis para aproximar o leitor"
+  ],
+  "correta": 1,
+  "explicacao": "A redação oficial exige padrão culto, claro, conciso e impessoal."
+ },
+ {
+  "id": "q37908",
+  "materia": "Língua Portuguesa",
+  "assunto": "Redação oficial",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Fortaleza (CE), Heitor revisa um comunicado. Em correspondência oficial, o fecho adequado para autoridade de mesma hierarquia é:",
+  "alternativas": [
+   "Com carinho,",
+   "Valeu,",
+   "Atenciosamente,",
+   "Beijos,",
+   "Até mais,"
+  ],
+  "correta": 2,
+  "explicacao": " 'Atenciosamente' é o fecho padrão para autoridades de igual ou menor hierarquia; 'Respeitosamente', para hierarquia superior."
+ },
+ {
+  "id": "q37909",
+  "materia": "Língua Portuguesa",
+  "assunto": "Ambiguidade",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Recife (PE), Iara revisa um comunicado. A frase 'O gerente viu o cliente com o binóculo' é ambígua porque não se sabe:",
+  "alternativas": [
+   "se o gerente existe",
+   "se o cliente foi visto",
+   "onde fica a agência",
+   "quem estava com o binóculo",
+   "quando ocorreu o fato"
+  ],
+  "correta": 3,
+  "explicacao": "O adjunto 'com o binóculo' pode ligar-se ao gerente ou ao cliente, gerando ambiguidade."
+ },
+ {
+  "id": "q37910",
+  "materia": "Língua Portuguesa",
+  "assunto": "Paralelismo",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa agência do BNB em Salvador (BA), João revisa um comunicado. Assinale a frase com paralelismo sintático adequado:",
+  "alternativas": [
+   "João gosta de atender, orientação e negociar com clientes.",
+   "João gosta de atendimento, orientar e negociação.",
+   "João gosta de atender, de orientação e negociando.",
+   "João gosta atender, orientar e de negociar.",
+   "João gosta de atender, orientar e negociar com clientes."
+  ],
+  "correta": 4,
+  "explicacao": "Os três verbos no infinitivo mantêm estrutura paralela após 'gosta de'."
+ },
+ {
+  "id": "q37911",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros simples",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em Recife (PE), Iara aplicou R$ 2.470,00 a juros simples de 1% ao mês durante 6 meses. Qual o montante ao final do período?",
+  "alternativas": [
+   "R$ 2.618,20",
+   "R$ 2.356,38",
+   "R$ 2.880,02",
+   "R$ 2.094,56",
+   "R$ 3.272,75"
+  ],
+  "correta": 0,
+  "explicacao": "J = C·i·n = R$ 2.470,00 × 1% × 6 = R$ 148,20. Montante = R$ 2.470,00 + R$ 148,20 = R$ 2.618,20.",
+  "imagem": "imagens/BAN-q37911.png"
+ },
+ {
+  "id": "q37912",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros compostos",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Iara, de Recife (PE), investiu R$ 2.235,00 a juros compostos de 10% ao ano por 2 anos. Qual o montante, desconsiderados impostos e taxas?",
+  "alternativas": [
+   "R$ 2.433,92",
+   "R$ 2.704,35",
+   "R$ 2.974,79",
+   "R$ 2.163,48",
+   "R$ 3.380,44"
+  ],
+  "correta": 1,
+  "explicacao": "M = C(1+i)^n = R$ 2.235,00 × (1+10%)^2 = R$ 2.704,35.",
+  "imagem": "imagens/BAN-q37912.png"
+ },
+ {
+  "id": "q37913",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Desconto comercial simples",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Uma duplicata de R$ 5.000,00, ligada a financiamento de irrigação por gotejamento em Recife (PE), foi descontada comercialmente (por fora) a 2% ao mês, 3 meses antes do vencimento. Qual o valor recebido?",
+  "alternativas": [
+   "R$ 4.230,00",
+   "R$ 5.170,00",
+   "R$ 4.700,00",
+   "R$ 3.760,00",
+   "R$ 5.875,00"
+  ],
+  "correta": 2,
+  "explicacao": "Desconto = N·d·n = R$ 5.000,00 × 2% × 3 = R$ 300,00. Valor atual = R$ 5.000,00 − R$ 300,00 = R$ 4.700,00.",
+  "imagem": "imagens/BAN-q37913.png"
+ },
+ {
+  "id": "q37914",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em Recife (PE), o preço de um equipamento usado por um produtor de frutas irrigadas era R$ 847,00 e sofreu aumento de 5%. Qual o novo preço?",
+  "alternativas": [
+   "R$ 800,42",
+   "R$ 978,29",
+   "R$ 711,48",
+   "R$ 889,35",
+   "R$ 1.111,69"
+  ],
+  "correta": 3,
+  "explicacao": "Aumento = 5% de R$ 847,00 = R$ 42,35. Novo preço = R$ 889,35.",
+  "imagem": "imagens/BAN-q37914.png"
+ },
+ {
+  "id": "q37915",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Iara comprou, em Recife (PE), um bem de R$ 1.200,00 com desconto de 10% à vista. Quanto pagou?",
+  "alternativas": [
+   "R$ 972,00",
+   "R$ 1.188,00",
+   "R$ 864,00",
+   "R$ 1.350,00",
+   "R$ 1.080,00"
+  ],
+  "correta": 4,
+  "explicacao": "Desconto = 10% de R$ 1.200,00 = R$ 120,00. Pagou R$ 1.200,00 − R$ 120,00 = R$ 1.080,00.",
+  "imagem": "imagens/BAN-q37915.png"
+ },
+ {
+  "id": "q37916",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Regra de três simples",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em Recife (PE), 4 agentes atendem 60 clientes por dia, mantido o ritmo. Quantos clientes 6 agentes atenderiam por dia?",
+  "alternativas": [
+   "90 clientes",
+   "81 clientes",
+   "99 clientes",
+   "72 clientes",
+   "112 clientes"
+  ],
+  "correta": 0,
+  "explicacao": "Proporção direta: x = 60 × 6 / 4 = 90 clientes.",
+  "imagem": "imagens/BAN-q37916.png"
+ },
+ {
+  "id": "q37917",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Média ponderada",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa avaliação interna em Recife (PE), Iara obteve notas 6, 8 e 7, com pesos 1, 2 e 3, respectivamente. Qual a média ponderada?",
+  "alternativas": [
+   "6,45",
+   "7,17",
+   "7,88",
+   "6,09",
+   "8,24"
+  ],
+  "correta": 1,
+  "explicacao": "Média = (6×1 + 8×2 + 7×3)/6 = 43/6 = 7,17.",
+  "imagem": "imagens/BAN-q37917.png"
+ },
+ {
+  "id": "q37918",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa urna de sorteio promocional em Recife (PE) há 3 bolas vermelhas e 5 azuis, todas iguais. Retirando uma ao acaso, qual a probabilidade de sair vermelha?",
+  "alternativas": [
+   "30,0%",
+   "45,0%",
+   "37,5%",
+   "22,5%",
+   "52,5%"
+  ],
+  "correta": 2,
+  "explicacao": "P = casos favoráveis/total = 3/8 = 37,5%.",
+  "imagem": "imagens/BAN-q37918.png"
+ },
+ {
+  "id": "q37919",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Amortização (SAC)",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Iara financiou R$ 60.000,00 pelo SAC em 12 parcelas mensais, com juros de 1% ao mês sobre o saldo devedor. Qual o valor da primeira prestação?",
+  "alternativas": [
+   "R$ 5.040,00",
+   "R$ 6.160,00",
+   "R$ 4.480,00",
+   "R$ 5.600,00",
+   "R$ 7.000,00"
+  ],
+  "correta": 3,
+  "explicacao": "Amortização = R$ 60.000,00/12 = R$ 5.000,00. Juros do 1º mês = 1% de R$ 60.000,00 = R$ 600,00. Prestação = R$ 5.600,00.",
+  "imagem": "imagens/BAN-q37919.png"
+ },
+ {
+  "id": "q37920",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Divisão proporcional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em Recife (PE), um bônus de R$ 1.800,00 será dividido entre Iara e um colega na razão de 2 para 3. Quanto recebe Iara, a quem cabe a menor parte?",
+  "alternativas": [
+   "R$ 648,00",
+   "R$ 792,00",
+   "R$ 576,00",
+   "R$ 900,00",
+   "R$ 720,00"
+  ],
+  "correta": 4,
+  "explicacao": "Soma das partes = 5. Parte de Iara = R$ 1.800,00 × 2/5 = R$ 720,00.",
+  "imagem": "imagens/BAN-q37920.png"
+ },
+ {
+  "id": "q37921",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros simples",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em João Pessoa (PB), Lucas aplicou R$ 3.470,00 a juros simples de 2% ao mês durante 8 meses. Qual o montante ao final do período?",
+  "alternativas": [
+   "R$ 4.025,20",
+   "R$ 3.622,68",
+   "R$ 4.427,72",
+   "R$ 3.220,16",
+   "R$ 5.031,50"
+  ],
+  "correta": 0,
+  "explicacao": "J = C·i·n = R$ 3.470,00 × 2% × 8 = R$ 555,20. Montante = R$ 3.470,00 + R$ 555,20 = R$ 4.025,20.",
+  "imagem": "imagens/BAN-q37921.png"
+ },
+ {
+  "id": "q37922",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros compostos",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Lucas, de João Pessoa (PB), investiu R$ 3.235,00 a juros compostos de 5% ao ano por 2 anos. Qual o montante, desconsiderados impostos e taxas?",
+  "alternativas": [
+   "R$ 3.209,93",
+   "R$ 3.566,59",
+   "R$ 3.923,25",
+   "R$ 2.853,27",
+   "R$ 4.458,23"
+  ],
+  "correta": 1,
+  "explicacao": "M = C(1+i)^n = R$ 3.235,00 × (1+5%)^2 = R$ 3.566,59.",
+  "imagem": "imagens/BAN-q37922.png"
+ },
+ {
+  "id": "q37923",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Desconto comercial simples",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Uma duplicata de R$ 6.500,00, ligada a financiamento de equipamentos para a oficina em João Pessoa (PB), foi descontada comercialmente (por fora) a 3% ao mês, 4 meses antes do vencimento. Qual o valor recebido?",
+  "alternativas": [
+   "R$ 5.148,00",
+   "R$ 6.292,00",
+   "R$ 5.720,00",
+   "R$ 4.576,00",
+   "R$ 7.150,00"
+  ],
+  "correta": 2,
+  "explicacao": "Desconto = N·d·n = R$ 6.500,00 × 3% × 4 = R$ 780,00. Valor atual = R$ 6.500,00 − R$ 780,00 = R$ 5.720,00.",
+  "imagem": "imagens/BAN-q37923.png"
+ },
+ {
+  "id": "q37924",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em João Pessoa (PB), o preço de um equipamento usado por uma vendedora de cosméticos era R$ 1.247,00 e sofreu aumento de 10%. Qual o novo preço?",
+  "alternativas": [
+   "R$ 1.234,53",
+   "R$ 1.508,87",
+   "R$ 1.097,36",
+   "R$ 1.371,70",
+   "R$ 1.714,62"
+  ],
+  "correta": 3,
+  "explicacao": "Aumento = 10% de R$ 1.247,00 = R$ 124,70. Novo preço = R$ 1.371,70.",
+  "imagem": "imagens/BAN-q37924.png"
+ },
+ {
+  "id": "q37925",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Lucas comprou, em João Pessoa (PB), um bem de R$ 1.800,00 com desconto de 15% à vista. Quanto pagou?",
+  "alternativas": [
+   "R$ 1.377,00",
+   "R$ 1.683,00",
+   "R$ 1.224,00",
+   "R$ 1.912,50",
+   "R$ 1.530,00"
+  ],
+  "correta": 4,
+  "explicacao": "Desconto = 15% de R$ 1.800,00 = R$ 270,00. Pagou R$ 1.800,00 − R$ 270,00 = R$ 1.530,00.",
+  "imagem": "imagens/BAN-q37925.png"
+ },
+ {
+  "id": "q37926",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Regra de três simples",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em João Pessoa (PB), 6 agentes atendem 80 clientes por dia, mantido o ritmo. Quantos clientes 8 agentes atenderiam por dia?",
+  "alternativas": [
+   "107 clientes",
+   "96 clientes",
+   "117 clientes",
+   "85 clientes",
+   "133 clientes"
+  ],
+  "correta": 0,
+  "explicacao": "Proporção direta: x = 80 × 8 / 6 = 107 clientes.",
+  "imagem": "imagens/BAN-q37926.png"
+ },
+ {
+  "id": "q37927",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Média ponderada",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa avaliação interna em João Pessoa (PB), Lucas obteve notas 7, 8 e 8, com pesos 1, 2 e 3, respectivamente. Qual a média ponderada?",
+  "alternativas": [
+   "7,05",
+   "7,83",
+   "8,62",
+   "6,66",
+   "9,01"
+  ],
+  "correta": 1,
+  "explicacao": "Média = (7×1 + 8×2 + 8×3)/6 = 47/6 = 7,83.",
+  "imagem": "imagens/BAN-q37927.png"
+ },
+ {
+  "id": "q37928",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa urna de sorteio promocional em João Pessoa (PB) há 4 bolas vermelhas e 5 azuis, todas iguais. Retirando uma ao acaso, qual a probabilidade de sair vermelha?",
+  "alternativas": [
+   "35,6%",
+   "53,3%",
+   "44,4%",
+   "26,7%",
+   "62,2%"
+  ],
+  "correta": 2,
+  "explicacao": "P = casos favoráveis/total = 4/9 = 44,4%.",
+  "imagem": "imagens/BAN-q37928.png"
+ },
+ {
+  "id": "q37929",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Amortização (SAC)",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Lucas financiou R$ 80.000,00 pelo SAC em 12 parcelas mensais, com juros de 1% ao mês sobre o saldo devedor. Qual o valor da primeira prestação?",
+  "alternativas": [
+   "R$ 6.720,00",
+   "R$ 8.213,33",
+   "R$ 5.973,33",
+   "R$ 7.466,67",
+   "R$ 9.333,33"
+  ],
+  "correta": 3,
+  "explicacao": "Amortização = R$ 80.000,00/12 = R$ 6.666,67. Juros do 1º mês = 1% de R$ 80.000,00 = R$ 800,00. Prestação = R$ 7.466,67.",
+  "imagem": "imagens/BAN-q37929.png"
+ },
+ {
+  "id": "q37930",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Divisão proporcional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em João Pessoa (PB), um bônus de R$ 2.700,00 será dividido entre Lucas e um colega na razão de 2 para 3. Quanto recebe Lucas, a quem cabe a menor parte?",
+  "alternativas": [
+   "R$ 972,00",
+   "R$ 1.188,00",
+   "R$ 864,00",
+   "R$ 1.350,00",
+   "R$ 1.080,00"
+  ],
+  "correta": 4,
+  "explicacao": "Soma das partes = 5. Parte de Lucas = R$ 2.700,00 × 2/5 = R$ 1.080,00.",
+  "imagem": "imagens/BAN-q37930.png"
+ },
+ {
+  "id": "q37931",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros simples",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em Teresina (PI), Olívia aplicou R$ 4.470,00 a juros simples de 3% ao mês durante 10 meses. Qual o montante ao final do período?",
+  "alternativas": [
+   "R$ 5.811,00",
+   "R$ 5.229,90",
+   "R$ 6.392,10",
+   "R$ 4.648,80",
+   "R$ 7.263,75"
+  ],
+  "correta": 0,
+  "explicacao": "J = C·i·n = R$ 4.470,00 × 3% × 10 = R$ 1.341,00. Montante = R$ 4.470,00 + R$ 1.341,00 = R$ 5.811,00.",
+  "imagem": "imagens/BAN-q37931.png"
+ },
+ {
+  "id": "q37932",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros compostos",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Olívia, de Teresina (PI), investiu R$ 4.235,00 a juros compostos de 20% ao ano por 2 anos. Qual o montante, desconsiderados impostos e taxas?",
+  "alternativas": [
+   "R$ 5.488,56",
+   "R$ 6.098,40",
+   "R$ 6.708,24",
+   "R$ 4.878,72",
+   "R$ 7.623,00"
+  ],
+  "correta": 1,
+  "explicacao": "M = C(1+i)^n = R$ 4.235,00 × (1+20%)^2 = R$ 6.098,40.",
+  "imagem": "imagens/BAN-q37932.png"
+ },
+ {
+  "id": "q37933",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Desconto comercial simples",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Uma duplicata de R$ 8.000,00, ligada a capital de giro para uma confecção em Teresina (PI), foi descontada comercialmente (por fora) a 4% ao mês, 5 meses antes do vencimento. Qual o valor recebido?",
+  "alternativas": [
+   "R$ 5.760,00",
+   "R$ 7.040,00",
+   "R$ 6.400,00",
+   "R$ 5.120,00",
+   "R$ 8.000,00"
+  ],
+  "correta": 2,
+  "explicacao": "Desconto = N·d·n = R$ 8.000,00 × 4% × 5 = R$ 1.600,00. Valor atual = R$ 8.000,00 − R$ 1.600,00 = R$ 6.400,00.",
+  "imagem": "imagens/BAN-q37933.png"
+ },
+ {
+  "id": "q37934",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em Teresina (PI), o preço de um equipamento usado por um dono de oficina mecânica era R$ 1.647,00 e sofreu aumento de 15%. Qual o novo preço?",
+  "alternativas": [
+   "R$ 1.704,64",
+   "R$ 2.083,45",
+   "R$ 1.515,24",
+   "R$ 1.894,05",
+   "R$ 2.367,56"
+  ],
+  "correta": 3,
+  "explicacao": "Aumento = 15% de R$ 1.647,00 = R$ 247,05. Novo preço = R$ 1.894,05.",
+  "imagem": "imagens/BAN-q37934.png"
+ },
+ {
+  "id": "q37935",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Olívia comprou, em Teresina (PI), um bem de R$ 2.400,00 com desconto de 20% à vista. Quanto pagou?",
+  "alternativas": [
+   "R$ 1.728,00",
+   "R$ 2.112,00",
+   "R$ 1.536,00",
+   "R$ 2.400,00",
+   "R$ 1.920,00"
+  ],
+  "correta": 4,
+  "explicacao": "Desconto = 20% de R$ 2.400,00 = R$ 480,00. Pagou R$ 2.400,00 − R$ 480,00 = R$ 1.920,00.",
+  "imagem": "imagens/BAN-q37935.png"
+ },
+ {
+  "id": "q37936",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Regra de três simples",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em Teresina (PI), 8 agentes atendem 100 clientes por dia, mantido o ritmo. Quantos clientes 10 agentes atenderiam por dia?",
+  "alternativas": [
+   "125 clientes",
+   "112 clientes",
+   "138 clientes",
+   "100 clientes",
+   "156 clientes"
+  ],
+  "correta": 0,
+  "explicacao": "Proporção direta: x = 100 × 10 / 8 = 125 clientes.",
+  "imagem": "imagens/BAN-q37936.png"
+ },
+ {
+  "id": "q37937",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Média ponderada",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa avaliação interna em Teresina (PI), Olívia obteve notas 8, 8 e 9, com pesos 1, 2 e 3, respectivamente. Qual a média ponderada?",
+  "alternativas": [
+   "7,65",
+   "8,50",
+   "9,35",
+   "7,22",
+   "9,77"
+  ],
+  "correta": 1,
+  "explicacao": "Média = (8×1 + 8×2 + 9×3)/6 = 51/6 = 8,50.",
+  "imagem": "imagens/BAN-q37937.png"
+ },
+ {
+  "id": "q37938",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa urna de sorteio promocional em Teresina (PI) há 5 bolas vermelhas e 5 azuis, todas iguais. Retirando uma ao acaso, qual a probabilidade de sair vermelha?",
+  "alternativas": [
+   "40,0%",
+   "60,0%",
+   "50,0%",
+   "30,0%",
+   "70,0%"
+  ],
+  "correta": 2,
+  "explicacao": "P = casos favoráveis/total = 5/10 = 50,0%.",
+  "imagem": "imagens/BAN-q37938.png"
+ },
+ {
+  "id": "q37939",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Amortização (SAC)",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Olívia financiou R$ 100.000,00 pelo SAC em 12 parcelas mensais, com juros de 1% ao mês sobre o saldo devedor. Qual o valor da primeira prestação?",
+  "alternativas": [
+   "R$ 8.400,00",
+   "R$ 10.266,67",
+   "R$ 7.466,67",
+   "R$ 9.333,33",
+   "R$ 11.666,67"
+  ],
+  "correta": 3,
+  "explicacao": "Amortização = R$ 100.000,00/12 = R$ 8.333,33. Juros do 1º mês = 1% de R$ 100.000,00 = R$ 1.000,00. Prestação = R$ 9.333,33.",
+  "imagem": "imagens/BAN-q37939.png"
+ },
+ {
+  "id": "q37940",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Divisão proporcional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em Teresina (PI), um bônus de R$ 3.600,00 será dividido entre Olívia e um colega na razão de 2 para 3. Quanto recebe Olívia, a quem cabe a menor parte?",
+  "alternativas": [
+   "R$ 1.296,00",
+   "R$ 1.584,00",
+   "R$ 1.152,00",
+   "R$ 1.800,00",
+   "R$ 1.440,00"
+  ],
+  "correta": 4,
+  "explicacao": "Soma das partes = 5. Parte de Olívia = R$ 3.600,00 × 2/5 = R$ 1.440,00.",
+  "imagem": "imagens/BAN-q37940.png"
+ },
+ {
+  "id": "q37941",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros simples",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em Fortaleza (CE), Rafael aplicou R$ 5.470,00 a juros simples de 4% ao mês durante 12 meses. Qual o montante ao final do período?",
+  "alternativas": [
+   "R$ 8.095,60",
+   "R$ 7.286,04",
+   "R$ 8.905,16",
+   "R$ 6.476,48",
+   "R$ 10.119,50"
+  ],
+  "correta": 0,
+  "explicacao": "J = C·i·n = R$ 5.470,00 × 4% × 12 = R$ 2.625,60. Montante = R$ 5.470,00 + R$ 2.625,60 = R$ 8.095,60.",
+  "imagem": "imagens/BAN-q37941.png"
+ },
+ {
+  "id": "q37942",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Juros compostos",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Rafael, de Fortaleza (CE), investiu R$ 5.235,00 a juros compostos de 10% ao ano por 3 anos. Qual o montante, desconsiderados impostos e taxas?",
+  "alternativas": [
+   "R$ 6.271,01",
+   "R$ 6.967,79",
+   "R$ 7.664,56",
+   "R$ 5.574,23",
+   "R$ 8.709,73"
+  ],
+  "correta": 1,
+  "explicacao": "M = C(1+i)^n = R$ 5.235,00 × (1+10%)^3 = R$ 6.967,79.",
+  "imagem": "imagens/BAN-q37942.png"
+ },
+ {
+  "id": "q37943",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Desconto comercial simples",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Uma duplicata de R$ 9.500,00, ligada a microcrédito para o estoque da feira em Fortaleza (CE), foi descontada comercialmente (por fora) a 5% ao mês, 6 meses antes do vencimento. Qual o valor recebido?",
+  "alternativas": [
+   "R$ 5.985,00",
+   "R$ 7.315,00",
+   "R$ 6.650,00",
+   "R$ 5.320,00",
+   "R$ 8.312,50"
+  ],
+  "correta": 2,
+  "explicacao": "Desconto = N·d·n = R$ 9.500,00 × 5% × 6 = R$ 2.850,00. Valor atual = R$ 9.500,00 − R$ 2.850,00 = R$ 6.650,00.",
+  "imagem": "imagens/BAN-q37943.png"
+ },
+ {
+  "id": "q37944",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em Fortaleza (CE), o preço de um equipamento usado por uma artesã de renda era R$ 2.047,00 e sofreu aumento de 20%. Qual o novo preço?",
+  "alternativas": [
+   "R$ 2.210,76",
+   "R$ 2.702,04",
+   "R$ 1.965,12",
+   "R$ 2.456,40",
+   "R$ 3.070,50"
+  ],
+  "correta": 3,
+  "explicacao": "Aumento = 20% de R$ 2.047,00 = R$ 409,40. Novo preço = R$ 2.456,40.",
+  "imagem": "imagens/BAN-q37944.png"
+ },
+ {
+  "id": "q37945",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Rafael comprou, em Fortaleza (CE), um bem de R$ 3.000,00 com desconto de 25% à vista. Quanto pagou?",
+  "alternativas": [
+   "R$ 2.025,00",
+   "R$ 2.475,00",
+   "R$ 1.800,00",
+   "R$ 2.812,50",
+   "R$ 2.250,00"
+  ],
+  "correta": 4,
+  "explicacao": "Desconto = 25% de R$ 3.000,00 = R$ 750,00. Pagou R$ 3.000,00 − R$ 750,00 = R$ 2.250,00.",
+  "imagem": "imagens/BAN-q37945.png"
+ },
+ {
+  "id": "q37946",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Regra de três simples",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em Fortaleza (CE), 10 agentes atendem 120 clientes por dia, mantido o ritmo. Quantos clientes 12 agentes atenderiam por dia?",
+  "alternativas": [
+   "144 clientes",
+   "130 clientes",
+   "158 clientes",
+   "115 clientes",
+   "180 clientes"
+  ],
+  "correta": 0,
+  "explicacao": "Proporção direta: x = 120 × 12 / 10 = 144 clientes.",
+  "imagem": "imagens/BAN-q37946.png"
+ },
+ {
+  "id": "q37947",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Média ponderada",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa avaliação interna em Fortaleza (CE), Rafael obteve notas 9, 8 e 10, com pesos 1, 2 e 3, respectivamente. Qual a média ponderada?",
+  "alternativas": [
+   "8,25",
+   "9,17",
+   "10,08",
+   "7,79",
+   "10,54"
+  ],
+  "correta": 1,
+  "explicacao": "Média = (9×1 + 8×2 + 10×3)/6 = 55/6 = 9,17.",
+  "imagem": "imagens/BAN-q37947.png"
+ },
+ {
+  "id": "q37948",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Numa urna de sorteio promocional em Fortaleza (CE) há 6 bolas vermelhas e 5 azuis, todas iguais. Retirando uma ao acaso, qual a probabilidade de sair vermelha?",
+  "alternativas": [
+   "43,6%",
+   "65,5%",
+   "54,5%",
+   "32,7%",
+   "76,4%"
+  ],
+  "correta": 2,
+  "explicacao": "P = casos favoráveis/total = 6/11 = 54,5%.",
+  "imagem": "imagens/BAN-q37948.png"
+ },
+ {
+  "id": "q37949",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Amortização (SAC)",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Rafael financiou R$ 120.000,00 pelo SAC em 12 parcelas mensais, com juros de 1% ao mês sobre o saldo devedor. Qual o valor da primeira prestação?",
+  "alternativas": [
+   "R$ 10.080,00",
+   "R$ 12.320,00",
+   "R$ 8.960,00",
+   "R$ 11.200,00",
+   "R$ 14.000,00"
+  ],
+  "correta": 3,
+  "explicacao": "Amortização = R$ 120.000,00/12 = R$ 10.000,00. Juros do 1º mês = 1% de R$ 120.000,00 = R$ 1.200,00. Prestação = R$ 11.200,00.",
+  "imagem": "imagens/BAN-q37949.png"
+ },
+ {
+  "id": "q37950",
+  "materia": "Matemática Financeira e Matemática",
+  "assunto": "Divisão proporcional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em Fortaleza (CE), um bônus de R$ 4.500,00 será dividido entre Rafael e um colega na razão de 2 para 3. Quanto recebe Rafael, a quem cabe a menor parte?",
+  "alternativas": [
+   "R$ 1.620,00",
+   "R$ 1.980,00",
+   "R$ 1.440,00",
+   "R$ 2.250,00",
+   "R$ 1.800,00"
+  ],
+  "correta": 4,
+  "explicacao": "Soma das partes = 5. Parte de Rafael = R$ 4.500,00 × 2/5 = R$ 1.800,00.",
+  "imagem": "imagens/BAN-q37950.png"
+ },
+ {
+  "id": "q37951",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Vendas",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em João Pessoa (PB), ao atender uma vendedora de cosméticos, Lucas reflete: Up-selling consiste em:",
+  "alternativas": [
+   "sugerir versão superior ou mais completa do produto, com benefício claro ao cliente",
+   "oferecer produto inferior sem avisar",
+   "vender para a concorrência",
+   "reduzir o limite do cliente",
+   "cobrar tarifa adicional oculta"
+  ],
+  "correta": 0,
+  "explicacao": "Up-selling propõe upgrade vantajoso e transparente."
+ },
+ {
+  "id": "q37952",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Negociação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Maceió (AL), ao atender um pequeno comerciante do sertão, Marina reflete: Numa negociação ganha-ganha, busca-se:",
+  "alternativas": [
+   "vencer a qualquer custo, mesmo prejudicando o cliente",
+   "acordo que atenda aos interesses das duas partes de forma sustentável",
+   "esconder informações relevantes",
+   "impor condições sem diálogo",
+   "adiar indefinidamente a decisão"
+  ],
+  "correta": 1,
+  "explicacao": "Negociação integrativa cria valor e preserva o relacionamento."
+ },
+ {
+  "id": "q37953",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Comunicação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Aracaju (SE), ao atender uma produtora de castanha de caju, Nelson reflete: Linguagem clara ao explicar um contrato de crédito significa:",
+  "alternativas": [
+   "usar apenas termos técnicos em inglês",
+   "ler o contrato rapidamente sem pausas",
+   "apresentar taxas, prazos e encargos em termos compreensíveis, sem jargão desnecessário",
+   "omitir o custo efetivo total",
+   "entregar o contrato só após a assinatura"
+  ],
+  "correta": 2,
+  "explicacao": "Clareza e transparência são deveres na oferta de crédito."
+ },
+ {
+  "id": "q37954",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Reclamações",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Teresina (PI), ao atender um dono de oficina mecânica, Olívia reflete: Ao receber uma reclamação, a primeira atitude adequada é:",
+  "alternativas": [
+   "culpar o cliente pelo problema",
+   "ignorar até o cliente desistir",
+   "transferir sem registrar o caso",
+   "ouvir, registrar, apurar e dar retorno ao cliente no prazo informado",
+   "oferecer produto para compensar sem apurar"
+  ],
+  "correta": 3,
+  "explicacao": "Escuta, registro e solução com retorno são o fluxo correto de tratamento."
+ },
+ {
+  "id": "q37955",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Ouvidoria",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em São Luís (MA), ao atender uma feirante de confecções, Paulo reflete: A ouvidoria de uma instituição financeira atua como:",
+  "alternativas": [
+   "primeiro canal de vendas da agência",
+   "setor de cobrança judicial",
+   "fiscal do Banco Central",
+   "cartório de protestos",
+   "canal de última instância interna para demandas não resolvidas nos canais primários"
+  ],
+  "correta": 4,
+  "explicacao": "A ouvidoria revisa casos não solucionados no atendimento comum."
+ },
+ {
+  "id": "q37956",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Experiência do cliente",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Petrolina (PE), ao atender um produtor de frutas irrigadas, Queila reflete: Mapear a jornada do cliente ajuda a:",
+  "alternativas": [
+   "identificar pontos de contato e atritos, melhorando a experiência",
+   "aumentar a burocracia",
+   "eliminar canais digitais",
+   "padronizar senhas dos clientes",
+   "reduzir a equipe de atendimento"
+  ],
+  "correta": 0,
+  "explicacao": "A jornada revela onde o cliente encontra dificuldades e oportunidades de melhoria."
+ },
+ {
+  "id": "q37957",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Valor percebido",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Fortaleza (CE), ao atender uma artesã de renda, Rafael reflete: Valor percebido pelo cliente resulta principalmente de:",
+  "alternativas": [
+   "apenas do menor preço",
+   "benefícios percebidos em relação aos custos e esforços envolvidos",
+   "somente da propaganda",
+   "do tamanho da agência",
+   "da quantidade de tarifas"
+  ],
+  "correta": 1,
+  "explicacao": "Valor é a relação entre benefícios recebidos e sacrifícios feitos."
+ },
+ {
+  "id": "q37958",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Prospecção",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Recife (PE), ao atender um criador de caprinos, Sônia reflete: Uma abordagem de prospecção responsável deve respeitar:",
+  "alternativas": [
+   "o envio ilimitado de mensagens a qualquer horário",
+   "o uso de dados comprados sem origem lícita",
+   "o consentimento e a privacidade do potencial cliente, conforme a LGPD",
+   "a insistência após recusa expressa",
+   "a ocultação da identidade da empresa"
+  ],
+  "correta": 2,
+  "explicacao": "Prospecção deve observar privacidade, consentimento e boas práticas."
+ },
+ {
+  "id": "q37959",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Metas",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Salvador (BA), ao atender uma vendedora de cosméticos, Tiago reflete: Metas comerciais saudáveis devem ser:",
+  "alternativas": [
+   "inatingíveis para pressionar a equipe",
+   "cumpridas mesmo com venda inadequada",
+   "secretas para os funcionários",
+   "claras, alcançáveis e compatíveis com a conduta ética e a necessidade do cliente",
+   "baseadas só em quantidade, sem qualidade"
+  ],
+  "correta": 3,
+  "explicacao": "Meta sem ética gera venda indevida e risco reputacional e regulatório."
+ },
+ {
+  "id": "q37960",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Atendimento digital",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Natal (RN), ao atender um pequeno comerciante do sertão, Ana reflete: No atendimento por canais digitais, é essencial:",
+  "alternativas": [
+   "pedir a senha completa por e-mail",
+   "compartilhar dados em redes sociais",
+   "dispensar qualquer identificação",
+   "enviar contratos sem registro",
+   "autenticar o cliente e proteger seus dados durante a interação"
+  ],
+  "correta": 4,
+  "explicacao": "Segurança e autenticação protegem cliente e instituição no digital."
+ },
+ {
+  "id": "q37961",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Gestão de carteira",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em João Pessoa (PB), ao atender uma produtora de castanha de caju, Bruno reflete: Revisar periodicamente a carteira de clientes permite:",
+  "alternativas": [
+   "identificar necessidades, riscos e oportunidades de relacionamento",
+   "apagar cadastros antigos sem critério",
+   "aumentar tarifas automaticamente",
+   "cancelar contas sem aviso",
+   "substituir o cadastro do cliente"
+  ],
+  "correta": 0,
+  "explicacao": "Gestão ativa da carteira sustenta relacionamento e resultado."
+ },
+ {
+  "id": "q37962",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Argumentação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Maceió (AL), ao atender um dono de oficina mecânica, Carla reflete: Uma boa argumentação de vendas conecta:",
+  "alternativas": [
+   "apenas slogans publicitários",
+   "características do produto aos benefícios concretos para aquele cliente",
+   "comparações falsas com concorrentes",
+   "pressão por tempo limitado inventada",
+   "promessas de retorno garantido em investimento de risco"
+  ],
+  "correta": 1,
+  "explicacao": "Argumentar é traduzir atributos em benefícios reais e comprováveis."
+ },
+ {
+  "id": "q37963",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Precificação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Aracaju (SE), ao atender uma feirante de confecções, Diego reflete: Ao apresentar o preço de um financiamento, deve-se destacar também:",
+  "alternativas": [
+   "apenas o valor da parcela",
+   "somente a primeira prestação",
+   "o custo efetivo total e o valor total a pagar",
+   "o desconto verbal sem registro",
+   "a taxa sem os demais encargos"
+  ],
+  "correta": 2,
+  "explicacao": "Transparência exige CET e montante total da operação."
+ },
+ {
+  "id": "q37964",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Diversidade",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Teresina (PI), ao atender um produtor de frutas irrigadas, Elisa reflete: Atender com respeito à diversidade significa:",
+  "alternativas": [
+   "priorizar clientes por aparência",
+   "usar linguagem ofensiva com quem discorda",
+   "recusar atendimento a grupos específicos",
+   "tratar todos os clientes sem discriminação, adaptando a comunicação às suas necessidades",
+   "impor crenças pessoais ao cliente"
+  ],
+  "correta": 3,
+  "explicacao": "Respeito e não discriminação são bases do atendimento e da ética."
+ },
+ {
+  "id": "q37965",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Trabalho em equipe",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em São Luís (MA), ao atender uma artesã de renda, Fábio reflete: Numa agência, compartilhar informações relevantes sobre um cliente com a equipe, respeitado o sigilo, ajuda a:",
+  "alternativas": [
+   "expor dados do cliente publicamente",
+   "duplicar vendas inadequadas",
+   "evitar qualquer registro formal",
+   "substituir a responsabilidade individual",
+   "dar continuidade e qualidade ao atendimento"
+  ],
+  "correta": 4,
+  "explicacao": "Colaboração interna, com sigilo, melhora a experiência do cliente."
+ },
+ {
+  "id": "q37966",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Gestão do tempo",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Petrolina (PE), ao atender um criador de caprinos, Gisele reflete: Priorizar tarefas comerciais por urgência e importância ajuda a:",
+  "alternativas": [
+   "cumprir prazos e focar ações de maior impacto no cliente e no resultado",
+   "adiar sempre o atendimento presencial",
+   "ignorar demandas de clientes antigos",
+   "trabalhar sem planejamento",
+   "acumular pendências sem registro"
+  ],
+  "correta": 0,
+  "explicacao": "Gestão de prioridades organiza a rotina comercial."
+ },
+ {
+  "id": "q37967",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Indicadores",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Fortaleza (CE), ao atender uma vendedora de cosméticos, Heitor reflete: Ticket médio é calculado por:",
+  "alternativas": [
+   "número de clientes dividido pela receita",
+   "receita total dividida pelo número de vendas ou clientes no período",
+   "lucro dividido pelo número de funcionários",
+   "vendas divididas pelos dias úteis, apenas",
+   "receita multiplicada pelo número de produtos"
+  ],
+  "correta": 1,
+  "explicacao": "Ticket médio = receita / quantidade de transações ou clientes."
+ },
+ {
+  "id": "q37968",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Recife (PE), ao atender um pequeno comerciante do sertão, Iara reflete: No funil de vendas, a etapa de prospecção consiste em:",
+  "alternativas": [
+   "fechar contratos já assinados",
+   "cobrar clientes inadimplentes",
+   "identificar e abordar potenciais clientes com perfil para a oferta",
+   "arquivar propostas recusadas",
+   "treinar a equipe de caixa"
+  ],
+  "correta": 2,
+  "explicacao": "Prospecção é a busca ativa de novos clientes potenciais."
+ },
+ {
+  "id": "q37969",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Segmentação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Salvador (BA), ao atender uma produtora de castanha de caju, João reflete: Segmentar a carteira de clientes serve para:",
+  "alternativas": [
+   "tratar todos os clientes de forma idêntica",
+   "eliminar clientes de baixa renda",
+   "aumentar tarifas sem aviso",
+   "agrupar clientes por perfil e necessidades, oferecendo abordagens adequadas a cada grupo",
+   "reduzir o horário de atendimento"
+  ],
+  "correta": 3,
+  "explicacao": "Segmentação permite ofertas e comunicação mais relevantes por perfil."
+ },
+ {
+  "id": "q37970",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Marketing",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Natal (RN), ao atender um dono de oficina mecânica, Karina reflete: Os 4 Ps do marketing são:",
+  "alternativas": [
+   "pessoas, processo, prova e preço",
+   "produto, prazo, parcela e promoção",
+   "pesquisa, planejamento, produção e preço",
+   "praça, público, propaganda e parcela",
+   "produto, preço, praça (distribuição) e promoção"
+  ],
+  "correta": 4,
+  "explicacao": "Produto, preço, praça e promoção formam o composto clássico de marketing."
+ },
+ {
+  "id": "q37971",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Atendimento",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em João Pessoa (PB), ao atender uma feirante de confecções, Lucas reflete: Escuta ativa no atendimento significa:",
+  "alternativas": [
+   "ouvir com atenção, confirmar entendimento e responder às necessidades do cliente",
+   "falar sem interrupção até o cliente aceitar",
+   "encerrar a conversa rapidamente",
+   "oferecer o produto mais caro primeiro",
+   "evitar perguntas do cliente"
+  ],
+  "correta": 0,
+  "explicacao": "Escutar, parafrasear e confirmar gera confiança e soluções adequadas."
+ },
+ {
+  "id": "q37972",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Objeções",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Maceió (AL), ao atender um produtor de frutas irrigadas, Marina reflete: Diante da objeção 'a taxa está alta', a conduta adequada é:",
+  "alternativas": [
+   "esconder encargos para fechar a venda",
+   "ouvir, esclarecer o custo total e os benefícios, sem pressionar indevidamente",
+   "ameaçar cancelar a conta do cliente",
+   "oferecer desconto não autorizado",
+   "encerrar o atendimento imediatamente"
+  ],
+  "correta": 1,
+  "explicacao": "Tratar objeções com transparência e informação preserva a relação e a ética."
+ },
+ {
+  "id": "q37973",
+  "materia": "Vendas e Atendimento",
+  "assunto": "CRM",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Aracaju (SE), ao atender uma artesã de renda, Nelson reflete: Um sistema de CRM ajuda a equipe comercial principalmente a:",
+  "alternativas": [
+   "emitir moeda e controlar o caixa",
+   "fiscalizar operações de câmbio",
+   "registrar interações e acompanhar o relacionamento e as oportunidades com clientes",
+   "substituir a análise de crédito",
+   "definir a taxa Selic"
+  ],
+  "correta": 2,
+  "explicacao": "CRM organiza dados e histórico do cliente para gestão do relacionamento."
+ },
+ {
+  "id": "q37974",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Pós-venda",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Teresina (PI), ao atender um criador de caprinos, Olívia reflete: O pós-venda bem feito contribui para:",
+  "alternativas": [
+   "aumentar reclamações na ouvidoria",
+   "reduzir a confiança na instituição",
+   "eliminar a necessidade de qualidade",
+   "fidelização, satisfação e novas oportunidades com o cliente",
+   "dispensar o cumprimento do contrato"
+  ],
+  "correta": 3,
+  "explicacao": "Acompanhar após a venda fortalece o vínculo e a recompra."
+ },
+ {
+  "id": "q37975",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Adequação do produto",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em São Luís (MA), ao atender uma vendedora de cosméticos, Paulo reflete: Antes de oferecer um investimento, verificar perfil de risco, objetivos e prazo do cliente é prática de:",
+  "alternativas": [
+   "venda casada",
+   "prospecção fria",
+   "cobrança extrajudicial",
+   "gestão de estoque",
+   "adequação do produto ao perfil do cliente (suitability)"
+  ],
+  "correta": 4,
+  "explicacao": "Suitability garante que a recomendação combina com o perfil do investidor."
+ },
+ {
+  "id": "q37976",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Ética em vendas",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Petrolina (PE), ao atender um pequeno comerciante do sertão, Queila reflete: Oferecer produto que o cliente não precisa, apenas para bater meta, viola:",
+  "alternativas": [
+   "a ética profissional e o dever de transparência com o consumidor",
+   "a regra de segmentação",
+   "o funil de vendas",
+   "o horário bancário",
+   "a política de senhas"
+  ],
+  "correta": 0,
+  "explicacao": "Vender sem necessidade do cliente é conduta antiética e pode gerar sanções."
+ },
+ {
+  "id": "q37977",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Direitos do consumidor",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Fortaleza (CE), ao atender uma produtora de castanha de caju, Rafael reflete: Em compra feita fora do estabelecimento comercial (por telefone ou internet), o CDC assegura ao consumidor:",
+  "alternativas": [
+   "prazo de 90 dias para desistir sem custo em qualquer caso",
+   "direito de arrependimento em até 7 dias do recebimento",
+   "nenhum direito de desistência",
+   "troca apenas por produto mais caro",
+   "reembolso somente em mercadorias"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 49 do CDC prevê desistência em 7 dias nas contratações fora do estabelecimento."
+ },
+ {
+  "id": "q37978",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Atendimento prioritário",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Recife (PE), ao atender um dono de oficina mecânica, Sônia reflete: O atendimento prioritário em agências deve ser assegurado, entre outros, a:",
+  "alternativas": [
+   "clientes com maior saldo apenas",
+   "funcionários de outras empresas",
+   "idosos, gestantes, pessoas com deficiência e pessoas com criança de colo",
+   "quem chegar por aplicativo",
+   "somente correntistas antigos"
+  ],
+  "correta": 2,
+  "explicacao": "A legislação garante prioridade a grupos específicos no atendimento."
+ },
+ {
+  "id": "q37979",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Acessibilidade",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Salvador (BA), ao atender uma feirante de confecções, Tiago reflete: Garantir acessibilidade no atendimento bancário inclui:",
+  "alternativas": [
+   "atender apenas por escadas",
+   "exigir acompanhante de todos os clientes",
+   "usar apenas letras pequenas nos contratos",
+   "rampas, sinalização adequada e canais acessíveis a pessoas com deficiência",
+   "eliminar o atendimento presencial"
+  ],
+  "correta": 3,
+  "explicacao": "Acessibilidade é direito e requisito de inclusão nos serviços."
+ },
+ {
+  "id": "q37980",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Qualidade",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Natal (RN), ao atender um produtor de frutas irrigadas, Ana reflete: O indicador NPS (Net Promoter Score) mede:",
+  "alternativas": [
+   "o lucro líquido da agência",
+   "a taxa de inadimplência",
+   "o tempo médio de fila",
+   "o número de contas abertas",
+   "a propensão dos clientes a recomendar a empresa"
+  ],
+  "correta": 4,
+  "explicacao": "NPS classifica promotores, neutros e detratores a partir da intenção de recomendação."
+ },
+ {
+  "id": "q37981",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Fidelização",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em João Pessoa (PB), ao atender uma artesã de renda, Bruno reflete: Churn é a taxa que indica:",
+  "alternativas": [
+   "o percentual de clientes que deixam de usar o serviço em um período",
+   "novos clientes captados",
+   "vendas por funcionário",
+   "reclamações resolvidas",
+   "produtos por cliente"
+  ],
+  "correta": 0,
+  "explicacao": "Churn mede evasão de clientes; reduzi-lo é objetivo de retenção."
+ },
+ {
+  "id": "q37982",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Vendas",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Na agência do BNB em Maceió (AL), ao atender um criador de caprinos, Carla reflete: Cross-selling (venda cruzada) é:",
+  "alternativas": [
+   "vender o mesmo produto duas vezes sem necessidade",
+   "oferecer produto complementar ao que o cliente já possui, quando adequado",
+   "trocar o produto por um mais barato",
+   "vender apenas para novos clientes",
+   "cancelar produtos do cliente"
+  ],
+  "correta": 1,
+  "explicacao": "Venda cruzada oferece complementos pertinentes, respeitada a necessidade do cliente."
+ },
+ {
+  "id": "q37983",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem mostra o funil hipotético de uma campanha do BNB em Aracaju (SE): 247 interessados e taxa de conversão de 10%. Quantas vendas resultaram?",
+  "alternativas": [
+   "22 vendas",
+   "26 vendas",
+   "24 vendas",
+   "19 vendas",
+   "30 vendas"
+  ],
+  "correta": 2,
+  "explicacao": "Vendas = 247 × 10% = 24 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37983.png"
+ },
+ {
+  "id": "q37984",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a imagem do funil hipotético em Teresina (PI) (BNB): 297 interessados, conversão de 15% e ticket médio de R$ 400,00. Qual a receita estimada da campanha?",
+  "alternativas": [
+   "R$ 15.840,00",
+   "R$ 19.360,00",
+   "R$ 14.080,00",
+   "R$ 17.600,00",
+   "R$ 22.000,00"
+  ],
+  "correta": 3,
+  "explicacao": "Vendas = 297 × 15% = 44. Receita = 44 × R$ 400,00 = R$ 17.600,00 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37984.png"
+ },
+ {
+  "id": "q37985",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem mostra o funil hipotético de uma campanha do BNB em São Luís (MA): 347 interessados e taxa de conversão de 20%. Quantas vendas resultaram?",
+  "alternativas": [
+   "62 vendas",
+   "76 vendas",
+   "55 vendas",
+   "86 vendas",
+   "69 vendas"
+  ],
+  "correta": 4,
+  "explicacao": "Vendas = 347 × 20% = 69 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37985.png"
+ },
+ {
+  "id": "q37986",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a imagem do funil hipotético em Petrolina (PE) (BNB): 397 interessados, conversão de 25% e ticket médio de R$ 600,00. Qual a receita estimada da campanha?",
+  "alternativas": [
+   "R$ 59.400,00",
+   "R$ 53.460,00",
+   "R$ 65.340,00",
+   "R$ 47.520,00",
+   "R$ 74.250,00"
+  ],
+  "correta": 0,
+  "explicacao": "Vendas = 397 × 25% = 99. Receita = 99 × R$ 600,00 = R$ 59.400,00 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37986.png"
+ },
+ {
+  "id": "q37987",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem mostra o funil hipotético de uma campanha do BNB em Fortaleza (CE): 447 interessados e taxa de conversão de 10%. Quantas vendas resultaram?",
+  "alternativas": [
+   "40 vendas",
+   "44 vendas",
+   "48 vendas",
+   "35 vendas",
+   "55 vendas"
+  ],
+  "correta": 1,
+  "explicacao": "Vendas = 447 × 10% = 44 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37987.png"
+ },
+ {
+  "id": "q37988",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a imagem do funil hipotético em Recife (PE) (BNB): 497 interessados, conversão de 15% e ticket médio de R$ 800,00. Qual a receita estimada da campanha?",
+  "alternativas": [
+   "R$ 53.280,00",
+   "R$ 65.120,00",
+   "R$ 59.200,00",
+   "R$ 47.360,00",
+   "R$ 74.000,00"
+  ],
+  "correta": 2,
+  "explicacao": "Vendas = 497 × 15% = 74. Receita = 74 × R$ 800,00 = R$ 59.200,00 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37988.png"
+ },
+ {
+  "id": "q37989",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem mostra o funil hipotético de uma campanha do BNB em Salvador (BA): 547 interessados e taxa de conversão de 20%. Quantas vendas resultaram?",
+  "alternativas": [
+   "98 vendas",
+   "120 vendas",
+   "87 vendas",
+   "109 vendas",
+   "136 vendas"
+  ],
+  "correta": 3,
+  "explicacao": "Vendas = 547 × 20% = 109 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37989.png"
+ },
+ {
+  "id": "q37990",
+  "materia": "Vendas e Atendimento",
+  "assunto": "Funil de vendas e indicadores",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a imagem do funil hipotético em Natal (RN) (BNB): 597 interessados, conversão de 25% e ticket médio de R$ 1.000,00. Qual a receita estimada da campanha?",
+  "alternativas": [
+   "R$ 134.100,00",
+   "R$ 163.900,00",
+   "R$ 119.200,00",
+   "R$ 186.250,00",
+   "R$ 149.000,00"
+  ],
+  "correta": 4,
+  "explicacao": "Vendas = 597 × 25% = 149. Receita = 149 × R$ 1.000,00 = R$ 149.000,00 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q37990.png"
+ },
+ {
+  "id": "q37991",
+  "materia": "Informática",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em São Luís (MA), Paulo precisa saber: A autenticação em dois fatores (2FA) aumenta a segurança porque:",
+  "alternativas": [
+   "exige, além da senha, uma segunda comprovação de identidade",
+   "elimina a necessidade de senha forte",
+   "compartilha a senha com a equipe",
+   "dispensa atualizações do sistema",
+   "permite acesso sem identificação"
+  ],
+  "correta": 0,
+  "explicacao": "Um segundo fator dificulta o acesso mesmo se a senha vazar."
+ },
+ {
+  "id": "q37992",
+  "materia": "Informática",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Petrolina (PE), Queila precisa saber: Ransomware é um malware que:",
+  "alternativas": [
+   "acelera o processamento do computador",
+   "criptografa arquivos da vítima e exige pagamento pelo resgate",
+   "organiza fotos automaticamente",
+   "remove vírus do sistema",
+   "melhora a conexão de rede"
+  ],
+  "correta": 1,
+  "explicacao": "Ransomware sequestra dados mediante criptografia e extorsão."
+ },
+ {
+  "id": "q37993",
+  "materia": "Informática",
+  "assunto": "Backup",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Fortaleza (CE), Rafael precisa saber: A regra de backup 3-2-1 recomenda:",
+  "alternativas": [
+   "três senhas iguais em dois computadores",
+   "uma cópia a cada três anos",
+   "três cópias, em dois tipos de mídia, com uma fora do local principal",
+   "dois backups no mesmo disco, apenas",
+   "três usuários com a mesma senha"
+  ],
+  "correta": 2,
+  "explicacao": "Cópias múltiplas e uma externa protegem contra falhas e ataques."
+ },
+ {
+  "id": "q37994",
+  "materia": "Informática",
+  "assunto": "LGPD",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Recife (PE), Sônia precisa saber: A Lei Geral de Proteção de Dados (LGPD) regula:",
+  "alternativas": [
+   "apenas o comércio eletrônico internacional",
+   "o trânsito de veículos nas cidades",
+   "a emissão de moeda digital",
+   "o tratamento de dados pessoais por empresas e órgãos públicos",
+   "o funcionamento das bolsas de valores"
+  ],
+  "correta": 3,
+  "explicacao": "A LGPD estabelece direitos dos titulares e deveres de quem trata dados pessoais."
+ },
+ {
+  "id": "q37995",
+  "materia": "Informática",
+  "assunto": "Redes",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Salvador (BA), Tiago precisa saber: O protocolo HTTPS, usado em sites bancários, garante principalmente:",
+  "alternativas": [
+   "download mais rápido de arquivos",
+   "ausência total de vírus no site",
+   "acesso sem senha",
+   "publicidade personalizada",
+   "comunicação criptografada entre navegador e servidor"
+  ],
+  "correta": 4,
+  "explicacao": "O 'S' indica camada de segurança (TLS) que cifra os dados em trânsito."
+ },
+ {
+  "id": "q37996",
+  "materia": "Informática",
+  "assunto": "Redes",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Natal (RN), Ana precisa saber: A função do DNS na internet é:",
+  "alternativas": [
+   "traduzir nomes de domínio em endereços IP",
+   "armazenar senhas dos usuários",
+   "emitir certificados digitais",
+   "controlar o tráfego de veículos",
+   "fazer backup de sites"
+  ],
+  "correta": 0,
+  "explicacao": "DNS converte nomes legíveis, como o de um banco, no IP correspondente."
+ },
+ {
+  "id": "q37997",
+  "materia": "Informática",
+  "assunto": "Redes",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em João Pessoa (PB), Bruno precisa saber: Uma rede local (LAN) caracteriza-se por:",
+  "alternativas": [
+   "cobrir vários países com cabos submarinos",
+   "conectar dispositivos em área geograficamente limitada, como um escritório",
+   "ser exclusivamente sem fio",
+   "dispensar qualquer equipamento de rede",
+   "funcionar sem endereços IP"
+  ],
+  "correta": 1,
+  "explicacao": "LAN é rede de curta distância, típica de empresas e residências."
+ },
+ {
+  "id": "q37998",
+  "materia": "Informática",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Maceió (AL), Carla precisa saber: O sistema operacional de um computador é responsável por:",
+  "alternativas": [
+   "criar planilhas financeiras automaticamente",
+   "substituir todos os aplicativos",
+   "gerenciar hardware, arquivos e a execução dos programas",
+   "conectar a empresa à internet sozinho",
+   "imprimir documentos sem impressora"
+  ],
+  "correta": 2,
+  "explicacao": "Windows e Linux são exemplos de sistemas operacionais que gerenciam os recursos da máquina."
+ },
+ {
+  "id": "q37999",
+  "materia": "Informática",
+  "assunto": "Planilhas",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Aracaju (SE), Diego precisa saber: Em uma planilha eletrônica, a função SOMA serve para:",
+  "alternativas": [
+   "calcular a média aritmética",
+   "contar células vazias",
+   "ordenar textos alfabeticamente",
+   "somar os valores de um intervalo de células",
+   "criar gráficos automaticamente"
+  ],
+  "correta": 3,
+  "explicacao": "SOMA(A1:A10), por exemplo, totaliza os valores do intervalo."
+ },
+ {
+  "id": "q38000",
+  "materia": "Informática",
+  "assunto": "Planilhas",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Teresina (PI), Elisa precisa saber: Para calcular a média dos valores de B2 até B11 em uma planilha, usa-se:",
+  "alternativas": [
+   "=SOMA(B2:B11)",
+   "=MÁXIMO(B2:B11)",
+   "=CONTAR(B2:B11)",
+   "=SE(B2:B11)",
+   "=MÉDIA(B2:B11)"
+  ],
+  "correta": 4,
+  "explicacao": "A função MÉDIA retorna a média aritmética do intervalo indicado."
+ },
+ {
+  "id": "q38001",
+  "materia": "Informática",
+  "assunto": "Editores de texto",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em São Luís (MA), Fábio precisa saber: O atalho Ctrl+C, em editores usuais, serve para:",
+  "alternativas": [
+   "copiar o conteúdo selecionado",
+   "colar o conteúdo",
+   "desfazer a última ação",
+   "salvar o documento",
+   "imprimir a página"
+  ],
+  "correta": 0,
+  "explicacao": "Ctrl+C copia; Ctrl+V cola; Ctrl+Z desfaz; Ctrl+S salva (em muitos programas)."
+ },
+ {
+  "id": "q38002",
+  "materia": "Informática",
+  "assunto": "Editores de texto",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Petrolina (PE), Gisele precisa saber: Arquivos em formato PDF são amplamente usados porque:",
+  "alternativas": [
+   "só abrem no computador de origem",
+   "preservam a formatação e podem ser lidos em diferentes dispositivos",
+   "não permitem qualquer leitura",
+   "ocupam sempre mais espaço que vídeos",
+   "substituem bancos de dados"
+  ],
+  "correta": 1,
+  "explicacao": "PDF mantém layout fiel e é padrão para documentos e comprovantes."
+ },
+ {
+  "id": "q38003",
+  "materia": "Informática",
+  "assunto": "Navegadores",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Fortaleza (CE), Heitor precisa saber: Cookies de navegação são:",
+  "alternativas": [
+   "vírus que apagam o disco rígido",
+   "programas de edição de imagem",
+   "pequenos arquivos que sites gravam para lembrar preferências e sessões",
+   "senhas mestras do navegador",
+   "cabos de conexão de rede"
+  ],
+  "correta": 2,
+  "explicacao": "Cookies guardam informações de sessão e preferências do usuário."
+ },
+ {
+  "id": "q38004",
+  "materia": "Informática",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Recife (PE), Iara precisa saber: Computação em nuvem significa, em essência:",
+  "alternativas": [
+   "guardar arquivos apenas em pen drives",
+   "instalar programas sem licença",
+   "trabalhar sem energia elétrica",
+   "usar recursos e serviços de computação pela internet, sob demanda",
+   "usar somente computadores locais"
+  ],
+  "correta": 3,
+  "explicacao": "Nuvem oferece armazenamento e processamento remotos escaláveis."
+ },
+ {
+  "id": "q38005",
+  "materia": "Informática",
+  "assunto": "Hardware",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Salvador (BA), João precisa saber: A memória RAM de um computador:",
+  "alternativas": [
+   "guarda arquivos permanentemente como um HD",
+   "é o processador central da máquina",
+   "conecta o computador à impressora",
+   "substitui o sistema operacional",
+   "armazena temporariamente dados em uso, perdendo o conteúdo ao desligar"
+  ],
+  "correta": 4,
+  "explicacao": "RAM é memória volátil de trabalho; armazenamento permanente fica em SSD/HD."
+ },
+ {
+  "id": "q38006",
+  "materia": "Informática",
+  "assunto": "Hardware",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Natal (RN), Karina precisa saber: Um SSD diferencia-se de um HD tradicional principalmente por:",
+  "alternativas": [
+   "não ter partes móveis e ser, em geral, mais rápido",
+   "ter menor capacidade sempre",
+   "funcionar apenas com internet",
+   "ser um tipo de monitor",
+   "dispensar sistema operacional"
+  ],
+  "correta": 0,
+  "explicacao": "SSD usa memória flash, sem discos giratórios, com acesso mais veloz."
+ },
+ {
+  "id": "q38007",
+  "materia": "Informática",
+  "assunto": "Correio eletrônico",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em João Pessoa (PB), Lucas precisa saber: Ao receber e-mail suspeito pedindo senha do banco, a conduta correta é:",
+  "alternativas": [
+   "responder com a senha para confirmar",
+   "não clicar em links nem informar dados, e verificar pelos canais oficiais",
+   "encaminhar a todos os colegas",
+   "baixar os anexos para conferir",
+   "ligar para o número indicado na mensagem suspeita"
+  ],
+  "correta": 1,
+  "explicacao": "Bancos não pedem senha por e-mail; confirme sempre nos canais oficiais."
+ },
+ {
+  "id": "q38008",
+  "materia": "Informática",
+  "assunto": "Assinatura digital",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Maceió (AL), Marina precisa saber: A assinatura digital com certificado ICP-Brasil garante:",
+  "alternativas": [
+   "que o documento nunca será lido",
+   "isenção de impostos sobre o contrato",
+   "autenticidade, integridade e não repúdio do documento assinado",
+   "impressão automática em papel timbrado",
+   "tradução do documento para outros idiomas"
+  ],
+  "correta": 2,
+  "explicacao": "Certificado digital vincula a assinatura ao titular e detecta alterações."
+ },
+ {
+  "id": "q38009",
+  "materia": "Informática",
+  "assunto": "Software",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Aracaju (SE), Nelson precisa saber: Software livre caracteriza-se por permitir, em geral:",
+  "alternativas": [
+   "uso sem qualquer licença ou regra",
+   "apenas uso comercial pago",
+   "proibição de cópias em qualquer caso",
+   "usar, estudar, modificar e redistribuir o programa conforme sua licença",
+   "funcionar sem computador"
+  ],
+  "correta": 3,
+  "explicacao": "Liberdades de uso e modificação definem o software livre, respeitada a licença."
+ },
+ {
+  "id": "q38010",
+  "materia": "Informática",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Teresina (PI), Olívia precisa saber: Uma senha forte deve ser:",
+  "alternativas": [
+   "a data de nascimento do usuário",
+   "a mesma em todos os sites",
+   "apenas números sequenciais",
+   "o nome do banco",
+   "longa, única para cada serviço e difícil de adivinhar"
+  ],
+  "correta": 4,
+  "explicacao": "Senhas longas e exclusivas, com gerenciador, reduzem risco de invasão."
+ },
+ {
+  "id": "q38011",
+  "materia": "Informática",
+  "assunto": "Internet",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em São Luís (MA), Paulo precisa saber: O endereço IP de um dispositivo serve para:",
+  "alternativas": [
+   "identificá-lo e permitir sua comunicação em rede",
+   "guardar a senha do usuário",
+   "aumentar a memória do aparelho",
+   "traduzir textos automaticamente",
+   "fazer pagamentos sem conta"
+  ],
+  "correta": 0,
+  "explicacao": "IP é o identificador lógico do dispositivo na rede."
+ },
+ {
+  "id": "q38012",
+  "materia": "Informática",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Petrolina (PE), Queila precisa saber: Em um banco de dados relacional, os dados são organizados principalmente em:",
+  "alternativas": [
+   "arquivos de imagem soltos",
+   "tabelas com linhas e colunas relacionadas",
+   "pastas de e-mail",
+   "planilhas sem estrutura",
+   "documentos de texto livre"
+  ],
+  "correta": 1,
+  "explicacao": "Tabelas relacionadas por chaves são a base do modelo relacional."
+ },
+ {
+  "id": "q38013",
+  "materia": "Informática",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No trabalho diário na agência do BNB em Fortaleza (CE), Rafael precisa saber: Phishing é um golpe que geralmente:",
+  "alternativas": [
+   "aumenta a velocidade da internet",
+   "faz backup automático dos arquivos",
+   "usa mensagens falsas para induzir a vítima a revelar dados ou clicar em links maliciosos",
+   "atualiza o antivírus do computador",
+   "criptografa legitimamente as senhas do usuário"
+  ],
+  "correta": 2,
+  "explicacao": "Phishing imita remetentes confiáveis para roubar credenciais e dados."
+ },
+ {
+  "id": "q38014",
+  "materia": "Informática",
+  "assunto": "Atalhos de teclado",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela de atalhos da imagem, usada por Queila na agência do BNB em Petrolina (PE). Qual atalho serve para copiar?",
+  "alternativas": [
+   "Ctrl+V",
+   "Ctrl+Z",
+   "Ctrl+S",
+   "Ctrl+C",
+   "Ctrl+P"
+  ],
+  "correta": 3,
+  "explicacao": "Na tabela, Ctrl+C corresponde a copiar.",
+  "imagem": "imagens/BAN-q38014.png"
+ },
+ {
+  "id": "q38015",
+  "materia": "Informática",
+  "assunto": "Atalhos de teclado",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela de atalhos da imagem, usada por Rafael na agência do BNB em Fortaleza (CE). Qual atalho serve para desfazer?",
+  "alternativas": [
+   "Ctrl+V",
+   "Ctrl+S",
+   "Ctrl+P",
+   "Ctrl+F",
+   "Ctrl+Z"
+  ],
+  "correta": 4,
+  "explicacao": "Na tabela, Ctrl+Z corresponde a desfazer.",
+  "imagem": "imagens/BAN-q38015.png"
+ },
+ {
+  "id": "q38016",
+  "materia": "Informática",
+  "assunto": "Atalhos de teclado",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela de atalhos da imagem, usada por Sônia na agência do BNB em Recife (PE). Qual atalho serve para imprimir?",
+  "alternativas": [
+   "Ctrl+P",
+   "Ctrl+Z",
+   "Ctrl+S",
+   "Ctrl+F",
+   "Ctrl+X"
+  ],
+  "correta": 0,
+  "explicacao": "Na tabela, Ctrl+P corresponde a imprimir.",
+  "imagem": "imagens/BAN-q38016.png"
+ },
+ {
+  "id": "q38017",
+  "materia": "Informática",
+  "assunto": "Atalhos de teclado",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela de atalhos da imagem, usada por Tiago na agência do BNB em Salvador (BA). Qual atalho serve para recortar?",
+  "alternativas": [
+   "Ctrl+S",
+   "Ctrl+X",
+   "Ctrl+P",
+   "Ctrl+F",
+   "Ctrl+A"
+  ],
+  "correta": 1,
+  "explicacao": "Na tabela, Ctrl+X corresponde a recortar.",
+  "imagem": "imagens/BAN-q38017.png"
+ },
+ {
+  "id": "q38018",
+  "materia": "Informática",
+  "assunto": "Atalhos de teclado",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela de atalhos da imagem, usada por Ana na agência do BNB em Natal (RN). Qual atalho serve para copiar?",
+  "alternativas": [
+   "Ctrl+P",
+   "Ctrl+F",
+   "Ctrl+C",
+   "Ctrl+X",
+   "Ctrl+A"
+  ],
+  "correta": 2,
+  "explicacao": "Na tabela, Ctrl+C corresponde a copiar.",
+  "imagem": "imagens/BAN-q38018.png"
+ },
+ {
+  "id": "q38019",
+  "materia": "Informática",
+  "assunto": "Atalhos de teclado",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela de atalhos da imagem, usada por Bruno na agência do BNB em João Pessoa (PB). Qual atalho serve para localizar/buscar?",
+  "alternativas": [
+   "Ctrl+X",
+   "Ctrl+A",
+   "Ctrl+C",
+   "Ctrl+F",
+   "Ctrl+V"
+  ],
+  "correta": 3,
+  "explicacao": "Na tabela, Ctrl+F corresponde a localizar/buscar.",
+  "imagem": "imagens/BAN-q38019.png"
+ },
+ {
+  "id": "q38020",
+  "materia": "Informática",
+  "assunto": "Atalhos de teclado",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a tabela de atalhos da imagem, usada por Carla na agência do BNB em Maceió (AL). Qual atalho serve para selecionar tudo?",
+  "alternativas": [
+   "Ctrl+X",
+   "Ctrl+C",
+   "Ctrl+V",
+   "Ctrl+Z",
+   "Ctrl+A"
+  ],
+  "correta": 4,
+  "explicacao": "Na tabela, Ctrl+A corresponde a selecionar tudo.",
+  "imagem": "imagens/BAN-q38020.png"
+ },
+ {
+  "id": "q38021",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No atendimento do BNB em Fortaleza (CE), Heitor consulta o mapa regional. Qual é a capital do estado do(a) Alagoas?",
+  "alternativas": [
+   "Maceió",
+   "Salvador",
+   "Fortaleza",
+   "São Luís",
+   "João Pessoa"
+  ],
+  "correta": 0,
+  "explicacao": "A capital de Alagoas é Maceió."
+ },
+ {
+  "id": "q38022",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No atendimento do BNB em Recife (PE), Iara consulta o mapa regional. Qual é a capital do estado da Bahia?",
+  "alternativas": [
+   "Fortaleza",
+   "Salvador",
+   "São Luís",
+   "João Pessoa",
+   "Recife"
+  ],
+  "correta": 1,
+  "explicacao": "A capital de Bahia é Salvador."
+ },
+ {
+  "id": "q38023",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No atendimento do BNB em Salvador (BA), João consulta o mapa regional. Qual é a capital do estado do(a) Ceará?",
+  "alternativas": [
+   "São Luís",
+   "João Pessoa",
+   "Fortaleza",
+   "Recife",
+   "Teresina"
+  ],
+  "correta": 2,
+  "explicacao": "A capital de Ceará é Fortaleza."
+ },
+ {
+  "id": "q38024",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No atendimento do BNB em Natal (RN), Karina consulta o mapa regional. Qual é a capital do estado do(a) Maranhão?",
+  "alternativas": [
+   "João Pessoa",
+   "Recife",
+   "Teresina",
+   "São Luís",
+   "Natal"
+  ],
+  "correta": 3,
+  "explicacao": "A capital de Maranhão é São Luís."
+ },
+ {
+  "id": "q38025",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No atendimento do BNB em João Pessoa (PB), Lucas consulta o mapa regional. Qual é a capital do estado da Paraíba?",
+  "alternativas": [
+   "Recife",
+   "Teresina",
+   "Natal",
+   "Aracaju",
+   "João Pessoa"
+  ],
+  "correta": 4,
+  "explicacao": "A capital de Paraíba é João Pessoa."
+ },
+ {
+  "id": "q38026",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No atendimento do BNB em Maceió (AL), Marina consulta o mapa regional. Qual é a capital do estado do(a) Pernambuco?",
+  "alternativas": [
+   "Recife",
+   "Teresina",
+   "Natal",
+   "Aracaju",
+   "Maceió"
+  ],
+  "correta": 0,
+  "explicacao": "A capital de Pernambuco é Recife."
+ },
+ {
+  "id": "q38027",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No atendimento do BNB em Aracaju (SE), Nelson consulta o mapa regional. Qual é a capital do estado do(a) Piauí?",
+  "alternativas": [
+   "Natal",
+   "Teresina",
+   "Aracaju",
+   "Maceió",
+   "Salvador"
+  ],
+  "correta": 1,
+  "explicacao": "A capital de Piauí é Teresina."
+ },
+ {
+  "id": "q38028",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No atendimento do BNB em Teresina (PI), Olívia consulta o mapa regional. Qual é a capital do estado do(a) Rio Grande do Norte?",
+  "alternativas": [
+   "Aracaju",
+   "Maceió",
+   "Natal",
+   "Salvador",
+   "Fortaleza"
+  ],
+  "correta": 2,
+  "explicacao": "A capital de Rio Grande do Norte é Natal."
+ },
+ {
+  "id": "q38029",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Capitais regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "No atendimento do BNB em São Luís (MA), Paulo consulta o mapa regional. Qual é a capital do estado do(a) Sergipe?",
+  "alternativas": [
+   "Maceió",
+   "Salvador",
+   "Fortaleza",
+   "Aracaju",
+   "São Luís"
+  ],
+  "correta": 3,
+  "explicacao": "A capital de Sergipe é Aracaju."
+ },
+ {
+  "id": "q38030",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Geografia do Nordeste",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em Salvador (BA), pergunta-se: O bioma exclusivamente brasileiro, típico do sertão nordestino, é a:",
+  "alternativas": [
+   "Floresta Amazônica",
+   "Mata Atlântica",
+   "Pampa",
+   "Pantanal",
+   "Caatinga"
+  ],
+  "correta": 4,
+  "explicacao": "A caatinga só existe no Brasil e domina o semiárido nordestino."
+ },
+ {
+  "id": "q38031",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Geografia do Nordeste",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em Natal (RN), pergunta-se: A única capital nordestina que não fica no litoral é:",
+  "alternativas": [
+   "Teresina (PI)",
+   "Fortaleza (CE)",
+   "Natal (RN)",
+   "Aracaju (SE)",
+   "Maceió (AL)"
+  ],
+  "correta": 0,
+  "explicacao": "Teresina está no interior, às margens do rio Parnaíba."
+ },
+ {
+  "id": "q38032",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Geografia do Nordeste",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em João Pessoa (PB), pergunta-se: O rio São Francisco, chamado de 'Velho Chico', é fundamental para o Nordeste porque:",
+  "alternativas": [
+   "deságua no rio Amazonas",
+   "fornece água para abastecimento, irrigação e geração de energia na região",
+   "só corre em época de cheia no litoral",
+   "nasce no Ceará e deságua no Piauí",
+   "não atravessa nenhum estado nordestino"
+  ],
+  "correta": 1,
+  "explicacao": "O São Francisco atravessa o semiárido e sustenta irrigação e hidrelétricas."
+ },
+ {
+  "id": "q38033",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Economia regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em Maceió (AL), pergunta-se: Petrolina (PE) e Juazeiro (BA), no Vale do São Francisco, destacam-se pela:",
+  "alternativas": [
+   "produção de neve artificial",
+   "indústria naval de grande porte",
+   "fruticultura irrigada, como uva e manga para exportação",
+   "extração de petróleo em alto-mar",
+   "produção de trigo de clima frio"
+  ],
+  "correta": 2,
+  "explicacao": "A irrigação do São Francisco fez do vale polo exportador de frutas."
+ },
+ {
+  "id": "q38034",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Energia",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em Aracaju (SE), pergunta-se: O Nordeste é uma das regiões brasileiras de maior potencial e produção de energia:",
+  "alternativas": [
+   "geotérmica vulcânica",
+   "nuclear",
+   "maremotriz comercial em larga escala",
+   "eólica e solar",
+   "de carvão mineral"
+  ],
+  "correta": 3,
+  "explicacao": "Ventos constantes e alta irradiação favorecem parques eólicos e solares no Nordeste."
+ },
+ {
+  "id": "q38035",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "História regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em Teresina (PI), pergunta-se: Salvador foi a primeira capital do Brasil, fundada em:",
+  "alternativas": [
+   "1500",
+   "1822",
+   "1889",
+   "1960",
+   "1549"
+  ],
+  "correta": 4,
+  "explicacao": "Salvador foi sede do governo-geral a partir de 1549."
+ },
+ {
+  "id": "q38036",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Geografia do Nordeste",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em São Luís (MA), pergunta-se: São Luís, capital do Maranhão, é conhecida por ter sido fundada por:",
+  "alternativas": [
+   "franceses",
+   "holandeses",
+   "espanhóis",
+   "italianos",
+   "alemães"
+  ],
+  "correta": 0,
+  "explicacao": "São Luís nasceu da França Equinocial, em 1612, e depois foi tomada pelos portugueses."
+ },
+ {
+  "id": "q38037",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Geografia do Nordeste",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em Petrolina (PE), pergunta-se: Fernando de Noronha é um arquipélago pertencente ao estado de:",
+  "alternativas": [
+   "Rio Grande do Norte",
+   "Pernambuco",
+   "Ceará",
+   "Bahia",
+   "Paraíba"
+  ],
+  "correta": 1,
+  "explicacao": "Noronha é distrito estadual de Pernambuco, com área de preservação ambiental."
+ },
+ {
+  "id": "q38038",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Geografia do Nordeste",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em Fortaleza (CE), pergunta-se: A Ponta do Seixas, ponto mais oriental das Américas, fica em:",
+  "alternativas": [
+   "Natal (RN)",
+   "Recife (PE)",
+   "João Pessoa (PB)",
+   "Fortaleza (CE)",
+   "Maceió (AL)"
+  ],
+  "correta": 2,
+  "explicacao": "A Ponta do Seixas, em João Pessoa, é o extremo leste do continente americano."
+ },
+ {
+  "id": "q38039",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Geografia do Nordeste",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em Recife (PE), pergunta-se: O Delta do Parnaíba, entre Piauí e Maranhão, é formado pela foz do rio:",
+  "alternativas": [
+   "São Francisco",
+   "Jaguaribe",
+   "Mearim",
+   "Parnaíba",
+   "Capibaribe"
+  ],
+  "correta": 3,
+  "explicacao": "O delta do Parnaíba é um dos poucos deltas em mar aberto das Américas."
+ },
+ {
+  "id": "q38040",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Sub-regiões",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em Salvador (BA), pergunta-se: As sub-regiões tradicionais do Nordeste são:",
+  "alternativas": [
+   "Planalto, Depressão, Chapada e Litoral Sul",
+   "Pampa, Campanha, Serra e Litoral",
+   "Várzea, Igapó, Terra Firme e Estuário",
+   "Altiplano, Vale, Delta e Recôncavo",
+   "Zona da Mata, Agreste, Sertão e Meio-Norte"
+  ],
+  "correta": 4,
+  "explicacao": "Mata, Agreste, Sertão e Meio-Norte expressam diferenças de clima e economia regionais."
+ },
+ {
+  "id": "q38041",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Semiárido",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em Natal (RN), pergunta-se: A transposição do rio São Francisco tem como objetivo principal:",
+  "alternativas": [
+   "levar água do rio a bacias do semiárido nordestino para abastecimento e produção",
+   "desviar o rio para o Sudeste",
+   "criar uma hidrovia até o Amazonas",
+   "impedir a irrigação no Vale do São Francisco",
+   "abastecer apenas a capital federal"
+  ],
+  "correta": 0,
+  "explicacao": "A integração de bacias busca segurança hídrica no semiárido."
+ },
+ {
+  "id": "q38042",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Economia regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em João Pessoa (PB), pergunta-se: A carnaúba, palmeira típica do Piauí e do Ceará, fornece principalmente:",
+  "alternativas": [
+   "borracha para pneus",
+   "cera de carnaúba, usada em cosméticos e indústria",
+   "madeira para navios",
+   "óleo de dendê",
+   "fibra de algodão"
+  ],
+  "correta": 1,
+  "explicacao": "A cera extraída das folhas da carnaúba tem amplo uso industrial."
+ },
+ {
+  "id": "q38043",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Economia regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em Maceió (AL), pergunta-se: O sisal, fibra vegetal importante para a Bahia, é usado sobretudo em:",
+  "alternativas": [
+   "produção de papel-moeda",
+   "combustível de aviação",
+   "cordas, tapetes e artesanato",
+   "tecidos de seda",
+   "embalagens de vidro"
+  ],
+  "correta": 2,
+  "explicacao": "A fibra do sisal abastece indústria de cordoaria e artesanato."
+ },
+ {
+  "id": "q38044",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Cultura regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em Aracaju (SE), pergunta-se: O forró, o baião e o xaxado são ritmos associados à cultura:",
+  "alternativas": [
+   "gaúcha dos pampas",
+   "amazônica ribeirinha",
+   "mineira das montanhas",
+   "nordestina, popularizados por artistas como Luiz Gonzaga",
+   "paulista do interior cafeeiro"
+  ],
+  "correta": 3,
+  "explicacao": "Luiz Gonzaga, o Rei do Baião, difundiu os ritmos do sertão nordestino."
+ },
+ {
+  "id": "q38045",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Geografia do Nordeste",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em Teresina (PI), pergunta-se: A Chapada Diamantina, de cânions e cachoeiras, fica no estado da:",
+  "alternativas": [
+   "Piauí",
+   "Ceará",
+   "Paraíba",
+   "Sergipe",
+   "Bahia"
+  ],
+  "correta": 4,
+  "explicacao": "A Chapada Diamantina está no interior baiano."
+ },
+ {
+  "id": "q38046",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Meio ambiente",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em São Luís (MA), pergunta-se: A desertificação no semiárido é agravada por:",
+  "alternativas": [
+   "desmatamento, uso inadequado do solo e escassez de chuvas",
+   "excesso de florestas densas",
+   "nevascas frequentes",
+   "marés altas no sertão",
+   "irrigação eficiente generalizada"
+  ],
+  "correta": 0,
+  "explicacao": "Degradação do solo e seca prolongada avançam a desertificação."
+ },
+ {
+  "id": "q38047",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Economia regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em Petrolina (PE), pergunta-se: A Zona da Mata nordestina foi historicamente marcada pela:",
+  "alternativas": [
+   "pecuária extensiva do sertão seco",
+   "cultura da cana-de-açúcar e pelos engenhos",
+   "extração de borracha nativa",
+   "produção de uva irrigada do São Francisco",
+   "mineração de ouro colonial"
+  ],
+  "correta": 1,
+  "explicacao": "Cana e engenhos estruturaram a ocupação do litoral nordestino."
+ },
+ {
+  "id": "q38048",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Turismo regional",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Em uma ação de educação financeira do BNB em Fortaleza (CE), pergunta-se: Jericoacoara, destino turístico de dunas e lagoas, fica no litoral do:",
+  "alternativas": [
+   "Rio Grande do Norte",
+   "Maranhão",
+   "Ceará",
+   "Alagoas",
+   "Sergipe"
+  ],
+  "correta": 2,
+  "explicacao": "Jericoacoara está no município de Jijoca de Jericoacoara (CE)."
+ },
+ {
+  "id": "q38049",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem traz dados hipotéticos de atendimentos de educação financeira do BNB em cinco cidades da região, referentes a janeiro. Qual cidade registrou o maior número?",
+  "alternativas": [
+   "Fortaleza",
+   "Salvador",
+   "Natal",
+   "Recife",
+   "João Pessoa"
+  ],
+  "correta": 3,
+  "explicacao": "Pelo gráfico, Recife teve o maior valor, 94 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q38049.png"
+ },
+ {
+  "id": "q38050",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a imagem com dados hipotéticos de atendimentos do BNB em cinco cidades da região Nordeste, referentes a fevereiro. Qual o total de atendimentos?",
+  "alternativas": [
+   "297 atendimentos",
+   "363 atendimentos",
+   "264 atendimentos",
+   "412 atendimentos",
+   "330 atendimentos"
+  ],
+  "correta": 4,
+  "explicacao": "Somando as cidades: 88 + 35 + 52 + 69 + 86 = 330 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q38050.png"
+ },
+ {
+  "id": "q38051",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Observe a imagem de dados hipotéticos de atendimentos do BNB em cinco cidades regionais, referentes a março. Qual a média de atendimentos por cidade?",
+  "alternativas": [
+   "77,0",
+   "69,3",
+   "84,7",
+   "61,6",
+   "96,2"
+  ],
+  "correta": 0,
+  "explicacao": "Média = (99 + 46 + 63 + 80 + 97)/5 = 385/5 = 77,0 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q38051.png"
+ },
+ {
+  "id": "q38052",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem apresenta dados hipotéticos de atendimentos do BNB em cidades da região, referentes a abril. Qual a diferença entre a cidade com mais e a com menos atendimentos?",
+  "alternativas": [
+   "48 atendimentos",
+   "53 atendimentos",
+   "58 atendimentos",
+   "42 atendimentos",
+   "66 atendimentos"
+  ],
+  "correta": 1,
+  "explicacao": "Maior = 91; menor = 38. Diferença = 53 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q38052.png"
+ },
+ {
+  "id": "q38053",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem traz dados hipotéticos de atendimentos de educação financeira do BNB em cinco cidades da região, referentes a maio. Qual cidade registrou o maior número?",
+  "alternativas": [
+   "Fortaleza",
+   "Recife",
+   "Salvador",
+   "Natal",
+   "João Pessoa"
+  ],
+  "correta": 2,
+  "explicacao": "Pelo gráfico, Salvador teve o maior valor, 85 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q38053.png"
+ },
+ {
+  "id": "q38054",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a imagem com dados hipotéticos de atendimentos do BNB em cinco cidades da região Nordeste, referentes a junho. Qual o total de atendimentos?",
+  "alternativas": [
+   "306 atendimentos",
+   "374 atendimentos",
+   "272 atendimentos",
+   "340 atendimentos",
+   "425 atendimentos"
+  ],
+  "correta": 3,
+  "explicacao": "Somando as cidades: 62 + 79 + 96 + 43 + 60 = 340 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q38054.png"
+ },
+ {
+  "id": "q38055",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Observe a imagem de dados hipotéticos de atendimentos do BNB em cinco cidades regionais, referentes a julho. Qual a média de atendimentos por cidade?",
+  "alternativas": [
+   "58,5",
+   "71,5",
+   "52,0",
+   "81,2",
+   "65,0"
+  ],
+  "correta": 4,
+  "explicacao": "Média = (73 + 90 + 37 + 54 + 71)/5 = 325/5 = 65,0 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q38055.png"
+ },
+ {
+  "id": "q38056",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem apresenta dados hipotéticos de atendimentos do BNB em cidades da região, referentes a agosto. Qual a diferença entre a cidade com mais e a com menos atendimentos?",
+  "alternativas": [
+   "53 atendimentos",
+   "48 atendimentos",
+   "58 atendimentos",
+   "42 atendimentos",
+   "66 atendimentos"
+  ],
+  "correta": 0,
+  "explicacao": "Maior = 84; menor = 31. Diferença = 53 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q38056.png"
+ },
+ {
+  "id": "q38057",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem traz dados hipotéticos de atendimentos de educação financeira do BNB em cinco cidades da região, referentes a setembro. Qual cidade registrou o maior número?",
+  "alternativas": [
+   "Recife",
+   "Fortaleza",
+   "Salvador",
+   "Natal",
+   "João Pessoa"
+  ],
+  "correta": 1,
+  "explicacao": "Pelo gráfico, Fortaleza teve o maior valor, 95 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q38057.png"
+ },
+ {
+  "id": "q38058",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Considere a imagem com dados hipotéticos de atendimentos do BNB em cinco cidades da região Nordeste, referentes a outubro. Qual o total de atendimentos?",
+  "alternativas": [
+   "252 atendimentos",
+   "308 atendimentos",
+   "280 atendimentos",
+   "224 atendimentos",
+   "350 atendimentos"
+  ],
+  "correta": 2,
+  "explicacao": "Somando as cidades: 36 + 53 + 70 + 87 + 34 = 280 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q38058.png"
+ },
+ {
+  "id": "q38059",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "Observe a imagem de dados hipotéticos de atendimentos do BNB em cinco cidades regionais, referentes a novembro. Qual a média de atendimentos por cidade?",
+  "alternativas": [
+   "60,3",
+   "73,7",
+   "53,6",
+   "67,0",
+   "83,8"
+  ],
+  "correta": 3,
+  "explicacao": "Média = (47 + 64 + 81 + 98 + 45)/5 = 335/5 = 67,0 (dados hipotéticos).",
+  "imagem": "imagens/BAN-q38059.png"
+ },
+ {
+  "id": "q38060",
+  "materia": "Atualidades e conhecimentos do Nordeste",
+  "assunto": "Leitura de dados regionais",
+  "concursos": [
+   "bnb"
+  ],
+  "enunciado": "A imagem apresenta dados hipotéticos de atendimentos do BNB em cidades da região, referentes a dezembro. Qual a diferença entre a cidade com mais e a com menos atendimentos?",
+  "alternativas": [
+   "48 atendimentos",
+   "58 atendimentos",
+   "42 atendimentos",
+   "66 atendimentos",
+   "53 atendimentos"
+  ],
+  "correta": 4,
+  "explicacao": "Maior = 92; menor = 39. Diferença = 53 atendimentos (dados hipotéticos).",
+  "imagem": "imagens/BAN-q38060.png"
+ }
+]

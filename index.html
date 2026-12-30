@@ -4,36 +4,47 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BQ do Concurseiro: banco de questões</title>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#eef1f8;--card:#fff;--ink:#17214a;--soft:#5b648a;--line:#c9d0e6;--pen:#2743d6;--mark:#ffd84d;--ok:#147a4b;--no:#c2334d}
-@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1430;--card:#192047;--ink:#eef0fb;--soft:#a5add0;--line:#343d6e;--pen:#8fa2ff;--mark:#ffd84d;--ok:#5fd6a0;--no:#ff8296}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
-h1,h2,h3,.num{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
-main,header{max-width:760px;margin:auto;padding:16px}
-header{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header b{margin-right:auto;font:800 1.4rem "Bricolage Grotesque",sans-serif}
-button,input,select{font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:8px;padding:8px 14px}
-button{cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid var(--mark)}
-button.pri,nav button[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-section.box{background:var(--card);border-top:6px solid var(--ink);padding:20px;margin-bottom:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
-.num{font-size:2rem;margin:0}small{color:var(--soft)}
-.bar{height:12px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--pen)}
-.alt{display:flex;gap:12px;width:100%;text-align:left;margin:8px 0;align-items:center}
-.alt span{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--pen);display:grid;place-items:center;font-weight:700}
-.alt.ok{border-color:var(--ok)}.alt.ok span{background:var(--ok);border-color:var(--ok);color:var(--card)}
-.alt.no{border-color:var(--no)}.alt.no span{background:var(--no);border-color:var(--no);color:var(--card)}
-.dots{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.dots i{width:14px;height:14px;border-radius:50%;border:2px solid var(--soft)}
-.dots .d1{background:var(--ok);border-color:var(--ok)}.dots .d0{background:var(--no);border-color:var(--no)}
-.medal{border:2px dashed var(--line);border-radius:8px;padding:10px;opacity:.55}.medal.on{opacity:1;border:2px solid var(--ink);background:var(--mark);color:#17214a}.medal.on small{color:#17214a}
-img{max-width:100%}#msg{position:fixed;bottom:16px;left:16px;right:16px;max-width:500px;margin:auto;background:var(--mark);color:#17214a;padding:12px;border-radius:8px}
-#msg:empty{display:none}input{width:100%;margin-bottom:10px}
-.capas{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-bottom:16px}
-.capa{position:relative;aspect-ratio:3/4;padding:0;overflow:hidden;background:linear-gradient(160deg,var(--pen),#101638);color:#fff}
-.capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.capa b{position:absolute;left:0;right:0;bottom:0;padding:28px 10px 10px;background:linear-gradient(transparent,#000d);font-family:"Bricolage Grotesque",sans-serif;text-align:left}
-.carta{min-height:180px;font-size:1.2rem;white-space:pre-wrap}
-@media(min-width:1000px){body{padding-left:220px}header{position:fixed;inset:0 auto 0 0;width:220px;flex-direction:column;align-items:stretch;border-right:2px solid var(--line);background:var(--card)}header b{margin:0 0 12px}nav{display:grid;gap:6px}nav button{text-align:left}main{max-width:900px}}
+:root{color-scheme:dark;--bg:#000;--card:#090c14;--up:#10151f;--ink:#fff;--soft:#98a2b8;--line:#1e2a45;--pen:#1f6bff;--mark:#5c9dff;--ok:#35d399;--no:#ff5d73}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(900px 500px at 85% -10%,#0a2a6e 0,transparent 70%),var(--bg);background-attachment:fixed;color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif}
+h1,h2,h3,.num{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0 0 .5em;letter-spacing:-.02em}h1{font-size:clamp(1.8rem,5vw,2.6rem)}
+main,header{max-width:1040px;margin:auto;padding:18px}main{padding-bottom:100px}main.entra{animation:entra .4s ease both}@keyframes entra{from{opacity:0;transform:translateY(14px)}}
+header{display:flex;align-items:center;gap:10px}header b{margin-right:auto;font:800 1.2rem "Bricolage Grotesque",sans-serif}header b::before{content:"★";background:var(--pen);color:#fff;border-radius:9px;padding:3px 7px;margin-right:8px}
+button,input,select{font:inherit;color:inherit;background:var(--up);border:1px solid var(--line);border-radius:12px;padding:10px 16px}
+button{cursor:pointer;transition:transform .15s,border-color .15s,filter .15s}button:hover:not(:disabled){transform:translateY(-2px);border-color:var(--pen)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+button.pri{background:linear-gradient(135deg,#2f7bff,#0b47d1);border:0;color:#fff;font-weight:700}
+nav{position:fixed;z-index:5;left:10px;right:10px;bottom:10px;display:grid;grid-template-columns:repeat(4,1fr);background:#090c14ee;backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;padding:6px}
+nav button{background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 2px;font-size:.74rem;color:var(--soft)}nav button[aria-current]{background:var(--up);color:var(--mark)}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+section.box{background:linear-gradient(180deg,var(--up),var(--card));border:1px solid var(--line);border-radius:20px;padding:22px;margin-bottom:18px;box-shadow:0 14px 34px #0005}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.hero{display:flex;flex-wrap:wrap;gap:24px;align-items:center;background:linear-gradient(120deg,#0b47d1,#050a18 72%)!important}.hero>div:last-child{flex:1;min-width:230px}
+.anel{width:150px;height:150px;border-radius:50%;background:conic-gradient(var(--mark) calc(var(--p)*1%),#ffffff1a 0);display:grid;place-items:center}.anel div{width:124px;height:124px;border-radius:50%;background:#050a18;display:grid;place-content:center;text-align:center}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;border-bottom:3px solid var(--c,var(--pen))}.num{font-size:2.1rem;margin:0;color:var(--c,var(--ink))}small{color:var(--soft)}
+.semana{display:flex;gap:10px;height:130px;align-items:flex-end}.semana div{flex:1;text-align:center;height:100%;display:flex;flex-direction:column;justify-content:flex-end;font-size:.75rem;color:var(--soft)}.semana i{display:block;min-height:6px;border-radius:8px 8px 3px 3px;background:linear-gradient(var(--pen),#0a2f8a);animation:sobe .7s ease both;transform-origin:bottom}@keyframes sobe{from{transform:scaleY(0)}}
+.bar{height:10px;background:#ffffff14;border-radius:9px;overflow:hidden;margin:4px 0 10px}.bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--pen),#8fd0ff);animation:enche .8s ease both;transform-origin:left}@keyframes enche{from{transform:scaleX(0)}}
+.alt{display:flex;gap:14px;width:100%;text-align:left;margin:10px 0;align-items:center;padding:14px}.alt span{flex:none;width:34px;height:34px;border-radius:10px;background:var(--card);display:grid;place-items:center;font-weight:800;color:var(--mark)}
+.alt.ok{border-color:var(--ok);background:#35d3991f;animation:pulo .4s}.alt.ok span{background:var(--ok);color:#06140e}.alt.no{border-color:var(--no);background:#ff5d731f;animation:treme .35s}.alt.no span{background:var(--no);color:#1a0508}
+@keyframes pulo{50%{transform:scale(1.025)}}@keyframes treme{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.dots{display:flex;flex-wrap:wrap;gap:4px;margin:14px 0;max-height:120px;overflow:auto}.dots i{width:10px;height:10px;border-radius:3px;background:#ffffff18}.dots .d1{background:var(--ok)}.dots .d0{background:var(--no)}
+.medal{border:1px dashed var(--line);border-radius:16px;padding:16px;text-align:center;filter:grayscale(1);opacity:.45}.medal::before{content:"★";display:block;font-size:2rem;color:var(--mark)}.medal.on{filter:none;opacity:1;border:1px solid var(--mark);background:radial-gradient(circle at top,#1f6bff40,transparent 75%)}
+.capas{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:18px;margin-bottom:20px}
+.capa{position:relative;aspect-ratio:3/4;padding:0;overflow:hidden;border-radius:20px;background:repeating-linear-gradient(135deg,#ffffff0a 0 14px,transparent 14px 28px),linear-gradient(160deg,#1f6bff,#02040a)}.capa:hover{box-shadow:0 18px 40px #1f6bff66}
+.capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}.capa:hover img{transform:scale(1.07)}
+.capa b{position:absolute;inset:auto 0 0;padding:50px 14px 14px;background:linear-gradient(transparent,#000e);text-align:left;font:800 1.2rem/1.15 "Bricolage Grotesque",sans-serif}.capa b small{display:block;font:500 .8rem Figtree,sans-serif;color:#c8d0ea;margin-top:4px}
+.carta{min-height:220px;display:grid;place-content:center;text-align:center;font-size:1.35rem;white-space:pre-wrap;background:var(--card);border-radius:16px;padding:20px;margin:12px 0;animation:vira .45s ease}@keyframes vira{from{transform:rotateY(90deg)}}
+.confete{position:fixed;width:9px;height:14px;pointer-events:none;z-index:20}
+img{max-width:100%}hr{border:0;border-top:1px solid var(--line)}input{width:100%;margin-bottom:10px}
+#msg{position:fixed;z-index:30;top:14px;left:16px;right:16px;max-width:460px;margin:auto;background:#fff;color:#000;font-weight:700;padding:12px 16px;border-radius:14px}#msg:empty{display:none}
+@media(min-width:900px){body{padding-left:230px}header{position:fixed;inset:0 auto 0 0;width:230px;flex-direction:column;align-items:stretch;background:#05070c;border-right:1px solid var(--line);padding:24px 14px}header b{margin:0 0 24px}nav{position:static;grid-template-columns:1fr;gap:6px;background:none;border:0;padding:0}nav button{flex-direction:row;gap:12px;font-size:1rem;padding:12px}header>button{margin-top:auto}main{padding:36px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body.login{padding:0}body.login header{display:none}body.login main{min-height:100vh;max-width:none;display:grid;place-items:center;padding:20px}
+.entrar{width:min(420px,100%);text-align:center;padding:44px 32px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(180deg,#0d1424,#05070c);box-shadow:0 30px 80px #1f6bff33;animation:entra .5s ease both}
+.selo{width:76px;height:76px;margin:0 auto 20px;border-radius:22px;display:grid;place-items:center;font:800 1.9rem "Bricolage Grotesque",sans-serif;background:linear-gradient(135deg,#2f7bff,#0b47d1);box-shadow:0 12px 34px #1f6bff66}
+.entrar h1{font-size:1.8rem}.entrar p{color:var(--soft);margin:0 0 28px}
+.google{width:100%;display:flex;justify-content:center;align-items:center;gap:12px;background:#fff;color:#111;border:0;font-weight:700;padding:14px}.google img{width:22px;height:22px}
+.entrar nav,.entrar footer{margin-top:24px;font-size:.85rem}.entrar a{color:var(--soft)}
 </style>
 </head>
 <body>
@@ -81,16 +92,28 @@ async function gravar(){
 addEventListener("visibilitychange", () => document.hidden && gravar());
 
 // ---------- telas ----------
+const ico = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+const ABAS = [["painel","Início","M3 11l9-8 9 8M5 10v10h14V10"],["lista","Questões","M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"],["materiais","Materiais","M3 6a2 2 0 012-2h4l2 3h8a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2z"],["anki","Anki","M8 4h11a1 1 0 011 1v11M4 8h12v12H4z"]];
 function topo(aba){
-  $("header").innerHTML = `<b>BQ do Concurseiro</b><nav><button data-a="painel">Meu painel</button> <button data-a="lista">Concursos</button> <button data-a="materiais">Materiais</button> <button data-a="anki">Anki</button></nav>${sb ? '<button data-a="sair">Sair</button>' : ""}`;
+  $("header").innerHTML = `<b>BQ do Concurseiro</b><nav>${ABAS.map(([id,nome,d]) => `<button data-a="${id}">${ico(d)}${nome}</button>`).join("")}</nav>${sb ? '<button data-a="sair">Sair</button>' : ""}`;
   $(`[data-a="${aba}"]`)?.setAttribute("aria-current","page");
-  $("header").querySelectorAll("button").forEach(b => b.onclick = () => ({painel, lista:() => lista(), materiais:() => materiais(), anki, sair})[b.dataset.a]());
+  $("header").querySelectorAll("button").forEach(x => x.onclick = () => ({painel, lista:() => lista(), materiais:() => materiais(), anki, sair})[x.dataset.a]());
+  main.classList.remove("entra"); void main.offsetWidth; main.classList.add("entra"); scrollTo(0,0);
+}
+function confete(){
+  for(let i = 0; i < 40; i++){
+    const c = document.body.appendChild(document.createElement("i"));
+    c.className = "confete"; c.style.cssText = `left:${innerWidth/2}px;top:${innerHeight*.6}px;background:${["#1f6bff","#fff","#5c9dff"][i%3]}`;
+    c.animate([{transform:"none",opacity:1},{transform:`translate(${(Math.random()-.5)*600}px,${(Math.random()-.7)*500}px) rotate(${Math.random()*720}deg)`,opacity:0}],{duration:900+Math.random()*500,easing:"cubic-bezier(.2,.7,.4,1)"}).onfinish = () => c.remove();
+  }
 }
 async function sair(){ await gravar(); await sb.auth.signOut(); location.reload(); }
 
 function login(){
-  $("header").innerHTML = "<b>BQ do Concurseiro</b>";
-  main.innerHTML = `<section class="box"><h1>Sua vaga começa na próxima questão</h1><button class="pri" id="g">Entrar com Google</button></section>`;
+  document.body.classList.add("login");
+  main.innerHTML = `<section class="entrar"><div class="selo">BQ</div><h1>BQ do Concurseiro</h1><p>Sua vaga começa na próxima questão.</p>
+  <button class="google" id="g"><img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="">Entrar com Google</button>
+  <footer><a href="termos.html">Termos de uso</a> · <a href="privacidade.html">Privacidade</a></footer></section>`;
   $("#g").onclick = async () => {
     const {error} = await sb.auth.signInWithOAuth({provider:"google", options:{redirectTo:location.origin+location.pathname}});
     if(error) aviso(error.message);
@@ -100,7 +123,7 @@ function login(){
 // ---------- áreas com capa ----------
 let areas = [];
 function capas(abrirArea){
-  main.insertAdjacentHTML("beforeend", `<div class="capas">${areas.map((a,i) => `<button class="capa" data-area="${i}"><img src="${esc(BASE + a.capa)}" alt="" onerror="this.remove()"><b>${esc(a.nome)}</b></button>`).join("")}</div>`);
+  main.insertAdjacentHTML("beforeend", `<div class="capas">${areas.map((a,i) => `<button class="capa" data-area="${i}"><img src="${esc(BASE + a.capa)}" alt="" onerror="this.remove()"><b>${esc(a.nome)}<small>${a.concursos.length} concursos, ${a.concursos.reduce((t,id) => t + Object.keys(P.resp[id]||{}).length, 0)} respondidas</small></b></button>`).join("")}</div>`);
   main.querySelectorAll("[data-area]").forEach(b => b.onclick = () => abrirArea(areas[b.dataset.area]));
 }
 const daArea = a => concursos.filter(c => a.concursos.includes(c.id));
@@ -174,10 +197,15 @@ async function painel(){
   topo("painel");
   const {n, ok} = numeros(), nivel = Math.floor(P.xp/100)+1, hoje = P.ult === dia() ? P.hoje : 0;
   const medalhas = [["Primeiro passo","1 questão",n>=1],["Aquecido","50 questões",n>=50],["Maratonista","500 questões",n>=500],["Constância","7 dias seguidos",P.seq>=7],["Pontaria","80% em 20 ou mais",n>=20&&ok/n>=.8],["Nível 10","900 XP",nivel>=10]];
-  const card = (v,l) => `<div><p class="num">${v}</p><small>${l}</small></div>`;
-  main.innerHTML = `<section class="box"><h1>Nível ${nivel}</h1><div class="bar"><i style="width:${P.xp%100}%"></i></div><small>${P.xp} XP, faltam ${100-P.xp%100} para o próximo nível</small>
-  <h3 style="margin-top:20px">Meta de hoje: ${Math.min(hoje,P.meta)} de ${P.meta}</h3><div class="bar"><i style="width:${Math.min(100,hoje/P.meta*100)}%"></i></div><p><button class="pri" id="cont">Continuar estudando</button> <button id="rev-anki">Revisar no Anki</button></p></section>
-  <section class="box grid">${card(n,"questões respondidas")}${card(n?Math.round(ok/n*100)+"%":"0%","de acerto")}${card(n-ok,"para revisar")}${card(seqAtual(),"dias seguidos")}</section>
+  const card = (v,l,c) => `<div class="tile" style="--c:${c}"><p class="num">${v}</p><small>${l}</small></div>`;
+  const patente = ["Recruta","Soldado","Cabo","Sargento","Subtenente","Tenente","Capitão","Major","Coronel","General"][Math.min(9, Math.floor((nivel-1)/3))];
+  const semana = [6,5,4,3,2,1,0].map(d => [new Date(Date.now()-d*864e5).toLocaleDateString("pt-BR",{weekday:"short"}).replace(".",""), P.hist?.[dia(-d)] || 0]);
+  const max = Math.max(P.meta, ...semana.map(x => x[1]));
+  main.innerHTML = `<section class="box hero"><div class="anel" style="--p:${P.xp%100}"><div><p class="num">${nivel}</p><small>nível</small></div></div>
+  <div><h1>${patente}</h1><p>${P.xp} XP. Faltam ${100-P.xp%100} para o nível ${nivel+1}.</p><small>Meta de hoje: ${Math.min(hoje,P.meta)} de ${P.meta}</small><div class="bar"><i style="width:${Math.min(100,hoje/P.meta*100)}%"></i></div>
+  <button class="pri" id="cont">Continuar estudando</button> <button id="rev-anki">Revisar no Anki</button></div></section>
+  <section class="grid" style="margin-bottom:18px">${card(seqAtual(),"dias seguidos","#ffffff")}${card(n,"questões respondidas","#1f6bff")}${card((n?Math.round(ok/n*100):0)+"%","de acerto","#5c9dff")}${card(n-ok,"para revisar","#a9c8ff")}</section>
+  <section class="box"><h2>Sua semana</h2><div class="semana">${semana.map(([d,v]) => `<div>${v}<i style="height:${v/max*75}%"></i>${d}</div>`).join("")}</div></section>
   <section class="box"><h2>Desempenho por matéria</h2><div id="mat">Calculando…</div></section>
   <section class="box"><h2>Conquistas</h2><div class="grid">${medalhas.map(([t,d,on]) => `<div class="medal ${on?"on":""}"><b>${t}</b><br><small>${d}</small></div>`).join("")}</div></section>`;
   $("#cont").onclick = () => { const c = concursos.find(x => x.id === P.atual); c ? abrir(c) : lista(); };
@@ -237,6 +265,8 @@ function carta(d, f){
 function marcarDia(){
   if(P.ult !== dia()){ P.seq = P.ult === dia(-1) ? P.seq+1 : 1; P.hoje = 0; P.ult = dia(); }
   P.hoje++;
+  P.hist ??= {}; P.hist[dia()] = P.hoje; delete P.hist[dia(-8)];
+  Object.keys(P.hist).filter(k => k < dia(-7)).forEach(k => delete P.hist[k]);
   if(P.hoje === P.meta) aviso("Meta do dia concluída!");
 }
 
@@ -268,7 +298,7 @@ function questao(c, fila, i){
     const k = +b.dataset.k, acertou = k === q.correta, resp = P.resp[c.id];
     const antes = resp[q.id], xp = antes === undefined ? (acertou?10:2) : (acertou && antes===0 ? 5 : 0);
     botoes.forEach(x => x.disabled = true);
-    botoes[q.correta].classList.add("ok"); if(!acertou) b.classList.add("no");
+    botoes[q.correta].classList.add("ok"); if(!acertou) b.classList.add("no"); else confete();
     resp[q.id] = acertou ? 1 : 0; P.xp += xp;
     marcarDia(); salvar();
     $("#fim").innerHTML = `<h3>${acertou?"Certa resposta":"Resposta errada"}, +${xp} XP</h3><p>${esc(q.explicacao)}</p><button class="pri" id="prox">${i+1<fila.length?"Próxima questão":"Terminar"}</button>`;

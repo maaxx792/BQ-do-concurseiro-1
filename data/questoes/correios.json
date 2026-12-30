@@ -1,1 +1,4769 @@
-[]
+[
+ {
+  "id": "q27601",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Leia: 'A agência abriu mais cedo na segunda-feira para atender quem precisava enviar encomendas antes do feriado.' A finalidade da abertura antecipada foi: Observe a imagem de apoio.",
+  "alternativas": [
+   "contratar novos carteiros",
+   "atender envios antes do feriado",
+   "reduzir o preço das encomendas",
+   "fechar a agência no feriado",
+   "mudar o endereço da agência"
+  ],
+  "correta": 1,
+  "explicacao": "O texto indica o atendimento de envios antes do feriado.",
+  "imagem": "imagens/ADM-q27601.png"
+ },
+ {
+  "id": "q27602",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Leia: 'Embora chovesse, o carteiro concluiu a rota e entregou todas as correspondências.' A palavra 'embora' expressa ideia de:",
+  "alternativas": [
+   "causa",
+   "concessão",
+   "comparação",
+   "finalidade",
+   "condição"
+  ],
+  "correta": 1,
+  "explicacao": "Embora introduz fato contrário ao esperado: concessão."
+ },
+ {
+  "id": "q27603",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Leia: 'O aviso foi afixado na porta, mas poucos moradores o leram.' Pode-se concluir que:",
+  "alternativas": [
+   "a leitura do aviso foi pequena",
+   "todos leram o aviso",
+   "a porta estava fechada",
+   "o aviso não foi afixado",
+   "os moradores escreveram o aviso"
+  ],
+  "correta": 0,
+  "explicacao": "Poucos leram, logo a leitura foi pequena."
+ },
+ {
+  "id": "q27604",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Leia: 'Para evitar filas, recomenda-se conferir o CEP antes de ir à agência.' A recomendação visa principalmente: Observe a imagem de apoio.",
+  "alternativas": [
+   "fechar agências",
+   "aumentar as filas",
+   "agilizar o atendimento",
+   "trocar o destinatário",
+   "eliminar o CEP"
+  ],
+  "correta": 2,
+  "explicacao": "Conferir antes agiliza e evita filas.",
+  "imagem": "imagens/ADM-q27604.png"
+ },
+ {
+  "id": "q27605",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Leia: 'O pacote chegou amassado; ainda assim, o conteúdo estava intacto.' O trecho 'ainda assim' indica:",
+  "alternativas": [
+   "oposição ao esperado",
+   "enumeração",
+   "tempo passado",
+   "explicação de causa",
+   "hipótese"
+  ],
+  "correta": 0,
+  "explicacao": "Apesar do amassado, o conteúdo estava intacto."
+ },
+ {
+  "id": "q27606",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Leia: 'A leitura diária amplia o vocabulário e facilita a escrita.' Segundo o texto, ler diariamente:",
+  "alternativas": [
+   "dispensa a escrita",
+   "prejudica a escrita",
+   "reduz o vocabulário",
+   "ajuda vocabulário e escrita",
+   "só serve para crianças"
+  ],
+  "correta": 3,
+  "explicacao": "É o que afirma o enunciado."
+ },
+ {
+  "id": "q27607",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Leia: 'Se o endereço estiver incompleto, a entrega poderá atrasar.' A oração iniciada por 'se' expressa: Observe a imagem de apoio.",
+  "alternativas": [
+   "comparação",
+   "conclusão",
+   "tempo",
+   "certeza absoluta",
+   "condição"
+  ],
+  "correta": 4,
+  "explicacao": "Se introduz condição para o atraso.",
+  "imagem": "imagens/ADM-q27607.png"
+ },
+ {
+  "id": "q27608",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Leia: 'O bairro cresceu tanto que novas ruas foram abertas.' A expressão 'tanto que' indica:",
+  "alternativas": [
+   "alternância",
+   "dúvida",
+   "finalidade",
+   "consequência",
+   "oposição"
+  ],
+  "correta": 3,
+  "explicacao": "O crescimento teve como consequência novas ruas."
+ },
+ {
+  "id": "q27609",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Leia: 'Maria guardou o comprovante, pois poderia precisar dele depois.' A palavra 'pois' tem valor de:",
+  "alternativas": [
+   "condição",
+   "explicação",
+   "comparação",
+   "tempo",
+   "oposição"
+  ],
+  "correta": 1,
+  "explicacao": "Pois explica o motivo de guardar."
+ },
+ {
+  "id": "q27610",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Leia: 'O atendimento foi rápido, cordial e eficiente.' O texto avalia o atendimento de forma: Observe a imagem de apoio.",
+  "alternativas": [
+   "negativa",
+   "contraditória",
+   "neutra sobre a cordialidade",
+   "irônica quanto ao preço",
+   "positiva"
+  ],
+  "correta": 4,
+  "explicacao": "Os três adjetivos são positivos.",
+  "imagem": "imagens/ADM-q27610.png"
+ },
+ {
+  "id": "q27611",
+  "materia": "Língua Portuguesa",
+  "assunto": "Tipologia textual",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um texto que apresenta fatos, personagens e enredo, com começo, meio e fim, é predominantemente:",
+  "alternativas": [
+   "narrativo",
+   "descritivo",
+   "injuntivo",
+   "expositivo científico",
+   "argumentativo"
+  ],
+  "correta": 0,
+  "explicacao": "Enredo e personagens caracterizam narração."
+ },
+ {
+  "id": "q27612",
+  "materia": "Língua Portuguesa",
+  "assunto": "Tipologia textual",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Receitas e manuais de instrução, que orientam o leitor a agir, são textos:",
+  "alternativas": [
+   "injuntivos",
+   "dramáticos",
+   "líricos",
+   "narrativos",
+   "descritivos"
+  ],
+  "correta": 0,
+  "explicacao": "Injunção orienta uma ação."
+ },
+ {
+  "id": "q27613",
+  "materia": "Língua Portuguesa",
+  "assunto": "Tipologia textual",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um texto que defende um ponto de vista com argumentos é: Observe a imagem de apoio.",
+  "alternativas": [
+   "narrativo",
+   "descritivo",
+   "dialogal",
+   "injuntivo",
+   "argumentativo"
+  ],
+  "correta": 4,
+  "explicacao": "Defesa de tese com argumentos é argumentação.",
+  "imagem": "imagens/ADM-q27613.png"
+ },
+ {
+  "id": "q27614",
+  "materia": "Língua Portuguesa",
+  "assunto": "Tipologia textual",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A descrição detalhada das características de um lugar corresponde ao tipo:",
+  "alternativas": [
+   "descritivo",
+   "expositivo",
+   "argumentativo",
+   "injuntivo",
+   "narrativo"
+  ],
+  "correta": 0,
+  "explicacao": "Detalhar características é descrever."
+ },
+ {
+  "id": "q27615",
+  "materia": "Língua Portuguesa",
+  "assunto": "Tipologia textual",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma notícia de jornal tem como função principal:",
+  "alternativas": [
+   "contar uma história fictícia",
+   "vender um produto",
+   "dar ordens ao leitor",
+   "informar sobre um fato",
+   "expressar sentimentos em versos"
+  ],
+  "correta": 3,
+  "explicacao": "Notícia informa fatos de interesse público."
+ },
+ {
+  "id": "q27616",
+  "materia": "Língua Portuguesa",
+  "assunto": "Tipologia textual",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O poema, com linguagem figurada e ritmo, pertence predominantemente ao gênero: Observe a imagem de apoio.",
+  "alternativas": [
+   "dramático",
+   "jornalístico",
+   "lírico",
+   "épico narrativo",
+   "técnico"
+  ],
+  "correta": 2,
+  "explicacao": "Expressão de sentimentos e ritmo: lírico.",
+  "imagem": "imagens/ADM-q27616.png"
+ },
+ {
+  "id": "q27617",
+  "materia": "Língua Portuguesa",
+  "assunto": "Ortografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a palavra grafada corretamente (atenção ao uso de x e ç):",
+  "alternativas": [
+   "ecessão",
+   "exceçao",
+   "exceção",
+   "excessão",
+   "exeção"
+  ],
+  "correta": 2,
+  "explicacao": "Exceção escreve-se com xc e ç."
+ },
+ {
+  "id": "q27618",
+  "materia": "Língua Portuguesa",
+  "assunto": "Ortografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a palavra grafada corretamente (atenção à sílaba inicial):",
+  "alternativas": [
+   "priviléjio",
+   "previléjio",
+   "privilégioo",
+   "previlégio",
+   "privilégio"
+  ],
+  "correta": 4,
+  "explicacao": "A forma correta é privilégio."
+ },
+ {
+  "id": "q27619",
+  "materia": "Língua Portuguesa",
+  "assunto": "Ortografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a alternativa com todas as palavras corretas: Observe a imagem de apoio.",
+  "alternativas": [
+   "análize, síntese, êxito",
+   "análise, síntese, êxito",
+   "análise, sinteze, êxito",
+   "análize, sinteze, ezito",
+   "análise, síntese, ezito"
+  ],
+  "correta": 1,
+  "explicacao": "Análise, síntese e êxito estão corretas.",
+  "imagem": "imagens/ADM-q27619.png"
+ },
+ {
+  "id": "q27620",
+  "materia": "Língua Portuguesa",
+  "assunto": "Ortografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a palavra grafada corretamente (atenção ao grupo sc):",
+  "alternativas": [
+   "assensão",
+   "ascessão",
+   "ascenssão",
+   "ascensão",
+   "ascenção"
+  ],
+  "correta": 3,
+  "explicacao": "Ascensão escreve-se com sc e s."
+ },
+ {
+  "id": "q27621",
+  "materia": "Língua Portuguesa",
+  "assunto": "Ortografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a palavra grafada corretamente (atenção ao uso de ss):",
+  "alternativas": [
+   "compromiço",
+   "compromissoo",
+   "conpromisso",
+   "compromisso",
+   "compromiso"
+  ],
+  "correta": 3,
+  "explicacao": "Compromisso tem ss."
+ },
+ {
+  "id": "q27622",
+  "materia": "Língua Portuguesa",
+  "assunto": "Ortografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a alternativa correta quanto à ortografia: Observe a imagem de apoio.",
+  "alternativas": [
+   "Ele agiu com discrição.",
+   "Ele agiu com discriçom.",
+   "Ele agiu com discriçao.",
+   "Ele agiu com descrição ao agir discretamente.",
+   "Ele agiu com discriçâo."
+  ],
+  "correta": 0,
+  "explicacao": "Discrição é qualidade de quem é discreto.",
+  "imagem": "imagens/ADM-q27622.png"
+ },
+ {
+  "id": "q27623",
+  "materia": "Língua Portuguesa",
+  "assunto": "Ortografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a palavra grafada corretamente (atenção ao uso de x e g):",
+  "alternativas": [
+   "exigência",
+   "ezigência",
+   "ezijência",
+   "exijência",
+   "exigênsia"
+  ],
+  "correta": 0,
+  "explicacao": "Exigência escreve-se com x e g."
+ },
+ {
+  "id": "q27624",
+  "materia": "Língua Portuguesa",
+  "assunto": "Ortografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "No aviso interno da agência, assinale a alternativa com todas as palavras corretas:",
+  "alternativas": [
+   "trânsito, cessão, sessão no sentido de reunião",
+   "tranzito, seção, sessão",
+   "trânsito, seção, ceção",
+   "tranzito, cessão, ceção",
+   "trânsito, seção, sessão"
+  ],
+  "correta": 4,
+  "explicacao": "Trânsito, seção (parte) e sessão (reunião) estão corretas."
+ },
+ {
+  "id": "q27625",
+  "materia": "Língua Portuguesa",
+  "assunto": "Acentuação gráfica",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A palavra 'público' é acentuada porque é: Observe a imagem de apoio.",
+  "alternativas": [
+   "hiato",
+   "monossílabo tônico",
+   "proparoxítona",
+   "paroxítona terminada em o",
+   "oxítona"
+  ],
+  "correta": 2,
+  "explicacao": "Toda proparoxítona é acentuada.",
+  "imagem": "imagens/ADM-q27625.png"
+ },
+ {
+  "id": "q27626",
+  "materia": "Língua Portuguesa",
+  "assunto": "Acentuação gráfica",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a palavra acentuada corretamente, como deve constar no formulário:",
+  "alternativas": [
+   "você",
+   "voce",
+   "vocé",
+   "vôce",
+   "vóce"
+  ],
+  "correta": 0,
+  "explicacao": "Você é oxítona terminada em e."
+ },
+ {
+  "id": "q27627",
+  "materia": "Língua Portuguesa",
+  "assunto": "Acentuação gráfica",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a alternativa em que todas as palavras são acentuadas corretamente:",
+  "alternativas": [
+   "café, jacaré, sofá",
+   "café, jacaré, sofa",
+   "café, jácare, sófa",
+   "cafe, jacaré, sofá",
+   "café, jacare, sofá"
+  ],
+  "correta": 0,
+  "explicacao": "Oxítonas terminadas em a/e/o são acentuadas."
+ },
+ {
+  "id": "q27628",
+  "materia": "Língua Portuguesa",
+  "assunto": "Acentuação gráfica",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A palavra 'saúde' recebe acento porque apresenta: Observe a imagem de apoio.",
+  "alternativas": [
+   "proparoxítona",
+   "ditongo aberto",
+   "hiato com u tônico",
+   "oxítona terminada em e",
+   "monossílabo"
+  ],
+  "correta": 2,
+  "explicacao": "Sa-ú-de: u tônico em hiato é acentuado.",
+  "imagem": "imagens/ADM-q27628.png"
+ },
+ {
+  "id": "q27629",
+  "materia": "Língua Portuguesa",
+  "assunto": "Acentuação gráfica",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a palavra que NÃO deve ser acentuada:",
+  "alternativas": [
+   "táxi",
+   "árvore",
+   "item",
+   "fácil",
+   "lápis"
+  ],
+  "correta": 2,
+  "explicacao": "Item é paroxítona terminada em m, sem acento."
+ },
+ {
+  "id": "q27630",
+  "materia": "Língua Portuguesa",
+  "assunto": "Acentuação gráfica",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'Ele pôde entregar ontem', o acento em 'pôde' serve para:",
+  "alternativas": [
+   "indicar futuro",
+   "indicar plural",
+   "diferenciar do presente 'pode'",
+   "marcar hiato",
+   "substituir a crase"
+  ],
+  "correta": 2,
+  "explicacao": "Pôde (passado) distingue-se de pode (presente)."
+ },
+ {
+  "id": "q27631",
+  "materia": "Língua Portuguesa",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'O carteiro entregou a carta rapidamente', a palavra 'rapidamente' é: Observe a imagem de apoio.",
+  "alternativas": [
+   "pronome",
+   "advérbio",
+   "substantivo",
+   "adjetivo",
+   "verbo"
+  ],
+  "correta": 1,
+  "explicacao": "Rapidamente modifica o verbo: advérbio de modo.",
+  "imagem": "imagens/ADM-q27631.png"
+ },
+ {
+  "id": "q27632",
+  "materia": "Língua Portuguesa",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'Aquelas encomendas chegaram', 'aquelas' é:",
+  "alternativas": [
+   "pronome demonstrativo",
+   "artigo definido",
+   "preposição",
+   "advérbio",
+   "conjunção"
+  ],
+  "correta": 0,
+  "explicacao": "Aquelas indica posição: demonstrativo."
+ },
+ {
+  "id": "q27633",
+  "materia": "Língua Portuguesa",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'Ele comprou dois selos', 'dois' é numeral:",
+  "alternativas": [
+   "fracionário",
+   "multiplicativo",
+   "ordinal",
+   "coletivo",
+   "cardinal"
+  ],
+  "correta": 4,
+  "explicacao": "Dois indica quantidade exata: cardinal."
+ },
+ {
+  "id": "q27634",
+  "materia": "Língua Portuguesa",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'A entrega foi feita por ela', 'ela' é pronome: Observe a imagem de apoio.",
+  "alternativas": [
+   "possessivo",
+   "pessoal do caso reto usado após preposição na voz passiva",
+   "indefinido",
+   "demonstrativo",
+   "interrogativo"
+  ],
+  "correta": 1,
+  "explicacao": "Ela é pronome pessoal.",
+  "imagem": "imagens/ADM-q27634.png"
+ },
+ {
+  "id": "q27635",
+  "materia": "Língua Portuguesa",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'O funcionário dedicado foi elogiado', 'dedicado' é:",
+  "alternativas": [
+   "pronome",
+   "substantivo abstrato",
+   "adjetivo",
+   "advérbio",
+   "verbo no infinitivo"
+  ],
+  "correta": 2,
+  "explicacao": "Dedicado caracteriza funcionário."
+ },
+ {
+  "id": "q27636",
+  "materia": "Língua Portuguesa",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'Chegou, mas não entrou', 'mas' é:",
+  "alternativas": [
+   "interjeição",
+   "advérbio",
+   "pronome",
+   "preposição",
+   "conjunção adversativa"
+  ],
+  "correta": 4,
+  "explicacao": "Mas expressa oposição."
+ },
+ {
+  "id": "q27637",
+  "materia": "Língua Portuguesa",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'Vou à agência amanhã', 'amanhã' é advérbio de: Observe a imagem de apoio.",
+  "alternativas": [
+   "lugar",
+   "intensidade",
+   "modo",
+   "negação",
+   "tempo"
+  ],
+  "correta": 4,
+  "explicacao": "Amanhã indica tempo.",
+  "imagem": "imagens/ADM-q27637.png"
+ },
+ {
+  "id": "q27638",
+  "materia": "Língua Portuguesa",
+  "assunto": "Classes de palavras",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'Sua mochila é azul', 'sua' é pronome:",
+  "alternativas": [
+   "relativo",
+   "pessoal",
+   "possessivo",
+   "demonstrativo",
+   "indefinido"
+  ],
+  "correta": 2,
+  "explicacao": "Sua indica posse."
+ },
+ {
+  "id": "q27639",
+  "materia": "Língua Portuguesa",
+  "assunto": "Crase",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a frase com uso correto da crase:",
+  "alternativas": [
+   "Fui à agência pela manhã.",
+   "Entreguei à ele a carta.",
+   "Fui á agência pela manhã.",
+   "Chegou à uma hora em ponto sem artigo definido.",
+   "Fui à agência à pé."
+  ],
+  "correta": 0,
+  "explicacao": "Ir a + a agência = à agência."
+ },
+ {
+  "id": "q27640",
+  "materia": "Língua Portuguesa",
+  "assunto": "Crase",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a frase em que a crase é obrigatória: Observe a imagem de apoio.",
+  "alternativas": [
+   "Entreguei a ele.",
+   "Refiro-me a carta de ontem.",
+   "Vou a pé.",
+   "Chegou a tempo.",
+   "Refiro-me à carta de ontem."
+  ],
+  "correta": 4,
+  "explicacao": "Referir-se a + a carta exige crase.",
+  "imagem": "imagens/ADM-q27640.png"
+ },
+ {
+  "id": "q27641",
+  "materia": "Língua Portuguesa",
+  "assunto": "Crase",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Não ocorre crase na alternativa:",
+  "alternativas": [
+   "Foi à feira.",
+   "Referiu-se à diretora.",
+   "Voltou à cidade.",
+   "Chegou às dez.",
+   "Entregou o pacote a Maria."
+  ],
+  "correta": 4,
+  "explicacao": "Antes de nome próprio sem artigo, não há crase."
+ },
+ {
+  "id": "q27642",
+  "materia": "Língua Portuguesa",
+  "assunto": "Crase",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a frase correta sobre o horário de atendimento:",
+  "alternativas": [
+   "O atendimento é das 8h à 17h.",
+   "O atendimento é das 8h as 17h.",
+   "O atendimento é de 8h à 17h.",
+   "O atendimento é das 8h á 17h.",
+   "O atendimento é das 8h às 17h."
+  ],
+  "correta": 4,
+  "explicacao": "De... a + as = às, com paralelismo."
+ },
+ {
+  "id": "q27643",
+  "materia": "Língua Portuguesa",
+  "assunto": "Crase",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'À medida que avançava, a rota ficava mais longa', a expressão inicial indica: Observe a imagem de apoio.",
+  "alternativas": [
+   "oposição",
+   "tempo passado",
+   "proporção",
+   "causa única",
+   "finalidade"
+  ],
+  "correta": 2,
+  "explicacao": "À medida que expressa proporcionalidade.",
+  "imagem": "imagens/ADM-q27643.png"
+ },
+ {
+  "id": "q27644",
+  "materia": "Língua Portuguesa",
+  "assunto": "Crase",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a frase correta quanto à crase (horário de atendimento):",
+  "alternativas": [
+   "Ele chegou à conclusões esperadas.",
+   "Ele chegou á conclusão esperada.",
+   "Ele chegou a à conclusão.",
+   "Ele chegou à conclusão esperada.",
+   "Ele chegou a conclusão esperada."
+  ],
+  "correta": 3,
+  "explicacao": "Chegar a + a conclusão = à conclusão."
+ },
+ {
+  "id": "q27645",
+  "materia": "Língua Portuguesa",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'Os carteiros entregaram as encomendas', o sujeito é:",
+  "alternativas": [
+   "entregaram",
+   "as encomendas",
+   "Os",
+   "Os carteiros",
+   "encomendas"
+  ],
+  "correta": 3,
+  "explicacao": "Quem entregou foram os carteiros."
+ },
+ {
+  "id": "q27646",
+  "materia": "Língua Portuguesa",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'A carta foi entregue ontem', 'ontem' exerce função de: Observe a imagem de apoio.",
+  "alternativas": [
+   "predicativo",
+   "objeto direto",
+   "sujeito",
+   "adjunto adverbial de tempo",
+   "vocativo"
+  ],
+  "correta": 3,
+  "explicacao": "Ontem indica circunstância de tempo.",
+  "imagem": "imagens/ADM-q27646.png"
+ },
+ {
+  "id": "q27647",
+  "materia": "Língua Portuguesa",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'Ele entregou o pacote ao cliente', 'ao cliente' é:",
+  "alternativas": [
+   "objeto direto",
+   "aposto",
+   "adjunto adnominal",
+   "sujeito",
+   "objeto indireto"
+  ],
+  "correta": 4,
+  "explicacao": "Entregar algo a alguém: objeto indireto."
+ },
+ {
+  "id": "q27648",
+  "materia": "Língua Portuguesa",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Na frase 'Maria, venha aqui', dita pelo supervisor, 'Maria' é:",
+  "alternativas": [
+   "aposto",
+   "predicativo",
+   "vocativo",
+   "objeto direto",
+   "sujeito"
+  ],
+  "correta": 2,
+  "explicacao": "Maria é o interlocutor chamado: vocativo."
+ },
+ {
+  "id": "q27649",
+  "materia": "Língua Portuguesa",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'O diretor, homem experiente, aprovou o plano', o trecho entre vírgulas é: Observe a imagem de apoio.",
+  "alternativas": [
+   "vocativo",
+   "objeto indireto",
+   "aposto",
+   "adjunto adverbial",
+   "sujeito"
+  ],
+  "correta": 2,
+  "explicacao": "Explica quem é o diretor: aposto.",
+  "imagem": "imagens/ADM-q27649.png"
+ },
+ {
+  "id": "q27650",
+  "materia": "Língua Portuguesa",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'Choveu muito na cidade', o sujeito é:",
+  "alternativas": [
+   "a cidade",
+   "inexistente",
+   "muito",
+   "composto",
+   "oculto determinado"
+  ],
+  "correta": 1,
+  "explicacao": "Chover, fenômeno da natureza, é impessoal."
+ },
+ {
+  "id": "q27651",
+  "materia": "Língua Portuguesa",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'Precisa-se de funcionários', a partícula 'se' indica:",
+  "alternativas": [
+   "ênfase",
+   "reflexividade",
+   "objeto direto",
+   "índice de indeterminação do sujeito",
+   "voz passiva analítica"
+  ],
+  "correta": 3,
+  "explicacao": "Com verbo transitivo indireto, se indetermina o sujeito."
+ },
+ {
+  "id": "q27652",
+  "materia": "Língua Portuguesa",
+  "assunto": "Sintaxe",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'Vendem-se selos na agência', o sujeito é: Observe a imagem de apoio.",
+  "alternativas": [
+   "Vendem",
+   "agência",
+   "se",
+   "selos",
+   "na agência"
+  ],
+  "correta": 3,
+  "explicacao": "Selos são vendidos: sujeito paciente.",
+  "imagem": "imagens/ADM-q27652.png"
+ },
+ {
+  "id": "q27653",
+  "materia": "Língua Portuguesa",
+  "assunto": "Pontuação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a frase sobre a carteira pontuada corretamente:",
+  "alternativas": [
+   "Maria a carteira, nova chegou cedo.",
+   "Maria, a carteira nova chegou cedo.",
+   "Maria, a carteira nova, chegou cedo.",
+   "Maria, a carteira nova chegou, cedo.",
+   "Maria a carteira nova, chegou cedo."
+  ],
+  "correta": 2,
+  "explicacao": "O aposto deve ficar entre vírgulas."
+ },
+ {
+  "id": "q27654",
+  "materia": "Língua Portuguesa",
+  "assunto": "Pontuação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Não se deve usar vírgula entre:",
+  "alternativas": [
+   "elementos de enumeração",
+   "vocativo e resto da frase",
+   "aposto e termo explicado",
+   "adjunto deslocado e oração",
+   "sujeito e verbo"
+  ],
+  "correta": 4,
+  "explicacao": "Não se separa sujeito do verbo por vírgula."
+ },
+ {
+  "id": "q27655",
+  "materia": "Língua Portuguesa",
+  "assunto": "Pontuação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em 'Ele comprou selos, envelopes e caixas', as vírgulas separam: Observe a imagem de apoio.",
+  "alternativas": [
+   "vocativos",
+   "apostos explicativos",
+   "orações subordinadas",
+   "sujeito e predicado",
+   "elementos de uma enumeração"
+  ],
+  "correta": 4,
+  "explicacao": "É uma enumeração de objetos.",
+  "imagem": "imagens/ADM-q27655.png"
+ },
+ {
+  "id": "q27656",
+  "materia": "Língua Portuguesa",
+  "assunto": "Pontuação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a frase correta quanto à crase (conclusão):",
+  "alternativas": [
+   "Quando, chegou o carteiro bateu à porta.",
+   "Quando chegou, o carteiro, bateu à porta.",
+   "Quando chegou o carteiro, bateu à porta.",
+   "Quando chegou o carteiro bateu, à porta.",
+   "Quando chegou, o carteiro bateu à porta."
+  ],
+  "correta": 4,
+  "explicacao": "Vírgula após oração adverbial deslocada."
+ },
+ {
+  "id": "q27657",
+  "materia": "Língua Portuguesa",
+  "assunto": "Pontuação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Os dois-pontos são usados, entre outros casos, para:",
+  "alternativas": [
+   "marcar acento",
+   "substituir o ponto final sempre",
+   "introduzir uma enumeração ou fala",
+   "separar sujeito e verbo",
+   "indicar plural"
+  ],
+  "correta": 2,
+  "explicacao": "Dois-pontos introduzem enumeração, fala ou explicação."
+ },
+ {
+  "id": "q27658",
+  "materia": "Língua Portuguesa",
+  "assunto": "Concordância",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a frase com concordância correta: Observe a imagem de apoio.",
+  "alternativas": [
+   "Fazem dois anos que ele trabalha aqui.",
+   "Fazem dois ano que ele trabalha aqui.",
+   "Faz dois anos que ele trabalha aqui.",
+   "Faz dois ano que ele trabalha aqui.",
+   "Fazem dois anos que eles trabalha aqui."
+  ],
+  "correta": 2,
+  "explicacao": "Fazer indicando tempo decorrido é impessoal: faz dois anos.",
+  "imagem": "imagens/ADM-q27658.png"
+ },
+ {
+  "id": "q27659",
+  "materia": "Língua Portuguesa",
+  "assunto": "Concordância",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a frase correta quanto à concordância (pacotes na agência):",
+  "alternativas": [
+   "Havia muitas pacotes na agência.",
+   "Havia muitos pacote na agência.",
+   "Haviam muitos pacotes na agência.",
+   "Haviam muito pacotes na agência.",
+   "Havia muitos pacotes na agência."
+  ],
+  "correta": 4,
+  "explicacao": "Haver com sentido de existir é impessoal."
+ },
+ {
+  "id": "q27660",
+  "materia": "Língua Portuguesa",
+  "assunto": "Concordância",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a frase correta quanto à concordância (funcionários elogiados):",
+  "alternativas": [
+   "Os funcionário e as funcionárias foram elogiados.",
+   "Os funcionários e as funcionárias foram elogiado.",
+   "Os funcionários e as funcionárias foram elogiados.",
+   "Os funcionários e as funcionárias foram elogiadas.",
+   "Os funcionários e as funcionárias foi elogiado."
+  ],
+  "correta": 2,
+  "explicacao": "Sujeito composto com gêneros distintos: masculino plural."
+ },
+ {
+  "id": "q27661",
+  "materia": "Língua Portuguesa",
+  "assunto": "Concordância",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a frase correta quanto à concordância (entrada de animais): Observe a imagem de apoio.",
+  "alternativas": [
+   "É proibida entrada de animais.",
+   "É proibidos entrada de animais.",
+   "É proibido entrada de animais.",
+   "É proibido a entrada de animais.",
+   "São proibido entrada de animais."
+  ],
+  "correta": 2,
+  "explicacao": "Sem artigo, usa-se proibido invariável; com artigo, proibida.",
+  "imagem": "imagens/ADM-q27661.png"
+ },
+ {
+  "id": "q27662",
+  "materia": "Língua Portuguesa",
+  "assunto": "Concordância",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a frase correta quanto à concordância (carteiro que faltou):",
+  "alternativas": [
+   "Mais de um carteiro faltaram.",
+   "Mais de uns carteiro faltou.",
+   "Mais de um carteiros faltaram.",
+   "Mais de um carteiros faltou.",
+   "Mais de um carteiro faltou."
+  ],
+  "correta": 4,
+  "explicacao": "Com mais de um, verbo no singular."
+ },
+ {
+  "id": "q27663",
+  "materia": "Língua Portuguesa",
+  "assunto": "Regência",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a frase com regência correta:",
+  "alternativas": [
+   "Ele assistiu pelo filme ontem.",
+   "Ele assistiu com o filme ontem.",
+   "Ele assistiu ao filme ontem.",
+   "Ele assistiu no filme ontem.",
+   "Ele assistiu o filme ontem."
+  ],
+  "correta": 2,
+  "explicacao": "Assistir (presenciar) pede a: assistiu ao filme."
+ },
+ {
+  "id": "q27664",
+  "materia": "Língua Portuguesa",
+  "assunto": "Regência",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a frase correta quanto à regência (preferência por café): Observe a imagem de apoio.",
+  "alternativas": [
+   "Prefiro café a chá.",
+   "Prefiro café do que chá.",
+   "Prefiro café que chá.",
+   "Prefiro mais café que chá.",
+   "Prefiro café ao invés chá."
+  ],
+  "correta": 0,
+  "explicacao": "Preferir pede a, sem mais/do que.",
+  "imagem": "imagens/ADM-q27664.png"
+ },
+ {
+  "id": "q27665",
+  "materia": "Língua Portuguesa",
+  "assunto": "Regência",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a frase correta quanto à regência (chegada à agência):",
+  "alternativas": [
+   "Ele chegou na agência cedo.",
+   "Ele chegou sob a agência cedo.",
+   "Ele chegou pela agência cedo.",
+   "Ele chegou à agência cedo.",
+   "Ele chegou com a agência cedo."
+  ],
+  "correta": 3,
+  "explicacao": "Chegar a lugar: chegou à agência."
+ },
+ {
+  "id": "q27666",
+  "materia": "Língua Portuguesa",
+  "assunto": "Regência",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assinale a frase correta quanto à regência (obediência às normas):",
+  "alternativas": [
+   "O funcionário obedeceu pelas normas.",
+   "O funcionário obedeceu as normas.",
+   "O funcionário obedeceu nas normas.",
+   "O funcionário obedeceu com as normas.",
+   "O funcionário obedeceu às normas."
+  ],
+  "correta": 4,
+  "explicacao": "Obedecer é transitivo indireto: às normas."
+ },
+ {
+  "id": "q27667",
+  "materia": "Língua Portuguesa",
+  "assunto": "Significação das palavras",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "As palavras 'casa' e 'lar' são, em muitos contextos: Observe a imagem de apoio.",
+  "alternativas": [
+   "antônimas",
+   "homônimas perfeitas",
+   "sinônimas",
+   "polissêmicas entre si",
+   "parônimas"
+  ],
+  "correta": 2,
+  "explicacao": "Podem ter sentido semelhante.",
+  "imagem": "imagens/ADM-q27667.png"
+ },
+ {
+  "id": "q27668",
+  "materia": "Língua Portuguesa",
+  "assunto": "Significação das palavras",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "'Comprido' e 'cumprido' são palavras:",
+  "alternativas": [
+   "antônimas",
+   "parônimas",
+   "idênticas",
+   "homógrafas",
+   "sinônimas"
+  ],
+  "correta": 1,
+  "explicacao": "Grafia e som parecidos, sentidos diferentes: parônimas."
+ },
+ {
+  "id": "q27669",
+  "materia": "Língua Portuguesa",
+  "assunto": "Redação oficial",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Na redação oficial, o texto deve ser, principalmente:",
+  "alternativas": [
+   "poético e subjetivo",
+   "claro, impessoal e objetivo",
+   "ambíguo e prolixo",
+   "coloquial e pessoal",
+   "informal e humorístico"
+  ],
+  "correta": 1,
+  "explicacao": "Redação oficial exige clareza, impessoalidade e objetividade."
+ },
+ {
+  "id": "q27670",
+  "materia": "Língua Portuguesa",
+  "assunto": "Redação oficial",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O fecho 'Atenciosamente' é usado em comunicações oficiais dirigidas a: Observe a imagem de apoio.",
+  "alternativas": [
+   "autoridades de mesma hierarquia ou inferior",
+   "somente a empresas privadas",
+   "destinatários desconhecidos em redes sociais",
+   "familiares",
+   "apenas ao Presidente da República"
+  ],
+  "correta": 0,
+  "explicacao": "Atenciosamente é para igual/inferior hierarquia; respeitosamente, para superior.",
+  "imagem": "imagens/ADM-q27670.png"
+ },
+ {
+  "id": "q27671",
+  "materia": "Matemática",
+  "assunto": "Múltiplos e divisores",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um carteiro organiza 48 cartas e 36 pacotes em grupos iguais, sem sobras, usando o maior número possível de itens por grupo. Quantos itens terá cada grupo?",
+  "alternativas": [
+   "24",
+   "144",
+   "14",
+   "10",
+   "12"
+  ],
+  "correta": 4,
+  "explicacao": "O maior divisor comum de 48 e 36 é 12."
+ },
+ {
+  "id": "q27672",
+  "materia": "Matemática",
+  "assunto": "Múltiplos e divisores",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um carteiro organiza 60 cartas e 45 pacotes em grupos iguais, sem sobras, usando o maior número possível de itens por grupo. Quantos itens terá cada grupo?",
+  "alternativas": [
+   "30",
+   "15",
+   "17",
+   "180",
+   "13"
+  ],
+  "correta": 1,
+  "explicacao": "O maior divisor comum de 60 e 45 é 15."
+ },
+ {
+  "id": "q27673",
+  "materia": "Matemática",
+  "assunto": "Múltiplos e divisores",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um carteiro organiza 72 cartas e 54 pacotes em grupos iguais, sem sobras, usando o maior número possível de itens por grupo. Quantos itens terá cada grupo? Observe a imagem de apoio.",
+  "alternativas": [
+   "216",
+   "18",
+   "36",
+   "16",
+   "20"
+  ],
+  "correta": 1,
+  "explicacao": "O maior divisor comum de 72 e 54 é 18.",
+  "imagem": "imagens/ADM-q27673.png"
+ },
+ {
+  "id": "q27674",
+  "materia": "Matemática",
+  "assunto": "Múltiplos e divisores",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um carteiro organiza 90 cartas e 60 pacotes em grupos iguais, sem sobras, usando o maior número possível de itens por grupo. Quantos itens terá cada grupo?",
+  "alternativas": [
+   "28",
+   "30",
+   "180",
+   "60",
+   "32"
+  ],
+  "correta": 1,
+  "explicacao": "O maior divisor comum de 90 e 60 é 30."
+ },
+ {
+  "id": "q27675",
+  "materia": "Matemática",
+  "assunto": "Múltiplos e divisores",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um carteiro organiza 84 cartas e 56 pacotes em grupos iguais, sem sobras, usando o maior número possível de itens por grupo. Quantos itens terá cada grupo?",
+  "alternativas": [
+   "30",
+   "168",
+   "26",
+   "28",
+   "56"
+  ],
+  "correta": 3,
+  "explicacao": "O maior divisor comum de 84 e 56 é 28."
+ },
+ {
+  "id": "q27676",
+  "materia": "Matemática",
+  "assunto": "Múltiplos e divisores",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um carteiro organiza 120 cartas e 80 pacotes em grupos iguais, sem sobras, usando o maior número possível de itens por grupo. Quantos itens terá cada grupo? Observe a imagem de apoio.",
+  "alternativas": [
+   "38",
+   "240",
+   "80",
+   "40",
+   "42"
+  ],
+  "correta": 3,
+  "explicacao": "O maior divisor comum de 120 e 80 é 40.",
+  "imagem": "imagens/ADM-q27676.png"
+ },
+ {
+  "id": "q27677",
+  "materia": "Matemática",
+  "assunto": "Frações e decimais",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "De 240 encomendas de um lote, 3/4 foram entregues pela manhã. Quantas encomendas foram entregues pela manhã?",
+  "alternativas": [
+   "60",
+   "200",
+   "190",
+   "180",
+   "170"
+  ],
+  "correta": 3,
+  "explicacao": "3/4 de 240 = 180."
+ },
+ {
+  "id": "q27678",
+  "materia": "Matemática",
+  "assunto": "Frações e decimais",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "De 350 encomendas de um lote, 2/5 foram entregues pela manhã. Quantas encomendas foram entregues pela manhã?",
+  "alternativas": [
+   "130",
+   "140",
+   "150",
+   "160",
+   "210"
+  ],
+  "correta": 1,
+  "explicacao": "2/5 de 350 = 140."
+ },
+ {
+  "id": "q27679",
+  "materia": "Matemática",
+  "assunto": "Frações e decimais",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "De 400 encomendas de um lote, 5/8 foram entregues pela manhã. Quantas encomendas foram entregues pela manhã? Observe a imagem de apoio.",
+  "alternativas": [
+   "240",
+   "250",
+   "150",
+   "260",
+   "270"
+  ],
+  "correta": 1,
+  "explicacao": "5/8 de 400 = 250.",
+  "imagem": "imagens/ADM-q27679.png"
+ },
+ {
+  "id": "q27680",
+  "materia": "Matemática",
+  "assunto": "Frações e decimais",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "De 600 encomendas de um lote, 7/10 foram entregues pela manhã. Quantas encomendas foram entregues pela manhã?",
+  "alternativas": [
+   "430",
+   "420",
+   "440",
+   "410",
+   "180"
+  ],
+  "correta": 1,
+  "explicacao": "7/10 de 600 = 420."
+ },
+ {
+  "id": "q27681",
+  "materia": "Matemática",
+  "assunto": "Frações e decimais",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "De 450 encomendas de um lote, 4/9 foram entregues pela manhã. Quantas encomendas foram entregues pela manhã?",
+  "alternativas": [
+   "250",
+   "210",
+   "190",
+   "200",
+   "220"
+  ],
+  "correta": 3,
+  "explicacao": "4/9 de 450 = 200."
+ },
+ {
+  "id": "q27682",
+  "materia": "Matemática",
+  "assunto": "Frações e decimais",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "De 720 encomendas de um lote, 5/6 foram entregues pela manhã. Quantas encomendas foram entregues pela manhã? Observe a imagem de apoio.",
+  "alternativas": [
+   "600",
+   "120",
+   "590",
+   "620",
+   "610"
+  ],
+  "correta": 0,
+  "explicacao": "5/6 de 720 = 600.",
+  "imagem": "imagens/ADM-q27682.png"
+ },
+ {
+  "id": "q27683",
+  "materia": "Matemática",
+  "assunto": "Razão e proporção",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Se 3 carteiros entregam 50 encomendas em um dia, mantendo o mesmo ritmo, quantas encomendas 120 carteiros entregam em um dia?",
+  "alternativas": [
+   "2050",
+   "2000",
+   "1950",
+   "2010",
+   "1990"
+  ],
+  "correta": 1,
+  "explicacao": "Proporção direta: 50×40 = 2000."
+ },
+ {
+  "id": "q27684",
+  "materia": "Matemática",
+  "assunto": "Razão e proporção",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Se 2 carteiros entregam 70 encomendas em um dia, mantendo o mesmo ritmo, quantas encomendas 70 carteiros entregam em um dia?",
+  "alternativas": [
+   "2520",
+   "2460",
+   "2450",
+   "2380",
+   "2440"
+  ],
+  "correta": 2,
+  "explicacao": "Proporção direta: 70×35 = 2450."
+ },
+ {
+  "id": "q27685",
+  "materia": "Matemática",
+  "assunto": "Razão e proporção",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Se 4 carteiros entregam 90 encomendas em um dia, mantendo o mesmo ritmo, quantas encomendas 288 carteiros entregam em um dia? Observe a imagem de apoio.",
+  "alternativas": [
+   "6570",
+   "6390",
+   "6470",
+   "6490",
+   "6480"
+  ],
+  "correta": 4,
+  "explicacao": "Proporção direta: 90×72 = 6480.",
+  "imagem": "imagens/ADM-q27685.png"
+ },
+ {
+  "id": "q27686",
+  "materia": "Matemática",
+  "assunto": "Razão e proporção",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Se 5 carteiros entregam 80 encomendas em um dia, mantendo o mesmo ritmo, quantas encomendas 300 carteiros entregam em um dia?",
+  "alternativas": [
+   "4880",
+   "4720",
+   "4790",
+   "4800",
+   "4810"
+  ],
+  "correta": 3,
+  "explicacao": "Proporção direta: 80×60 = 4800."
+ },
+ {
+  "id": "q27687",
+  "materia": "Matemática",
+  "assunto": "Razão e proporção",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Se 6 carteiros entregam 110 encomendas em um dia, mantendo o mesmo ritmo, quantas encomendas 540 carteiros entregam em um dia?",
+  "alternativas": [
+   "9900",
+   "9910",
+   "10010",
+   "9790",
+   "9890"
+  ],
+  "correta": 0,
+  "explicacao": "Proporção direta: 110×90 = 9900."
+ },
+ {
+  "id": "q27688",
+  "materia": "Matemática",
+  "assunto": "Razão e proporção",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Se 7 carteiros entregam 120 encomendas em um dia, mantendo o mesmo ritmo, quantas encomendas 588 carteiros entregam em um dia? Observe a imagem de apoio.",
+  "alternativas": [
+   "10200",
+   "10080",
+   "10070",
+   "10090",
+   "9960"
+  ],
+  "correta": 1,
+  "explicacao": "Proporção direta: 120×84 = 10080.",
+  "imagem": "imagens/ADM-q27688.png"
+ },
+ {
+  "id": "q27689",
+  "materia": "Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma agência atendeu 200 clientes em um dia; 15% deles enviaram encomendas. Quantos clientes enviaram encomendas?",
+  "alternativas": [
+   "60",
+   "30",
+   "170",
+   "25",
+   "35"
+  ],
+  "correta": 1,
+  "explicacao": "15% de 200 = 30."
+ },
+ {
+  "id": "q27690",
+  "materia": "Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma agência atendeu 350 clientes em um dia; 20% deles enviaram encomendas. Quantos clientes enviaram encomendas?",
+  "alternativas": [
+   "280",
+   "65",
+   "70",
+   "140",
+   "75"
+  ],
+  "correta": 2,
+  "explicacao": "20% de 350 = 70."
+ },
+ {
+  "id": "q27691",
+  "materia": "Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma agência atendeu 480 clientes em um dia; 25% deles enviaram encomendas. Quantos clientes enviaram encomendas? Observe a imagem de apoio.",
+  "alternativas": [
+   "240",
+   "125",
+   "115",
+   "360",
+   "120"
+  ],
+  "correta": 4,
+  "explicacao": "25% de 480 = 120.",
+  "imagem": "imagens/ADM-q27691.png"
+ },
+ {
+  "id": "q27692",
+  "materia": "Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma agência atendeu 600 clientes em um dia; 12% deles enviaram encomendas. Quantos clientes enviaram encomendas?",
+  "alternativas": [
+   "528",
+   "72",
+   "77",
+   "144",
+   "67"
+  ],
+  "correta": 1,
+  "explicacao": "12% de 600 = 72."
+ },
+ {
+  "id": "q27693",
+  "materia": "Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma agência atendeu 750 clientes em um dia; 8% deles enviaram encomendas. Quantos clientes enviaram encomendas?",
+  "alternativas": [
+   "65",
+   "690",
+   "120",
+   "55",
+   "60"
+  ],
+  "correta": 4,
+  "explicacao": "8% de 750 = 60."
+ },
+ {
+  "id": "q27694",
+  "materia": "Matemática",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma agência atendeu 900 clientes em um dia; 30% deles enviaram encomendas. Quantos clientes enviaram encomendas? Observe a imagem de apoio.",
+  "alternativas": [
+   "265",
+   "540",
+   "275",
+   "630",
+   "270"
+  ],
+  "correta": 4,
+  "explicacao": "30% de 900 = 270.",
+  "imagem": "imagens/ADM-q27694.png"
+ },
+ {
+  "id": "q27695",
+  "materia": "Matemática",
+  "assunto": "Juros simples",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um capital de R$ 1000,00 é aplicado a juros simples de 2% ao mês por 6 meses. Qual é o juro obtido?",
+  "alternativas": [
+   "R$ 120,00",
+   "R$ 170,00",
+   "R$ 240,00",
+   "R$ 80,00",
+   "R$ 1120,00"
+  ],
+  "correta": 0,
+  "explicacao": "J = 1000×2%×6 = R$ 120,00."
+ },
+ {
+  "id": "q27696",
+  "materia": "Matemática",
+  "assunto": "Juros simples",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um capital de R$ 1500,00 é aplicado a juros simples de 1,5% ao mês por 8 meses. Qual é o juro obtido?",
+  "alternativas": [
+   "R$ 180,00",
+   "R$ 230,00",
+   "R$ 360,00",
+   "R$ 1680,00",
+   "R$ 140,00"
+  ],
+  "correta": 0,
+  "explicacao": "J = 1500×1,5%×8 = R$ 180,00."
+ },
+ {
+  "id": "q27697",
+  "materia": "Matemática",
+  "assunto": "Juros simples",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um capital de R$ 2000,00 é aplicado a juros simples de 3% ao mês por 4 meses. Qual é o juro obtido? Observe a imagem de apoio.",
+  "alternativas": [
+   "R$ 2240,00",
+   "R$ 290,00",
+   "R$ 240,00",
+   "R$ 200,00",
+   "R$ 480,00"
+  ],
+  "correta": 2,
+  "explicacao": "J = 2000×3%×4 = R$ 240,00.",
+  "imagem": "imagens/ADM-q27697.png"
+ },
+ {
+  "id": "q27698",
+  "materia": "Matemática",
+  "assunto": "Juros simples",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um capital de R$ 800,00 é aplicado a juros simples de 2,5% ao mês por 10 meses. Qual é o juro obtido?",
+  "alternativas": [
+   "R$ 1000,00",
+   "R$ 400,00",
+   "R$ 160,00",
+   "R$ 200,00",
+   "R$ 250,00"
+  ],
+  "correta": 3,
+  "explicacao": "J = 800×2,5%×10 = R$ 200,00."
+ },
+ {
+  "id": "q27699",
+  "materia": "Matemática",
+  "assunto": "Juros simples",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um capital de R$ 1200,00 é aplicado a juros simples de 1% ao mês por 12 meses. Qual é o juro obtido?",
+  "alternativas": [
+   "R$ 144,00",
+   "R$ 288,00",
+   "R$ 1344,00",
+   "R$ 194,00",
+   "R$ 104,00"
+  ],
+  "correta": 0,
+  "explicacao": "J = 1200×1%×12 = R$ 144,00."
+ },
+ {
+  "id": "q27700",
+  "materia": "Matemática",
+  "assunto": "Juros simples",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um capital de R$ 2500,00 é aplicado a juros simples de 2% ao mês por 5 meses. Qual é o juro obtido? Observe a imagem de apoio.",
+  "alternativas": [
+   "R$ 300,00",
+   "R$ 2750,00",
+   "R$ 210,00",
+   "R$ 250,00",
+   "R$ 500,00"
+  ],
+  "correta": 3,
+  "explicacao": "J = 2500×2%×5 = R$ 250,00.",
+  "imagem": "imagens/ADM-q27700.png"
+ },
+ {
+  "id": "q27701",
+  "materia": "Matemática",
+  "assunto": "Medidas",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Quantos metros há em 3,5 km?",
+  "alternativas": [
+   "350",
+   "35000",
+   "3500",
+   "3050",
+   "35"
+  ],
+  "correta": 2,
+  "explicacao": "3,5×1000 = 3500 m."
+ },
+ {
+  "id": "q27702",
+  "materia": "Matemática",
+  "assunto": "Medidas",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma caixa pesa 2,4 kg. Quantos gramas ela pesa?",
+  "alternativas": [
+   "240",
+   "2400",
+   "2040",
+   "24000",
+   "24"
+  ],
+  "correta": 1,
+  "explicacao": "2,4×1000 = 2400 g."
+ },
+ {
+  "id": "q27703",
+  "materia": "Matemática",
+  "assunto": "Medidas",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um trajeto de 1h45min corresponde a quantos minutos? Observe a imagem de apoio.",
+  "alternativas": [
+   "95",
+   "85",
+   "145",
+   "105",
+   "115"
+  ],
+  "correta": 3,
+  "explicacao": "60+45 = 105 min.",
+  "imagem": "imagens/ADM-q27703.png"
+ },
+ {
+  "id": "q27704",
+  "materia": "Matemática",
+  "assunto": "Medidas",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Quantos centímetros há em 1,75 m?",
+  "alternativas": [
+   "17,5",
+   "1075",
+   "175",
+   "75",
+   "1750"
+  ],
+  "correta": 2,
+  "explicacao": "1,75×100 = 175 cm."
+ },
+ {
+  "id": "q27705",
+  "materia": "Matemática",
+  "assunto": "Medidas",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um tanque tem 0,8 litro de água. Quantos mililitros são?",
+  "alternativas": [
+   "80",
+   "1800",
+   "8000",
+   "800",
+   "8"
+  ],
+  "correta": 3,
+  "explicacao": "0,8×1000 = 800 mL."
+ },
+ {
+  "id": "q27706",
+  "materia": "Matemática",
+  "assunto": "Medidas",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma rota tem 12 km e já foram percorridos 7.500 m. Quantos metros faltam? Observe a imagem de apoio.",
+  "alternativas": [
+   "5500",
+   "19500",
+   "3500",
+   "4500",
+   "450"
+  ],
+  "correta": 3,
+  "explicacao": "12000−7500 = 4500 m.",
+  "imagem": "imagens/ADM-q27706.png"
+ },
+ {
+  "id": "q27707",
+  "materia": "Matemática",
+  "assunto": "Geometria básica",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um envelope quadrado tem lado de 6 cm. Qual é a sua área, em cm²?",
+  "alternativas": [
+   "49",
+   "24",
+   "36",
+   "42",
+   "12"
+  ],
+  "correta": 2,
+  "explicacao": "Área do quadrado: 6² = 36 cm²."
+ },
+ {
+  "id": "q27708",
+  "materia": "Matemática",
+  "assunto": "Geometria básica",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um envelope quadrado tem lado de 8 cm. Qual é a sua área, em cm²?",
+  "alternativas": [
+   "72",
+   "16",
+   "64",
+   "81",
+   "32"
+  ],
+  "correta": 2,
+  "explicacao": "Área do quadrado: 8² = 64 cm²."
+ },
+ {
+  "id": "q27709",
+  "materia": "Matemática",
+  "assunto": "Geometria básica",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um envelope quadrado tem lado de 9 cm. Qual é a sua área, em cm²? Observe a imagem de apoio.",
+  "alternativas": [
+   "36",
+   "18",
+   "100",
+   "90",
+   "81"
+  ],
+  "correta": 4,
+  "explicacao": "Área do quadrado: 9² = 81 cm².",
+  "imagem": "imagens/ADM-q27709.png"
+ },
+ {
+  "id": "q27710",
+  "materia": "Matemática",
+  "assunto": "Geometria básica",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um envelope quadrado tem lado de 12 cm. Qual é a sua área, em cm²?",
+  "alternativas": [
+   "48",
+   "169",
+   "144",
+   "156",
+   "24"
+  ],
+  "correta": 2,
+  "explicacao": "Área do quadrado: 12² = 144 cm²."
+ },
+ {
+  "id": "q27711",
+  "materia": "Matemática",
+  "assunto": "Geometria básica",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um envelope quadrado tem lado de 15 cm. Qual é a sua área, em cm²?",
+  "alternativas": [
+   "60",
+   "30",
+   "240",
+   "256",
+   "225"
+  ],
+  "correta": 4,
+  "explicacao": "Área do quadrado: 15² = 225 cm²."
+ },
+ {
+  "id": "q27712",
+  "materia": "Matemática",
+  "assunto": "Geometria básica",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um envelope quadrado tem lado de 20 cm. Qual é a sua área, em cm²? Observe a imagem de apoio.",
+  "alternativas": [
+   "420",
+   "40",
+   "400",
+   "80",
+   "441"
+  ],
+  "correta": 2,
+  "explicacao": "Área do quadrado: 20² = 400 cm².",
+  "imagem": "imagens/ADM-q27712.png"
+ },
+ {
+  "id": "q27713",
+  "materia": "Matemática",
+  "assunto": "Gráficos e média",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em quatro dias, uma agência registrou 10, 20, 30 e 40 atendimentos. Qual foi a média diária de atendimentos?",
+  "alternativas": [
+   "27",
+   "30",
+   "100",
+   "23",
+   "25"
+  ],
+  "correta": 4,
+  "explicacao": "Soma 100 ÷ 4 = 25."
+ },
+ {
+  "id": "q27714",
+  "materia": "Matemática",
+  "assunto": "Gráficos e média",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em quatro dias, uma agência registrou 12, 18, 24 e 30 atendimentos. Qual foi a média diária de atendimentos?",
+  "alternativas": [
+   "84",
+   "26",
+   "21",
+   "23",
+   "19"
+  ],
+  "correta": 2,
+  "explicacao": "Soma 84 ÷ 4 = 21."
+ },
+ {
+  "id": "q27715",
+  "materia": "Matemática",
+  "assunto": "Gráficos e média",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em quatro dias, uma agência registrou 15, 25, 35 e 45 atendimentos. Qual foi a média diária de atendimentos? Observe a imagem de apoio.",
+  "alternativas": [
+   "32",
+   "120",
+   "28",
+   "35",
+   "30"
+  ],
+  "correta": 4,
+  "explicacao": "Soma 120 ÷ 4 = 30.",
+  "imagem": "imagens/ADM-q27715.png"
+ },
+ {
+  "id": "q27716",
+  "materia": "Matemática",
+  "assunto": "Gráficos e média",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em quatro dias, uma agência registrou 8, 16, 24 e 32 atendimentos. Qual foi a média diária de atendimentos?",
+  "alternativas": [
+   "18",
+   "25",
+   "20",
+   "80",
+   "22"
+  ],
+  "correta": 2,
+  "explicacao": "Soma 80 ÷ 4 = 20."
+ },
+ {
+  "id": "q27717",
+  "materia": "Matemática",
+  "assunto": "Gráficos e média",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em quatro dias, uma agência registrou 20, 30, 40 e 50 atendimentos. Qual foi a média diária de atendimentos?",
+  "alternativas": [
+   "37",
+   "33",
+   "35",
+   "40",
+   "140"
+  ],
+  "correta": 2,
+  "explicacao": "Soma 140 ÷ 4 = 35."
+ },
+ {
+  "id": "q27718",
+  "materia": "Matemática",
+  "assunto": "Gráficos e média",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em quatro dias, uma agência registrou 14, 21, 28 e 35 atendimentos. Qual foi a média diária de atendimentos? Observe a imagem de apoio.",
+  "alternativas": [
+   "98",
+   "22",
+   "24",
+   "26",
+   "29"
+  ],
+  "correta": 2,
+  "explicacao": "Soma 98 ÷ 4 = 24.",
+  "imagem": "imagens/ADM-q27718.png"
+ },
+ {
+  "id": "q27719",
+  "materia": "Matemática",
+  "assunto": "Números inteiros",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma agência recebeu 125 pacotes pela manhã e 48 à tarde; 37 foram despachados. Quantos pacotes restaram?",
+  "alternativas": [
+   "114",
+   "146",
+   "136",
+   "156",
+   "126"
+  ],
+  "correta": 2,
+  "explicacao": "125+48−37 = 136."
+ },
+ {
+  "id": "q27720",
+  "materia": "Matemática",
+  "assunto": "Números inteiros",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma agência recebeu 240 pacotes pela manhã e 96 à tarde; 58 foram despachados. Quantos pacotes restaram?",
+  "alternativas": [
+   "298",
+   "202",
+   "288",
+   "278",
+   "268"
+  ],
+  "correta": 3,
+  "explicacao": "240+96−58 = 278."
+ },
+ {
+  "id": "q27721",
+  "materia": "Matemática",
+  "assunto": "Números inteiros",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma agência recebeu 315 pacotes pela manhã e 127 à tarde; 84 foram despachados. Quantos pacotes restaram? Observe a imagem de apoio.",
+  "alternativas": [
+   "348",
+   "378",
+   "368",
+   "272",
+   "358"
+  ],
+  "correta": 4,
+  "explicacao": "315+127−84 = 358.",
+  "imagem": "imagens/ADM-q27721.png"
+ },
+ {
+  "id": "q27722",
+  "materia": "Matemática",
+  "assunto": "Números inteiros",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma agência recebeu 420 pacotes pela manhã e 185 à tarde; 96 foram despachados. Quantos pacotes restaram?",
+  "alternativas": [
+   "519",
+   "331",
+   "499",
+   "529",
+   "509"
+  ],
+  "correta": 4,
+  "explicacao": "420+185−96 = 509."
+ },
+ {
+  "id": "q27723",
+  "materia": "Matemática",
+  "assunto": "Números inteiros",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma agência recebeu 560 pacotes pela manhã e 238 à tarde; 122 foram despachados. Quantos pacotes restaram?",
+  "alternativas": [
+   "666",
+   "676",
+   "696",
+   "444",
+   "686"
+  ],
+  "correta": 1,
+  "explicacao": "560+238−122 = 676."
+ },
+ {
+  "id": "q27724",
+  "materia": "Matemática",
+  "assunto": "Números inteiros",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma agência recebeu 730 pacotes pela manhã e 315 à tarde; 167 foram despachados. Quantos pacotes restaram? Observe a imagem de apoio.",
+  "alternativas": [
+   "898",
+   "868",
+   "582",
+   "878",
+   "888"
+  ],
+  "correta": 3,
+  "explicacao": "730+315−167 = 878.",
+  "imagem": "imagens/ADM-q27724.png"
+ },
+ {
+  "id": "q27725",
+  "materia": "Matemática",
+  "assunto": "Razão e proporção",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um veículo percorre 60 km em 2 horas, com velocidade constante. Quantos quilômetros percorrerá em 5 horas?",
+  "alternativas": [
+   "160",
+   "120",
+   "65",
+   "150",
+   "180"
+  ],
+  "correta": 3,
+  "explicacao": "Velocidade 30 km/h; em 5 h, 150 km."
+ },
+ {
+  "id": "q27726",
+  "materia": "Matemática",
+  "assunto": "Razão e proporção",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um veículo percorre 90 km em 3 horas, com velocidade constante. Quantos quilômetros percorrerá em 7 horas?",
+  "alternativas": [
+   "210",
+   "97",
+   "220",
+   "180",
+   "240"
+  ],
+  "correta": 0,
+  "explicacao": "Velocidade 30 km/h; em 7 h, 210 km."
+ },
+ {
+  "id": "q27727",
+  "materia": "Matemática",
+  "assunto": "Razão e proporção",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um veículo percorre 120 km em 4 horas, com velocidade constante. Quantos quilômetros percorrerá em 6 horas? Observe a imagem de apoio.",
+  "alternativas": [
+   "180",
+   "126",
+   "210",
+   "190",
+   "150"
+  ],
+  "correta": 0,
+  "explicacao": "Velocidade 30 km/h; em 6 h, 180 km.",
+  "imagem": "imagens/ADM-q27727.png"
+ },
+ {
+  "id": "q27728",
+  "materia": "Matemática",
+  "assunto": "Razão e proporção",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um veículo percorre 150 km em 5 horas, com velocidade constante. Quantos quilômetros percorrerá em 8 horas?",
+  "alternativas": [
+   "158",
+   "270",
+   "210",
+   "240",
+   "250"
+  ],
+  "correta": 3,
+  "explicacao": "Velocidade 30 km/h; em 8 h, 240 km."
+ },
+ {
+  "id": "q27729",
+  "materia": "Matemática",
+  "assunto": "Razão e proporção",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um veículo percorre 80 km em 2 horas, com velocidade constante. Quantos quilômetros percorrerá em 9 horas?",
+  "alternativas": [
+   "360",
+   "400",
+   "320",
+   "370",
+   "89"
+  ],
+  "correta": 0,
+  "explicacao": "Velocidade 40 km/h; em 9 h, 360 km."
+ },
+ {
+  "id": "q27730",
+  "materia": "Matemática",
+  "assunto": "Razão e proporção",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um veículo percorre 200 km em 5 horas, com velocidade constante. Quantos quilômetros percorrerá em 10 horas? Observe a imagem de apoio.",
+  "alternativas": [
+   "210",
+   "360",
+   "410",
+   "400",
+   "440"
+  ],
+  "correta": 3,
+  "explicacao": "Velocidade 40 km/h; em 10 h, 400 km.",
+  "imagem": "imagens/ADM-q27730.png"
+ },
+ {
+  "id": "q27731",
+  "materia": "Noções de Informática",
+  "assunto": "Internet e navegação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O que significa a sigla URL?",
+  "alternativas": [
+   "Nome de um antivírus",
+   "Endereço de um recurso na internet",
+   "Senha de rede",
+   "Formato de imagem",
+   "Tipo de impressora"
+  ],
+  "correta": 1,
+  "explicacao": "URL é o endereço de páginas e recursos na web."
+ },
+ {
+  "id": "q27732",
+  "materia": "Noções de Informática",
+  "assunto": "Internet e navegação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em um navegador, o atalho Ctrl+T geralmente serve para:",
+  "alternativas": [
+   "salvar a página",
+   "abrir uma nova guia",
+   "imprimir a página",
+   "fechar o navegador",
+   "apagar o histórico"
+  ],
+  "correta": 1,
+  "explicacao": "Ctrl+T abre nova aba/guia."
+ },
+ {
+  "id": "q27733",
+  "materia": "Noções de Informática",
+  "assunto": "Internet e navegação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O protocolo HTTPS indica que a conexão é: Observe a imagem de apoio.",
+  "alternativas": [
+   "sem senha",
+   "mais lenta sempre",
+   "apenas para e-mail",
+   "offline",
+   "criptografada"
+  ],
+  "correta": 4,
+  "explicacao": "HTTPS usa criptografia TLS.",
+  "imagem": "imagens/ADM-q27733.png"
+ },
+ {
+  "id": "q27734",
+  "materia": "Noções de Informática",
+  "assunto": "Internet e navegação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Para pesquisar uma frase exata em um buscador, usa-se geralmente:",
+  "alternativas": [
+   "asterisco no fim",
+   "a frase entre aspas",
+   "dois pontos no início",
+   "a frase em maiúsculas",
+   "a frase sem espaços"
+  ],
+  "correta": 1,
+  "explicacao": "Aspas buscam a expressão exata."
+ },
+ {
+  "id": "q27735",
+  "materia": "Noções de Informática",
+  "assunto": "Internet e navegação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O que é um cookie no contexto da web?",
+  "alternativas": [
+   "Uma senha forte",
+   "Um tipo de cabo",
+   "Um programa de edição",
+   "Pequeno arquivo de dados salvo pelo site no navegador",
+   "Um vírus de computador"
+  ],
+  "correta": 3,
+  "explicacao": "Cookies guardam preferências e sessões."
+ },
+ {
+  "id": "q27736",
+  "materia": "Noções de Informática",
+  "assunto": "Internet e navegação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A função 'histórico' do navegador permite: Observe a imagem de apoio.",
+  "alternativas": [
+   "ver páginas visitadas anteriormente",
+   "aumentar a memória RAM",
+   "criar uma planilha",
+   "trocar o sistema operacional",
+   "apagar arquivos do disco"
+  ],
+  "correta": 0,
+  "explicacao": "Histórico lista páginas visitadas.",
+  "imagem": "imagens/ADM-q27736.png"
+ },
+ {
+  "id": "q27737",
+  "materia": "Noções de Informática",
+  "assunto": "Internet e navegação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Download significa:",
+  "alternativas": [
+   "formatar o disco",
+   "enviar arquivo para a nuvem",
+   "apagar um arquivo",
+   "imprimir um documento",
+   "baixar um arquivo para o computador"
+  ],
+  "correta": 4,
+  "explicacao": "Download é baixar/receber arquivo."
+ },
+ {
+  "id": "q27738",
+  "materia": "Noções de Informática",
+  "assunto": "Internet e navegação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Upload significa:",
+  "alternativas": [
+   "baixar um arquivo",
+   "abrir uma guia",
+   "desligar o computador",
+   "enviar um arquivo do computador para outro sistema",
+   "limpar a lixeira"
+  ],
+  "correta": 3,
+  "explicacao": "Upload é enviar arquivo."
+ },
+ {
+  "id": "q27739",
+  "materia": "Noções de Informática",
+  "assunto": "Correio eletrônico",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em um e-mail, o campo 'Cc' serve para: Observe a imagem de apoio.",
+  "alternativas": [
+   "enviar cópia a outros destinatários",
+   "ocultar o remetente",
+   "definir a senha",
+   "criptografar a mensagem",
+   "anexar arquivos"
+  ],
+  "correta": 0,
+  "explicacao": "Cc é cópia para outros destinatários.",
+  "imagem": "imagens/ADM-q27739.png"
+ },
+ {
+  "id": "q27740",
+  "materia": "Noções de Informática",
+  "assunto": "Correio eletrônico",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O campo 'Cco' (cópia oculta) tem como característica:",
+  "alternativas": [
+   "apagar o e-mail após leitura",
+   "enviar sem assunto",
+   "os demais destinatários não veem quem recebeu em cópia oculta",
+   "traduzir a mensagem",
+   "aumentar o tamanho do anexo"
+  ],
+  "correta": 2,
+  "explicacao": "Cco oculta os destinatários em cópia."
+ },
+ {
+  "id": "q27741",
+  "materia": "Noções de Informática",
+  "assunto": "Correio eletrônico",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um anexo de e-mail é:",
+  "alternativas": [
+   "o assunto da mensagem",
+   "o endereço do destinatário",
+   "a assinatura do remetente",
+   "um vírus obrigatório",
+   "um arquivo enviado junto com a mensagem"
+  ],
+  "correta": 4,
+  "explicacao": "Anexo é arquivo junto ao e-mail."
+ },
+ {
+  "id": "q27742",
+  "materia": "Noções de Informática",
+  "assunto": "Correio eletrônico",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Phishing é uma fraude que busca: Observe a imagem de apoio.",
+  "alternativas": [
+   "acelerar a internet",
+   "organizar a caixa de entrada",
+   "fazer backup automático",
+   "atualizar o antivírus",
+   "obter dados pessoais por mensagens ou sites falsos"
+  ],
+  "correta": 4,
+  "explicacao": "Phishing tenta roubar dados com engano.",
+  "imagem": "imagens/ADM-q27742.png"
+ },
+ {
+  "id": "q27743",
+  "materia": "Noções de Informática",
+  "assunto": "Correio eletrônico",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Spam é:",
+  "alternativas": [
+   "arquivo de texto",
+   "mensagem eletrônica indesejada, geralmente em massa",
+   "atalho de teclado",
+   "programa antivírus",
+   "e-mail importante do chefe"
+  ],
+  "correta": 1,
+  "explicacao": "Spam é mensagem indesejada em massa."
+ },
+ {
+  "id": "q27744",
+  "materia": "Noções de Informática",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A principal função de um antivírus é:",
+  "alternativas": [
+   "criar documentos",
+   "detectar e remover programas maliciosos",
+   "formatar o computador",
+   "gerenciar senhas do banco",
+   "aumentar a velocidade da internet"
+  ],
+  "correta": 1,
+  "explicacao": "Antivírus combate malware."
+ },
+ {
+  "id": "q27745",
+  "materia": "Noções de Informática",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um firewall serve para: Observe a imagem de apoio.",
+  "alternativas": [
+   "editar imagens",
+   "fazer cópias de segurança",
+   "controlar o tráfego de rede conforme regras de segurança",
+   "aumentar o brilho da tela",
+   "compactar arquivos"
+  ],
+  "correta": 2,
+  "explicacao": "Firewall filtra tráfego de rede.",
+  "imagem": "imagens/ADM-q27745.png"
+ },
+ {
+  "id": "q27746",
+  "materia": "Noções de Informática",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma senha forte deve conter:",
+  "alternativas": [
+   "sequências como 123456",
+   "a palavra senha",
+   "combinação longa de letras, números e símbolos",
+   "o próprio nome",
+   "apenas a data de nascimento"
+  ],
+  "correta": 2,
+  "explicacao": "Senhas longas e variadas são mais fortes."
+ },
+ {
+  "id": "q27747",
+  "materia": "Noções de Informática",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A autenticação em dois fatores aumenta a segurança porque:",
+  "alternativas": [
+   "impede o uso do computador",
+   "torna o e-mail público",
+   "elimina a senha",
+   "exige uma segunda verificação além da senha",
+   "dispensa o antivírus"
+  ],
+  "correta": 3,
+  "explicacao": "Dois fatores exigem verificação adicional."
+ },
+ {
+  "id": "q27748",
+  "materia": "Noções de Informática",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Backup é: Observe a imagem de apoio.",
+  "alternativas": [
+   "atalho para imprimir",
+   "cópia de segurança dos dados",
+   "tipo de vírus",
+   "atualização do navegador",
+   "exclusão definitiva de arquivos"
+  ],
+  "correta": 1,
+  "explicacao": "Backup é cópia para recuperação.",
+  "imagem": "imagens/ADM-q27748.png"
+ },
+ {
+  "id": "q27749",
+  "materia": "Noções de Informática",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um malware é:",
+  "alternativas": [
+   "formato de documento",
+   "hardware de rede",
+   "programa de planilha",
+   "navegador de internet",
+   "software malicioso"
+  ],
+  "correta": 4,
+  "explicacao": "Malware é software com intenção maliciosa."
+ },
+ {
+  "id": "q27750",
+  "materia": "Noções de Informática",
+  "assunto": "Sistema operacional e software",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Qual dos itens é um sistema operacional?",
+  "alternativas": [
+   "Adobe Reader",
+   "Windows",
+   "Microsoft Word",
+   "WhatsApp",
+   "Google Chrome"
+  ],
+  "correta": 1,
+  "explicacao": "Windows é sistema operacional."
+ },
+ {
+  "id": "q27751",
+  "materia": "Noções de Informática",
+  "assunto": "Sistema operacional e software",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Hardware refere-se a: Observe a imagem de apoio.",
+  "alternativas": [
+   "parte física do computador",
+   "senhas de acesso",
+   "páginas da internet",
+   "arquivos de texto",
+   "programas instalados"
+  ],
+  "correta": 0,
+  "explicacao": "Hardware é a parte física.",
+  "imagem": "imagens/ADM-q27751.png"
+ },
+ {
+  "id": "q27752",
+  "materia": "Noções de Informática",
+  "assunto": "Sistema operacional e software",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Software refere-se a:",
+  "alternativas": [
+   "fonte de alimentação",
+   "peças do computador",
+   "cabos e conectores",
+   "monitor e teclado",
+   "programas e aplicativos"
+  ],
+  "correta": 4,
+  "explicacao": "Software são os programas."
+ },
+ {
+  "id": "q27753",
+  "materia": "Noções de Informática",
+  "assunto": "Sistema operacional e software",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A memória RAM é usada principalmente para:",
+  "alternativas": [
+   "conectar à internet",
+   "resfriar o processador",
+   "guardar arquivos permanentemente",
+   "imprimir documentos",
+   "armazenar dados temporários em uso"
+  ],
+  "correta": 4,
+  "explicacao": "RAM é memória temporária de trabalho."
+ },
+ {
+  "id": "q27754",
+  "materia": "Noções de Informática",
+  "assunto": "Sistema operacional e software",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um pendrive é um dispositivo de: Observe a imagem de apoio.",
+  "alternativas": [
+   "armazenamento removível",
+   "impressão",
+   "rede sem fio apenas",
+   "entrada de vídeo",
+   "processamento"
+  ],
+  "correta": 0,
+  "explicacao": "Pendrive armazena arquivos.",
+  "imagem": "imagens/ADM-q27754.png"
+ },
+ {
+  "id": "q27755",
+  "materia": "Noções de Informática",
+  "assunto": "Sistema operacional e software",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A extensão .pdf indica geralmente um arquivo de:",
+  "alternativas": [
+   "planilha",
+   "documento",
+   "áudio",
+   "imagem fotográfica",
+   "programa executável"
+  ],
+  "correta": 1,
+  "explicacao": "PDF é formato de documento."
+ },
+ {
+  "id": "q27756",
+  "materia": "Noções de Informática",
+  "assunto": "Sistema operacional e software",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A extensão .xlsx está associada a:",
+  "alternativas": [
+   "imagem",
+   "arquivo de áudio",
+   "documento de texto",
+   "planilha do Excel",
+   "apresentação de slides"
+  ],
+  "correta": 3,
+  "explicacao": "XLSX é planilha do Excel."
+ },
+ {
+  "id": "q27757",
+  "materia": "Noções de Informática",
+  "assunto": "Sistema operacional e software",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A extensão .docx está associada a: Observe a imagem de apoio.",
+  "alternativas": [
+   "documento do Word",
+   "planilha",
+   "banco de dados",
+   "arquivo compactado",
+   "apresentação"
+  ],
+  "correta": 0,
+  "explicacao": "DOCX é documento do Word.",
+  "imagem": "imagens/ADM-q27757.png"
+ },
+ {
+  "id": "q27758",
+  "materia": "Noções de Informática",
+  "assunto": "Editores e Office",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "No Word, Ctrl+B geralmente aplica:",
+  "alternativas": [
+   "quebra de página",
+   "alinhamento central",
+   "sublinhado",
+   "negrito",
+   "itálico"
+  ],
+  "correta": 3,
+  "explicacao": "Ctrl+B = negrito (bold)."
+ },
+ {
+  "id": "q27759",
+  "materia": "Noções de Informática",
+  "assunto": "Editores e Office",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "No Excel, uma fórmula deve começar com:",
+  "alternativas": [
+   "%",
+   "=",
+   "#",
+   "@",
+   ":"
+  ],
+  "correta": 1,
+  "explicacao": "Fórmulas começam com sinal de igual."
+ },
+ {
+  "id": "q27760",
+  "materia": "Noções de Informática",
+  "assunto": "Editores e Office",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "No Excel, a função SOMA serve para: Observe a imagem de apoio.",
+  "alternativas": [
+   "contar textos",
+   "criar gráficos automaticamente",
+   "calcular a média",
+   "ordenar dados",
+   "somar valores de células"
+  ],
+  "correta": 4,
+  "explicacao": "SOMA adiciona valores.",
+  "imagem": "imagens/ADM-q27760.png"
+ },
+ {
+  "id": "q27761",
+  "materia": "Noções de Informática",
+  "assunto": "Editores e Office",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "No PowerPoint, cada página da apresentação é chamada de:",
+  "alternativas": [
+   "célula",
+   "slide",
+   "guia",
+   "parágrafo",
+   "planilha"
+  ],
+  "correta": 1,
+  "explicacao": "Páginas do PowerPoint são slides."
+ },
+ {
+  "id": "q27762",
+  "materia": "Noções de Informática",
+  "assunto": "Editores e Office",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O atalho Ctrl+C serve para:",
+  "alternativas": [
+   "copiar",
+   "salvar",
+   "colar",
+   "recortar",
+   "desfazer"
+  ],
+  "correta": 0,
+  "explicacao": "Ctrl+C copia a seleção."
+ },
+ {
+  "id": "q27763",
+  "materia": "Noções de Informática",
+  "assunto": "Editores e Office",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O atalho Ctrl+V serve para: Observe a imagem de apoio.",
+  "alternativas": [
+   "colar",
+   "buscar",
+   "imprimir",
+   "copiar",
+   "recortar"
+  ],
+  "correta": 0,
+  "explicacao": "Ctrl+V cola o conteúdo copiado.",
+  "imagem": "imagens/ADM-q27763.png"
+ },
+ {
+  "id": "q27764",
+  "materia": "Noções de Informática",
+  "assunto": "Editores e Office",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O atalho Ctrl+Z serve para:",
+  "alternativas": [
+   "fechar o programa",
+   "refazer sempre",
+   "selecionar tudo",
+   "desfazer a última ação",
+   "salvar o arquivo"
+  ],
+  "correta": 3,
+  "explicacao": "Ctrl+Z desfaz."
+ },
+ {
+  "id": "q27765",
+  "materia": "Noções de Informática",
+  "assunto": "Editores e Office",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O atalho Ctrl+S, em muitos programas, serve para:",
+  "alternativas": [
+   "buscar",
+   "substituir",
+   "fechar sem salvar",
+   "salvar o arquivo",
+   "imprimir"
+  ],
+  "correta": 3,
+  "explicacao": "Ctrl+S salva (save)."
+ },
+ {
+  "id": "q27766",
+  "materia": "Noções de Informática",
+  "assunto": "Redes e dispositivos",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Wi-Fi é uma tecnologia de: Observe a imagem de apoio.",
+  "alternativas": [
+   "armazenamento",
+   "antivírus",
+   "rede sem fio",
+   "impressão",
+   "edição de texto"
+  ],
+  "correta": 2,
+  "explicacao": "Wi-Fi conecta sem fio.",
+  "imagem": "imagens/ADM-q27766.png"
+ },
+ {
+  "id": "q27767",
+  "materia": "Noções de Informática",
+  "assunto": "Redes e dispositivos",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um roteador serve para:",
+  "alternativas": [
+   "armazenar fotos apenas",
+   "proteger contra vírus sozinho",
+   "aumentar a memória RAM",
+   "editar documentos",
+   "distribuir a conexão de rede entre dispositivos"
+  ],
+  "correta": 4,
+  "explicacao": "Roteador distribui a rede."
+ },
+ {
+  "id": "q27768",
+  "materia": "Noções de Informática",
+  "assunto": "Redes e dispositivos",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O mouse e o teclado são dispositivos de:",
+  "alternativas": [
+   "saída",
+   "energia",
+   "entrada",
+   "armazenamento",
+   "processamento"
+  ],
+  "correta": 2,
+  "explicacao": "Mouse e teclado enviam dados ao computador."
+ },
+ {
+  "id": "q27769",
+  "materia": "Noções de Informática",
+  "assunto": "Redes e dispositivos",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O monitor é um dispositivo de: Observe a imagem de apoio.",
+  "alternativas": [
+   "processamento",
+   "saída",
+   "armazenamento",
+   "rede",
+   "entrada"
+  ],
+  "correta": 1,
+  "explicacao": "Monitor exibe informações: saída.",
+  "imagem": "imagens/ADM-q27769.png"
+ },
+ {
+  "id": "q27770",
+  "materia": "Noções de Informática",
+  "assunto": "Redes e dispositivos",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A nuvem (cloud), em informática, refere-se a:",
+  "alternativas": [
+   "a memória RAM",
+   "serviços e armazenamento acessados pela internet",
+   "um tipo de monitor",
+   "um cabo de rede",
+   "um programa antivírus"
+  ],
+  "correta": 1,
+  "explicacao": "Nuvem é serviço via internet."
+ },
+ {
+  "id": "q27771",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Cartografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em um mapa, a rosa dos ventos serve para indicar:",
+  "alternativas": [
+   "a altitude do terreno",
+   "a legenda de cores",
+   "a população",
+   "os pontos cardeais e a orientação",
+   "a escala numérica"
+  ],
+  "correta": 3,
+  "explicacao": "Rosa dos ventos orienta pelos pontos cardeais."
+ },
+ {
+  "id": "q27772",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Cartografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Os pontos cardeais são: Observe a imagem de apoio.",
+  "alternativas": [
+   "norte, sul, leste e oeste",
+   "norte, sul, nordeste e sudoeste apenas",
+   "meridianos e paralelos",
+   "latitude e longitude",
+   "trópicos e equador"
+  ],
+  "correta": 0,
+  "explicacao": "Cardeais: N, S, L (E) e O.",
+  "imagem": "imagens/ADM-q27772.png"
+ },
+ {
+  "id": "q27773",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Cartografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A escala 1:100.000 significa que 1 cm no mapa corresponde a:",
+  "alternativas": [
+   "100 km no terreno",
+   "1 m no terreno",
+   "10 km no terreno",
+   "1 km no terreno",
+   "100 m no terreno"
+  ],
+  "correta": 3,
+  "explicacao": "100.000 cm = 1.000 m = 1 km."
+ },
+ {
+  "id": "q27774",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Cartografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A legenda de um mapa serve para:",
+  "alternativas": [
+   "apontar a capital",
+   "mostrar a escala apenas",
+   "indicar o norte",
+   "explicar o significado dos símbolos e cores",
+   "listar os autores"
+  ],
+  "correta": 3,
+  "explicacao": "Legenda decodifica símbolos."
+ },
+ {
+  "id": "q27775",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Cartografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Latitude é a distância angular de um ponto em relação: Observe a imagem de apoio.",
+  "alternativas": [
+   "ao nível do mar",
+   "à costa",
+   "ao meridiano de Greenwich",
+   "à linha do Equador",
+   "ao polo sul apenas"
+  ],
+  "correta": 3,
+  "explicacao": "Latitude mede-se a partir do Equador.",
+  "imagem": "imagens/ADM-q27775.png"
+ },
+ {
+  "id": "q27776",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Cartografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Longitude é a distância angular de um ponto em relação:",
+  "alternativas": [
+   "à linha do Equador",
+   "ao meridiano de Greenwich",
+   "ao trópico de Capricórnio",
+   "ao nível do mar",
+   "ao polo norte"
+  ],
+  "correta": 1,
+  "explicacao": "Longitude mede-se a partir de Greenwich."
+ },
+ {
+  "id": "q27777",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Cartografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O meridiano de Greenwich divide a Terra em hemisférios:",
+  "alternativas": [
+   "ártico e antártico",
+   "continental e oceânico",
+   "tropical e temperado",
+   "oriental e ocidental",
+   "norte e sul"
+  ],
+  "correta": 3,
+  "explicacao": "Greenwich separa leste e oeste."
+ },
+ {
+  "id": "q27778",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Cartografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A linha do Equador divide a Terra em hemisférios: Observe a imagem de apoio.",
+  "alternativas": [
+   "polar e tropical",
+   "oriental e ocidental",
+   "continental e insular",
+   "norte e sul",
+   "leste e oeste"
+  ],
+  "correta": 3,
+  "explicacao": "Equador separa norte e sul.",
+  "imagem": "imagens/ADM-q27778.png"
+ },
+ {
+  "id": "q27779",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Cartografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em um mapa, curvas de nível muito próximas indicam terreno:",
+  "alternativas": [
+   "íngreme (forte declive)",
+   "desértico",
+   "urbano",
+   "alagado",
+   "totalmente plano"
+  ],
+  "correta": 0,
+  "explicacao": "Curvas próximas = declive acentuado."
+ },
+ {
+  "id": "q27780",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Cartografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Uma planta urbana é uma representação cartográfica de:",
+  "alternativas": [
+   "o sistema solar",
+   "uma cidade ou bairro, em grande escala",
+   "todo o planeta",
+   "o relevo submarino",
+   "um continente"
+  ],
+  "correta": 1,
+  "explicacao": "Planta detalha área urbana."
+ },
+ {
+  "id": "q27781",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Cartografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Se o norte está para cima no mapa, o leste fica: Observe a imagem de apoio.",
+  "alternativas": [
+   "no centro",
+   "à direita",
+   "atrás do mapa",
+   "à esquerda",
+   "embaixo"
+  ],
+  "correta": 1,
+  "explicacao": "Com norte para cima, leste é à direita.",
+  "imagem": "imagens/ADM-q27781.png"
+ },
+ {
+  "id": "q27782",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Cartografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A escala gráfica é representada por:",
+  "alternativas": [
+   "uma fração apenas",
+   "um segmento de reta graduado",
+   "um símbolo de capital",
+   "uma rosa dos ventos",
+   "uma tabela de população"
+  ],
+  "correta": 1,
+  "explicacao": "Escala gráfica é a barra graduada."
+ },
+ {
+  "id": "q27783",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Cartografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Coordenadas geográficas são formadas por:",
+  "alternativas": [
+   "latitude e longitude",
+   "escala e legenda",
+   "distância e tempo",
+   "norte e sul apenas",
+   "altitude e temperatura"
+  ],
+  "correta": 0,
+  "explicacao": "Latitude + longitude localizam um ponto."
+ },
+ {
+  "id": "q27784",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Cartografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um mapa temático é aquele que representa: Observe a imagem de apoio.",
+  "alternativas": [
+   "apenas estradas",
+   "fotografias aéreas sem símbolos",
+   "um tema específico, como clima ou população",
+   "a Terra inteira sem tema",
+   "somente o relevo"
+  ],
+  "correta": 2,
+  "explicacao": "Mapa temático foca um tema.",
+  "imagem": "imagens/ADM-q27784.png"
+ },
+ {
+  "id": "q27785",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Cartografia",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A projeção cartográfica é necessária porque:",
+  "alternativas": [
+   "elimina a necessidade de escala",
+   "representa a superfície curva da Terra em um plano",
+   "substitui a legenda",
+   "aumenta o tamanho real dos países",
+   "mede a população"
+  ],
+  "correta": 1,
+  "explicacao": "Projetar curva em plano gera distorções."
+ },
+ {
+  "id": "q27786",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Qual é a capital do Brasil?",
+  "alternativas": [
+   "Salvador",
+   "Rio de Janeiro",
+   "Belo Horizonte",
+   "Brasília",
+   "São Paulo"
+  ],
+  "correta": 3,
+  "explicacao": "Brasília é a capital federal."
+ },
+ {
+  "id": "q27787",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O maior estado brasileiro em área é: Observe a imagem de apoio.",
+  "alternativas": [
+   "Amazonas",
+   "Pará",
+   "Mato Grosso",
+   "Minas Gerais",
+   "Bahia"
+  ],
+  "correta": 0,
+  "explicacao": "Amazonas é o maior estado.",
+  "imagem": "imagens/ADM-q27787.png"
+ },
+ {
+  "id": "q27788",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O rio Amazonas deságua no:",
+  "alternativas": [
+   "mar do Caribe",
+   "rio da Prata",
+   "oceano Atlântico",
+   "lago Titicaca",
+   "oceano Pacífico"
+  ],
+  "correta": 2,
+  "explicacao": "O Amazonas deságua no Atlântico."
+ },
+ {
+  "id": "q27789",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A região brasileira com maior número de estados é:",
+  "alternativas": [
+   "Sul",
+   "Nordeste",
+   "Sudeste",
+   "Norte",
+   "Centro-Oeste"
+  ],
+  "correta": 1,
+  "explicacao": "Nordeste tem 9 estados."
+ },
+ {
+  "id": "q27790",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O clima predominante na Amazônia é: Observe a imagem de apoio.",
+  "alternativas": [
+   "semiárido em toda a região",
+   "equatorial, quente e úmido",
+   "desértico",
+   "mediterrâneo",
+   "polar"
+  ],
+  "correta": 1,
+  "explicacao": "Amazônia: equatorial úmido.",
+  "imagem": "imagens/ADM-q27790.png"
+ },
+ {
+  "id": "q27791",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O bioma típico do sertão nordestino é:",
+  "alternativas": [
+   "Cerrado apenas",
+   "Pampa",
+   "Caatinga",
+   "Pantanal",
+   "Mata Atlântica"
+  ],
+  "correta": 2,
+  "explicacao": "Caatinga é o bioma do semiárido."
+ },
+ {
+  "id": "q27792",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O Pantanal é conhecido por ser:",
+  "alternativas": [
+   "um deserto",
+   "uma grande planície alagável",
+   "uma cadeia de montanhas",
+   "uma floresta de coníferas",
+   "um arquipélago"
+  ],
+  "correta": 1,
+  "explicacao": "Pantanal é planície inundável."
+ },
+ {
+  "id": "q27793",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A capital do estado do Pará é: Observe a imagem de apoio.",
+  "alternativas": [
+   "Palmas",
+   "Manaus",
+   "Belém",
+   "Macapá",
+   "Boa Vista"
+  ],
+  "correta": 2,
+  "explicacao": "Belém é a capital do Pará.",
+  "imagem": "imagens/ADM-q27793.png"
+ },
+ {
+  "id": "q27794",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A capital do estado do Paraná é:",
+  "alternativas": [
+   "Curitiba",
+   "Porto Alegre",
+   "Maringá",
+   "Florianópolis",
+   "Londrina"
+  ],
+  "correta": 0,
+  "explicacao": "Curitiba é a capital do Paraná."
+ },
+ {
+  "id": "q27795",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O Brasil faz fronteira com todos os países sul-americanos, exceto:",
+  "alternativas": [
+   "Venezuela e Guiana",
+   "Argentina e Uruguai",
+   "Bolívia e Paraguai",
+   "Chile e Equador",
+   "Peru e Colômbia"
+  ],
+  "correta": 3,
+  "explicacao": "Chile e Equador não fazem fronteira com o Brasil."
+ },
+ {
+  "id": "q27796",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O trópico que atravessa o Brasil é o de: Observe a imagem de apoio.",
+  "alternativas": [
+   "Antártico",
+   "Câncer",
+   "Ártico",
+   "Equador apenas como trópico",
+   "Capricórnio"
+  ],
+  "correta": 4,
+  "explicacao": "O trópico de Capricórnio corta o Brasil.",
+  "imagem": "imagens/ADM-q27796.png"
+ },
+ {
+  "id": "q27797",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A maior cidade brasileira em população é:",
+  "alternativas": [
+   "Brasília",
+   "Salvador",
+   "Fortaleza",
+   "Rio de Janeiro",
+   "São Paulo"
+  ],
+  "correta": 4,
+  "explicacao": "São Paulo é a mais populosa."
+ },
+ {
+  "id": "q27798",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O estado brasileiro com maior litoral é:",
+  "alternativas": [
+   "Rio de Janeiro",
+   "Bahia",
+   "Paraná",
+   "Santa Catarina",
+   "Sergipe"
+  ],
+  "correta": 1,
+  "explicacao": "A Bahia tem o maior litoral estadual."
+ },
+ {
+  "id": "q27799",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A Serra do Mar estende-se principalmente pelas regiões: Observe a imagem de apoio.",
+  "alternativas": [
+   "Nordeste e Centro-Oeste",
+   "Sul e Norte",
+   "Centro-Oeste e Norte",
+   "Norte e Nordeste apenas",
+   "Sudeste e Sul"
+  ],
+  "correta": 4,
+  "explicacao": "Serra do Mar: Sudeste e Sul.",
+  "imagem": "imagens/ADM-q27799.png"
+ },
+ {
+  "id": "q27800",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O rio São Francisco é importante sobretudo para:",
+  "alternativas": [
+   "o Nordeste, pelo abastecimento e irrigação",
+   "a fronteira com o Chile",
+   "o abastecimento de São Paulo capital apenas",
+   "a navegação oceânica",
+   "o clima polar"
+  ],
+  "correta": 0,
+  "explicacao": "São Francisco é vital para o Nordeste."
+ },
+ {
+  "id": "q27801",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A região Sul do Brasil é formada por:",
+  "alternativas": [
+   "Santa Catarina, Bahia e Sergipe",
+   "Rio Grande do Sul, Mato Grosso e Goiás",
+   "Paraná, Espírito Santo e Rio de Janeiro",
+   "Paraná, Santa Catarina e Rio Grande do Sul",
+   "Paraná, São Paulo e Minas Gerais"
+  ],
+  "correta": 3,
+  "explicacao": "Sul: PR, SC e RS."
+ },
+ {
+  "id": "q27802",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O Distrito Federal está localizado na região: Observe a imagem de apoio.",
+  "alternativas": [
+   "Sudeste",
+   "Nordeste",
+   "Centro-Oeste",
+   "Norte",
+   "Sul"
+  ],
+  "correta": 2,
+  "explicacao": "DF fica no Centro-Oeste.",
+  "imagem": "imagens/ADM-q27802.png"
+ },
+ {
+  "id": "q27803",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A Floresta Amazônica está localizada principalmente na região:",
+  "alternativas": [
+   "Sul",
+   "Norte",
+   "Sudeste",
+   "Centro-Oeste apenas",
+   "Nordeste litorâneo"
+  ],
+  "correta": 1,
+  "explicacao": "Amazônia concentra-se no Norte."
+ },
+ {
+  "id": "q27804",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O ponto mais alto do Brasil é o:",
+  "alternativas": [
+   "Monte Roraima",
+   "Pico da Bandeira",
+   "Pico do Cristal",
+   "Pico do Itatiaia",
+   "Pico da Neblina"
+  ],
+  "correta": 4,
+  "explicacao": "Pico da Neblina é o mais alto."
+ },
+ {
+  "id": "q27805",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Geografia do Brasil",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O fuso horário de Brasília corresponde, em relação a Greenwich, a: Observe a imagem de apoio.",
+  "alternativas": [
+   "UTC−3",
+   "UTC−5",
+   "UTC−2 o ano todo atualmente",
+   "UTC+3",
+   "UTC0"
+  ],
+  "correta": 0,
+  "explicacao": "Brasília é UTC−3.",
+  "imagem": "imagens/ADM-q27805.png"
+ },
+ {
+  "id": "q27806",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Endereçamento, CEP e logística postal",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "CEP significa:",
+  "alternativas": [
+   "Código Estadual de Postagem",
+   "Centro de Entrega de Pacotes",
+   "Central de Encomendas Postais",
+   "Código de Endereçamento Postal",
+   "Cadastro Eletrônico de Pessoas"
+  ],
+  "correta": 3,
+  "explicacao": "CEP é Código de Endereçamento Postal."
+ },
+ {
+  "id": "q27807",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Endereçamento, CEP e logística postal",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O CEP brasileiro é formado por quantos dígitos?",
+  "alternativas": [
+   "7",
+   "6",
+   "9",
+   "8",
+   "5"
+  ],
+  "correta": 3,
+  "explicacao": "O CEP tem 8 dígitos."
+ },
+ {
+  "id": "q27808",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Endereçamento, CEP e logística postal",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Em um endereço, a função do CEP é: Observe a imagem de apoio.",
+  "alternativas": [
+   "facilitar a identificação e a triagem da correspondência",
+   "informar o telefone do remetente",
+   "definir o peso do pacote",
+   "substituir o nome do destinatário",
+   "indicar o preço da postagem"
+  ],
+  "correta": 0,
+  "explicacao": "CEP orienta triagem e distribuição.",
+  "imagem": "imagens/ADM-q27808.png"
+ },
+ {
+  "id": "q27809",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Endereçamento, CEP e logística postal",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O remetente de uma correspondência é:",
+  "alternativas": [
+   "o carteiro",
+   "a agência de destino",
+   "quem envia",
+   "quem recebe",
+   "quem transporta apenas"
+  ],
+  "correta": 2,
+  "explicacao": "Remetente envia; destinatário recebe."
+ },
+ {
+  "id": "q27810",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Endereçamento, CEP e logística postal",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O destinatário de uma encomenda é:",
+  "alternativas": [
+   "a agência de origem",
+   "quem deve recebê-la",
+   "o motorista do caminhão",
+   "o fabricante da caixa",
+   "quem a postou"
+  ],
+  "correta": 1,
+  "explicacao": "Destinatário recebe a encomenda."
+ },
+ {
+  "id": "q27811",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Endereçamento, CEP e logística postal",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A triagem postal consiste em: Observe a imagem de apoio.",
+  "alternativas": [
+   "pesar veículos",
+   "abrir todas as cartas",
+   "cobrar taxas do destinatário",
+   "imprimir selos",
+   "separar correspondências conforme destino e rota"
+  ],
+  "correta": 4,
+  "explicacao": "Triagem separa por destino.",
+  "imagem": "imagens/ADM-q27811.png"
+ },
+ {
+  "id": "q27812",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Endereçamento, CEP e logística postal",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um endereço completo deve conter, entre outros dados:",
+  "alternativas": [
+   "apenas o nome do destinatário",
+   "logradouro, número, bairro, cidade, estado e CEP",
+   "nome e apelido",
+   "somente a cidade",
+   "apenas o CEP"
+  ],
+  "correta": 1,
+  "explicacao": "Endereço completo facilita a entrega."
+ },
+ {
+  "id": "q27813",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Endereçamento, CEP e logística postal",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Quando o endereço está incompleto, a entrega pode:",
+  "alternativas": [
+   "ficar gratuita",
+   "ser feita sem identificação",
+   "atrasar ou ser devolvida ao remetente",
+   "ser sempre mais rápida",
+   "mudar de destinatário automaticamente"
+  ],
+  "correta": 2,
+  "explicacao": "Endereço incompleto prejudica a entrega."
+ },
+ {
+  "id": "q27814",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Endereçamento, CEP e logística postal",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A logística reversa, no comércio eletrônico, refere-se a: Observe a imagem de apoio.",
+  "alternativas": [
+   "devolução de produtos pelo cliente à empresa",
+   "postagem sem endereço",
+   "transporte apenas aéreo",
+   "coleta de lixo urbano",
+   "entrega no mesmo dia sempre"
+  ],
+  "correta": 0,
+  "explicacao": "Logística reversa trata de devoluções.",
+  "imagem": "imagens/ADM-q27814.png"
+ },
+ {
+  "id": "q27815",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Endereçamento, CEP e logística postal",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O rastreamento de uma encomenda permite:",
+  "alternativas": [
+   "abrir o pacote à distância",
+   "eliminar o CEP",
+   "dispensar o endereço",
+   "alterar o conteúdo",
+   "acompanhar as etapas do transporte e da entrega"
+  ],
+  "correta": 4,
+  "explicacao": "Rastreamento mostra o andamento."
+ },
+ {
+  "id": "q27816",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Endereçamento, CEP e logística postal",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Aviso de recebimento (AR) é um serviço que:",
+  "alternativas": [
+   "comprova a entrega ao destinatário",
+   "acelera o transporte aéreo",
+   "dispensa o endereço",
+   "substitui o selo",
+   "reduz o peso do pacote"
+  ],
+  "correta": 0,
+  "explicacao": "AR comprova a entrega."
+ },
+ {
+  "id": "q27817",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Endereçamento, CEP e logística postal",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Correspondência registrada é aquela que: Observe a imagem de apoio.",
+  "alternativas": [
+   "é entregue sem endereço",
+   "não tem destinatário",
+   "é sempre gratuita",
+   "recebe um código para controle e rastreamento",
+   "não pode ser rastreada"
+  ],
+  "correta": 3,
+  "explicacao": "Registrada tem código de controle.",
+  "imagem": "imagens/ADM-q27817.png"
+ },
+ {
+  "id": "q27818",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Endereçamento, CEP e logística postal",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Na distribuição postal, a rota do carteiro é organizada para:",
+  "alternativas": [
+   "dispensar planejamento",
+   "evitar ruas com CEP",
+   "aumentar a distância percorrida",
+   "entregar apenas encomendas grandes",
+   "otimizar o percurso de entregas"
+  ],
+  "correta": 4,
+  "explicacao": "Rota otimiza tempo e percurso."
+ },
+ {
+  "id": "q27819",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Endereçamento, CEP e logística postal",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Caixa postal é:",
+  "alternativas": [
+   "endereço eletrônico",
+   "tipo de selo",
+   "caixa de papelão para envio",
+   "compartimento alugado em agência para receber correspondências",
+   "veículo de entrega"
+  ],
+  "correta": 3,
+  "explicacao": "Caixa postal recebe correspondências na agência."
+ },
+ {
+  "id": "q27820",
+  "materia": "Conhecimentos Gerais",
+  "assunto": "Endereçamento, CEP e logística postal",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O selo postal tem como função principal: Observe a imagem de apoio.",
+  "alternativas": [
+   "comprovar o pagamento do serviço de postagem",
+   "substituir o endereço",
+   "proteger o conteúdo",
+   "identificar o destinatário",
+   "indicar o peso"
+  ],
+  "correta": 0,
+  "explicacao": "Selo comprova pagamento da postagem.",
+  "imagem": "imagens/ADM-q27820.png"
+ },
+ {
+  "id": "q27821",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Conduta e integridade",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Segundo os princípios do Código de Conduta Ética e Integridade dos Correios, o empregado deve agir, no exercício de suas funções, com:",
+  "alternativas": [
+   "sigilo apenas quando convier",
+   "honestidade, respeito e responsabilidade",
+   "vantagem pessoal sempre que possível",
+   "prioridade a interesses particulares",
+   "indiferença às normas internas"
+  ],
+  "correta": 1,
+  "explicacao": "Integridade exige honestidade e responsabilidade."
+ },
+ {
+  "id": "q27822",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Conduta e integridade",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um cliente oferece dinheiro a um carteiro para que sua encomenda seja entregue antes das demais, fora da rota. A conduta adequada é:",
+  "alternativas": [
+   "entregar e dividir com colegas",
+   "aceitar e não registrar",
+   "recusar a oferta e seguir o procedimento normal",
+   "pedir um valor maior",
+   "aceitar, pois é uma gorjeta comum"
+  ],
+  "correta": 2,
+  "explicacao": "Recusar vantagem indevida é dever de integridade."
+ },
+ {
+  "id": "q27823",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Conduta e integridade",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Ao perceber um erro em um registro que beneficiaria a si próprio, o empregado ético deve: Observe a imagem de apoio.",
+  "alternativas": [
+   "aguardar alguém descobrir para negar",
+   "culpar um colega",
+   "alterar outros registros",
+   "silenciar e aproveitar o benefício",
+   "comunicar e corrigir o erro pelos canais adequados"
+  ],
+  "correta": 4,
+  "explicacao": "Transparência exige corrigir o erro.",
+  "imagem": "imagens/ADM-q27823.png"
+ },
+ {
+  "id": "q27824",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Conduta e integridade",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O uso de bens e equipamentos da empresa deve ser:",
+  "alternativas": [
+   "reservado apenas à chefia",
+   "livre para fins pessoais sem autorização",
+   "permitido para negócios particulares",
+   "voltado às atividades de trabalho e com zelo",
+   "feito sem qualquer cuidado"
+  ],
+  "correta": 3,
+  "explicacao": "Bens da empresa são para o trabalho, com zelo."
+ },
+ {
+  "id": "q27825",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Conduta e integridade",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um empregado usa o veículo da empresa, sem autorização, para um compromisso particular. Essa conduta:",
+  "alternativas": [
+   "só é problema se houver acidente",
+   "é recomendada para economizar",
+   "é permitida fora do horário",
+   "dispensa autorização se for perto",
+   "contraria o uso adequado dos bens da empresa"
+  ],
+  "correta": 4,
+  "explicacao": "Uso particular sem autorização é indevido."
+ },
+ {
+  "id": "q27826",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Conduta e integridade",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Conflito de interesses ocorre quando: Observe a imagem de apoio.",
+  "alternativas": [
+   "interesses pessoais podem influenciar decisões no trabalho",
+   "a chefia muda uma escala",
+   "o cliente reclama do serviço",
+   "há divergência técnica fundamentada",
+   "dois colegas discordam sobre futebol"
+  ],
+  "correta": 0,
+  "explicacao": "Conflito é interesse pessoal afetando a decisão.",
+  "imagem": "imagens/ADM-q27826.png"
+ },
+ {
+  "id": "q27827",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Conduta e integridade",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Ao identificar um possível conflito de interesses em sua atuação, o empregado deve:",
+  "alternativas": [
+   "pedir vantagem à parte interessada",
+   "comunicar à instância competente e abster-se quando necessário",
+   "transferir a culpa a um colega",
+   "ocultar para não gerar problema",
+   "decidir em favor próprio"
+  ],
+  "correta": 1,
+  "explicacao": "Comunicar e abster-se preserva a integridade."
+ },
+ {
+  "id": "q27828",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Conduta e integridade",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O sigilo sobre informações de clientes e da empresa deve ser:",
+  "alternativas": [
+   "compartilhado com amigos",
+   "usado para vantagem pessoal",
+   "mantido só de informações antigas",
+   "quebrado em redes sociais",
+   "preservado, divulgando apenas quando autorizado ou exigido por lei"
+  ],
+  "correta": 4,
+  "explicacao": "Sigilo protege clientes e a empresa."
+ },
+ {
+  "id": "q27829",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Conduta e integridade",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um colega pede a senha de acesso ao sistema de outro empregado para agilizar o serviço. O correto é: Observe a imagem de apoio.",
+  "alternativas": [
+   "não compartilhar a senha, pois ela é pessoal e intransferível",
+   "usar a senha do chefe",
+   "compartilhar, se for colega de confiança",
+   "criar uma senha comum para todos",
+   "anotar a senha em local visível"
+  ],
+  "correta": 0,
+  "explicacao": "Senha é pessoal e intransferível.",
+  "imagem": "imagens/ADM-q27829.png"
+ },
+ {
+  "id": "q27830",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Conduta e integridade",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Ao atender um cliente irritado, a conduta esperada é:",
+  "alternativas": [
+   "responder no mesmo tom agressivo",
+   "ignorar o cliente",
+   "encerrar o atendimento sem explicação",
+   "manter cordialidade, ouvir e buscar solução dentro das normas",
+   "prometer o que não pode cumprir"
+  ],
+  "correta": 3,
+  "explicacao": "Cordialidade e solução dentro das normas."
+ },
+ {
+  "id": "q27831",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Relacionamento e respeito",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "No ambiente de trabalho, o respeito à diversidade significa:",
+  "alternativas": [
+   "tratar todos sem discriminação",
+   "fazer piadas sobre características pessoais",
+   "valorizar apenas a própria opinião",
+   "preferir colegas semelhantes a si",
+   "excluir quem pensa diferente"
+  ],
+  "correta": 0,
+  "explicacao": "Respeito à diversidade é tratar sem discriminar."
+ },
+ {
+  "id": "q27832",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Relacionamento e respeito",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Assédio moral no trabalho caracteriza-se por: Observe a imagem de apoio.",
+  "alternativas": [
+   "feedback construtivo",
+   "divisão justa de tarefas",
+   "condutas repetidas que humilham ou constrangem o colega",
+   "cobrança respeitosa de prazos",
+   "elogio público"
+  ],
+  "correta": 2,
+  "explicacao": "Assédio moral humilha de forma reiterada.",
+  "imagem": "imagens/ADM-q27832.png"
+ },
+ {
+  "id": "q27833",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Relacionamento e respeito",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Ao presenciar uma conduta antiética de um colega, o empregado deve:",
+  "alternativas": [
+   "participar para não se isolar",
+   "divulgar nas redes sociais com nomes",
+   "chantagear o colega",
+   "comunicar pelos canais internos adequados, como a ouvidoria ou a chefia",
+   "ignorar sempre"
+  ],
+  "correta": 3,
+  "explicacao": "Denúncia pelos canais internos é o caminho."
+ },
+ {
+  "id": "q27834",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Relacionamento e respeito",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A comunicação de irregularidades de boa-fé deve ser:",
+  "alternativas": [
+   "ignorada pela empresa",
+   "protegida contra retaliação",
+   "feita apenas com provas absolutas",
+   "exposta publicamente",
+   "punida com advertência"
+  ],
+  "correta": 1,
+  "explicacao": "Quem denuncia de boa-fé deve ser protegido."
+ },
+ {
+  "id": "q27835",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Relacionamento e respeito",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Trabalhar em equipe, segundo os valores de integridade, envolve: Observe a imagem de apoio.",
+  "alternativas": [
+   "ocultar informações dos colegas",
+   "atribuir a si o mérito alheio",
+   "cooperação e compartilhamento de informações de trabalho",
+   "competição desleal",
+   "evitar ajudar novos empregados"
+  ],
+  "correta": 2,
+  "explicacao": "Cooperação fortalece a equipe.",
+  "imagem": "imagens/ADM-q27835.png"
+ },
+ {
+  "id": "q27836",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Relacionamento e respeito",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um empregado divulga em rede social foto de correspondências com dados de clientes. Isso:",
+  "alternativas": [
+   "é permitido se a foto for bonita",
+   "só é problema com reclamação",
+   "dispensa autorização",
+   "viola o sigilo e a privacidade dos clientes",
+   "é recomendado para divulgar o trabalho"
+  ],
+  "correta": 3,
+  "explicacao": "Dados de clientes não devem ser expostos."
+ },
+ {
+  "id": "q27837",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Relacionamento e respeito",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O tratamento igualitário aos clientes significa:",
+  "alternativas": [
+   "atender sem privilégios indevidos, conforme as normas",
+   "recusar atendimento a quem reclama",
+   "atender primeiro quem é conhecido",
+   "cobrar valores diferentes sem critério",
+   "priorizar quem oferece presentes"
+  ],
+  "correta": 0,
+  "explicacao": "Igualdade de tratamento sem privilégios."
+ },
+ {
+  "id": "q27838",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Relacionamento e respeito",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Ao receber um presente de valor elevado de um fornecedor interessado em contrato, o empregado deve: Observe a imagem de apoio.",
+  "alternativas": [
+   "pedir presentes também para a família",
+   "aceitar e manter segredo",
+   "aceitar se ninguém souber",
+   "trocar o presente por dinheiro",
+   "recusar ou comunicar conforme as regras internas sobre brindes e presentes"
+  ],
+  "correta": 4,
+  "explicacao": "Presentes que geram conflito devem ser recusados/comunicados.",
+  "imagem": "imagens/ADM-q27838.png"
+ },
+ {
+  "id": "q27839",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Relacionamento e respeito",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A pontualidade e o cumprimento da jornada relacionam-se ao valor de:",
+  "alternativas": [
+   "criatividade apenas",
+   "sigilo",
+   "responsabilidade e compromisso",
+   "competição interna",
+   "vaidade pessoal"
+  ],
+  "correta": 2,
+  "explicacao": "Cumprir a jornada é compromisso."
+ },
+ {
+  "id": "q27840",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Relacionamento e respeito",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Diante de uma ordem que contraria normas éticas e legais, o empregado deve:",
+  "alternativas": [
+   "questionar pelos canais adequados e não cumprir ordem ilegal",
+   "cumprir sem questionar sempre",
+   "cumprir e culpar o chefe depois",
+   "divulgar o fato a clientes",
+   "abandonar o posto sem comunicar"
+  ],
+  "correta": 0,
+  "explicacao": "Ordem ilegal não deve ser cumprida; deve ser reportada."
+ },
+ {
+  "id": "q27841",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Integridade e prevenção de irregularidades",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Fraude é caracterizada por: Observe a imagem de apoio.",
+  "alternativas": [
+   "erro involuntário de digitação",
+   "engano intencional para obter vantagem indevida",
+   "falta justificada",
+   "divergência de opinião",
+   "atraso por trânsito"
+  ],
+  "correta": 1,
+  "explicacao": "Fraude envolve intenção de enganar.",
+  "imagem": "imagens/ADM-q27841.png"
+ },
+ {
+  "id": "q27842",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Integridade e prevenção de irregularidades",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Corrupção, no contexto do código de integridade, envolve:",
+  "alternativas": [
+   "cumprir prazos",
+   "registrar ocorrências",
+   "atender bem o cliente",
+   "participar de treinamentos",
+   "oferecer ou receber vantagem indevida em troca de favorecimento"
+  ],
+  "correta": 4,
+  "explicacao": "Corrupção é vantagem indevida por favorecimento."
+ },
+ {
+  "id": "q27843",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Integridade e prevenção de irregularidades",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um empregado percebe que um pacote foi extraviado em sua rota. Deve:",
+  "alternativas": [
+   "aguardar a reclamação sem registrar",
+   "esconder o fato",
+   "culpar o cliente",
+   "substituir o conteúdo por conta própria",
+   "registrar e comunicar imediatamente conforme o procedimento"
+  ],
+  "correta": 4,
+  "explicacao": "Extravio deve ser registrado e comunicado."
+ },
+ {
+  "id": "q27844",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Integridade e prevenção de irregularidades",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A transparência nas atividades da empresa contribui para: Observe a imagem de apoio.",
+  "alternativas": [
+   "redução da fiscalização",
+   "privilégios internos",
+   "confiança de clientes e da sociedade",
+   "sigilo absoluto de tudo",
+   "aumento de fraudes"
+  ],
+  "correta": 2,
+  "explicacao": "Transparência gera confiança.",
+  "imagem": "imagens/ADM-q27844.png"
+ },
+ {
+  "id": "q27845",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Integridade e prevenção de irregularidades",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O canal de ouvidoria serve, entre outras finalidades, para:",
+  "alternativas": [
+   "substituir a chefia imediata em tudo",
+   "alterar escalas automaticamente",
+   "vender produtos",
+   "receber manifestações, denúncias e sugestões",
+   "conceder férias"
+  ],
+  "correta": 3,
+  "explicacao": "Ouvidoria recebe manifestações e denúncias."
+ },
+ {
+  "id": "q27846",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Integridade e prevenção de irregularidades",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Ao lidar com dinheiro e valores da empresa, o empregado deve:",
+  "alternativas": [
+   "misturar com dinheiro pessoal",
+   "dispensar recibos",
+   "guardar valores em casa",
+   "seguir rigorosamente os procedimentos de conferência e registro",
+   "emprestar valores a colegas"
+  ],
+  "correta": 3,
+  "explicacao": "Valores exigem conferência e registro."
+ },
+ {
+  "id": "q27847",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Integridade e prevenção de irregularidades",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um colega sugere adulterar um relatório para esconder atrasos. A atitude correta é: Observe a imagem de apoio.",
+  "alternativas": [
+   "recusar e, se necessário, comunicar a irregularidade",
+   "adulterar apenas um pouco",
+   "assinar sem ler",
+   "pedir vantagem para aceitar",
+   "aceitar para proteger a equipe"
+  ],
+  "correta": 0,
+  "explicacao": "Adulterar relatório é fraude.",
+  "imagem": "imagens/ADM-q27847.png"
+ },
+ {
+  "id": "q27848",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Integridade e prevenção de irregularidades",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O cumprimento das leis e normas internas é:",
+  "alternativas": [
+   "dever de todos os empregados",
+   "opcional para empregados antigos",
+   "dispensável quando há pressa",
+   "necessário apenas em fiscalizações",
+   "responsabilidade só da diretoria"
+  ],
+  "correta": 0,
+  "explicacao": "Todos devem cumprir leis e normas."
+ },
+ {
+  "id": "q27849",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Integridade e prevenção de irregularidades",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Informações privilegiadas obtidas no trabalho não devem ser usadas para:",
+  "alternativas": [
+   "benefício pessoal ou de terceiros",
+   "melhorar processos internos autorizados",
+   "executar as tarefas",
+   "cumprir determinações legais",
+   "atender o cliente"
+  ],
+  "correta": 0,
+  "explicacao": "Uso pessoal de informação privilegiada é vedado."
+ },
+ {
+  "id": "q27850",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Integridade e prevenção de irregularidades",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A preservação do patrimônio da empresa inclui: Observe a imagem de apoio.",
+  "alternativas": [
+   "cuidar de instalações, equipamentos e materiais",
+   "ignorar vazamentos e danos",
+   "usar materiais sem controle",
+   "levar itens para casa",
+   "descartar documentos sigilosos no lixo comum"
+  ],
+  "correta": 0,
+  "explicacao": "Zelo pelo patrimônio é dever.",
+  "imagem": "imagens/ADM-q27850.png"
+ },
+ {
+  "id": "q27851",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Situações práticas de conduta",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um cliente pede para o carteiro entregar uma encomenda em endereço diferente do registrado, sem qualquer formalização. O carteiro deve:",
+  "alternativas": [
+   "deixar com um vizinho desconhecido",
+   "levar a encomenda para casa",
+   "seguir o endereço e o procedimento oficiais, orientando o cliente",
+   "descartar a encomenda",
+   "entregar onde o cliente mandar"
+  ],
+  "correta": 2,
+  "explicacao": "Entrega segue endereço e procedimento oficiais."
+ },
+ {
+  "id": "q27852",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Situações práticas de conduta",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Ao encontrar uma carteira com documentos durante a rota, o empregado deve:",
+  "alternativas": [
+   "entregar a qualquer pessoa sem registro",
+   "ficar com o dinheiro e devolver o resto",
+   "usar os documentos",
+   "jogar fora",
+   "entregá-la conforme o procedimento interno, registrando o achado"
+  ],
+  "correta": 4,
+  "explicacao": "Achados devem ser registrados e entregues."
+ },
+ {
+  "id": "q27853",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Situações práticas de conduta",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um empregado é convidado a participar de licitação de empresa de um parente próximo que presta serviços aos Correios. Ele deve: Observe a imagem de apoio.",
+  "alternativas": [
+   "declarar o conflito de interesses e afastar-se do processo",
+   "favorecer o parente discretamente",
+   "alterar o edital",
+   "pedir comissão ao parente",
+   "participar normalmente sem comunicar"
+  ],
+  "correta": 0,
+  "explicacao": "Parentesco em licitação gera conflito a declarar.",
+  "imagem": "imagens/ADM-q27853.png"
+ },
+ {
+  "id": "q27854",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Situações práticas de conduta",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Nas redes sociais pessoais, o empregado deve evitar:",
+  "alternativas": [
+   "divulgar informações internas ou sigilosas da empresa",
+   "participar de grupos de estudo",
+   "compartilhar notícias públicas",
+   "postar fotos de família",
+   "expressar opiniões pessoais lícitas"
+  ],
+  "correta": 0,
+  "explicacao": "Informação sigilosa não vai para rede social."
+ },
+ {
+  "id": "q27855",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Situações práticas de conduta",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um novo colega comete erros por falta de treinamento. A conduta solidária e ética é:",
+  "alternativas": [
+   "orientá-lo e comunicar a necessidade de capacitação",
+   "ignorar e deixar que seja punido",
+   "atribuir-lhe tarefas impossíveis",
+   "esconder seus erros sempre",
+   "ridicularizá-lo perante a equipe"
+  ],
+  "correta": 0,
+  "explicacao": "Orientar e capacitar é a conduta adequada."
+ },
+ {
+  "id": "q27856",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Situações práticas de conduta",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Ao perceber risco à segurança no local de trabalho, o empregado deve: Observe a imagem de apoio.",
+  "alternativas": [
+   "ignorar se não for sua função",
+   "comunicar imediatamente e adotar as medidas previstas",
+   "aguardar o acidente para registrar",
+   "culpar os colegas",
+   "filmar e postar antes de avisar"
+  ],
+  "correta": 1,
+  "explicacao": "Risco de segurança deve ser comunicado.",
+  "imagem": "imagens/ADM-q27856.png"
+ },
+ {
+  "id": "q27857",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Situações práticas de conduta",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "O atendimento prioritário previsto em lei (idosos, gestantes etc.) deve ser:",
+  "alternativas": [
+   "concedido apenas a conhecidos",
+   "trocado por pagamento adicional",
+   "respeitado conforme a legislação",
+   "aplicado só pela manhã",
+   "ignorado em dias de fila"
+  ],
+  "correta": 2,
+  "explicacao": "Prioridade legal deve ser respeitada."
+ },
+ {
+  "id": "q27858",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Situações práticas de conduta",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Um empregado utiliza o horário de trabalho para atividades particulares que prejudicam o serviço. Isso fere o dever de:",
+  "alternativas": [
+   "dedicação e responsabilidade no trabalho",
+   "pontualidade apenas",
+   "respeito à diversidade",
+   "sigilo",
+   "transparência externa"
+  ],
+  "correta": 0,
+  "explicacao": "Horário de trabalho é para o serviço."
+ },
+ {
+  "id": "q27859",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Situações práticas de conduta",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "Diante de dúvida sobre como agir em situação ética delicada, o empregado deve: Observe a imagem de apoio.",
+  "alternativas": [
+   "perguntar a clientes",
+   "buscar orientação da chefia, da ouvidoria ou das áreas de integridade",
+   "não fazer nada e omitir o fato",
+   "seguir o exemplo de quem erra",
+   "decidir pelo que traz vantagem pessoal"
+  ],
+  "correta": 1,
+  "explicacao": "Buscar orientação é o caminho correto.",
+  "imagem": "imagens/ADM-q27859.png"
+ },
+ {
+  "id": "q27860",
+  "materia": "Código de Conduta Ética e Integridade dos Correios",
+  "assunto": "Situações práticas de conduta",
+  "concursos": [
+   "correios"
+  ],
+  "enunciado": "A imagem e a reputação da empresa são afetadas pela conduta dos empregados:",
+  "alternativas": [
+   "apenas em propagandas oficiais",
+   "inclusive fora do ambiente de trabalho, quando relacionada à função",
+   "só quando há processo judicial",
+   "nunca, pois conduta pessoal não importa",
+   "somente para a diretoria"
+  ],
+  "correta": 1,
+  "explicacao": "Conduta ligada à função afeta a reputação."
+ }
+]

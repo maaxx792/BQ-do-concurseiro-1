@@ -1,0 +1,518 @@
+Imagens da area Administrativa e Previdenciaria — diagramas/tabelas/graficos autorais gerados por script (PIL/matplotlib), fundo branco.
+ADM-q27001.png — diagrama/tabela gerado por script
+ADM-q27004.png — diagrama/tabela gerado por script
+ADM-q27007.png — diagrama/tabela gerado por script
+ADM-q27010.png — diagrama/tabela gerado por script
+ADM-q27013.png — diagrama/tabela gerado por script
+ADM-q27016.png — diagrama/tabela gerado por script
+ADM-q27019.png — diagrama/tabela gerado por script
+ADM-q27022.png — diagrama/tabela gerado por script
+ADM-q27025.png — diagrama/tabela gerado por script
+ADM-q27028.png — diagrama/tabela gerado por script
+ADM-q27031.png — diagrama/tabela gerado por script
+ADM-q27034.png — diagrama/tabela gerado por script
+ADM-q27037.png — diagrama/tabela gerado por script
+ADM-q27040.png — diagrama/tabela gerado por script
+ADM-q27043.png — diagrama/tabela gerado por script
+ADM-q27046.png — diagrama/tabela gerado por script
+ADM-q27049.png — diagrama/tabela gerado por script
+ADM-q27052.png — diagrama/tabela gerado por script
+ADM-q27055.png — diagrama/tabela gerado por script
+ADM-q27058.png — diagrama/tabela gerado por script
+ADM-q27061.png — diagrama/tabela gerado por script
+ADM-q27064.png — diagrama/tabela gerado por script
+ADM-q27067.png — diagrama/tabela gerado por script
+ADM-q27070.png — diagrama/tabela gerado por script
+ADM-q27073.png — diagrama/tabela gerado por script
+ADM-q27076.png — diagrama/tabela gerado por script
+ADM-q27079.png — diagrama/tabela gerado por script
+ADM-q27082.png — diagrama/tabela gerado por script
+ADM-q27085.png — diagrama/tabela gerado por script
+ADM-q27088.png — diagrama/tabela gerado por script
+ADM-q27091.png — diagrama/tabela gerado por script
+ADM-q27094.png — diagrama/tabela gerado por script
+ADM-q27097.png — diagrama/tabela gerado por script
+ADM-q27100.png — diagrama/tabela gerado por script
+ADM-q27103.png — diagrama/tabela gerado por script
+ADM-q27106.png — diagrama/tabela gerado por script
+ADM-q27109.png — diagrama/tabela gerado por script
+ADM-q27112.png — diagrama/tabela gerado por script
+ADM-q27115.png — diagrama/tabela gerado por script
+ADM-q27118.png — diagrama/tabela gerado por script
+ADM-q27121.png — diagrama/tabela gerado por script
+ADM-q27124.png — diagrama/tabela gerado por script
+ADM-q27127.png — diagrama/tabela gerado por script
+ADM-q27130.png — diagrama/tabela gerado por script
+ADM-q27133.png — diagrama/tabela gerado por script
+ADM-q27136.png — diagrama/tabela gerado por script
+ADM-q27139.png — diagrama/tabela gerado por script
+ADM-q27142.png — diagrama/tabela gerado por script
+ADM-q27145.png — diagrama/tabela gerado por script
+ADM-q27148.png — diagrama/tabela gerado por script
+ADM-q27165.png — imagem autoral gerada por script
+ADM-q27166.png — imagem autoral gerada por script
+ADM-q27167.png — imagem autoral gerada por script
+ADM-q27168.png — imagem autoral gerada por script
+ADM-q27169.png — imagem autoral gerada por script
+ADM-q27170.png — imagem autoral gerada por script
+ADM-q27171.png — imagem autoral gerada por script
+ADM-q27172.png — imagem autoral gerada por script
+ADM-q27187.png — imagem autoral gerada por script
+ADM-q27189.png — imagem autoral gerada por script
+ADM-q27199.png — imagem autoral gerada por script
+ADM-q27201.png — imagem autoral gerada por script
+ADM-q27207.png — imagem autoral gerada por script
+ADM-q27208.png — imagem autoral gerada por script
+ADM-q27231.png — imagem autoral gerada por script
+ADM-q27232.png — imagem autoral gerada por script
+ADM-q27233.png — imagem autoral gerada por script
+ADM-q27234.png — imagem autoral gerada por script
+ADM-q27235.png — imagem autoral gerada por script
+ADM-q27236.png — imagem autoral gerada por script
+ADM-q27237.png — imagem autoral gerada por script
+ADM-q27238.png — imagem autoral gerada por script
+ADM-q27245.png — imagem autoral gerada por script
+ADM-q27246.png — imagem autoral gerada por script
+ADM-q27251.png — imagem autoral gerada por script
+ADM-q27252.png — imagem autoral gerada por script
+ADM-q27253.png — imagem autoral gerada por script
+ADM-q27254.png — imagem autoral gerada por script
+ADM-q27255.png — imagem autoral gerada por script
+ADM-q27256.png — imagem autoral gerada por script
+ADM-q27257.png — imagem autoral gerada por script
+ADM-q27258.png — imagem autoral gerada por script
+ADM-q27259.png — imagem autoral gerada por script
+ADM-q27260.png — imagem autoral gerada por script
+ADM-q27261.png — imagem autoral gerada por script
+ADM-q27262.png — imagem autoral gerada por script
+ADM-q27263.png — imagem autoral gerada por script
+ADM-q27264.png — imagem autoral gerada por script
+ADM-q27265.png — imagem autoral gerada por script
+ADM-q27266.png — imagem autoral gerada por script
+ADM-q27271.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Internet e aplicativos.
+ADM-q27274.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Internet e aplicativos.
+ADM-q27277.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Ferramentas de busca.
+ADM-q27280.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Ferramentas de busca.
+ADM-q27283.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Navegadores.
+ADM-q27286.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Navegadores.
+ADM-q27289.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Correio eletrônico.
+ADM-q27292.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Correio eletrônico.
+ADM-q27295.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Sistema operacional.
+ADM-q27298.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Sistema operacional.
+ADM-q27301.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Gerenciamento de arquivos e pastas.
+ADM-q27304.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Gerenciamento de arquivos e pastas.
+ADM-q27307.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Editores de texto.
+ADM-q27310.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Editores de texto.
+ADM-q27313.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Planilhas eletrônicas.
+ADM-q27316.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Planilhas eletrônicas.
+ADM-q27319.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Apresentações.
+ADM-q27322.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Apresentações.
+ADM-q27325.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Pacote Microsoft Office.
+ADM-q27328.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Pacote Microsoft Office.
+ADM-q27331.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Extensões de arquivo.
+ADM-q27334.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Extensões de arquivo.
+ADM-q27337.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Teclas de atalho.
+ADM-q27340.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Teclas de atalho.
+ADM-q27343.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Antivírus e firewall.
+ADM-q27346.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Antivírus e firewall.
+ADM-q27349.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Segurança da informação.
+ADM-q27352.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Segurança da informação.
+ADM-q27355.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Segurança da informação.
+ADM-q27358.png — diagrama autoral gerado por script PIL (fundo branco), sem fonte externa; assunto: Segurança da informação.
+ADM-q27361.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Ética e moral no serviço público), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27364.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Princípios da conduta pública), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27367.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Código de Ética do servidor), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27370.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Deveres no Código de Ética), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27373.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Vedações — exemplos), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27376.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Comissão de ética), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27379.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Sistema de Gestão da Ética), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27382.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Comissões de ética), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27385.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Deveres — art. 116 da Lei nº 8.112/1990), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27388.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Proibições — art. 117 (exemplos)), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27391.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Responsabilidades do servidor), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27394.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Penalidades disciplinares), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27397.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Demissão — hipóteses do art. 132), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27400.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: PAD — etapas gerais), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27403.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Integridade pública), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27406.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Canal de denúncias), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27409.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Conflito de interesses), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27412.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Lei de Acesso à Informação), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27415.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Informação classificada — LAI), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27418.png — diagrama/tabela autoral gerado por script PIL (quadro de estudo: Conduta diante de vantagens indevidas), fundo branco, 900x640 px. Sem fonte externa.
+ADM-q27421.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27425.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27431.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27434.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27437.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27441.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27444.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27445.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27448.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27451.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27454.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27458.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27460.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27462.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27464.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27465.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27470.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27472.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27475.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27478.png — diagrama/tabela autoral gerado por script (PIL), fundo branco, sem destaque de resposta.
+ADM-q27481.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27481; sem fonte externa.
+ADM-q27482.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27482; sem fonte externa.
+ADM-q27484.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27484; sem fonte externa.
+ADM-q27488.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27488; sem fonte externa.
+ADM-q27489.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27489; sem fonte externa.
+ADM-q27491.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27491; sem fonte externa.
+ADM-q27492.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27492; sem fonte externa.
+ADM-q27493.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27493; sem fonte externa.
+ADM-q27495.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27495; sem fonte externa.
+ADM-q27501.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27501; sem fonte externa.
+ADM-q27504.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27504; sem fonte externa.
+ADM-q27508.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27508; sem fonte externa.
+ADM-q27514.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27514; sem fonte externa.
+ADM-q27520.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27520; sem fonte externa.
+ADM-q27524.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27524; sem fonte externa.
+ADM-q27526.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27526; sem fonte externa.
+ADM-q27530.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27530; sem fonte externa.
+ADM-q27531.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27531; sem fonte externa.
+ADM-q27535.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27535; sem fonte externa.
+ADM-q27540.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27540; sem fonte externa.
+ADM-q27601.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27601; sem fonte externa.
+ADM-q27604.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27604; sem fonte externa.
+ADM-q27607.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27607; sem fonte externa.
+ADM-q27610.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27610; sem fonte externa.
+ADM-q27613.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27613; sem fonte externa.
+ADM-q27616.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27616; sem fonte externa.
+ADM-q27619.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27619; sem fonte externa.
+ADM-q27622.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27622; sem fonte externa.
+ADM-q27625.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27625; sem fonte externa.
+ADM-q27628.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27628; sem fonte externa.
+ADM-q27631.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27631; sem fonte externa.
+ADM-q27634.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27634; sem fonte externa.
+ADM-q27637.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27637; sem fonte externa.
+ADM-q27640.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27640; sem fonte externa.
+ADM-q27643.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27643; sem fonte externa.
+ADM-q27646.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27646; sem fonte externa.
+ADM-q27649.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27649; sem fonte externa.
+ADM-q27652.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27652; sem fonte externa.
+ADM-q27655.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27655; sem fonte externa.
+ADM-q27658.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27658; sem fonte externa.
+ADM-q27661.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27661; sem fonte externa.
+ADM-q27664.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27664; sem fonte externa.
+ADM-q27667.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27667; sem fonte externa.
+ADM-q27670.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27670; sem fonte externa.
+ADM-q27673.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27673; sem fonte externa.
+ADM-q27676.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27676; sem fonte externa.
+ADM-q27679.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27679; sem fonte externa.
+ADM-q27682.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27682; sem fonte externa.
+ADM-q27685.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27685; sem fonte externa.
+ADM-q27688.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27688; sem fonte externa.
+ADM-q27691.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27691; sem fonte externa.
+ADM-q27694.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27694; sem fonte externa.
+ADM-q27697.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27697; sem fonte externa.
+ADM-q27700.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27700; sem fonte externa.
+ADM-q27703.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27703; sem fonte externa.
+ADM-q27706.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27706; sem fonte externa.
+ADM-q27709.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27709; sem fonte externa.
+ADM-q27712.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27712; sem fonte externa.
+ADM-q27715.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27715; sem fonte externa.
+ADM-q27718.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27718; sem fonte externa.
+ADM-q27721.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27721; sem fonte externa.
+ADM-q27724.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27724; sem fonte externa.
+ADM-q27727.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27727; sem fonte externa.
+ADM-q27730.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27730; sem fonte externa.
+ADM-q27733.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27733; sem fonte externa.
+ADM-q27736.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27736; sem fonte externa.
+ADM-q27739.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27739; sem fonte externa.
+ADM-q27742.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27742; sem fonte externa.
+ADM-q27745.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27745; sem fonte externa.
+ADM-q27748.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27748; sem fonte externa.
+ADM-q27751.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27751; sem fonte externa.
+ADM-q27754.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27754; sem fonte externa.
+ADM-q27757.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27757; sem fonte externa.
+ADM-q27760.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27760; sem fonte externa.
+ADM-q27763.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27763; sem fonte externa.
+ADM-q27766.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27766; sem fonte externa.
+ADM-q27769.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27769; sem fonte externa.
+ADM-q27772.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27772; sem fonte externa.
+ADM-q27775.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27775; sem fonte externa.
+ADM-q27778.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27778; sem fonte externa.
+ADM-q27781.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27781; sem fonte externa.
+ADM-q27784.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27784; sem fonte externa.
+ADM-q27787.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27787; sem fonte externa.
+ADM-q27790.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27790; sem fonte externa.
+ADM-q27793.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27793; sem fonte externa.
+ADM-q27796.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27796; sem fonte externa.
+ADM-q27799.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27799; sem fonte externa.
+ADM-q27802.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27802; sem fonte externa.
+ADM-q27805.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27805; sem fonte externa.
+ADM-q27808.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27808; sem fonte externa.
+ADM-q27811.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27811; sem fonte externa.
+ADM-q27814.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27814; sem fonte externa.
+ADM-q27817.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27817; sem fonte externa.
+ADM-q27820.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27820; sem fonte externa.
+ADM-q27823.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27823; sem fonte externa.
+ADM-q27826.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27826; sem fonte externa.
+ADM-q27829.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27829; sem fonte externa.
+ADM-q27832.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27832; sem fonte externa.
+ADM-q27835.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27835; sem fonte externa.
+ADM-q27838.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27838; sem fonte externa.
+ADM-q27841.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27841; sem fonte externa.
+ADM-q27844.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27844; sem fonte externa.
+ADM-q27847.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27847; sem fonte externa.
+ADM-q27850.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27850; sem fonte externa.
+ADM-q27853.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27853; sem fonte externa.
+ADM-q27856.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27856; sem fonte externa.
+ADM-q27859.png — diagrama esquemático autoral gerado por script (PIL) para a questão q27859; sem fonte externa.
+ADM-q27901.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27903.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27905.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27907.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27909.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27911.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27913.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27915.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27918.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27920.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27922.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27924.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27926.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27928.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27930.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27932.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27935.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27937.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27939.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27941.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27943.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27945.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27947.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27949.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27952.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27954.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27956.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27958.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27960.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27962.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27964.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27966.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27969.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27971.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27973.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27975.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27977.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27979.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27981.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27983.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27986.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27988.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27990.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27992.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27994.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27996.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q27998.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28000.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28003.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28005.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28007.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28009.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28061.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28063.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28065.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28067.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28070.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28072.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28074.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28076.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28078.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28080.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28082.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28084.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28087.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28089.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28091.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28093.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28095.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28097.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28099.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28101.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28104.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28106.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28108.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28110.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28112.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28114.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28116.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28118.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28121.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28123.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28125.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28127.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28129.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28131.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28133.png — imagem autoral gerada por script (PIL) para esta questão; esquema ilustrativo, dados fictícios/exemplo quando aplicável, sem fonte externa.
+ADM-q28202.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28205.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28208.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28211.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28214.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28217.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28220.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28223.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28226.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28229.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28232.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28235.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28238.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28241.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28244.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28247.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28250.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28253.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28256.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28259.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28262.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28265.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28268.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28271.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28274.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28277.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28280.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28283.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28286.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28289.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28292.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28295.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28298.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28301.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28304.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28307.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28310.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28313.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28316.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28319.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28322.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28325.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28328.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28331.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28334.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28337.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28340.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28343.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28346.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28349.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28352.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28355.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28358.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28361.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28364.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28367.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28370.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28373.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28376.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28379.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28382.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28385.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28388.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28391.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28394.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28397.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28400.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28403.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28406.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28409.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28412.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28415.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28418.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28421.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28424.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28427.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28430.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28433.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28436.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28439.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28442.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28445.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28448.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28451.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28454.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28457.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28460.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28463.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28466.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28469.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28472.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28475.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28478.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28481.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28484.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28487.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28490.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28493.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28496.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28499.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28502.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28505.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28508.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28511.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28514.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28517.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28520.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28523.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28526.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28529.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28532.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28535.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28538.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28541.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28544.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28547.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28550.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28553.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28556.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28559.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28562.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28565.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28568.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28571.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28574.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28577.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28580.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28583.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28586.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28589.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28592.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28595.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28598.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28601.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28604.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28607.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28610.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28613.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28616.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28619.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28622.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28625.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28628.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28631.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28634.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28637.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28640.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28643.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28646.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28649.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28652.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28655.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+ADM-q28658.png — diagrama/tabela/fluxograma autoral gerado por script PIL (fundo branco), sem fonte externa.
+Créditos das imagens — Núcleo compartilhado: Noções de Informática (q27271–q27360)
+Créditos das imagens — bloco IBGE (q27901–q28160)
+Créditos das imagens — bloco INSS (q28201–q28660)
+Créditos das imagens — núcleo Ética no Serviço Público (q27361–q27420)
+Imagens do bloco Núcleo RLM (q27151-q27270): gráficos/diagramas autorais gerados por script (matplotlib) para este banco, fundo branco, sem fonte externa.
+Imagens do bloco Núcleo compartilhado — Noções de Administração e Atendimento (q27421-q27480)
+Todas as imagens são autorais, geradas por script (PIL/matplotlib) para este bloco, fundo branco, sem material de terceiros. Esquemas/gráficos/tabelas com valores ilustrativos rotulados como exemplo.
+Todas as imagens são autorais, geradas por script PIL, fundo branco, sem destacar resposta.
+Todas as imagens são diagramas autorais gerados por script PIL, fundo branco, sem material de terceiros.
+Todas autorais, geradas por script PIL, fundo branco, máx. 900 px, sem destacar a resposta.

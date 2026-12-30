@@ -1,1 +1,4769 @@
-[]
+[
+ {
+  "id": "q27901",
+  "materia": "Geografia",
+  "assunto": "Cartografia — escala",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um mapa na escala 1:50.000, a distância entre dois pontos mede 2 cm. A distância real correspondente é de:",
+  "alternativas": [
+   "1 km",
+   "10 km",
+   "0,1 km",
+   "4 km",
+   "2 km"
+  ],
+  "correta": 0,
+  "explicacao": "2 cm × 50.000 = 100000 cm = 1 km.",
+  "imagem": "imagens/ADM-q27901.png"
+ },
+ {
+  "id": "q27902",
+  "materia": "Geografia",
+  "assunto": "Cartografia — escala",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um mapa na escala 1:100.000, a distância entre dois pontos mede 3 cm. A distância real correspondente é de:",
+  "alternativas": [
+   "0,3 km",
+   "3 km",
+   "10 km",
+   "6 km",
+   "30 km"
+  ],
+  "correta": 1,
+  "explicacao": "3 cm × 100.000 = 300000 cm = 3 km."
+ },
+ {
+  "id": "q27903",
+  "materia": "Geografia",
+  "assunto": "Cartografia — escala",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um mapa na escala 1:25.000, a distância entre dois pontos mede 4 cm. A distância real correspondente é de:",
+  "alternativas": [
+   "4 km",
+   "2 km",
+   "1 km",
+   "10 km",
+   "0,1 km"
+  ],
+  "correta": 2,
+  "explicacao": "4 cm × 25.000 = 100000 cm = 1 km.",
+  "imagem": "imagens/ADM-q27903.png"
+ },
+ {
+  "id": "q27904",
+  "materia": "Geografia",
+  "assunto": "Cartografia — escala",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um mapa na escala 1:200.000, a distância entre dois pontos mede 5 cm. A distância real correspondente é de:",
+  "alternativas": [
+   "20 km",
+   "100 km",
+   "1 km",
+   "10 km",
+   "31 km"
+  ],
+  "correta": 3,
+  "explicacao": "5 cm × 200.000 = 1e+06 cm = 10 km."
+ },
+ {
+  "id": "q27905",
+  "materia": "Geografia",
+  "assunto": "Cartografia — escala",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um mapa na escala 1:50.000, a distância entre dois pontos mede 6 cm. A distância real correspondente é de:",
+  "alternativas": [
+   "30 km",
+   "0,3 km",
+   "10 km",
+   "6 km",
+   "3 km"
+  ],
+  "correta": 4,
+  "explicacao": "6 cm × 50.000 = 300000 cm = 3 km.",
+  "imagem": "imagens/ADM-q27905.png"
+ },
+ {
+  "id": "q27906",
+  "materia": "Geografia",
+  "assunto": "Cartografia — escala",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um mapa na escala 1:40.000, a distância entre dois pontos mede 2,5 cm. A distância real correspondente é de:",
+  "alternativas": [
+   "1 km",
+   "0,1 km",
+   "4 km",
+   "2 km",
+   "10 km"
+  ],
+  "correta": 0,
+  "explicacao": "2.5 cm × 40.000 = 100000 cm = 1 km."
+ },
+ {
+  "id": "q27907",
+  "materia": "Geografia",
+  "assunto": "Cartografia — escala",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um mapa na escala 1:10.000, a distância entre dois pontos mede 7 cm. A distância real correspondente é de:",
+  "alternativas": [
+   "3,1 km",
+   "0,7 km",
+   "1,4 km",
+   "7 km",
+   "0,07 km"
+  ],
+  "correta": 1,
+  "explicacao": "7 cm × 10.000 = 70000 cm = 0.7 km.",
+  "imagem": "imagens/ADM-q27907.png"
+ },
+ {
+  "id": "q27908",
+  "materia": "Geografia",
+  "assunto": "Cartografia — escala",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um mapa na escala 1:250.000, a distância entre dois pontos mede 8 cm. A distância real correspondente é de:",
+  "alternativas": [
+   "40 km",
+   "200 km",
+   "20 km",
+   "2 km",
+   "61 km"
+  ],
+  "correta": 2,
+  "explicacao": "8 cm × 250.000 = 2e+06 cm = 20 km."
+ },
+ {
+  "id": "q27909",
+  "materia": "Geografia",
+  "assunto": "Cartografia — escala",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um mapa na escala 1:100.000, a distância entre dois pontos mede 1,5 cm. A distância real correspondente é de:",
+  "alternativas": [
+   "15 km",
+   "0,15 km",
+   "5,5 km",
+   "1,5 km",
+   "3 km"
+  ],
+  "correta": 3,
+  "explicacao": "1.5 cm × 100.000 = 150000 cm = 1.5 km.",
+  "imagem": "imagens/ADM-q27909.png"
+ },
+ {
+  "id": "q27910",
+  "materia": "Geografia",
+  "assunto": "Cartografia — escala",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um mapa na escala 1:50.000, a distância entre dois pontos mede 9 cm. A distância real correspondente é de:",
+  "alternativas": [
+   "0,45 km",
+   "14,5 km",
+   "9 km",
+   "45 km",
+   "4,5 km"
+  ],
+  "correta": 4,
+  "explicacao": "9 cm × 50.000 = 450000 cm = 4.5 km."
+ },
+ {
+  "id": "q27911",
+  "materia": "Geografia",
+  "assunto": "Cartografia — coordenadas geográficas",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um ponto localizado a 10°S de latitude e 50°O de longitude encontra-se:",
+  "alternativas": [
+   "no hemisfério sul e no hemisfério ocidental",
+   "sobre a linha do Equador",
+   "sobre o meridiano de Greenwich",
+   "no hemisfério norte e no hemisfério ocidental",
+   "no hemisfério sul e no hemisfério oriental"
+  ],
+  "correta": 0,
+  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich.",
+  "imagem": "imagens/ADM-q27911.png"
+ },
+ {
+  "id": "q27912",
+  "materia": "Geografia",
+  "assunto": "Cartografia — coordenadas geográficas",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um ponto localizado a 5°N de latitude e 60°O de longitude encontra-se:",
+  "alternativas": [
+   "sobre o meridiano de Greenwich",
+   "no hemisfério norte e no hemisfério ocidental",
+   "no hemisfério sul e no hemisfério ocidental",
+   "no hemisfério norte e no hemisfério oriental",
+   "sobre a linha do Equador"
+  ],
+  "correta": 1,
+  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich."
+ },
+ {
+  "id": "q27913",
+  "materia": "Geografia",
+  "assunto": "Cartografia — coordenadas geográficas",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um ponto localizado a 20°S de latitude e 40°O de longitude encontra-se:",
+  "alternativas": [
+   "no hemisfério norte e no hemisfério ocidental",
+   "no hemisfério sul e no hemisfério oriental",
+   "no hemisfério sul e no hemisfério ocidental",
+   "sobre a linha do Equador",
+   "sobre o meridiano de Greenwich"
+  ],
+  "correta": 2,
+  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich.",
+  "imagem": "imagens/ADM-q27913.png"
+ },
+ {
+  "id": "q27914",
+  "materia": "Geografia",
+  "assunto": "Cartografia — coordenadas geográficas",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um ponto localizado a 0° de latitude e 45°O de longitude encontra-se:",
+  "alternativas": [
+   "no hemisfério sul e oriental",
+   "sobre o meridiano de Greenwich",
+   "no hemisfério norte e ocidental",
+   "sobre a linha do Equador, no hemisfério ocidental",
+   "no hemisfério norte e oriental"
+  ],
+  "correta": 3,
+  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich."
+ },
+ {
+  "id": "q27915",
+  "materia": "Geografia",
+  "assunto": "Cartografia — coordenadas geográficas",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um ponto localizado a 15°S de latitude e 0° de longitude encontra-se:",
+  "alternativas": [
+   "no hemisfério norte e oriental",
+   "sobre a linha do Equador",
+   "no hemisfério norte, sobre o Equador",
+   "no hemisfério sul e ocidental",
+   "no hemisfério sul, sobre o meridiano de Greenwich"
+  ],
+  "correta": 4,
+  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich.",
+  "imagem": "imagens/ADM-q27915.png"
+ },
+ {
+  "id": "q27916",
+  "materia": "Geografia",
+  "assunto": "Cartografia — coordenadas geográficas",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um ponto localizado a 30°N de latitude e 20°L de longitude encontra-se:",
+  "alternativas": [
+   "no hemisfério norte e no hemisfério oriental",
+   "sobre o meridiano de Greenwich",
+   "no hemisfério sul e no hemisfério oriental",
+   "no hemisfério norte e no hemisfério ocidental",
+   "sobre a linha do Equador"
+  ],
+  "correta": 0,
+  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich."
+ },
+ {
+  "id": "q27917",
+  "materia": "Geografia",
+  "assunto": "Cartografia — coordenadas geográficas",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um ponto localizado a 12°S de latitude e 70°O de longitude encontra-se:",
+  "alternativas": [
+   "no hemisfério norte e no hemisfério ocidental",
+   "no hemisfério sul e no hemisfério ocidental",
+   "no hemisfério sul e no hemisfério oriental",
+   "sobre a linha do Equador",
+   "sobre o meridiano de Greenwich"
+  ],
+  "correta": 1,
+  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich."
+ },
+ {
+  "id": "q27918",
+  "materia": "Geografia",
+  "assunto": "Cartografia — coordenadas geográficas",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um ponto localizado a 8°N de latitude e 35°O de longitude encontra-se:",
+  "alternativas": [
+   "no hemisfério norte e no hemisfério oriental",
+   "sobre a linha do Equador",
+   "no hemisfério norte e no hemisfério ocidental",
+   "sobre o meridiano de Greenwich",
+   "no hemisfério sul e no hemisfério ocidental"
+  ],
+  "correta": 2,
+  "explicacao": "Latitude N/S indica hemisfério norte/sul; longitude O/L indica ocidental/oriental em relação a Greenwich.",
+  "imagem": "imagens/ADM-q27918.png"
+ },
+ {
+  "id": "q27919",
+  "materia": "Geografia",
+  "assunto": "Cartografia — orientação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em uma rosa dos ventos, o rumo situado entre o norte e o leste (sentido intermediário mais próximo dessas duas direções) é denominado:",
+  "alternativas": [
+   "noroeste",
+   "norte",
+   "sudeste",
+   "nordeste",
+   "sudoeste"
+  ],
+  "correta": 3,
+  "explicacao": "Os pontos colaterais ficam entre dois pontos cardeais adjacentes."
+ },
+ {
+  "id": "q27920",
+  "materia": "Geografia",
+  "assunto": "Cartografia — orientação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em uma rosa dos ventos, o rumo situado entre o sul e o leste (sentido intermediário mais próximo dessas duas direções) é denominado:",
+  "alternativas": [
+   "norte",
+   "nordeste",
+   "sudoeste",
+   "noroeste",
+   "sudeste"
+  ],
+  "correta": 4,
+  "explicacao": "Os pontos colaterais ficam entre dois pontos cardeais adjacentes.",
+  "imagem": "imagens/ADM-q27920.png"
+ },
+ {
+  "id": "q27921",
+  "materia": "Geografia",
+  "assunto": "Cartografia — orientação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em uma rosa dos ventos, o rumo situado entre o sul e o oeste (sentido intermediário mais próximo dessas duas direções) é denominado:",
+  "alternativas": [
+   "sudoeste",
+   "nordeste",
+   "sudeste",
+   "noroeste",
+   "norte"
+  ],
+  "correta": 0,
+  "explicacao": "Os pontos colaterais ficam entre dois pontos cardeais adjacentes."
+ },
+ {
+  "id": "q27922",
+  "materia": "Geografia",
+  "assunto": "Cartografia — orientação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em uma rosa dos ventos, o rumo situado entre o norte e o oeste (sentido intermediário mais próximo dessas duas direções) é denominado:",
+  "alternativas": [
+   "sudeste",
+   "noroeste",
+   "sudoeste",
+   "norte",
+   "nordeste"
+  ],
+  "correta": 1,
+  "explicacao": "Os pontos colaterais ficam entre dois pontos cardeais adjacentes.",
+  "imagem": "imagens/ADM-q27922.png"
+ },
+ {
+  "id": "q27923",
+  "materia": "Geografia",
+  "assunto": "Cartografia — orientação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em uma rosa dos ventos, o rumo situado entre o leste e o sul (sentido intermediário mais próximo dessas duas direções) é denominado:",
+  "alternativas": [
+   "noroeste",
+   "norte",
+   "sudeste",
+   "nordeste",
+   "sudoeste"
+  ],
+  "correta": 2,
+  "explicacao": "Os pontos colaterais ficam entre dois pontos cardeais adjacentes."
+ },
+ {
+  "id": "q27924",
+  "materia": "Geografia",
+  "assunto": "Cartografia — orientação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em uma rosa dos ventos, o rumo situado entre o oeste e o norte (sentido intermediário mais próximo dessas duas direções) é denominado:",
+  "alternativas": [
+   "norte",
+   "nordeste",
+   "sudeste",
+   "noroeste",
+   "sudoeste"
+  ],
+  "correta": 3,
+  "explicacao": "Os pontos colaterais ficam entre dois pontos cardeais adjacentes.",
+  "imagem": "imagens/ADM-q27924.png"
+ },
+ {
+  "id": "q27925",
+  "materia": "Geografia",
+  "assunto": "Cartografia — legendas e projeções",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A função principal da legenda em um mapa é:",
+  "alternativas": [
+   "indicar apenas a data de impressão",
+   "substituir a escala gráfica",
+   "definir o fuso horário local",
+   "eliminar a necessidade de título",
+   "explicar o significado dos símbolos e cores utilizados"
+  ],
+  "correta": 4,
+  "explicacao": "A legenda decodifica a simbologia do mapa."
+ },
+ {
+  "id": "q27926",
+  "materia": "Geografia",
+  "assunto": "Cartografia — legendas e projeções",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Uma projeção cartográfica cilíndrica conforme, como a de Mercator, preserva principalmente:",
+  "alternativas": [
+   "os ângulos e as formas locais",
+   "as distâncias em qualquer direção",
+   "a equidistância ao polo",
+   "a ausência total de deformação",
+   "as áreas de todos os continentes"
+  ],
+  "correta": 0,
+  "explicacao": "Projeções conformes preservam ângulos; Mercator distorce áreas em altas latitudes.",
+  "imagem": "imagens/ADM-q27926.png"
+ },
+ {
+  "id": "q27927",
+  "materia": "Geografia",
+  "assunto": "Cartografia — legendas e projeções",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um mapa temático de densidade demográfica, a variável visual mais adequada para representar intensidades por área é:",
+  "alternativas": [
+   "linhas de contorno sem legenda",
+   "tonalidades de uma mesma cor (coroplético)",
+   "ícones de animais",
+   "símbolos pontuais aleatórios",
+   "letras de tamanhos iguais"
+  ],
+  "correta": 1,
+  "explicacao": "Mapas coropléticos usam gradação de cor por unidade de área."
+ },
+ {
+  "id": "q27928",
+  "materia": "Geografia",
+  "assunto": "Cartografia — legendas e projeções",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Curvas de nível muito próximas entre si em uma carta topográfica indicam:",
+  "alternativas": [
+   "ausência de relevo",
+   "terreno plano",
+   "terreno de maior declividade",
+   "área alagada permanente",
+   "menor altitude necessariamente"
+  ],
+  "correta": 2,
+  "explicacao": "Quanto menor o espaçamento horizontal entre curvas, maior a declividade.",
+  "imagem": "imagens/ADM-q27928.png"
+ },
+ {
+  "id": "q27929",
+  "materia": "Geografia",
+  "assunto": "Cartografia — legendas e projeções",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O título de um mapa deve, preferencialmente, indicar:",
+  "alternativas": [
+   "apenas o nome do autor",
+   "somente a escala numérica",
+   "a lista de todos os símbolos",
+   "o tema, a área representada e, quando cabível, o período",
+   "o preço de impressão"
+  ],
+  "correta": 3,
+  "explicacao": "Título informa tema, recorte espacial e temporal."
+ },
+ {
+  "id": "q27930",
+  "materia": "Geografia",
+  "assunto": "Cartografia — legendas e projeções",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A escala gráfica é vantajosa em relação à numérica quando o mapa é ampliado ou reduzido porque:",
+  "alternativas": [
+   "ela dispensa a legenda",
+   "ela transforma o mapa em croqui",
+   "ela fixa o norte magnético",
+   "ela deixa de ser válida",
+   "ela acompanha proporcionalmente a alteração do tamanho do mapa"
+  ],
+  "correta": 4,
+  "explicacao": "A barra gráfica é redimensionada junto com o mapa, mantendo a relação.",
+  "imagem": "imagens/ADM-q27930.png"
+ },
+ {
+  "id": "q27931",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O clima predominante na maior parte da Amazônia brasileira é:",
+  "alternativas": [
+   "equatorial, quente e úmido, com chuvas abundantes",
+   "tropical de altitude frio",
+   "mediterrâneo, com verão seco",
+   "semiárido, com chuvas escassas",
+   "subtropical, com geadas frequentes"
+  ],
+  "correta": 0,
+  "explicacao": "A Amazônia tem clima equatorial úmido."
+ },
+ {
+  "id": "q27932",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A Caatinga é uma vegetação típica de clima:",
+  "alternativas": [
+   "de altitude gelado",
+   "semiárido, adaptada à escassez de água",
+   "equatorial superúmido",
+   "subtropical úmido",
+   "temperado oceânico"
+  ],
+  "correta": 1,
+  "explicacao": "A Caatinga ocorre no semiárido nordestino.",
+  "imagem": "imagens/ADM-q27932.png"
+ },
+ {
+  "id": "q27933",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O Cerrado brasileiro caracteriza-se, em sua fisionomia típica, por:",
+  "alternativas": [
+   "floresta densa sempre verde sem estação seca",
+   "vegetação de mangue litorâneo",
+   "árvores e arbustos de troncos retorcidos e gramíneas, com estação seca marcada",
+   "campos sem nenhuma árvore em clima frio",
+   "floresta de coníferas homogênea"
+  ],
+  "correta": 2,
+  "explicacao": "O Cerrado tem estação seca e vegetação savânica."
+ },
+ {
+  "id": "q27934",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A Mata Atlântica original estendia-se principalmente:",
+  "alternativas": [
+   "somente na Amazônia ocidental",
+   "exclusivamente no sertão nordestino",
+   "apenas nas áreas de fronteira norte",
+   "ao longo da faixa litorânea do Brasil, do Nordeste ao Sul",
+   "apenas no interior do Centro-Oeste"
+  ],
+  "correta": 3,
+  "explicacao": "A Mata Atlântica acompanhava o litoral atlântico."
+ },
+ {
+  "id": "q27935",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A bacia hidrográfica do Amazonas destaca-se por:",
+  "alternativas": [
+   "desaguar no Pacífico",
+   "ser a menor bacia brasileira",
+   "ser totalmente intermitente",
+   "não possuir afluentes",
+   "ser a maior do mundo em área e vazão"
+  ],
+  "correta": 4,
+  "explicacao": "É a maior bacia hidrográfica do planeta.",
+  "imagem": "imagens/ADM-q27935.png"
+ },
+ {
+  "id": "q27936",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Rios intermitentes, que secam em parte do ano, são comuns:",
+  "alternativas": [
+   "no sertão semiárido do Nordeste",
+   "na planície pantaneira alagada",
+   "na Amazônia equatorial",
+   "no litoral úmido do Sudeste",
+   "nos pampas sempre úmidos"
+  ],
+  "correta": 0,
+  "explicacao": "A intermitência decorre do regime semiárido."
+ },
+ {
+  "id": "q27937",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O Pantanal é caracterizado por:",
+  "alternativas": [
+   "um planalto de altas altitudes",
+   "uma extensa planície de inundação sazonal",
+   "um deserto de areia",
+   "uma floresta de araucárias",
+   "uma região de fiordes"
+  ],
+  "correta": 1,
+  "explicacao": "O Pantanal alaga sazonalmente com as cheias.",
+  "imagem": "imagens/ADM-q27937.png"
+ },
+ {
+  "id": "q27938",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A Serra do Mar e a Serra da Mantiqueira situam-se:",
+  "alternativas": [
+   "no oeste do Acre",
+   "no centro da planície pantaneira",
+   "na porção oriental/sudeste do Brasil, próximas ao litoral",
+   "no litoral do Amapá apenas",
+   "no extremo norte amazônico"
+  ],
+  "correta": 2,
+  "explicacao": "São alinhamentos montanhosos do Sudeste/Sul litorâneo."
+ },
+ {
+  "id": "q27939",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O Planalto Central brasileiro abrange grande parte de:",
+  "alternativas": [
+   "apenas a foz do Amazonas",
+   "exclusivamente o sertão cearense",
+   "apenas o litoral baiano",
+   "Goiás, Distrito Federal e áreas vizinhas",
+   "somente o Rio Grande do Sul"
+  ],
+  "correta": 3,
+  "explicacao": "O Planalto Central está no Centro-Oeste.",
+  "imagem": "imagens/ADM-q27939.png"
+ },
+ {
+  "id": "q27940",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Massas de ar polares que atingem o Sul do Brasil no inverno provocam:",
+  "alternativas": [
+   "formação de desertos",
+   "aumento extremo da umidade equatorial",
+   "ausência total de chuvas no ano",
+   "elevação da temperatura a 40 °C",
+   "queda de temperatura e possibilidade de geada"
+  ],
+  "correta": 4,
+  "explicacao": "A massa polar atlântica resfria o Sul."
+ },
+ {
+  "id": "q27941",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A zona de convergência intertropical (ZCIT) influencia o Norte/Nordeste brasileiro ao:",
+  "alternativas": [
+   "favorecer chuvas quando se desloca para o sul no verão austral",
+   "bloquear toda precipitação",
+   "provocar geadas no litoral",
+   "gerar neve na Amazônia",
+   "secar permanentemente o litoral"
+  ],
+  "correta": 0,
+  "explicacao": "A ZCIT traz instabilidade e chuva.",
+  "imagem": "imagens/ADM-q27941.png"
+ },
+ {
+  "id": "q27942",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O rio São Francisco é conhecido por:",
+  "alternativas": [
+   "ser um rio totalmente subterrâneo",
+   "atravessar áreas semiáridas e ser importante para irrigação e energia",
+   "não passar pelo Nordeste",
+   "ser afluente do Amazonas",
+   "nascer e desaguar no Pacífico"
+  ],
+  "correta": 1,
+  "explicacao": "O São Francisco corta o semiárido nordestino."
+ },
+ {
+  "id": "q27943",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A bacia do Paraná é importante sobretudo para:",
+  "alternativas": [
+   "produção de neve",
+   "irrigação do deserto",
+   "geração de energia hidrelétrica e navegação",
+   "extração de sal marinho",
+   "pesca oceânica"
+  ],
+  "correta": 2,
+  "explicacao": "Grandes usinas como Itaipu estão nessa bacia.",
+  "imagem": "imagens/ADM-q27943.png"
+ },
+ {
+  "id": "q27944",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Os pampas (campos sulinos) ocorrem principalmente:",
+  "alternativas": [
+   "no litoral do Pará",
+   "no Amapá",
+   "em Rondônia",
+   "no Rio Grande do Sul",
+   "no sertão da Bahia"
+  ],
+  "correta": 3,
+  "explicacao": "Os pampas são campos do sul gaúcho."
+ },
+ {
+  "id": "q27945",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A floresta de araucárias (Mata de Araucárias) é típica de:",
+  "alternativas": [
+   "litoral equatorial",
+   "sertão semiárido",
+   "manguezais",
+   "planície amazônica alagada",
+   "áreas mais frias do Sul e Sudeste, em altitude"
+  ],
+  "correta": 4,
+  "explicacao": "Araucárias ocorrem em clima subtropical de altitude.",
+  "imagem": "imagens/ADM-q27945.png"
+ },
+ {
+  "id": "q27946",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Manguezais são ecossistemas de transição entre:",
+  "alternativas": [
+   "ambiente terrestre e marinho, em áreas costeiras abrigadas",
+   "planalto e depressão",
+   "rio de altitude e geleira",
+   "cerrado e caatinga apenas",
+   "deserto e floresta"
+  ],
+  "correta": 0,
+  "explicacao": "Mangues ficam na zona costeira de marés."
+ },
+ {
+  "id": "q27947",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O relevo brasileiro é predominantemente formado por:",
+  "alternativas": [
+   "geleiras continentais",
+   "planaltos e depressões, com planícies mais restritas",
+   "fiordes profundos",
+   "altas cordilheiras jovens",
+   "vulcões ativos extensos"
+  ],
+  "correta": 1,
+  "explicacao": "O Brasil não tem cordilheiras jovens nem vulcanismo ativo.",
+  "imagem": "imagens/ADM-q27947.png"
+ },
+ {
+  "id": "q27948",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A Chapada Diamantina localiza-se:",
+  "alternativas": [
+   "na foz do rio Doce",
+   "no litoral do Paraná",
+   "no interior da Bahia",
+   "no oeste de Mato Grosso",
+   "no norte do Amapá"
+  ],
+  "correta": 2,
+  "explicacao": "É um planalto/chapada baiano."
+ },
+ {
+  "id": "q27949",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O clima subtropical, com estações bem definidas e inverno frio, predomina:",
+  "alternativas": [
+   "na Amazônia ocidental",
+   "no litoral equatorial",
+   "no sertão nordestino",
+   "na Região Sul",
+   "no extremo norte de Roraima"
+  ],
+  "correta": 3,
+  "explicacao": "O Sul tem clima subtropical.",
+  "imagem": "imagens/ADM-q27949.png"
+ },
+ {
+  "id": "q27950",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A depressão sertaneja e do São Francisco está associada a:",
+  "alternativas": [
+   "planície amazônica",
+   "campos gaúchos",
+   "serras do Sul",
+   "altas montanhas litorâneas",
+   "áreas rebaixadas do Nordeste, em parte semiáridas"
+  ],
+  "correta": 4,
+  "explicacao": "É unidade de relevo do Nordeste interior."
+ },
+ {
+  "id": "q27951",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O Aquífero Guarani estende-se por áreas de:",
+  "alternativas": [
+   "Brasil, Argentina, Paraguai e Uruguai",
+   "apenas a Amazônia",
+   "exclusivamente o Nordeste",
+   "apenas Portugal e Espanha",
+   "somente o Chile"
+  ],
+  "correta": 0,
+  "explicacao": "É um grande aquífero transfronteiriço do Cone Sul."
+ },
+ {
+  "id": "q27952",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A foz do rio Amazonas forma:",
+  "alternativas": [
+   "uma barra de gelo",
+   "um estuário/delta complexo com ilhas, como Marajó",
+   "um fiorde glacial",
+   "uma cachoeira no mar",
+   "um lago fechado sem saída"
+  ],
+  "correta": 1,
+  "explicacao": "Na foz há ilhas como Marajó.",
+  "imagem": "imagens/ADM-q27952.png"
+ },
+ {
+  "id": "q27953",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Restingas são formações associadas a:",
+  "alternativas": [
+   "altas chapadas interiores",
+   "vulcões extintos",
+   "depósitos arenosos costeiros",
+   "depressões semiáridas",
+   "florestas de altitude"
+  ],
+  "correta": 2,
+  "explicacao": "Restinga é vegetação/terreno arenoso litorâneo."
+ },
+ {
+  "id": "q27954",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O fenômeno El Niño tende, no Brasil, a favorecer:",
+  "alternativas": [
+   "neve no litoral baiano",
+   "ausência de efeito climático",
+   "chuvas uniformes em todo o país",
+   "chuvas acima da média no Sul e seca em parte do Norte/Nordeste",
+   "geada generalizada no Equador"
+  ],
+  "correta": 3,
+  "explicacao": "É o padrão típico associado ao El Niño.",
+  "imagem": "imagens/ADM-q27954.png"
+ },
+ {
+  "id": "q27955",
+  "materia": "Geografia",
+  "assunto": "Aspectos físicos do Brasil",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A bacia Tocantins-Araguaia deságua:",
+  "alternativas": [
+   "no lago Titicaca",
+   "no rio São Francisco",
+   "no rio da Prata",
+   "no oceano Pacífico",
+   "na região da foz do Amazonas/estuário, próximo a Belém"
+  ],
+  "correta": 4,
+  "explicacao": "O Tocantins chega ao estuário amazônico."
+ },
+ {
+  "id": "q27956",
+  "materia": "Geografia",
+  "assunto": "Espaço agrário e urbano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A expansão da fronteira agrícola brasileira nas últimas décadas avançou sobretudo sobre:",
+  "alternativas": [
+   "Cerrado e áreas de transição para a Amazônia (ex.: MATOPIBA)",
+   "apenas ilhas oceânicas",
+   "apenas o litoral urbanizado",
+   "somente áreas de mangue",
+   "exclusivamente o Sul já ocupado"
+  ],
+  "correta": 0,
+  "explicacao": "A fronteira avançou pelo Centro-Oeste/Norte e MATOPIBA.",
+  "imagem": "imagens/ADM-q27956.png"
+ },
+ {
+  "id": "q27957",
+  "materia": "Geografia",
+  "assunto": "Espaço agrário e urbano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "MATOPIBA refere-se a áreas de expansão agropecuária em:",
+  "alternativas": [
+   "Mato Grosso, Paraná, Piauí e Acre",
+   "Maranhão, Tocantins, Piauí e Bahia",
+   "Maranhão, Tocantins, Pará e Bahia",
+   "Minas, Tocantins, Piauí e Alagoas",
+   "Maranhão, Tocantins, Piauí e Amazonas"
+  ],
+  "correta": 1,
+  "explicacao": "Sigla dos quatro estados."
+ },
+ {
+  "id": "q27958",
+  "materia": "Geografia",
+  "assunto": "Espaço agrário e urbano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A agricultura familiar caracteriza-se, em geral, por:",
+  "alternativas": [
+   "produção apenas para exportação",
+   "ausência de produção de alimentos",
+   "mão de obra predominantemente da família e menor escala de produção",
+   "grandes latifúndios monocultores",
+   "uso exclusivo de robôs"
+  ],
+  "correta": 2,
+  "explicacao": "Definição legal e social da agricultura familiar.",
+  "imagem": "imagens/ADM-q27958.png"
+ },
+ {
+  "id": "q27959",
+  "materia": "Geografia",
+  "assunto": "Espaço agrário e urbano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O agronegócio brasileiro destaca-se na exportação de:",
+  "alternativas": [
+   "exclusivamente madeira de mangue",
+   "apenas frutas tropicais in natura",
+   "apenas pescado artesanal",
+   "soja, milho, carnes e açúcar, entre outros",
+   "somente artesanato"
+  ],
+  "correta": 3,
+  "explicacao": "São commodities centrais da pauta exportadora."
+ },
+ {
+  "id": "q27960",
+  "materia": "Geografia",
+  "assunto": "Espaço agrário e urbano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A concentração fundiária no Brasil significa:",
+  "alternativas": [
+   "fim dos conflitos no campo",
+   "distribuição igualitária das terras",
+   "ausência de propriedades rurais",
+   "predomínio de minifúndios produtivos apenas",
+   "grande parcela das terras nas mãos de poucos proprietários"
+  ],
+  "correta": 4,
+  "explicacao": "Concentração = desigualdade na posse da terra.",
+  "imagem": "imagens/ADM-q27960.png"
+ },
+ {
+  "id": "q27961",
+  "materia": "Geografia",
+  "assunto": "Espaço agrário e urbano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Uma região metropolitana é formada por:",
+  "alternativas": [
+   "uma metrópole e municípios vizinhos integrados funcionalmente",
+   "um único bairro rural",
+   "apenas áreas de preservação",
+   "um conjunto de fazendas",
+   "somente capitais estaduais"
+  ],
+  "correta": 0,
+  "explicacao": "Integração funcional entre municípios."
+ },
+ {
+  "id": "q27962",
+  "materia": "Geografia",
+  "assunto": "Espaço agrário e urbano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Conurbação ocorre quando:",
+  "alternativas": [
+   "o campo invade a cidade",
+   "manchas urbanas de municípios vizinhos se encontram e se integram",
+   "rios são canalizados",
+   "a população rural aumenta",
+   "uma cidade é abandonada"
+  ],
+  "correta": 1,
+  "explicacao": "Crescimento urbano contínuo entre municípios.",
+  "imagem": "imagens/ADM-q27962.png"
+ },
+ {
+  "id": "q27963",
+  "materia": "Geografia",
+  "assunto": "Espaço agrário e urbano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Favelas/assentamentos precários urbanos associam-se, em geral, a:",
+  "alternativas": [
+   "zonas rurais produtivas",
+   "condomínios fechados de luxo",
+   "ocupação informal e carência de infraestrutura e serviços",
+   "bairros planejados de alto padrão",
+   "áreas exclusivamente industriais"
+  ],
+  "correta": 2,
+  "explicacao": "Marcados por informalidade e déficit de serviços."
+ },
+ {
+  "id": "q27964",
+  "materia": "Geografia",
+  "assunto": "Espaço agrário e urbano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A hierarquia urbana brasileira tem no topo, como metrópoles globais/nacionais, cidades como:",
+  "alternativas": [
+   "nenhuma cidade brasileira",
+   "apenas cidades pequenas do interior",
+   "somente capitais do Norte",
+   "São Paulo e Rio de Janeiro",
+   "exclusivamente cidades litorâneas médias"
+  ],
+  "correta": 3,
+  "explicacao": "São Paulo e Rio lideram a rede urbana.",
+  "imagem": "imagens/ADM-q27964.png"
+ },
+ {
+  "id": "q27965",
+  "materia": "Geografia",
+  "assunto": "Espaço agrário e urbano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Migração pendular é o deslocamento:",
+  "alternativas": [
+   "definitivo para outro país",
+   "sazonal de colheita apenas",
+   "de turistas em férias",
+   "de animais migratórios",
+   "diário entre moradia e trabalho/estudo, geralmente entre municípios"
+  ],
+  "correta": 4,
+  "explicacao": "É o vai-e-vem diário casa–trabalho."
+ },
+ {
+  "id": "q27966",
+  "materia": "Geografia",
+  "assunto": "Espaço agrário e urbano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A urbanização brasileira intensificou-se a partir de meados do século XX associada a:",
+  "alternativas": [
+   "industrialização e êxodo rural",
+   "fim das indústrias",
+   "queda da população urbana",
+   "proibição de migrar",
+   "retorno massivo ao campo"
+  ],
+  "correta": 0,
+  "explicacao": "Industrialização atraiu população às cidades.",
+  "imagem": "imagens/ADM-q27966.png"
+ },
+ {
+  "id": "q27967",
+  "materia": "Geografia",
+  "assunto": "Espaço agrário e urbano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Espaço agrário modernizado (agricultura de precisão) utiliza:",
+  "alternativas": [
+   "somente irrigação por inundação natural",
+   "GPS, sensores e máquinas para otimizar plantio e insumos",
+   "exclusivamente mão de obra manual",
+   "apenas enxada e tração animal",
+   "nenhuma tecnologia"
+  ],
+  "correta": 1,
+  "explicacao": "Precisão usa geotecnologias e sensores."
+ },
+ {
+  "id": "q27968",
+  "materia": "Geografia",
+  "assunto": "Espaço agrário e urbano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O êxodo rural é:",
+  "alternativas": [
+   "a expansão de florestas",
+   "a volta da cidade ao campo",
+   "a saída de população do campo para as cidades",
+   "a migração entre países",
+   "o turismo rural"
+  ],
+  "correta": 2,
+  "explicacao": "Êxodo rural = campo → cidade."
+ },
+ {
+  "id": "q27969",
+  "materia": "Geografia",
+  "assunto": "Espaço agrário e urbano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Problemas típicos de grandes cidades brasileiras incluem:",
+  "alternativas": [
+   "ausência total de transporte",
+   "excesso de áreas rurais centrais",
+   "falta de população",
+   "congestionamentos, poluição e déficit habitacional",
+   "clima glacial permanente"
+  ],
+  "correta": 3,
+  "explicacao": "São problemas urbanos recorrentes.",
+  "imagem": "imagens/ADM-q27969.png"
+ },
+ {
+  "id": "q27970",
+  "materia": "Geografia",
+  "assunto": "Espaço agrário e urbano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Cidades médias vêm crescendo no Brasil, entre outros fatores, por:",
+  "alternativas": [
+   "fim do comércio",
+   "ausência de estradas",
+   "queda de todos os serviços",
+   "proibição de morar em capitais",
+   "desconcentração industrial e oferta de serviços regionais"
+  ],
+  "correta": 4,
+  "explicacao": "Interiorização de indústria e serviços."
+ },
+ {
+  "id": "q27971",
+  "materia": "Geografia",
+  "assunto": "Dinâmica da população brasileira",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Transição demográfica é o processo de:",
+  "alternativas": [
+   "queda das taxas de natalidade e mortalidade ao longo do tempo",
+   "crescimento apenas urbano",
+   "envelhecimento sem mudança de natalidade",
+   "aumento simultâneo e permanente de ambas",
+   "migração apenas internacional"
+  ],
+  "correta": 0,
+  "explicacao": "Transição: mortalidade cai, depois natalidade.",
+  "imagem": "imagens/ADM-q27971.png"
+ },
+ {
+  "id": "q27972",
+  "materia": "Geografia",
+  "assunto": "Dinâmica da população brasileira",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Pirâmide etária com base larga e topo estreito indica população:",
+  "alternativas": [
+   "estável sem jovens",
+   "jovem, com alta proporção de crianças",
+   "envelhecida",
+   "sem nascimentos",
+   "majoritariamente idosa"
+  ],
+  "correta": 1,
+  "explicacao": "Base larga = muitos jovens."
+ },
+ {
+  "id": "q27973",
+  "materia": "Geografia",
+  "assunto": "Dinâmica da população brasileira",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O envelhecimento populacional brasileiro decorre principalmente de:",
+  "alternativas": [
+   "aumento da natalidade",
+   "queda da expectativa de vida",
+   "queda da fecundidade e aumento da expectativa de vida",
+   "imigração de jovens apenas",
+   "aumento da mortalidade infantil"
+  ],
+  "correta": 2,
+  "explicacao": "Menos filhos e vida mais longa.",
+  "imagem": "imagens/ADM-q27973.png"
+ },
+ {
+  "id": "q27974",
+  "materia": "Geografia",
+  "assunto": "Dinâmica da população brasileira",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Densidade demográfica é calculada por:",
+  "alternativas": [
+   "nascimentos menos óbitos",
+   "população urbana menos rural",
+   "PIB dividido pela população",
+   "população dividida pela área",
+   "área dividida pela população"
+  ],
+  "correta": 3,
+  "explicacao": "Densidade = hab/km²."
+ },
+ {
+  "id": "q27975",
+  "materia": "Geografia",
+  "assunto": "Dinâmica da população brasileira",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A Região Sudeste concentra a maior parcela da população brasileira, seguida em geral por:",
+  "alternativas": [
+   "Sul empatado em primeiro",
+   "nenhuma outra região",
+   "Norte",
+   "Centro-Oeste",
+   "Nordeste"
+  ],
+  "correta": 4,
+  "explicacao": "Sudeste > Nordeste > Sul > Norte/Centro-Oeste em população total.",
+  "imagem": "imagens/ADM-q27975.png"
+ },
+ {
+  "id": "q27976",
+  "materia": "Geografia",
+  "assunto": "Dinâmica da população brasileira",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Taxa de fecundidade refere-se a:",
+  "alternativas": [
+   "número médio de filhos por mulher",
+   "idosos por família",
+   "óbitos por mil habitantes",
+   "migrantes por ano",
+   "crianças matriculadas"
+  ],
+  "correta": 0,
+  "explicacao": "Fecundidade = filhos por mulher."
+ },
+ {
+  "id": "q27977",
+  "materia": "Geografia",
+  "assunto": "Dinâmica da população brasileira",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Expectativa de vida ao nascer expressa:",
+  "alternativas": [
+   "idade máxima já registrada",
+   "anos médios que um recém-nascido viveria mantidas as condições de mortalidade",
+   "idade média da população",
+   "anos de escolaridade",
+   "idade de aposentadoria"
+  ],
+  "correta": 1,
+  "explicacao": "É indicador de mortalidade/longevidade.",
+  "imagem": "imagens/ADM-q27977.png"
+ },
+ {
+  "id": "q27978",
+  "materia": "Geografia",
+  "assunto": "Dinâmica da população brasileira",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Migrações internas no Brasil historicamente incluíram forte fluxo:",
+  "alternativas": [
+   "do Sul para o Norte exclusivamente",
+   "de capitais para áreas rurais isoladas",
+   "do Nordeste para o Sudeste",
+   "nenhum fluxo relevante",
+   "do Sudeste para a Amazônia apenas"
+  ],
+  "correta": 2,
+  "explicacao": "Fluxo clássico nordestino para o Sudeste industrial."
+ },
+ {
+  "id": "q27979",
+  "materia": "Geografia",
+  "assunto": "Dinâmica da população brasileira",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "População economicamente ativa (PEA) compreende pessoas:",
+  "alternativas": [
+   "exclusivamente empregadores",
+   "apenas servidores públicos",
+   "apenas aposentados",
+   "ocupadas e desocupadas em busca de trabalho, em idade ativa",
+   "somente crianças"
+  ],
+  "correta": 3,
+  "explicacao": "PEA = força de trabalho.",
+  "imagem": "imagens/ADM-q27979.png"
+ },
+ {
+  "id": "q27980",
+  "materia": "Geografia",
+  "assunto": "Dinâmica da população brasileira",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Razão de dependência relaciona:",
+  "alternativas": [
+   "renda a impostos apenas",
+   "exportações a importações",
+   "área urbana a rural",
+   "nascimentos a casamentos",
+   "população dependente (jovens e idosos) à população em idade ativa"
+  ],
+  "correta": 4,
+  "explicacao": "Mede peso de dependentes sobre ativos."
+ },
+ {
+  "id": "q27981",
+  "materia": "Geografia",
+  "assunto": "Dinâmica da população brasileira",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O bônus demográfico ocorre quando:",
+  "alternativas": [
+   "a proporção de pessoas em idade ativa é relativamente alta",
+   "há mais idosos que ativos",
+   "a natalidade dispara",
+   "a população total cai a zero",
+   "não há jovens"
+  ],
+  "correta": 0,
+  "explicacao": "Janela de maior proporção de ativos.",
+  "imagem": "imagens/ADM-q27981.png"
+ },
+ {
+  "id": "q27982",
+  "materia": "Geografia",
+  "assunto": "Dinâmica da população brasileira",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Urbanização é medida, em geral, pela:",
+  "alternativas": [
+   "área construída total",
+   "proporção da população que vive em áreas urbanas",
+   "número de veículos",
+   "extensão de rodovias",
+   "quantidade de indústrias"
+  ],
+  "correta": 1,
+  "explicacao": "Taxa de urbanização = % urbana."
+ },
+ {
+  "id": "q27983",
+  "materia": "Geografia",
+  "assunto": "Dinâmica da população brasileira",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Mortalidade infantil é expressa por óbitos de menores de um ano:",
+  "alternativas": [
+   "por família",
+   "por cem casamentos",
+   "por mil nascidos vivos",
+   "por mil idosos",
+   "por km²"
+  ],
+  "correta": 2,
+  "explicacao": "Indicador clássico por mil nascidos vivos.",
+  "imagem": "imagens/ADM-q27983.png"
+ },
+ {
+  "id": "q27984",
+  "materia": "Geografia",
+  "assunto": "Dinâmica da população brasileira",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Saldo migratório positivo de uma área significa:",
+  "alternativas": [
+   "mais saídas que entradas",
+   "mais óbitos que nascimentos",
+   "queda da população total sempre",
+   "mais entradas que saídas de migrantes no período",
+   "ausência de migração"
+  ],
+  "correta": 3,
+  "explicacao": "Entradas − saídas > 0."
+ },
+ {
+  "id": "q27985",
+  "materia": "Geografia",
+  "assunto": "Dinâmica da população brasileira",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A população brasileira ultrapassou, no Censo 2022, aproximadamente:",
+  "alternativas": [
+   "150 milhões",
+   "180 milhões",
+   "250 milhões",
+   "300 milhões",
+   "203 milhões de habitantes"
+  ],
+  "correta": 4,
+  "explicacao": "Censo 2022: cerca de 203,1 milhões."
+ },
+ {
+  "id": "q27986",
+  "materia": "Geografia",
+  "assunto": "Formação territorial e divisão político-administrativa",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O Brasil possui atualmente quantas unidades da federação?",
+  "alternativas": [
+   "27 (26 estados e o Distrito Federal)",
+   "25 estados e 2 distritos",
+   "28 estados",
+   "24 estados e o DF",
+   "26 no total"
+  ],
+  "correta": 0,
+  "explicacao": "26 estados + DF = 27 UF.",
+  "imagem": "imagens/ADM-q27986.png"
+ },
+ {
+  "id": "q27987",
+  "materia": "Geografia",
+  "assunto": "Formação territorial e divisão político-administrativa",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A capital federal, Brasília, localiza-se:",
+  "alternativas": [
+   "na Região Norte",
+   "no Distrito Federal, no Planalto Central",
+   "em Minas Gerais",
+   "no estado de Goiás como capital estadual",
+   "no litoral do Sudeste"
+  ],
+  "correta": 1,
+  "explicacao": "Brasília fica no DF."
+ },
+ {
+  "id": "q27988",
+  "materia": "Geografia",
+  "assunto": "Formação territorial e divisão político-administrativa",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Tocantins foi criado a partir do desmembramento de:",
+  "alternativas": [
+   "Maranhão",
+   "Pará",
+   "Goiás, com a Constituição de 1988",
+   "Mato Grosso",
+   "Bahia"
+  ],
+  "correta": 2,
+  "explicacao": "Tocantins surgiu de Goiás em 1988.",
+  "imagem": "imagens/ADM-q27988.png"
+ },
+ {
+  "id": "q27989",
+  "materia": "Geografia",
+  "assunto": "Formação territorial e divisão político-administrativa",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Mato Grosso do Sul foi criado a partir de:",
+  "alternativas": [
+   "Goiás",
+   "Paraná",
+   "São Paulo",
+   "Mato Grosso, na década de 1970",
+   "Rondônia"
+  ],
+  "correta": 3,
+  "explicacao": "Desmembrado de Mato Grosso (1977/1979)."
+ },
+ {
+  "id": "q27990",
+  "materia": "Geografia",
+  "assunto": "Formação territorial e divisão político-administrativa",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O estado brasileiro de maior área territorial é:",
+  "alternativas": [
+   "Mato Grosso",
+   "Minas Gerais",
+   "Bahia",
+   "Pará",
+   "Amazonas"
+  ],
+  "correta": 4,
+  "explicacao": "Amazonas é o maior estado em área.",
+  "imagem": "imagens/ADM-q27990.png"
+ },
+ {
+  "id": "q27991",
+  "materia": "Geografia",
+  "assunto": "Formação territorial e divisão político-administrativa",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O menor estado brasileiro em área é:",
+  "alternativas": [
+   "Sergipe",
+   "Espírito Santo",
+   "Paraíba",
+   "Alagoas",
+   "Rio de Janeiro"
+  ],
+  "correta": 0,
+  "explicacao": "Sergipe é o menor estado."
+ },
+ {
+  "id": "q27992",
+  "materia": "Geografia",
+  "assunto": "Formação territorial e divisão político-administrativa",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "As cinco grandes regiões do Brasil definidas pelo IBGE são:",
+  "alternativas": [
+   "Norte, Nordeste, Sul, Sudeste e Amazônia Legal",
+   "Norte, Nordeste, Centro-Oeste, Sudeste e Sul",
+   "Norte, Sul, Leste, Oeste e Centro",
+   "Amazônia, Cerrado, Caatinga, Pampa e Pantanal",
+   "Litoral, Interior, Sertão, Serra e Planície"
+  ],
+  "correta": 1,
+  "explicacao": "Divisão regional oficial do IBGE.",
+  "imagem": "imagens/ADM-q27992.png"
+ },
+ {
+  "id": "q27993",
+  "materia": "Geografia",
+  "assunto": "Formação territorial e divisão político-administrativa",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A Amazônia Legal abrange:",
+  "alternativas": [
+   "apenas o estado do Amazonas",
+   "somente áreas de floresta densa",
+   "estados da Região Norte e partes de Mato Grosso e Maranhão",
+   "apenas o Pará",
+   "exclusivamente terras indígenas"
+  ],
+  "correta": 2,
+  "explicacao": "Inclui Norte + MT e parte do MA."
+ },
+ {
+  "id": "q27994",
+  "materia": "Geografia",
+  "assunto": "Formação territorial e divisão político-administrativa",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O Tratado de Tordesilhas (1494) dividia terras entre:",
+  "alternativas": [
+   "França e Holanda",
+   "Inglaterra e Portugal",
+   "Espanha e França",
+   "Portugal e Espanha",
+   "Brasil e Argentina"
+  ],
+  "correta": 3,
+  "explicacao": "Acordo luso-espanhol de 1494.",
+  "imagem": "imagens/ADM-q27994.png"
+ },
+ {
+  "id": "q27995",
+  "materia": "Geografia",
+  "assunto": "Formação territorial e divisão político-administrativa",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A interiorização da capital (Rio de Janeiro → Brasília, 1960) buscava, entre outros objetivos:",
+  "alternativas": [
+   "transferir a capital para a Amazônia",
+   "criar um novo país",
+   "aproximar a capital do litoral",
+   "abandonar o Centro-Oeste",
+   "integrar o interior e estimular a ocupação do Centro-Oeste"
+  ],
+  "correta": 4,
+  "explicacao": "Meta de integração nacional."
+ },
+ {
+  "id": "q27996",
+  "materia": "Geografia",
+  "assunto": "Censos, pesquisas e indicadores do IBGE",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O IBGE é o órgão brasileiro responsável, entre outras atribuições, por:",
+  "alternativas": [
+   "realizar censos e produzir estatísticas e informações geográficas oficiais",
+   "administrar rodovias",
+   "emitir moeda",
+   "fiscalizar fronteiras",
+   "julgar crimes eleitorais"
+  ],
+  "correta": 0,
+  "explicacao": "IBGE produz estatísticas e geociências oficiais.",
+  "imagem": "imagens/ADM-q27996.png"
+ },
+ {
+  "id": "q27997",
+  "materia": "Geografia",
+  "assunto": "Censos, pesquisas e indicadores do IBGE",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O Censo Demográfico brasileiro é realizado, em regra, a cada:",
+  "alternativas": [
+   "2 anos",
+   "10 anos",
+   "5 anos",
+   "15 anos",
+   "20 anos"
+  ],
+  "correta": 1,
+  "explicacao": "Periodicidade decenal (2022 o mais recente)."
+ },
+ {
+  "id": "q27998",
+  "materia": "Geografia",
+  "assunto": "Censos, pesquisas e indicadores do IBGE",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A PNAD Contínua investiga principalmente:",
+  "alternativas": [
+   "somente produção industrial",
+   "exclusivamente safra agrícola",
+   "mercado de trabalho e condições de vida dos domicílios, de forma contínua",
+   "apenas turismo internacional",
+   "apenas preços de combustíveis"
+  ],
+  "correta": 2,
+  "explicacao": "Pesquisa domiciliar contínua do IBGE.",
+  "imagem": "imagens/ADM-q27998.png"
+ },
+ {
+  "id": "q27999",
+  "materia": "Geografia",
+  "assunto": "Censos, pesquisas e indicadores do IBGE",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O IPCA, calculado pelo IBGE, mede:",
+  "alternativas": [
+   "a safra de grãos",
+   "o câmbio",
+   "a produção industrial",
+   "a inflação de preços ao consumidor amplo",
+   "o desemprego"
+  ],
+  "correta": 3,
+  "explicacao": "IPCA é o índice oficial de inflação."
+ },
+ {
+  "id": "q28000",
+  "materia": "Geografia",
+  "assunto": "Censos, pesquisas e indicadores do IBGE",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O Censo Agropecuário levanta informações sobre:",
+  "alternativas": [
+   "apenas transportes",
+   "apenas preços urbanos",
+   "somente escolas",
+   "exclusivamente hospitais",
+   "estabelecimentos agropecuários, produção e pessoal ocupado no campo"
+  ],
+  "correta": 4,
+  "explicacao": "Censo do setor agropecuário.",
+  "imagem": "imagens/ADM-q28000.png"
+ },
+ {
+  "id": "q28001",
+  "materia": "Geografia",
+  "assunto": "Censos, pesquisas e indicadores do IBGE",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Contagem da População, quando realizada entre censos, tem por objetivo:",
+  "alternativas": [
+   "atualizar a contagem populacional dos municípios",
+   "substituir o IPCA",
+   "contar apenas empresas",
+   "medir chuvas",
+   "mapear solos apenas"
+  ],
+  "correta": 0,
+  "explicacao": "Atualização populacional intercensitária."
+ },
+ {
+  "id": "q28002",
+  "materia": "Geografia",
+  "assunto": "Censos, pesquisas e indicadores do IBGE",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Estimativas populacionais anuais do IBGE servem, entre outros usos, para:",
+  "alternativas": [
+   "fixar a taxa de juros",
+   "cálculo de repasses e indicadores que dependem da população municipal",
+   "determinar o câmbio",
+   "julgar eleições",
+   "definir o salário mínimo sozinhas"
+  ],
+  "correta": 1,
+  "explicacao": "Usadas em repasses como o FPM."
+ },
+ {
+  "id": "q28003",
+  "materia": "Geografia",
+  "assunto": "Censos, pesquisas e indicadores do IBGE",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A malha municipal do IBGE representa:",
+  "alternativas": [
+   "exclusivamente terras indígenas",
+   "apenas bacias hidrográficas",
+   "os limites oficiais dos municípios brasileiros",
+   "apenas rodovias",
+   "somente áreas urbanas"
+  ],
+  "correta": 2,
+  "explicacao": "Base cartográfica dos limites municipais.",
+  "imagem": "imagens/ADM-q28003.png"
+ },
+ {
+  "id": "q28004",
+  "materia": "Geografia",
+  "assunto": "Censos, pesquisas e indicadores do IBGE",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Setor censitário é:",
+  "alternativas": [
+   "uma zona eleitoral apenas",
+   "um estado inteiro",
+   "uma região metropolitana",
+   "a menor unidade territorial de coleta do censo",
+   "um bairro nobre"
+  ],
+  "correta": 3,
+  "explicacao": "Unidade operacional de coleta censitária."
+ },
+ {
+  "id": "q28005",
+  "materia": "Geografia",
+  "assunto": "Censos, pesquisas e indicadores do IBGE",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Questionário da amostra no Censo Demográfico é aplicado a:",
+  "alternativas": [
+   "todos os domicílios com as mesmas perguntas longas",
+   "apenas empresas",
+   "somente domicílios rurais",
+   "apenas capitais",
+   "uma parte dos domicílios, com perguntas mais detalhadas"
+  ],
+  "correta": 4,
+  "explicacao": "Amostra recebe questionário expandido.",
+  "imagem": "imagens/ADM-q28005.png"
+ },
+ {
+  "id": "q28006",
+  "materia": "Geografia",
+  "assunto": "Censos, pesquisas e indicadores do IBGE",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O PIB brasileiro é calculado, no sistema de contas nacionais, pelo:",
+  "alternativas": [
+   "IBGE",
+   "Ministério da Fazenda sozinho",
+   "Congresso Nacional",
+   "Tribunal de Contas",
+   "Banco Central apenas"
+  ],
+  "correta": 0,
+  "explicacao": "Contas nacionais são do IBGE."
+ },
+ {
+  "id": "q28007",
+  "materia": "Geografia",
+  "assunto": "Censos, pesquisas e indicadores do IBGE",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Geociências no IBGE envolvem, entre outros produtos:",
+  "alternativas": [
+   "exclusivamente petróleo",
+   "cartografia, geodésia e informações ambientais/territoriais",
+   "apenas astronomia",
+   "apenas previsão do tempo diária",
+   "somente mineração"
+  ],
+  "correta": 1,
+  "explicacao": "Área de geografia/cartografia/geodésia.",
+  "imagem": "imagens/ADM-q28007.png"
+ },
+ {
+  "id": "q28008",
+  "materia": "Geografia",
+  "assunto": "Censos, pesquisas e indicadores do IBGE",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A Rede Brasileira de Monitoramento Contínuo (RBMC), ligada ao IBGE, fornece dados de:",
+  "alternativas": [
+   "qualidade do ar apenas",
+   "preços ao consumidor",
+   "posicionamento geodésico por GNSS",
+   "safra agrícola",
+   "tráfego urbano"
+  ],
+  "correta": 2,
+  "explicacao": "Estações GNSS de referência geodésica."
+ },
+ {
+  "id": "q28009",
+  "materia": "Geografia",
+  "assunto": "Censos, pesquisas e indicadores do IBGE",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em pesquisa por amostragem, margem de erro expressa:",
+  "alternativas": [
+   "erro de digitação",
+   "fraude comprovada",
+   "diferença entre estados",
+   "a incerteza estatística da estimativa em relação ao valor populacional",
+   "custo da pesquisa"
+  ],
+  "correta": 3,
+  "explicacao": "Incerteza inerente à amostra.",
+  "imagem": "imagens/ADM-q28009.png"
+ },
+ {
+  "id": "q28010",
+  "materia": "Geografia",
+  "assunto": "Censos, pesquisas e indicadores do IBGE",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Sigilo estatístico nas pesquisas do IBGE significa que:",
+  "alternativas": [
+   "respostas são vendidas",
+   "questionários são expostos",
+   "não há coleta domiciliar",
+   "nomes são publicados",
+   "dados individuais são protegidos e divulgados apenas de forma agregada"
+  ],
+  "correta": 4,
+  "explicacao": "Proteção legal dos dados individuais."
+ },
+ {
+  "id": "q28011",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Leia: “A equipe revisou o mapa três vezes antes de ir a campo, para não perder tempo com endereços errados.” Infere-se que a revisão tinha como finalidade:",
+  "alternativas": [
+   "evitar retrabalho e atrasos durante a coleta",
+   "alterar os endereços dos moradores",
+   "substituir a equipe",
+   "encurtar o mapa",
+   "dispensar a ida a campo"
+  ],
+  "correta": 0,
+  "explicacao": "Revisar antes evita erros em campo."
+ },
+ {
+  "id": "q28012",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Leia: “Embora o prazo fosse curto, o relatório foi entregue completo.” A relação entre as orações é de:",
+  "alternativas": [
+   "comparação",
+   "concessão",
+   "causa",
+   "finalidade",
+   "condição"
+  ],
+  "correta": 1,
+  "explicacao": "“Embora” introduz concessão."
+ },
+ {
+  "id": "q28013",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Leia: “O agente bateu à porta, aguardou alguns minutos e registrou a ausência.” A sequência indica, sobretudo:",
+  "alternativas": [
+   "opiniões do narrador",
+   "hipóteses futuras",
+   "ações em ordem cronológica",
+   "comparações",
+   "definições técnicas"
+  ],
+  "correta": 2,
+  "explicacao": "Verbos em sequência temporal."
+ },
+ {
+  "id": "q28014",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Leia: “Não é a quantidade de dados, mas a qualidade da coleta que garante um bom censo.” O autor valoriza principalmente:",
+  "alternativas": [
+   "a rapidez sem critério",
+   "o tamanho da equipe",
+   "o custo da operação",
+   "a qualidade da coleta",
+   "a quantidade de dados"
+  ],
+  "correta": 3,
+  "explicacao": "Contraste “não... mas”."
+ },
+ {
+  "id": "q28015",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Leia: “O bairro cresceu tanto que novas ruas surgiram onde antes havia mata.” Entende-se que houve:",
+  "alternativas": [
+   "mudança de clima",
+   "queda populacional",
+   "redução do bairro",
+   "reflorestamento urbano",
+   "expansão urbana sobre área antes vegetada"
+  ],
+  "correta": 4,
+  "explicacao": "Crescimento urbano ocupou a mata."
+ },
+ {
+  "id": "q28016",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Leia: “Se todos responderem ao questionário, o retrato do município ficará mais fiel.” A condição para o retrato fiel é:",
+  "alternativas": [
+   "a participação de todos nas respostas",
+   "a redução das perguntas",
+   "a impressão do questionário",
+   "o tamanho do município",
+   "a troca da equipe"
+  ],
+  "correta": 0,
+  "explicacao": "“Se” introduz condição."
+ },
+ {
+  "id": "q28017",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Leia: “O mapa estava desatualizado; por isso, algumas casas novas não apareciam.” A expressão “por isso” indica:",
+  "alternativas": [
+   "oposição",
+   "consequência",
+   "exemplificação",
+   "tempo",
+   "dúvida"
+  ],
+  "correta": 1,
+  "explicacao": "Consequência do mapa desatualizado."
+ },
+ {
+  "id": "q28018",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Leia: “A pesquisa ouviu moradores de todas as idades, do jovem ao idoso.” A ideia central é a de:",
+  "alternativas": [
+   "foco apenas em jovens",
+   "falta de entrevistados",
+   "abrangência etária dos entrevistados",
+   "pesquisa apenas documental",
+   "exclusão dos idosos"
+  ],
+  "correta": 2,
+  "explicacao": "Todas as idades foram ouvidas."
+ },
+ {
+  "id": "q28019",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Leia: “Ele falava baixo, como quem teme ser ouvido.” A comparação sugere:",
+  "alternativas": [
+   "certeza absoluta",
+   "indiferença",
+   "alegria",
+   "cautela/receio de ser escutado",
+   "pressa"
+  ],
+  "correta": 3,
+  "explicacao": "Falar baixo por receio."
+ },
+ {
+  "id": "q28020",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Leia: “O resultado surpreendeu: a cidade cresceu menos que o esperado.” O sinal de dois-pontos introduz:",
+  "alternativas": [
+   "uma enumeração de nomes",
+   "uma pergunta",
+   "uma citação literal",
+   "uma ordem",
+   "uma explicação do fato surpreendente"
+  ],
+  "correta": 4,
+  "explicacao": "Dois-pontos explicativos."
+ },
+ {
+  "id": "q28021",
+  "materia": "Língua Portuguesa",
+  "assunto": "Coesão e coerência",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "“Choveu muito; ____, a coleta foi adiada.” O conectivo adequado é:",
+  "alternativas": [
+   "portanto",
+   "porém",
+   "embora",
+   "se",
+   "como se"
+  ],
+  "correta": 0,
+  "explicacao": "Consequência: portanto."
+ },
+ {
+  "id": "q28022",
+  "materia": "Língua Portuguesa",
+  "assunto": "Coesão e coerência",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "“Ele estudou bastante, ____ não passou na primeira tentativa.” O conectivo de oposição é:",
+  "alternativas": [
+   "pois",
+   "mas",
+   "porque",
+   "assim",
+   "logo"
+  ],
+  "correta": 1,
+  "explicacao": "Oposição: mas."
+ },
+ {
+  "id": "q28023",
+  "materia": "Língua Portuguesa",
+  "assunto": "Coesão e coerência",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "“____ chegue cedo, você ainda encontrará fila.” O conectivo concessivo é:",
+  "alternativas": [
+   "Portanto",
+   "Então",
+   "Embora",
+   "Porque",
+   "Logo"
+  ],
+  "correta": 2,
+  "explicacao": "Concessão: embora (com subjuntivo)."
+ },
+ {
+  "id": "q28024",
+  "materia": "Língua Portuguesa",
+  "assunto": "Coesão e coerência",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "“Trabalhou em silêncio ____ não incomodar os moradores.” O conectivo de finalidade é:",
+  "alternativas": [
+   "porém",
+   "mas",
+   "embora",
+   "para",
+   "logo"
+  ],
+  "correta": 3,
+  "explicacao": "Finalidade: para."
+ },
+ {
+  "id": "q28025",
+  "materia": "Língua Portuguesa",
+  "assunto": "Coesão e coerência",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "“O mapa é antigo, ____ precisa ser atualizado.” O conectivo conclusivo é:",
+  "alternativas": [
+   "embora",
+   "se",
+   "quando",
+   "como",
+   "portanto"
+  ],
+  "correta": 4,
+  "explicacao": "Conclusão: portanto."
+ },
+ {
+  "id": "q28026",
+  "materia": "Língua Portuguesa",
+  "assunto": "Coesão e coerência",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "“Ele não só conferiu os dados, ____ também revisou o mapa.” O termo que completa a correlação é:",
+  "alternativas": [
+   "mas",
+   "se",
+   "logo",
+   "pois",
+   "nem"
+  ],
+  "correta": 0,
+  "explicacao": "Correlação “não só... mas também”."
+ },
+ {
+  "id": "q28027",
+  "materia": "Língua Portuguesa",
+  "assunto": "Coesão e coerência",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "“____ o agente chegou, os moradores já o aguardavam.” O conectivo temporal é:",
+  "alternativas": [
+   "Mas",
+   "Quando",
+   "Logo",
+   "Embora",
+   "Portanto"
+  ],
+  "correta": 1,
+  "explicacao": "Tempo: quando."
+ },
+ {
+  "id": "q28028",
+  "materia": "Língua Portuguesa",
+  "assunto": "Coesão e coerência",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "“A rua é estreita; ____, o carro não passa.” O conectivo de consequência é:",
+  "alternativas": [
+   "entretanto",
+   "apesar disso",
+   "por isso",
+   "contudo",
+   "todavia"
+  ],
+  "correta": 2,
+  "explicacao": "Consequência: por isso."
+ },
+ {
+  "id": "q28029",
+  "materia": "Língua Portuguesa",
+  "assunto": "Tipos textuais",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um texto que apresenta fatos de forma objetiva, respondendo a quem, o quê, quando e onde, é predominantemente:",
+  "alternativas": [
+   "poético",
+   "injuntivo",
+   "dramático",
+   "informativo/jornalístico",
+   "publicitário"
+  ],
+  "correta": 3,
+  "explicacao": "Texto informativo relata fatos."
+ },
+ {
+  "id": "q28030",
+  "materia": "Língua Portuguesa",
+  "assunto": "Tipos textuais",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Receitas e manuais de instrução são textos predominantemente:",
+  "alternativas": [
+   "líricos",
+   "argumentativos judiciais",
+   "descritivos apenas",
+   "narrativos ficcionais",
+   "injuntivos (orientam ações)"
+  ],
+  "correta": 4,
+  "explicacao": "Injuntivo orienta o fazer."
+ },
+ {
+  "id": "q28031",
+  "materia": "Língua Portuguesa",
+  "assunto": "Tipos textuais",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um editorial de jornal, ao defender um ponto de vista, é texto predominantemente:",
+  "alternativas": [
+   "argumentativo",
+   "descritivo",
+   "epistolar apenas",
+   "injuntivo",
+   "narrativo"
+  ],
+  "correta": 0,
+  "explicacao": "Editorial argumenta."
+ },
+ {
+  "id": "q28032",
+  "materia": "Língua Portuguesa",
+  "assunto": "Tipos textuais",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A descrição detalhada de uma paisagem, sem enredo, caracteriza texto predominantemente:",
+  "alternativas": [
+   "informativo de dados",
+   "descritivo",
+   "argumentativo",
+   "injuntivo",
+   "dramático"
+  ],
+  "correta": 1,
+  "explicacao": "Descrever características."
+ },
+ {
+  "id": "q28033",
+  "materia": "Língua Portuguesa",
+  "assunto": "Tipos textuais",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um conto com personagens, enredo e desfecho é texto predominantemente:",
+  "alternativas": [
+   "injuntivo",
+   "descritivo técnico",
+   "narrativo",
+   "argumentativo",
+   "normativo"
+  ],
+  "correta": 2,
+  "explicacao": "Narrativa conta uma história."
+ },
+ {
+  "id": "q28034",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Assinale a frase em norma culta quanto à concordância:",
+  "alternativas": [
+   "Haviam muitas casas no setor.",
+   "Existem menas casas aqui.",
+   "A gente vamos amanhã.",
+   "Fazem-se necessárias novas visitas ao bairro.",
+   "Fazem-se necessário novas visitas."
+  ],
+  "correta": 3,
+  "explicacao": "“Fazem-se necessárias” concorda; “haver” impessoal não vai ao plural."
+ },
+ {
+  "id": "q28035",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Assinale a frase correta quanto à regência:",
+  "alternativas": [
+   "Chegou no local às oito.",
+   "Prefiro mais mapa do que GPS.",
+   "O agente assistiu a reunião da equipe (sentido de presenciar).",
+   "Ele obedeceu o chefe sem questionar (norma culta).",
+   "O agente assistiu à reunião da equipe."
+  ],
+  "correta": 4,
+  "explicacao": "Assistir (presenciar) é transitivo indireto: assistiu à reunião."
+ },
+ {
+  "id": "q28036",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O uso da vírgula está correto em:",
+  "alternativas": [
+   "O agente, após conferir o mapa, saiu para a coleta.",
+   "A equipe revisou, os dados ontem.",
+   "O agente, saiu para a coleta.",
+   "Os moradores, responderam ao questionário.",
+   "O mapa, antigo foi atualizado."
+  ],
+  "correta": 0,
+  "explicacao": "Adjunto adverbial deslocado entre vírgulas."
+ },
+ {
+  "id": "q28037",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em “Os dados foram conferidos ontem”, o sujeito é:",
+  "alternativas": [
+   "ontem",
+   "Os dados",
+   "foram conferidos",
+   "conferidos ontem",
+   "sujeito inexistente"
+  ],
+  "correta": 1,
+  "explicacao": "Sujeito paciente “os dados”."
+ },
+ {
+  "id": "q28038",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Na frase “Ela entregou o relatório à supervisora”, “à supervisora” é:",
+  "alternativas": [
+   "sujeito",
+   "adjunto adnominal",
+   "objeto indireto",
+   "vocativo",
+   "objeto direto"
+  ],
+  "correta": 2,
+  "explicacao": "Entregar algo a alguém: objeto indireto."
+ },
+ {
+  "id": "q28039",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A palavra “rapidamente” pertence à classe dos:",
+  "alternativas": [
+   "pronomes",
+   "verbos",
+   "adjetivos",
+   "advérbios",
+   "substantivos"
+  ],
+  "correta": 3,
+  "explicacao": "Advérbio de modo."
+ },
+ {
+  "id": "q28040",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em “mapa atualizado”, a palavra “atualizado” funciona como:",
+  "alternativas": [
+   "interjeição",
+   "substantivo",
+   "advérbio",
+   "preposição",
+   "adjetivo (qualifica o substantivo)"
+  ],
+  "correta": 4,
+  "explicacao": "Qualifica “mapa”."
+ },
+ {
+  "id": "q28041",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O sinônimo mais adequado de “escasso” é:",
+  "alternativas": [
+   "insuficiente/raro",
+   "abundante",
+   "frequente",
+   "excessivo",
+   "comum"
+  ],
+  "correta": 0,
+  "explicacao": "Escasso = pouco, raro."
+ },
+ {
+  "id": "q28042",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O antônimo de “expandir” é:",
+  "alternativas": [
+   "estender",
+   "reduzir/contrair",
+   "aumentar",
+   "alargar",
+   "ampliar"
+  ],
+  "correta": 1,
+  "explicacao": "Antônimo de expandir."
+ },
+ {
+  "id": "q28043",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Na frase “O banco da praça estava ocupado”, “banco” significa assento. Esse fenômeno de uma palavra com vários sentidos é:",
+  "alternativas": [
+   "homonímia perfeita apenas",
+   "paronímia",
+   "polissemia",
+   "sinonímia",
+   "antonímia"
+  ],
+  "correta": 2,
+  "explicacao": "Polissemia: vários sentidos relacionados."
+ },
+ {
+  "id": "q28044",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Assinale a palavra grafada corretamente (sentido de ressalva):",
+  "alternativas": [
+   "exseção",
+   "excessão",
+   "eceção",
+   "exceção",
+   "exceçao"
+  ],
+  "correta": 3,
+  "explicacao": "Grafia correta: exceção."
+ },
+ {
+  "id": "q28045",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Assinale a palavra grafada corretamente (levantamento de dados):",
+  "alternativas": [
+   "pesquiza",
+   "pesquissa",
+   "pezquisa",
+   "pesquísa",
+   "pesquisa"
+  ],
+  "correta": 4,
+  "explicacao": "Grafia correta: pesquisa."
+ },
+ {
+  "id": "q28046",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Assinale a palavra corretamente acentuada (unidade administrativa local):",
+  "alternativas": [
+   "município",
+   "municípioo",
+   "municípiu",
+   "munícipio",
+   "municipio"
+  ],
+  "correta": 0,
+  "explicacao": "Município é proparoxítona acentuada."
+ },
+ {
+  "id": "q28047",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Assinale a palavra corretamente acentuada (ciência dos dados):",
+  "alternativas": [
+   "estatísticá",
+   "estatística",
+   "estatisítica",
+   "estatistica",
+   "estátistica"
+  ],
+  "correta": 1,
+  "explicacao": "Proparoxítona: estatística."
+ },
+ {
+  "id": "q28048",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O acento em “pôde” (pretérito) serve para distingui-lo de:",
+  "alternativas": [
+   "nenhuma forma",
+   "“pôde” futuro",
+   "“pode” (presente)",
+   "“pode” substantivo",
+   "“pôde” advérbio"
+  ],
+  "correta": 2,
+  "explicacao": "Acento diferencial pôde/pode."
+ },
+ {
+  "id": "q28049",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Há crase correta em:",
+  "alternativas": [
+   "O agente foi a escola do bairro (norma culta).",
+   "Ele entregou à ela o mapa.",
+   "Chegou à pé ao local.",
+   "O agente foi à escola do bairro.",
+   "Referiu-se à mapas antigos."
+  ],
+  "correta": 3,
+  "explicacao": "Ir a + a escola = à escola; antes de pronome pessoal e palavra masculina não há crase."
+ },
+ {
+  "id": "q28050",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Não há crase em:",
+  "alternativas": [
+   "Entregou à supervisora.",
+   "Chegou à noite.",
+   "Voltou à cidade.",
+   "Ele foi à feira.",
+   "Ele foi a pé até o setor."
+  ],
+  "correta": 4,
+  "explicacao": "“A pé” não leva crase."
+ },
+ {
+  "id": "q28051",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em “Havia muitas casas novas”, o verbo “haver” indica:",
+  "alternativas": [
+   "existência, sendo impessoal",
+   "tempo futuro",
+   "obrigação",
+   "posse do sujeito",
+   "ação dos moradores"
+  ],
+  "correta": 0,
+  "explicacao": "Haver existencial é impessoal."
+ },
+ {
+  "id": "q28052",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A frase com pontuação correta é:",
+  "alternativas": [
+   "Moradores respondam ao questionário por, favor.",
+   "Moradores, respondam ao questionário, por favor.",
+   "Moradores respondam, ao questionário por favor.",
+   "Moradores, respondam ao questionário por favor,",
+   "Moradores respondam ao, questionário, por favor."
+  ],
+  "correta": 1,
+  "explicacao": "Vocativo isolado por vírgula."
+ },
+ {
+  "id": "q28053",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em “Se eu vir o supervisor, aviso você”, a forma verbal está correta porque “vir” é futuro do subjuntivo de:",
+  "alternativas": [
+   "vir (deslocar-se)",
+   "viver",
+   "ver",
+   "virar",
+   "verificar"
+  ],
+  "correta": 2,
+  "explicacao": "Se eu vir = se eu enxergar (ver)."
+ },
+ {
+  "id": "q28054",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Assinale a forma verbal correta:",
+  "alternativas": [
+   "Se ele fazer o mapa, avise.",
+   "Para mim fazer a coleta, preciso do mapa.",
+   "Ele tinha chego cedo.",
+   "Quando ele vier ao escritório, entregará os dados.",
+   "Quando ele vir ao escritório (sentido de deslocar-se)."
+  ],
+  "correta": 3,
+  "explicacao": "Vier = futuro do subjuntivo de vir; “para eu fazer”."
+ },
+ {
+  "id": "q28055",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A palavra “censo” e “senso” são:",
+  "alternativas": [
+   "idênticas em sentido",
+   "parônimas de mesmo sentido",
+   "sinônimas",
+   "antônimas",
+   "homófonas (mesmo som, sentidos e grafias diferentes)"
+  ],
+  "correta": 4,
+  "explicacao": "Censo (recenseamento) × senso (juízo)."
+ },
+ {
+  "id": "q28056",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em “a coleta de dados”, o termo “de dados” exerce função de:",
+  "alternativas": [
+   "complemento nominal",
+   "adjunto adverbial",
+   "sujeito",
+   "objeto direto",
+   "vocativo"
+  ],
+  "correta": 0,
+  "explicacao": "Completa o sentido de “coleta”."
+ },
+ {
+  "id": "q28057",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O pronome em “Entreguei-lhe o mapa” refere-se a:",
+  "alternativas": [
+   "ao mapa",
+   "à pessoa a quem o mapa foi entregue (objeto indireto)",
+   "ao agente",
+   "ao bairro",
+   "a ninguém"
+  ],
+  "correta": 1,
+  "explicacao": "“Lhe” = a ele/ela."
+ },
+ {
+  "id": "q28058",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Assinale a frase com ortografia correta:",
+  "alternativas": [
+   "A análise dos dados foi concluida sem acento.",
+   "A analise dos dados foi concluída.",
+   "A análise dos dados foi concluída.",
+   "A análise dos dado foi concluída.",
+   "A análize dos dados foi concluída."
+  ],
+  "correta": 2,
+  "explicacao": "Análise e concluída acentuadas."
+ },
+ {
+  "id": "q28059",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A concordância está correta em:",
+  "alternativas": [
+   "É proibidas a entrada.",
+   "Proibido é as entradas.",
+   "É proibido a entrada de estranhos.",
+   "É proibida a entrada de estranhos no setor.",
+   "São proibida as entradas."
+  ],
+  "correta": 3,
+  "explicacao": "“É proibida a entrada” concorda com o substantivo determinado."
+ },
+ {
+  "id": "q28060",
+  "materia": "Língua Portuguesa",
+  "assunto": "Norma culta, pontuação, classes, semântica, ortografia, acentuação e crase",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em “dois mil e vinte e dois”, o numeral indica:",
+  "alternativas": [
+   "coletivo",
+   "ordem (ordinal)",
+   "fração",
+   "multiplicação",
+   "quantidade (cardinal)"
+  ],
+  "correta": 4,
+  "explicacao": "Numeral cardinal."
+ },
+ {
+  "id": "q28061",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Ana conferiu 20% de 200 questionários de um setor. Quantos questionários foram conferidos?",
+  "alternativas": [
+   "40",
+   "50",
+   "30",
+   "60",
+   "80"
+  ],
+  "correta": 0,
+  "explicacao": "20% de 200 = 40.",
+  "imagem": "imagens/ADM-q28061.png"
+ },
+ {
+  "id": "q28062",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Bruno conferiu 30% de 250 questionários de um setor. Quantos questionários foram conferidos?",
+  "alternativas": [
+   "65",
+   "75",
+   "95",
+   "150",
+   "85"
+  ],
+  "correta": 1,
+  "explicacao": "30% de 250 = 75."
+ },
+ {
+  "id": "q28063",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Carla conferiu 40% de 300 questionários de um setor. Quantos questionários foram conferidos?",
+  "alternativas": [
+   "140",
+   "240",
+   "120",
+   "130",
+   "110"
+  ],
+  "correta": 2,
+  "explicacao": "40% de 300 = 120.",
+  "imagem": "imagens/ADM-q28063.png"
+ },
+ {
+  "id": "q28064",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Diego conferiu 50% de 350 questionários de um setor. Quantos questionários foram conferidos?",
+  "alternativas": [
+   "350",
+   "185",
+   "165",
+   "175",
+   "195"
+  ],
+  "correta": 3,
+  "explicacao": "50% de 350 = 175."
+ },
+ {
+  "id": "q28065",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Porcentagem",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Elisa conferiu 60% de 400 questionários de um setor. Quantos questionários foram conferidos?",
+  "alternativas": [
+   "250",
+   "230",
+   "260",
+   "480",
+   "240"
+  ],
+  "correta": 4,
+  "explicacao": "60% de 400 = 240.",
+  "imagem": "imagens/ADM-q28065.png"
+ },
+ {
+  "id": "q28066",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Juros simples",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um capital de R$ 1.000, aplicado a juros simples de 2% ao mês por 3 meses, rende juros de:",
+  "alternativas": [
+   "R$ 60",
+   "R$ 1060",
+   "R$ 30",
+   "R$ 120",
+   "R$ 160"
+  ],
+  "correta": 0,
+  "explicacao": "J = C·i·t = 1000×2%×3 = 60."
+ },
+ {
+  "id": "q28067",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Juros simples",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um capital de R$ 2.000, aplicado a juros simples de 3% ao mês por 4 meses, rende juros de:",
+  "alternativas": [
+   "R$ 120",
+   "R$ 240",
+   "R$ 480",
+   "R$ 340",
+   "R$ 2240"
+  ],
+  "correta": 1,
+  "explicacao": "J = C·i·t = 2000×3%×4 = 240.",
+  "imagem": "imagens/ADM-q28067.png"
+ },
+ {
+  "id": "q28068",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Juros simples",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um capital de R$ 3.000, aplicado a juros simples de 4% ao mês por 5 meses, rende juros de:",
+  "alternativas": [
+   "R$ 1200",
+   "R$ 700",
+   "R$ 600",
+   "R$ 3600",
+   "R$ 300"
+  ],
+  "correta": 2,
+  "explicacao": "J = C·i·t = 3000×4%×5 = 600."
+ },
+ {
+  "id": "q28069",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Juros simples",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um capital de R$ 4.000, aplicado a juros simples de 5% ao mês por 6 meses, rende juros de:",
+  "alternativas": [
+   "R$ 1300",
+   "R$ 5200",
+   "R$ 600",
+   "R$ 1200",
+   "R$ 2400"
+  ],
+  "correta": 3,
+  "explicacao": "J = C·i·t = 4000×5%×6 = 1200."
+ },
+ {
+  "id": "q28070",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Juros simples",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um capital de R$ 5.000, aplicado a juros simples de 6% ao mês por 7 meses, rende juros de:",
+  "alternativas": [
+   "R$ 7100",
+   "R$ 1050",
+   "R$ 4200",
+   "R$ 2200",
+   "R$ 2100"
+  ],
+  "correta": 4,
+  "explicacao": "J = C·i·t = 5000×6%×7 = 2100.",
+  "imagem": "imagens/ADM-q28070.png"
+ },
+ {
+  "id": "q28071",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Proporcionalidade",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Se 2 agentes coletam dados de um setor em 20 horas (mesmo ritmo), mantida a produtividade individual, 3 agentes fariam o mesmo trabalho em quantas horas? Considere grandezas inversamente proporcionais e resultado exato.",
+  "alternativas": [
+   "13,3 horas",
+   "30 horas",
+   "20 horas",
+   "23 horas",
+   "17 horas"
+  ],
+  "correta": 0,
+  "explicacao": "Produto constante: 2×20 = 3×t, logo t = 13,3333 horas,"
+ },
+ {
+  "id": "q28072",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Proporcionalidade",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Se 3 agentes coletam dados de um setor em 30 horas (mesmo ritmo), mantida a produtividade individual, 4 agentes fariam o mesmo trabalho em quantas horas? Considere grandezas inversamente proporcionais e resultado exato.",
+  "alternativas": [
+   "30 horas",
+   "22,5 horas",
+   "34 horas",
+   "26 horas",
+   "40 horas"
+  ],
+  "correta": 1,
+  "explicacao": "Produto constante: 3×30 = 4×t, logo t = 22,5 horas,",
+  "imagem": "imagens/ADM-q28072.png"
+ },
+ {
+  "id": "q28073",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Proporcionalidade",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Se 4 agentes coletam dados de um setor em 40 horas (mesmo ritmo), mantida a produtividade individual, 5 agentes fariam o mesmo trabalho em quantas horas? Considere grandezas inversamente proporcionais e resultado exato.",
+  "alternativas": [
+   "45 horas",
+   "35 horas",
+   "32 horas",
+   "50 horas",
+   "40 horas"
+  ],
+  "correta": 2,
+  "explicacao": "Produto constante: 4×40 = 5×t, logo t = 32 horas,"
+ },
+ {
+  "id": "q28074",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Proporcionalidade",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Se 5 agentes coletam dados de um setor em 50 horas (mesmo ritmo), mantida a produtividade individual, 6 agentes fariam o mesmo trabalho em quantas horas? Considere grandezas inversamente proporcionais e resultado exato.",
+  "alternativas": [
+   "44 horas",
+   "60 horas",
+   "50 horas",
+   "41,7 horas",
+   "56 horas"
+  ],
+  "correta": 3,
+  "explicacao": "Produto constante: 5×50 = 6×t, logo t = 41,6667 horas,",
+  "imagem": "imagens/ADM-q28074.png"
+ },
+ {
+  "id": "q28075",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Proporcionalidade",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Se 6 agentes coletam dados de um setor em 60 horas (mesmo ritmo), mantida a produtividade individual, 7 agentes fariam o mesmo trabalho em quantas horas? Considere grandezas inversamente proporcionais e resultado exato.",
+  "alternativas": [
+   "70 horas",
+   "60 horas",
+   "67 horas",
+   "53 horas",
+   "51,4 horas"
+  ],
+  "correta": 4,
+  "explicacao": "Produto constante: 6×60 = 7×t, logo t = 51,4286 horas,"
+ },
+ {
+  "id": "q28076",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Geometria básica",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um terreno quadrado tem lado de 4 m. Sua área é de:",
+  "alternativas": [
+   "16 m²",
+   "32 m²",
+   "12 m²",
+   "20 m²",
+   "8 m²"
+  ],
+  "correta": 0,
+  "explicacao": "Área do quadrado = 4² = 16 m².",
+  "imagem": "imagens/ADM-q28076.png"
+ },
+ {
+  "id": "q28077",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Geometria básica",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um terreno quadrado tem lado de 5 m. Sua área é de:",
+  "alternativas": [
+   "21 m²",
+   "25 m²",
+   "30 m²",
+   "10 m²",
+   "50 m²"
+  ],
+  "correta": 1,
+  "explicacao": "Área do quadrado = 5² = 25 m²."
+ },
+ {
+  "id": "q28078",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Geometria básica",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um terreno quadrado tem lado de 6 m. Sua área é de:",
+  "alternativas": [
+   "42 m²",
+   "12 m²",
+   "36 m²",
+   "72 m²",
+   "32 m²"
+  ],
+  "correta": 2,
+  "explicacao": "Área do quadrado = 6² = 36 m².",
+  "imagem": "imagens/ADM-q28078.png"
+ },
+ {
+  "id": "q28079",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Geometria básica",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um terreno quadrado tem lado de 7 m. Sua área é de:",
+  "alternativas": [
+   "14 m²",
+   "98 m²",
+   "45 m²",
+   "49 m²",
+   "56 m²"
+  ],
+  "correta": 3,
+  "explicacao": "Área do quadrado = 7² = 49 m²."
+ },
+ {
+  "id": "q28080",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Geometria básica",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um terreno quadrado tem lado de 8 m. Sua área é de:",
+  "alternativas": [
+   "128 m²",
+   "60 m²",
+   "72 m²",
+   "16 m²",
+   "64 m²"
+  ],
+  "correta": 4,
+  "explicacao": "Área do quadrado = 8² = 64 m².",
+  "imagem": "imagens/ADM-q28080.png"
+ },
+ {
+  "id": "q28081",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em uma caixa há 10 fichas numeradas, das quais 2 são vermelhas. Retirando uma ficha ao acaso, a probabilidade de ela ser vermelha é:",
+  "alternativas": [
+   "1/5",
+   "5/1",
+   "2/12",
+   "1/10",
+   "8/10"
+  ],
+  "correta": 0,
+  "explicacao": "P = 2/10 = 1/5."
+ },
+ {
+  "id": "q28082",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em uma caixa há 12 fichas numeradas, das quais 3 são vermelhas. Retirando uma ficha ao acaso, a probabilidade de ela ser vermelha é:",
+  "alternativas": [
+   "3/15",
+   "1/4",
+   "1/12",
+   "9/12",
+   "4/1"
+  ],
+  "correta": 1,
+  "explicacao": "P = 3/12 = 1/4.",
+  "imagem": "imagens/ADM-q28082.png"
+ },
+ {
+  "id": "q28083",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em uma caixa há 14 fichas numeradas, das quais 4 são vermelhas. Retirando uma ficha ao acaso, a probabilidade de ela ser vermelha é:",
+  "alternativas": [
+   "1/14",
+   "10/14",
+   "2/7",
+   "7/2",
+   "4/18"
+  ],
+  "correta": 2,
+  "explicacao": "P = 4/14 = 2/7."
+ },
+ {
+  "id": "q28084",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em uma caixa há 16 fichas numeradas, das quais 5 são vermelhas. Retirando uma ficha ao acaso, a probabilidade de ela ser vermelha é:",
+  "alternativas": [
+   "11/16",
+   "16/5",
+   "5/21",
+   "5/16",
+   "1/16"
+  ],
+  "correta": 3,
+  "explicacao": "P = 5/16 = 5/16.",
+  "imagem": "imagens/ADM-q28084.png"
+ },
+ {
+  "id": "q28085",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em uma caixa há 18 fichas numeradas, das quais 6 são vermelhas. Retirando uma ficha ao acaso, a probabilidade de ela ser vermelha é:",
+  "alternativas": [
+   "3/1",
+   "6/24",
+   "1/18",
+   "12/18",
+   "1/3"
+  ],
+  "correta": 4,
+  "explicacao": "P = 6/18 = 1/3."
+ },
+ {
+  "id": "q28086",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Contagem",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "De quantas maneiras distintas 4 agentes podem formar uma fila, em qualquer ordem?",
+  "alternativas": [
+   "24",
+   "12",
+   "20",
+   "28",
+   "16"
+  ],
+  "correta": 0,
+  "explicacao": "Permutação de 4: 4! = 24."
+ },
+ {
+  "id": "q28087",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Contagem",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "De quantas maneiras distintas 5 agentes podem formar uma fila, em qualquer ordem?",
+  "alternativas": [
+   "116",
+   "120",
+   "125",
+   "25",
+   "20"
+  ],
+  "correta": 1,
+  "explicacao": "Permutação de 5: 5! = 120.",
+  "imagem": "imagens/ADM-q28087.png"
+ },
+ {
+  "id": "q28088",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Contagem",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "De quantas maneiras distintas 6 agentes podem formar uma fila, em qualquer ordem?",
+  "alternativas": [
+   "726",
+   "36",
+   "720",
+   "30",
+   "716"
+  ],
+  "correta": 2,
+  "explicacao": "Permutação de 6: 6! = 720."
+ },
+ {
+  "id": "q28089",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Contagem",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "De quantas maneiras distintas 7 agentes podem formar uma fila, em qualquer ordem?",
+  "alternativas": [
+   "49",
+   "42",
+   "5036",
+   "5040",
+   "5047"
+  ],
+  "correta": 3,
+  "explicacao": "Permutação de 7: 7! = 5040.",
+  "imagem": "imagens/ADM-q28089.png"
+ },
+ {
+  "id": "q28090",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Contagem",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "De quantas maneiras distintas 8 agentes podem formar uma fila, em qualquer ordem?",
+  "alternativas": [
+   "56",
+   "40316",
+   "40328",
+   "64",
+   "40320"
+  ],
+  "correta": 4,
+  "explicacao": "Permutação de 8: 8! = 40320."
+ },
+ {
+  "id": "q28091",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Conjuntos",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um grupo, 10 pessoas falam inglês, 20 falam espanhol e 5 falam os dois idiomas. Quantas pessoas falam pelo menos um dos dois?",
+  "alternativas": [
+   "25",
+   "10",
+   "5",
+   "30",
+   "20"
+  ],
+  "correta": 0,
+  "explicacao": "|A∪B| = 10+20−5 = 25.",
+  "imagem": "imagens/ADM-q28091.png"
+ },
+ {
+  "id": "q28092",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Conjuntos",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um grupo, 15 pessoas falam inglês, 25 falam espanhol e 6 falam os dois idiomas. Quantas pessoas falam pelo menos um dos dois?",
+  "alternativas": [
+   "6",
+   "34",
+   "40",
+   "29",
+   "10"
+  ],
+  "correta": 1,
+  "explicacao": "|A∪B| = 15+25−6 = 34."
+ },
+ {
+  "id": "q28093",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Conjuntos",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um grupo, 20 pessoas falam inglês, 30 falam espanhol e 7 falam os dois idiomas. Quantas pessoas falam pelo menos um dos dois?",
+  "alternativas": [
+   "50",
+   "38",
+   "43",
+   "10",
+   "7"
+  ],
+  "correta": 2,
+  "explicacao": "|A∪B| = 20+30−7 = 43.",
+  "imagem": "imagens/ADM-q28093.png"
+ },
+ {
+  "id": "q28094",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Conjuntos",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um grupo, 25 pessoas falam inglês, 35 falam espanhol e 8 falam os dois idiomas. Quantas pessoas falam pelo menos um dos dois?",
+  "alternativas": [
+   "47",
+   "10",
+   "8",
+   "52",
+   "60"
+  ],
+  "correta": 3,
+  "explicacao": "|A∪B| = 25+35−8 = 52."
+ },
+ {
+  "id": "q28095",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Conjuntos",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em um grupo, 30 pessoas falam inglês, 40 falam espanhol e 9 falam os dois idiomas. Quantas pessoas falam pelo menos um dos dois?",
+  "alternativas": [
+   "10",
+   "9",
+   "70",
+   "56",
+   "61"
+  ],
+  "correta": 4,
+  "explicacao": "|A∪B| = 30+40−9 = 61.",
+  "imagem": "imagens/ADM-q28095.png"
+ },
+ {
+  "id": "q28096",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Lógica proposicional",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Considere a proposição “Se chove, então a coleta é adiada”. Sua contrapositiva é:",
+  "alternativas": [
+   "Se a coleta não é adiada, então não chove",
+   "Não chove ou chove",
+   "Se não chove, então a coleta não é adiada",
+   "Se a coleta é adiada, então chove",
+   "Chove e a coleta não é adiada"
+  ],
+  "correta": 0,
+  "explicacao": "Contrapositiva: nega e inverte."
+ },
+ {
+  "id": "q28097",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Lógica proposicional",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A negação de “Todos os domicílios foram visitados” é:",
+  "alternativas": [
+   "Nenhum domicílio foi visitado",
+   "Algum domicílio não foi visitado",
+   "Todos os domicílios não foram visitados",
+   "Algum domicílio foi visitado",
+   "Nenhum domicílio deixou de ser visitado"
+  ],
+  "correta": 1,
+  "explicacao": "Negação de “todos” é “algum não”.",
+  "imagem": "imagens/ADM-q28097.png"
+ },
+ {
+  "id": "q28098",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Lógica proposicional",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A proposição “p e q” é verdadeira somente quando:",
+  "alternativas": [
+   "p é falsa e q verdadeira",
+   "ambas são falsas",
+   "p e q são ambas verdadeiras",
+   "p é falsa",
+   "p é verdadeira e q falsa"
+  ],
+  "correta": 2,
+  "explicacao": "Conjunção exige ambas verdadeiras."
+ },
+ {
+  "id": "q28099",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Lógica proposicional",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A proposição “p ou q” (disjunção inclusiva) é falsa somente quando:",
+  "alternativas": [
+   "ambas são verdadeiras",
+   "p é verdadeira e q falsa",
+   "p é verdadeira",
+   "p e q são ambas falsas",
+   "q é verdadeira"
+  ],
+  "correta": 3,
+  "explicacao": "Disjunção só é falsa com ambas falsas.",
+  "imagem": "imagens/ADM-q28099.png"
+ },
+ {
+  "id": "q28100",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Lógica proposicional",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Se “Todo agente usa colete” e “João é agente”, conclui-se logicamente que:",
+  "alternativas": [
+   "João é supervisor",
+   "João não usa colete",
+   "Todo colete é de João",
+   "Nenhum agente usa colete",
+   "João usa colete"
+  ],
+  "correta": 4,
+  "explicacao": "Silogismo válido."
+ },
+ {
+  "id": "q28101",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Medidas",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um percurso de 2 km corresponde a quantos metros?",
+  "alternativas": [
+   "2.000 m",
+   "200 m",
+   "20000 m",
+   "2 m",
+   "2500 m"
+  ],
+  "correta": 0,
+  "explicacao": "2 km × 1.000 = 2000 m.",
+  "imagem": "imagens/ADM-q28101.png"
+ },
+ {
+  "id": "q28102",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Medidas",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um percurso de 3 km corresponde a quantos metros?",
+  "alternativas": [
+   "30000 m",
+   "3.000 m",
+   "3 m",
+   "3500 m",
+   "300 m"
+  ],
+  "correta": 1,
+  "explicacao": "3 km × 1.000 = 3000 m."
+ },
+ {
+  "id": "q28103",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Medidas",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um percurso de 4 km corresponde a quantos metros?",
+  "alternativas": [
+   "4 m",
+   "4500 m",
+   "4.000 m",
+   "400 m",
+   "40000 m"
+  ],
+  "correta": 2,
+  "explicacao": "4 km × 1.000 = 4000 m."
+ },
+ {
+  "id": "q28104",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Medidas",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um percurso de 5 km corresponde a quantos metros?",
+  "alternativas": [
+   "5500 m",
+   "500 m",
+   "50000 m",
+   "5.000 m",
+   "5 m"
+  ],
+  "correta": 3,
+  "explicacao": "5 km × 1.000 = 5000 m.",
+  "imagem": "imagens/ADM-q28104.png"
+ },
+ {
+  "id": "q28105",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Medidas",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um percurso de 6 km corresponde a quantos metros?",
+  "alternativas": [
+   "600 m",
+   "60000 m",
+   "6 m",
+   "6500 m",
+   "6.000 m"
+  ],
+  "correta": 4,
+  "explicacao": "6 km × 1.000 = 6000 m."
+ },
+ {
+  "id": "q28106",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Plano cartesiano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "No plano cartesiano, o ponto de abscissa -2 e ordenada -1 é representado por:",
+  "alternativas": [
+   "(-2, -1)",
+   "(-2, 0)",
+   "(-3, -1)",
+   "(-2, -2)",
+   "(-1, -1)"
+  ],
+  "correta": 0,
+  "explicacao": "Par ordenado (x, y) = (abscissa, ordenada).",
+  "imagem": "imagens/ADM-q28106.png"
+ },
+ {
+  "id": "q28107",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Plano cartesiano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "No plano cartesiano, o ponto de abscissa -1 e ordenada 1 é representado por:",
+  "alternativas": [
+   "(-2, 1)",
+   "(-1, 1)",
+   "(-1, 0)",
+   "(0, 1)",
+   "(-1, 2)"
+  ],
+  "correta": 1,
+  "explicacao": "Par ordenado (x, y) = (abscissa, ordenada)."
+ },
+ {
+  "id": "q28108",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Plano cartesiano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "No plano cartesiano, o ponto de abscissa 0 e ordenada 3 é representado por:",
+  "alternativas": [
+   "(0, 2)",
+   "(1, 3)",
+   "(0, 3)",
+   "(0, 4)",
+   "(-1, 3)"
+  ],
+  "correta": 2,
+  "explicacao": "Par ordenado (x, y) = (abscissa, ordenada).",
+  "imagem": "imagens/ADM-q28108.png"
+ },
+ {
+  "id": "q28109",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Plano cartesiano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "No plano cartesiano, o ponto de abscissa 1 e ordenada 5 é representado por:",
+  "alternativas": [
+   "(2, 5)",
+   "(1, 6)",
+   "(0, 5)",
+   "(1, 5)",
+   "(1, 4)"
+  ],
+  "correta": 3,
+  "explicacao": "Par ordenado (x, y) = (abscissa, ordenada)."
+ },
+ {
+  "id": "q28110",
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Plano cartesiano",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "No plano cartesiano, o ponto de abscissa 2 e ordenada 7 é representado por:",
+  "alternativas": [
+   "(2, 8)",
+   "(1, 7)",
+   "(2, 6)",
+   "(3, 7)",
+   "(2, 7)"
+  ],
+  "correta": 4,
+  "explicacao": "Par ordenado (x, y) = (abscissa, ordenada).",
+  "imagem": "imagens/ADM-q28110.png"
+ },
+ {
+  "id": "q28111",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "No Windows, para renomear um arquivo selecionado, pode-se usar a tecla:",
+  "alternativas": [
+   "F2",
+   "Esc",
+   "Print Screen",
+   "F1",
+   "F5"
+  ],
+  "correta": 0,
+  "explicacao": "F2 renomeia item selecionado."
+ },
+ {
+  "id": "q28112",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A extensão .xlsx está associada a arquivos de:",
+  "alternativas": [
+   "áudio",
+   "planilha do Microsoft Excel",
+   "documento de texto do Word",
+   "apresentação de slides",
+   "imagem"
+  ],
+  "correta": 1,
+  "explicacao": "XLSX é planilha do Excel.",
+  "imagem": "imagens/ADM-q28112.png"
+ },
+ {
+  "id": "q28113",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "No Microsoft Word, o atalho Ctrl+P serve para:",
+  "alternativas": [
+   "salvar o documento",
+   "selecionar tudo",
+   "abrir a impressão do documento",
+   "sublinhar",
+   "fechar sem salvar"
+  ],
+  "correta": 2,
+  "explicacao": "Ctrl+P abre a impressão (print)."
+ },
+ {
+  "id": "q28114",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em uma planilha, a fórmula =SOMA(A1:A5) calcula:",
+  "alternativas": [
+   "o maior valor",
+   "a contagem de células vazias",
+   "o produto de A1 por A5",
+   "a soma dos valores de A1 até A5",
+   "a média de A1 e A5 apenas"
+  ],
+  "correta": 3,
+  "explicacao": "SOMA do intervalo A1:A5.",
+  "imagem": "imagens/ADM-q28114.png"
+ },
+ {
+  "id": "q28115",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Phishing é uma técnica de:",
+  "alternativas": [
+   "atualização de sistema",
+   "compressão de arquivos",
+   "backup automático",
+   "criptografia de disco",
+   "engenharia social para roubar dados por meio de mensagens/páginas falsas"
+  ],
+  "correta": 4,
+  "explicacao": "Phishing engana o usuário para obter dados."
+ },
+ {
+  "id": "q28116",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Uma senha forte deve, em geral:",
+  "alternativas": [
+   "combinar letras, números e símbolos, sendo longa e exclusiva",
+   "ser o nome do usuário",
+   "ser a data de nascimento",
+   "ser igual em todos os sites",
+   "ter apenas 4 dígitos"
+  ],
+  "correta": 0,
+  "explicacao": "Senhas longas e únicas são mais seguras.",
+  "imagem": "imagens/ADM-q28116.png"
+ },
+ {
+  "id": "q28117",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Autenticação em dois fatores (2FA) aumenta a segurança porque exige:",
+  "alternativas": [
+   "apenas a senha duas vezes",
+   "algo além da senha, como código no celular",
+   "trocar de computador",
+   "desligar o antivírus",
+   "compartilhar a senha"
+  ],
+  "correta": 1,
+  "explicacao": "Segundo fator além da senha."
+ },
+ {
+  "id": "q28118",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Backup é:",
+  "alternativas": [
+   "formatação do disco",
+   "instalação de vírus",
+   "cópia de segurança dos dados para recuperação em caso de perda",
+   "troca de senha",
+   "exclusão definitiva de arquivos"
+  ],
+  "correta": 2,
+  "explicacao": "Backup permite restaurar dados.",
+  "imagem": "imagens/ADM-q28118.png"
+ },
+ {
+  "id": "q28119",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "SIG (Sistema de Informação Geográfica) é usado para:",
+  "alternativas": [
+   "exclusivamente jogar",
+   "apenas imprimir fotos",
+   "apenas editar textos",
+   "capturar, armazenar, analisar e apresentar dados georreferenciados",
+   "somente enviar e-mails"
+  ],
+  "correta": 3,
+  "explicacao": "SIG trabalha com dados espaciais."
+ },
+ {
+  "id": "q28120",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Dados vetoriais em geoinformação representam feições por meio de:",
+  "alternativas": [
+   "exclusivamente vídeos",
+   "apenas pixels",
+   "somente tabelas de texto",
+   "apenas sons",
+   "pontos, linhas e polígonos"
+  ],
+  "correta": 4,
+  "explicacao": "Vetor = ponto, linha, polígono."
+ },
+ {
+  "id": "q28121",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Dados raster (matriciais) são compostos por:",
+  "alternativas": [
+   "uma grade de células/pixels com valores",
+   "apenas polígonos",
+   "somente pontos isolados",
+   "apenas linhas curvas",
+   "exclusivamente atributos textuais"
+  ],
+  "correta": 0,
+  "explicacao": "Raster é grade de pixels.",
+  "imagem": "imagens/ADM-q28121.png"
+ },
+ {
+  "id": "q28122",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Uma imagem de satélite é, tipicamente, um dado do tipo:",
+  "alternativas": [
+   "tabela relacional",
+   "raster",
+   "documento de texto",
+   "áudio",
+   "vetor de pontos apenas"
+  ],
+  "correta": 1,
+  "explicacao": "Imagem é raster."
+ },
+ {
+  "id": "q28123",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O limite de um município representado como polígono fechado é um dado:",
+  "alternativas": [
+   "textual apenas",
+   "analógico",
+   "vetorial",
+   "raster",
+   "sonoro"
+  ],
+  "correta": 2,
+  "explicacao": "Polígono é feição vetorial.",
+  "imagem": "imagens/ADM-q28123.png"
+ },
+ {
+  "id": "q28124",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "GPS/GNSS fornece, essencialmente:",
+  "alternativas": [
+   "edição de imagens",
+   "previsão de chuva",
+   "preços de mercado",
+   "posição (coordenadas) a partir de sinais de satélites",
+   "tradução de textos"
+  ],
+  "correta": 3,
+  "explicacao": "GNSS posiciona por satélites."
+ },
+ {
+  "id": "q28125",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Latitude e longitude são coordenadas:",
+  "alternativas": [
+   "apenas métricas planas",
+   "de temperatura",
+   "de altitude somente",
+   "de fuso horário",
+   "geográficas (angulares), em graus"
+  ],
+  "correta": 4,
+  "explicacao": "Coordenadas geográficas são angulares.",
+  "imagem": "imagens/ADM-q28125.png"
+ },
+ {
+  "id": "q28126",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Projeção UTM divide a Terra em fusos de:",
+  "alternativas": [
+   "6° de longitude",
+   "15° de longitude",
+   "30° de longitude",
+   "90° de longitude",
+   "1° de longitude"
+  ],
+  "correta": 0,
+  "explicacao": "Fusos UTM têm 6°."
+ },
+ {
+  "id": "q28127",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Georreferenciar uma imagem significa:",
+  "alternativas": [
+   "imprimi-la em papel",
+   "atribuir-lhe coordenadas do sistema de referência espacial",
+   "renomeá-la",
+   "apagar seus metadados",
+   "reduzir seu brilho"
+  ],
+  "correta": 1,
+  "explicacao": "Georreferenciamento posiciona a imagem no espaço.",
+  "imagem": "imagens/ADM-q28127.png"
+ },
+ {
+  "id": "q28128",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Metadados de um dado geoespacial descrevem:",
+  "alternativas": [
+   "apenas o tamanho do arquivo",
+   "apenas o preço",
+   "origem, data, escala/resolução, sistema de referência etc.",
+   "somente o autor da foto",
+   "exclusivamente a cor"
+  ],
+  "correta": 2,
+  "explicacao": "Metadados documentam o dado."
+ },
+ {
+  "id": "q28129",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "No Windows, a Lixeira serve para:",
+  "alternativas": [
+   "acelerar a internet",
+   "instalar programas",
+   "fazer backup na nuvem automaticamente",
+   "armazenar temporariamente itens excluídos, permitindo restauração",
+   "criptografar arquivos"
+  ],
+  "correta": 3,
+  "explicacao": "Itens excluídos podem ser restaurados da Lixeira.",
+  "imagem": "imagens/ADM-q28129.png"
+ },
+ {
+  "id": "q28130",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Um arquivo PDF é comumente usado para:",
+  "alternativas": [
+   "banco de dados espacial",
+   "executar programas",
+   "áudio comprimido",
+   "planilhas editáveis apenas",
+   "documentos com layout preservado para leitura/compartilhamento"
+  ],
+  "correta": 4,
+  "explicacao": "PDF preserva a apresentação do documento."
+ },
+ {
+  "id": "q28131",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Malware é:",
+  "alternativas": [
+   "software malicioso, como vírus e ransomware",
+   "editor de texto",
+   "navegador",
+   "programa antivírus",
+   "sistema operacional"
+  ],
+  "correta": 0,
+  "explicacao": "Malware = software malicioso.",
+  "imagem": "imagens/ADM-q28131.png"
+ },
+ {
+  "id": "q28132",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Ransomware é um malware que:",
+  "alternativas": [
+   "remove vírus",
+   "criptografa dados e exige pagamento para liberá-los",
+   "acelera o computador",
+   "faz backup gratuito",
+   "atualiza o sistema"
+  ],
+  "correta": 1,
+  "explicacao": "Ransomware sequestra dados por criptografia."
+ },
+ {
+  "id": "q28133",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Em uma apresentação de slides, um slide mestre serve para:",
+  "alternativas": [
+   "excluir slides",
+   "criptografar o arquivo",
+   "definir layout e estilos padrão dos slides",
+   "enviar e-mail",
+   "criar planilhas"
+  ],
+  "correta": 2,
+  "explicacao": "Slide mestre padroniza o design.",
+  "imagem": "imagens/ADM-q28133.png"
+ },
+ {
+  "id": "q28134",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Atalho Ctrl+C e Ctrl+V servem, respectivamente, para:",
+  "alternativas": [
+   "copiar e imprimir",
+   "colar e copiar",
+   "fechar e abrir",
+   "copiar e colar",
+   "cortar e colar"
+  ],
+  "correta": 3,
+  "explicacao": "Ctrl+C copia; Ctrl+V cola."
+ },
+ {
+  "id": "q28135",
+  "materia": "Noções de Informática e Geoinformação",
+  "assunto": "Informática e geoinformação",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Resolução espacial de uma imagem de satélite indica:",
+  "alternativas": [
+   "a data de aquisição",
+   "o nome do satélite",
+   "a cor da imagem",
+   "o número de bandas apenas",
+   "o tamanho do pixel no terreno (detalhe espacial)"
+  ],
+  "correta": 4,
+  "explicacao": "Resolução espacial = tamanho do pixel no solo."
+ },
+ {
+  "id": "q28136",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Segundo a Lei nº 8.112/1990, é dever do servidor público:",
+  "alternativas": [
+   "exercer com zelo e dedicação as atribuições do cargo",
+   "revelar segredo do qual se apropriou em razão do cargo",
+   "valer-se do cargo para lograr proveito pessoal",
+   "receber propina de interessados",
+   "ausentar-se sem justificativa"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 116, I, da Lei 8.112/1990."
+ },
+ {
+  "id": "q28137",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "É proibido ao servidor, conforme a Lei nº 8.112/1990:",
+  "alternativas": [
+   "cumprir ordens superiores legais",
+   "receber propina, comissão ou vantagem de qualquer espécie em razão de suas atribuições",
+   "atender o público com presteza",
+   "guardar sigilo sobre assunto da repartição",
+   "manter conduta compatível com a moralidade"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 117, XII."
+ },
+ {
+  "id": "q28138",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A penalidade de advertência, na Lei nº 8.112/1990, aplica-se, entre outros casos, por:",
+  "alternativas": [
+   "abandono de cargo",
+   "improbidade administrativa",
+   "inobservância de dever funcional previsto em lei, sem maior gravidade",
+   "corrupção",
+   "crime contra a administração"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 129: advertência por inobservância de dever/proibição leve."
+ },
+ {
+  "id": "q28139",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Abandono de cargo, na Lei nº 8.112/1990, configura-se pela ausência intencional ao serviço por mais de:",
+  "alternativas": [
+   "15 dias",
+   "60 dias",
+   "5 dias",
+   "30 dias consecutivos",
+   "10 dias"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 138: mais de 30 dias consecutivos."
+ },
+ {
+  "id": "q28140",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Inassiduidade habitual configura-se pela falta ao serviço, sem causa justificada, por:",
+  "alternativas": [
+   "5 dias seguidos",
+   "10 dias em um mês",
+   "30 dias consecutivos",
+   "90 dias em 6 meses",
+   "60 dias, interpoladamente, durante 12 meses"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 139 da Lei 8.112/1990."
+ },
+ {
+  "id": "q28141",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A demissão é penalidade aplicável, entre outros casos, por:",
+  "alternativas": [
+   "improbidade administrativa e corrupção",
+   "atraso isolado de minutos",
+   "uso de crachá",
+   "cumprimento de ordem legal",
+   "participação em treinamento"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 132: casos graves ensejam demissão."
+ },
+ {
+  "id": "q28142",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O servidor deve tratar o público, segundo seus deveres funcionais:",
+  "alternativas": [
+   "apenas se houver pagamento",
+   "com urbanidade",
+   "com preferência a parentes",
+   "sem prestar informações nunca",
+   "com descaso"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 116, XI: tratar com urbanidade."
+ },
+ {
+  "id": "q28143",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Guardar sigilo sobre assunto da repartição é, na Lei nº 8.112/1990:",
+  "alternativas": [
+   "um direito facultativo sem consequência",
+   "uma gratificação",
+   "um dever do servidor",
+   "uma proibição",
+   "uma penalidade"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 116, VIII."
+ },
+ {
+  "id": "q28144",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Utilizar pessoal ou recursos materiais da repartição em serviços particulares é:",
+  "alternativas": [
+   "indiferente à lei",
+   "dever do servidor",
+   "permitido sem limites",
+   "proibido ao servidor",
+   "obrigatório"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 117, XVI."
+ },
+ {
+  "id": "q28145",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A suspensão, como penalidade disciplinar, não pode exceder, em regra:",
+  "alternativas": [
+   "10 dias",
+   "30 dias",
+   "180 dias",
+   "1 ano",
+   "90 dias"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 130: suspensão até 90 dias."
+ },
+ {
+  "id": "q28146",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "No Código de Ética do IBGE, a conduta do agente público deve pautar-se, entre outros princípios, por:",
+  "alternativas": [
+   "integridade, imparcialidade e compromisso com o interesse público",
+   "sigilo absoluto de dados públicos",
+   "partidarismo na coleta",
+   "discriminação de informantes",
+   "favorecimento pessoal"
+  ],
+  "correta": 0,
+  "explicacao": "Princípios éticos do serviço público/IBGE."
+ },
+ {
+  "id": "q28147",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Ao coletar dados junto a informantes, a conduta ética do agente do IBGE exige:",
+  "alternativas": [
+   "cobrança de valores ao informante",
+   "respeito, identificação adequada e garantia do sigilo das informações individuais",
+   "falsificação de respostas",
+   "pressão e ameaça ao informante",
+   "divulgação dos dados individuais"
+  ],
+  "correta": 1,
+  "explicacao": "Sigilo estatístico e respeito ao informante."
+ },
+ {
+  "id": "q28148",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Conflito de interesses no serviço público ocorre quando:",
+  "alternativas": [
+   "o servidor faz treinamento",
+   "o servidor cumpre a lei",
+   "interesse privado do agente pode comprometer o interesse público",
+   "há trabalho em equipe",
+   "o órgão publica dados agregados"
+  ],
+  "correta": 2,
+  "explicacao": "Interesse privado × público."
+ },
+ {
+  "id": "q28149",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Receber presente de informante em troca de favorecer resposta ou omitir dado é conduta:",
+  "alternativas": [
+   "recomendada",
+   "obrigatória",
+   "indiferente",
+   "vedada, por comprometer a imparcialidade e a integridade da coleta",
+   "premiada"
+  ],
+  "correta": 3,
+  "explicacao": "Vantagem indevida é vedada."
+ },
+ {
+  "id": "q28150",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A publicidade dos atos administrativos, como princípio, deve respeitar:",
+  "alternativas": [
+   "a divulgação de senhas",
+   "a publicação de questionários identificados",
+   "nenhum limite",
+   "a exposição de dados pessoais de informantes",
+   "o sigilo legal de dados individuais e informações protegidas"
+  ],
+  "correta": 4,
+  "explicacao": "Publicidade com proteção de dados sigilosos."
+ },
+ {
+  "id": "q28151",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Zelar pela conservação do patrimônio público é:",
+  "alternativas": [
+   "dever do servidor",
+   "faculdade sem consequência",
+   "atribuição apenas de chefes",
+   "proibição",
+   "penalidade"
+  ],
+  "correta": 0,
+  "explicacao": "Art. 116, VII."
+ },
+ {
+  "id": "q28152",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Ser assíduo e pontual ao serviço é:",
+  "alternativas": [
+   "gratificação",
+   "dever do servidor",
+   "proibição",
+   "penalidade",
+   "direito a faltar"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 116, X."
+ },
+ {
+  "id": "q28153",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Coagir ou aliciar subordinados com objetivos de natureza partidária é:",
+  "alternativas": [
+   "dever funcional",
+   "permitido em campanha",
+   "proibido ao servidor",
+   "obrigatório",
+   "indiferente"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 117, VII."
+ },
+ {
+  "id": "q28154",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Exercer atividade incompatível com o exercício do cargo ou função é:",
+  "alternativas": [
+   "permitido sempre",
+   "premiado",
+   "obrigatório",
+   "proibido ao servidor",
+   "dever"
+  ],
+  "correta": 3,
+  "explicacao": "Art. 117, XVIII."
+ },
+ {
+  "id": "q28155",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A cassação de aposentadoria é penalidade prevista para servidor aposentado que:",
+  "alternativas": [
+   "fez treinamento",
+   "mudou de cidade",
+   "se aposentou por idade",
+   "pediu licença médica",
+   "praticou, na atividade, falta punível com demissão"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 134 da Lei 8.112/1990."
+ },
+ {
+  "id": "q28156",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "O processo administrativo disciplinar (PAD) assegura ao servidor:",
+  "alternativas": [
+   "ampla defesa e contraditório",
+   "ausência de recurso sempre",
+   "punição sem defesa",
+   "sigilo absoluto sem acesso aos autos",
+   "julgamento por informantes"
+  ],
+  "correta": 0,
+  "explicacao": "Garantias constitucionais no PAD."
+ },
+ {
+  "id": "q28157",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Manter conduta compatível com a moralidade administrativa é:",
+  "alternativas": [
+   "proibição",
+   "dever do servidor",
+   "penalidade",
+   "faculdade",
+   "gratificação"
+  ],
+  "correta": 1,
+  "explicacao": "Art. 116, IX."
+ },
+ {
+  "id": "q28158",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Atender com presteza ao público em geral, prestando informações requeridas (ressalvadas as protegidas por sigilo), é:",
+  "alternativas": [
+   "penalidade",
+   "opcional sem consequência",
+   "dever do servidor",
+   "atribuição exclusiva de ouvidoria",
+   "proibido"
+  ],
+  "correta": 2,
+  "explicacao": "Art. 116, V."
+ },
+ {
+  "id": "q28159",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "A ética no serviço público orienta que o agente deve agir:",
+  "alternativas": [
+   "ocultando erros sempre",
+   "discriminando cidadãos",
+   "em benefício próprio",
+   "em favor do bem comum, com honestidade e transparência",
+   "com parcialidade política"
+  ],
+  "correta": 3,
+  "explicacao": "Finalidade pública e integridade."
+ },
+ {
+  "id": "q28160",
+  "materia": "Ética no Serviço Público",
+  "assunto": "Ética, Código de Ética do IBGE e Lei nº 8.112/1990",
+  "concursos": [
+   "ibge"
+  ],
+  "enunciado": "Denunciar irregularidades de que tiver ciência em razão do cargo, conforme a Lei nº 8.112/1990, é:",
+  "alternativas": [
+   "indiferente",
+   "proibido",
+   "penalidade",
+   "faculdade punível",
+   "dever do servidor, levando o fato à autoridade superior"
+  ],
+  "correta": 4,
+  "explicacao": "Art. 116, VI (representar contra ilegalidade/omissão/abuso)."
+ }
+]

@@ -273,18 +273,27 @@
     "id": "ibge",
     "nome": "IBGE - Instituto Brasileiro de Geografia e Estatística",
     "banca": "IBGE",
-    "arquivo": "questoes/ibge.json"
+    "arquivo": "questoes/ibge.json",
+    "compartilhados": [
+      "questoes/comum-administrativa.json"
+    ]
   },
   {
     "id": "inss",
     "nome": "INSS - Instituto Nacional do Seguro Social",
     "banca": "INSS",
-    "arquivo": "questoes/inss.json"
+    "arquivo": "questoes/inss.json",
+    "compartilhados": [
+      "questoes/comum-administrativa.json"
+    ]
   },
   {
     "id": "correios",
     "nome": "Correios - Empresa Brasileira de Correios e Telégrafos",
     "banca": "Correios",
-    "arquivo": "questoes/correios.json"
+    "arquivo": "questoes/correios.json",
+    "compartilhados": [
+      "questoes/comum-administrativa.json"
+    ]
   }
 ]

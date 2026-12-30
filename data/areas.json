@@ -1,0 +1,5 @@
+[
+ {"id":"militares","nome":"Concursos Militares","capa":"capas/militares.jpg","concursos":["esa","eam","eear","ita","ime","epcar","espcex","cfn","cn","en"]},
+ {"id":"policiais","nome":"Carreiras Policiais","capa":"capas/policiais.jpg","concursos":["prf","pf"]},
+ {"id":"simulados","nome":"Simulados","capa":"capas/simulados.jpg","concursos":["demo-geral","demo-censo"]}
+]

@@ -28,6 +28,12 @@ section.box{background:var(--card);border-top:6px solid var(--ink);padding:20px;
 .medal{border:2px dashed var(--line);border-radius:8px;padding:10px;opacity:.55}.medal.on{opacity:1;border:2px solid var(--ink);background:var(--mark);color:#17214a}.medal.on small{color:#17214a}
 img{max-width:100%}#msg{position:fixed;bottom:16px;left:16px;right:16px;max-width:500px;margin:auto;background:var(--mark);color:#17214a;padding:12px;border-radius:8px}
 #msg:empty{display:none}input{width:100%;margin-bottom:10px}
+.capas{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-bottom:16px}
+.capa{position:relative;aspect-ratio:3/4;padding:0;overflow:hidden;background:linear-gradient(160deg,var(--pen),#101638);color:#fff}
+.capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.capa b{position:absolute;left:0;right:0;bottom:0;padding:28px 10px 10px;background:linear-gradient(transparent,#000d);font-family:"Bricolage Grotesque",sans-serif;text-align:left}
+.carta{min-height:180px;font-size:1.2rem;white-space:pre-wrap}
+@media(min-width:1000px){body{padding-left:220px}header{position:fixed;inset:0 auto 0 0;width:220px;flex-direction:column;align-items:stretch;border-right:2px solid var(--line);background:var(--card)}header b{margin:0 0 12px}nav{display:grid;gap:6px}nav button{text-align:left}main{max-width:900px}}
 </style>
 </head>
 <body>
@@ -45,7 +51,7 @@ const BASE = "./data/";        // https://raw.githubusercontent.com/USUARIO/REPO
 const sb = SUPABASE_URL ? supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
 const $ = s => document.querySelector(s), main = $("main");
 const esc = t => String(t ?? "").replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
-const novo = () => ({v:1, xp:0, seq:0, ult:"", hoje:0, meta:10, atual:"", resp:{}});
+const novo = () => ({v:1, xp:0, seq:0, ult:"", hoje:0, meta:10, atual:"", resp:{}, anki:{}});
 const dia = (d = 0) => new Date(Date.now() + d*864e5).toLocaleDateString("sv");
 let user = null, P = novo(), concursos = [], cache = {}, timer, sujo = false;
 
@@ -76,9 +82,9 @@ addEventListener("visibilitychange", () => document.hidden && gravar());
 
 // ---------- telas ----------
 function topo(aba){
-  $("header").innerHTML = `<b>BQ do Concurseiro</b><nav><button data-a="painel">Meu painel</button> <button data-a="lista">Concursos</button> <button data-a="materiais">Materiais</button></nav>${sb ? '<button data-a="sair">Sair</button>' : ""}`;
+  $("header").innerHTML = `<b>BQ do Concurseiro</b><nav><button data-a="painel">Meu painel</button> <button data-a="lista">Concursos</button> <button data-a="materiais">Materiais</button> <button data-a="anki">Anki</button></nav>${sb ? '<button data-a="sair">Sair</button>' : ""}`;
   $(`[data-a="${aba}"]`)?.setAttribute("aria-current","page");
-  $("header").querySelectorAll("button").forEach(b => b.onclick = () => ({painel, lista, materiais, sair})[b.dataset.a]());
+  $("header").querySelectorAll("button").forEach(b => b.onclick = () => ({painel, lista:() => lista(), materiais:() => materiais(), anki, sair})[b.dataset.a]());
 }
 async function sair(){ await gravar(); await sb.auth.signOut(); location.reload(); }
 
@@ -91,8 +97,16 @@ function login(){
   };
 }
 
+// ---------- áreas com capa ----------
+let areas = [];
+function capas(abrirArea){
+  main.insertAdjacentHTML("beforeend", `<div class="capas">${areas.map((a,i) => `<button class="capa" data-area="${i}"><img src="${esc(BASE + a.capa)}" alt="" onerror="this.remove()"><b>${esc(a.nome)}</b></button>`).join("")}</div>`);
+  main.querySelectorAll("[data-area]").forEach(b => b.onclick = () => abrirArea(areas[b.dataset.area]));
+}
+const daArea = a => concursos.filter(c => a.concursos.includes(c.id));
+
 // ---------- materiais do Drive ----------
-async function materiais(){
+async function materiais(area){
   topo("materiais");
   let lista, acessos = [];
   try {
@@ -115,7 +129,7 @@ async function materiais(){
       <p>Vai trocar de conta? Gere um código de transferência e cole ele logado na conta nova. Ao resgatar, o acesso sai desta conta (${esc(user.email)}) e vai para a nova.</p>
       <button class="pri" id="transferir">Gerar código de transferência</button><p id="codtransf"></p></section>`;
   }
-  main.innerHTML = `<h1>Materiais</h1>` + topoHtml + concursos.map(c => {
+  main.innerHTML = `<h1>${area ? esc(area.nome) : "Materiais"}</h1>` + topoHtml + (area ? daArea(area) : []).map(c => {
     const itens = lista.filter(m => m.concurso === c.id);
     const feitos = itens.filter(m => P.vistos[m.drive_id]).length;
     const corpo = liberado
@@ -123,6 +137,7 @@ async function materiais(){
       : "<p>Libere o acesso com seu código para abrir os materiais.</p>";
     return `<section class="box"><h2>${esc(c.nome)}</h2><small>${feitos} de ${itens.length} concluídos</small>${corpo}</section>`;
   }).join("");
+  if(!area) capas(materiais);
   const btnResgatar = $("#resgatar");
   if(btnResgatar) btnResgatar.onclick = async () => {
     const codigo = $("#codigo").value.trim();
@@ -130,7 +145,7 @@ async function materiais(){
     btnResgatar.disabled = true;
     const {data, error} = await sb.rpc("resgatar_codigo", {p_codigo: codigo});
     if(error){ btnResgatar.disabled = false; return aviso(error.message); }
-    if(data === "ok" || data === "ja_tem_acesso"){ aviso("Acesso liberado!"); materiais(); }
+    if(data === "ok" || data === "ja_tem_acesso"){ aviso("Acesso liberado!"); materiais(area); }
     else if(data === "bloqueado"){ btnResgatar.disabled = false; aviso("Muitas tentativas erradas. Tente de novo em 1 hora."); }
     else { btnResgatar.disabled = false; aviso("Código inválido ou já usado. Confira e tente de novo."); }
   };
@@ -161,10 +176,12 @@ async function painel(){
   const medalhas = [["Primeiro passo","1 questão",n>=1],["Aquecido","50 questões",n>=50],["Maratonista","500 questões",n>=500],["Constância","7 dias seguidos",P.seq>=7],["Pontaria","80% em 20 ou mais",n>=20&&ok/n>=.8],["Nível 10","900 XP",nivel>=10]];
   const card = (v,l) => `<div><p class="num">${v}</p><small>${l}</small></div>`;
   main.innerHTML = `<section class="box"><h1>Nível ${nivel}</h1><div class="bar"><i style="width:${P.xp%100}%"></i></div><small>${P.xp} XP, faltam ${100-P.xp%100} para o próximo nível</small>
-  <h3 style="margin-top:20px">Meta de hoje: ${Math.min(hoje,P.meta)} de ${P.meta}</h3><div class="bar"><i style="width:${Math.min(100,hoje/P.meta*100)}%"></i></div></section>
+  <h3 style="margin-top:20px">Meta de hoje: ${Math.min(hoje,P.meta)} de ${P.meta}</h3><div class="bar"><i style="width:${Math.min(100,hoje/P.meta*100)}%"></i></div><p><button class="pri" id="cont">Continuar estudando</button> <button id="rev-anki">Revisar no Anki</button></p></section>
   <section class="box grid">${card(n,"questões respondidas")}${card(n?Math.round(ok/n*100)+"%":"0%","de acerto")}${card(n-ok,"para revisar")}${card(seqAtual(),"dias seguidos")}</section>
   <section class="box"><h2>Desempenho por matéria</h2><div id="mat">Calculando…</div></section>
   <section class="box"><h2>Conquistas</h2><div class="grid">${medalhas.map(([t,d,on]) => `<div class="medal ${on?"on":""}"><b>${t}</b><br><small>${d}</small></div>`).join("")}</div></section>`;
+  $("#cont").onclick = () => { const c = concursos.find(x => x.id === P.atual); c ? abrir(c) : lista(); };
+  $("#rev-anki").onclick = anki;
   const mat = {};
   for(const c of concursos.filter(c => P.resp[c.id])){
     try { for(const q of await questoes(c)){
@@ -175,10 +192,52 @@ async function painel(){
   if($("#mat")) $("#mat").innerHTML = Object.entries(mat).map(([m,[a,t]]) => `<p>${esc(m)} <small>${a} de ${t}</small></p><div class="bar"><i style="width:${a/t*100}%"></i></div>`).join("") || "Escolha um concurso e responda a primeira questão.";
 }
 
-function lista(){
+function lista(area){
   topo("lista");
-  main.innerHTML = "<h1>Escolha o concurso</h1>" + concursos.map((c,i) => `<section class="box"><h2>${esc(c.nome)}</h2><p><small>Banca: ${esc(c.banca)}. ${Object.keys(P.resp[c.id]||{}).length} respondidas${P.atual===c.id?". Último estudado":""}</small></p><button class="pri" data-i="${i}">Resolver questões</button></section>`).join("");
-  main.querySelectorAll("[data-i]").forEach(b => b.onclick = () => abrir(concursos[b.dataset.i]));
+  if(!area){ main.innerHTML = "<h1>Escolha a área</h1>"; return capas(lista); }
+  const cs = daArea(area);
+  main.innerHTML = `<h1>${esc(area.nome)}</h1>` + cs.map((c,i) => `<section class="box"><h2>${esc(c.nome)}</h2><p><small>Banca: ${esc(c.banca)}. ${Object.keys(P.resp[c.id]||{}).length} respondidas${P.atual===c.id?". Último estudado":""}</small></p><button class="pri" data-i="${i}">Resolver questões</button></section>`).join("");
+  main.querySelectorAll("[data-i]").forEach(b => b.onclick = () => abrir(cs[b.dataset.i]));
+}
+
+// ---------- Anki: repetição espaçada ----------
+async function anki(){
+  topo("anki");
+  let decks;
+  try { decks = await json("anki.json"); for(const d of decks) cache["anki-"+d.id] ??= await json(d.arquivo); }
+  catch(e){ return aviso(e.message); }
+  P.anki ??= {};
+  const fila = d => {
+    const est = P.anki[d.id] || {}, cs = cache["anki-"+d.id];
+    return [...cs.filter(c => est[c.id] && est[c.id][1] <= dia()), ...cs.filter(c => !est[c.id]).slice(0,20)];
+  };
+  main.innerHTML = "<h1>Anki</h1>" + decks.map((d,i) => `<section class="box"><h2>${esc(d.nome)}</h2><p><small>${fila(d).length} cartões para agora</small></p><button class="pri" data-d="${i}">Revisar</button></section>`).join("");
+  main.querySelectorAll("[data-d]").forEach(b => b.onclick = () => {
+    const d = decks[b.dataset.d], f = fila(d);
+    f.length ? carta(d, f) : aviso("Nada para revisar hoje neste baralho.");
+  });
+}
+function carta(d, f){
+  if(!f.length){ aviso("Revisão concluída!"); return anki(); }
+  const c = f[0], est = P.anki[d.id] ??= {}, i = est[c.id]?.[0] || 0;
+  const notas = [["Errei",0],["Difícil",Math.max(1,Math.round(i*1.2))],["Bom",i ? Math.round(i*2.5) : 1],["Fácil",i ? Math.round(i*3.5) : 4]];
+  topo("anki");
+  main.innerHTML = `<section class="box"><small>${esc(d.nome)}, faltam ${f.length}</small><div class="carta">${esc(c.frente)}</div><div id="verso"><button class="pri" id="ver">Mostrar resposta</button></div></section>`;
+  $("#ver").onclick = () => {
+    $("#verso").innerHTML = `<hr><div class="carta">${esc(c.verso)}</div><div class="grid">${notas.map(([t,n],k) => `<button data-n="${k}">${t}<br><small>${n ? n+" d" : "de novo"}</small></button>`).join("")}</div>`;
+    main.querySelectorAll("[data-n]").forEach(b => b.onclick = () => {
+      const n = notas[b.dataset.n][1];
+      est[c.id] = [n, dia(n)];
+      f.shift();
+      if(n){ P.xp += 2; marcarDia(); } else f.push(c);
+      salvar(); carta(d, f);
+    });
+  };
+}
+function marcarDia(){
+  if(P.ult !== dia()){ P.seq = P.ult === dia(-1) ? P.seq+1 : 1; P.hoje = 0; P.ult = dia(); }
+  P.hoje++;
+  if(P.hoje === P.meta) aviso("Meta do dia concluída!");
 }
 
 async function abrir(c){
@@ -211,10 +270,8 @@ function questao(c, fila, i){
     botoes.forEach(x => x.disabled = true);
     botoes[q.correta].classList.add("ok"); if(!acertou) b.classList.add("no");
     resp[q.id] = acertou ? 1 : 0; P.xp += xp;
-    if(P.ult !== dia()){ P.seq = P.ult === dia(-1) ? P.seq+1 : 1; P.hoje = 0; P.ult = dia(); }
-    P.hoje++; salvar();
+    marcarDia(); salvar();
     $("#fim").innerHTML = `<h3>${acertou?"Certa resposta":"Resposta errada"}, +${xp} XP</h3><p>${esc(q.explicacao)}</p><button class="pri" id="prox">${i+1<fila.length?"Próxima questão":"Terminar"}</button>`;
-    if(P.hoje === P.meta) aviso("Meta do dia concluída!");
     $("#prox").onclick = () => questao(c, fila, i+1);
   });
 }
@@ -222,7 +279,7 @@ function questao(c, fila, i){
 async function iniciar(sessao){
   user = sessao?.user;
   try {
-    [P, concursos] = await Promise.all([carregar(), json("concursos.json")]);
+    [P, concursos, areas] = await Promise.all([carregar(), json("concursos.json"), json("areas.json")]);
     painel();
   } catch(e){ main.textContent = "Erro ao carregar: " + e.message + ". Recarregue a página."; }
 }

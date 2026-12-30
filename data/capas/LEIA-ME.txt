@@ -1,0 +1,4 @@
+Coloque aqui: militares.jpg, policiais.jpg, simulados.jpg
+Proporção 3:4 (ex.: 600x800), de preferência abaixo de 200 KB cada.
+O nome precisa ser igual ao de areas.json (maiúsculas contam).
+Sem a imagem, o site mostra uma capa azul com o nome.

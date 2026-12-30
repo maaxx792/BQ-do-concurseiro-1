@@ -1,0 +1,4 @@
+[
+ {"id":"demo-geral","nome":"Simulado: conhecimentos gerais","banca":"Exemplo","arquivo":"questoes/demo-geral.json"},
+ {"id":"demo-censo","nome":"Simulado: IBGE","banca":"Exemplo","arquivo":"questoes/demo-censo.json"}
+]

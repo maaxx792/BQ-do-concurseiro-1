@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gabarito: banco de questões</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef1f8;--card:#fff;--ink:#17214a;--soft:#5b648a;--line:#c9d0e6;--pen:#2743d6;--mark:#ffd84d;--ok:#147a4b;--no:#c2334d}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1430;--card:#192047;--ink:#eef0fb;--soft:#a5add0;--line:#343d6e;--pen:#8fa2ff;--mark:#ffd84d;--ok:#5fd6a0;--no:#ff8296}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
+h1,h2,h3,.num{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+main,header{max-width:760px;margin:auto;padding:16px}
+header{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header b{margin-right:auto;font:800 1.4rem "Bricolage Grotesque",sans-serif}
+button,input,select{font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:8px;padding:8px 14px}
+button{cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid var(--mark)}
+button.pri,nav button[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+section.box{background:var(--card);border-top:6px solid var(--ink);padding:20px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.num{font-size:2rem;margin:0}small{color:var(--soft)}
+.bar{height:12px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--pen)}
+.alt{display:flex;gap:12px;width:100%;text-align:left;margin:8px 0;align-items:center}
+.alt span{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--pen);display:grid;place-items:center;font-weight:700}
+.alt.ok{border-color:var(--ok)}.alt.ok span{background:var(--ok);border-color:var(--ok);color:var(--card)}
+.alt.no{border-color:var(--no)}.alt.no span{background:var(--no);border-color:var(--no);color:var(--card)}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.dots i{width:14px;height:14px;border-radius:50%;border:2px solid var(--soft)}
+.dots .d1{background:var(--ok);border-color:var(--ok)}.dots .d0{background:var(--no);border-color:var(--no)}
+.medal{border:2px dashed var(--line);border-radius:8px;padding:10px;opacity:.55}.medal.on{opacity:1;border:2px solid var(--ink);background:var(--mark);color:#17214a}.medal.on small{color:#17214a}
+img{max-width:100%}#msg{position:fixed;bottom:16px;left:16px;right:16px;max-width:500px;margin:auto;background:var(--mark);color:#17214a;padding:12px;border-radius:8px}
+#msg:empty{display:none}input{width:100%;margin-bottom:10px}
+</style>
+</head>
+<body>
+<header></header>
+<main>Carregando…</main>
+<div id="msg" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+// ===== CONFIGURE AQUI =====
+const SUPABASE_URL = "";       // https://xxxx.supabase.co
+const SUPABASE_ANON_KEY = "";  // chave anon/public (nunca a service_role)
+const BASE = "./data/";        // https://raw.githubusercontent.com/USUARIO/REPO/main/data/
+// Sem as chaves, roda em modo demonstração (progresso no navegador).
+
+const sb = SUPABASE_URL ? supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+const $ = s => document.querySelector(s), main = $("main");
+const esc = t => String(t ?? "").replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const novo = () => ({v:1, xp:0, seq:0, ult:"", hoje:0, meta:10, atual:"", resp:{}});
+const dia = (d = 0) => new Date(Date.now() + d*864e5).toLocaleDateString("sv");
+let user = null, P = novo(), concursos = [], cache = {}, timer, sujo = false;
+
+function aviso(t){ $("#msg").textContent = t; clearTimeout(aviso.t); aviso.t = setTimeout(() => $("#msg").textContent = "", 4000); }
+async function json(caminho){
+  const r = await fetch(BASE + caminho);
+  if(!r.ok) throw new Error("Não foi possível abrir " + caminho);
+  return r.json();
+}
+const questoes = async c => cache[c.id] ??= await json(c.arquivo);
+
+// ---------- progresso: 1 linha JSON por usuário ----------
+async function carregar(){
+  if(!sb) { try { return {...novo(), ...JSON.parse(localStorage.getItem("gab"))}; } catch { return novo(); } }
+  const {data, error} = await sb.from("progresso").select("dados").eq("user_id", user.id).maybeSingle();
+  if(error) throw error; // não seguir: salvar agora apagaria o progresso
+  return {...novo(), ...data?.dados};
+}
+function salvar(){ sujo = true; clearTimeout(timer); timer = setTimeout(gravar, 1500); }
+async function gravar(){
+  if(!sujo) return;
+  clearTimeout(timer); sujo = false;
+  if(!sb) { try { localStorage.setItem("gab", JSON.stringify(P)); } catch {} return; }
+  const {error} = await sb.from("progresso").upsert({user_id:user.id, dados:P, atualizado_em:new Date().toISOString()});
+  if(error){ sujo = true; aviso("Progresso não salvo. Verifique a conexão; tentaremos de novo."); timer = setTimeout(gravar, 8000); }
+}
+addEventListener("visibilitychange", () => document.hidden && gravar());
+
+// ---------- telas ----------
+function topo(aba){
+  $("header").innerHTML = `<b>Gabarito</b><nav><button data-a="painel">Meu painel</button> <button data-a="lista">Concursos</button></nav>${sb ? '<button data-a="sair">Sair</button>' : ""}`;
+  $(`[data-a="${aba}"]`)?.setAttribute("aria-current","page");
+  $("header").querySelectorAll("button").forEach(b => b.onclick = () => ({painel, lista, sair})[b.dataset.a]());
+}
+async function sair(){ await gravar(); await sb.auth.signOut(); location.reload(); }
+
+function login(){
+  $("header").innerHTML = "<b>Gabarito</b>";
+  main.innerHTML = `<section class="box"><h1>Sua vaga começa na próxima questão</h1>
+  <input id="em" type="email" placeholder="E-mail" autocomplete="email"><input id="se" type="password" placeholder="Senha (mínimo 6 caracteres)" autocomplete="current-password">
+  <button class="pri" id="in">Entrar</button> <button id="up">Criar conta</button></section>`;
+  const vai = async criar => {
+    const cred = {email:$("#em").value.trim(), password:$("#se").value};
+    const {data, error} = await (criar ? sb.auth.signUp(cred) : sb.auth.signInWithPassword(cred));
+    if(error) return aviso(error.message);
+    if(!data.session) return aviso("Confirme o e-mail que enviamos e depois entre.");
+    iniciar(data.session);
+  };
+  $("#in").onclick = () => vai(false); $("#up").onclick = () => vai(true);
+}
+
+function numeros(){
+  const todas = Object.values(P.resp).flatMap(Object.values);
+  return {n:todas.length, ok:todas.filter(Boolean).length};
+}
+const seqAtual = () => P.ult >= dia(-1) ? P.seq : 0;
+
+async function painel(){
+  topo("painel");
+  const {n, ok} = numeros(), nivel = Math.floor(P.xp/100)+1, hoje = P.ult === dia() ? P.hoje : 0;
+  const medalhas = [["Primeiro passo","1 questão",n>=1],["Aquecido","50 questões",n>=50],["Maratonista","500 questões",n>=500],["Constância","7 dias seguidos",P.seq>=7],["Pontaria","80% em 20 ou mais",n>=20&&ok/n>=.8],["Nível 10","900 XP",nivel>=10]];
+  const card = (v,l) => `<div><p class="num">${v}</p><small>${l}</small></div>`;
+  main.innerHTML = `<section class="box"><h1>Nível ${nivel}</h1><div class="bar"><i style="width:${P.xp%100}%"></i></div><small>${P.xp} XP, faltam ${100-P.xp%100} para o próximo nível</small>
+  <h3 style="margin-top:20px">Meta de hoje: ${Math.min(hoje,P.meta)} de ${P.meta}</h3><div class="bar"><i style="width:${Math.min(100,hoje/P.meta*100)}%"></i></div></section>
+  <section class="box grid">${card(n,"questões respondidas")}${card(n?Math.round(ok/n*100)+"%":"0%","de acerto")}${card(n-ok,"para revisar")}${card(seqAtual(),"dias seguidos")}</section>
+  <section class="box"><h2>Desempenho por matéria</h2><div id="mat">Calculando…</div></section>
+  <section class="box"><h2>Conquistas</h2><div class="grid">${medalhas.map(([t,d,on]) => `<div class="medal ${on?"on":""}"><b>${t}</b><br><small>${d}</small></div>`).join("")}</div></section>`;
+  const mat = {};
+  for(const c of concursos.filter(c => P.resp[c.id])){
+    try { for(const q of await questoes(c)){
+      const r = P.resp[c.id][q.id]; if(r === undefined) continue;
+      const m = mat[q.materia] ??= [0,0]; m[0] += r; m[1]++;
+    }} catch(e){ aviso(e.message); }
+  }
+  if($("#mat")) $("#mat").innerHTML = Object.entries(mat).map(([m,[a,t]]) => `<p>${esc(m)} <small>${a} de ${t}</small></p><div class="bar"><i style="width:${a/t*100}%"></i></div>`).join("") || "Escolha um concurso e responda a primeira questão.";
+}
+
+function lista(){
+  topo("lista");
+  main.innerHTML = "<h1>Escolha o concurso</h1>" + concursos.map((c,i) => `<section class="box"><h2>${esc(c.nome)}</h2><p><small>Banca: ${esc(c.banca)}. ${Object.keys(P.resp[c.id]||{}).length} respondidas${P.atual===c.id?". Último estudado":""}</small></p><button class="pri" data-i="${i}">Resolver questões</button></section>`).join("");
+  main.querySelectorAll("[data-i]").forEach(b => b.onclick = () => abrir(concursos[b.dataset.i]));
+}
+
+async function abrir(c){
+  let qs; try { qs = await questoes(c); } catch(e){ return aviso(e.message); }
+  P.atual = c.id; salvar(); topo("lista");
+  const resp = P.resp[c.id] ??= {};
+  const erradas = qs.filter(q => resp[q.id] === 0);
+  main.innerHTML = `<section class="box"><h1>${esc(c.nome)}</h1><div class="dots">${qs.map(q => `<i class="${q.id in resp ? "d"+resp[q.id] : ""}"></i>`).join("")}</div>
+  <select id="m"><option value="">Todas as matérias</option>${[...new Set(qs.map(q=>q.materia))].map(m=>`<option>${esc(m)}</option>`).join("")}</select>
+  <p><button class="pri" id="novas">Resolver novas</button> <button id="rev">Revisar erros (${erradas.length})</button></p></section>`;
+  const ir = revisar => {
+    const m = $("#m").value;
+    const fila = qs.filter(q => (!m || q.materia===m) && (revisar ? resp[q.id]===0 : !(q.id in resp)));
+    if(!fila.length) return aviso(revisar ? "Nenhum erro para revisar." : "Você já respondeu todas deste filtro.");
+    questao(c, fila, 0);
+  };
+  $("#novas").onclick = () => ir(false); $("#rev").onclick = () => ir(true);
+}
+
+function questao(c, fila, i){
+  const q = fila[i]; if(!q) return abrir(c);
+  topo("lista");
+  main.innerHTML = `<section class="box"><small>${esc(q.materia)}, questão ${i+1} de ${fila.length}</small>
+  <p>${esc(q.enunciado)}</p>${q.imagem ? `<img src="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" alt="Figura da questão">` : ""}
+  ${q.alternativas.map((a,k) => `<button class="alt" data-k="${k}"><span>${"ABCDE"[k]}</span>${esc(a)}</button>`).join("")}<div id="fim" aria-live="polite"></div></section>`;
+  const botoes = main.querySelectorAll(".alt");
+  botoes.forEach(b => b.onclick = () => {
+    const k = +b.dataset.k, acertou = k === q.correta, resp = P.resp[c.id];
+    const antes = resp[q.id], xp = antes === undefined ? (acertou?10:2) : (acertou && antes===0 ? 5 : 0);
+    botoes.forEach(x => x.disabled = true);
+    botoes[q.correta].classList.add("ok"); if(!acertou) b.classList.add("no");
+    resp[q.id] = acertou ? 1 : 0; P.xp += xp;
+    if(P.ult !== dia()){ P.seq = P.ult === dia(-1) ? P.seq+1 : 1; P.hoje = 0; P.ult = dia(); }
+    P.hoje++; salvar();
+    $("#fim").innerHTML = `<h3>${acertou?"Certa resposta":"Resposta errada"}, +${xp} XP</h3><p>${esc(q.explicacao)}</p><button class="pri" id="prox">${i+1<fila.length?"Próxima questão":"Terminar"}</button>`;
+    if(P.hoje === P.meta) aviso("Meta do dia concluída!");
+    $("#prox").onclick = () => questao(c, fila, i+1);
+  });
+}
+
+async function iniciar(sessao){
+  user = sessao?.user;
+  try {
+    [P, concursos] = await Promise.all([carregar(), json("concursos.json")]);
+    painel();
+  } catch(e){ main.textContent = "Erro ao carregar: " + e.message + ". Recarregue a página."; }
+}
+if(sb) sb.auth.getSession().then(({data}) => data.session ? iniciar(data.session) : login());
+else { iniciar(); aviso("Modo demonstração: configure o Supabase no index.html."); }
+</script>
+</body>
+</html>

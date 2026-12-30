@@ -1,0 +1,115 @@
+## creditos-aft.txt
+Créditos — bloco AFT (q29601–q30060)
+
+Questões: autorais, produzidas para o BQ do Concurseiro a partir da legislação vigente
+(CF/1988, CLT com a reforma trabalhista da Lei nº 13.467/2017 e alterações, Leis nº
+8.036/1990, 8.212/1991, 8.213/1991, 10.593/2002, LC nº 150/2015, EC nº 103/2019,
+Normas Regulamentadoras do Ministério do Trabalho e Emprego e convenções da OIT).
+Nenhuma questão foi copiada de banca ou de terceiros.
+
+Imagens (153 arquivos FIS-q<ID>.png em data/imagens/): esquemas, tabelas de valores
+e gráficos de barras gerados por script próprio (Python/Pillow), fundo branco,
+900x560 px, PNG de 256 cores. Sem uso de imagens de terceiros; nenhum crédito
+externo de imagem é devido.
+
+Edital de referência da verticalização: Edital nº 4/2024 do CNU 1, Bloco 4
+(Trabalho e Saúde do Servidor), banca Fundação Cesgranrio.
+
+
+## creditos-cgu.txt
+Imagens FIS-q30101.png a FIS-q30460.png (120, a cada 3 questões): esquemas e gráficos autorais gerados por script próprio (gen_cgu.py, biblioteca Pillow), fundo branco, 900x540 px, PNG 256 cores. Sem imagem de terceiros; sem créditos externos devidos.
+Questões autorais elaboradas para o BQ do Concurseiro, com base na legislação citada nas explicações (CF/1988, Lei nº 4.320/1964, LC nº 101/2000, Lei nº 12.527/2011, Lei nº 12.846/2013, Lei nº 13.460/2017, Lei nº 8.112/1990, Lei nº 8.429/1992, Decreto nº 9.203/2017, MCASP/PCASP).
+
+
+## creditos-nucleo-a.txt
+Créditos — Núcleo compartilhado A (Português e Inglês), questões q29001–q29135
+Todas as 45 imagens (FIS-q<ID>.png) são autorais, geradas por script Python (PIL) para este banco de questões: esquemas/tabelas de apoio em fundo branco, sem uso de imagens de terceiros. Textos-base das questões também autorais.
+
+
+## creditos-nucleo-b.txt
+Créditos das imagens — Núcleo compartilhado B (RLM/Estatística + Informática)
+Questões q29136–q29270 (135 questões, 45 com imagem).
+
+Todas as 45 imagens (FIS-q<ID>.png) foram geradas por script próprio
+(matplotlib/PIL) a partir dos dados de cada questão: gráficos de barras/linhas,
+diagramas de Venn, tabelas, funções, figuras geométricas, curva normal,
+dispersão e diagramas de blocos de informática. Fundo branco, PNG de até
+900 px, paleta de 256 cores. Nenhuma imagem de terceiros foi utilizada;
+não há créditos externos a atribuir.
+
+
+## creditos-nucleo-c.txt
+Créditos das imagens — Núcleo compartilhado C (Direito Constitucional e Administrativo)
+Todas as imagens são esquemas originais gerados por script com a biblioteca PIL, a partir de conteúdo autoral das questões. Nenhuma imagem de terceiros foi utilizada.
+
+FIS-q29271.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29274.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29275.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29276.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29278.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29279.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29283.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29286.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29287.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29291.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29292.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29296.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29299.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29300.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29304.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29309.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29313.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29316.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29318.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29322.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29326.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29331.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29333.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29336.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29342.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29346.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29348.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29349.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29353.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29356.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29360.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29361.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29363.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29367.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29368.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29371.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29375.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29377.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29379.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29383.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29388.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29391.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29394.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29398.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29402.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29407.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29411.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29412.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29416.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+FIS-q29420.png — esquema original gerado por script (PIL) para esta questão; sem uso de imagem de terceiros.
+
+
+## creditos-nucleo-d.txt
+Imagens FIS-q29421 a FIS-q29540 (40 arquivos, 1 a cada 3 questões): esquemas/tabelas autorais gerados por script (Python/Pillow) para este bloco, fundo branco, 900x520 px, PNG 256 cores. Sem uso de imagens de terceiros; nenhum crédito externo necessário.
+Questões autorais em estilo Cebraspe/FGV, com base em CF/1988 (incl. EC 132/2023), CTN, Lei 6.404/1976 e CPCs citados nas explicações.
+
+
+## creditos-rfb.txt
+Imagens FIS-q30501 a FIS-q30960 (153): tabelas/esquemas autorais gerados por script (Pillow) para este banco, fundo branco, sem uso de imagem de terceiros. Sem créditos externos.
+
+
+## creditos-stn.txt
+Imagens FIS-q31001..q31260: gráficos/tabelas gerados por script (matplotlib/PIL) a partir dos dados dos próprios enunciados autorais. Sem imagens de terceiros. Legislação citada: CF/88, Lei 4.320/1964, LC 101/2000 (LRF), LC 200/2023, MCASP/STN (uso informativo).
+
+
+## creditos-tcu.txt
+Créditos das imagens — bloco TCU (Auditor Federal de Controle Externo)
+
+Todas as 153 imagens FIS-q31301.png a FIS-q31760.png (uma a cada três questões) são esquemas, tabelas de dados do enunciado e gráficos de barras gerados por script próprio (Python/Pillow), com fundo branco, conteúdo centralizado, lado máximo de 900 px e PNG paletizado em 256 cores. Não foram utilizadas imagens de terceiros; portanto, não há créditos externos a atribuir.
+
+Fontes normativas consultadas para as questões (textos oficiais, sem reprodução de questões de bancas): Constituição Federal, arts. 37, 70 a 75 e 165 a 167; Lei nº 8.443/1992 (Lei Orgânica do TCU); Regimento Interno do TCU (Resolução-TCU nº 246/2011); Lei nº 4.320/1964; Lei Complementar nº 101/2000 (LRF); Lei nº 14.133/2021; Lei nº 8.429/1992 com a Lei nº 14.230/2021; Lei nº 12.846/2013; Lei nº 12.527/2011; Lei nº 9.784/1999; Lei nº 13.709/2018 (LGPD); normas ISSAI/NBASP da INTOSAI (100, 130, 140, 200, 300, 400) e Normas de Auditoria do TCU (Portaria-TCU nº 280/2010); Súmula 347 e Súmula Vinculante 3 do STF.

@@ -1,1 +1,4769 @@
-[]
+[
+ {
+  "id": "q31001",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Funções do Estado",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A função do Estado voltada a corrigir falhas de mercado e prover bens que o setor privado oferece em quantidade insuficiente é a função:",
+  "alternativas": [
+   "estabilizadora",
+   "alocativa",
+   "regulatória de preços",
+   "monetária",
+   "distributiva"
+  ],
+  "correta": 1,
+  "explicacao": "Musgrave: alocativa=provisão eficiente; distributiva=equidade; estabilizadora=emprego/preços."
+ },
+ {
+  "id": "q31002",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Funções do Estado",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Transferências de renda e tributação progressiva para reduzir desigualdades expressam principalmente a função:",
+  "alternativas": [
+   "estabilizadora",
+   "fiscalizadora",
+   "cambial",
+   "distributiva",
+   "alocativa"
+  ],
+  "correta": 3,
+  "explicacao": "Função distributiva ajusta a distribuição de renda/riqueza."
+ },
+ {
+  "id": "q31003",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Funções do Estado",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Elevar gastos ou reduzir tributos numa recessão, para sustentar demanda e emprego, é política da função:",
+  "alternativas": [
+   "creditícia",
+   "estabilizadora",
+   "patrimonial",
+   "alocativa",
+   "distributiva"
+  ],
+  "correta": 1,
+  "explicacao": "Estabilização suaviza ciclos (emprego, preços, crescimento)."
+ },
+ {
+  "id": "q31004",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Bens públicos",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Um bem público puro caracteriza-se por ser:",
+  "alternativas": [
+   "rival e excludente",
+   "não rival e não excludente",
+   "rival e não excludente",
+   "excludente apenas para não pagantes",
+   "não rival e excludente"
+  ],
+  "correta": 1,
+  "explicacao": "Defesa nacional/iluminação pública: consumo de um não reduz o de outro e não se exclui quem não paga."
+ },
+ {
+  "id": "q31005",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Externalidades",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Poluição industrial que impõe custos a terceiros sem compensação gera, sem intervenção, produção:",
+  "alternativas": [
+   "abaixo do nível eficiente",
+   "igual ao ótimo social",
+   "nula em qualquer preço",
+   "eficiente se houver lucro",
+   "acima do nível socialmente eficiente"
+  ],
+  "correta": 4,
+  "explicacao": "Custo social > custo privado; mercado superproduz o bem poluente."
+ },
+ {
+  "id": "q31006",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Bens públicos",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O problema do 'carona' (free rider) decorre de:",
+  "alternativas": [
+   "monopólio natural",
+   "rivalidade no consumo",
+   "impossibilidade de excluir não pagantes do benefício",
+   "custos marginais crescentes",
+   "informação perfeita"
+  ],
+  "correta": 2,
+  "explicacao": "Cada um espera que outro financie o bem não excludente."
+ },
+ {
+  "id": "q31007",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Falhas de mercado",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Monopólio natural, típico de redes de água/energia, decorre de:",
+  "alternativas": [
+   "concorrência perfeita",
+   "economias de escala com custo médio decrescente na faixa relevante",
+   "bens de mérito",
+   "assimetria de informação apenas",
+   "externalidades positivas"
+  ],
+  "correta": 1,
+  "explicacao": "Um único produtor atende ao mercado a custo menor."
+ },
+ {
+  "id": "q31008",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Falhas de mercado",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Seleção adversa e risco moral são manifestações de:",
+  "alternativas": [
+   "externalidade tecnológica",
+   "bem público puro",
+   "ilusão fiscal",
+   "economia de escala",
+   "assimetria de informação"
+  ],
+  "correta": 4,
+  "explicacao": "Uma parte detém informação que a outra não observa/controla."
+ },
+ {
+  "id": "q31009",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Tributação",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Imposto progressivo é aquele cuja alíquota média:",
+  "alternativas": [
+   "cresce com a base de cálculo/renda",
+   "é fixa em valor absoluto",
+   "decresce com a renda",
+   "incide só sobre consumo",
+   "é igual para todos"
+  ],
+  "correta": 0,
+  "explicacao": "Ex.: IRPF por faixas marginais crescentes."
+ },
+ {
+  "id": "q31010",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Tributação",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Equidade horizontal tributária significa tratar:",
+  "alternativas": [
+   "todos com o mesmo valor absoluto",
+   "contribuintes conforme o benefício",
+   "desigualmente os desiguais",
+   "apenas quem consome mais",
+   "igualmente contribuintes em situação equivalente"
+  ],
+  "correta": 4,
+  "explicacao": "Equidade vertical: tratamento diferenciado conforme capacidade."
+ },
+ {
+  "id": "q31011",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Tributação",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A incidência econômica de um imposto sobre vendas recai mais sobre o consumidor quando:",
+  "alternativas": [
+   "a demanda é relativamente inelástica",
+   "o imposto é ad valorem",
+   "a oferta é perfeitamente elástica e a demanda elástica",
+   "a demanda é perfeitamente elástica",
+   "não há substitutos para o produtor"
+  ],
+  "correta": 0,
+  "explicacao": "Quem tem menor elasticidade suporta maior parcela do ônus."
+ },
+ {
+  "id": "q31012",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Resultado fiscal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O resultado nominal do setor público corresponde ao resultado primário:",
+  "alternativas": [
+   "apenas com receitas de capital",
+   "menos os juros nominais líquidos pagos",
+   "mais os juros reais",
+   "sem qualquer despesa financeira e sem correção",
+   "excluídas as transferências"
+  ],
+  "correta": 1,
+  "explicacao": "Nominal = primário − juros nominais líquidos (déficit se negativo)."
+ },
+ {
+  "id": "q31013",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Resultado fiscal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Resultado primário exclui do cálculo:",
+  "alternativas": [
+   "despesas de pessoal",
+   "receitas tributárias",
+   "transferências constitucionais",
+   "receitas e despesas financeiras (juros)",
+   "investimentos"
+  ],
+  "correta": 3,
+  "explicacao": "Primário = receitas não financeiras − despesas não financeiras."
+ },
+ {
+  "id": "q31014",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Resultado fiscal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O conceito operacional de déficit difere do nominal por excluir:",
+  "alternativas": [
+   "o resultado primário",
+   "os juros reais",
+   "as receitas correntes",
+   "a correção monetária/cambial da dívida",
+   "a amortização"
+  ],
+  "correta": 3,
+  "explicacao": "Operacional = nominal sem atualização monetária do estoque."
+ },
+ {
+  "id": "q31015",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Resultado fiscal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A NFSP (Necessidade de Financiamento do Setor Público) mede:",
+  "alternativas": [
+   "apenas a dívida externa",
+   "o superávit comercial",
+   "o estoque da dívida bruta",
+   "a base monetária",
+   "o montante de financiamento necessário para cobrir o déficit"
+  ],
+  "correta": 4,
+  "explicacao": "NFSP ≈ déficit nominal a financiar por dívida/emissão."
+ },
+ {
+  "id": "q31016",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Financiamento",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Senhoriagem é a receita obtida pelo governo com:",
+  "alternativas": [
+   "impostos sobre exportação",
+   "a emissão de moeda/base monetária",
+   "privatizações",
+   "a venda de títulos longos",
+   "royalties"
+  ],
+  "correta": 1,
+  "explicacao": "Ganho real de emitir moeda sem custo de juros."
+ },
+ {
+  "id": "q31017",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Orçamento",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O PPA (Plano Plurianual) tem vigência de:",
+  "alternativas": [
+   "quatro anos coincidentes com o mandato",
+   "dois anos",
+   "seis anos",
+   "um ano",
+   "quatro anos, do 2º ano de um mandato ao 1º do seguinte"
+  ],
+  "correta": 4,
+  "explicacao": "CF art.165: diretrizes, objetivos e metas da administração."
+ },
+ {
+  "id": "q31018",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Orçamento",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A LDO, entre outras funções, estabelece:",
+  "alternativas": [
+   "as alíquotas do IR",
+   "o balanço patrimonial da União",
+   "metas e prioridades e orienta a elaboração da LOA",
+   "a política monetária",
+   "a execução detalhada de cada dotação"
+  ],
+  "correta": 2,
+  "explicacao": "CF art.165 §2º; inclui metas fiscais (LRF)."
+ },
+ {
+  "id": "q31019",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Orçamento",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A LOA compreende os orçamentos:",
+  "alternativas": [
+   "fiscal e monetário",
+   "fiscal e de créditos extraordinários",
+   "da seguridade e cambial",
+   "apenas o fiscal",
+   "fiscal, da seguridade social e de investimento das estatais"
+  ],
+  "correta": 4,
+  "explicacao": "CF art.165 §5º."
+ },
+ {
+  "id": "q31020",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Princípios orçamentários",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O princípio da universalidade orçamentária exige que a LOA contenha:",
+  "alternativas": [
+   "apenas despesas correntes",
+   "todas as receitas e despesas do ente",
+   "receitas líquidas de deduções",
+   "apenas o orçamento fiscal",
+   "só receitas tributárias"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 4.320/64 art.2º: unidade, universalidade, anualidade."
+ },
+ {
+  "id": "q31021",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Princípios orçamentários",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A LOA, por exclusividade, não conterá matéria estranha à previsão da receita e fixação da despesa, exceto:",
+  "alternativas": [
+   "reforma administrativa",
+   "criação de tributos",
+   "matéria penal",
+   "autorização para créditos suplementares e operações de crédito",
+   "alteração do PPA"
+  ],
+  "correta": 3,
+  "explicacao": "CF art.165 §8º."
+ },
+ {
+  "id": "q31022",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Orçamento",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A vedação de vinculação de receita de impostos a órgão/fundo/despesa (CF art.167, IV) admite exceções como:",
+  "alternativas": [
+   "investimentos em infraestrutura",
+   "qualquer fundo criado por lei ordinária",
+   "repartição constitucional de receitas e manutenção do ensino/saúde",
+   "pagamento de pessoal ativo",
+   "serviço da dívida em geral"
+  ],
+  "correta": 2,
+  "explicacao": "Exceções expressas na própria Constituição."
+ },
+ {
+  "id": "q31023",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Regra de ouro",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A 'regra de ouro' (CF art.167, III) veda operações de crédito que excedam:",
+  "alternativas": [
+   "o montante das despesas de capital, salvo autorização legislativa por maioria absoluta",
+   "as despesas correntes",
+   "o resultado primário",
+   "as amortizações do exercício",
+   "a receita corrente líquida"
+  ],
+  "correta": 0,
+  "explicacao": "Crédito não deve financiar despesa corrente além do limite."
+ },
+ {
+  "id": "q31024",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Créditos adicionais",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Crédito adicional destinado a reforço de dotação já existente é o:",
+  "alternativas": [
+   "de restos a pagar",
+   "suplementar",
+   "especial",
+   "de contingência",
+   "extraordinário"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 4.320/64 art.41, I."
+ },
+ {
+  "id": "q31025",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Créditos adicionais",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Crédito para despesa sem dotação orçamentária específica é o:",
+  "alternativas": [
+   "suplementar",
+   "suplementar de pessoal",
+   "de reserva",
+   "especial",
+   "extraordinário"
+  ],
+  "correta": 3,
+  "explicacao": "Lei 4.320/64 art.41, II."
+ },
+ {
+  "id": "q31026",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Créditos adicionais",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Créditos extraordinários destinam-se a despesas:",
+  "alternativas": [
+   "previsíveis de pessoal",
+   "de investimento plurianual",
+   "urgentes e imprevisíveis, como guerra ou calamidade",
+   "de transferências voluntárias",
+   "de refinanciamento rotineiro"
+  ],
+  "correta": 2,
+  "explicacao": "CF art.167 §3º; abertos por medida provisória/decreto."
+ },
+ {
+  "id": "q31027",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Execução da despesa",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A ordem legal das etapas da despesa pública é:",
+  "alternativas": [
+   "liquidação, empenho e pagamento",
+   "liquidação, pagamento e empenho",
+   "empenho, pagamento e liquidação",
+   "pagamento, empenho e liquidação",
+   "empenho, liquidação e pagamento"
+  ],
+  "correta": 4,
+  "explicacao": "Lei 4.320/64 arts.58-65."
+ },
+ {
+  "id": "q31028",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Execução da despesa",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A liquidação da despesa consiste em verificar:",
+  "alternativas": [
+   "a ordem cronológica de pagamentos",
+   "a disponibilidade de caixa",
+   "o registro no SIAFI apenas",
+   "a autorização legislativa",
+   "o direito do credor com base em títulos/documentos comprobatórios"
+  ],
+  "correta": 4,
+  "explicacao": "Lei 4.320/64 art.63."
+ },
+ {
+  "id": "q31029",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Receitas e despesas",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Operação de crédito é classificada como receita:",
+  "alternativas": [
+   "corrente tributária",
+   "de contribuições",
+   "corrente patrimonial",
+   "de capital",
+   "corrente de serviços"
+  ],
+  "correta": 3,
+  "explicacao": "Lei 4.320/64 art.11 §2º."
+ },
+ {
+  "id": "q31030",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Receitas e despesas",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Aquisição de imóvel para instalação de repartição é despesa:",
+  "alternativas": [
+   "corrente – pessoal",
+   "de capital – inversões financeiras",
+   "corrente – custeio",
+   "de capital – investimentos",
+   "corrente – transferências"
+  ],
+  "correta": 3,
+  "explicacao": "Investimentos: obras e instalações, equipamentos, material permanente."
+ },
+ {
+  "id": "q31031",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "LRF",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O limite de despesa total com pessoal da União, em % da RCL, é de:",
+  "alternativas": [
+   "50%",
+   "40%",
+   "54%",
+   "60%",
+   "49%"
+  ],
+  "correta": 0,
+  "explicacao": "LRF art.19, I: União 50%; estados/municípios 60%."
+ },
+ {
+  "id": "q31032",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "LRF",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Atingidos 95% do limite de pessoal (limite prudencial), ficam vedados, entre outros:",
+  "alternativas": [
+   "aposentadorias já concedidas",
+   "transferências constitucionais",
+   "serviço da dívida",
+   "pagamento de salários vigentes",
+   "concessão de vantagem/aumento e criação de cargo"
+  ],
+  "correta": 4,
+  "explicacao": "LRF art.22, parágrafo único."
+ },
+ {
+  "id": "q31033",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "LRF",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O limite da dívida consolidada líquida dos estados, fixado pelo Senado (Res. 40/2001), é de:",
+  "alternativas": [
+   "60% da RCL",
+   "350% da RCL",
+   "120% da RCL",
+   "100% da RCL",
+   "200% da RCL"
+  ],
+  "correta": 4,
+  "explicacao": "Municípios: 120% da RCL."
+ },
+ {
+  "id": "q31034",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "LRF",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O RREO (Relatório Resumido da Execução Orçamentária) é publicado:",
+  "alternativas": [
+   "mensalmente",
+   "quadrimestralmente",
+   "bimestralmente, até 30 dias após o encerramento do bimestre",
+   "anualmente",
+   "semestralmente"
+  ],
+  "correta": 2,
+  "explicacao": "CF art.165 §3º; LRF art.52."
+ },
+ {
+  "id": "q31035",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "LRF",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O RGF (Relatório de Gestão Fiscal) é, em regra, publicado:",
+  "alternativas": [
+   "mensalmente",
+   "apenas ao fim do mandato",
+   "quadrimestralmente",
+   "bimestralmente",
+   "semestralmente para todos"
+  ],
+  "correta": 2,
+  "explicacao": "LRF art.54; municípios <50 mil hab. podem optar por semestral."
+ },
+ {
+  "id": "q31036",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Arcabouço fiscal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Na LC 200/2023, o crescimento real da despesa primária é limitado, em regra, a:",
+  "alternativas": [
+   "70% do crescimento real da receita primária, dentro da banda de 0,6% a 2,5% ao ano",
+   "50% da receita, teto de 1%",
+   "inflação do ano anterior apenas",
+   "0% real permanente",
+   "100% do crescimento da receita, sem banda"
+  ],
+  "correta": 0,
+  "explicacao": "Regime fiscal sustentável: banda 0,6%-2,5% real."
+ },
+ {
+  "id": "q31037",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Arcabouço fiscal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Se a meta de resultado primário do ano anterior não for cumprida, o limite de crescimento da despesa no exercício seguinte cai para:",
+  "alternativas": [
+   "zero",
+   "90%",
+   "50% do crescimento real da receita",
+   "30%",
+   "70%"
+  ],
+  "correta": 2,
+  "explicacao": "LC 200/2023 art.5º §2º (mecanismo de correção)."
+ },
+ {
+  "id": "q31038",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Transferências",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "FPE e FPM são exemplos de transferências:",
+  "alternativas": [
+   "constitucionais de repartição de receitas",
+   "de fundos privados",
+   "de operações de crédito",
+   "de convênios",
+   "voluntárias discricionárias"
+  ],
+  "correta": 0,
+  "explicacao": "CF arts.157-159."
+ },
+ {
+  "id": "q31039",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Federalismo fiscal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Descentralização fiscal eficiente recomenda atribuir a governos locais principalmente:",
+  "alternativas": [
+   "comércio exterior",
+   "bens/serviços públicos locais com benefícios geograficamente restritos",
+   "defesa nacional",
+   "redistribuição nacional de renda",
+   "política monetária"
+  ],
+  "correta": 1,
+  "explicacao": "Teorema da descentralização de Oates."
+ },
+ {
+  "id": "q31040",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Dívida pública",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Dívida fundada ou consolidada é aquela com prazo de amortização:",
+  "alternativas": [
+   "igual ao exercício apenas",
+   "de até 90 dias",
+   "superior a 12 meses",
+   "indeterminado sem contrato",
+   "inferior a 30 dias"
+  ],
+  "correta": 2,
+  "explicacao": "Lei 4.320/64 art.98; flutuante: curto prazo (RP, ARO etc.)."
+ },
+ {
+  "id": "q31041",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Dívida pública",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Operação de crédito por antecipação de receita (ARO) deve ser liquidada:",
+  "alternativas": [
+   "no exercício seguinte",
+   "em até 5 anos",
+   "apenas no fim do mandato",
+   "até 10 de dezembro de cada ano",
+   "sem prazo definido"
+  ],
+  "correta": 3,
+  "explicacao": "LRF art.38."
+ },
+ {
+  "id": "q31042",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "LRF",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Garantia concedida por ente público em operação de crédito:",
+  "alternativas": [
+   "compromete limite e exige contragarantia, em regra",
+   "só vale para a União",
+   "não é registrada",
+   "dispensa lei autorizativa sempre",
+   "é livre e ilimitada"
+  ],
+  "correta": 0,
+  "explicacao": "LRF art.40."
+ },
+ {
+  "id": "q31043",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Execução orçamentária",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Contingenciamento (limitação de empenho) ocorre quando:",
+  "alternativas": [
+   "o Congresso aprova crédito extra",
+   "há superávit primário elevado",
+   "a RCL cresce acima do previsto",
+   "a inflação cai",
+   "a realização da receita pode não comportar as metas de resultado primário/nominal"
+  ],
+  "correta": 4,
+  "explicacao": "LRF art.9º."
+ },
+ {
+  "id": "q31044",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Fontes de recursos",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Superávit financeiro apurado em balanço patrimonial do exercício anterior pode ser fonte para:",
+  "alternativas": [
+   "créditos adicionais suplementares e especiais",
+   "pagamento sem empenho",
+   "redução da RCL",
+   "receita tributária nova",
+   "emissão de moeda"
+  ],
+  "correta": 0,
+  "explicacao": "Lei 4.320/64 art.43 §1º, I."
+ },
+ {
+  "id": "q31045",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Orçamento",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Reserva de contingência na LOA destina-se a:",
+  "alternativas": [
+   "passivos contingentes e riscos fiscais imprevistos",
+   "investimentos já detalhados",
+   "transferências constitucionais",
+   "amortização ordinária",
+   "despesas de pessoal programadas"
+  ],
+  "correta": 0,
+  "explicacao": "LRF art.5º, III."
+ },
+ {
+  "id": "q31046",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Resultado primário",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Um ente arrecadou receitas primárias de R$ 850 bilhões e realizou despesas primárias de R$ 780 bilhões. O resultado primário foi de:",
+  "alternativas": [
+   "84 bilhões de reais",
+   "70 bilhões de reais",
+   "42 bilhões de reais",
+   "56 bilhões de reais",
+   "105 bilhões de reais"
+  ],
+  "correta": 1,
+  "explicacao": "850 − 780 = 70 (positivo = superávit primário).",
+  "imagem": "imagens/FIS-q31046.png"
+ },
+ {
+  "id": "q31047",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Resultado primário",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Um ente arrecadou receitas primárias de R$ 920 bilhões e realizou despesas primárias de R$ 890 bilhões. O resultado primário foi de:",
+  "alternativas": [
+   "18 bilhões de reais",
+   "45 bilhões de reais",
+   "30 bilhões de reais",
+   "36 bilhões de reais",
+   "24 bilhões de reais"
+  ],
+  "correta": 2,
+  "explicacao": "920 − 890 = 30 (positivo = superávit primário).",
+  "imagem": "imagens/FIS-q31047.png"
+ },
+ {
+  "id": "q31048",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Resultado primário",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Um ente arrecadou receitas primárias de R$ 640 bilhões e realizou despesas primárias de R$ 600 bilhões. O resultado primário foi de:",
+  "alternativas": [
+   "48 bilhões de reais",
+   "24 bilhões de reais",
+   "32 bilhões de reais",
+   "40 bilhões de reais",
+   "60 bilhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "640 − 600 = 40 (positivo = superávit primário)."
+ },
+ {
+  "id": "q31049",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Resultado primário",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Um ente arrecadou receitas primárias de R$ 1.100 bilhões e realizou despesas primárias de R$ 1.020 bilhões. O resultado primário foi de:",
+  "alternativas": [
+   "80 bilhões de reais",
+   "96 bilhões de reais",
+   "48 bilhões de reais",
+   "120 bilhões de reais",
+   "64 bilhões de reais"
+  ],
+  "correta": 0,
+  "explicacao": "1100 − 1020 = 80 (positivo = superávit primário).",
+  "imagem": "imagens/FIS-q31049.png"
+ },
+ {
+  "id": "q31050",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Resultado primário",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Um ente arrecadou receitas primárias de R$ 730 bilhões e realizou despesas primárias de R$ 760 bilhões. O resultado primário foi de:",
+  "alternativas": [
+   "-24 bilhões de reais",
+   "-45 bilhões de reais",
+   "-18 bilhões de reais",
+   "-30 bilhões de reais",
+   "-36 bilhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "730 − 760 = -30 (positivo = superávit primário).",
+  "imagem": "imagens/FIS-q31050.png"
+ },
+ {
+  "id": "q31051",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Resultado primário",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Um ente arrecadou receitas primárias de R$ 980 bilhões e realizou despesas primárias de R$ 910 bilhões. O resultado primário foi de:",
+  "alternativas": [
+   "84 bilhões de reais",
+   "70 bilhões de reais",
+   "56 bilhões de reais",
+   "42 bilhões de reais",
+   "105 bilhões de reais"
+  ],
+  "correta": 1,
+  "explicacao": "980 − 910 = 70 (positivo = superávit primário)."
+ },
+ {
+  "id": "q31052",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Resultado nominal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Resultado primário de R$ 70 bilhões e juros nominais líquidos de R$ 120 bilhões implicam resultado nominal de:",
+  "alternativas": [
+   "-60 bilhões de reais",
+   "-75 bilhões de reais",
+   "-50 bilhões de reais",
+   "-40 bilhões de reais",
+   "-30 bilhões de reais"
+  ],
+  "correta": 2,
+  "explicacao": "Nominal = primário − juros = 70 − 120 = -50.",
+  "imagem": "imagens/FIS-q31052.png"
+ },
+ {
+  "id": "q31053",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Resultado nominal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Resultado primário de R$ 40 bilhões e juros nominais líquidos de R$ 95 bilhões implicam resultado nominal de:",
+  "alternativas": [
+   "-82 bilhões de reais",
+   "-66 bilhões de reais",
+   "-55 bilhões de reais",
+   "-44 bilhões de reais",
+   "-33 bilhões de reais"
+  ],
+  "correta": 2,
+  "explicacao": "Nominal = primário − juros = 40 − 95 = -55.",
+  "imagem": "imagens/FIS-q31053.png"
+ },
+ {
+  "id": "q31054",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Resultado nominal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Resultado primário de R$ 110 bilhões e juros nominais líquidos de R$ 80 bilhões implicam resultado nominal de:",
+  "alternativas": [
+   "36 bilhões de reais",
+   "18 bilhões de reais",
+   "45 bilhões de reais",
+   "24 bilhões de reais",
+   "30 bilhões de reais"
+  ],
+  "correta": 4,
+  "explicacao": "Nominal = primário − juros = 110 − 80 = 30."
+ },
+ {
+  "id": "q31055",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Resultado nominal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Resultado primário de R$ -20 bilhões e juros nominais líquidos de R$ 60 bilhões implicam resultado nominal de:",
+  "alternativas": [
+   "-48 bilhões de reais",
+   "-80 bilhões de reais",
+   "-120 bilhões de reais",
+   "-64 bilhões de reais",
+   "-96 bilhões de reais"
+  ],
+  "correta": 1,
+  "explicacao": "Nominal = primário − juros = -20 − 60 = -80.",
+  "imagem": "imagens/FIS-q31055.png"
+ },
+ {
+  "id": "q31056",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Resultado nominal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Resultado primário de R$ 55 bilhões e juros nominais líquidos de R$ 55 bilhões implicam resultado nominal de:",
+  "alternativas": [
+   "3 bilhões de reais",
+   "2 bilhões de reais",
+   "0 bilhões de reais",
+   "4 bilhões de reais",
+   "1 bilhões de reais"
+  ],
+  "correta": 2,
+  "explicacao": "Nominal = primário − juros = 55 − 55 = 0.",
+  "imagem": "imagens/FIS-q31056.png"
+ },
+ {
+  "id": "q31057",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "LRF – pessoal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Com RCL de R$ 1.000 bilhões, o limite máximo de despesa com pessoal de ente sujeito ao teto de 50% da RCL é:",
+  "alternativas": [
+   "300 bilhões de reais",
+   "400 bilhões de reais",
+   "600 bilhões de reais",
+   "500 bilhões de reais",
+   "750 bilhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "50% × 1000 = 500."
+ },
+ {
+  "id": "q31058",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "LRF – pessoal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Com RCL de R$ 800 bilhões, o limite máximo de despesa com pessoal de ente sujeito ao teto de 50% da RCL é:",
+  "alternativas": [
+   "320 bilhões de reais",
+   "240 bilhões de reais",
+   "480 bilhões de reais",
+   "400 bilhões de reais",
+   "600 bilhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "50% × 800 = 400.",
+  "imagem": "imagens/FIS-q31058.png"
+ },
+ {
+  "id": "q31059",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "LRF – pessoal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Com RCL de R$ 600 bilhões, o limite máximo de despesa com pessoal de ente sujeito ao teto de 60% da RCL é:",
+  "alternativas": [
+   "540 bilhões de reais",
+   "432 bilhões de reais",
+   "216 bilhões de reais",
+   "288 bilhões de reais",
+   "360 bilhões de reais"
+  ],
+  "correta": 4,
+  "explicacao": "60% × 600 = 360.",
+  "imagem": "imagens/FIS-q31059.png"
+ },
+ {
+  "id": "q31060",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "LRF – pessoal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Com RCL de R$ 450 bilhões, o limite máximo de despesa com pessoal de ente sujeito ao teto de 60% da RCL é:",
+  "alternativas": [
+   "162 bilhões de reais",
+   "405 bilhões de reais",
+   "324 bilhões de reais",
+   "270 bilhões de reais",
+   "216 bilhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "60% × 450 = 270."
+ },
+ {
+  "id": "q31061",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "LRF – pessoal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Com RCL de R$ 1.200 bilhões, o limite máximo de despesa com pessoal de ente sujeito ao teto de 50% da RCL é:",
+  "alternativas": [
+   "900 bilhões de reais",
+   "480 bilhões de reais",
+   "720 bilhões de reais",
+   "600 bilhões de reais",
+   "360 bilhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "50% × 1200 = 600.",
+  "imagem": "imagens/FIS-q31061.png"
+ },
+ {
+  "id": "q31062",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "LRF – pessoal",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Com RCL de R$ 300 bilhões, o limite máximo de despesa com pessoal de ente sujeito ao teto de 60% da RCL é:",
+  "alternativas": [
+   "108 bilhões de reais",
+   "180 bilhões de reais",
+   "144 bilhões de reais",
+   "216 bilhões de reais",
+   "270 bilhões de reais"
+  ],
+  "correta": 1,
+  "explicacao": "60% × 300 = 180.",
+  "imagem": "imagens/FIS-q31062.png"
+ },
+ {
+  "id": "q31063",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "LRF – limite prudencial",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "União com RCL de R$ 1.000 bilhões: o limite prudencial de pessoal (95% do teto de 50% da RCL) equivale a:",
+  "alternativas": [
+   "570 bilhões de reais",
+   "285 bilhões de reais",
+   "380 bilhões de reais",
+   "475 bilhões de reais",
+   "712 bilhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "0,95×0,50×1000 = 475."
+ },
+ {
+  "id": "q31064",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "LRF – limite prudencial",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "União com RCL de R$ 700 bilhões: o limite prudencial de pessoal (95% do teto de 50% da RCL) equivale a:",
+  "alternativas": [
+   "332 bilhões de reais",
+   "200 bilhões de reais",
+   "499 bilhões de reais",
+   "399 bilhões de reais",
+   "266 bilhões de reais"
+  ],
+  "correta": 0,
+  "explicacao": "0,95×0,50×700 = 332.",
+  "imagem": "imagens/FIS-q31064.png"
+ },
+ {
+  "id": "q31065",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "LRF – limite prudencial",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "União com RCL de R$ 500 bilhões: o limite prudencial de pessoal (95% do teto de 50% da RCL) equivale a:",
+  "alternativas": [
+   "285 bilhões de reais",
+   "190 bilhões de reais",
+   "142 bilhões de reais",
+   "238 bilhões de reais",
+   "356 bilhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "0,95×0,50×500 = 238.",
+  "imagem": "imagens/FIS-q31065.png"
+ },
+ {
+  "id": "q31066",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Dívida consolidada líquida",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "DCL de R$ 900 bilhões e RCL de R$ 600 bilhões correspondem a DCL/RCL de:",
+  "alternativas": [
+   "120 % da RCL",
+   "225 % da RCL",
+   "90 % da RCL",
+   "180 % da RCL",
+   "150 % da RCL"
+  ],
+  "correta": 4,
+  "explicacao": "900/600×100 = 150%."
+ },
+ {
+  "id": "q31067",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Dívida consolidada líquida",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "DCL de R$ 480 bilhões e RCL de R$ 400 bilhões correspondem a DCL/RCL de:",
+  "alternativas": [
+   "120 % da RCL",
+   "144 % da RCL",
+   "96 % da RCL",
+   "72 % da RCL",
+   "180 % da RCL"
+  ],
+  "correta": 0,
+  "explicacao": "480/400×100 = 120%.",
+  "imagem": "imagens/FIS-q31067.png"
+ },
+ {
+  "id": "q31068",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Dívida consolidada líquida",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "DCL de R$ 1.500 bilhões e RCL de R$ 1.000 bilhões correspondem a DCL/RCL de:",
+  "alternativas": [
+   "120 % da RCL",
+   "180 % da RCL",
+   "90 % da RCL",
+   "150 % da RCL",
+   "225 % da RCL"
+  ],
+  "correta": 3,
+  "explicacao": "1500/1000×100 = 150%.",
+  "imagem": "imagens/FIS-q31068.png"
+ },
+ {
+  "id": "q31069",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Dívida consolidada líquida",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "DCL de R$ 260 bilhões e RCL de R$ 200 bilhões correspondem a DCL/RCL de:",
+  "alternativas": [
+   "104 % da RCL",
+   "130 % da RCL",
+   "195 % da RCL",
+   "78 % da RCL",
+   "156 % da RCL"
+  ],
+  "correta": 1,
+  "explicacao": "260/200×100 = 130%."
+ },
+ {
+  "id": "q31070",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Dívida consolidada líquida",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "DCL de R$ 720 bilhões e RCL de R$ 900 bilhões correspondem a DCL/RCL de:",
+  "alternativas": [
+   "120 % da RCL",
+   "64 % da RCL",
+   "80 % da RCL",
+   "96 % da RCL",
+   "48 % da RCL"
+  ],
+  "correta": 2,
+  "explicacao": "720/900×100 = 80%.",
+  "imagem": "imagens/FIS-q31070.png"
+ },
+ {
+  "id": "q31071",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Regra de ouro",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Despesas de capital de R$ 180 bilhões e operações de crédito de R$ 150 bilhões: a margem da regra de ouro (capital − crédito) é:",
+  "alternativas": [
+   "45 bilhões de reais",
+   "18 bilhões de reais",
+   "30 bilhões de reais",
+   "24 bilhões de reais",
+   "36 bilhões de reais"
+  ],
+  "correta": 2,
+  "explicacao": "180 − 150 = 30; negativo indica excesso de crédito sobre capital.",
+  "imagem": "imagens/FIS-q31071.png"
+ },
+ {
+  "id": "q31072",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Regra de ouro",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Despesas de capital de R$ 220 bilhões e operações de crédito de R$ 260 bilhões: a margem da regra de ouro (capital − crédito) é:",
+  "alternativas": [
+   "-40 bilhões de reais",
+   "-60 bilhões de reais",
+   "-24 bilhões de reais",
+   "-48 bilhões de reais",
+   "-32 bilhões de reais"
+  ],
+  "correta": 0,
+  "explicacao": "220 − 260 = -40; negativo indica excesso de crédito sobre capital."
+ },
+ {
+  "id": "q31073",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Regra de ouro",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Despesas de capital de R$ 300 bilhões e operações de crédito de R$ 240 bilhões: a margem da regra de ouro (capital − crédito) é:",
+  "alternativas": [
+   "72 bilhões de reais",
+   "48 bilhões de reais",
+   "36 bilhões de reais",
+   "60 bilhões de reais",
+   "90 bilhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "300 − 240 = 60; negativo indica excesso de crédito sobre capital.",
+  "imagem": "imagens/FIS-q31073.png"
+ },
+ {
+  "id": "q31074",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Regra de ouro",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Despesas de capital de R$ 140 bilhões e operações de crédito de R$ 140 bilhões: a margem da regra de ouro (capital − crédito) é:",
+  "alternativas": [
+   "1 bilhões de reais",
+   "3 bilhões de reais",
+   "4 bilhões de reais",
+   "0 bilhões de reais",
+   "2 bilhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "140 − 140 = 0; negativo indica excesso de crédito sobre capital.",
+  "imagem": "imagens/FIS-q31074.png"
+ },
+ {
+  "id": "q31075",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Arcabouço fiscal (LC 200/2023)",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Se a receita primária crescer 4,0% em termos reais, o crescimento real máximo da despesa primária pela LC 200/2023 (70% da receita, banda 0,6%–2,5%) será de:",
+  "alternativas": [
+   "2,00 % ao ano",
+   "3,00 % ao ano",
+   "2,50 % ao ano",
+   "3,75 % ao ano",
+   "1,50 % ao ano"
+  ],
+  "correta": 2,
+  "explicacao": "70%×4%=2,80%, limitado à banda 0,6%–2,5% ⇒ 2,50%."
+ },
+ {
+  "id": "q31076",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Arcabouço fiscal (LC 200/2023)",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Se a receita primária crescer 2,0% em termos reais, o crescimento real máximo da despesa primária pela LC 200/2023 (70% da receita, banda 0,6%–2,5%) será de:",
+  "alternativas": [
+   "2,10 % ao ano",
+   "1,12 % ao ano",
+   "0,84 % ao ano",
+   "1,40 % ao ano",
+   "1,68 % ao ano"
+  ],
+  "correta": 3,
+  "explicacao": "70%×2%=1,40%, limitado à banda 0,6%–2,5% ⇒ 1,40%.",
+  "imagem": "imagens/FIS-q31076.png"
+ },
+ {
+  "id": "q31077",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Arcabouço fiscal (LC 200/2023)",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Se a receita primária crescer 5,0% em termos reais, o crescimento real máximo da despesa primária pela LC 200/2023 (70% da receita, banda 0,6%–2,5%) será de:",
+  "alternativas": [
+   "3,00 % ao ano",
+   "2,00 % ao ano",
+   "2,50 % ao ano",
+   "1,50 % ao ano",
+   "3,75 % ao ano"
+  ],
+  "correta": 2,
+  "explicacao": "70%×5%=3,50%, limitado à banda 0,6%–2,5% ⇒ 2,50%.",
+  "imagem": "imagens/FIS-q31077.png"
+ },
+ {
+  "id": "q31078",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Arcabouço fiscal (LC 200/2023)",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Se a receita primária crescer 1,0% em termos reais, o crescimento real máximo da despesa primária pela LC 200/2023 (70% da receita, banda 0,6%–2,5%) será de:",
+  "alternativas": [
+   "0,84 % ao ano",
+   "0,56 % ao ano",
+   "1,05 % ao ano",
+   "0,70 % ao ano",
+   "0,42 % ao ano"
+  ],
+  "correta": 3,
+  "explicacao": "70%×1%=0,70%, limitado à banda 0,6%–2,5% ⇒ 0,70%."
+ },
+ {
+  "id": "q31079",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Arcabouço fiscal (LC 200/2023)",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Se a receita primária crescer 6,0% em termos reais, o crescimento real máximo da despesa primária pela LC 200/2023 (70% da receita, banda 0,6%–2,5%) será de:",
+  "alternativas": [
+   "2,00 % ao ano",
+   "1,50 % ao ano",
+   "3,75 % ao ano",
+   "2,50 % ao ano",
+   "3,00 % ao ano"
+  ],
+  "correta": 3,
+  "explicacao": "70%×6%=4,20%, limitado à banda 0,6%–2,5% ⇒ 2,50%.",
+  "imagem": "imagens/FIS-q31079.png"
+ },
+ {
+  "id": "q31080",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Dinâmica da dívida",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Dívida de 80% do PIB, juro real de 6%, crescimento real de 4% e superávit primário de 2% do PIB. Pela aproximação Δd≈d(r−g)−s, a dívida no ano seguinte será de cerca de:",
+  "alternativas": [
+   "63,7 % do PIB",
+   "95,5 % do PIB",
+   "119,4 % do PIB",
+   "47,8 % do PIB",
+   "79,6 % do PIB"
+  ],
+  "correta": 4,
+  "explicacao": "80×(1+2%)−2 = 79,6% do PIB.",
+  "imagem": "imagens/FIS-q31080.png"
+ },
+ {
+  "id": "q31081",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Dinâmica da dívida",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Dívida de 60% do PIB, juro real de 8%, crescimento real de 3% e superávit primário de 1% do PIB. Pela aproximação Δd≈d(r−g)−s, a dívida no ano seguinte será de cerca de:",
+  "alternativas": [
+   "74,4 % do PIB",
+   "93,0 % do PIB",
+   "37,2 % do PIB",
+   "62,0 % do PIB",
+   "49,6 % do PIB"
+  ],
+  "correta": 3,
+  "explicacao": "60×(1+5%)−1 = 62,0% do PIB."
+ },
+ {
+  "id": "q31082",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Dinâmica da dívida",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Dívida de 90% do PIB, juro real de 5%, crescimento real de 5% e superávit primário de 0% do PIB. Pela aproximação Δd≈d(r−g)−s, a dívida no ano seguinte será de cerca de:",
+  "alternativas": [
+   "90,0 % do PIB",
+   "72,0 % do PIB",
+   "135,0 % do PIB",
+   "54,0 % do PIB",
+   "108,0 % do PIB"
+  ],
+  "correta": 0,
+  "explicacao": "90×(1+0%)−0 = 90,0% do PIB.",
+  "imagem": "imagens/FIS-q31082.png"
+ },
+ {
+  "id": "q31083",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Dinâmica da dívida",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Dívida de 70% do PIB, juro real de 7%, crescimento real de 2% e superávit primário de 3% do PIB. Pela aproximação Δd≈d(r−g)−s, a dívida no ano seguinte será de cerca de:",
+  "alternativas": [
+   "56,4 % do PIB",
+   "84,6 % do PIB",
+   "105,8 % do PIB",
+   "42,3 % do PIB",
+   "70,5 % do PIB"
+  ],
+  "correta": 4,
+  "explicacao": "70×(1+5%)−3 = 70,5% do PIB.",
+  "imagem": "imagens/FIS-q31083.png"
+ },
+ {
+  "id": "q31084",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Carga tributária",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Arrecadação total de R$ 1.650 bilhões sobre PIB de R$ 5.000 bilhões implica carga tributária de:",
+  "alternativas": [
+   "50 % do PIB",
+   "26 % do PIB",
+   "20 % do PIB",
+   "33 % do PIB",
+   "40 % do PIB"
+  ],
+  "correta": 3,
+  "explicacao": "1650/5000×100=33%."
+ },
+ {
+  "id": "q31085",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Carga tributária",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Arrecadação total de R$ 1.980 bilhões sobre PIB de R$ 6.000 bilhões implica carga tributária de:",
+  "alternativas": [
+   "40 % do PIB",
+   "50 % do PIB",
+   "26 % do PIB",
+   "33 % do PIB",
+   "20 % do PIB"
+  ],
+  "correta": 3,
+  "explicacao": "1980/6000×100=33%.",
+  "imagem": "imagens/FIS-q31085.png"
+ },
+ {
+  "id": "q31086",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Carga tributária",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Arrecadação total de R$ 1.320 bilhões sobre PIB de R$ 4.000 bilhões implica carga tributária de:",
+  "alternativas": [
+   "20 % do PIB",
+   "33 % do PIB",
+   "40 % do PIB",
+   "50 % do PIB",
+   "26 % do PIB"
+  ],
+  "correta": 1,
+  "explicacao": "1320/4000×100=33%.",
+  "imagem": "imagens/FIS-q31086.png"
+ },
+ {
+  "id": "q31087",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Carga tributária",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Arrecadação total de R$ 2.310 bilhões sobre PIB de R$ 7.000 bilhões implica carga tributária de:",
+  "alternativas": [
+   "26 % do PIB",
+   "20 % do PIB",
+   "33 % do PIB",
+   "40 % do PIB",
+   "50 % do PIB"
+  ],
+  "correta": 2,
+  "explicacao": "2310/7000×100=33%."
+ },
+ {
+  "id": "q31088",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Elasticidade da receita",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Receita tributária cresceu 12% quando o PIB cresceu 6%. A elasticidade-renda da receita é:",
+  "alternativas": [
+   "2,40 ",
+   "3,00 ",
+   "1,20 ",
+   "2,00 ",
+   "1,60 "
+  ],
+  "correta": 3,
+  "explicacao": "12/6=2,00 (>1: receita cresce mais que o PIB).",
+  "imagem": "imagens/FIS-q31088.png"
+ },
+ {
+  "id": "q31089",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Elasticidade da receita",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Receita tributária cresceu 9% quando o PIB cresceu 6%. A elasticidade-renda da receita é:",
+  "alternativas": [
+   "1,50 ",
+   "1,80 ",
+   "0,90 ",
+   "2,25 ",
+   "1,20 "
+  ],
+  "correta": 0,
+  "explicacao": "9/6=1,50 (>1: receita cresce mais que o PIB).",
+  "imagem": "imagens/FIS-q31089.png"
+ },
+ {
+  "id": "q31090",
+  "materia": "Finanças Públicas e Direito Financeiro",
+  "assunto": "Elasticidade da receita",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Receita tributária cresceu 15% quando o PIB cresceu 5%. A elasticidade-renda da receita é:",
+  "alternativas": [
+   "2,40 ",
+   "3,60 ",
+   "1,80 ",
+   "3,00 ",
+   "4,50 "
+  ],
+  "correta": 3,
+  "explicacao": "15/5=3,00 (>1: receita cresce mais que o PIB)."
+ },
+ {
+  "id": "q31091",
+  "materia": "Contabilidade Pública",
+  "assunto": "MCASP",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O MCASP é elaborado e publicado pela:",
+  "alternativas": [
+   "Banco Central",
+   "TCU",
+   "Secretaria do Tesouro Nacional (STN)",
+   "CVM",
+   "Receita Federal"
+  ],
+  "correta": 2,
+  "explicacao": "MCASP/STN padroniza procedimentos contábeis patrimoniais, orçamentários e fiscais."
+ },
+ {
+  "id": "q31092",
+  "materia": "Contabilidade Pública",
+  "assunto": "PCASP",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O PCASP estrutura as contas em classes; ativos e passivos patrimoniais estão, respectivamente, nas classes:",
+  "alternativas": [
+   "5 e 6",
+   "1 e 2",
+   "1 e 4",
+   "3 e 4",
+   "7 e 8"
+  ],
+  "correta": 1,
+  "explicacao": "1 Ativo, 2 Passivo/PL, 3 VPD, 4 VPA, 5/6 orçamentário, 7/8 controle."
+ },
+ {
+  "id": "q31093",
+  "materia": "Contabilidade Pública",
+  "assunto": "PCASP",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Variações patrimoniais diminutivas e aumentativas são registradas nas classes:",
+  "alternativas": [
+   "3 e 4",
+   "2 e 3",
+   "5 e 6",
+   "7 e 8",
+   "1 e 2"
+  ],
+  "correta": 0,
+  "explicacao": "Classe 3=VPD, 4=VPA."
+ },
+ {
+  "id": "q31094",
+  "materia": "Contabilidade Pública",
+  "assunto": "Regime contábil",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Pelo regime de competência patrimonial, receita é reconhecida quando:",
+  "alternativas": [
+   "ocorre o fato gerador/variação patrimonial, independentemente do recebimento",
+   "é arrecadada e recolhida",
+   "é prevista na LOA",
+   "há ingresso de caixa",
+   "é empenhada"
+  ],
+  "correta": 0,
+  "explicacao": "NBC TSP/MCASP: competência para o subsistema patrimonial."
+ },
+ {
+  "id": "q31095",
+  "materia": "Contabilidade Pública",
+  "assunto": "Regime contábil",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Para fins orçamentários (Lei 4.320/64 art.35), pertencem ao exercício:",
+  "alternativas": [
+   "receitas previstas e despesas pagas",
+   "receitas nele arrecadadas e despesas nele legalmente empenhadas",
+   "despesas liquidadas no ano seguinte",
+   "receitas lançadas e não arrecadadas",
+   "apenas receitas de capital"
+  ],
+  "correta": 1,
+  "explicacao": "Regime orçamentário misto: caixa na receita, competência (empenho) na despesa."
+ },
+ {
+  "id": "q31096",
+  "materia": "Contabilidade Pública",
+  "assunto": "Restos a pagar",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Restos a pagar processados são despesas empenhadas e:",
+  "alternativas": [
+   "liquidadas, mas não pagas até 31/12",
+   "não liquidadas",
+   "sem empenho",
+   "pagas antecipadamente",
+   "canceladas"
+  ],
+  "correta": 0,
+  "explicacao": "Não processados: empenhadas e não liquidadas."
+ },
+ {
+  "id": "q31097",
+  "materia": "Contabilidade Pública",
+  "assunto": "Restos a pagar",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "RP não processados liquidados no exercício seguinte passam a ser tratados como:",
+  "alternativas": [
+   "processados para fins de pagamento",
+   "receita do exercício",
+   "cancelados automaticamente",
+   "dívida ativa",
+   "despesa nova sem empenho"
+  ],
+  "correta": 0,
+  "explicacao": "Após liquidação, segue fluxo de pagamento."
+ },
+ {
+  "id": "q31098",
+  "materia": "Contabilidade Pública",
+  "assunto": "Dívida ativa",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Crédito da Fazenda Pública não pago no vencimento e inscrito é:",
+  "alternativas": [
+   "passivo contingente",
+   "restos a pagar",
+   "dívida ativa",
+   "depósito judicial",
+   "receita diferida"
+  ],
+  "correta": 2,
+  "explicacao": "Lei 4.320/64 art.39; tributária ou não tributária."
+ },
+ {
+  "id": "q31099",
+  "materia": "Contabilidade Pública",
+  "assunto": "Provisões",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Provisão deve ser reconhecida quando há obrigação presente, saída provável de recursos e:",
+  "alternativas": [
+   "dotação orçamentária",
+   "decisão judicial transitada apenas",
+   "estimativa confiável do valor",
+   "empenho prévio",
+   "certeza absoluta do pagamento"
+  ],
+  "correta": 2,
+  "explicacao": "NBC TSP 03/MCASP."
+ },
+ {
+  "id": "q31100",
+  "materia": "Contabilidade Pública",
+  "assunto": "Passivo contingente",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Passivo contingente provável, mas sem estimativa confiável, deve ser:",
+  "alternativas": [
+   "registrado como ativo",
+   "ignorado",
+   "reconhecido no balanço",
+   "divulgado em notas explicativas, sem reconhecimento",
+   "empenhado"
+  ],
+  "correta": 3,
+  "explicacao": "Reconhecimento exige mensuração confiável."
+ },
+ {
+  "id": "q31101",
+  "materia": "Contabilidade Pública",
+  "assunto": "Ativo imobilizado",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Depreciação de bem do imobilizado reflete:",
+  "alternativas": [
+   "reavaliação a valor justo anual obrigatória",
+   "alocação sistemática do valor depreciável ao longo da vida útil",
+   "perda por venda",
+   "provisão para créditos",
+   "amortização de dívida"
+  ],
+  "correta": 1,
+  "explicacao": "MCASP: métodos linear, soma dos dígitos, unidades produzidas."
+ },
+ {
+  "id": "q31102",
+  "materia": "Contabilidade Pública",
+  "assunto": "Estoques",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Almoxarifado: a saída de material para consumo gera:",
+  "alternativas": [
+   "passivo exigível",
+   "ativo circulante maior",
+   "VPA",
+   "receita orçamentária",
+   "variação patrimonial diminutiva (VPD)"
+  ],
+  "correta": 4,
+  "explicacao": "Baixa do estoque contra VPD de consumo."
+ },
+ {
+  "id": "q31103",
+  "materia": "Contabilidade Pública",
+  "assunto": "Demonstrativos",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O Balanço Orçamentário evidencia:",
+  "alternativas": [
+   "receitas e despesas previstas/fixadas confrontadas com as realizadas",
+   "resultado econômico apenas",
+   "mutações do PL",
+   "fluxos de caixa por atividade",
+   "posição patrimonial em 31/12"
+  ],
+  "correta": 0,
+  "explicacao": "Lei 4.320/64 art.102; MCASP DCASP."
+ },
+ {
+  "id": "q31104",
+  "materia": "Contabilidade Pública",
+  "assunto": "Demonstrativos",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O Balanço Financeiro demonstra:",
+  "alternativas": [
+   "ingressos e dispêndios financeiros, inclusive extraorçamentários",
+   "patrimônio líquido detalhado",
+   "dívida ativa por devedor",
+   "apenas receita tributária",
+   "lucro líquido"
+  ],
+  "correta": 0,
+  "explicacao": "Inclui RP, depósitos, saldos de caixa."
+ },
+ {
+  "id": "q31105",
+  "materia": "Contabilidade Pública",
+  "assunto": "Demonstrativos",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O Balanço Patrimonial apresenta, entre outros:",
+  "alternativas": [
+   "despesa empenhada por função",
+   "receita prevista",
+   "somente caixa e bancos",
+   "fluxo operacional",
+   "ativo, passivo, patrimônio líquido e contas de compensação (quadros anexos)"
+  ],
+  "correta": 4,
+  "explicacao": "Lei 4.320/64 art.105."
+ },
+ {
+  "id": "q31106",
+  "materia": "Contabilidade Pública",
+  "assunto": "Demonstrativos",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A DVP (Demonstração das Variações Patrimoniais) evidencia:",
+  "alternativas": [
+   "previsão orçamentária",
+   "limites da LRF",
+   "VPA e VPD e o resultado patrimonial do período",
+   "saldo de caixa",
+   "estoque da dívida"
+  ],
+  "correta": 2,
+  "explicacao": "Resultado patrimonial = VPA − VPD."
+ },
+ {
+  "id": "q31107",
+  "materia": "Contabilidade Pública",
+  "assunto": "Demonstrativos",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A DFC no setor público classifica fluxos em:",
+  "alternativas": [
+   "operacionais, de investimento e de financiamento",
+   "internos e externos",
+   "correntes e de capital apenas",
+   "orçamentários e fiscais",
+   "primários e nominais"
+  ],
+  "correta": 0,
+  "explicacao": "MCASP/DCASP."
+ },
+ {
+  "id": "q31108",
+  "materia": "Contabilidade Pública",
+  "assunto": "Demonstrativos fiscais",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O Anexo de Metas Fiscais integra a:",
+  "alternativas": [
+   "RGF",
+   "LDO",
+   "prestação de contas do TCU",
+   "LOA",
+   "PPA apenas"
+  ],
+  "correta": 1,
+  "explicacao": "LRF art.4º §1º."
+ },
+ {
+  "id": "q31109",
+  "materia": "Contabilidade Pública",
+  "assunto": "Demonstrativos fiscais",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O Anexo de Riscos Fiscais avalia:",
+  "alternativas": [
+   "câmbio",
+   "passivos contingentes e outros riscos capazes de afetar as contas",
+   "emprego formal",
+   "metas de inflação",
+   "balança comercial"
+  ],
+  "correta": 1,
+  "explicacao": "LRF art.4º §3º."
+ },
+ {
+  "id": "q31110",
+  "materia": "Contabilidade Pública",
+  "assunto": "SIAFI",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O SIAFI é o sistema federal de:",
+  "alternativas": [
+   "arrecadação tributária municipal",
+   "licitações eletrônicas apenas",
+   "administração financeira e contabilidade da União",
+   "registro de imóveis",
+   "pagamento de benefícios previdenciários"
+  ],
+  "correta": 2,
+  "explicacao": "Integra execução orçamentária, financeira e contábil federal."
+ },
+ {
+  "id": "q31111",
+  "materia": "Contabilidade Pública",
+  "assunto": "Conta Única",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A Conta Única do Tesouro Nacional é mantida junto ao:",
+  "alternativas": [
+   "BNDES",
+   "Fundo Monetário",
+   "Caixa Econômica",
+   "Banco do Brasil como conta comum",
+   "Banco Central do Brasil"
+  ],
+  "correta": 4,
+  "explicacao": "CF/LRF: disponibilidade de caixa depositada no BCB (União)."
+ },
+ {
+  "id": "q31112",
+  "materia": "Contabilidade Pública",
+  "assunto": "Receita pública",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Receita orçamentária efetiva é a que:",
+  "alternativas": [
+   "corresponde a depósito de terceiros",
+   "gera obrigação de devolução",
+   "aumenta o patrimônio líquido",
+   "é alienação de bem sem ganho",
+   "é operação de crédito"
+  ],
+  "correta": 2,
+  "explicacao": "Não efetiva: cria passivo/permuta patrimonial."
+ },
+ {
+  "id": "q31113",
+  "materia": "Contabilidade Pública",
+  "assunto": "Despesa pública",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Despesa orçamentária efetiva, em regra:",
+  "alternativas": [
+   "é amortização de dívida",
+   "diminui o patrimônio líquido",
+   "é depósito restituível",
+   "aumenta o ativo sem VPD",
+   "é concessão de empréstimo"
+  ],
+  "correta": 1,
+  "explicacao": "Ex.: pessoal, custeio."
+ },
+ {
+  "id": "q31114",
+  "materia": "Contabilidade Pública",
+  "assunto": "Créditos a receber",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Ajuste para perdas estimadas em créditos a receber tem natureza:",
+  "alternativas": [
+   "passivo circulante",
+   "VPA",
+   "conta de controle apenas",
+   "reserva do PL",
+   "retificadora do ativo"
+  ],
+  "correta": 4,
+  "explicacao": "Reduz valor recuperável esperado."
+ },
+ {
+  "id": "q31115",
+  "materia": "Contabilidade Pública",
+  "assunto": "Intangível",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Software adquirido e controlado pela entidade, sem substância física, classifica-se como:",
+  "alternativas": [
+   "ativo biológico",
+   "despesa antecipada sempre",
+   "imobilizado",
+   "ativo intangível",
+   "estoque"
+  ],
+  "correta": 3,
+  "explicacao": "NBC TSP/MCASP; amortização se vida útil finita."
+ },
+ {
+  "id": "q31116",
+  "materia": "Contabilidade Pública",
+  "assunto": "Ativo biológico",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Ativo biológico mensurado a valor justo menos custos de venda segue:",
+  "alternativas": [
+   "custo histórico sempre",
+   "valor de liquidação forçada",
+   "valor venal do IPTU",
+   "preço de aquisição sem ajuste",
+   "NBC TSP específica/MCASP de ativos biológicos"
+  ],
+  "correta": 4,
+  "explicacao": "Regra geral: valor justo quando mensurável confiavelmente."
+ },
+ {
+  "id": "q31117",
+  "materia": "Contabilidade Pública",
+  "assunto": "Consolidação",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Na consolidação das contas públicas, transações intragovernamentais devem ser:",
+  "alternativas": [
+   "somadas integralmente",
+   "eliminadas para evitar dupla contagem",
+   "registradas como receita nova",
+   "ignoradas nos demonstrativos individuais",
+   "convertidas em dívida"
+  ],
+  "correta": 1,
+  "explicacao": "BSPN/consolidação STN."
+ },
+ {
+  "id": "q31118",
+  "materia": "Contabilidade Pública",
+  "assunto": "BSPN",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O Balanço do Setor Público Nacional (BSPN) é consolidado pela:",
+  "alternativas": [
+   "CVM",
+   "STN a partir das contas dos entes federados",
+   "Câmara dos Deputados",
+   "SUSEP",
+   "Receita Federal"
+  ],
+  "correta": 1,
+  "explicacao": "LRF art.51."
+ },
+ {
+  "id": "q31119",
+  "materia": "Contabilidade Pública",
+  "assunto": "MSC",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A Matriz de Saldos Contábeis (MSC) é enviada pelos entes à STN via:",
+  "alternativas": [
+   "eSocial",
+   "SPED Fiscal",
+   "SIAFI municipal",
+   "Dirf",
+   "Siconfi"
+  ],
+  "correta": 4,
+  "explicacao": "Siconfi consolida dados fiscais/contábeis subnacionais."
+ },
+ {
+  "id": "q31120",
+  "materia": "Contabilidade Pública",
+  "assunto": "Custos",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "No setor público, sistema de custos visa principalmente:",
+  "alternativas": [
+   "apurar lucro distribuível",
+   "definir câmbio",
+   "substituir a contabilidade patrimonial",
+   "fixar tributos",
+   "apoiar gestão, avaliação de desempenho e decisão"
+  ],
+  "correta": 4,
+  "explicacao": "LRF art.50 §3º; NBC TSP 34."
+ },
+ {
+  "id": "q31121",
+  "materia": "Contabilidade Pública",
+  "assunto": "Patrimônio líquido",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Superávit/déficit patrimonial acumulado integra:",
+  "alternativas": [
+   "o ativo circulante",
+   "o patrimônio líquido",
+   "o passivo exigível",
+   "a receita orçamentária",
+   "contas de controle"
+  ],
+  "correta": 1,
+  "explicacao": "Resultados acumulados no PL."
+ },
+ {
+  "id": "q31122",
+  "materia": "Contabilidade Pública",
+  "assunto": "Reavaliação",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Reserva de reavaliação, quando permitida, compõe:",
+  "alternativas": [
+   "o patrimônio líquido",
+   "a VPA do período sempre",
+   "o passivo circulante",
+   "a dívida fundada",
+   "o caixa"
+  ],
+  "correta": 0,
+  "explicacao": "Ajuste de avaliação patrimonial no PL."
+ },
+ {
+  "id": "q31123",
+  "materia": "Contabilidade Pública",
+  "assunto": "Bens de uso comum",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Bens de uso comum do povo (praças, estradas) que absorveram recursos públicos são:",
+  "alternativas": [
+   "tratados como estoque",
+   "bens dominicais alienáveis livremente",
+   "registrados como passivo",
+   "sempre excluídos do balanço",
+   "incluídos no ativo da entidade responsável, conforme MCASP"
+  ],
+  "correta": 4,
+  "explicacao": "MCASP: registro quando mensurável e controlado."
+ },
+ {
+  "id": "q31124",
+  "materia": "Contabilidade Pública",
+  "assunto": "Dívida flutuante",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Compõem a dívida flutuante, entre outros:",
+  "alternativas": [
+   "títulos de longo prazo apenas",
+   "capital social de estatais",
+   "precatórios de longo prazo apenas",
+   "restos a pagar e depósitos de terceiros",
+   "empréstimos externos de 20 anos"
+  ],
+  "correta": 3,
+  "explicacao": "Lei 4.320/64 art.92."
+ },
+ {
+  "id": "q31125",
+  "materia": "Contabilidade Pública",
+  "assunto": "Precatórios",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Precatório é requisição de pagamento decorrente de:",
+  "alternativas": [
+   "convênio",
+   "sentença judicial transitada em julgado contra a Fazenda",
+   "empenho não liquidado",
+   "auto de infração",
+   "contrato administrativo"
+  ],
+  "correta": 1,
+  "explicacao": "CF art.100."
+ },
+ {
+  "id": "q31126",
+  "materia": "Contabilidade Pública",
+  "assunto": "Resultado patrimonial",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "VPA de R$ 520 milhões e VPD de R$ 470 milhões geram resultado patrimonial de:",
+  "alternativas": [
+   "40 milhões de reais",
+   "30 milhões de reais",
+   "60 milhões de reais",
+   "50 milhões de reais",
+   "75 milhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "520−470=50.",
+  "imagem": "imagens/FIS-q31126.png"
+ },
+ {
+  "id": "q31127",
+  "materia": "Contabilidade Pública",
+  "assunto": "Resultado patrimonial",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "VPA de R$ 610 milhões e VPD de R$ 640 milhões geram resultado patrimonial de:",
+  "alternativas": [
+   "-18 milhões de reais",
+   "-30 milhões de reais",
+   "-36 milhões de reais",
+   "-24 milhões de reais",
+   "-45 milhões de reais"
+  ],
+  "correta": 1,
+  "explicacao": "610−640=-30.",
+  "imagem": "imagens/FIS-q31127.png"
+ },
+ {
+  "id": "q31128",
+  "materia": "Contabilidade Pública",
+  "assunto": "Resultado patrimonial",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "VPA de R$ 380 milhões e VPD de R$ 350 milhões geram resultado patrimonial de:",
+  "alternativas": [
+   "45 milhões de reais",
+   "18 milhões de reais",
+   "36 milhões de reais",
+   "30 milhões de reais",
+   "24 milhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "380−350=30.",
+  "imagem": "imagens/FIS-q31128.png"
+ },
+ {
+  "id": "q31129",
+  "materia": "Contabilidade Pública",
+  "assunto": "Resultado patrimonial",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "VPA de R$ 720 milhões e VPD de R$ 690 milhões geram resultado patrimonial de:",
+  "alternativas": [
+   "36 milhões de reais",
+   "30 milhões de reais",
+   "45 milhões de reais",
+   "18 milhões de reais",
+   "24 milhões de reais"
+  ],
+  "correta": 1,
+  "explicacao": "720−690=30."
+ },
+ {
+  "id": "q31130",
+  "materia": "Contabilidade Pública",
+  "assunto": "Resultado patrimonial",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "VPA de R$ 450 milhões e VPD de R$ 450 milhões geram resultado patrimonial de:",
+  "alternativas": [
+   "4 milhões de reais",
+   "3 milhões de reais",
+   "0 milhões de reais",
+   "2 milhões de reais",
+   "1 milhões de reais"
+  ],
+  "correta": 2,
+  "explicacao": "450−450=0.",
+  "imagem": "imagens/FIS-q31130.png"
+ },
+ {
+  "id": "q31131",
+  "materia": "Contabilidade Pública",
+  "assunto": "Resultado patrimonial",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "VPA de R$ 900 milhões e VPD de R$ 815 milhões geram resultado patrimonial de:",
+  "alternativas": [
+   "68 milhões de reais",
+   "102 milhões de reais",
+   "85 milhões de reais",
+   "128 milhões de reais",
+   "51 milhões de reais"
+  ],
+  "correta": 2,
+  "explicacao": "900−815=85.",
+  "imagem": "imagens/FIS-q31131.png"
+ },
+ {
+  "id": "q31132",
+  "materia": "Contabilidade Pública",
+  "assunto": "Restos a pagar processados",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Empenhado R$ 500 milhões, liquidado R$ 430 milhões e pago R$ 390 milhões até 31/12. Os RP processados somam:",
+  "alternativas": [
+   "24 milhões de reais",
+   "32 milhões de reais",
+   "48 milhões de reais",
+   "40 milhões de reais",
+   "60 milhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "Processados = liquidado − pago = 430−390=40."
+ },
+ {
+  "id": "q31133",
+  "materia": "Contabilidade Pública",
+  "assunto": "Restos a pagar processados",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Empenhado R$ 800 milhões, liquidado R$ 720 milhões e pago R$ 700 milhões até 31/12. Os RP processados somam:",
+  "alternativas": [
+   "20 milhões de reais",
+   "30 milhões de reais",
+   "16 milhões de reais",
+   "12 milhões de reais",
+   "24 milhões de reais"
+  ],
+  "correta": 0,
+  "explicacao": "Processados = liquidado − pago = 720−700=20.",
+  "imagem": "imagens/FIS-q31133.png"
+ },
+ {
+  "id": "q31134",
+  "materia": "Contabilidade Pública",
+  "assunto": "Restos a pagar processados",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Empenhado R$ 350 milhões, liquidado R$ 300 milhões e pago R$ 260 milhões até 31/12. Os RP processados somam:",
+  "alternativas": [
+   "40 milhões de reais",
+   "60 milhões de reais",
+   "48 milhões de reais",
+   "32 milhões de reais",
+   "24 milhões de reais"
+  ],
+  "correta": 0,
+  "explicacao": "Processados = liquidado − pago = 300−260=40.",
+  "imagem": "imagens/FIS-q31134.png"
+ },
+ {
+  "id": "q31135",
+  "materia": "Contabilidade Pública",
+  "assunto": "Restos a pagar processados",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Empenhado R$ 1.000 milhões, liquidado R$ 880 milhões e pago R$ 810 milhões até 31/12. Os RP processados somam:",
+  "alternativas": [
+   "42 milhões de reais",
+   "84 milhões de reais",
+   "70 milhões de reais",
+   "105 milhões de reais",
+   "56 milhões de reais"
+  ],
+  "correta": 2,
+  "explicacao": "Processados = liquidado − pago = 880−810=70."
+ },
+ {
+  "id": "q31136",
+  "materia": "Contabilidade Pública",
+  "assunto": "Restos a pagar processados",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Empenhado R$ 620 milhões, liquidado R$ 540 milhões e pago R$ 540 milhões até 31/12. Os RP processados somam:",
+  "alternativas": [
+   "1 milhões de reais",
+   "3 milhões de reais",
+   "4 milhões de reais",
+   "0 milhões de reais",
+   "2 milhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "Processados = liquidado − pago = 540−540=0.",
+  "imagem": "imagens/FIS-q31136.png"
+ },
+ {
+  "id": "q31137",
+  "materia": "Contabilidade Pública",
+  "assunto": "Balanço orçamentário",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Receita prevista de R$ 900 milhões e arrecadada de R$ 945 milhões: o percentual de realização é:",
+  "alternativas": [
+   "84,0 %",
+   "157,5 %",
+   "105,0 %",
+   "63,0 %",
+   "126,0 %"
+  ],
+  "correta": 2,
+  "explicacao": "945/900×100=105,0%.",
+  "imagem": "imagens/FIS-q31137.png"
+ },
+ {
+  "id": "q31138",
+  "materia": "Contabilidade Pública",
+  "assunto": "Balanço orçamentário",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Receita prevista de R$ 1.200 milhões e arrecadada de R$ 1.140 milhões: o percentual de realização é:",
+  "alternativas": [
+   "95,0 %",
+   "57,0 %",
+   "142,5 %",
+   "114,0 %",
+   "76,0 %"
+  ],
+  "correta": 0,
+  "explicacao": "1140/1200×100=95,0%."
+ },
+ {
+  "id": "q31139",
+  "materia": "Contabilidade Pública",
+  "assunto": "Balanço orçamentário",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Receita prevista de R$ 700 milhões e arrecadada de R$ 770 milhões: o percentual de realização é:",
+  "alternativas": [
+   "110,0 %",
+   "132,0 %",
+   "165,0 %",
+   "88,0 %",
+   "66,0 %"
+  ],
+  "correta": 0,
+  "explicacao": "770/700×100=110,0%.",
+  "imagem": "imagens/FIS-q31139.png"
+ },
+ {
+  "id": "q31140",
+  "materia": "Contabilidade Pública",
+  "assunto": "Balanço orçamentário",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Receita prevista de R$ 1.500 milhões e arrecadada de R$ 1.425 milhões: o percentual de realização é:",
+  "alternativas": [
+   "95,0 %",
+   "142,5 %",
+   "57,0 %",
+   "114,0 %",
+   "76,0 %"
+  ],
+  "correta": 0,
+  "explicacao": "1425/1500×100=95,0%.",
+  "imagem": "imagens/FIS-q31140.png"
+ },
+ {
+  "id": "q31141",
+  "materia": "Contabilidade Pública",
+  "assunto": "Balanço orçamentário",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Receita prevista de R$ 600 milhões e arrecadada de R$ 660 milhões: o percentual de realização é:",
+  "alternativas": [
+   "66,0 %",
+   "110,0 %",
+   "132,0 %",
+   "88,0 %",
+   "165,0 %"
+  ],
+  "correta": 1,
+  "explicacao": "660/600×100=110,0%."
+ },
+ {
+  "id": "q31142",
+  "materia": "Contabilidade Pública",
+  "assunto": "Depreciação linear",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Bem de R$ 120 mil, valor residual de R$ 20 mil e vida útil de 10 anos. A depreciação anual linear é:",
+  "alternativas": [
+   "8,00 mil reais",
+   "15,00 mil reais",
+   "10,00 mil reais",
+   "12,00 mil reais",
+   "6,00 mil reais"
+  ],
+  "correta": 2,
+  "explicacao": "(120−20)/10=10,00 mil/ano.",
+  "imagem": "imagens/FIS-q31142.png"
+ },
+ {
+  "id": "q31143",
+  "materia": "Contabilidade Pública",
+  "assunto": "Depreciação linear",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Bem de R$ 250 mil, valor residual de R$ 10 mil e vida útil de 8 anos. A depreciação anual linear é:",
+  "alternativas": [
+   "36,00 mil reais",
+   "45,00 mil reais",
+   "18,00 mil reais",
+   "24,00 mil reais",
+   "30,00 mil reais"
+  ],
+  "correta": 4,
+  "explicacao": "(250−10)/8=30,00 mil/ano.",
+  "imagem": "imagens/FIS-q31143.png"
+ },
+ {
+  "id": "q31144",
+  "materia": "Contabilidade Pública",
+  "assunto": "Depreciação linear",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Bem de R$ 90 mil, valor residual de R$ 0 mil e vida útil de 6 anos. A depreciação anual linear é:",
+  "alternativas": [
+   "18,00 mil reais",
+   "9,00 mil reais",
+   "22,50 mil reais",
+   "12,00 mil reais",
+   "15,00 mil reais"
+  ],
+  "correta": 4,
+  "explicacao": "(90−0)/6=15,00 mil/ano.",
+  "imagem": "imagens/FIS-q31144.png"
+ },
+ {
+  "id": "q31145",
+  "materia": "Contabilidade Pública",
+  "assunto": "Depreciação linear",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Bem de R$ 400 mil, valor residual de R$ 40 mil e vida útil de 12 anos. A depreciação anual linear é:",
+  "alternativas": [
+   "30,00 mil reais",
+   "24,00 mil reais",
+   "45,00 mil reais",
+   "18,00 mil reais",
+   "36,00 mil reais"
+  ],
+  "correta": 0,
+  "explicacao": "(400−40)/12=30,00 mil/ano."
+ },
+ {
+  "id": "q31146",
+  "materia": "Contabilidade Pública",
+  "assunto": "Depreciação linear",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Bem de R$ 66 mil, valor residual de R$ 6 mil e vida útil de 5 anos. A depreciação anual linear é:",
+  "alternativas": [
+   "14,40 mil reais",
+   "12,00 mil reais",
+   "7,20 mil reais",
+   "18,00 mil reais",
+   "9,60 mil reais"
+  ],
+  "correta": 1,
+  "explicacao": "(66−6)/5=12,00 mil/ano.",
+  "imagem": "imagens/FIS-q31146.png"
+ },
+ {
+  "id": "q31147",
+  "materia": "Contabilidade Pública",
+  "assunto": "Superávit financeiro",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Ativo financeiro de R$ 340 milhões e passivo financeiro de R$ 210 milhões: o superávit financeiro é:",
+  "alternativas": [
+   "104 milhões de reais",
+   "195 milhões de reais",
+   "130 milhões de reais",
+   "78 milhões de reais",
+   "156 milhões de reais"
+  ],
+  "correta": 2,
+  "explicacao": "340−210=130 (Lei 4.320/64 art.43 §2º).",
+  "imagem": "imagens/FIS-q31147.png"
+ },
+ {
+  "id": "q31148",
+  "materia": "Contabilidade Pública",
+  "assunto": "Superávit financeiro",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Ativo financeiro de R$ 520 milhões e passivo financeiro de R$ 610 milhões: o superávit financeiro é:",
+  "alternativas": [
+   "-135 milhões de reais",
+   "-108 milhões de reais",
+   "-54 milhões de reais",
+   "-72 milhões de reais",
+   "-90 milhões de reais"
+  ],
+  "correta": 4,
+  "explicacao": "520−610=-90 (Lei 4.320/64 art.43 §2º)."
+ },
+ {
+  "id": "q31149",
+  "materia": "Contabilidade Pública",
+  "assunto": "Superávit financeiro",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Ativo financeiro de R$ 800 milhões e passivo financeiro de R$ 650 milhões: o superávit financeiro é:",
+  "alternativas": [
+   "90 milhões de reais",
+   "180 milhões de reais",
+   "120 milhões de reais",
+   "150 milhões de reais",
+   "225 milhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "800−650=150 (Lei 4.320/64 art.43 §2º).",
+  "imagem": "imagens/FIS-q31149.png"
+ },
+ {
+  "id": "q31150",
+  "materia": "Contabilidade Pública",
+  "assunto": "Superávit financeiro",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Ativo financeiro de R$ 275 milhões e passivo financeiro de R$ 190 milhões: o superávit financeiro é:",
+  "alternativas": [
+   "102 milhões de reais",
+   "85 milhões de reais",
+   "128 milhões de reais",
+   "68 milhões de reais",
+   "51 milhões de reais"
+  ],
+  "correta": 1,
+  "explicacao": "275−190=85 (Lei 4.320/64 art.43 §2º).",
+  "imagem": "imagens/FIS-q31150.png"
+ },
+ {
+  "id": "q31151",
+  "materia": "Contabilidade Pública",
+  "assunto": "Superávit financeiro",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Ativo financeiro de R$ 960 milhões e passivo financeiro de R$ 720 milhões: o superávit financeiro é:",
+  "alternativas": [
+   "288 milhões de reais",
+   "192 milhões de reais",
+   "360 milhões de reais",
+   "240 milhões de reais",
+   "144 milhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "960−720=240 (Lei 4.320/64 art.43 §2º)."
+ },
+ {
+  "id": "q31152",
+  "materia": "Contabilidade Pública",
+  "assunto": "DFC",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Fluxo operacional de R$ 180 milhões, de investimento de R$ -120 milhões e de financiamento de R$ 30 milhões. A variação líquida de caixa é:",
+  "alternativas": [
+   "54 milhões de reais",
+   "135 milhões de reais",
+   "72 milhões de reais",
+   "90 milhões de reais",
+   "108 milhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "180+(-120)+(30)=90.",
+  "imagem": "imagens/FIS-q31152.png"
+ },
+ {
+  "id": "q31153",
+  "materia": "Contabilidade Pública",
+  "assunto": "DFC",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Fluxo operacional de R$ 95 milhões, de investimento de R$ -60 milhões e de financiamento de R$ -20 milhões. A variação líquida de caixa é:",
+  "alternativas": [
+   "15 milhões de reais",
+   "12 milhões de reais",
+   "22 milhões de reais",
+   "18 milhões de reais",
+   "9 milhões de reais"
+  ],
+  "correta": 0,
+  "explicacao": "95+(-60)+(-20)=15.",
+  "imagem": "imagens/FIS-q31153.png"
+ },
+ {
+  "id": "q31154",
+  "materia": "Contabilidade Pública",
+  "assunto": "DFC",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Fluxo operacional de R$ 240 milhões, de investimento de R$ -200 milhões e de financiamento de R$ 80 milhões. A variação líquida de caixa é:",
+  "alternativas": [
+   "96 milhões de reais",
+   "72 milhões de reais",
+   "120 milhões de reais",
+   "180 milhões de reais",
+   "144 milhões de reais"
+  ],
+  "correta": 2,
+  "explicacao": "240+(-200)+(80)=120."
+ },
+ {
+  "id": "q31155",
+  "materia": "Contabilidade Pública",
+  "assunto": "DFC",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Fluxo operacional de R$ 60 milhões, de investimento de R$ -90 milhões e de financiamento de R$ 50 milhões. A variação líquida de caixa é:",
+  "alternativas": [
+   "24 milhões de reais",
+   "30 milhões de reais",
+   "12 milhões de reais",
+   "20 milhões de reais",
+   "16 milhões de reais"
+  ],
+  "correta": 3,
+  "explicacao": "60+(-90)+(50)=20.",
+  "imagem": "imagens/FIS-q31155.png"
+ },
+ {
+  "id": "q31156",
+  "materia": "Contabilidade Pública",
+  "assunto": "Ajuste para perdas",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Créditos a receber de R$ 200 milhões com perda estimada de 5% exigem ajuste de:",
+  "alternativas": [
+   "15,0 milhões de reais",
+   "10,0 milhões de reais",
+   "12,0 milhões de reais",
+   "8,0 milhões de reais",
+   "6,0 milhões de reais"
+  ],
+  "correta": 1,
+  "explicacao": "5%×200=10,0.",
+  "imagem": "imagens/FIS-q31156.png"
+ },
+ {
+  "id": "q31157",
+  "materia": "Contabilidade Pública",
+  "assunto": "Ajuste para perdas",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Créditos a receber de R$ 480 milhões com perda estimada de 10% exigem ajuste de:",
+  "alternativas": [
+   "48,0 milhões de reais",
+   "28,8 milhões de reais",
+   "57,6 milhões de reais",
+   "38,4 milhões de reais",
+   "72,0 milhões de reais"
+  ],
+  "correta": 0,
+  "explicacao": "10%×480=48,0."
+ },
+ {
+  "id": "q31158",
+  "materia": "Contabilidade Pública",
+  "assunto": "Ajuste para perdas",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Créditos a receber de R$ 350 milhões com perda estimada de 8% exigem ajuste de:",
+  "alternativas": [
+   "16,8 milhões de reais",
+   "22,4 milhões de reais",
+   "33,6 milhões de reais",
+   "42,0 milhões de reais",
+   "28,0 milhões de reais"
+  ],
+  "correta": 4,
+  "explicacao": "8%×350=28,0.",
+  "imagem": "imagens/FIS-q31158.png"
+ },
+ {
+  "id": "q31159",
+  "materia": "Contabilidade Pública",
+  "assunto": "Ajuste para perdas",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Créditos a receber de R$ 900 milhões com perda estimada de 4% exigem ajuste de:",
+  "alternativas": [
+   "54,0 milhões de reais",
+   "28,8 milhões de reais",
+   "36,0 milhões de reais",
+   "21,6 milhões de reais",
+   "43,2 milhões de reais"
+  ],
+  "correta": 2,
+  "explicacao": "4%×900=36,0.",
+  "imagem": "imagens/FIS-q31159.png"
+ },
+ {
+  "id": "q31160",
+  "materia": "Contabilidade Pública",
+  "assunto": "Ajuste para perdas",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Créditos a receber de R$ 640 milhões com perda estimada de 15% exigem ajuste de:",
+  "alternativas": [
+   "144,0 milhões de reais",
+   "57,6 milhões de reais",
+   "76,8 milhões de reais",
+   "115,2 milhões de reais",
+   "96,0 milhões de reais"
+  ],
+  "correta": 4,
+  "explicacao": "15%×640=96,0."
+ },
+ {
+  "id": "q31161",
+  "materia": "Economia",
+  "assunto": "Microeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Se o preço de um bem substituto aumenta, a demanda pelo bem em questão tende a:",
+  "alternativas": [
+   "cair a zero",
+   "diminuir",
+   "aumentar (deslocamento da curva)",
+   "virar oferta",
+   "permanecer no mesmo ponto"
+  ],
+  "correta": 2,
+  "explicacao": "Substitutos: encarecer um eleva demanda do outro."
+ },
+ {
+  "id": "q31162",
+  "materia": "Economia",
+  "assunto": "Microeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Bem inferior é aquele cuja demanda:",
+  "alternativas": [
+   "não responde ao preço",
+   "sobe com a renda",
+   "é sempre bem de luxo",
+   "cai quando a renda do consumidor aumenta",
+   "tem elasticidade-preço positiva"
+  ],
+  "correta": 3,
+  "explicacao": "Elasticidade-renda negativa."
+ },
+ {
+  "id": "q31163",
+  "materia": "Economia",
+  "assunto": "Microeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "No equilíbrio competitivo, preço iguala:",
+  "alternativas": [
+   "custo marginal e benefício marginal (oferta e demanda)",
+   "lucro e receita",
+   "salário e juro",
+   "custo médio mínimo e imposto",
+   "custo fixo e receita total"
+  ],
+  "correta": 0,
+  "explicacao": "Alocação eficiente sem externalidades."
+ },
+ {
+  "id": "q31164",
+  "materia": "Economia",
+  "assunto": "Microeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Monopolista maximiza lucro produzindo onde:",
+  "alternativas": [
+   "receita total é máxima sempre",
+   "custo médio é mínimo",
+   "demanda é perfeitamente elástica",
+   "preço = custo marginal",
+   "receita marginal = custo marginal"
+  ],
+  "correta": 4,
+  "explicacao": "Preço acima do CMg gera peso morto."
+ },
+ {
+  "id": "q31165",
+  "materia": "Economia",
+  "assunto": "Microeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Discriminação de preços de primeiro grau permite ao monopolista capturar:",
+  "alternativas": [
+   "apenas o peso morto",
+   "todo o excedente do consumidor",
+   "impostos",
+   "custo fixo",
+   "o excedente do produtor rival"
+  ],
+  "correta": 1,
+  "explicacao": "Preço personalizado igual à disposição a pagar."
+ },
+ {
+  "id": "q31166",
+  "materia": "Economia",
+  "assunto": "Microeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Em concorrência monopolística de longo prazo, lucro econômico tende a:",
+  "alternativas": [
+   "máximo com CMg=preço",
+   "zero, com preço acima do custo marginal",
+   "igual ao monopólio",
+   "negativo",
+   "positivo permanente"
+  ],
+  "correta": 1,
+  "explicacao": "Livre entrada elimina lucro, mas há diferenciação."
+ },
+ {
+  "id": "q31167",
+  "materia": "Economia",
+  "assunto": "Microeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Externalidade positiva de educação justifica, em eficiência:",
+  "alternativas": [
+   "subsídio ou provisão pública para expandir a quantidade",
+   "racionamento",
+   "proibição de consumo",
+   "preço mínimo",
+   "imposto pigouviano sobre escolas"
+  ],
+  "correta": 0,
+  "explicacao": "Benefício social > benefício privado."
+ },
+ {
+  "id": "q31168",
+  "materia": "Economia",
+  "assunto": "Microeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Teorema de Coase: com direitos de propriedade bem definidos e custos de transação nulos, a negociação leva a:",
+  "alternativas": [
+   "ineficiência permanente",
+   "monopólio",
+   "necessidade de imposto",
+   "preço zero",
+   "resultado eficiente independentemente da atribuição inicial dos direitos"
+  ],
+  "correta": 4,
+  "explicacao": "Barganha internaliza a externalidade."
+ },
+ {
+  "id": "q31169",
+  "materia": "Economia",
+  "assunto": "Macroeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "PIB pela ótica da despesa é:",
+  "alternativas": [
+   "renda nacional menos impostos",
+   "C + I + G + (X − M)",
+   "C + I + G apenas",
+   "produção bruta total sem deduções",
+   "salários + juros apenas"
+  ],
+  "correta": 1,
+  "explicacao": "Consumo, investimento, governo e exportações líquidas."
+ },
+ {
+  "id": "q31170",
+  "materia": "Economia",
+  "assunto": "Macroeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Deflator do PIB difere do IPCA porque o deflator:",
+  "alternativas": [
+   "é calculado pelo BCB",
+   "abrange todos os bens/serviços finais produzidos internamente",
+   "mede só alimentos",
+   "usa cesta fixa de famílias",
+   "inclui importados"
+  ],
+  "correta": 1,
+  "explicacao": "IPCA: cesta de consumo das famílias (IBGE)."
+ },
+ {
+  "id": "q31171",
+  "materia": "Economia",
+  "assunto": "Macroeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Desemprego friccional decorre de:",
+  "alternativas": [
+   "salário mínimo apenas",
+   "tempo de busca/transição entre empregos",
+   "informalidade",
+   "recessão profunda",
+   "tecnologia que elimina ocupações"
+  ],
+  "correta": 1,
+  "explicacao": "Mesmo em pleno emprego há fricção."
+ },
+ {
+  "id": "q31172",
+  "materia": "Economia",
+  "assunto": "Macroeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Curva de Phillips de curto prazo relaciona:",
+  "alternativas": [
+   "oferta de moeda e reservas",
+   "inflação e desemprego com trade-off temporário",
+   "PIB e dívida",
+   "juros e câmbio",
+   "salário e produtividade apenas"
+  ],
+  "correta": 1,
+  "explicacao": "Expectativas deslocam a curva no longo prazo."
+ },
+ {
+  "id": "q31173",
+  "materia": "Economia",
+  "assunto": "Macroeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Política monetária contracionista do BCB tipicamente:",
+  "alternativas": [
+   "desvaloriza compulsoriamente a moeda",
+   "aumenta gasto público",
+   "congela preços",
+   "eleva a taxa Selic para conter inflação",
+   "reduz compulsórios e juros"
+  ],
+  "correta": 3,
+  "explicacao": "Juros maiores esfriam crédito/demanda."
+ },
+ {
+  "id": "q31174",
+  "materia": "Economia",
+  "assunto": "Macroeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "No modelo IS-LM, aumento do gasto público desloca a IS para:",
+  "alternativas": [
+   "baixo sem efeito",
+   "a esquerda",
+   "a direita reduzindo juros",
+   "a direita, elevando produto e juros (sem acomodação monetária)",
+   "nenhum lugar"
+  ],
+  "correta": 3,
+  "explicacao": "Crowding-out parcial via juros."
+ },
+ {
+  "id": "q31175",
+  "materia": "Economia",
+  "assunto": "Macroeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Armadilha da liquidez ocorre quando:",
+  "alternativas": [
+   "o câmbio flutua",
+   "bancos não têm reservas",
+   "inflação é alta",
+   "há superávit fiscal",
+   "juros próximos de zero tornam a política monetária pouco eficaz"
+  ],
+  "correta": 4,
+  "explicacao": "Preferência absoluta por liquidez."
+ },
+ {
+  "id": "q31176",
+  "materia": "Economia",
+  "assunto": "Macroeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Câmbio real depreciado tende a:",
+  "alternativas": [
+   "estimular exportações e desestimular importações",
+   "aumentar importações sempre",
+   "zerar saldo comercial",
+   "reduzir exportações",
+   "elevar reservas automaticamente"
+  ],
+  "correta": 0,
+  "explicacao": "Competitividade externa melhora (efeito volume)."
+ },
+ {
+  "id": "q31177",
+  "materia": "Economia",
+  "assunto": "Macroeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Paridade descoberta de juros relaciona diferencial de juros a:",
+  "alternativas": [
+   "expectativa de variação cambial",
+   "salário real",
+   "déficit primário",
+   "produtividade",
+   "inflação passada apenas"
+  ],
+  "correta": 0,
+  "explicacao": "i ≈ i* + depreciação esperada."
+ },
+ {
+  "id": "q31178",
+  "materia": "Economia",
+  "assunto": "Economia brasileira",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O Plano Real (1994) combinou, entre outros:",
+  "alternativas": [
+   "indexação salarial plena",
+   "moratória externa",
+   "congelamento geral de preços por anos",
+   "confisco de poupança",
+   "URV como unidade de conta e âncora cambial/monetária inicial"
+  ],
+  "correta": 4,
+  "explicacao": "Transição sem congelamento abrupto de preços."
+ },
+ {
+  "id": "q31179",
+  "materia": "Economia",
+  "assunto": "Economia brasileira",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "O tripé macroeconômico brasileiro consolidado pós-1999 reúne:",
+  "alternativas": [
+   "metas de emprego, câmbio fixo e superávit comercial",
+   "câmbio fixo, metas monetárias e déficit livre",
+   "juros fixos, câmbio fixo e gasto livre",
+   "preços controlados, câmbio fixo e emissão",
+   "metas de inflação, câmbio flutuante e responsabilidade fiscal"
+  ],
+  "correta": 4,
+  "explicacao": "Regime de metas desde 1999; LRF em 2000."
+ },
+ {
+  "id": "q31180",
+  "materia": "Economia",
+  "assunto": "Economia brasileira",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A TJLP foi substituída, para contratos do BNDES a partir de 2018, pela:",
+  "alternativas": [
+   "CDI",
+   "TLP (Taxa de Longo Prazo)",
+   "TJLP corrigida pelo IPCA apenas",
+   "TR",
+   "Selic diária"
+  ],
+  "correta": 1,
+  "explicacao": "TLP vinculada a NTN-B."
+ },
+ {
+  "id": "q31181",
+  "materia": "Economia",
+  "assunto": "Setor público",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Imposto pigouviano ótimo sobre poluição iguala:",
+  "alternativas": [
+   "a receita máxima",
+   "o dano marginal externo no nível eficiente",
+   "zero",
+   "o custo médio da firma",
+   "o lucro do poluidor"
+  ],
+  "correta": 1,
+  "explicacao": "Internaliza externalidade negativa."
+ },
+ {
+  "id": "q31182",
+  "materia": "Economia",
+  "assunto": "Setor público",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Curva de Laffer ilustra que alíquotas muito altas podem:",
+  "alternativas": [
+   "aumentar receita indefinidamente",
+   "zerar peso morto",
+   "eliminar evasão",
+   "tornar demanda elástica",
+   "reduzir a arrecadação ao desestimular a base tributável"
+  ],
+  "correta": 4,
+  "explicacao": "Receita é máxima em alíquota intermediária."
+ },
+ {
+  "id": "q31183",
+  "materia": "Economia",
+  "assunto": "Setor público",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Peso morto de um imposto cresce, em geral, com:",
+  "alternativas": [
+   "a progressividade sempre",
+   "a inflação",
+   "o número de contribuintes",
+   "a receita arrecadada apenas",
+   "o quadrado da alíquota e a elasticidade da base"
+  ],
+  "correta": 4,
+  "explicacao": "Triângulo de Harberger."
+ },
+ {
+  "id": "q31184",
+  "materia": "Economia",
+  "assunto": "Finanças",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Risco sistemático (de mercado) é medido, no CAPM, pelo:",
+  "alternativas": [
+   "beta do ativo",
+   "duration",
+   "desvio-padrão total apenas",
+   "alfa",
+   "índice de Sharpe"
+  ],
+  "correta": 0,
+  "explicacao": "Beta = sensibilidade ao retorno de mercado."
+ },
+ {
+  "id": "q31185",
+  "materia": "Economia",
+  "assunto": "Finanças",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Diversificação reduz principalmente o risco:",
+  "alternativas": [
+   "de inflação",
+   "cambial de toda a carteira sempre",
+   "não sistemático (específico)",
+   "de mercado",
+   "sistemático"
+  ],
+  "correta": 2,
+  "explicacao": "Risco específico se dilui em carteira ampla."
+ },
+ {
+  "id": "q31186",
+  "materia": "Economia",
+  "assunto": "Finanças",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Valor presente líquido positivo de um projeto indica que ele:",
+  "alternativas": [
+   "não tem risco",
+   "tem payback curto sempre",
+   "cria valor acima do custo de capital exigido",
+   "dispensa financiamento",
+   "gera lucro contábil imediato"
+  ],
+  "correta": 2,
+  "explicacao": "VPL>0: aceitar, em regra."
+ },
+ {
+  "id": "q31187",
+  "materia": "Economia",
+  "assunto": "Finanças",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Duration de um título mede sua sensibilidade a:",
+  "alternativas": [
+   "inflação passada",
+   "variações do câmbio apenas",
+   "default do emissor",
+   "liquidez diária",
+   "variações da taxa de juros"
+  ],
+  "correta": 4,
+  "explicacao": "Maior duration, maior variação de preço."
+ },
+ {
+  "id": "q31188",
+  "materia": "Economia",
+  "assunto": "Macroeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Multiplicador keynesiano simples é maior quando a propensão marginal a consumir é:",
+  "alternativas": [
+   "menor",
+   "zero",
+   "negativa",
+   "maior",
+   "igual à propensão a importar"
+  ],
+  "correta": 3,
+  "explicacao": "k=1/(1−c) no modelo simples."
+ },
+ {
+  "id": "q31189",
+  "materia": "Economia",
+  "assunto": "Macroeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Hiato do produto positivo (produto acima do potencial) tende a pressionar:",
+  "alternativas": [
+   "as importações para baixo",
+   "o desemprego cíclico para cima",
+   "a deflação",
+   "a inflação para cima",
+   "os juros reais para baixo sempre"
+  ],
+  "correta": 3,
+  "explicacao": "Demanda acima da capacidade eleva preços."
+ },
+ {
+  "id": "q31190",
+  "materia": "Economia",
+  "assunto": "Microeconomia",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Utilidade marginal decrescente significa que cada unidade adicional do bem gera:",
+  "alternativas": [
+   "utilidade total negativa",
+   "satisfação adicional menor que a anterior",
+   "custo marginal menor",
+   "demanda crescente com preço",
+   "preço maior sempre"
+  ],
+  "correta": 1,
+  "explicacao": "Base da curva de demanda inclinada para baixo."
+ },
+ {
+  "id": "q31191",
+  "materia": "Economia",
+  "assunto": "Multiplicador keynesiano",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Com propensão marginal a consumir de 0,80, o multiplicador simples de gastos é:",
+  "alternativas": [
+   "4,00 ",
+   "6,00 ",
+   "5,00 ",
+   "3,00 ",
+   "7,50 "
+  ],
+  "correta": 2,
+  "explicacao": "1/(1−0,80)=5,00.",
+  "imagem": "imagens/FIS-q31191.png"
+ },
+ {
+  "id": "q31192",
+  "materia": "Economia",
+  "assunto": "Multiplicador keynesiano",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Com propensão marginal a consumir de 0,75, o multiplicador simples de gastos é:",
+  "alternativas": [
+   "3,20 ",
+   "4,80 ",
+   "4,00 ",
+   "2,40 ",
+   "6,00 "
+  ],
+  "correta": 2,
+  "explicacao": "1/(1−0,75)=4,00.",
+  "imagem": "imagens/FIS-q31192.png"
+ },
+ {
+  "id": "q31193",
+  "materia": "Economia",
+  "assunto": "Multiplicador keynesiano",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Com propensão marginal a consumir de 0,60, o multiplicador simples de gastos é:",
+  "alternativas": [
+   "3,00 ",
+   "2,00 ",
+   "2,50 ",
+   "3,75 ",
+   "1,50 "
+  ],
+  "correta": 2,
+  "explicacao": "1/(1−0,60)=2,50."
+ },
+ {
+  "id": "q31194",
+  "materia": "Economia",
+  "assunto": "Multiplicador keynesiano",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Com propensão marginal a consumir de 0,90, o multiplicador simples de gastos é:",
+  "alternativas": [
+   "6,00 ",
+   "8,00 ",
+   "10,00 ",
+   "15,00 ",
+   "12,00 "
+  ],
+  "correta": 2,
+  "explicacao": "1/(1−0,90)=10,00.",
+  "imagem": "imagens/FIS-q31194.png"
+ },
+ {
+  "id": "q31195",
+  "materia": "Economia",
+  "assunto": "Multiplicador keynesiano",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Com propensão marginal a consumir de 0,50, o multiplicador simples de gastos é:",
+  "alternativas": [
+   "1,20 ",
+   "2,00 ",
+   "1,60 ",
+   "2,40 ",
+   "3,00 "
+  ],
+  "correta": 1,
+  "explicacao": "1/(1−0,50)=2,00.",
+  "imagem": "imagens/FIS-q31195.png"
+ },
+ {
+  "id": "q31196",
+  "materia": "Economia",
+  "assunto": "Elasticidade-preço",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Quantidade demandada variou -20% quando o preço variou 10%. A elasticidade-preço da demanda é:",
+  "alternativas": [
+   "-2,00 ",
+   "-1,20 ",
+   "-3,00 ",
+   "-1,60 ",
+   "-2,40 "
+  ],
+  "correta": 0,
+  "explicacao": "-20/10=-2,00."
+ },
+ {
+  "id": "q31197",
+  "materia": "Economia",
+  "assunto": "Elasticidade-preço",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Quantidade demandada variou -15% quando o preço variou 5%. A elasticidade-preço da demanda é:",
+  "alternativas": [
+   "-2,40 ",
+   "-1,80 ",
+   "-3,00 ",
+   "-3,60 ",
+   "-4,50 "
+  ],
+  "correta": 2,
+  "explicacao": "-15/5=-3,00.",
+  "imagem": "imagens/FIS-q31197.png"
+ },
+ {
+  "id": "q31198",
+  "materia": "Economia",
+  "assunto": "Elasticidade-preço",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Quantidade demandada variou -8% quando o preço variou 4%. A elasticidade-preço da demanda é:",
+  "alternativas": [
+   "-2,00 ",
+   "-1,60 ",
+   "-2,40 ",
+   "-3,00 ",
+   "-1,20 "
+  ],
+  "correta": 0,
+  "explicacao": "-8/4=-2,00.",
+  "imagem": "imagens/FIS-q31198.png"
+ },
+ {
+  "id": "q31199",
+  "materia": "Economia",
+  "assunto": "Elasticidade-preço",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Quantidade demandada variou -30% quando o preço variou 20%. A elasticidade-preço da demanda é:",
+  "alternativas": [
+   "-1,50 ",
+   "-2,25 ",
+   "-0,90 ",
+   "-1,20 ",
+   "-1,80 "
+  ],
+  "correta": 0,
+  "explicacao": "-30/20=-1,50."
+ },
+ {
+  "id": "q31200",
+  "materia": "Economia",
+  "assunto": "Elasticidade-preço",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Quantidade demandada variou -12% quando o preço variou 6%. A elasticidade-preço da demanda é:",
+  "alternativas": [
+   "-1,20 ",
+   "-3,00 ",
+   "-1,60 ",
+   "-2,00 ",
+   "-2,40 "
+  ],
+  "correta": 3,
+  "explicacao": "-12/6=-2,00.",
+  "imagem": "imagens/FIS-q31200.png"
+ },
+ {
+  "id": "q31201",
+  "materia": "Economia",
+  "assunto": "PIB pela despesa",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "C=600, I=200, G=180, X=120 e M=100 (US$ bilhões). O PIB é:",
+  "alternativas": [
+   "800 bilhões de dólares",
+   "600 bilhões de dólares",
+   "1.500 bilhões de dólares",
+   "1.000 bilhões de dólares",
+   "1.200 bilhões de dólares"
+  ],
+  "correta": 3,
+  "explicacao": "600+200+180+120−100=1000.",
+  "imagem": "imagens/FIS-q31201.png"
+ },
+ {
+  "id": "q31202",
+  "materia": "Economia",
+  "assunto": "PIB pela despesa",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "C=800, I=250, G=220, X=150 e M=180 (US$ bilhões). O PIB é:",
+  "alternativas": [
+   "1.488 bilhões de dólares",
+   "1.860 bilhões de dólares",
+   "744 bilhões de dólares",
+   "992 bilhões de dólares",
+   "1.240 bilhões de dólares"
+  ],
+  "correta": 4,
+  "explicacao": "800+250+220+150−180=1240."
+ },
+ {
+  "id": "q31203",
+  "materia": "Economia",
+  "assunto": "PIB pela despesa",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "C=500, I=150, G=160, X=90 e M=70 (US$ bilhões). O PIB é:",
+  "alternativas": [
+   "830 bilhões de dólares",
+   "996 bilhões de dólares",
+   "1.245 bilhões de dólares",
+   "664 bilhões de dólares",
+   "498 bilhões de dólares"
+  ],
+  "correta": 0,
+  "explicacao": "500+150+160+90−70=830.",
+  "imagem": "imagens/FIS-q31203.png"
+ },
+ {
+  "id": "q31204",
+  "materia": "Economia",
+  "assunto": "PIB pela despesa",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "C=1000, I=300, G=280, X=200 e M=160 (US$ bilhões). O PIB é:",
+  "alternativas": [
+   "1.296 bilhões de dólares",
+   "972 bilhões de dólares",
+   "1.620 bilhões de dólares",
+   "1.944 bilhões de dólares",
+   "2.430 bilhões de dólares"
+  ],
+  "correta": 2,
+  "explicacao": "1000+300+280+200−160=1620.",
+  "imagem": "imagens/FIS-q31204.png"
+ },
+ {
+  "id": "q31205",
+  "materia": "Economia",
+  "assunto": "PIB pela despesa",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "C=700, I=180, G=200, X=110 e M=130 (US$ bilhões). O PIB é:",
+  "alternativas": [
+   "1.590 bilhões de dólares",
+   "1.060 bilhões de dólares",
+   "848 bilhões de dólares",
+   "636 bilhões de dólares",
+   "1.272 bilhões de dólares"
+  ],
+  "correta": 1,
+  "explicacao": "700+180+200+110−130=1060."
+ },
+ {
+  "id": "q31206",
+  "materia": "Economia",
+  "assunto": "Juro real (Fisher)",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Taxa nominal de 12% e inflação de 5% implicam juro real exato de aproximadamente:",
+  "alternativas": [
+   "4,00 %",
+   "6,67 %",
+   "10,00 %",
+   "5,34 %",
+   "8,00 %"
+  ],
+  "correta": 1,
+  "explicacao": "(1,12/1,05−1)×100≈6,67%.",
+  "imagem": "imagens/FIS-q31206.png"
+ },
+ {
+  "id": "q31207",
+  "materia": "Economia",
+  "assunto": "Juro real (Fisher)",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Taxa nominal de 10% e inflação de 4% implicam juro real exato de aproximadamente:",
+  "alternativas": [
+   "8,65 %",
+   "4,62 %",
+   "3,46 %",
+   "5,77 %",
+   "6,92 %"
+  ],
+  "correta": 3,
+  "explicacao": "(1,10/1,04−1)×100≈5,77%.",
+  "imagem": "imagens/FIS-q31207.png"
+ },
+ {
+  "id": "q31208",
+  "materia": "Economia",
+  "assunto": "Juro real (Fisher)",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Taxa nominal de 15% e inflação de 8% implicam juro real exato de aproximadamente:",
+  "alternativas": [
+   "3,89 %",
+   "5,18 %",
+   "9,72 %",
+   "7,78 %",
+   "6,48 %"
+  ],
+  "correta": 4,
+  "explicacao": "(1,15/1,08−1)×100≈6,48%."
+ },
+ {
+  "id": "q31209",
+  "materia": "Economia",
+  "assunto": "Juro real (Fisher)",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Taxa nominal de 8% e inflação de 3% implicam juro real exato de aproximadamente:",
+  "alternativas": [
+   "7,27 %",
+   "2,91 %",
+   "5,82 %",
+   "3,88 %",
+   "4,85 %"
+  ],
+  "correta": 4,
+  "explicacao": "(1,08/1,03−1)×100≈4,85%.",
+  "imagem": "imagens/FIS-q31209.png"
+ },
+ {
+  "id": "q31210",
+  "materia": "Economia",
+  "assunto": "Juro real (Fisher)",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Taxa nominal de 20% e inflação de 12% implicam juro real exato de aproximadamente:",
+  "alternativas": [
+   "10,71 %",
+   "8,57 %",
+   "4,28 %",
+   "5,71 %",
+   "7,14 %"
+  ],
+  "correta": 4,
+  "explicacao": "(1,20/1,12−1)×100≈7,14%.",
+  "imagem": "imagens/FIS-q31210.png"
+ },
+ {
+  "id": "q31211",
+  "materia": "Economia",
+  "assunto": "Valor futuro",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "R$ 1.000 aplicados a 10% ao ano por 2 ano(s), juros compostos, resultam em:",
+  "alternativas": [
+   "726,00 reais",
+   "1.815,00 reais",
+   "1.452,00 reais",
+   "968,00 reais",
+   "1.210,00 reais"
+  ],
+  "correta": 4,
+  "explicacao": "1000×(1+10%)^2=1.210,00."
+ },
+ {
+  "id": "q31212",
+  "materia": "Economia",
+  "assunto": "Valor futuro",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "R$ 500 aplicados a 20% ao ano por 1 ano(s), juros compostos, resultam em:",
+  "alternativas": [
+   "600,00 reais",
+   "720,00 reais",
+   "360,00 reais",
+   "480,00 reais",
+   "900,00 reais"
+  ],
+  "correta": 0,
+  "explicacao": "500×(1+20%)^1=600,00.",
+  "imagem": "imagens/FIS-q31212.png"
+ },
+ {
+  "id": "q31213",
+  "materia": "Economia",
+  "assunto": "Valor futuro",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "R$ 2.000 aplicados a 5% ao ano por 3 ano(s), juros compostos, resultam em:",
+  "alternativas": [
+   "2.315,25 reais",
+   "1.389,15 reais",
+   "3.472,88 reais",
+   "2.778,30 reais",
+   "1.852,20 reais"
+  ],
+  "correta": 0,
+  "explicacao": "2000×(1+5%)^3=2.315,25.",
+  "imagem": "imagens/FIS-q31213.png"
+ },
+ {
+  "id": "q31214",
+  "materia": "Economia",
+  "assunto": "Valor futuro",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "R$ 800 aplicados a 25% ao ano por 2 ano(s), juros compostos, resultam em:",
+  "alternativas": [
+   "750,00 reais",
+   "1.000,00 reais",
+   "1.500,00 reais",
+   "1.250,00 reais",
+   "1.875,00 reais"
+  ],
+  "correta": 3,
+  "explicacao": "800×(1+25%)^2=1.250,00."
+ },
+ {
+  "id": "q31215",
+  "materia": "Economia",
+  "assunto": "Valor futuro",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "R$ 1.500 aplicados a 10% ao ano por 1 ano(s), juros compostos, resultam em:",
+  "alternativas": [
+   "1.980,00 reais",
+   "1.320,00 reais",
+   "1.650,00 reais",
+   "2.475,00 reais",
+   "990,00 reais"
+  ],
+  "correta": 2,
+  "explicacao": "1500×(1+10%)^1=1.650,00.",
+  "imagem": "imagens/FIS-q31215.png"
+ },
+ {
+  "id": "q31216",
+  "materia": "Economia",
+  "assunto": "Taxa de desemprego",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Desocupados de 9 milhões e força de trabalho de 100 milhões: a taxa de desocupação é:",
+  "alternativas": [
+   "5,4 %",
+   "7,2 %",
+   "10,8 %",
+   "13,5 %",
+   "9,0 %"
+  ],
+  "correta": 4,
+  "explicacao": "9/100×100=9,0%.",
+  "imagem": "imagens/FIS-q31216.png"
+ },
+ {
+  "id": "q31217",
+  "materia": "Economia",
+  "assunto": "Taxa de desemprego",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Desocupados de 12 milhões e força de trabalho de 120 milhões: a taxa de desocupação é:",
+  "alternativas": [
+   "10,0 %",
+   "15,0 %",
+   "12,0 %",
+   "6,0 %",
+   "8,0 %"
+  ],
+  "correta": 0,
+  "explicacao": "12/120×100=10,0%."
+ },
+ {
+  "id": "q31218",
+  "materia": "Economia",
+  "assunto": "Taxa de desemprego",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Desocupados de 7 milhões e força de trabalho de 70 milhões: a taxa de desocupação é:",
+  "alternativas": [
+   "15,0 %",
+   "10,0 %",
+   "8,0 %",
+   "12,0 %",
+   "6,0 %"
+  ],
+  "correta": 1,
+  "explicacao": "7/70×100=10,0%.",
+  "imagem": "imagens/FIS-q31218.png"
+ },
+ {
+  "id": "q31219",
+  "materia": "Economia",
+  "assunto": "Taxa de desemprego",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Desocupados de 15 milhões e força de trabalho de 150 milhões: a taxa de desocupação é:",
+  "alternativas": [
+   "6,0 %",
+   "15,0 %",
+   "10,0 %",
+   "12,0 %",
+   "8,0 %"
+  ],
+  "correta": 2,
+  "explicacao": "15/150×100=10,0%.",
+  "imagem": "imagens/FIS-q31219.png"
+ },
+ {
+  "id": "q31220",
+  "materia": "Economia",
+  "assunto": "Taxa de desemprego",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Desocupados de 8 milhões e força de trabalho de 80 milhões: a taxa de desocupação é:",
+  "alternativas": [
+   "10,0 %",
+   "15,0 %",
+   "8,0 %",
+   "12,0 %",
+   "6,0 %"
+  ],
+  "correta": 0,
+  "explicacao": "8/80×100=10,0%."
+ },
+ {
+  "id": "q31221",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Estatística descritiva",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A mediana é preferível à média como medida de centro quando há:",
+  "alternativas": [
+   "variáveis nominais",
+   "valores extremos (outliers) que distorcem a média",
+   "desvio-padrão zero",
+   "distribuição simétrica sem extremos",
+   "amostra grande apenas"
+  ],
+  "correta": 1,
+  "explicacao": "Mediana é robusta a outliers."
+ },
+ {
+  "id": "q31222",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Probabilidade",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Dois eventos independentes A e B satisfazem:",
+  "alternativas": [
+   "P(A∩B) = P(A)·P(B)",
+   "P(A∩B)=P(A)+P(B)",
+   "P(A)=P(B)",
+   "P(A|B)=0",
+   "P(A∪B)=1 sempre"
+  ],
+  "correta": 0,
+  "explicacao": "Definição de independência."
+ },
+ {
+  "id": "q31223",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Inferência",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Erro tipo I em teste de hipótese é:",
+  "alternativas": [
+   "aceitar H1 falsa",
+   "usar teste bilateral",
+   "não rejeitar H0 falsa",
+   "rejeitar H0 verdadeira",
+   "errar o tamanho da amostra"
+  ],
+  "correta": 3,
+  "explicacao": "Nível de significância α controla o tipo I."
+ },
+ {
+  "id": "q31224",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Inferência",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Intervalo de confiança de 95% significa, na interpretação frequentista, que:",
+  "alternativas": [
+   "o erro-padrão é 5%",
+   "há 95% de chance de o parâmetro estar neste intervalo fixo",
+   "H0 é verdadeira com 95%",
+   "95% dos intervalos construídos assim contêm o parâmetro verdadeiro",
+   "a média amostral é o parâmetro"
+  ],
+  "correta": 3,
+  "explicacao": "Cobertura do procedimento em repetições."
+ },
+ {
+  "id": "q31225",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Econometria",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "No MQO, o estimador é não viesado sob, entre outras hipóteses:",
+  "alternativas": [
+   "exogeneidade: E(u|X)=0",
+   "heterocedasticidade",
+   "autocorrelação",
+   "multicolinearidade perfeita",
+   "variável omitida correlacionada"
+  ],
+  "correta": 0,
+  "explicacao": "Gauss-Markov: MQO é MELNV sob hipóteses clássicas."
+ },
+ {
+  "id": "q31226",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Econometria",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Heterocedasticidade, sem correção, afeta principalmente:",
+  "alternativas": [
+   "a média amostral",
+   "erros-padrão e testes t/F, não a consistência do MQO",
+   "a exogeneidade",
+   "o sinal dos coeficientes sempre",
+   "o R² para zero"
+  ],
+  "correta": 1,
+  "explicacao": "Usar erros-padrão robustos (White)."
+ },
+ {
+  "id": "q31227",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Econometria",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Multicolinearidade elevada entre regressores tende a:",
+  "alternativas": [
+   "inflar variâncias dos coeficientes e dificultar significância individual",
+   "eliminar resíduos",
+   "viesar coeficientes",
+   "tornar MQO inconsistente",
+   "zerar o R²"
+  ],
+  "correta": 0,
+  "explicacao": "Estimativas conjuntas podem seguir boas."
+ },
+ {
+  "id": "q31228",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Séries temporais",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Série estacionária tem, ao longo do tempo:",
+  "alternativas": [
+   "variância explosiva",
+   "tendência determinística crescente",
+   "média e variância constantes e autocovariância só dependente da defasagem",
+   "raiz unitária",
+   "sazonalidade obrigatória"
+  ],
+  "correta": 2,
+  "explicacao": "Estacionariedade fraca."
+ },
+ {
+  "id": "q31229",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Dívida pública",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Título prefixado do Tesouro (LTN) remunera o investidor com:",
+  "alternativas": [
+   "taxa definida na compra, pago o valor de face no vencimento",
+   "IPCA + juro real",
+   "variação cambial",
+   "TR + 6%",
+   "Selic diária"
+  ],
+  "correta": 0,
+  "explicacao": "LTN: desconto sobre valor nominal."
+ },
+ {
+  "id": "q31230",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Dívida pública",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "NTN-B remunera:",
+  "alternativas": [
+   "apenas Selic",
+   "câmbio mais cupom",
+   "prefixado puro",
+   "IPCA mais taxa de juro real pactuada",
+   "IGP-M apenas"
+  ],
+  "correta": 3,
+  "explicacao": "Título indexado à inflação (IPCA)."
+ },
+ {
+  "id": "q31231",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Média aritmética",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A média dos valores 2, 4, 6, 8, 10 é:",
+  "alternativas": [
+   "7,20 ",
+   "3,60 ",
+   "6,00 ",
+   "4,80 ",
+   "9,00 "
+  ],
+  "correta": 2,
+  "explicacao": "Soma 30/5=6,00.",
+  "imagem": "imagens/FIS-q31231.png"
+ },
+ {
+  "id": "q31232",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Média aritmética",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A média dos valores 5, 5, 10, 15, 20 é:",
+  "alternativas": [
+   "13,20 ",
+   "8,80 ",
+   "11,00 ",
+   "16,50 ",
+   "6,60 "
+  ],
+  "correta": 2,
+  "explicacao": "Soma 55/5=11,00."
+ },
+ {
+  "id": "q31233",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Média aritmética",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A média dos valores 3, 7, 7, 9, 14 é:",
+  "alternativas": [
+   "12,00 ",
+   "6,40 ",
+   "4,80 ",
+   "9,60 ",
+   "8,00 "
+  ],
+  "correta": 4,
+  "explicacao": "Soma 40/5=8,00.",
+  "imagem": "imagens/FIS-q31233.png"
+ },
+ {
+  "id": "q31234",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Média aritmética",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A média dos valores 10, 20, 30, 40 é:",
+  "alternativas": [
+   "15,00 ",
+   "20,00 ",
+   "37,50 ",
+   "30,00 ",
+   "25,00 "
+  ],
+  "correta": 4,
+  "explicacao": "Soma 100/4=25,00."
+ },
+ {
+  "id": "q31235",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Mediana",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A mediana dos valores 1, 3, 5, 7, 100 é:",
+  "alternativas": [
+   "5,0 ",
+   "7,5 ",
+   "6,0 ",
+   "4,0 ",
+   "3,0 "
+  ],
+  "correta": 0,
+  "explicacao": "Valor central da série ordenada: 5,0.",
+  "imagem": "imagens/FIS-q31235.png"
+ },
+ {
+  "id": "q31236",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Mediana",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A mediana dos valores 2, 4, 4, 6, 8 é:",
+  "alternativas": [
+   "2,4 ",
+   "4,8 ",
+   "3,2 ",
+   "4,0 ",
+   "6,0 "
+  ],
+  "correta": 3,
+  "explicacao": "Valor central da série ordenada: 4,0."
+ },
+ {
+  "id": "q31237",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Mediana",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A mediana dos valores 10, 15, 20, 25, 30 é:",
+  "alternativas": [
+   "24,0 ",
+   "12,0 ",
+   "30,0 ",
+   "16,0 ",
+   "20,0 "
+  ],
+  "correta": 4,
+  "explicacao": "Valor central da série ordenada: 20,0.",
+  "imagem": "imagens/FIS-q31237.png"
+ },
+ {
+  "id": "q31238",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Mediana",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A mediana dos valores 3, 6, 9, 12 é:",
+  "alternativas": [
+   "9,0 ",
+   "6,0 ",
+   "11,2 ",
+   "4,5 ",
+   "7,5 "
+  ],
+  "correta": 4,
+  "explicacao": "Valor central da série ordenada: 7,5."
+ },
+ {
+  "id": "q31239",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Variância populacional",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A variância populacional dos valores 2, 4, 6, 8 é:",
+  "alternativas": [
+   "7,50 ",
+   "6,00 ",
+   "3,00 ",
+   "4,00 ",
+   "5,00 "
+  ],
+  "correta": 4,
+  "explicacao": "Média dos quadrados dos desvios = 5,00."
+ },
+ {
+  "id": "q31240",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Variância populacional",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A variância populacional dos valores 5, 10, 15, 20 é:",
+  "alternativas": [
+   "25,00 ",
+   "46,88 ",
+   "31,25 ",
+   "18,75 ",
+   "37,50 "
+  ],
+  "correta": 2,
+  "explicacao": "Média dos quadrados dos desvios = 31,25.",
+  "imagem": "imagens/FIS-q31240.png"
+ },
+ {
+  "id": "q31241",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Variância populacional",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "A variância populacional dos valores 1, 3, 5, 7 é:",
+  "alternativas": [
+   "6,00 ",
+   "4,00 ",
+   "5,00 ",
+   "3,00 ",
+   "7,50 "
+  ],
+  "correta": 2,
+  "explicacao": "Média dos quadrados dos desvios = 5,00."
+ },
+ {
+  "id": "q31242",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Probabilidade – independência",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Eventos independentes com P(A)=0,50 e P(B)=0,40: P(A∩B) é:",
+  "alternativas": [
+   "0,300 ",
+   "0,200 ",
+   "0,120 ",
+   "0,160 ",
+   "0,240 "
+  ],
+  "correta": 1,
+  "explicacao": "0,50×0,40=0,200.",
+  "imagem": "imagens/FIS-q31242.png"
+ },
+ {
+  "id": "q31243",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Probabilidade – independência",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Eventos independentes com P(A)=0,30 e P(B)=0,20: P(A∩B) é:",
+  "alternativas": [
+   "0,048 ",
+   "0,060 ",
+   "0,090 ",
+   "0,072 ",
+   "0,036 "
+  ],
+  "correta": 1,
+  "explicacao": "0,30×0,20=0,060."
+ },
+ {
+  "id": "q31244",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Probabilidade – independência",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Eventos independentes com P(A)=0,60 e P(B)=0,50: P(A∩B) é:",
+  "alternativas": [
+   "0,240 ",
+   "0,450 ",
+   "0,300 ",
+   "0,180 ",
+   "0,360 "
+  ],
+  "correta": 2,
+  "explicacao": "0,60×0,50=0,300.",
+  "imagem": "imagens/FIS-q31244.png"
+ },
+ {
+  "id": "q31245",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Distribuição binomial",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Em 100 ensaios independentes com sucesso de probabilidade 0,50, o número esperado de sucessos é:",
+  "alternativas": [
+   "75,0 sucessos",
+   "40,0 sucessos",
+   "30,0 sucessos",
+   "60,0 sucessos",
+   "50,0 sucessos"
+  ],
+  "correta": 4,
+  "explicacao": "E=np=100×0,50=50,0."
+ },
+ {
+  "id": "q31246",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Distribuição binomial",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Em 400 ensaios independentes com sucesso de probabilidade 0,50, o número esperado de sucessos é:",
+  "alternativas": [
+   "200,0 sucessos",
+   "240,0 sucessos",
+   "120,0 sucessos",
+   "160,0 sucessos",
+   "300,0 sucessos"
+  ],
+  "correta": 0,
+  "explicacao": "E=np=400×0,50=200,0."
+ },
+ {
+  "id": "q31247",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Distribuição binomial",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Em 100 ensaios independentes com sucesso de probabilidade 0,20, o número esperado de sucessos é:",
+  "alternativas": [
+   "30,0 sucessos",
+   "16,0 sucessos",
+   "20,0 sucessos",
+   "12,0 sucessos",
+   "24,0 sucessos"
+  ],
+  "correta": 2,
+  "explicacao": "E=np=100×0,20=20,0.",
+  "imagem": "imagens/FIS-q31247.png"
+ },
+ {
+  "id": "q31248",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Distribuição binomial",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Em 900 ensaios independentes com sucesso de probabilidade 0,30, o número esperado de sucessos é:",
+  "alternativas": [
+   "162,0 sucessos",
+   "324,0 sucessos",
+   "216,0 sucessos",
+   "405,0 sucessos",
+   "270,0 sucessos"
+  ],
+  "correta": 4,
+  "explicacao": "E=np=900×0,30=270,0."
+ },
+ {
+  "id": "q31249",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Regressão linear",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Numa regressão Y=α+0,8X, um aumento de 10 unidades em X eleva Y, em média, em:",
+  "alternativas": [
+   "12,0 unidades",
+   "8,0 unidades",
+   "6,4 unidades",
+   "9,6 unidades",
+   "4,8 unidades"
+  ],
+  "correta": 1,
+  "explicacao": "ΔY=βΔX=0,8×10=8,0.",
+  "imagem": "imagens/FIS-q31249.png"
+ },
+ {
+  "id": "q31250",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Regressão linear",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Numa regressão Y=α+1,5X, um aumento de 4 unidades em X eleva Y, em média, em:",
+  "alternativas": [
+   "3,6 unidades",
+   "9,0 unidades",
+   "4,8 unidades",
+   "7,2 unidades",
+   "6,0 unidades"
+  ],
+  "correta": 4,
+  "explicacao": "ΔY=βΔX=1,5×4=6,0."
+ },
+ {
+  "id": "q31251",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Regressão linear",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Numa regressão Y=α+0,5X, um aumento de 20 unidades em X eleva Y, em média, em:",
+  "alternativas": [
+   "15,0 unidades",
+   "12,0 unidades",
+   "6,0 unidades",
+   "8,0 unidades",
+   "10,0 unidades"
+  ],
+  "correta": 4,
+  "explicacao": "ΔY=βΔX=0,5×20=10,0.",
+  "imagem": "imagens/FIS-q31251.png"
+ },
+ {
+  "id": "q31252",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Regressão linear",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Numa regressão Y=α+2,0X, um aumento de 3 unidades em X eleva Y, em média, em:",
+  "alternativas": [
+   "7,2 unidades",
+   "4,8 unidades",
+   "6,0 unidades",
+   "3,6 unidades",
+   "9,0 unidades"
+  ],
+  "correta": 2,
+  "explicacao": "ΔY=βΔX=2,0×3=6,0."
+ },
+ {
+  "id": "q31253",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Preço de título prefixado",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Título com valor de face de R$ 1.000, vencimento em 1 ano(s) e taxa de 10% a.a. tem preço de aproximadamente:",
+  "alternativas": [
+   "909,09 reais",
+   "1.363,63 reais",
+   "727,27 reais",
+   "545,45 reais",
+   "1.090,91 reais"
+  ],
+  "correta": 0,
+  "explicacao": "1000/(1+10%)^1=909,09."
+ },
+ {
+  "id": "q31254",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Preço de título prefixado",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Título com valor de face de R$ 1.000, vencimento em 2 ano(s) e taxa de 20% a.a. tem preço de aproximadamente:",
+  "alternativas": [
+   "833,33 reais",
+   "694,44 reais",
+   "555,55 reais",
+   "416,66 reais",
+   "1.041,66 reais"
+  ],
+  "correta": 1,
+  "explicacao": "1000/(1+20%)^2=694,44.",
+  "imagem": "imagens/FIS-q31254.png"
+ },
+ {
+  "id": "q31255",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Preço de título prefixado",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Título com valor de face de R$ 500, vencimento em 2 ano(s) e taxa de 10% a.a. tem preço de aproximadamente:",
+  "alternativas": [
+   "330,58 reais",
+   "495,86 reais",
+   "247,93 reais",
+   "413,22 reais",
+   "619,83 reais"
+  ],
+  "correta": 3,
+  "explicacao": "500/(1+10%)^2=413,22."
+ },
+ {
+  "id": "q31256",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Preço de título prefixado",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Título com valor de face de R$ 2.000, vencimento em 1 ano(s) e taxa de 5% a.a. tem preço de aproximadamente:",
+  "alternativas": [
+   "1.523,81 reais",
+   "1.904,76 reais",
+   "1.142,86 reais",
+   "2.857,14 reais",
+   "2.285,71 reais"
+  ],
+  "correta": 1,
+  "explicacao": "2000/(1+5%)^1=1.904,76.",
+  "imagem": "imagens/FIS-q31256.png"
+ },
+ {
+  "id": "q31257",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Dívida/PIB",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Dívida bruta de R$ 4.500 bilhões e PIB de R$ 9.000 bilhões: a razão dívida/PIB é:",
+  "alternativas": [
+   "30,0 %",
+   "50,0 %",
+   "60,0 %",
+   "40,0 %",
+   "75,0 %"
+  ],
+  "correta": 1,
+  "explicacao": "4500/9000×100=50,0%."
+ },
+ {
+  "id": "q31258",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Dívida/PIB",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Dívida bruta de R$ 3.600 bilhões e PIB de R$ 6.000 bilhões: a razão dívida/PIB é:",
+  "alternativas": [
+   "60,0 %",
+   "48,0 %",
+   "36,0 %",
+   "90,0 %",
+   "72,0 %"
+  ],
+  "correta": 0,
+  "explicacao": "3600/6000×100=60,0%.",
+  "imagem": "imagens/FIS-q31258.png"
+ },
+ {
+  "id": "q31259",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Dívida/PIB",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Dívida bruta de R$ 5.600 bilhões e PIB de R$ 8.000 bilhões: a razão dívida/PIB é:",
+  "alternativas": [
+   "84,0 %",
+   "42,0 %",
+   "70,0 %",
+   "56,0 %",
+   "105,0 %"
+  ],
+  "correta": 2,
+  "explicacao": "5600/8000×100=70,0%."
+ },
+ {
+  "id": "q31260",
+  "materia": "Estatística, Econometria e Dívida Pública",
+  "assunto": "Dívida/PIB",
+  "concursos": [
+   "stn"
+  ],
+  "enunciado": "Dívida bruta de R$ 2.940 bilhões e PIB de R$ 7.000 bilhões: a razão dívida/PIB é:",
+  "alternativas": [
+   "63,0 %",
+   "25,2 %",
+   "42,0 %",
+   "33,6 %",
+   "50,4 %"
+  ],
+  "correta": 2,
+  "explicacao": "2940/7000×100=42,0%."
+ }
+]

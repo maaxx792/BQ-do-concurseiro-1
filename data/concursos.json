@@ -141,31 +141,46 @@
     "id": "rfb",
     "nome": "RFB - Receita Federal do Brasil",
     "banca": "RFB",
-    "arquivo": "questoes/rfb.json"
+    "arquivo": "questoes/rfb.json",
+    "compartilhados": [
+      "questoes/comum-fiscal.json"
+    ]
   },
   {
     "id": "tcu",
     "nome": "TCU - Tribunal de Contas da União",
     "banca": "TCU",
-    "arquivo": "questoes/tcu.json"
+    "arquivo": "questoes/tcu.json",
+    "compartilhados": [
+      "questoes/comum-fiscal.json"
+    ]
   },
   {
     "id": "cgu",
     "nome": "CGU - Controladoria-Geral da União",
     "banca": "CGU",
-    "arquivo": "questoes/cgu.json"
+    "arquivo": "questoes/cgu.json",
+    "compartilhados": [
+      "questoes/comum-fiscal.json"
+    ]
   },
   {
     "id": "stn",
     "nome": "STN - Secretaria do Tesouro Nacional",
     "banca": "STN",
-    "arquivo": "questoes/stn.json"
+    "arquivo": "questoes/stn.json",
+    "compartilhados": [
+      "questoes/comum-fiscal.json"
+    ]
   },
   {
     "id": "aft",
     "nome": "AFT - Auditor-Fiscal do Trabalho",
     "banca": "AFT",
-    "arquivo": "questoes/aft.json"
+    "arquivo": "questoes/aft.json",
+    "compartilhados": [
+      "questoes/comum-fiscal.json"
+    ]
   },
   {
     "id": "stf",

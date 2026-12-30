@@ -16,5 +16,11 @@
     "nome": "ESA - Área Geral, Saúde e Música",
     "banca": "ESA",
     "arquivo": "questoes/esa.json"
+  },
+  {
+    "id": "eam",
+    "nome": "EAM - Aprendizes-Marinheiros",
+    "banca": "Marinha (SSPM)",
+    "arquivo": "questoes/eam.json"
   }
 ]

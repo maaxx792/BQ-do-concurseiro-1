@@ -1,1 +1,4769 @@
-[]
+[
+ {
+  "id": "q41601",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Natureza jurídica",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Segundo o Estatuto Geral das Guardas Municipais, as guardas municipais são instituições de caráter:",
+  "alternativas": [
+   "civil",
+   "militar",
+   "policial militar",
+   "judiciário",
+   "privado"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 2º da Lei 13.022/2014 define as guardas municipais como instituições de caráter civil.",
+  "imagem": "imagens/POL-q41601.png"
+ },
+ {
+  "id": "q41602",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Natureza jurídica",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A Lei nº 13.022/2014 dispõe sobre:",
+  "alternativas": [
+   "o Estatuto da Criança e do Adolescente",
+   "a Lei de Drogas",
+   "o Estatuto Geral das Guardas Municipais",
+   "o Código Penal Militar",
+   "o Código de Trânsito Brasileiro"
+  ],
+  "correta": 2,
+  "explicacao": "A Lei 13.022/2014 institui normas gerais para as guardas municipais."
+ },
+ {
+  "id": "q41603",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competência geral",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Nos termos do art. 4º da Lei 13.022/2014, a competência geral das guardas municipais é a proteção:",
+  "alternativas": [
+   "das rodovias federais",
+   "do patrimônio da União em todo o país",
+   "das fronteiras nacionais",
+   "de bens, serviços e instalações do Município",
+   "do sistema prisional estadual"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 4º atribui às guardas a proteção de bens, serviços e instalações municipais."
+ },
+ {
+  "id": "q41604",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Criação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A guarda municipal é criada por:",
+  "alternativas": [
+   "resolução da câmara de vereadores sem lei",
+   "lei municipal",
+   "decreto do governador",
+   "portaria do Ministério da Justiça",
+   "lei federal específica para cada cidade"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 6º prevê criação por lei municipal, observadas as normas gerais federais.",
+  "imagem": "imagens/POL-q41604.png"
+ },
+ {
+  "id": "q41605",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Efetivo máximo",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em município com até 50 mil habitantes, o efetivo da guarda municipal não pode superar:",
+  "alternativas": [
+   "0,2% da população",
+   "1% da população",
+   "2% da população",
+   "0,4% da população",
+   "5% da população"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 9º, I, fixa o limite de 0,4% para municípios de até 50 mil habitantes."
+ },
+ {
+  "id": "q41606",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Efetivo máximo",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em município com população entre 50 mil e 500 mil habitantes, o teto do efetivo da guarda é de:",
+  "alternativas": [
+   "0,4% da população",
+   "0,8% da população",
+   "1,5% da população",
+   "0,3% da população",
+   "0,1% da população"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 9º, II, fixa 0,3% nessa faixa populacional."
+ },
+ {
+  "id": "q41607",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Efetivo máximo",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em município com mais de 500 mil habitantes, o efetivo da guarda municipal não pode exceder:",
+  "alternativas": [
+   "0,6% da população",
+   "1% da população",
+   "0,3% da população",
+   "0,4% da população",
+   "0,2% da população"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 9º, III, fixa o limite de 0,2% para municípios acima de 500 mil habitantes.",
+  "imagem": "imagens/POL-q41607.png"
+ },
+ {
+  "id": "q41608",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A escolaridade mínima exigida para investidura em cargo de guarda municipal é:",
+  "alternativas": [
+   "pós-graduação",
+   "nível médio completo",
+   "ensino fundamental incompleto",
+   "ensino fundamental completo",
+   "nível superior completo"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 10, IV, exige nível médio completo."
+ },
+ {
+  "id": "q41609",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A idade mínima para investidura no cargo de guarda municipal é de:",
+  "alternativas": [
+   "18 anos",
+   "16 anos",
+   "17 anos",
+   "21 anos",
+   "25 anos"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 10, V, exige idade mínima de 18 anos."
+ },
+ {
+  "id": "q41610",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Formação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A formação específica dos guardas municipais deve observar:",
+  "alternativas": [
+   "o currículo das academias militares estaduais",
+   "nenhuma diretriz nacional",
+   "somente cursos privados de vigilância",
+   "apenas o regimento interno de cada prefeitura",
+   "a matriz curricular nacional para formação em segurança pública"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 10, § 2º, remete à matriz curricular nacional de formação em segurança pública.",
+  "imagem": "imagens/POL-q41610.png"
+ },
+ {
+  "id": "q41611",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Controle interno",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Os órgãos de controle interno e externo das guardas municipais previstos na Lei 13.022/2014 são, respectivamente:",
+  "alternativas": [
+   "corregedoria e ouvidoria",
+   "delegacia e ouvidoria",
+   "câmara municipal e corregedoria",
+   "ouvidoria e corregedoria",
+   "tribunal de contas e corregedoria"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 7º prevê corregedoria (controle interno) e ouvidoria (controle externo)."
+ },
+ {
+  "id": "q41612",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Porte de arma",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "O porte de arma de fogo pelos guardas municipais observa as condições previstas:",
+  "alternativas": [
+   "na Lei nº 10.826/2003 (Estatuto do Desarmamento)",
+   "em resolução do conselho tutelar",
+   "em decreto de cada prefeito, sem lei federal",
+   "no Código de Trânsito Brasileiro",
+   "na Lei Maria da Penha"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 14 da Lei 13.022/2014 remete às condições do Estatuto do Desarmamento."
+ },
+ {
+  "id": "q41613",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Código de conduta",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Quanto à conduta funcional, a Lei 13.022/2014 determina que as guardas municipais tenham:",
+  "alternativas": [
+   "código de conduta próprio, aprovado por lei municipal",
+   "apenas regras verbais do comandante",
+   "o código disciplinar das Forças Armadas",
+   "nenhuma norma de conduta",
+   "regulamento editado por empresa privada"
+  ],
+  "correta": 0,
+  "explicacao": "O estatuto prevê código de conduta próprio aprovado por lei municipal.",
+  "imagem": "imagens/POL-q41613.png"
+ },
+ {
+  "id": "q41614",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Entre os princípios mínimos de atuação das guardas municipais está:",
+  "alternativas": [
+   "a abordagem sem identificação",
+   "o uso progressivo da força",
+   "o sigilo absoluto das ações",
+   "a atuação apenas repressiva",
+   "o uso imediato da força máxima"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 3º, V, consagra o uso progressivo da força."
+ },
+ {
+  "id": "q41615",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "O patrulhamento preventivo é, na Lei 13.022/2014:",
+  "alternativas": [
+   "atividade apenas em grandes eventos",
+   "função exercida só por empresas privadas",
+   "atividade vedada às guardas",
+   "tarefa exclusiva da polícia federal",
+   "um princípio mínimo de atuação das guardas"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 3º, III, lista o patrulhamento preventivo como princípio de atuação."
+ },
+ {
+  "id": "q41616",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A proteção dos direitos humanos fundamentais, do exercício da cidadania e das liberdades públicas é:",
+  "alternativas": [
+   "matéria proibida no serviço municipal",
+   "princípio de atuação das guardas municipais",
+   "objetivo estranho à guarda municipal",
+   "tarefa exclusiva do Judiciário",
+   "princípio apenas das polícias militares"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 3º, I, traz essa proteção como princípio mínimo de atuação.",
+  "imagem": "imagens/POL-q41616.png"
+ },
+ {
+  "id": "q41617",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Preservação da vida, redução do sofrimento e diminuição das perdas constituem:",
+  "alternativas": [
+   "meta facultativa sem previsão legal",
+   "princípio de atuação previsto no art. 3º",
+   "atribuição exclusiva do corpo de bombeiros",
+   "regra apenas para agentes de trânsito",
+   "princípio revogado em 2019"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 3º, II, prevê esse princípio expressamente."
+ },
+ {
+  "id": "q41618",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Provimento de cargos",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Os cargos das guardas municipais são providos por:",
+  "alternativas": [
+   "eleição popular",
+   "sorteio entre moradores",
+   "contratação temporária permanente",
+   "indicação livre do prefeito",
+   "concurso público"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 10 exige concurso público para provimento dos cargos."
+ },
+ {
+  "id": "q41619",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "É requisito para investidura no cargo de guarda municipal:",
+  "alternativas": [
+   "ter servido às Forças Armadas",
+   "possuir carteira de habilitação categoria E",
+   "residir há 10 anos no município",
+   "possuir diploma de direito",
+   "nacionalidade brasileira"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 10, I, exige nacionalidade brasileira.",
+  "imagem": "imagens/POL-q41619.png"
+ },
+ {
+  "id": "q41620",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A aptidão exigida do candidato a guarda municipal abrange os aspectos:",
+  "alternativas": [
+   "político-partidário",
+   "apenas físico",
+   "apenas psicológico",
+   "físico, mental e psicológico",
+   "financeiro e patrimonial"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 10, VI, exige aptidão física, mental e psicológica."
+ },
+ {
+  "id": "q41621",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A idoneidade moral do candidato a guarda municipal é apurada por meio de:",
+  "alternativas": [
+   "declaração verbal do candidato",
+   "avaliação de vizinhos apenas",
+   "investigação social e certidões expedidas pelos órgãos competentes",
+   "exame de títulos acadêmicos",
+   "teste de aptidão física"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 10, VII, prevê investigação social e certidões para apurar a idoneidade moral."
+ },
+ {
+  "id": "q41622",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Natureza jurídica",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "As guardas municipais são instituições uniformizadas e armadas:",
+  "alternativas": [
+   "somente em municípios capitais",
+   "apenas durante eleições",
+   "sem qualquer previsão legal",
+   "a critério de cada agente",
+   "conforme previsto em lei"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 2º prevê guardas uniformizadas e armadas conforme previsto em lei.",
+  "imagem": "imagens/POL-q41622.png"
+ },
+ {
+  "id": "q41623",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Natureza jurídica",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A incumbência das guardas municipais, ressalvadas as competências da União, dos Estados e do Distrito Federal, é:",
+  "alternativas": [
+   "a proteção municipal preventiva",
+   "o policiamento rodoviário federal",
+   "a guarda de fronteiras",
+   "a defesa nacional",
+   "a polícia judiciária estadual"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 2º define a proteção municipal preventiva como incumbência das guardas."
+ },
+ {
+  "id": "q41624",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Cooperação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A atuação conjunta da guarda municipal com órgãos de segurança pública de outros entes pode ocorrer mediante:",
+  "alternativas": [
+   "convênio",
+   "sorteio entre municípios",
+   "ordem verbal de qualquer autoridade",
+   "decisão isolada de cada guarda",
+   "autorização de empresa privada"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 16 admite cooperação mediante convênio com órgãos de segurança pública."
+ },
+ {
+  "id": "q41625",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Uniforme e símbolos",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Quanto à identidade visual, as guardas municipais devem utilizar:",
+  "alternativas": [
+   "uniforme idêntico ao da polícia militar estadual",
+   "roupa civil sem identificação",
+   "uniformes e equipamentos padronizados, com brasão e símbolos próprios",
+   "uniforme das Forças Armadas",
+   "nenhum padrão visual"
+  ],
+  "correta": 2,
+  "explicacao": "O estatuto prevê padronização de uniformes e equipamentos, com brasão e símbolos próprios.",
+  "imagem": "imagens/POL-q41625.png"
+ },
+ {
+  "id": "q41626",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Hierarquia e disciplina",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A organização das guardas municipais deve respeitar os fundamentos de:",
+  "alternativas": [
+   "eleição de comandantes por voto popular",
+   "subordinação direta ao Judiciário",
+   "hierarquia e disciplina",
+   "gestão por empresa terceirizada",
+   "autonomia total de cada agente"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 11 estrutura as guardas com base em hierarquia e disciplina."
+ },
+ {
+  "id": "q41627",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Ouvidoria",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Receber reclamações, denúncias, elogios e sugestões da população sobre a guarda é função típica da:",
+  "alternativas": [
+   "câmara municipal",
+   "secretaria de fazenda",
+   "corregedoria",
+   "delegacia de polícia",
+   "ouvidoria"
+  ],
+  "correta": 4,
+  "explicacao": "A ouvidoria exerce o controle externo e recebe manifestações da população."
+ },
+ {
+  "id": "q41628",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Corregedoria",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Apurar infrações disciplinares cometidas por guardas municipais é atribuição típica da:",
+  "alternativas": [
+   "corregedoria",
+   "secretaria de educação",
+   "ouvidoria",
+   "defensoria pública",
+   "promotoria de justiça eleitoral"
+  ],
+  "correta": 0,
+  "explicacao": "A corregedoria é o órgão de controle interno que apura infrações disciplinares.",
+  "imagem": "imagens/POL-q41628.png"
+ },
+ {
+  "id": "q41629",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Vigência",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A Lei nº 13.022/2014 entrou em vigor:",
+  "alternativas": [
+   "um ano após a publicação",
+   "somente em 2020",
+   "após regulamentação de todos os municípios",
+   "nunca entrou em vigor",
+   "na data de sua publicação"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 23 prevê vigência na data da publicação."
+ },
+ {
+  "id": "q41630",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Denominação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "É vedado às guardas municipais utilizar denominação idêntica à:",
+  "alternativas": [
+   "de hospitais públicos",
+   "de bibliotecas municipais",
+   "das polícias militares e das Forças Armadas",
+   "de parques municipais",
+   "de escolas municipais"
+  ],
+  "correta": 2,
+  "explicacao": "O estatuto veda denominação idêntica à das polícias militares e Forças Armadas."
+ },
+ {
+  "id": "q41631",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Formação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Além da formação inicial, os guardas municipais devem passar por:",
+  "alternativas": [
+   "curso superior obrigatório em direito",
+   "estágio em empresa de vigilância privada",
+   "nenhum aperfeiçoamento posterior",
+   "treinamento e aperfeiçoamento contínuos",
+   "apenas avaliação física anual"
+  ],
+  "correta": 3,
+  "explicacao": "A lei prevê formação, treinamento e aperfeiçoamento dos guardas.",
+  "imagem": "imagens/POL-q41631.png"
+ },
+ {
+  "id": "q41632",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Garantir o direito de locomoção nas vias públicas do município é competência:",
+  "alternativas": [
+   "de empresas de transporte",
+   "exclusiva da polícia rodoviária federal",
+   "específica das guardas municipais",
+   "do departamento estadual de trânsito apenas",
+   "vedada às guardas municipais"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 5º inclui garantir o direito de locomoção nas vias públicas municipais."
+ },
+ {
+  "id": "q41633",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante patrulhamento preventivo em praça pública, um cidadão pergunta ao guarda sobre suas atribuições. Considerando a legislação federal vigente, responda. De acordo com o art. 5º da Lei 13.022/2014, é competência específica das guardas municipais:",
+  "alternativas": [
+   "exercer a polícia judiciária estadual, presidindo inquéritos policiais",
+   "expedir carteiras de habilitação para condutores do Município",
+   "julgar crimes de menor potencial ofensivo no juizado local",
+   "emitir passaportes para moradores da cidade",
+   "zelar pelos bens, equipamentos e prédios públicos do Município"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais."
+ },
+ {
+  "id": "q41634",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em reunião com moradores do bairro, discute-se o papel da guarda municipal na cidade. Considerando a legislação federal vigente, responda. De acordo com a Lei 13.022/2014, NÃO é competência específica das guardas municipais:",
+  "alternativas": [
+   "atuar na proteção sistêmica da população que utiliza bens e serviços municipais",
+   "expedir carteiras de habilitação para condutores do Município",
+   "colaborar com a segurança pública nos termos da Constituição",
+   "realizar patrulhamento preventivo",
+   "prevenir e inibir infrações contra bens, serviços e instalações municipais"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais.",
+  "imagem": "imagens/POL-q41634.png"
+ },
+ {
+  "id": "q41635",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa capacitação interna, o instrutor revisa o Estatuto Geral das Guardas Municipais com a turma. Considerando a legislação federal vigente, responda. Qual das alternativas corresponde a uma competência específica prevista no Estatuto Geral das Guardas Municipais?",
+  "alternativas": [
+   "fiscalizar e arrecadar impostos federais no Município",
+   "comandar o batalhão da polícia militar da região",
+   "atuar na proteção sistêmica da população que utiliza bens e serviços municipais",
+   "julgar crimes de menor potencial ofensivo no juizado local",
+   "emitir passaportes para moradores da cidade"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais."
+ },
+ {
+  "id": "q41636",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao atender ocorrência perto de uma escola municipal, o guarda explica os limites de sua atuação. Com base nas normas aplicáveis ao tema, assinale a alternativa correta. Qual das alternativas NÃO corresponde a atribuição das guardas municipais prevista no art. 5º?",
+  "alternativas": [
+   "emitir passaportes para moradores da cidade",
+   "colaborar na preservação do patrimônio ecológico, histórico, cultural e ambiental do Município",
+   "colaborar com a segurança pública nos termos da Constituição",
+   "realizar patrulhamento preventivo",
+   "proteger autoridades e dirigentes dos órgãos municipais"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais."
+ },
+ {
+  "id": "q41637",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em visita guiada de estudantes à sede da guarda, surgem dúvidas sobre a Lei 13.022/2014. Com base nas normas aplicáveis ao tema, assinale a alternativa correta. Segundo a Lei 13.022/2014, assinale a atribuição própria das guardas municipais:",
+  "alternativas": [
+   "fiscalizar e arrecadar impostos federais no Município",
+   "comandar o batalhão da polícia militar da região",
+   "registrar imóveis e lavrar escrituras públicas",
+   "realizar patrulhamento preventivo",
+   "conceder aposentadorias pelo regime geral de previdência"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais.",
+  "imagem": "imagens/POL-q41637.png"
+ },
+ {
+  "id": "q41638",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante operação conjunta de ordenamento urbano, a equipe confere suas competências legais. Com base nas normas aplicáveis ao tema, assinale a alternativa correta. Assinale a atividade que NÃO integra as competências específicas das guardas municipais:",
+  "alternativas": [
+   "colaborar na preservação do patrimônio ecológico, histórico, cultural e ambiental do Município",
+   "auxiliar na segurança de grandes eventos e na proteção de autoridades municipais",
+   "interagir com a sociedade civil para discutir soluções de segurança local",
+   "comandar o batalhão da polícia militar da região",
+   "proteger autoridades e dirigentes dos órgãos municipais"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais."
+ },
+ {
+  "id": "q41639",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "No plantão da ouvidoria, um munícipe questiona o que a guarda pode ou não fazer. À luz do ordenamento jurídico brasileiro, responda. Entre as competências específicas do art. 5º, inclui-se:",
+  "alternativas": [
+   "legislar sobre normas gerais de trânsito em todo o país",
+   "autorizar o funcionamento de bancos e instituições financeiras",
+   "registrar imóveis e lavrar escrituras públicas",
+   "conceder aposentadorias pelo regime geral de previdência",
+   "colaborar na preservação do patrimônio ecológico, histórico, cultural e ambiental do Município"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais."
+ },
+ {
+  "id": "q41640",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em palestra sobre segurança municipal, o palestrante cita o art. 5º da Lei 13.022/2014. À luz do ordenamento jurídico brasileiro, responda. De acordo com a Lei 13.022/2014, NÃO é competência específica das guardas municipais:",
+  "alternativas": [
+   "integrar ações de políticas sociais voltadas à prevenção da violência",
+   "auxiliar na segurança de grandes eventos e na proteção de autoridades municipais",
+   "conceder aposentadorias pelo regime geral de previdência",
+   "interagir com a sociedade civil para discutir soluções de segurança local",
+   "articular ações de prevenção primária à violência no Município"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais.",
+  "imagem": "imagens/POL-q41640.png"
+ },
+ {
+  "id": "q41641",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao elaborar relatório de serviço, o guarda fundamenta sua conduta na legislação federal. À luz do ordenamento jurídico brasileiro, responda. De acordo com o art. 5º da Lei 13.022/2014, é competência específica das guardas municipais:",
+  "alternativas": [
+   "interagir com a sociedade civil para discutir soluções de segurança local",
+   "legislar sobre normas gerais de trânsito em todo o país",
+   "autorizar o funcionamento de bancos e instituições financeiras",
+   "guardar as fronteiras terrestres do país",
+   "investigar crimes federais como polícia judiciária da União"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais."
+ },
+ {
+  "id": "q41642",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num debate na câmara municipal sobre segurança, menciona-se o estatuto das guardas. Tendo em vista a atuação profissional esperada, assinale a opção correta. Qual das alternativas NÃO corresponde a atribuição das guardas municipais prevista no art. 5º?",
+  "alternativas": [
+   "integrar ações de políticas sociais voltadas à prevenção da violência",
+   "cooperar com os órgãos de defesa civil",
+   "garantir o atendimento de ocorrências emergenciais ou prestá-lo direta e imediatamente",
+   "articular ações de prevenção primária à violência no Município",
+   "autorizar o funcionamento de bancos e instituições financeiras"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais."
+ },
+ {
+  "id": "q41643",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante ronda em parque municipal, a equipe orienta frequentadores sobre suas funções. Tendo em vista a atuação profissional esperada, assinale a opção correta. Qual das alternativas corresponde a uma competência específica prevista no Estatuto Geral das Guardas Municipais?",
+  "alternativas": [
+   "exercer a polícia judiciária estadual, presidindo inquéritos policiais",
+   "expedir carteiras de habilitação para condutores do Município",
+   "guardar as fronteiras terrestres do país",
+   "integrar ações de políticas sociais voltadas à prevenção da violência",
+   "investigar crimes federais como polícia judiciária da União"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais.",
+  "imagem": "imagens/POL-q41643.png"
+ },
+ {
+  "id": "q41644",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em curso de formação de novos guardas, o professor aplica uma questão de revisão. Tendo em vista a atuação profissional esperada, assinale a opção correta. Assinale a atividade que NÃO integra as competências específicas das guardas municipais:",
+  "alternativas": [
+   "contribuir para a pacificação de conflitos no Município",
+   "cooperar com os órgãos de defesa civil",
+   "investigar crimes federais como polícia judiciária da União",
+   "garantir o atendimento de ocorrências emergenciais ou prestá-lo direta e imediatamente",
+   "encaminhar às autoridades competentes ocorrências e pessoas detidas em flagrante"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais."
+ },
+ {
+  "id": "q41645",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante patrulhamento preventivo em praça pública, um cidadão pergunta ao guarda sobre suas atribuições. Considerando os deveres funcionais envolvidos, responda. Segundo a Lei 13.022/2014, assinale a atribuição própria das guardas municipais:",
+  "alternativas": [
+   "exercer a polícia judiciária estadual, presidindo inquéritos policiais",
+   "expedir carteiras de habilitação para condutores do Município",
+   "julgar crimes de menor potencial ofensivo no juizado local",
+   "garantir o atendimento de ocorrências emergenciais ou prestá-lo direta e imediatamente",
+   "emitir passaportes para moradores da cidade"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais."
+ },
+ {
+  "id": "q41646",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em reunião com moradores do bairro, discute-se o papel da guarda municipal na cidade. Considerando os deveres funcionais envolvidos, responda. De acordo com a Lei 13.022/2014, NÃO é competência específica das guardas municipais:",
+  "alternativas": [
+   "contribuir para a pacificação de conflitos no Município",
+   "assegurar o cumprimento das posturas e ordenamentos municipais",
+   "zelar pelos bens, equipamentos e prédios públicos do Município",
+   "expedir carteiras de habilitação para condutores do Município",
+   "encaminhar às autoridades competentes ocorrências e pessoas detidas em flagrante"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais.",
+  "imagem": "imagens/POL-q41646.png"
+ },
+ {
+  "id": "q41647",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa capacitação interna, o instrutor revisa o Estatuto Geral das Guardas Municipais com a turma. Considerando os deveres funcionais envolvidos, responda. Entre as competências específicas do art. 5º, inclui-se:",
+  "alternativas": [
+   "fiscalizar e arrecadar impostos federais no Município",
+   "comandar o batalhão da polícia militar da região",
+   "julgar crimes de menor potencial ofensivo no juizado local",
+   "emitir passaportes para moradores da cidade",
+   "contribuir para a pacificação de conflitos no Município"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais."
+ },
+ {
+  "id": "q41648",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao atender ocorrência perto de uma escola municipal, o guarda explica os limites de sua atuação. Com fundamento nas normas gerais sobre o assunto, assinale a alternativa correta. Qual das alternativas NÃO corresponde a atribuição das guardas municipais prevista no art. 5º?",
+  "alternativas": [
+   "emitir passaportes para moradores da cidade",
+   "atuar na proteção sistêmica da população que utiliza bens e serviços municipais",
+   "assegurar o cumprimento das posturas e ordenamentos municipais",
+   "zelar pelos bens, equipamentos e prédios públicos do Município",
+   "prevenir e inibir infrações contra bens, serviços e instalações municipais"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais."
+ },
+ {
+  "id": "q41649",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em visita guiada de estudantes à sede da guarda, surgem dúvidas sobre a Lei 13.022/2014. Com fundamento nas normas gerais sobre o assunto, assinale a alternativa correta. De acordo com o art. 5º da Lei 13.022/2014, é competência específica das guardas municipais:",
+  "alternativas": [
+   "fiscalizar e arrecadar impostos federais no Município",
+   "comandar o batalhão da polícia militar da região",
+   "registrar imóveis e lavrar escrituras públicas",
+   "zelar pelos bens, equipamentos e prédios públicos do Município",
+   "conceder aposentadorias pelo regime geral de previdência"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais.",
+  "imagem": "imagens/POL-q41649.png"
+ },
+ {
+  "id": "q41650",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante operação conjunta de ordenamento urbano, a equipe confere suas competências legais. Com fundamento nas normas gerais sobre o assunto, assinale a alternativa correta. Assinale a atividade que NÃO integra as competências específicas das guardas municipais:",
+  "alternativas": [
+   "atuar na proteção sistêmica da população que utiliza bens e serviços municipais",
+   "colaborar com a segurança pública nos termos da Constituição",
+   "realizar patrulhamento preventivo",
+   "comandar o batalhão da polícia militar da região",
+   "prevenir e inibir infrações contra bens, serviços e instalações municipais"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais."
+ },
+ {
+  "id": "q41651",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "No plantão da ouvidoria, um munícipe questiona o que a guarda pode ou não fazer. Diante da situação apresentada, escolha a opção correta. Qual das alternativas corresponde a uma competência específica prevista no Estatuto Geral das Guardas Municipais?",
+  "alternativas": [
+   "legislar sobre normas gerais de trânsito em todo o país",
+   "autorizar o funcionamento de bancos e instituições financeiras",
+   "registrar imóveis e lavrar escrituras públicas",
+   "atuar na proteção sistêmica da população que utiliza bens e serviços municipais",
+   "conceder aposentadorias pelo regime geral de previdência"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais."
+ },
+ {
+  "id": "q41652",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em palestra sobre segurança municipal, o palestrante cita o art. 5º da Lei 13.022/2014. Diante da situação apresentada, escolha a opção correta. De acordo com a Lei 13.022/2014, NÃO é competência específica das guardas municipais:",
+  "alternativas": [
+   "colaborar na preservação do patrimônio ecológico, histórico, cultural e ambiental do Município",
+   "conceder aposentadorias pelo regime geral de previdência",
+   "colaborar com a segurança pública nos termos da Constituição",
+   "realizar patrulhamento preventivo",
+   "proteger autoridades e dirigentes dos órgãos municipais"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais.",
+  "imagem": "imagens/POL-q41652.png"
+ },
+ {
+  "id": "q41653",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao elaborar relatório de serviço, o guarda fundamenta sua conduta na legislação federal. Diante da situação apresentada, escolha a opção correta. Segundo a Lei 13.022/2014, assinale a atribuição própria das guardas municipais:",
+  "alternativas": [
+   "realizar patrulhamento preventivo",
+   "legislar sobre normas gerais de trânsito em todo o país",
+   "autorizar o funcionamento de bancos e instituições financeiras",
+   "guardar as fronteiras terrestres do país",
+   "investigar crimes federais como polícia judiciária da União"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais."
+ },
+ {
+  "id": "q41654",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Competências específicas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num debate na câmara municipal sobre segurança, menciona-se o estatuto das guardas. Observados os princípios que regem a matéria, responda. Qual das alternativas NÃO corresponde a atribuição das guardas municipais prevista no art. 5º?",
+  "alternativas": [
+   "colaborar na preservação do patrimônio ecológico, histórico, cultural e ambiental do Município",
+   "auxiliar na segurança de grandes eventos e na proteção de autoridades municipais",
+   "interagir com a sociedade civil para discutir soluções de segurança local",
+   "proteger autoridades e dirigentes dos órgãos municipais",
+   "autorizar o funcionamento de bancos e instituições financeiras"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 5º da Lei 13.022/2014 enumera as competências específicas das guardas municipais."
+ },
+ {
+  "id": "q41655",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em palestra sobre segurança municipal, o palestrante cita o art. 5º da Lei 13.022/2014. À luz do ordenamento jurídico brasileiro, responda. Qual alternativa NÃO corresponde a princípio mínimo de atuação das guardas municipais?",
+  "alternativas": [
+   "uso progressivo da força",
+   "proteção dos direitos humanos fundamentais e das liberdades públicas",
+   "recusa de cooperação com a comunidade",
+   "patrulhamento preventivo",
+   "compromisso com a evolução social da comunidade"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 3º da Lei 13.022/2014 lista os princípios mínimos de atuação das guardas.",
+  "imagem": "imagens/POL-q41655.png"
+ },
+ {
+  "id": "q41656",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao elaborar relatório de serviço, o guarda fundamenta sua conduta na legislação federal. À luz do ordenamento jurídico brasileiro, responda. É princípio mínimo de atuação das guardas municipais, conforme o art. 3º da Lei 13.022/2014:",
+  "alternativas": [
+   "subordinação operacional a empresas privadas de segurança",
+   "uso irrestrito da força em qualquer abordagem",
+   "sigilo absoluto sobre todas as ações da guarda",
+   "atuação exclusivamente repressiva",
+   "compromisso com a evolução social da comunidade"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 3º da Lei 13.022/2014 lista os princípios mínimos de atuação das guardas."
+ },
+ {
+  "id": "q41657",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num debate na câmara municipal sobre segurança, menciona-se o estatuto das guardas. Tendo em vista a atuação profissional esperada, assinale a opção correta. NÃO constitui princípio de atuação das guardas municipais segundo o art. 3º da Lei 13.022/2014:",
+  "alternativas": [
+   "uso progressivo da força",
+   "sigilo absoluto sobre todas as ações da guarda",
+   "proteção dos direitos humanos fundamentais e das liberdades públicas",
+   "preservação da vida e redução do sofrimento",
+   "patrulhamento preventivo"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 3º da Lei 13.022/2014 lista os princípios mínimos de atuação das guardas."
+ },
+ {
+  "id": "q41658",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante ronda em parque municipal, a equipe orienta frequentadores sobre suas funções. Tendo em vista a atuação profissional esperada, assinale a opção correta. Qual alternativa expressa um princípio de atuação previsto no Estatuto Geral das Guardas Municipais?",
+  "alternativas": [
+   "subordinação operacional a empresas privadas de segurança",
+   "dispensa de identificação dos agentes em serviço",
+   "proteção dos direitos humanos fundamentais e das liberdades públicas",
+   "priorização do patrimônio sobre a vida em qualquer situação",
+   "atuação exclusivamente repressiva"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 3º da Lei 13.022/2014 lista os princípios mínimos de atuação das guardas.",
+  "imagem": "imagens/POL-q41658.png"
+ },
+ {
+  "id": "q41659",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em curso de formação de novos guardas, o professor aplica uma questão de revisão. Tendo em vista a atuação profissional esperada, assinale a opção correta. Qual alternativa NÃO corresponde a princípio mínimo de atuação das guardas municipais?",
+  "alternativas": [
+   "subordinação operacional a empresas privadas de segurança",
+   "compromisso com a evolução social da comunidade",
+   "uso progressivo da força",
+   "preservação da vida e redução do sofrimento",
+   "patrulhamento preventivo"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 3º da Lei 13.022/2014 lista os princípios mínimos de atuação das guardas."
+ },
+ {
+  "id": "q41660",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante patrulhamento preventivo em praça pública, um cidadão pergunta ao guarda sobre suas atribuições. Considerando os deveres funcionais envolvidos, responda. É princípio mínimo de atuação das guardas municipais, conforme o art. 3º da Lei 13.022/2014:",
+  "alternativas": [
+   "recusa de cooperação com a comunidade",
+   "dispensa de identificação dos agentes em serviço",
+   "priorização do patrimônio sobre a vida em qualquer situação",
+   "patrulhamento preventivo",
+   "atuação apenas em dias úteis e horário comercial"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 3º da Lei 13.022/2014 lista os princípios mínimos de atuação das guardas."
+ },
+ {
+  "id": "q41661",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em reunião com moradores do bairro, discute-se o papel da guarda municipal na cidade. Considerando os deveres funcionais envolvidos, responda. NÃO constitui princípio de atuação das guardas municipais segundo o art. 3º da Lei 13.022/2014:",
+  "alternativas": [
+   "priorização do patrimônio sobre a vida em qualquer situação",
+   "compromisso com a evolução social da comunidade",
+   "uso progressivo da força",
+   "proteção dos direitos humanos fundamentais e das liberdades públicas",
+   "preservação da vida e redução do sofrimento"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 3º da Lei 13.022/2014 lista os princípios mínimos de atuação das guardas.",
+  "imagem": "imagens/POL-q41661.png"
+ },
+ {
+  "id": "q41662",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa capacitação interna, o instrutor revisa o Estatuto Geral das Guardas Municipais com a turma. Considerando os deveres funcionais envolvidos, responda. Qual alternativa expressa um princípio de atuação previsto no Estatuto Geral das Guardas Municipais?",
+  "alternativas": [
+   "recusa de cooperação com a comunidade",
+   "uso irrestrito da força em qualquer abordagem",
+   "sigilo absoluto sobre todas as ações da guarda",
+   "atuação apenas em dias úteis e horário comercial",
+   "uso progressivo da força"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 3º da Lei 13.022/2014 lista os princípios mínimos de atuação das guardas."
+ },
+ {
+  "id": "q41663",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao atender ocorrência perto de uma escola municipal, o guarda explica os limites de sua atuação. Com fundamento nas normas gerais sobre o assunto, assinale a alternativa correta. Qual alternativa NÃO corresponde a princípio mínimo de atuação das guardas municipais?",
+  "alternativas": [
+   "patrulhamento preventivo",
+   "recusa de cooperação com a comunidade",
+   "compromisso com a evolução social da comunidade",
+   "proteção dos direitos humanos fundamentais e das liberdades públicas",
+   "preservação da vida e redução do sofrimento"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 3º da Lei 13.022/2014 lista os princípios mínimos de atuação das guardas."
+ },
+ {
+  "id": "q41664",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em visita guiada de estudantes à sede da guarda, surgem dúvidas sobre a Lei 13.022/2014. Com fundamento nas normas gerais sobre o assunto, assinale a alternativa correta. É princípio mínimo de atuação das guardas municipais, conforme o art. 3º da Lei 13.022/2014:",
+  "alternativas": [
+   "subordinação operacional a empresas privadas de segurança",
+   "preservação da vida e redução do sofrimento",
+   "uso irrestrito da força em qualquer abordagem",
+   "sigilo absoluto sobre todas as ações da guarda",
+   "atuação exclusivamente repressiva"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 3º da Lei 13.022/2014 lista os princípios mínimos de atuação das guardas.",
+  "imagem": "imagens/POL-q41664.png"
+ },
+ {
+  "id": "q41665",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante operação conjunta de ordenamento urbano, a equipe confere suas competências legais. Com fundamento nas normas gerais sobre o assunto, assinale a alternativa correta. NÃO constitui princípio de atuação das guardas municipais segundo o art. 3º da Lei 13.022/2014:",
+  "alternativas": [
+   "patrulhamento preventivo",
+   "sigilo absoluto sobre todas as ações da guarda",
+   "compromisso com a evolução social da comunidade",
+   "uso progressivo da força",
+   "proteção dos direitos humanos fundamentais e das liberdades públicas"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 3º da Lei 13.022/2014 lista os princípios mínimos de atuação das guardas."
+ },
+ {
+  "id": "q41666",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "No plantão da ouvidoria, um munícipe questiona o que a guarda pode ou não fazer. Diante da situação apresentada, escolha a opção correta. Qual alternativa expressa um princípio de atuação previsto no Estatuto Geral das Guardas Municipais?",
+  "alternativas": [
+   "subordinação operacional a empresas privadas de segurança",
+   "compromisso com a evolução social da comunidade",
+   "dispensa de identificação dos agentes em serviço",
+   "priorização do patrimônio sobre a vida em qualquer situação",
+   "atuação exclusivamente repressiva"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 3º da Lei 13.022/2014 lista os princípios mínimos de atuação das guardas."
+ },
+ {
+  "id": "q41667",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Princípios de atuação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em palestra sobre segurança municipal, o palestrante cita o art. 5º da Lei 13.022/2014. Diante da situação apresentada, escolha a opção correta. Qual alternativa NÃO corresponde a princípio mínimo de atuação das guardas municipais?",
+  "alternativas": [
+   "preservação da vida e redução do sofrimento",
+   "patrulhamento preventivo",
+   "uso progressivo da força",
+   "proteção dos direitos humanos fundamentais e das liberdades públicas",
+   "subordinação operacional a empresas privadas de segurança"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 3º da Lei 13.022/2014 lista os princípios mínimos de atuação das guardas.",
+  "imagem": "imagens/POL-q41667.png"
+ },
+ {
+  "id": "q41668",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa capacitação interna, o instrutor revisa o Estatuto Geral das Guardas Municipais com a turma. Considerando os deveres funcionais envolvidos, responda. Qual alternativa corresponde a requisito legal de ingresso na guarda municipal?",
+  "alternativas": [
+   "nacionalidade brasileira",
+   "idade mínima de 25 anos",
+   "patrimônio mínimo comprovado",
+   "altura mínima de 1,90 m",
+   "diploma de curso superior em direito"
+  ],
+  "correta": 0,
+  "explicacao": "Os requisitos de investidura estão no art. 10 da Lei 13.022/2014."
+ },
+ {
+  "id": "q41669",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao atender ocorrência perto de uma escola municipal, o guarda explica os limites de sua atuação. Com fundamento nas normas gerais sobre o assunto, assinale a alternativa correta. Qual alternativa NÃO consta entre os requisitos de ingresso previstos na Lei 13.022/2014?",
+  "alternativas": [
+   "gozo dos direitos políticos",
+   "quitação com as obrigações militares e eleitorais",
+   "altura mínima de 1,90 m",
+   "nível médio completo",
+   "idade mínima de 18 anos"
+  ],
+  "correta": 2,
+  "explicacao": "Os requisitos de investidura estão no art. 10 da Lei 13.022/2014."
+ },
+ {
+  "id": "q41670",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em visita guiada de estudantes à sede da guarda, surgem dúvidas sobre a Lei 13.022/2014. Com fundamento nas normas gerais sobre o assunto, assinale a alternativa correta. É requisito para investidura em cargo de guarda municipal, segundo a Lei 13.022/2014:",
+  "alternativas": [
+   "quitação com as obrigações militares e eleitorais",
+   "idade mínima de 25 anos",
+   "residência mínima de 10 anos no Município",
+   "carteira de habilitação categoria E",
+   "diploma de curso superior em direito"
+  ],
+  "correta": 0,
+  "explicacao": "Os requisitos de investidura estão no art. 10 da Lei 13.022/2014.",
+  "imagem": "imagens/POL-q41670.png"
+ },
+ {
+  "id": "q41671",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante operação conjunta de ordenamento urbano, a equipe confere suas competências legais. Com fundamento nas normas gerais sobre o assunto, assinale a alternativa correta. NÃO é requisito para investidura em cargo de guarda municipal:",
+  "alternativas": [
+   "aptidão física, mental e psicológica",
+   "idoneidade moral comprovada",
+   "nível médio completo",
+   "idade mínima de 18 anos",
+   "idade mínima de 25 anos"
+  ],
+  "correta": 4,
+  "explicacao": "Os requisitos de investidura estão no art. 10 da Lei 13.022/2014."
+ },
+ {
+  "id": "q41672",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "No plantão da ouvidoria, um munícipe questiona o que a guarda pode ou não fazer. Diante da situação apresentada, escolha a opção correta. Qual alternativa corresponde a requisito legal de ingresso na guarda municipal?",
+  "alternativas": [
+   "filiação a partido político",
+   "residência mínima de 10 anos no Município",
+   "carteira de habilitação categoria E",
+   "idade mínima de 18 anos",
+   "experiência prévia de 5 anos em vigilância privada"
+  ],
+  "correta": 3,
+  "explicacao": "Os requisitos de investidura estão no art. 10 da Lei 13.022/2014."
+ },
+ {
+  "id": "q41673",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em palestra sobre segurança municipal, o palestrante cita o art. 5º da Lei 13.022/2014. Diante da situação apresentada, escolha a opção correta. Qual alternativa NÃO consta entre os requisitos de ingresso previstos na Lei 13.022/2014?",
+  "alternativas": [
+   "carteira de habilitação categoria E",
+   "aptidão física, mental e psicológica",
+   "idoneidade moral comprovada",
+   "nacionalidade brasileira",
+   "gozo dos direitos políticos"
+  ],
+  "correta": 0,
+  "explicacao": "Os requisitos de investidura estão no art. 10 da Lei 13.022/2014.",
+  "imagem": "imagens/POL-q41673.png"
+ },
+ {
+  "id": "q41674",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao elaborar relatório de serviço, o guarda fundamenta sua conduta na legislação federal. Diante da situação apresentada, escolha a opção correta. É requisito para investidura em cargo de guarda municipal, segundo a Lei 13.022/2014:",
+  "alternativas": [
+   "idoneidade moral comprovada",
+   "filiação a partido político",
+   "patrimônio mínimo comprovado",
+   "altura mínima de 1,90 m",
+   "experiência prévia de 5 anos em vigilância privada"
+  ],
+  "correta": 0,
+  "explicacao": "Os requisitos de investidura estão no art. 10 da Lei 13.022/2014."
+ },
+ {
+  "id": "q41675",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num debate na câmara municipal sobre segurança, menciona-se o estatuto das guardas. Observados os princípios que regem a matéria, responda. NÃO é requisito para investidura em cargo de guarda municipal:",
+  "alternativas": [
+   "filiação a partido político",
+   "quitação com as obrigações militares e eleitorais",
+   "nível médio completo",
+   "nacionalidade brasileira",
+   "gozo dos direitos políticos"
+  ],
+  "correta": 0,
+  "explicacao": "Os requisitos de investidura estão no art. 10 da Lei 13.022/2014."
+ },
+ {
+  "id": "q41676",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante ronda em parque municipal, a equipe orienta frequentadores sobre suas funções. Observados os princípios que regem a matéria, responda. Qual alternativa corresponde a requisito legal de ingresso na guarda municipal?",
+  "alternativas": [
+   "idade mínima de 25 anos",
+   "patrimônio mínimo comprovado",
+   "altura mínima de 1,90 m",
+   "gozo dos direitos políticos",
+   "diploma de curso superior em direito"
+  ],
+  "correta": 3,
+  "explicacao": "Os requisitos de investidura estão no art. 10 da Lei 13.022/2014.",
+  "imagem": "imagens/POL-q41676.png"
+ },
+ {
+  "id": "q41677",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em curso de formação de novos guardas, o professor aplica uma questão de revisão. Observados os princípios que regem a matéria, responda. Qual alternativa NÃO consta entre os requisitos de ingresso previstos na Lei 13.022/2014?",
+  "alternativas": [
+   "quitação com as obrigações militares e eleitorais",
+   "nível médio completo",
+   "idade mínima de 18 anos",
+   "altura mínima de 1,90 m",
+   "aptidão física, mental e psicológica"
+  ],
+  "correta": 3,
+  "explicacao": "Os requisitos de investidura estão no art. 10 da Lei 13.022/2014."
+ },
+ {
+  "id": "q41678",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante patrulhamento preventivo em praça pública, um cidadão pergunta ao guarda sobre suas atribuições. Considerando a legislação federal vigente, responda. É requisito para investidura em cargo de guarda municipal, segundo a Lei 13.022/2014:",
+  "alternativas": [
+   "nível médio completo",
+   "idade mínima de 25 anos",
+   "residência mínima de 10 anos no Município",
+   "carteira de habilitação categoria E",
+   "diploma de curso superior em direito"
+  ],
+  "correta": 0,
+  "explicacao": "Os requisitos de investidura estão no art. 10 da Lei 13.022/2014."
+ },
+ {
+  "id": "q41679",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em reunião com moradores do bairro, discute-se o papel da guarda municipal na cidade. Considerando a legislação federal vigente, responda. NÃO é requisito para investidura em cargo de guarda municipal:",
+  "alternativas": [
+   "idoneidade moral comprovada",
+   "nacionalidade brasileira",
+   "idade mínima de 18 anos",
+   "idade mínima de 25 anos",
+   "aptidão física, mental e psicológica"
+  ],
+  "correta": 3,
+  "explicacao": "Os requisitos de investidura estão no art. 10 da Lei 13.022/2014.",
+  "imagem": "imagens/POL-q41679.png"
+ },
+ {
+  "id": "q41680",
+  "materia": "Lei 13.022/2014",
+  "assunto": "Requisitos de ingresso",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa capacitação interna, o instrutor revisa o Estatuto Geral das Guardas Municipais com a turma. Considerando a legislação federal vigente, responda. Qual alternativa corresponde a requisito legal de ingresso na guarda municipal?",
+  "alternativas": [
+   "filiação a partido político",
+   "residência mínima de 10 anos no Município",
+   "aptidão física, mental e psicológica",
+   "carteira de habilitação categoria E",
+   "experiência prévia de 5 anos em vigilância privada"
+  ],
+  "correta": 2,
+  "explicacao": "Os requisitos de investidura estão no art. 10 da Lei 13.022/2014."
+ },
+ {
+  "id": "q41681",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Infrações e penalidades",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "No CTB, a infração de natureza leve corresponde a quantos pontos na CNH?",
+  "alternativas": [
+   "2 pontos",
+   "3 pontos",
+   "4 pontos",
+   "5 pontos",
+   "7 pontos"
+  ],
+  "correta": 1,
+  "explicacao": "Infrações leves valem 3 pontos (art. 259)."
+ },
+ {
+  "id": "q41682",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Infrações e penalidades",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A infração média soma à carteira do condutor:",
+  "alternativas": [
+   "5 pontos",
+   "6 pontos",
+   "7 pontos",
+   "4 pontos",
+   "3 pontos"
+  ],
+  "correta": 3,
+  "explicacao": "Infrações médias valem 4 pontos.",
+  "imagem": "imagens/POL-q41682.png"
+ },
+ {
+  "id": "q41683",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Infrações e penalidades",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A infração grave corresponde a:",
+  "alternativas": [
+   "6 pontos",
+   "7 pontos",
+   "3 pontos",
+   "5 pontos",
+   "4 pontos"
+  ],
+  "correta": 3,
+  "explicacao": "Infrações graves valem 5 pontos."
+ },
+ {
+  "id": "q41684",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Infrações e penalidades",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A infração gravíssima corresponde a:",
+  "alternativas": [
+   "10 pontos",
+   "5 pontos",
+   "6 pontos",
+   "8 pontos",
+   "7 pontos"
+  ],
+  "correta": 4,
+  "explicacao": "Infrações gravíssimas valem 7 pontos."
+ },
+ {
+  "id": "q41685",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Infrações e penalidades",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "O valor da multa por infração gravíssima, sem fator multiplicador, é de:",
+  "alternativas": [
+   "R$ 88,38",
+   "R$ 130,16",
+   "R$ 195,23",
+   "R$ 880,41",
+   "R$ 293,47"
+  ],
+  "correta": 4,
+  "explicacao": "A multa gravíssima é de R$ 293,47, salvo multiplicadores legais.",
+  "imagem": "imagens/POL-q41685.png"
+ },
+ {
+  "id": "q41686",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Velocidade",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em via urbana de trânsito rápido, sem sinalização regulamentadora, a velocidade máxima é de:",
+  "alternativas": [
+   "60 km/h",
+   "100 km/h",
+   "110 km/h",
+   "80 km/h",
+   "40 km/h"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 61 fixa 80 km/h para vias de trânsito rápido."
+ },
+ {
+  "id": "q41687",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Velocidade",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em via urbana arterial, sem sinalização regulamentadora, o limite de velocidade é de:",
+  "alternativas": [
+   "60 km/h",
+   "80 km/h",
+   "90 km/h",
+   "30 km/h",
+   "40 km/h"
+  ],
+  "correta": 0,
+  "explicacao": "Vias arteriais têm limite de 60 km/h sem sinalização diversa."
+ },
+ {
+  "id": "q41688",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Velocidade",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em via urbana coletora, sem sinalização regulamentadora, a velocidade máxima é de:",
+  "alternativas": [
+   "40 km/h",
+   "80 km/h",
+   "30 km/h",
+   "50 km/h",
+   "60 km/h"
+  ],
+  "correta": 0,
+  "explicacao": "Vias coletoras têm limite de 40 km/h.",
+  "imagem": "imagens/POL-q41688.png"
+ },
+ {
+  "id": "q41689",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Velocidade",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em via urbana local, sem sinalização regulamentadora, o limite é de:",
+  "alternativas": [
+   "20 km/h",
+   "40 km/h",
+   "30 km/h",
+   "50 km/h",
+   "60 km/h"
+  ],
+  "correta": 2,
+  "explicacao": "Vias locais têm limite de 30 km/h."
+ },
+ {
+  "id": "q41690",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Velocidade",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em rodovia de pista dupla, sem sinalização, automóveis podem trafegar até:",
+  "alternativas": [
+   "90 km/h",
+   "100 km/h",
+   "120 km/h",
+   "110 km/h",
+   "80 km/h"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 61 fixa 110 km/h para automóveis em rodovia de pista dupla."
+ },
+ {
+  "id": "q41691",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Habilitação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A idade mínima para obter a Carteira Nacional de Habilitação é de:",
+  "alternativas": [
+   "21 anos",
+   "18 anos",
+   "25 anos",
+   "16 anos",
+   "17 anos"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 140 exige 18 anos para habilitação.",
+  "imagem": "imagens/POL-q41691.png"
+ },
+ {
+  "id": "q41692",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Habilitação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A categoria B da CNH habilita a conduzir veículo automotor com lotação máxima de:",
+  "alternativas": [
+   "8 lugares, excluído o condutor",
+   "sem limite de lugares",
+   "5 lugares, incluído o condutor",
+   "12 lugares, excluído o condutor",
+   "20 lugares, excluído o condutor"
+  ],
+  "correta": 0,
+  "explicacao": "A categoria B abrange veículos de até 8 lugares além do condutor e até 3.500 kg."
+ },
+ {
+  "id": "q41693",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Habilitação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Para conduzir motocicleta, a categoria exigida é:",
+  "alternativas": [
+   "B",
+   "C",
+   "D",
+   "A",
+   "E"
+  ],
+  "correta": 3,
+  "explicacao": "A categoria A é para veículos de duas ou três rodas."
+ },
+ {
+  "id": "q41694",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Habilitação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A validade da CNH de condutor com menos de 50 anos é de:",
+  "alternativas": [
+   "10 anos",
+   "5 anos",
+   "7 anos",
+   "15 anos",
+   "3 anos"
+  ],
+  "correta": 0,
+  "explicacao": "Desde 2021, a validade é de 10 anos para menores de 50 anos.",
+  "imagem": "imagens/POL-q41694.png"
+ },
+ {
+  "id": "q41695",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Álcool e direção",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Dirigir sob influência de álcool, em qualquer concentração, é infração:",
+  "alternativas": [
+   "grave",
+   "sem previsão no CTB",
+   "leve",
+   "média",
+   "gravíssima"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 165 prevê infração gravíssima para dirigir sob influência de álcool."
+ },
+ {
+  "id": "q41696",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Álcool e direção",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "O crime de embriaguez ao volante (art. 306 do CTB) configura-se, entre outras hipóteses, com concentração de álcool no sangue igual ou superior a:",
+  "alternativas": [
+   "20 decigramas por litro",
+   "2 decigramas por litro",
+   "4 decigramas por litro",
+   "10 decigramas por litro",
+   "6 decigramas por litro"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 306 fixa 6 dg/L de sangue ou 0,34 mg/L de ar alveolar."
+ },
+ {
+  "id": "q41697",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Equipamentos e segurança",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "O uso do cinto de segurança é obrigatório para:",
+  "alternativas": [
+   "apenas o condutor",
+   "apenas passageiros do banco dianteiro",
+   "condutor e todos os passageiros",
+   "somente em rodovias",
+   "somente à noite"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 65 torna o cinto obrigatório para condutor e passageiros.",
+  "imagem": "imagens/POL-q41697.png"
+ },
+ {
+  "id": "q41698",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Equipamentos e segurança",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Crianças com menos de 10 anos devem ser transportadas:",
+  "alternativas": [
+   "soltas no banco dianteiro",
+   "no porta-malas adaptado",
+   "em pé entre os bancos",
+   "no banco traseiro, com dispositivo de retenção adequado à idade",
+   "no colo de um adulto no banco dianteiro"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 64 exige banco traseiro e dispositivo de retenção para menores de 10 anos."
+ },
+ {
+  "id": "q41699",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Circulação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Segurar ou manusear telefone celular enquanto dirige é infração:",
+  "alternativas": [
+   "grave",
+   "permitida em semáforos",
+   "leve",
+   "gravíssima",
+   "média"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 252, parágrafo único, classifica segurar/manusear celular como infração gravíssima."
+ },
+ {
+  "id": "q41700",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Circulação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A ultrapassagem de outro veículo deve ser feita, em regra:",
+  "alternativas": [
+   "pela esquerda",
+   "pela contramão em curvas",
+   "pela direita",
+   "pelo acostamento",
+   "sobre a calçada"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 29, IX, estabelece a ultrapassagem pela esquerda, ressalvadas exceções.",
+  "imagem": "imagens/POL-q41700.png"
+ },
+ {
+  "id": "q41701",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Circulação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao se aproximar de cruzamento sem sinalização, o condutor deve dar preferência a quem:",
+  "alternativas": [
+   "vem pela esquerda",
+   "vem pela direita",
+   "tem o veículo maior",
+   "buzina primeiro",
+   "trafega mais rápido"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 29, III, c, dá preferência a quem vem pela direita em cruzamentos não sinalizados."
+ },
+ {
+  "id": "q41702",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Circulação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em rotatória, a preferência de passagem é de quem:",
+  "alternativas": [
+   "tem o veículo mais novo",
+   "vem pela esquerda",
+   "buzina ao entrar",
+   "está entrando na rotatória",
+   "já está circulando por ela"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 29, III, b, dá preferência a quem circula pela rotatória."
+ },
+ {
+  "id": "q41703",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Circulação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Veículos de emergência em serviço urgente, com sinais sonoros e luminosos acionados, têm:",
+  "alternativas": [
+   "prioridade somente em rodovias",
+   "nenhuma prioridade",
+   "dever de aguardar todos os veículos",
+   "prioridade de passagem",
+   "prioridade apenas à noite"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 29, VII, garante prioridade de passagem a veículos de emergência em urgência.",
+  "imagem": "imagens/POL-q41703.png"
+ },
+ {
+  "id": "q41704",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Sinalização",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "As placas de regulamentação têm, em regra, fundo branco, orla e faixa vermelhas e símbolos:",
+  "alternativas": [
+   "brancos",
+   "amarelos",
+   "pretos",
+   "verdes",
+   "azuis"
+  ],
+  "correta": 2,
+  "explicacao": "Placas de regulamentação são vermelhas, brancas e pretas."
+ },
+ {
+  "id": "q41705",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Sinalização",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "As placas de advertência, que alertam sobre condições potencialmente perigosas, são predominantemente:",
+  "alternativas": [
+   "amarelas com símbolos pretos",
+   "vermelhas com símbolos brancos",
+   "verdes com símbolos brancos",
+   "azuis com símbolos brancos",
+   "brancas com símbolos verdes"
+  ],
+  "correta": 0,
+  "explicacao": "Placas de advertência são amarelas e pretas."
+ },
+ {
+  "id": "q41706",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Sinalização",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A placa de parada obrigatória (PARE) tem formato:",
+  "alternativas": [
+   "circular",
+   "quadrado",
+   "octogonal",
+   "retangular vertical",
+   "triangular"
+  ],
+  "correta": 2,
+  "explicacao": "A placa R-1 (PARE) é octogonal.",
+  "imagem": "imagens/POL-q41706.png"
+ },
+ {
+  "id": "q41707",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Primeiros socorros",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao presenciar um acidente de trânsito com vítimas, a primeira providência segura é:",
+  "alternativas": [
+   "retirar o capacete do motociclista acidentado",
+   "deixar o local sem comunicar ninguém",
+   "remover as vítimas imediatamente para o próprio carro",
+   "sinalizar o local e acionar o socorro (192/193)",
+   "oferecer água às vítimas inconscientes"
+  ],
+  "correta": 3,
+  "explicacao": "Sinalizar e chamar socorro especializado é a conduta inicial correta."
+ },
+ {
+  "id": "q41708",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em pista molhada com risco de aquaplanagem, o condutor deve:",
+  "alternativas": [
+   "desligar o motor em movimento",
+   "acelerar para atravessar a poça",
+   "reduzir a velocidade suavemente, sem frear bruscamente",
+   "frear com força máxima",
+   "girar o volante repetidamente"
+  ],
+  "correta": 2,
+  "explicacao": "Reduzir a velocidade com suavidade evita a perda de aderência."
+ },
+ {
+  "id": "q41709",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Circulação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A distância lateral mínima ao ultrapassar um ciclista deve ser de:",
+  "alternativas": [
+   "0,5 metro",
+   "1 metro",
+   "2,5 metros",
+   "1,5 metro",
+   "não há distância prevista"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 201 exige 1,5 m de distância lateral ao passar por bicicleta.",
+  "imagem": "imagens/POL-q41709.png"
+ },
+ {
+  "id": "q41710",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Circulação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em rodovias de pista simples situadas fora do perímetro urbano, durante o dia, o condutor deve manter acesa:",
+  "alternativas": [
+   "apenas a luz de posição",
+   "nenhuma luz",
+   "a luz de neblina traseira",
+   "a luz baixa do farol (ou luz de rodagem diurna)",
+   "a luz alta do farol"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 40 exige luz baixa ou DRL nessas rodovias."
+ },
+ {
+  "id": "q41711",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa blitz educativa, o agente orienta condutores sobre regras do CTB. Considerando a legislação federal vigente, responda. Qual conduta está de acordo com a direção defensiva e com o CTB?",
+  "alternativas": [
+   "usar farol alto na face de condutores em sentido contrário",
+   "estacionar sobre a faixa de pedestres",
+   "ultrapassar pelo acostamento para ganhar tempo",
+   "dirigir colado ao veículo da frente para pressioná-lo",
+   "manter distância segura do veículo à frente"
+  ],
+  "correta": 4,
+  "explicacao": "A conduta indicada está em conformidade com as normas de circulação e conduta do CTB."
+ },
+ {
+  "id": "q41712",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em aula de direção defensiva, o instrutor revisa condutas seguras no trânsito. Considerando a legislação federal vigente, responda. Qual conduta é proibida pelo CTB e contraria a direção defensiva?",
+  "alternativas": [
+   "adaptar a velocidade às condições da via e do clima",
+   "reduzir a velocidade ao se aproximar de escolas e hospitais",
+   "sinalizar com antecedência mudanças de faixa e conversões",
+   "dirigir colado ao veículo da frente para pressioná-lo",
+   "verificar espelhos retrovisores antes de manobras"
+  ],
+  "correta": 3,
+  "explicacao": "A conduta indicada está em conformidade com as normas de circulação e conduta do CTB.",
+  "imagem": "imagens/POL-q41712.png"
+ },
+ {
+  "id": "q41713",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao atender um acidente sem vítimas graves, o agente reforça orientações aos envolvidos. Considerando a legislação federal vigente, responda. Assinale a conduta segura e prevista nas normas de circulação do CTB:",
+  "alternativas": [
+   "usar farol alto na face de condutores em sentido contrário",
+   "estacionar sobre a faixa de pedestres",
+   "avançar o sinal vermelho quando não houver fiscalização",
+   "dirigir segurando o celular para ler mensagens",
+   "sinalizar com antecedência mudanças de faixa e conversões"
+  ],
+  "correta": 4,
+  "explicacao": "A conduta indicada está em conformidade com as normas de circulação e conduta do CTB."
+ },
+ {
+  "id": "q41714",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa campanha de conscientização em escola, fala-se de comportamento seguro nas vias. Com base nas normas aplicáveis ao tema, assinale a alternativa correta. Assinale a conduta que NÃO deve ser adotada pelo condutor, por violar o CTB:",
+  "alternativas": [
+   "adaptar a velocidade às condições da via e do clima",
+   "não dirigir após consumir bebida alcoólica",
+   "respeitar a faixa de pedestres, parando para a travessia",
+   "estacionar sobre a faixa de pedestres",
+   "verificar espelhos retrovisores antes de manobras"
+  ],
+  "correta": 3,
+  "explicacao": "A conduta indicada está em conformidade com as normas de circulação e conduta do CTB."
+ },
+ {
+  "id": "q41715",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante fiscalização de trânsito, o agente explica a infração ao condutor abordado. Com base nas normas aplicáveis ao tema, assinale a alternativa correta. De acordo com o Código de Trânsito Brasileiro, é conduta correta do condutor:",
+  "alternativas": [
+   "fazer conversões sem sinalizar",
+   "adaptar a velocidade às condições da via e do clima",
+   "transitar na contramão em via de sentido único",
+   "avançar o sinal vermelho quando não houver fiscalização",
+   "dirigir segurando o celular para ler mensagens"
+  ],
+  "correta": 1,
+  "explicacao": "A conduta indicada está em conformidade com as normas de circulação e conduta do CTB.",
+  "imagem": "imagens/POL-q41715.png"
+ },
+ {
+  "id": "q41716",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em palestra para motoristas profissionais, revisam-se normas do Código de Trânsito. Com base nas normas aplicáveis ao tema, assinale a alternativa correta. Qual conduta é proibida pelo CTB e contraria a direção defensiva?",
+  "alternativas": [
+   "usar o cinto de segurança em qualquer trajeto",
+   "não dirigir após consumir bebida alcoólica",
+   "dirigir segurando o celular para ler mensagens",
+   "respeitar a faixa de pedestres, parando para a travessia",
+   "manter pneus calibrados e em bom estado"
+  ],
+  "correta": 2,
+  "explicacao": "A conduta indicada está em conformidade com as normas de circulação e conduta do CTB."
+ },
+ {
+  "id": "q41717",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao orientar pedestres em faixa movimentada, o agente lembra regras de circulação. À luz do ordenamento jurídico brasileiro, responda. Qual conduta está de acordo com a direção defensiva e com o CTB?",
+  "alternativas": [
+   "fazer conversões sem sinalizar",
+   "transitar na contramão em via de sentido único",
+   "respeitar a faixa de pedestres, parando para a travessia",
+   "buzinar de forma prolongada para apressar pedestres",
+   "dirigir após consumir álcool em pequenas quantidades"
+  ],
+  "correta": 2,
+  "explicacao": "A conduta indicada está em conformidade com as normas de circulação e conduta do CTB."
+ },
+ {
+  "id": "q41718",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num simulado de prova teórica de habilitação, aparece a seguinte questão. À luz do ordenamento jurídico brasileiro, responda. Assinale a conduta que NÃO deve ser adotada pelo condutor, por violar o CTB:",
+  "alternativas": [
+   "transitar na contramão em via de sentido único",
+   "usar o cinto de segurança em qualquer trajeto",
+   "evitar ultrapassagens em curvas e aclives sem visibilidade",
+   "manter atenção plena, sem usar o celular ao volante",
+   "manter pneus calibrados e em bom estado"
+  ],
+  "correta": 0,
+  "explicacao": "A conduta indicada está em conformidade com as normas de circulação e conduta do CTB.",
+  "imagem": "imagens/POL-q41718.png"
+ },
+ {
+  "id": "q41719",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em operação de feriado prolongado, a equipe orienta viajantes sobre segurança viária. À luz do ordenamento jurídico brasileiro, responda. Assinale a conduta segura e prevista nas normas de circulação do CTB:",
+  "alternativas": [
+   "usar o cinto de segurança em qualquer trajeto",
+   "ultrapassar em faixa contínua amarela",
+   "transportar criança solta no banco dianteiro",
+   "buzinar de forma prolongada para apressar pedestres",
+   "dirigir após consumir álcool em pequenas quantidades"
+  ],
+  "correta": 0,
+  "explicacao": "A conduta indicada está em conformidade com as normas de circulação e conduta do CTB."
+ },
+ {
+  "id": "q41720",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante ronda próximo a cruzamento movimentado, observa-se o comportamento dos condutores. Tendo em vista a atuação profissional esperada, assinale a opção correta. Qual conduta é proibida pelo CTB e contraria a direção defensiva?",
+  "alternativas": [
+   "manter distância segura do veículo à frente",
+   "dirigir após consumir álcool em pequenas quantidades",
+   "evitar ultrapassagens em curvas e aclives sem visibilidade",
+   "manter atenção plena, sem usar o celular ao volante",
+   "reduzir a velocidade em pista molhada"
+  ],
+  "correta": 1,
+  "explicacao": "A conduta indicada está em conformidade com as normas de circulação e conduta do CTB."
+ },
+ {
+  "id": "q41721",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa blitz educativa, o agente orienta condutores sobre regras do CTB. Tendo em vista a atuação profissional esperada, assinale a opção correta. De acordo com o Código de Trânsito Brasileiro, é conduta correta do condutor:",
+  "alternativas": [
+   "ultrapassar em faixa contínua amarela",
+   "transportar criança solta no banco dianteiro",
+   "ultrapassar pelo acostamento para ganhar tempo",
+   "dirigir colado ao veículo da frente para pressioná-lo",
+   "manter atenção plena, sem usar o celular ao volante"
+  ],
+  "correta": 4,
+  "explicacao": "A conduta indicada está em conformidade com as normas de circulação e conduta do CTB.",
+  "imagem": "imagens/POL-q41721.png"
+ },
+ {
+  "id": "q41722",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em aula de direção defensiva, o instrutor revisa condutas seguras no trânsito. Tendo em vista a atuação profissional esperada, assinale a opção correta. Assinale a conduta que NÃO deve ser adotada pelo condutor, por violar o CTB:",
+  "alternativas": [
+   "manter distância segura do veículo à frente",
+   "reduzir a velocidade ao se aproximar de escolas e hospitais",
+   "sinalizar com antecedência mudanças de faixa e conversões",
+   "reduzir a velocidade em pista molhada",
+   "transportar criança solta no banco dianteiro"
+  ],
+  "correta": 4,
+  "explicacao": "A conduta indicada está em conformidade com as normas de circulação e conduta do CTB."
+ },
+ {
+  "id": "q41723",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao atender um acidente sem vítimas graves, o agente reforça orientações aos envolvidos. Considerando os deveres funcionais envolvidos, responda. Qual conduta está de acordo com a direção defensiva e com o CTB?",
+  "alternativas": [
+   "usar farol alto na face de condutores em sentido contrário",
+   "estacionar sobre a faixa de pedestres",
+   "ultrapassar pelo acostamento para ganhar tempo",
+   "manter distância segura do veículo à frente",
+   "dirigir colado ao veículo da frente para pressioná-lo"
+  ],
+  "correta": 3,
+  "explicacao": "A conduta indicada está em conformidade com as normas de circulação e conduta do CTB."
+ },
+ {
+  "id": "q41724",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Direção defensiva",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa campanha de conscientização em escola, fala-se de comportamento seguro nas vias. Considerando os deveres funcionais envolvidos, responda. Qual conduta é proibida pelo CTB e contraria a direção defensiva?",
+  "alternativas": [
+   "adaptar a velocidade às condições da via e do clima",
+   "reduzir a velocidade ao se aproximar de escolas e hospitais",
+   "sinalizar com antecedência mudanças de faixa e conversões",
+   "dirigir colado ao veículo da frente para pressioná-lo",
+   "verificar espelhos retrovisores antes de manobras"
+  ],
+  "correta": 3,
+  "explicacao": "A conduta indicada está em conformidade com as normas de circulação e conduta do CTB.",
+  "imagem": "imagens/POL-q41724.png"
+ },
+ {
+  "id": "q41725",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Infrações e penalidades",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num simulado de prova teórica de habilitação, aparece a seguinte questão. À luz do ordenamento jurídico brasileiro, responda. Qual conduta NÃO é classificada como infração gravíssima pelo CTB?",
+  "alternativas": [
+   "exceder a velocidade máxima em mais de 50%",
+   "disputar corrida em via pública",
+   "deixar de prestar socorro à vítima de acidente",
+   "dirigir com apenas uma das mãos por motivo justificado",
+   "dirigir sob influência de álcool"
+  ],
+  "correta": 3,
+  "explicacao": "A classificação das infrações consta dos arts. 161 a 255 do CTB."
+ },
+ {
+  "id": "q41726",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Infrações e penalidades",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em operação de feriado prolongado, a equipe orienta viajantes sobre segurança viária. À luz do ordenamento jurídico brasileiro, responda. É infração de natureza gravíssima, segundo o CTB:",
+  "alternativas": [
+   "disputar corrida em via pública",
+   "estacionar afastado do meio-fio de 50 cm a 1 m",
+   "dirigir com farol baixo apagado durante o dia em via urbana",
+   "usar fones de ouvido conectados a aparelho sonoro",
+   "buzinar de forma breve para advertir pedestre"
+  ],
+  "correta": 0,
+  "explicacao": "A classificação das infrações consta dos arts. 161 a 255 do CTB."
+ },
+ {
+  "id": "q41727",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Infrações e penalidades",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante ronda próximo a cruzamento movimentado, observa-se o comportamento dos condutores. Tendo em vista a atuação profissional esperada, assinale a opção correta. NÃO configura infração gravíssima, embora possa ser infração de outra natureza:",
+  "alternativas": [
+   "avançar o sinal vermelho do semáforo",
+   "transitar na contramão de direção",
+   "deixar de prestar socorro à vítima de acidente",
+   "dirigir sob influência de álcool",
+   "estacionar afastado do meio-fio de 50 cm a 1 m"
+  ],
+  "correta": 4,
+  "explicacao": "A classificação das infrações consta dos arts. 161 a 255 do CTB.",
+  "imagem": "imagens/POL-q41727.png"
+ },
+ {
+  "id": "q41728",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Infrações e penalidades",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa blitz educativa, o agente orienta condutores sobre regras do CTB. Tendo em vista a atuação profissional esperada, assinale a opção correta. Qual das condutas configura infração gravíssima de trânsito?",
+  "alternativas": [
+   "estacionar em desacordo com a sinalização de regulamentação",
+   "dirigir sob influência de álcool",
+   "dirigir com farol baixo apagado durante o dia em via urbana",
+   "usar fones de ouvido conectados a aparelho sonoro",
+   "deixar de usar o cinto de segurança"
+  ],
+  "correta": 1,
+  "explicacao": "A classificação das infrações consta dos arts. 161 a 255 do CTB."
+ },
+ {
+  "id": "q41729",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Infrações e penalidades",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em aula de direção defensiva, o instrutor revisa condutas seguras no trânsito. Tendo em vista a atuação profissional esperada, assinale a opção correta. Qual conduta NÃO é classificada como infração gravíssima pelo CTB?",
+  "alternativas": [
+   "usar fones de ouvido conectados a aparelho sonoro",
+   "avançar o sinal vermelho do semáforo",
+   "transitar na contramão de direção",
+   "dirigir sem possuir CNH",
+   "segurar ou manusear telefone celular ao volante"
+  ],
+  "correta": 0,
+  "explicacao": "A classificação das infrações consta dos arts. 161 a 255 do CTB."
+ },
+ {
+  "id": "q41730",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Infrações e penalidades",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao atender um acidente sem vítimas graves, o agente reforça orientações aos envolvidos. Considerando os deveres funcionais envolvidos, responda. É infração de natureza gravíssima, segundo o CTB:",
+  "alternativas": [
+   "estacionar em desacordo com a sinalização de regulamentação",
+   "transitar com o veículo produzindo fumaça excessiva",
+   "dirigir com apenas uma das mãos por motivo justificado",
+   "deixar de usar o cinto de segurança",
+   "transitar na contramão de direção"
+  ],
+  "correta": 4,
+  "explicacao": "A classificação das infrações consta dos arts. 161 a 255 do CTB.",
+  "imagem": "imagens/POL-q41730.png"
+ },
+ {
+  "id": "q41731",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Infrações e penalidades",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa campanha de conscientização em escola, fala-se de comportamento seguro nas vias. Considerando os deveres funcionais envolvidos, responda. NÃO configura infração gravíssima, embora possa ser infração de outra natureza:",
+  "alternativas": [
+   "transitar pelo acostamento",
+   "estacionar em desacordo com a sinalização de regulamentação",
+   "estacionar em vaga reservada a pessoa idosa sem credencial",
+   "dirigir sem possuir CNH",
+   "segurar ou manusear telefone celular ao volante"
+  ],
+  "correta": 1,
+  "explicacao": "A classificação das infrações consta dos arts. 161 a 255 do CTB."
+ },
+ {
+  "id": "q41732",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Infrações e penalidades",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante fiscalização de trânsito, o agente explica a infração ao condutor abordado. Considerando os deveres funcionais envolvidos, responda. Qual das condutas configura infração gravíssima de trânsito?",
+  "alternativas": [
+   "estacionar afastado do meio-fio de 50 cm a 1 m",
+   "transitar com o veículo produzindo fumaça excessiva",
+   "dirigir com apenas uma das mãos por motivo justificado",
+   "segurar ou manusear telefone celular ao volante",
+   "buzinar de forma breve para advertir pedestre"
+  ],
+  "correta": 3,
+  "explicacao": "A classificação das infrações consta dos arts. 161 a 255 do CTB."
+ },
+ {
+  "id": "q41733",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Equipamentos obrigatórios e documentos",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante fiscalização de trânsito, o agente explica a infração ao condutor abordado. Considerando os deveres funcionais envolvidos, responda. Qual alternativa corresponde a equipamento obrigatório ou documento exigido na condução?",
+  "alternativas": [
+   "placas de identificação legíveis e sem adulteração",
+   "manual do proprietário como documento de porte obrigatório",
+   "nota fiscal de compra do veículo em circulação",
+   "extintor de incêndio obrigatório em automóvel de passeio",
+   "kit de primeiros socorros obrigatório em veículo particular"
+  ],
+  "correta": 0,
+  "explicacao": "Equipamentos obrigatórios e documentos constam do CTB e de resoluções do CONTRAN.",
+  "imagem": "imagens/POL-q41733.png"
+ },
+ {
+  "id": "q41734",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Equipamentos obrigatórios e documentos",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em palestra para motoristas profissionais, revisam-se normas do Código de Trânsito. Com fundamento nas normas gerais sobre o assunto, assinale a alternativa correta. Qual alternativa NÃO corresponde a item obrigatório do veículo particular?",
+  "alternativas": [
+   "triângulo de sinalização",
+   "estepe em condições de uso",
+   "macaco compatível com o veículo",
+   "cintos de segurança para todos os ocupantes",
+   "nota fiscal de compra do veículo em circulação"
+  ],
+  "correta": 4,
+  "explicacao": "Equipamentos obrigatórios e documentos constam do CTB e de resoluções do CONTRAN."
+ },
+ {
+  "id": "q41735",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Equipamentos obrigatórios e documentos",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao orientar pedestres em faixa movimentada, o agente lembra regras de circulação. Com fundamento nas normas gerais sobre o assunto, assinale a alternativa correta. É item obrigatório do veículo ou documento de porte obrigatório, conforme o CTB:",
+  "alternativas": [
+   "corda para reboque como item obrigatório de fábrica",
+   "lanterna de emergência como equipamento obrigatório",
+   "extintor de incêndio obrigatório em automóvel de passeio",
+   "triângulo de sinalização",
+   "kit de primeiros socorros obrigatório em veículo particular"
+  ],
+  "correta": 3,
+  "explicacao": "Equipamentos obrigatórios e documentos constam do CTB e de resoluções do CONTRAN."
+ },
+ {
+  "id": "q41736",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Equipamentos obrigatórios e documentos",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num simulado de prova teórica de habilitação, aparece a seguinte questão. Com fundamento nas normas gerais sobre o assunto, assinale a alternativa correta. NÃO é equipamento obrigatório nem documento de porte obrigatório para automóvel de passeio:",
+  "alternativas": [
+   "Carteira Nacional de Habilitação do condutor",
+   "kit de primeiros socorros obrigatório em veículo particular",
+   "estepe em condições de uso",
+   "macaco compatível com o veículo",
+   "chave de roda"
+  ],
+  "correta": 1,
+  "explicacao": "Equipamentos obrigatórios e documentos constam do CTB e de resoluções do CONTRAN.",
+  "imagem": "imagens/POL-q41736.png"
+ },
+ {
+  "id": "q41737",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Equipamentos obrigatórios e documentos",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em operação de feriado prolongado, a equipe orienta viajantes sobre segurança viária. Diante da situação apresentada, escolha a opção correta. Qual alternativa corresponde a equipamento obrigatório ou documento exigido na condução?",
+  "alternativas": [
+   "corda para reboque como item obrigatório de fábrica",
+   "macaco compatível com o veículo",
+   "lanterna de emergência como equipamento obrigatório",
+   "documento de identidade do passageiro como item do veículo",
+   "comprovante de residência do condutor no porta-luvas"
+  ],
+  "correta": 1,
+  "explicacao": "Equipamentos obrigatórios e documentos constam do CTB e de resoluções do CONTRAN."
+ },
+ {
+  "id": "q41738",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Equipamentos obrigatórios e documentos",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante ronda próximo a cruzamento movimentado, observa-se o comportamento dos condutores. Diante da situação apresentada, escolha a opção correta. Qual alternativa NÃO corresponde a item obrigatório do veículo particular?",
+  "alternativas": [
+   "Carteira Nacional de Habilitação do condutor",
+   "Certificado de Registro e Licenciamento do Veículo",
+   "placas de identificação legíveis e sem adulteração",
+   "chave de roda",
+   "lanterna de emergência como equipamento obrigatório"
+  ],
+  "correta": 4,
+  "explicacao": "Equipamentos obrigatórios e documentos constam do CTB e de resoluções do CONTRAN."
+ },
+ {
+  "id": "q41739",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Equipamentos obrigatórios e documentos",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa blitz educativa, o agente orienta condutores sobre regras do CTB. Diante da situação apresentada, escolha a opção correta. É item obrigatório do veículo ou documento de porte obrigatório, conforme o CTB:",
+  "alternativas": [
+   "manual do proprietário como documento de porte obrigatório",
+   "nota fiscal de compra do veículo em circulação",
+   "documento de identidade do passageiro como item do veículo",
+   "comprovante de residência do condutor no porta-luvas",
+   "Carteira Nacional de Habilitação do condutor"
+  ],
+  "correta": 4,
+  "explicacao": "Equipamentos obrigatórios e documentos constam do CTB e de resoluções do CONTRAN.",
+  "imagem": "imagens/POL-q41739.png"
+ },
+ {
+  "id": "q41740",
+  "materia": "Trânsito (CTB)",
+  "assunto": "Equipamentos obrigatórios e documentos",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em aula de direção defensiva, o instrutor revisa condutas seguras no trânsito. Observados os princípios que regem a matéria, responda. NÃO é equipamento obrigatório nem documento de porte obrigatório para automóvel de passeio:",
+  "alternativas": [
+   "triângulo de sinalização",
+   "comprovante de residência do condutor no porta-luvas",
+   "Certificado de Registro e Licenciamento do Veículo",
+   "placas de identificação legíveis e sem adulteração",
+   "cintos de segurança para todos os ocupantes"
+  ],
+  "correta": 1,
+  "explicacao": "Equipamentos obrigatórios e documentos constam do CTB e de resoluções do CONTRAN."
+ },
+ {
+  "id": "q41741",
+  "materia": "Direitos Humanos",
+  "assunto": "Declaração Universal",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "No atendimento ao público pela Guarda Municipal, a Declaração Universal dos Direitos Humanos foi adotada pela ONU em:",
+  "alternativas": [
+   "1789",
+   "1919",
+   "1964",
+   "1948",
+   "1988"
+  ],
+  "correta": 3,
+  "explicacao": "A DUDH foi adotada em 10 de dezembro de 1948."
+ },
+ {
+  "id": "q41742",
+  "materia": "Direitos Humanos",
+  "assunto": "Declaração Universal",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A Declaração Universal dos Direitos Humanos é composta por:",
+  "alternativas": [
+   "20 artigos",
+   "50 artigos",
+   "30 artigos",
+   "100 artigos",
+   "10 artigos"
+  ],
+  "correta": 2,
+  "explicacao": "A DUDH possui 30 artigos.",
+  "imagem": "imagens/POL-q41742.png"
+ },
+ {
+  "id": "q41743",
+  "materia": "Direitos Humanos",
+  "assunto": "Fundamentos constitucionais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A dignidade da pessoa humana é, na Constituição de 1988:",
+  "alternativas": [
+   "regra exclusiva do direito penal",
+   "fundamento da República (art. 1º, III)",
+   "fundamento apenas dos municípios",
+   "apenas objetivo de governo",
+   "princípio sem previsão constitucional"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 1º, III, da CF lista a dignidade da pessoa humana como fundamento."
+ },
+ {
+  "id": "q41744",
+  "materia": "Direitos Humanos",
+  "assunto": "Relações internacionais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "No atendimento ao público pela Guarda Municipal, nas relações internacionais, o Brasil rege-se, entre outros, pelo princípio da:",
+  "alternativas": [
+   "supremacia militar regional",
+   "intervenção armada preventiva",
+   "sigilo absoluto de tratados",
+   "recusa a qualquer tratado",
+   "prevalência dos direitos humanos"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 4º, II, da CF prevê a prevalência dos direitos humanos."
+ },
+ {
+  "id": "q41745",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Segundo o art. 5º da Constituição, todos são iguais perante a lei, sem distinção de:",
+  "alternativas": [
+   "qualquer natureza",
+   "apenas de sexo",
+   "apenas de idade",
+   "apenas de religião",
+   "apenas de renda"
+  ],
+  "correta": 0,
+  "explicacao": "O caput do art. 5º veda distinção de qualquer natureza.",
+  "imagem": "imagens/POL-q41745.png"
+ },
+ {
+  "id": "q41746",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ninguém será submetido a tortura nem a tratamento:",
+  "alternativas": [
+   "médico sem consentimento em emergência",
+   "administrativo comum",
+   "desumano ou degradante",
+   "judicial regular",
+   "disciplinar previsto em lei"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 5º, III, veda tortura e tratamento desumano ou degradante."
+ },
+ {
+  "id": "q41747",
+  "materia": "Direitos Humanos",
+  "assunto": "Garantias processuais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "No atendimento ao público pela Guarda Municipal, ninguém será considerado culpado até:",
+  "alternativas": [
+   "o trânsito em julgado de sentença penal condenatória",
+   "a instauração do inquérito",
+   "a divulgação na imprensa",
+   "a prisão em flagrante",
+   "o oferecimento da denúncia"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 5º, LVII, consagra a presunção de inocência."
+ },
+ {
+  "id": "q41748",
+  "materia": "Direitos Humanos",
+  "assunto": "Garantias processuais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Aos litigantes e acusados em geral são assegurados:",
+  "alternativas": [
+   "o contraditório e a ampla defesa",
+   "apenas recurso ao prefeito",
+   "apenas a defesa escrita",
+   "somente o direito ao silêncio",
+   "nenhuma garantia processual"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 5º, LV, assegura contraditório e ampla defesa.",
+  "imagem": "imagens/POL-q41748.png"
+ },
+ {
+  "id": "q41749",
+  "materia": "Direitos Humanos",
+  "assunto": "Remédios constitucionais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "O habeas corpus protege o direito de:",
+  "alternativas": [
+   "acesso a informações pessoais",
+   "propriedade",
+   "locomoção",
+   "voto",
+   "reunião"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 5º, LXVIII, destina o habeas corpus à liberdade de locomoção."
+ },
+ {
+  "id": "q41750",
+  "materia": "Direitos Humanos",
+  "assunto": "Remédios constitucionais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "O habeas data serve para assegurar o conhecimento de informações relativas à pessoa do impetrante constantes de:",
+  "alternativas": [
+   "diários pessoais de terceiros",
+   "registros ou bancos de dados governamentais ou de caráter público",
+   "conversas de aplicativos alheios",
+   "prontuários de outras pessoas",
+   "arquivos privados de vizinhos"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 5º, LXXII, trata do habeas data."
+ },
+ {
+  "id": "q41751",
+  "materia": "Direitos Humanos",
+  "assunto": "Remédios constitucionais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "O mandado de segurança protege direito líquido e certo não amparado por:",
+  "alternativas": [
+   "denúncia ao ouvidor",
+   "petição simples",
+   "habeas corpus ou habeas data",
+   "ação popular",
+   "recurso administrativo"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 5º, LXIX, prevê o mandado de segurança nesses termos.",
+  "imagem": "imagens/POL-q41751.png"
+ },
+ {
+  "id": "q41752",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A prática do racismo constitui crime:",
+  "alternativas": [
+   "sem previsão constitucional",
+   "afiançável e prescritível em 1 ano",
+   "apenas contravenção penal",
+   "punido só com advertência",
+   "inafiançável e imprescritível"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 5º, XLII, declara o racismo crime inafiançável e imprescritível."
+ },
+ {
+  "id": "q41753",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "No Brasil, a pena de morte só é admitida:",
+  "alternativas": [
+   "para crimes hediondos comuns",
+   "em caso de guerra declarada",
+   "para reincidentes",
+   "por decisão de júri popular comum",
+   "em qualquer homicídio doloso"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 5º, XLVII, a, veda pena de morte salvo guerra declarada."
+ },
+ {
+  "id": "q41754",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "É livre a manifestação do pensamento, sendo vedado:",
+  "alternativas": [
+   "criticar autoridades",
+   "o anonimato",
+   "publicar opiniões políticas",
+   "manifestar-se em praça pública",
+   "o uso de redes sociais"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 5º, IV, veda o anonimato.",
+  "imagem": "imagens/POL-q41754.png"
+ },
+ {
+  "id": "q41755",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A casa é asilo inviolável do indivíduo, podendo nela entrar sem consentimento, durante o dia, mediante:",
+  "alternativas": [
+   "autorização de síndico",
+   "decisão de empresa de segurança",
+   "ordem verbal de qualquer agente",
+   "pedido de vizinho",
+   "determinação judicial"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 5º, XI, exige determinação judicial para entrada diurna sem consentimento."
+ },
+ {
+  "id": "q41756",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de:",
+  "alternativas": [
+   "cadastro dos participantes",
+   "autorização do prefeito",
+   "autorização, exigido apenas prévio aviso à autoridade competente",
+   "pagamento de taxa",
+   "aprovação da câmara municipal"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 5º, XVI, dispensa autorização e exige prévio aviso."
+ },
+ {
+  "id": "q41757",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos sociais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "São direitos sociais previstos no art. 6º da Constituição:",
+  "alternativas": [
+   "apenas saúde e educação",
+   "educação, saúde, trabalho, moradia e transporte",
+   "somente trabalho e previdência",
+   "exclusivamente moradia e lazer",
+   "apenas segurança e transporte"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 6º lista educação, saúde, trabalho, moradia, transporte, lazer, segurança e outros.",
+  "imagem": "imagens/POL-q41757.png"
+ },
+ {
+  "id": "q41758",
+  "materia": "Direitos Humanos",
+  "assunto": "Sistema interamericano",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "O Pacto de São José da Costa Rica, de 1969, é a:",
+  "alternativas": [
+   "Carta da ONU",
+   "Declaração Universal dos Direitos Humanos",
+   "Convenção Americana sobre Direitos Humanos",
+   "Convenção de Genebra",
+   "Convenção sobre Direitos da Criança"
+  ],
+  "correta": 2,
+  "explicacao": "O Pacto de São José é a Convenção Americana sobre Direitos Humanos."
+ },
+ {
+  "id": "q41759",
+  "materia": "Direitos Humanos",
+  "assunto": "Tortura",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A lei que define os crimes de tortura no Brasil é a Lei nº:",
+  "alternativas": [
+   "13.022/2014",
+   "10.741/2003",
+   "9.455/1997",
+   "8.069/1990",
+   "11.340/2006"
+  ],
+  "correta": 2,
+  "explicacao": "A Lei 9.455/1997 define os crimes de tortura."
+ },
+ {
+  "id": "q41760",
+  "materia": "Direitos Humanos",
+  "assunto": "Dimensões dos direitos humanos",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Os direitos de primeira dimensão (geração) relacionam-se principalmente a:",
+  "alternativas": [
+   "direitos de empresas multinacionais",
+   "direitos sociais e econômicos",
+   "direitos difusos e coletivos",
+   "direitos das futuras gerações apenas",
+   "liberdades individuais e direitos civis e políticos"
+  ],
+  "correta": 4,
+  "explicacao": "A primeira dimensão abrange liberdades civis e políticas.",
+  "imagem": "imagens/POL-q41760.png"
+ },
+ {
+  "id": "q41761",
+  "materia": "Direitos Humanos",
+  "assunto": "Dimensões dos direitos humanos",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Os direitos de segunda dimensão correspondem sobretudo a:",
+  "alternativas": [
+   "liberdades negativas apenas",
+   "direitos ao meio ambiente equilibrado",
+   "direitos de solidariedade global",
+   "direitos de propriedade industrial",
+   "direitos sociais, econômicos e culturais"
+  ],
+  "correta": 4,
+  "explicacao": "A segunda dimensão trata de direitos sociais, econômicos e culturais."
+ },
+ {
+  "id": "q41762",
+  "materia": "Direitos Humanos",
+  "assunto": "Dimensões dos direitos humanos",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Direitos difusos, como o meio ambiente equilibrado e a paz, são associados à:",
+  "alternativas": [
+   "terceira dimensão dos direitos humanos",
+   "segunda dimensão",
+   "ausência de proteção jurídica",
+   "esfera apenas privada",
+   "primeira dimensão"
+  ],
+  "correta": 0,
+  "explicacao": "A terceira dimensão abrange direitos difusos e de solidariedade."
+ },
+ {
+  "id": "q41763",
+  "materia": "Direitos Humanos",
+  "assunto": "Características",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A característica segundo a qual os direitos humanos valem para todas as pessoas, em qualquer lugar, é a:",
+  "alternativas": [
+   "historicidade",
+   "relatividade absoluta",
+   "imprescritibilidade",
+   "universalidade",
+   "inalienabilidade"
+  ],
+  "correta": 3,
+  "explicacao": "Universalidade significa titularidade de todas as pessoas.",
+  "imagem": "imagens/POL-q41763.png"
+ },
+ {
+  "id": "q41764",
+  "materia": "Direitos Humanos",
+  "assunto": "Características",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Dizer que os direitos humanos não se perdem pelo decurso do tempo expressa sua:",
+  "alternativas": [
+   "irrenunciabilidade",
+   "universalidade",
+   "imprescritibilidade",
+   "indivisibilidade",
+   "interdependência"
+  ],
+  "correta": 2,
+  "explicacao": "Imprescritibilidade é a não perda pelo passar do tempo."
+ },
+ {
+  "id": "q41765",
+  "materia": "Direitos Humanos",
+  "assunto": "Características",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A ideia de que os direitos humanos formam um conjunto único, sem hierarquia entre civis e sociais, é a:",
+  "alternativas": [
+   "inalienabilidade",
+   "indivisibilidade",
+   "historicidade",
+   "universalidade",
+   "imprescritibilidade"
+  ],
+  "correta": 1,
+  "explicacao": "Indivisibilidade indica que os direitos se completam sem hierarquia."
+ },
+ {
+  "id": "q41766",
+  "materia": "Direitos Humanos",
+  "assunto": "Garantias processuais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ninguém será privado da liberdade ou de seus bens sem:",
+  "alternativas": [
+   "decisão de agente de segurança",
+   "aprovação popular",
+   "ordem verbal de superior",
+   "autorização do prefeito",
+   "o devido processo legal"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 5º, LIV, consagra o devido processo legal.",
+  "imagem": "imagens/POL-q41766.png"
+ },
+ {
+  "id": "q41767",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "O brasileiro nato não pode ser:",
+  "alternativas": [
+   "convocado ao serviço militar",
+   "eleito para cargo público",
+   "processado criminalmente",
+   "preso em flagrante",
+   "extraditado"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 5º, LI, veda a extradição de brasileiro nato."
+ },
+ {
+  "id": "q41768",
+  "materia": "Direitos Humanos",
+  "assunto": "Objetivos da República",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Construir uma sociedade livre, justa e solidária é:",
+  "alternativas": [
+   "objetivo revogado",
+   "objetivo fundamental da República (art. 3º, I)",
+   "meta apenas dos municípios",
+   "princípio das relações internacionais",
+   "regra do direito tributário"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 3º, I, da CF traz esse objetivo fundamental."
+ },
+ {
+  "id": "q41769",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa capacitação sobre direitos humanos para agentes municipais, o instrutor propõe a questão. Considerando a legislação federal vigente, responda. É direito ou garantia fundamental assegurado pela Constituição de 1988:",
+  "alternativas": [
+   "pena de morte para crimes comuns",
+   "escravidão por dívida trabalhista",
+   "liberdade de expressão, vedado o anonimato",
+   "censura prévia a jornais e revistas",
+   "prisão por dívida civil comum"
+  ],
+  "correta": 2,
+  "explicacao": "Os direitos e garantias fundamentais estão previstos principalmente no art. 5º da Constituição.",
+  "imagem": "imagens/POL-q41769.png"
+ },
+ {
+  "id": "q41770",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em roda de conversa comunitária sobre cidadania, discute-se a Constituição de 1988. Considerando a legislação federal vigente, responda. NÃO é admitido pela Constituição de 1988, por violar direitos fundamentais:",
+  "alternativas": [
+   "inviolabilidade da intimidade e da vida privada",
+   "direito de reunião pacífica sem armas",
+   "escravidão por dívida trabalhista",
+   "liberdade de associação para fins lícitos",
+   "liberdade de consciência e de crença"
+  ],
+  "correta": 2,
+  "explicacao": "Os direitos e garantias fundamentais estão previstos principalmente no art. 5º da Constituição."
+ },
+ {
+  "id": "q41771",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante atendimento a cidadão em situação de vulnerabilidade, a equipe revisa garantias fundamentais. Considerando a legislação federal vigente, responda. Qual alternativa corresponde a direito fundamental previsto no art. 5º da Constituição?",
+  "alternativas": [
+   "extradição de brasileiro nato",
+   "inviolabilidade da intimidade e da vida privada",
+   "tortura para obtenção de confissão",
+   "censura prévia a jornais e revistas",
+   "prisão por dívida civil comum"
+  ],
+  "correta": 1,
+  "explicacao": "Os direitos e garantias fundamentais estão previstos principalmente no art. 5º da Constituição."
+ },
+ {
+  "id": "q41772",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num curso de formação, o professor aborda a Declaração Universal dos Direitos Humanos. Com base nas normas aplicáveis ao tema, assinale a alternativa correta. Qual alternativa NÃO corresponde a direito ou garantia fundamental no Brasil?",
+  "alternativas": [
+   "presunção de inocência até o trânsito em julgado",
+   "direito de reunião pacífica sem armas",
+   "prisão por dívida civil comum",
+   "liberdade de associação para fins lícitos",
+   "direito de propriedade, atendida sua função social"
+  ],
+  "correta": 2,
+  "explicacao": "Os direitos e garantias fundamentais estão previstos principalmente no art. 5º da Constituição.",
+  "imagem": "imagens/POL-q41772.png"
+ },
+ {
+  "id": "q41773",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em palestra sobre democracia e direitos, menciona-se o art. 5º da Constituição. Com base nas normas aplicáveis ao tema, assinale a alternativa correta. É direito ou garantia fundamental assegurado pela Constituição de 1988:",
+  "alternativas": [
+   "extradição de brasileiro nato",
+   "liberdade de associação para fins lícitos",
+   "tortura para obtenção de confissão",
+   "discriminação legal por raça ou religião",
+   "banimento de brasileiros do território nacional"
+  ],
+  "correta": 1,
+  "explicacao": "Os direitos e garantias fundamentais estão previstos principalmente no art. 5º da Constituição."
+ },
+ {
+  "id": "q41774",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao orientar um cidadão sobre seus direitos, o agente fundamenta a resposta na Constituição. Com base nas normas aplicáveis ao tema, assinale a alternativa correta. NÃO é admitido pela Constituição de 1988, por violar direitos fundamentais:",
+  "alternativas": [
+   "presunção de inocência até o trânsito em julgado",
+   "devido processo legal",
+   "contraditório e ampla defesa",
+   "tortura para obtenção de confissão",
+   "direito de propriedade, atendida sua função social"
+  ],
+  "correta": 3,
+  "explicacao": "Os direitos e garantias fundamentais estão previstos principalmente no art. 5º da Constituição."
+ },
+ {
+  "id": "q41775",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num seminário de segurança pública cidadã, debatem-se limites da atuação estatal. À luz do ordenamento jurídico brasileiro, responda. Qual alternativa corresponde a direito fundamental previsto no art. 5º da Constituição?",
+  "alternativas": [
+   "trabalhos forçados como pena comum",
+   "confisco geral de bens como pena",
+   "discriminação legal por raça ou religião",
+   "presunção de inocência até o trânsito em julgado",
+   "banimento de brasileiros do território nacional"
+  ],
+  "correta": 3,
+  "explicacao": "Os direitos e garantias fundamentais estão previstos principalmente no art. 5º da Constituição.",
+  "imagem": "imagens/POL-q41775.png"
+ },
+ {
+  "id": "q41776",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em aula de educação em direitos humanos, os alunos respondem à questão a seguir. À luz do ordenamento jurídico brasileiro, responda. Qual alternativa NÃO corresponde a direito ou garantia fundamental no Brasil?",
+  "alternativas": [
+   "banimento de brasileiros do território nacional",
+   "igualdade de todos perante a lei",
+   "devido processo legal",
+   "contraditório e ampla defesa",
+   "habeas corpus para proteger a locomoção"
+  ],
+  "correta": 0,
+  "explicacao": "Os direitos e garantias fundamentais estão previstos principalmente no art. 5º da Constituição."
+ },
+ {
+  "id": "q41777",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa capacitação sobre direitos humanos para agentes municipais, o instrutor propõe a questão. À luz do ordenamento jurídico brasileiro, responda. É direito ou garantia fundamental assegurado pela Constituição de 1988:",
+  "alternativas": [
+   "trabalhos forçados como pena comum",
+   "confisco geral de bens como pena",
+   "contraditório e ampla defesa",
+   "prisão perpétua para crimes hediondos",
+   "violação de correspondência sem ordem judicial"
+  ],
+  "correta": 2,
+  "explicacao": "Os direitos e garantias fundamentais estão previstos principalmente no art. 5º da Constituição."
+ },
+ {
+  "id": "q41778",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em roda de conversa comunitária sobre cidadania, discute-se a Constituição de 1988. Tendo em vista a atuação profissional esperada, assinale a opção correta. NÃO é admitido pela Constituição de 1988, por violar direitos fundamentais:",
+  "alternativas": [
+   "confisco geral de bens como pena",
+   "igualdade de todos perante a lei",
+   "vedação à tortura e a tratamento desumano",
+   "liberdade de expressão, vedado o anonimato",
+   "habeas corpus para proteger a locomoção"
+  ],
+  "correta": 0,
+  "explicacao": "Os direitos e garantias fundamentais estão previstos principalmente no art. 5º da Constituição.",
+  "imagem": "imagens/POL-q41778.png"
+ },
+ {
+  "id": "q41779",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante atendimento a cidadão em situação de vulnerabilidade, a equipe revisa garantias fundamentais. Tendo em vista a atuação profissional esperada, assinale a opção correta. Qual alternativa corresponde a direito fundamental previsto no art. 5º da Constituição?",
+  "alternativas": [
+   "igualdade de todos perante a lei",
+   "pena de morte para crimes comuns",
+   "escravidão por dívida trabalhista",
+   "prisão perpétua para crimes hediondos",
+   "violação de correspondência sem ordem judicial"
+  ],
+  "correta": 0,
+  "explicacao": "Os direitos e garantias fundamentais estão previstos principalmente no art. 5º da Constituição."
+ },
+ {
+  "id": "q41780",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num curso de formação, o professor aborda a Declaração Universal dos Direitos Humanos. Tendo em vista a atuação profissional esperada, assinale a opção correta. Qual alternativa NÃO corresponde a direito ou garantia fundamental no Brasil?",
+  "alternativas": [
+   "violação de correspondência sem ordem judicial",
+   "inviolabilidade da intimidade e da vida privada",
+   "vedação à tortura e a tratamento desumano",
+   "liberdade de expressão, vedado o anonimato",
+   "liberdade de consciência e de crença"
+  ],
+  "correta": 0,
+  "explicacao": "Os direitos e garantias fundamentais estão previstos principalmente no art. 5º da Constituição."
+ },
+ {
+  "id": "q41781",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em palestra sobre democracia e direitos, menciona-se o art. 5º da Constituição. Considerando os deveres funcionais envolvidos, responda. É direito ou garantia fundamental assegurado pela Constituição de 1988:",
+  "alternativas": [
+   "pena de morte para crimes comuns",
+   "liberdade de expressão, vedado o anonimato",
+   "escravidão por dívida trabalhista",
+   "censura prévia a jornais e revistas",
+   "prisão por dívida civil comum"
+  ],
+  "correta": 1,
+  "explicacao": "Os direitos e garantias fundamentais estão previstos principalmente no art. 5º da Constituição.",
+  "imagem": "imagens/POL-q41781.png"
+ },
+ {
+  "id": "q41782",
+  "materia": "Direitos Humanos",
+  "assunto": "Direitos e garantias fundamentais",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao orientar um cidadão sobre seus direitos, o agente fundamenta a resposta na Constituição. Considerando os deveres funcionais envolvidos, responda. NÃO é admitido pela Constituição de 1988, por violar direitos fundamentais:",
+  "alternativas": [
+   "inviolabilidade da intimidade e da vida privada",
+   "direito de reunião pacífica sem armas",
+   "liberdade de associação para fins lícitos",
+   "escravidão por dívida trabalhista",
+   "liberdade de consciência e de crença"
+  ],
+  "correta": 3,
+  "explicacao": "Os direitos e garantias fundamentais estão previstos principalmente no art. 5º da Constituição."
+ },
+ {
+  "id": "q41783",
+  "materia": "Direitos Humanos",
+  "assunto": "Características e dimensões",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em aula de educação em direitos humanos, os alunos respondem à questão a seguir. À luz do ordenamento jurídico brasileiro, responda. Qual alternativa contraria as características dos direitos humanos?",
+  "alternativas": [
+   "indivisibilidade entre direitos civis e sociais",
+   "imprescritibilidade dos direitos humanos",
+   "subordinação dos direitos humanos a interesses comerciais",
+   "vedação ao retrocesso em direitos sociais",
+   "universalidade dos direitos humanos"
+  ],
+  "correta": 2,
+  "explicacao": "Universalidade, indivisibilidade, interdependência e demais características orientam a interpretação dos direitos humanos."
+ },
+ {
+  "id": "q41784",
+  "materia": "Direitos Humanos",
+  "assunto": "Características e dimensões",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa capacitação sobre direitos humanos para agentes municipais, o instrutor propõe a questão. À luz do ordenamento jurídico brasileiro, responda. É característica reconhecida dos direitos humanos:",
+  "alternativas": [
+   "universalidade dos direitos humanos",
+   "validade dos direitos humanos apenas em países ricos",
+   "hierarquia absoluta dos direitos civis sobre os sociais",
+   "perda dos direitos humanos por falta de uso",
+   "possibilidade de vender os próprios direitos fundamentais"
+  ],
+  "correta": 0,
+  "explicacao": "Universalidade, indivisibilidade, interdependência e demais características orientam a interpretação dos direitos humanos.",
+  "imagem": "imagens/POL-q41784.png"
+ },
+ {
+  "id": "q41785",
+  "materia": "Direitos Humanos",
+  "assunto": "Características e dimensões",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em roda de conversa comunitária sobre cidadania, discute-se a Constituição de 1988. Tendo em vista a atuação profissional esperada, assinale a opção correta. NÃO é característica dos direitos humanos:",
+  "alternativas": [
+   "perda dos direitos humanos por falta de uso",
+   "indivisibilidade entre direitos civis e sociais",
+   "imprescritibilidade dos direitos humanos",
+   "inalienabilidade dos direitos humanos",
+   "interdependência entre os direitos humanos"
+  ],
+  "correta": 0,
+  "explicacao": "Universalidade, indivisibilidade, interdependência e demais características orientam a interpretação dos direitos humanos."
+ },
+ {
+  "id": "q41786",
+  "materia": "Direitos Humanos",
+  "assunto": "Características e dimensões",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante atendimento a cidadão em situação de vulnerabilidade, a equipe revisa garantias fundamentais. Tendo em vista a atuação profissional esperada, assinale a opção correta. Qual alternativa expressa característica dos direitos humanos na doutrina contemporânea?",
+  "alternativas": [
+   "imprescritibilidade dos direitos humanos",
+   "validade dos direitos humanos apenas em países ricos",
+   "renúncia definitiva à dignidade por contrato",
+   "direitos humanos restritos a cidadãos com renda",
+   "possibilidade de vender os próprios direitos fundamentais"
+  ],
+  "correta": 0,
+  "explicacao": "Universalidade, indivisibilidade, interdependência e demais características orientam a interpretação dos direitos humanos."
+ },
+ {
+  "id": "q41787",
+  "materia": "Direitos Humanos",
+  "assunto": "Características e dimensões",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num curso de formação, o professor aborda a Declaração Universal dos Direitos Humanos. Tendo em vista a atuação profissional esperada, assinale a opção correta. Qual alternativa contraria as características dos direitos humanos?",
+  "alternativas": [
+   "historicidade dos direitos humanos",
+   "irrenunciabilidade dos direitos humanos",
+   "validade dos direitos humanos apenas em países ricos",
+   "inalienabilidade dos direitos humanos",
+   "interdependência entre os direitos humanos"
+  ],
+  "correta": 2,
+  "explicacao": "Universalidade, indivisibilidade, interdependência e demais características orientam a interpretação dos direitos humanos.",
+  "imagem": "imagens/POL-q41787.png"
+ },
+ {
+  "id": "q41788",
+  "materia": "Direitos Humanos",
+  "assunto": "Características e dimensões",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em palestra sobre democracia e direitos, menciona-se o art. 5º da Constituição. Considerando os deveres funcionais envolvidos, responda. É característica reconhecida dos direitos humanos:",
+  "alternativas": [
+   "subordinação dos direitos humanos a interesses comerciais",
+   "interdependência entre os direitos humanos",
+   "renúncia definitiva à dignidade por contrato",
+   "direitos humanos restritos a cidadãos com renda",
+   "aplicação dos direitos humanos só em tempo de paz absoluta"
+  ],
+  "correta": 1,
+  "explicacao": "Universalidade, indivisibilidade, interdependência e demais características orientam a interpretação dos direitos humanos."
+ },
+ {
+  "id": "q41789",
+  "materia": "Direitos Humanos",
+  "assunto": "Características e dimensões",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao orientar um cidadão sobre seus direitos, o agente fundamenta a resposta na Constituição. Considerando os deveres funcionais envolvidos, responda. NÃO é característica dos direitos humanos:",
+  "alternativas": [
+   "historicidade dos direitos humanos",
+   "irrenunciabilidade dos direitos humanos",
+   "vedação ao retrocesso em direitos sociais",
+   "universalidade dos direitos humanos",
+   "direitos humanos restritos a cidadãos com renda"
+  ],
+  "correta": 4,
+  "explicacao": "Universalidade, indivisibilidade, interdependência e demais características orientam a interpretação dos direitos humanos."
+ },
+ {
+  "id": "q41790",
+  "materia": "Direitos Humanos",
+  "assunto": "Características e dimensões",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num seminário de segurança pública cidadã, debatem-se limites da atuação estatal. Considerando os deveres funcionais envolvidos, responda. Qual alternativa expressa característica dos direitos humanos na doutrina contemporânea?",
+  "alternativas": [
+   "subordinação dos direitos humanos a interesses comerciais",
+   "irrenunciabilidade dos direitos humanos",
+   "hierarquia absoluta dos direitos civis sobre os sociais",
+   "perda dos direitos humanos por falta de uso",
+   "aplicação dos direitos humanos só em tempo de paz absoluta"
+  ],
+  "correta": 1,
+  "explicacao": "Universalidade, indivisibilidade, interdependência e demais características orientam a interpretação dos direitos humanos.",
+  "imagem": "imagens/POL-q41790.png"
+ },
+ {
+  "id": "q41791",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Conceitos de mediação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Na mediação, o mediador atua como:",
+  "alternativas": [
+   "árbitro que profere sentença",
+   "testemunha do acordo",
+   "juiz que decide o conflito",
+   "advogado de uma das partes",
+   "facilitador do diálogo, sem impor decisão às partes"
+  ],
+  "correta": 4,
+  "explicacao": "O mediador facilita a comunicação; a decisão cabe às partes."
+ },
+ {
+  "id": "q41792",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Princípios da mediação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A Lei nº 13.140/2015, que dispõe sobre a mediação, consagra como princípio:",
+  "alternativas": [
+   "a obrigatoriedade de acordo",
+   "a publicidade obrigatória das sessões",
+   "a confidencialidade",
+   "a imposição de acordo",
+   "a parcialidade do mediador"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 2º da Lei 13.140/2015 lista a confidencialidade entre os princípios."
+ },
+ {
+  "id": "q41793",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Princípios da mediação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A participação das partes na mediação deve ser:",
+  "alternativas": [
+   "obrigatória até o acordo final",
+   "voluntária, respeitada a autonomia da vontade",
+   "imposta pelo mediador",
+   "condicionada a pagamento de multa",
+   "decidida por terceiros"
+  ],
+  "correta": 1,
+  "explicacao": "Autonomia da vontade e voluntariedade orientam a mediação.",
+  "imagem": "imagens/POL-q41793.png"
+ },
+ {
+  "id": "q41794",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Princípios da mediação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A imparcialidade do mediador significa que ele deve:",
+  "alternativas": [
+   "decidir conforme sua opinião pessoal",
+   "não favorecer nenhuma das partes",
+   "representar o órgão público",
+   "pressionar por acordo rápido",
+   "defender a parte mais fraca sempre"
+  ],
+  "correta": 1,
+  "explicacao": "Imparcialidade é tratar as partes sem favorecimento."
+ },
+ {
+  "id": "q41795",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Comunicação não violenta",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Na comunicação não violenta de Marshall Rosenberg, os quatro componentes são:",
+  "alternativas": [
+   "observação, sentimento, necessidade e pedido",
+   "pergunta, resposta, réplica e tréplica",
+   "fato, culpa, pena e reparação",
+   "acusação, defesa, julgamento e punição",
+   "ordem, ameaça, prazo e sanção"
+  ],
+  "correta": 0,
+  "explicacao": "Os quatro componentes da CNV são observação, sentimento, necessidade e pedido."
+ },
+ {
+  "id": "q41796",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Escuta ativa",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Escuta ativa envolve, principalmente:",
+  "alternativas": [
+   "encerrar a conversa rapidamente",
+   "preparar a resposta enquanto o outro fala",
+   "interromper para corrigir cada detalhe",
+   "ouvir com atenção, sem interromper, e confirmar a compreensão",
+   "ouvir apenas o que confirma a própria opinião"
+  ],
+  "correta": 3,
+  "explicacao": "Escuta ativa é atenção plena e confirmação do entendimento.",
+  "imagem": "imagens/POL-q41796.png"
+ },
+ {
+  "id": "q41797",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Técnicas de mediação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Perguntas abertas, como 'o que aconteceu?', servem para:",
+  "alternativas": [
+   "encurralar a parte em contradição",
+   "estimular a parte a relatar e refletir sobre o conflito",
+   "obter apenas respostas de sim ou não",
+   "encerrar a sessão",
+   "substituir o acordo escrito"
+  ],
+  "correta": 1,
+  "explicacao": "Perguntas abertas ampliam o relato e a reflexão."
+ },
+ {
+  "id": "q41798",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Técnicas de mediação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A técnica de separar as pessoas do problema busca:",
+  "alternativas": [
+   "culpar uma das partes",
+   "ignorar os sentimentos envolvidos",
+   "tratar o conflito sem atacar a identidade das partes",
+   "transferir o problema a terceiros",
+   "afastar definitivamente as partes"
+  ],
+  "correta": 2,
+  "explicacao": "Separar pessoas do problema evita ataques pessoais e foca na questão."
+ },
+ {
+  "id": "q41799",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Técnicas de mediação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em negociação, distinguir posições de interesses significa perceber que:",
+  "alternativas": [
+   "interesses devem ser ocultados",
+   "o acordo deve atender só uma parte",
+   "posição e interesse são sempre idênticos",
+   "só a posição declarada importa",
+   "por trás de pedidos rígidos há necessidades que podem ser atendidas de várias formas"
+  ],
+  "correta": 4,
+  "explicacao": "Interesses subjacentes permitem soluções criativas além das posições.",
+  "imagem": "imagens/POL-q41799.png"
+ },
+ {
+  "id": "q41800",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A Lei nº 13.460/2017 trata dos direitos do usuário de:",
+  "alternativas": [
+   "comércio eletrônico",
+   "serviços bancários privados",
+   "serviços públicos da administração pública",
+   "planos de saúde suplementar",
+   "transporte aéreo internacional"
+  ],
+  "correta": 2,
+  "explicacao": "A Lei 13.460/2017 dispõe sobre participação e defesa dos direitos do usuário de serviços públicos."
+ },
+ {
+  "id": "q41801",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Segundo a Lei 13.460/2017, a ouvidoria deve responder à manifestação do usuário em até:",
+  "alternativas": [
+   "5 dias improrrogáveis",
+   "90 dias sem prorrogação",
+   "1 ano",
+   "30 dias, prorrogáveis justificadamente por igual período",
+   "não há prazo previsto"
+  ],
+  "correta": 3,
+  "explicacao": "O prazo é de 30 dias, prorrogável uma vez por igual período."
+ },
+ {
+  "id": "q41802",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A Carta de Serviços ao Usuário tem por objetivo informar sobre:",
+  "alternativas": [
+   "processos disciplinares internos",
+   "contratos sigilosos do órgão",
+   "dados pessoais dos usuários",
+   "salários dos servidores",
+   "serviços prestados, formas de acesso e padrões de qualidade"
+  ],
+  "correta": 4,
+  "explicacao": "A carta de serviços informa serviços, acesso e compromissos de qualidade.",
+  "imagem": "imagens/POL-q41802.png"
+ },
+ {
+  "id": "q41803",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Acesso à informação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Pela Lei de Acesso à Informação (12.527/2011), o prazo para resposta ao pedido é de:",
+  "alternativas": [
+   "24 horas em qualquer caso",
+   "não há prazo legal",
+   "5 dias improrrogáveis",
+   "60 dias sem justificativa",
+   "20 dias, prorrogáveis por mais 10 mediante justificativa"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 11 da LAI fixa 20 dias, prorrogáveis por 10."
+ },
+ {
+  "id": "q41804",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "No atendimento ao público, linguagem simples e clara serve para:",
+  "alternativas": [
+   "substituir a identificação do servidor",
+   "demonstrar erudição do servidor",
+   "reduzir o tempo de conversa a qualquer custo",
+   "garantir que o cidadão compreenda orientações e prazos",
+   "evitar registro do atendimento"
+  ],
+  "correta": 3,
+  "explicacao": "Clareza assegura compreensão e exercício de direitos."
+ },
+ {
+  "id": "q41805",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Gestão de conflitos",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Diante de cidadão exaltado, a conduta mais adequada do agente é:",
+  "alternativas": [
+   "responder no mesmo tom agressivo",
+   "ameaçar prisão imediata por qualquer reclamação",
+   "manter tom calmo, ouvir e buscar desescalar a tensão",
+   "ignorar o cidadão e virar as costas",
+   "filmar o cidadão para constrangê-lo"
+  ],
+  "correta": 2,
+  "explicacao": "Calma, escuta e desescalada reduzem o conflito.",
+  "imagem": "imagens/POL-q41805.png"
+ },
+ {
+  "id": "q41806",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao iniciar o atendimento, o agente público deve:",
+  "alternativas": [
+   "atender sem olhar para o cidadão",
+   "identificar-se e informar como pode ajudar",
+   "pedir pagamento antecipado",
+   "encaminhar todos à ouvidoria",
+   "exigir que o cidadão se identifique primeiro sem se apresentar"
+  ],
+  "correta": 1,
+  "explicacao": "Identificação e acolhimento são boas práticas de atendimento."
+ },
+ {
+  "id": "q41807",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Mediação comunitária",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A mediação comunitária é especialmente útil para conflitos:",
+  "alternativas": [
+   "processos eleitorais",
+   "contratos internacionais",
+   "crimes hediondos",
+   "disputas tributárias federais",
+   "de vizinhança e convivência local"
+  ],
+  "correta": 4,
+  "explicacao": "Conflitos de vizinhança são campo típico da mediação comunitária."
+ },
+ {
+  "id": "q41808",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Registro e encaminhamento",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Quando a demanda do cidadão foge à competência do órgão, o agente deve:",
+  "alternativas": [
+   "cobrar taxa de encaminhamento",
+   "recusar qualquer orientação",
+   "prometer solução que não pode cumprir",
+   "orientar e encaminhar ao órgão competente, registrando o atendimento",
+   "arquivar o pedido sem resposta"
+  ],
+  "correta": 3,
+  "explicacao": "Orientar, encaminhar e registrar é a conduta correta.",
+  "imagem": "imagens/POL-q41808.png"
+ },
+ {
+  "id": "q41809",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Acessibilidade",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Atendimento acessível inclui:",
+  "alternativas": [
+   "recursos e formatos que permitam a participação de pessoas com deficiência",
+   "atender pessoas com deficiência apenas por telefone",
+   "exigir acompanhante em todos os casos",
+   "recusar intérprete de Libras",
+   "priorizar quem chega de carro"
+  ],
+  "correta": 0,
+  "explicacao": "Acessibilidade garante igualdade de acesso ao serviço."
+ },
+ {
+  "id": "q41810",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Ética no atendimento",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Tratar cidadãos com cortesia, equidade e sem discriminação é dever previsto:",
+  "alternativas": [
+   "somente para atendentes de empresas privadas",
+   "apenas em época eleitoral",
+   "em nenhuma norma brasileira",
+   "apenas em manuais internos sem valor legal",
+   "no Código de Ética do Servidor Público e na Lei 13.460/2017"
+  ],
+  "correta": 4,
+  "explicacao": "Cortesia e não discriminação são deveres do atendimento público."
+ },
+ {
+  "id": "q41811",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Técnicas de mediação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A paráfrase, na mediação, consiste em:",
+  "alternativas": [
+   "traduzir o acordo para outro idioma",
+   "interromper a parte para concluir sua frase",
+   "reformular com as próprias palavras o que a parte disse, para confirmar entendimento",
+   "repetir a fala em tom de deboche",
+   "resumir apenas a parte favorável a um lado"
+  ],
+  "correta": 2,
+  "explicacao": "Parafrasear confirma compreensão e valida a fala da parte.",
+  "imagem": "imagens/POL-q41811.png"
+ },
+ {
+  "id": "q41812",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Conflitos",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Conflito, em si, deve ser entendido como:",
+  "alternativas": [
+   "algo que nunca gera aprendizado",
+   "fenômeno natural das relações humanas, que pode ser gerido construtivamente",
+   "sempre sinal de falha moral das partes",
+   "situação a ser resolvida só com punição",
+   "problema exclusivo de pessoas agressivas"
+  ],
+  "correta": 1,
+  "explicacao": "Conflitos são naturais e podem gerar soluções construtivas."
+ },
+ {
+  "id": "q41813",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num atendimento no balcão da prefeitura, dois cidadãos discutem em voz alta. Considerando a legislação federal vigente, responda. É conduta adequada no atendimento ao público:",
+  "alternativas": [
+   "interromper o cidadão repetidamente para encerrar logo",
+   "exigir pagamento para prestar informação pública",
+   "ouvir o cidadão sem interromper, demonstrando atenção",
+   "prometer solução fora da competência do órgão",
+   "divulgar dados pessoais do cidadão a terceiros"
+  ],
+  "correta": 2,
+  "explicacao": "Cortesia, clareza, registro e encaminhamento são deveres do atendimento público (Lei 13.460/2017)."
+ },
+ {
+  "id": "q41814",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante mediação de conflito entre vizinhos, o mediador conduz a sessão. Considerando a legislação federal vigente, responda. NÃO é conduta adequada no atendimento ao público:",
+  "alternativas": [
+   "exigir pagamento para prestar informação pública",
+   "explicar prazos e próximos passos com linguagem clara",
+   "registrar a demanda e informar o número de protocolo",
+   "encaminhar ao órgão competente quando a demanda não for do setor",
+   "identificar-se no início do atendimento"
+  ],
+  "correta": 0,
+  "explicacao": "Cortesia, clareza, registro e encaminhamento são deveres do atendimento público (Lei 13.460/2017).",
+  "imagem": "imagens/POL-q41814.png"
+ },
+ {
+  "id": "q41815",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em capacitação de atendimento ao público, o instrutor apresenta a situação. Considerando a legislação federal vigente, responda. Qual alternativa corresponde a boa prática de atendimento ao cidadão?",
+  "alternativas": [
+   "tratar o cidadão com deboche por sua escolaridade",
+   "recusar registro de reclamação na ouvidoria",
+   "explicar prazos e próximos passos com linguagem clara",
+   "prometer solução fora da competência do órgão",
+   "divulgar dados pessoais do cidadão a terceiros"
+  ],
+  "correta": 2,
+  "explicacao": "Cortesia, clareza, registro e encaminhamento são deveres do atendimento público (Lei 13.460/2017)."
+ },
+ {
+  "id": "q41816",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa ocorrência de desentendimento em praça pública, a equipe busca acalmar os ânimos. Com base nas normas aplicáveis ao tema, assinale a alternativa correta. Qual alternativa contraria os deveres de atendimento ao cidadão?",
+  "alternativas": [
+   "garantir acessibilidade a pessoas com deficiência",
+   "registrar a demanda e informar o número de protocolo",
+   "encaminhar ao órgão competente quando a demanda não for do setor",
+   "divulgar dados pessoais do cidadão a terceiros",
+   "tratar todos com cortesia e sem discriminação"
+  ],
+  "correta": 3,
+  "explicacao": "Cortesia, clareza, registro e encaminhamento são deveres do atendimento público (Lei 13.460/2017)."
+ },
+ {
+  "id": "q41817",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao receber reclamação de munícipe exaltado, o agente avalia como conduzir o atendimento. Com base nas normas aplicáveis ao tema, assinale a alternativa correta. É conduta adequada no atendimento ao público:",
+  "alternativas": [
+   "tratar o cidadão com deboche por sua escolaridade",
+   "recusar registro de reclamação na ouvidoria",
+   "encaminhar ao órgão competente quando a demanda não for do setor",
+   "usar linguagem técnica incompreensível de propósito",
+   "negar acessibilidade a pessoa com deficiência"
+  ],
+  "correta": 2,
+  "explicacao": "Cortesia, clareza, registro e encaminhamento são deveres do atendimento público (Lei 13.460/2017).",
+  "imagem": "imagens/POL-q41817.png"
+ },
+ {
+  "id": "q41818",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em reunião comunitária tensa, o facilitador procura restabelecer o diálogo. Com base nas normas aplicáveis ao tema, assinale a alternativa correta. NÃO é conduta adequada no atendimento ao público:",
+  "alternativas": [
+   "garantir acessibilidade a pessoas com deficiência",
+   "confirmar se o cidadão compreendeu as orientações",
+   "manter tom de voz calmo diante de reclamação exaltada",
+   "tratar todos com cortesia e sem discriminação",
+   "recusar registro de reclamação na ouvidoria"
+  ],
+  "correta": 4,
+  "explicacao": "Cortesia, clareza, registro e encaminhamento são deveres do atendimento público (Lei 13.460/2017)."
+ },
+ {
+  "id": "q41819",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante plantão da ouvidoria, um cidadão relata conflito com vizinho. À luz do ordenamento jurídico brasileiro, responda. Qual alternativa corresponde a boa prática de atendimento ao cidadão?",
+  "alternativas": [
+   "ameaçar o cidadão que reclama do serviço",
+   "garantir acessibilidade a pessoas com deficiência",
+   "priorizar conhecidos em detrimento da fila",
+   "usar linguagem técnica incompreensível de propósito",
+   "negar acessibilidade a pessoa com deficiência"
+  ],
+  "correta": 1,
+  "explicacao": "Cortesia, clareza, registro e encaminhamento são deveres do atendimento público (Lei 13.460/2017)."
+ },
+ {
+  "id": "q41820",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num treinamento de comunicação não violenta, discute-se a melhor conduta. À luz do ordenamento jurídico brasileiro, responda. Qual alternativa contraria os deveres de atendimento ao cidadão?",
+  "alternativas": [
+   "respeitar o sigilo de dados pessoais do cidadão",
+   "confirmar se o cidadão compreendeu as orientações",
+   "manter tom de voz calmo diante de reclamação exaltada",
+   "negar acessibilidade a pessoa com deficiência",
+   "informar canais de ouvidoria para manifestações"
+  ],
+  "correta": 3,
+  "explicacao": "Cortesia, clareza, registro e encaminhamento são deveres do atendimento público (Lei 13.460/2017).",
+  "imagem": "imagens/POL-q41820.png"
+ },
+ {
+  "id": "q41821",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num atendimento no balcão da prefeitura, dois cidadãos discutem em voz alta. À luz do ordenamento jurídico brasileiro, responda. É conduta adequada no atendimento ao público:",
+  "alternativas": [
+   "ameaçar o cidadão que reclama do serviço",
+   "priorizar conhecidos em detrimento da fila",
+   "omitir prazos e deixar o cidadão sem resposta",
+   "manter tom de voz calmo diante de reclamação exaltada",
+   "filmar o cidadão para constrangê-lo em rede social"
+  ],
+  "correta": 3,
+  "explicacao": "Cortesia, clareza, registro e encaminhamento são deveres do atendimento público (Lei 13.460/2017)."
+ },
+ {
+  "id": "q41822",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante mediação de conflito entre vizinhos, o mediador conduz a sessão. Tendo em vista a atuação profissional esperada, assinale a opção correta. NÃO é conduta adequada no atendimento ao público:",
+  "alternativas": [
+   "priorizar conhecidos em detrimento da fila",
+   "respeitar o sigilo de dados pessoais do cidadão",
+   "oferecer atendimento prioritário a quem tem direito legal",
+   "ouvir o cidadão sem interromper, demonstrando atenção",
+   "informar canais de ouvidoria para manifestações"
+  ],
+  "correta": 0,
+  "explicacao": "Cortesia, clareza, registro e encaminhamento são deveres do atendimento público (Lei 13.460/2017)."
+ },
+ {
+  "id": "q41823",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Atendimento ao público",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em capacitação de atendimento ao público, o instrutor apresenta a situação. Tendo em vista a atuação profissional esperada, assinale a opção correta. Qual alternativa corresponde a boa prática de atendimento ao cidadão?",
+  "alternativas": [
+   "interromper o cidadão repetidamente para encerrar logo",
+   "exigir pagamento para prestar informação pública",
+   "omitir prazos e deixar o cidadão sem resposta",
+   "filmar o cidadão para constrangê-lo em rede social",
+   "respeitar o sigilo de dados pessoais do cidadão"
+  ],
+  "correta": 4,
+  "explicacao": "Cortesia, clareza, registro e encaminhamento são deveres do atendimento público (Lei 13.460/2017).",
+  "imagem": "imagens/POL-q41823.png"
+ },
+ {
+  "id": "q41824",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Técnicas de mediação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num treinamento de comunicação não violenta, discute-se a melhor conduta. À luz do ordenamento jurídico brasileiro, responda. Qual alternativa contraria os princípios da mediação previstos na Lei 13.140/2015?",
+  "alternativas": [
+   "escuta ativa das partes",
+   "manter imparcialidade durante todo o processo",
+   "estimular soluções construídas pelas próprias partes",
+   "permitir ofensas e intimidações durante a sessão",
+   "validar sentimentos sem tomar partido"
+  ],
+  "correta": 3,
+  "explicacao": "A Lei 13.140/2015 consagra imparcialidade, confidencialidade e autonomia das partes."
+ },
+ {
+  "id": "q41825",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Técnicas de mediação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num atendimento no balcão da prefeitura, dois cidadãos discutem em voz alta. À luz do ordenamento jurídico brasileiro, responda. É técnica ou princípio próprio da mediação de conflitos:",
+  "alternativas": [
+   "impor a solução que o mediador considera justa",
+   "tomar partido da parte mais simpática",
+   "estimular soluções construídas pelas próprias partes",
+   "divulgar o conteúdo sigiloso das sessões",
+   "ameaçar as partes para forçar acordo"
+  ],
+  "correta": 2,
+  "explicacao": "A Lei 13.140/2015 consagra imparcialidade, confidencialidade e autonomia das partes."
+ },
+ {
+  "id": "q41826",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Técnicas de mediação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante mediação de conflito entre vizinhos, o mediador conduz a sessão. Tendo em vista a atuação profissional esperada, assinale a opção correta. NÃO corresponde à atuação adequada do mediador:",
+  "alternativas": [
+   "tomar partido da parte mais simpática",
+   "escuta ativa das partes",
+   "perguntas abertas para estimular o relato",
+   "paráfrase para confirmar entendimento",
+   "validar sentimentos sem tomar partido"
+  ],
+  "correta": 0,
+  "explicacao": "A Lei 13.140/2015 consagra imparcialidade, confidencialidade e autonomia das partes.",
+  "imagem": "imagens/POL-q41826.png"
+ },
+ {
+  "id": "q41827",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Técnicas de mediação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em capacitação de atendimento ao público, o instrutor apresenta a situação. Tendo em vista a atuação profissional esperada, assinale a opção correta. Qual alternativa corresponde a recurso legítimo do mediador?",
+  "alternativas": [
+   "decidir o conflito como se fosse juiz",
+   "pressionar por acordo imediato a qualquer custo",
+   "escuta ativa das partes",
+   "divulgar o conteúdo sigiloso das sessões",
+   "ameaçar as partes para forçar acordo"
+  ],
+  "correta": 2,
+  "explicacao": "A Lei 13.140/2015 consagra imparcialidade, confidencialidade e autonomia das partes."
+ },
+ {
+  "id": "q41828",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Técnicas de mediação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa ocorrência de desentendimento em praça pública, a equipe busca acalmar os ânimos. Tendo em vista a atuação profissional esperada, assinale a opção correta. Qual alternativa contraria os princípios da mediação previstos na Lei 13.140/2015?",
+  "alternativas": [
+   "separar as pessoas do problema",
+   "perguntas abertas para estimular o relato",
+   "paráfrase para confirmar entendimento",
+   "ameaçar as partes para forçar acordo",
+   "resumo dos pontos de acordo e divergência"
+  ],
+  "correta": 3,
+  "explicacao": "A Lei 13.140/2015 consagra imparcialidade, confidencialidade e autonomia das partes."
+ },
+ {
+  "id": "q41829",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Técnicas de mediação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao receber reclamação de munícipe exaltado, o agente avalia como conduzir o atendimento. Considerando os deveres funcionais envolvidos, responda. É técnica ou princípio próprio da mediação de conflitos:",
+  "alternativas": [
+   "decidir o conflito como se fosse juiz",
+   "paráfrase para confirmar entendimento",
+   "pressionar por acordo imediato a qualquer custo",
+   "usar informações da mediação para prejudicar uma parte",
+   "permitir ofensas e intimidações durante a sessão"
+  ],
+  "correta": 1,
+  "explicacao": "A Lei 13.140/2015 consagra imparcialidade, confidencialidade e autonomia das partes.",
+  "imagem": "imagens/POL-q41829.png"
+ },
+ {
+  "id": "q41830",
+  "materia": "Mediação de Conflitos e Atendimento ao Público",
+  "assunto": "Técnicas de mediação",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em reunião comunitária tensa, o facilitador procura restabelecer o diálogo. Considerando os deveres funcionais envolvidos, responda. NÃO corresponde à atuação adequada do mediador:",
+  "alternativas": [
+   "separar as pessoas do problema",
+   "pressionar por acordo imediato a qualquer custo",
+   "identificar interesses por trás das posições",
+   "garantir confidencialidade das sessões",
+   "resumo dos pontos de acordo e divergência"
+  ],
+  "correta": 1,
+  "explicacao": "A Lei 13.140/2015 consagra imparcialidade, confidencialidade e autonomia das partes."
+ },
+ {
+  "id": "q41831",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "ECA",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "O Estatuto da Criança e do Adolescente é a Lei nº:",
+  "alternativas": [
+   "11.343/2006",
+   "13.869/2019",
+   "10.741/2003",
+   "11.340/2006",
+   "8.069/1990"
+  ],
+  "correta": 4,
+  "explicacao": "O ECA é a Lei 8.069/1990."
+ },
+ {
+  "id": "q41832",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "ECA",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Para o ECA, considera-se criança a pessoa com até:",
+  "alternativas": [
+   "18 anos incompletos",
+   "12 anos de idade incompletos",
+   "10 anos completos",
+   "14 anos incompletos",
+   "16 anos completos"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 2º do ECA define criança como pessoa até 12 anos incompletos.",
+  "imagem": "imagens/POL-q41832.png"
+ },
+ {
+  "id": "q41833",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "ECA",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Para o ECA, adolescente é a pessoa entre:",
+  "alternativas": [
+   "10 e 16 anos",
+   "14 e 21 anos",
+   "16 e 21 anos",
+   "12 e 21 anos",
+   "12 e 18 anos de idade"
+  ],
+  "correta": 4,
+  "explicacao": "Adolescente é quem tem entre 12 e 18 anos (art. 2º)."
+ },
+ {
+  "id": "q41834",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "ECA",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A doutrina adotada pelo ECA para crianças e adolescentes é a da:",
+  "alternativas": [
+   "responsabilidade penal plena",
+   "emancipação automática",
+   "tutela apenas familiar",
+   "situação irregular",
+   "proteção integral"
+  ],
+  "correta": 4,
+  "explicacao": "O ECA adota a doutrina da proteção integral."
+ },
+ {
+  "id": "q41835",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "ECA",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "O Conselho Tutelar é órgão:",
+  "alternativas": [
+   "exclusivo da polícia civil",
+   "permanente e autônomo, não jurisdicional",
+   "de caráter empresarial",
+   "do Poder Judiciário",
+   "temporário e subordinado ao prefeito"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 131 do ECA define o Conselho Tutelar nesses termos.",
+  "imagem": "imagens/POL-q41835.png"
+ },
+ {
+  "id": "q41836",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "ECA",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A internação de adolescente, medida socioeducativa mais grave, não pode exceder:",
+  "alternativas": [
+   "3 anos",
+   "10 anos",
+   "6 meses",
+   "1 ano",
+   "5 anos"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 121, § 3º, do ECA limita a internação a 3 anos."
+ },
+ {
+  "id": "q41837",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "ECA",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "O trabalho de menores de 16 anos é proibido, salvo na condição de:",
+  "alternativas": [
+   "estagiário, a partir dos 12 anos",
+   "voluntário, a partir dos 10 anos",
+   "aprendiz, a partir dos 14 anos",
+   "autônomo, a partir dos 13 anos",
+   "ajudante familiar sem idade mínima"
+  ],
+  "correta": 2,
+  "explicacao": "A Constituição veda trabalho abaixo de 16, salvo aprendiz desde os 14."
+ },
+ {
+  "id": "q41838",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Lei Maria da Penha",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A Lei Maria da Penha, de combate à violência doméstica e familiar contra a mulher, é a Lei nº:",
+  "alternativas": [
+   "10.741/2003",
+   "11.343/2006",
+   "13.140/2015",
+   "8.069/1990",
+   "11.340/2006"
+  ],
+  "correta": 4,
+  "explicacao": "A Lei Maria da Penha é a 11.340/2006.",
+  "imagem": "imagens/POL-q41838.png"
+ },
+ {
+  "id": "q41839",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Lei Maria da Penha",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "São formas de violência doméstica previstas na Lei Maria da Penha:",
+  "alternativas": [
+   "física, moral e tributária",
+   "apenas patrimonial e sexual",
+   "física, psicológica, sexual, patrimonial e moral",
+   "apenas física e psicológica",
+   "somente física"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 7º lista cinco formas: física, psicológica, sexual, patrimonial e moral."
+ },
+ {
+  "id": "q41840",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Lei Maria da Penha",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Entre as medidas protetivas de urgência está:",
+  "alternativas": [
+   "a mudança obrigatória da vítima de cidade",
+   "a prisão perpétua do agressor",
+   "a perda automática da guarda dos filhos pela vítima",
+   "o afastamento do agressor do lar",
+   "o pagamento de multa à vítima pelo Estado"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 22 prevê afastamento do agressor do lar ou local de convivência."
+ },
+ {
+  "id": "q41841",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Lei Maria da Penha",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Descumprir medida protetiva de urgência deferida em favor da mulher constitui:",
+  "alternativas": [
+   "mera infração administrativa",
+   "fato sem consequência jurídica",
+   "crime previsto na Lei Maria da Penha",
+   "contravenção punida só com advertência",
+   "conduta permitida se houver reconciliação"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 24-A tipifica o descumprimento de medida protetiva como crime.",
+  "imagem": "imagens/POL-q41841.png"
+ },
+ {
+  "id": "q41842",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Estatuto da Pessoa Idosa",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "O Estatuto da Pessoa Idosa (Lei 10.741/2003) protege pessoas com idade igual ou superior a:",
+  "alternativas": [
+   "55 anos",
+   "60 anos",
+   "65 anos",
+   "70 anos",
+   "50 anos"
+  ],
+  "correta": 1,
+  "explicacao": "Pessoa idosa é quem tem 60 anos ou mais."
+ },
+ {
+  "id": "q41843",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Estatuto da Pessoa Idosa",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A prioridade especial no atendimento é assegurada às pessoas idosas com mais de:",
+  "alternativas": [
+   "70 anos",
+   "80 anos",
+   "75 anos",
+   "60 anos",
+   "65 anos"
+  ],
+  "correta": 1,
+  "explicacao": "O estatuto garante prioridade especial aos maiores de 80 anos."
+ },
+ {
+  "id": "q41844",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Estatuto da Pessoa Idosa",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A gratuidade no transporte coletivo público urbano é assegurada a partir dos:",
+  "alternativas": [
+   "75 anos",
+   "60 anos",
+   "65 anos",
+   "62 anos",
+   "70 anos"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 39 garante gratuidade urbana a partir dos 65 anos.",
+  "imagem": "imagens/POL-q41844.png"
+ },
+ {
+  "id": "q41845",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Lei de Drogas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A Lei de Drogas brasileira é a Lei nº:",
+  "alternativas": [
+   "11.343/2006",
+   "11.340/2006",
+   "10.741/2003",
+   "8.069/1990",
+   "9.455/1997"
+  ],
+  "correta": 0,
+  "explicacao": "A Lei 11.343/2006 institui o SISNAD e trata das drogas."
+ },
+ {
+  "id": "q41846",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Lei de Drogas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Quem adquire ou guarda droga para consumo pessoal está sujeito, pelo art. 28 da Lei de Drogas, a:",
+  "alternativas": [
+   "prisão perpétua",
+   "advertência, prestação de serviços à comunidade ou medida educativa",
+   "multa de 500 salários mínimos",
+   "perda da nacionalidade",
+   "pena de reclusão de 5 a 15 anos"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 28 prevê penas alternativas, sem prisão."
+ },
+ {
+  "id": "q41847",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Lei de Drogas",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "O crime de tráfico de drogas (art. 33) tem pena de reclusão de:",
+  "alternativas": [
+   "8 a 20 anos",
+   "5 a 15 anos",
+   "15 a 30 anos",
+   "1 a 3 anos",
+   "2 a 4 anos"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 33 prevê reclusão de 5 a 15 anos.",
+  "imagem": "imagens/POL-q41847.png"
+ },
+ {
+  "id": "q41848",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Abuso de autoridade",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A Lei de Abuso de Autoridade vigente é a Lei nº:",
+  "alternativas": [
+   "11.343/2006",
+   "13.022/2014",
+   "13.140/2015",
+   "13.869/2019",
+   "12.527/2011"
+  ],
+  "correta": 3,
+  "explicacao": "A Lei 13.869/2019 dispõe sobre crimes de abuso de autoridade."
+ },
+ {
+  "id": "q41849",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Abuso de autoridade",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Os crimes da Lei de Abuso de Autoridade exigem, além do dolo, a finalidade específica de:",
+  "alternativas": [
+   "cumprir ordem judicial",
+   "prejudicar outrem, beneficiar a si ou a terceiro, ou agir por capricho ou satisfação pessoal",
+   "proteger patrimônio público",
+   "atender ocorrência de emergência",
+   "cumprir dever legal"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 1º, § 1º, exige essa finalidade específica."
+ },
+ {
+  "id": "q41850",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Abuso de autoridade",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Entre os efeitos da condenação por abuso de autoridade pode estar:",
+  "alternativas": [
+   "a aposentadoria com proventos integrais imediatos",
+   "a anistia de outras infrações",
+   "a perda do cargo e a inabilitação para função pública por até 5 anos",
+   "o aumento salarial",
+   "a promoção automática do agente"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 4º prevê perda do cargo e inabilitação por 1 a 5 anos.",
+  "imagem": "imagens/POL-q41850.png"
+ },
+ {
+  "id": "q41851",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "ECA",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A prioridade absoluta de crianças e adolescentes está prevista:",
+  "alternativas": [
+   "em resolução do conselho tutelar",
+   "no art. 227 da Constituição e no ECA",
+   "em nenhuma norma",
+   "apenas em decreto municipal",
+   "somente no Código Civil"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 227 da CF consagra a prioridade absoluta."
+ },
+ {
+  "id": "q41852",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Lei Maria da Penha",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "A violência patrimonial contra a mulher inclui:",
+  "alternativas": [
+   "recusar casamento",
+   "reter, subtrair ou destruir objetos, documentos e recursos econômicos da vítima",
+   "apenas agressão com lesões corporais",
+   "somente xingamentos em público",
+   "impedir a vítima de votar"
+  ],
+  "correta": 1,
+  "explicacao": "O art. 7º, IV, define a violência patrimonial nesses termos."
+ },
+ {
+  "id": "q41853",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Lei Maria da Penha",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Num atendimento a família em situação de vulnerabilidade, a equipe avalia a legislação aplicável. Considerando a legislação federal vigente, responda. É forma de violência doméstica e familiar contra a mulher prevista no art. 7º da Lei Maria da Penha:",
+  "alternativas": [
+   "violência física",
+   "violência tributária",
+   "violência eleitoral",
+   "violência administrativa",
+   "violência contratual"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 7º da Lei 11.340/2006 lista as formas física, psicológica, sexual, patrimonial e moral.",
+  "imagem": "imagens/POL-q41853.png"
+ },
+ {
+  "id": "q41854",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Lei Maria da Penha",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em capacitação sobre rede de proteção social, revisam-se leis federais correlatas. Considerando a legislação federal vigente, responda. NÃO é forma de violência doméstica prevista no art. 7º da Lei Maria da Penha:",
+  "alternativas": [
+   "violência eleitoral",
+   "violência sexual",
+   "violência patrimonial",
+   "violência moral",
+   "violência psicológica"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 7º da Lei 11.340/2006 lista as formas física, psicológica, sexual, patrimonial e moral."
+ },
+ {
+  "id": "q41855",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Lei Maria da Penha",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante ocorrência envolvendo pessoa idosa, o agente fundamenta sua conduta na lei. Considerando a legislação federal vigente, responda. Qual alternativa corresponde a forma de violência prevista na Lei 11.340/2006?",
+  "alternativas": [
+   "violência sexual",
+   "violência urbanística",
+   "violência previdenciária",
+   "violência administrativa",
+   "violência contratual"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 7º da Lei 11.340/2006 lista as formas física, psicológica, sexual, patrimonial e moral."
+ },
+ {
+  "id": "q41856",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Lei Maria da Penha",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa palestra sobre proteção integral, citam-se estatutos federais de proteção. Com base nas normas aplicáveis ao tema, assinale a alternativa correta. Qual alternativa NÃO consta entre as formas de violência da Lei 11.340/2006?",
+  "alternativas": [
+   "violência psicológica",
+   "violência patrimonial",
+   "violência contratual",
+   "violência moral",
+   "violência física"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 7º da Lei 11.340/2006 lista as formas física, psicológica, sexual, patrimonial e moral.",
+  "imagem": "imagens/POL-q41856.png"
+ },
+ {
+  "id": "q41857",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "Lei Maria da Penha",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Ao orientar uma mulher vítima de violência, o agente explica direitos previstos em lei. Com base nas normas aplicáveis ao tema, assinale a alternativa correta. É forma de violência doméstica e familiar contra a mulher prevista no art. 7º da Lei Maria da Penha:",
+  "alternativas": [
+   "violência urbanística",
+   "violência previdenciária",
+   "violência moral",
+   "violência aduaneira",
+   "violência tributária"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 7º da Lei 11.340/2006 lista as formas física, psicológica, sexual, patrimonial e moral."
+ },
+ {
+  "id": "q41858",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "ECA",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Em capacitação sobre rede de proteção social, revisam-se leis federais correlatas. À luz do ordenamento jurídico brasileiro, responda. Qual alternativa NÃO consta entre as medidas socioeducativas do ECA?",
+  "alternativas": [
+   "prestação de serviços à comunidade",
+   "pena de reclusão em presídio comum",
+   "liberdade assistida",
+   "inserção em regime de semiliberdade",
+   "obrigação de reparar o dano"
+  ],
+  "correta": 1,
+  "explicacao": "As medidas socioeducativas estão elencadas no art. 112 do ECA."
+ },
+ {
+  "id": "q41859",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "ECA",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Durante ocorrência envolvendo pessoa idosa, o agente fundamenta sua conduta na lei. À luz do ordenamento jurídico brasileiro, responda. É medida socioeducativa prevista no ECA para adolescente autor de ato infracional:",
+  "alternativas": [
+   "prisão perpétua socioeducativa",
+   "perda definitiva da nacionalidade",
+   "prestação de serviços à comunidade",
+   "multa aplicada diretamente ao adolescente",
+   "trabalho forçado em obra pública"
+  ],
+  "correta": 2,
+  "explicacao": "As medidas socioeducativas estão elencadas no art. 112 do ECA.",
+  "imagem": "imagens/POL-q41859.png"
+ },
+ {
+  "id": "q41860",
+  "materia": "Legislação Federal Correlata",
+  "assunto": "ECA",
+  "concursos": [
+   "gcm"
+  ],
+  "enunciado": "Numa palestra sobre proteção integral, citam-se estatutos federais de proteção. Tendo em vista a atuação profissional esperada, assinale a opção correta. NÃO é medida socioeducativa prevista no ECA:",
+  "alternativas": [
+   "advertência",
+   "liberdade assistida",
+   "inserção em regime de semiliberdade",
+   "internação em estabelecimento educacional",
+   "trabalho forçado em obra pública"
+  ],
+  "correta": 4,
+  "explicacao": "As medidas socioeducativas estão elencadas no art. 112 do ECA."
+ }
+]

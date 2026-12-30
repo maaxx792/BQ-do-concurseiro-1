@@ -1,0 +1,1 @@
+Imagens POL-q*.png: diagramas e tabelas autorais gerados por script (PIL) para o banco Carreiras Policiais do BQ do Concurseiro. Sem material de terceiros.

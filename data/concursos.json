@@ -75,19 +75,28 @@
     "id": "ppf",
     "nome": "PPF - Polícia Penal Federal",
     "banca": "PPF",
-    "arquivo": "questoes/ppf.json"
+    "arquivo": "questoes/ppf.json",
+    "compartilhados": [
+      "questoes/comum-policiais.json"
+    ]
   },
   {
     "id": "pc",
     "nome": "PC - Polícia Civil",
     "banca": "PC",
-    "arquivo": "questoes/pc.json"
+    "arquivo": "questoes/pc.json",
+    "compartilhados": [
+      "questoes/comum-policiais.json"
+    ]
   },
   {
     "id": "pm",
     "nome": "PM - Polícia Militar",
     "banca": "PM",
-    "arquivo": "questoes/pm.json"
+    "arquivo": "questoes/pm.json",
+    "compartilhados": [
+      "questoes/comum-policiais.json"
+    ]
   },
   {
     "id": "cbm",
@@ -102,19 +111,28 @@
     "id": "pp",
     "nome": "PP - Polícia Penal",
     "banca": "PP",
-    "arquivo": "questoes/pp.json"
+    "arquivo": "questoes/pp.json",
+    "compartilhados": [
+      "questoes/comum-policiais.json"
+    ]
   },
   {
     "id": "gcm",
     "nome": "GCM - Guarda Civil Municipal",
     "banca": "GCM",
-    "arquivo": "questoes/gcm.json"
+    "arquivo": "questoes/gcm.json",
+    "compartilhados": [
+      "questoes/comum-policiais.json"
+    ]
   },
   {
     "id": "pci",
     "nome": "PCi - Polícia Científica",
     "banca": "PCi",
-    "arquivo": "questoes/pci.json"
+    "arquivo": "questoes/pci.json",
+    "compartilhados": [
+      "questoes/comum-policiais.json"
+    ]
   },
   {
     "id": "samu",

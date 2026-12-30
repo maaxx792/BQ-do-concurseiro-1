@@ -126,7 +126,17 @@ async function json(caminho){
   if(!r.ok) throw new Error("Não foi possível abrir " + caminho);
   return r.json();
 }
-const questoes = async c => cache[c.id] ??= await json(c.arquivo);
+const questoes = async c => cache[c.id] ??= await (async () => {
+  const arquivos = [c.arquivo, ...(c.compartilhados || [])];
+  const listas = await Promise.all(arquivos.map(a => json(a)));
+  const vistas = new Set(), todas = [];
+  for(const q of listas.flat()){
+    if(q.concursos && !q.concursos.includes(c.id)) continue;
+    if(vistas.has(q.id)) continue;
+    vistas.add(q.id); todas.push(q);
+  }
+  return todas;
+})();
 
 // ---------- progresso: 1 linha JSON por usuário ----------
 async function carregar(){

@@ -25,6 +25,9 @@ section.box{background:linear-gradient(180deg,var(--up),var(--card));border:1px 
 .semana{display:flex;gap:10px;height:130px;align-items:flex-end}.semana div{flex:1;text-align:center;height:100%;display:flex;flex-direction:column;justify-content:flex-end;font-size:.75rem;color:var(--soft)}.semana i{display:block;min-height:6px;border-radius:8px 8px 3px 3px;background:linear-gradient(var(--pen),#0a2f8a);animation:sobe .7s ease both;transform-origin:bottom}@keyframes sobe{from{transform:scaleY(0)}}
 .bar{height:10px;background:#ffffff14;border-radius:9px;overflow:hidden;margin:4px 0 10px}.bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--pen),#8fd0ff);animation:enche .8s ease both;transform-origin:left}@keyframes enche{from{transform:scaleX(0)}}
 .alt{display:flex;gap:14px;width:100%;text-align:left;margin:10px 0;align-items:center;padding:14px}.alt span{flex:none;width:34px;height:34px;border-radius:10px;background:var(--card);display:grid;place-items:center;font-weight:800;color:var(--mark)}
+.altwrap{display:flex;gap:8px;align-items:stretch;margin:10px 0}.altwrap .alt{margin:0;flex:1}
+.lapis{flex:none;width:52px;font-size:1.1rem;display:grid;place-items:center}
+.alt.riscada{opacity:.4;text-decoration:line-through}
 .alt.ok{border-color:var(--ok);background:#35d3991f;animation:pulo .4s}.alt.ok span{background:var(--ok);color:#06140e}.alt.no{border-color:var(--no);background:#ff5d731f;animation:treme .35s}.alt.no span{background:var(--no);color:#1a0508}
 @keyframes pulo{50%{transform:scale(1.025)}}@keyframes treme{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
 .dots{display:flex;flex-wrap:wrap;gap:4px;margin:14px 0;max-height:120px;overflow:auto}.dots i{width:10px;height:10px;border-radius:3px;background:#ffffff18}.dots .d1{background:var(--ok)}.dots .d0{background:var(--no)}
@@ -325,12 +328,20 @@ async function abrir(c){
   });
 }
 
+
+const ehCertoErrado = q => q.alternativas.length === 2 && q.alternativas[0] === "Certo";
+const alternativasHtml = (q, classe = () => "") => q.alternativas.map((a,k) =>
+  `<div class="altwrap"><button class="alt${classe(k)}" data-k="${k}"><span>${"ABCDE"[k]}</span>${fmt(a)}</button>${ehCertoErrado(q) ? "" : `<button class="lapis" data-lapis="${k}" title="Riscar alternativa" aria-label="Riscar alternativa ${"ABCDE"[k]}">✏️</button>`}</div>`).join("");
+const ligarLapis = () => main.querySelectorAll("[data-lapis]").forEach(b => b.onclick = () =>
+  main.querySelector(`.alt[data-k="${b.dataset.lapis}"]`).classList.toggle("riscada"));
+
 function questao(c, fila, i){
   const q = fila[i]; if(!q) return abrir(c);
   topo("lista");
   main.innerHTML = `<section class="box"><small>${esc(q.materia)}, questão ${i+1} de ${fila.length}</small>
   <p>${fmt(q.enunciado)}</p>${q.imagem ? `<a href="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" target="_blank" rel="noopener" title="Toque para ampliar"><img class="fig" src="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" alt="Figura da questão"></a>` : ""}
-  ${q.alternativas.map((a,k) => `<button class="alt" data-k="${k}"><span>${"ABCDE"[k]}</span>${fmt(a)}</button>`).join("")}<div id="fim" aria-live="polite"></div></section>`;
+  ${alternativasHtml(q)}<div id="fim" aria-live="polite"></div></section>`;
+  ligarLapis();
   const botoes = main.querySelectorAll(".alt");
   botoes.forEach(b => b.onclick = () => {
     const k = +b.dataset.k, acertou = k === q.correta, resp = P.resp[c.id];
@@ -395,7 +406,7 @@ function prova(c, cfg, fila, i, respostas, fimEm){
   main.innerHTML = `<section class="box"><small>Simulado ${esc(c.nome)} — ${esc(q.materia)}, questão ${i+1} de ${fila.length} · <b id="relogio">${relogio()}</b> restantes</small>
   <div class="bar"><i style="width:${Object.keys(respostas).length/fila.length*100}%"></i></div>
   <p>${fmt(q.enunciado)}</p>${q.imagem ? `<a href="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" target="_blank" rel="noopener" title="Toque para ampliar"><img class="fig" src="${esc(new URL(q.imagem, new URL(BASE, location.href)))}" alt="Figura da questão"></a>` : ""}
-  ${q.alternativas.map((a,k) => `<button class="alt${respostas[q.id] === k ? " ok" : ""}" data-k="${k}"><span>${"ABCDE"[k]}</span>${fmt(a)}</button>`).join("")}
+  ${alternativasHtml(q, k => respostas[q.id] === k ? " ok" : "")}
   <p>${i ? `<button id="ant">Anterior</button> ` : ""}${i+1 < fila.length ? `<button class="pri" id="prox">Próxima</button> ` : ""}<button id="fin">Finalizar simulado</button></p></section>`;
   clearInterval(window._simTimer);
   window._simTimer = setInterval(() => {
@@ -403,10 +414,12 @@ function prova(c, cfg, fila, i, respostas, fimEm){
     el.textContent = relogio();
     if(restante() <= 0){ clearInterval(window._simTimer); aviso("Tempo esgotado!"); resultado(c, fila, respostas); }
   }, 1000);
+  ligarLapis();
   main.querySelectorAll(".alt").forEach(b => b.onclick = () => {
     respostas[q.id] = +b.dataset.k;
-    if(i+1 < fila.length) prova(c, cfg, fila, i+1, respostas, fimEm);
-    else prova(c, cfg, fila, i, respostas, fimEm);
+    main.querySelectorAll(".alt").forEach(x => x.classList.toggle("ok", x === b));
+    const barra = main.querySelector(".bar i");
+    if(barra) barra.style.width = (Object.keys(respostas).length/fila.length*100) + "%";
   });
   if($("#ant")) $("#ant").onclick = () => prova(c, cfg, fila, i-1, respostas, fimEm);
   if($("#prox")) $("#prox").onclick = () => prova(c, cfg, fila, i+1, respostas, fimEm);

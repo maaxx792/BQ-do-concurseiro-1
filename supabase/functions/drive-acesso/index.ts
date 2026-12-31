@@ -2,7 +2,13 @@ import { createClient } from "npm:@supabase/supabase-js@2";
 import { JWT } from "npm:google-auth-library@9";
 
 const env = (n: string) => Deno.env.get(n)!;
-const db = createClient(env("SUPABASE_URL"), JSON.parse(env("SUPABASE_SECRET_KEYS")).default);
+const chaveSecreta = (() => {
+  const legada = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
+  if (legada) return legada;
+  const bruta = Deno.env.get("SUPABASE_SECRET_KEYS") || "";
+  try { return JSON.parse(bruta).default || bruta; } catch { return bruta; }
+})();
+const db = createClient(env("SUPABASE_URL"), chaveSecreta);
 const conta = JSON.parse(env("GOOGLE_SERVICE_ACCOUNT"));
 const google = new JWT({ email: conta.client_email, key: conta.private_key, scopes: ["https://www.googleapis.com/auth/drive"] });
 
@@ -36,7 +42,14 @@ async function processar(linha: any, apagado = false) {
   }
 }
 
+const cors = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type, x-segredo",
+  "Access-Control-Allow-Methods": "POST, OPTIONS",
+};
+
 Deno.serve(async (req) => {
+  if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
   // Caminho 1: webhook do banco (header secreto)
   if (req.headers.get("x-segredo") === env("WEBHOOK_SECRET")) {
     const ev = await req.json();
@@ -55,5 +68,5 @@ Deno.serve(async (req) => {
   const { data: linhas } = await db.from("acessos").select().eq("email", email);
   for (const linha of linhas || []) await processar(linha);
   const { data: depois } = await db.from("acessos").select("aprovado,sincronizado,nivel").eq("email", email);
-  return Response.json(depois || []);
+  return Response.json(depois || [], { headers: cors });
 });

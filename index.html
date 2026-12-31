@@ -32,7 +32,22 @@ section.box{background:linear-gradient(180deg,var(--up),var(--card));border:1px 
 @keyframes pulo{50%{transform:scale(1.025)}}@keyframes treme{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
 .dots{display:flex;flex-wrap:wrap;gap:4px;margin:14px 0;max-height:120px;overflow:auto}.dots i{width:10px;height:10px;border-radius:3px;background:#ffffff18}.dots .d1{background:var(--ok)}.dots .d0{background:var(--no)}
 .medal{border:1px dashed var(--line);border-radius:16px;padding:16px;text-align:center;filter:grayscale(1);opacity:.45}.medal::before{content:"★";display:block;font-size:2rem;color:var(--mark)}.medal.on{filter:none;opacity:1;border:1px solid var(--mark);background:radial-gradient(circle at top,#1f6bff40,transparent 75%)}
-.capas.lista{grid-template-columns:1fr}.capas.lista .capa{aspect-ratio:auto;height:76px}.capas:not(.lista) .capa.pronta b{display:none}.capas.lista .capa.pronta img{object-position:center 30%}.capas{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:18px;margin-bottom:20px}
+.capas.lista{grid-template-columns:1fr}
+.capa-wrap{display:flex;flex-direction:column;gap:8px}
+.nome-capa{font:800 1.05rem/1.2 "Bricolage Grotesque",sans-serif;text-align:left;padding:0 2px}
+.capas:not(.lista) .capa b{display:none}
+.capas.lista .nome-capa{display:none}
+.capas.lista .capa-wrap{display:block}
+#voltar-site{align-self:flex-start}
+.anki-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.deck{position:relative;border:1px solid var(--line);border-radius:20px;padding:20px;background:linear-gradient(160deg,var(--up),var(--card));overflow:hidden}
+.deck::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,var(--c,var(--pen)),transparent)}
+.deck h2{font-size:1.25rem;margin:6px 0 4px}
+.deck .icone{font-size:1.8rem}
+.deck .acoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.mini-cartoes{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:14px}
+.mini-cartao{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card)}
+.mini-cartao p{margin:.4em 0}.capas.lista .capa{aspect-ratio:auto;height:76px}.capas:not(.lista) .capa.pronta b{display:none}.capas.lista .capa.pronta img{object-position:center 30%}.capas{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:18px;margin-bottom:20px}
 .capa{position:relative;aspect-ratio:3/4;padding:0;overflow:hidden;border-radius:20px;background:repeating-linear-gradient(135deg,#ffffff0a 0 14px,transparent 14px 28px),linear-gradient(160deg,#1f6bff,#02040a)}.capa:hover{box-shadow:0 18px 40px #1f6bff66}
 .capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}.capa:hover img{transform:scale(1.07)}
 .capa b{position:absolute;inset:auto 0 0;padding:50px 14px 14px;background:linear-gradient(transparent,#000e);text-align:left;font:800 1.2rem/1.15 "Bricolage Grotesque",sans-serif}.capa b small{display:block;font:500 .8rem Figtree,sans-serif;color:#c8d0ea;margin-top:4px}
@@ -159,9 +174,10 @@ addEventListener("visibilitychange", () => document.hidden && gravar());
 const ico = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const ABAS = [["painel","Início","M3 11l9-8 9 8M5 10v10h14V10"],["lista","Questões","M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"],["materiais","Materiais","M3 6a2 2 0 012-2h4l2 3h8a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2z"],["anki","Anki","M8 4h11a1 1 0 011 1v11M4 8h12v12H4z"]];
 function topo(aba){
-  $("header").innerHTML = `<b>BQ do Concurseiro</b><nav>${ABAS.map(([id,nome,d]) => `<button data-a="${id}">${ico(d)}${nome}</button>`).join("")}</nav><button data-a="configuracoes">⚙ Configurações</button>`;
+  $("header").innerHTML = `<b>BQ do Concurseiro</b><button id="voltar-site" ${pilhaTelas.length > 1 ? "" : "hidden"}>← Voltar</button><nav>${ABAS.map(([id,nome,d]) => `<button data-a="${id}">${ico(d)}${nome}</button>`).join("")}</nav><button data-a="configuracoes">⚙ Configurações</button>`;
   $(`[data-a="${aba}"]`)?.setAttribute("aria-current","page");
-  $("header").querySelectorAll("button").forEach(x => x.onclick = () => ({painel, lista:() => lista(), materiais:() => materiais(), anki, configuracoes})[x.dataset.a]());
+  $("header").querySelectorAll("nav button, button[data-a]").forEach(x => x.onclick = () => ({painel, lista:() => lista(), materiais:() => materiais(), anki, configuracoes})[x.dataset.a]?.());
+  const bv = $("#voltar-site"); if(bv) bv.onclick = () => history.back();
   main.classList.remove("entra"); void main.offsetWidth; main.classList.add("entra"); scrollTo(0,0);
 }
 function confete(){
@@ -258,7 +274,7 @@ function login(){
 let areas = [];
 function capas(abrirArea, aba){
   const visiveis = areas.map((a,i) => [a,i]).filter(([a]) => !a.abas || a.abas.includes(aba));
-  const cartao = ([a,i]) => `<button class="capa${a.capa_pronta ? " pronta" : ""}" data-area="${i}"${a.cor ? ` style="background:repeating-linear-gradient(135deg,#ffffff0a 0 14px,transparent 14px 28px),linear-gradient(160deg,${a.cor},#0a0502)"` : ""}><img src="${esc(BASE + a.capa)}" alt="" onerror="this.remove()"><b>${esc(a.nome)}</b></button>`;
+  const cartao = ([a,i]) => `<div class="capa-wrap"><button class="capa${a.capa_pronta ? " pronta" : ""}" data-area="${i}"${a.cor ? ` style="background:repeating-linear-gradient(135deg,#ffffff0a 0 14px,transparent 14px 28px),linear-gradient(160deg,${a.cor},#0a0502)"` : ""}><img src="${esc(BASE + a.capa)}" alt="" onerror="this.remove()"><b>${esc(a.nome)}</b></button><div class="nome-capa">${esc(a.nome)}</div></div>`;
   const emLista = localStorage.visao === "lista";
   const classe = emLista ? "capas lista" : "capas";
   main.insertAdjacentHTML("beforeend", `<p><button id="alternar-visao">${emLista ? "▦ Ver em grade" : "☰ Ver em lista"}</button></p>`);
@@ -469,10 +485,12 @@ async function anki(){
         tokens.every(tok => semAcento([d.nome, d.id, ALIASES[d.id] || "", c.assunto, c.frente, c.verso].join(" ")).includes(tok)));
       return {d, cs, f: fila(d, cs)};
     }).filter(x => x.cs.length || x.d.id === "meus");
-    $("#anki-lista").innerHTML = filtrados.length ? filtrados.map((x,i) =>
-      `<section class="box"><h2>${esc(x.d.nome)}</h2><p><small>${x.f.length} cartões para agora</small></p>
-      <button class="pri" data-d="${i}">Revisar</button> <button data-ver="${i}">Ver todos os cartões</button>
-      <div id="todos-${i}"></div></section>`).join("")
+    const icones = {portugues:"📖",matematica:"📐",rlm:"🧩",informatica:"💻",ingles:"🌎",constitucional:"⚖️",administrativo:"🏛️",meus:"⭐"};
+    const cores = {portugues:"#35d399",matematica:"#5c9dff",rlm:"#b388ff",informatica:"#4dd0e1",ingles:"#ffb74d",constitucional:"#ff5d73",administrativo:"#ffd54f",meus:"#f48fb1"};
+    $("#anki-lista").innerHTML = filtrados.length ? `<div class="anki-grade">${filtrados.map((x,i) =>
+      `<section class="deck" style="--c:${cores[x.d.id] || "var(--pen)"}"><div class="icone">${icones[x.d.id] || "🃏"}</div><h2>${esc(x.d.nome)}</h2><p><small>${x.f.length} cartões para agora</small></p>
+      <div class="acoes"><button class="pri" data-d="${i}">Revisar</button> <button data-ver="${i}">Ver todos</button></div>
+      <div id="todos-${i}"></div></section>`).join("")}</div>`
       : "<p>Nada encontrado com esse filtro.</p>";
     $("#anki-lista").querySelectorAll("[data-d]").forEach(b => b.onclick = () => {
       const x = filtrados[+b.dataset.d];
@@ -480,10 +498,10 @@ async function anki(){
     });
     $("#anki-lista").querySelectorAll("[data-ver]").forEach(b => b.onclick = () => {
       const x = filtrados[+b.dataset.ver], alvo = $("#todos-" + b.dataset.ver);
-      if(alvo.innerHTML){ alvo.innerHTML = ""; b.textContent = "Ver todos os cartões"; return; }
-      b.textContent = "Esconder cartões";
-      alvo.innerHTML = x.cs.map(c => `<div class="box"><small>${esc(c.assunto || "")}</small>
-        <p><b>${esc(c.frente)}</b></p><p>${esc(c.verso)}</p></div>`).join("") || "<p>Nenhum cartão aqui ainda.</p>";
+      if(alvo.innerHTML){ alvo.innerHTML = ""; b.textContent = "Ver todos"; return; }
+      b.textContent = "Esconder";
+      alvo.innerHTML = `<div class="mini-cartoes">${x.cs.map(c => `<div class="mini-cartao"><small>${esc(c.assunto || "")}</small>
+        <p><b>${esc(c.frente)}</b></p><p>${esc(c.verso)}</p></div>`).join("")}</div>` || "<p>Nenhum cartão aqui ainda.</p>";
     });
   };
   $("#anki-concurso").onchange = render;
@@ -698,10 +716,58 @@ function resultado(c, fila, respostas){
   $("#outro").onclick = simulado;
 }
 
+// ---------- historico: botao voltar do navegador/mouse + botao no site ----------
+let pilhaTelas = [], voltando = false;
+function registrarTela(render){
+  if(voltando) return;
+  pilhaTelas.push(render);
+  history.pushState({tela: pilhaTelas.length}, "");
+}
+addEventListener("popstate", () => {
+  if(pilhaTelas.length <= 1) return;
+  pilhaTelas.pop();
+  voltando = true;
+  try { pilhaTelas[pilhaTelas.length - 1](); } finally { voltando = false; }
+});
+// cada tela entra na pilha ao ser chamada (sem empilhar ao voltar)
+for(const nome of ["painel","lista","materiais","anki","configuracoes","abrir","questao","simulado","prova","resultado","mostrarGrupo","criarCartao","carta"]){
+  const original = window[nome];
+  if(typeof original !== "function") continue;
+  window[nome] = function(...args){ registrarTela(() => original(...args)); return original(...args); };
+}
+
+async function telaChave(){
+  document.body.classList.remove("login");
+  topo("painel");
+  main.innerHTML = `<section class="box" style="max-width:560px;margin:auto"><h1>Coloque sua chave de segurança</h1>
+  <p>Para liberar seu acesso, coloque abaixo a chave de segurança que você recebeu na compra.</p>
+  <p>Se o administrador que te vendeu o acesso ainda não enviou a chave, é só pedir para ele.</p>
+  <p><small>Conta logada: ${esc(user.email)} — a chave vale para uma única conta Google, confira se é a certa.</small></p>
+  <input id="codigo" placeholder="XXXX-XXXX-XXXX" autocomplete="off" style="text-transform:uppercase">
+  <p><button class="pri" id="resgatar">Liberar acesso</button></p>
+  <p><button id="sem-chave">Continuar sem a chave por agora</button></p></section>`;
+  $("#sem-chave").onclick = () => painel();
+  $("#resgatar").onclick = async () => {
+    const codigo = $("#codigo").value.trim();
+    if(!codigo) return aviso("Coloque a chave de segurança.");
+    const btn = $("#resgatar"); btn.disabled = true;
+    const {data, error} = await sb.rpc("resgatar_codigo", {p_codigo: codigo});
+    if(error){ btn.disabled = false; return aviso(error.message); }
+    if(data === "ok" || data === "ja_tem_acesso"){ aviso("Acesso liberado!"); painel(); }
+    else if(data === "bloqueado"){ btn.disabled = false; aviso("Muitas tentativas erradas. Tente de novo em 1 hora."); }
+    else { btn.disabled = false; aviso("Chave inválida ou já usada. Confira e tente de novo."); }
+  };
+}
+
 async function iniciar(sessao){
   user = sessao?.user;
   try {
     [P, concursos, areas] = await Promise.all([carregar(), json("concursos.json"), json("areas.json")]);
+    if(sb && user){
+      const {data: acessos} = await sb.from("acessos").select("aprovado,sincronizado");
+      const liberado = (acessos || []).some(a => a.aprovado && a.sincronizado);
+      if(!liberado) return telaChave();
+    }
     painel();
   } catch(e){ main.textContent = "Erro ao carregar: " + e.message + ". Recarregue a página."; }
 }

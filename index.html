@@ -216,7 +216,10 @@ function configuracoes(){
   <h2>Conta</h2>
   <p><small>${user?.email ? "Logado como " + esc(user.email) : "Modo demonstração"}</small></p>
   ${sb ? `<p><small>Nível de acesso: <b>${esc(NOMES_NIVEL[nivelAcesso] || "sem chave ativada")}</b></small></p>
-  <p><button class="pri" id="ativar-codigo">Ativar código</button></p>` : ""}
+  <p><button class="pri" id="ativar-codigo">Ativar código</button></p>
+  <h3>Alterar conta Google</h3>
+  <p><small>Vai trocar de conta? Gere um código de transferência e cole ele logado na conta nova. Ao resgatar, o acesso sai desta conta e vai para a nova.</small></p>
+  <p><button id="transferir">Gerar código de transferência</button></p><p id="codtransf"></p>` : ""}
   ${sb ? '<p><button id="sair">Sair da conta</button></p>' : ""}
   <h2>Sobre</h2>
   <p><a href="termos.html" target="_blank" rel="noopener">Termos de serviço</a></p>
@@ -255,6 +258,12 @@ function configuracoes(){
   $("#tema-escuro").onclick = () => tema(false);
   $("#tema-claro").onclick = () => tema(true);
   if($("#ativar-codigo")) $("#ativar-codigo").onclick = () => telaChave(true);
+  if($("#transferir")) $("#transferir").onclick = async () => {
+    const btn = $("#transferir"); btn.disabled = true;
+    const {data, error} = await sb.rpc("gerar_transferencia");
+    if(error){ btn.disabled = false; return aviso(error.message); }
+    $("#codtransf").innerHTML = `Seu código de transferência: <b>${esc(data)}</b><br><small>Guarde bem: ele só pode ser usado uma vez, na conta nova.</small>`;
+  };
   if($("#sair")) $("#sair").onclick = sair;
   if($("#excluir")) $("#excluir").onclick = async () => {
     if(!confirm("Excluir sua conta para sempre? Progresso e acesso serão apagados.")) return;
@@ -327,11 +336,6 @@ async function materiais(area){
     topoHtml = `<section class="box"><h2>${comErro ? "Problema na liberação" : "Liberando seu acesso"}</h2>
       <p>${comErro ? "Houve um problema ao liberar no Drive. Avise o administrador que vendeu seu acesso." : "Código aceito, liberando no Drive. Atualize a página em instantes."}</p></section>`;
   }
-  if(sb && liberado){
-    topoHtml = `<section class="box"><h2>Alterar conta Google</h2>
-      <p>Vai trocar de conta? Gere um código de transferência e cole ele logado na conta nova. Ao resgatar, o acesso sai desta conta (${esc(user.email)}) e vai para a nova.</p>
-      <button class="pri" id="transferir">Gerar código de transferência</button><p id="codtransf"></p></section>`;
-  }
   main.innerHTML = `<h1>${area ? esc(area.nome) : "Materiais"}</h1>` + topoHtml + (area ? daArea(area) : []).map(c => {
     const itens = lista.filter(m => m.concurso === c.id);
     const feitos = itens.filter(m => P.vistos[m.drive_id]).length;
@@ -346,13 +350,6 @@ async function materiais(area){
     : area && !daArea(area).length ? `<section class="box"><p>Em breve.</p></section>` : "");
   if(sb && pendente && !comErro) sincronizarDrive().then(l => { if(l?.sincronizado) materiais(area); });
   if(!area) capas(materiais, "materiais");
-  const btnTransf = $("#transferir");
-  if(btnTransf) btnTransf.onclick = async () => {
-    btnTransf.disabled = true;
-    const {data, error} = await sb.rpc("gerar_transferencia");
-    if(error){ btnTransf.disabled = false; return aviso(error.message); }
-    $("#codtransf").innerHTML = `Seu código de transferência: <b>${esc(data)}</b><br>Guarde bem: ele só pode ser usado uma vez, na conta nova.`;
-  };
   main.querySelectorAll("[data-id]").forEach(b => b.onclick = () => {
     const id = b.dataset.id;
     if(!P.vistos[id]){ P.vistos[id] = 1; P.xp += 5; salvar(); aviso("+5 XP"); }

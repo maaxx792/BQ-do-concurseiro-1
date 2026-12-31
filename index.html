@@ -416,6 +416,9 @@ function lista(area){
 }
 
 // ---------- Anki: repetição espaçada ----------
+const ALIASES = {rlm:"rlm raciocinio logico matematico", portugues:"lingua portuguesa", ingles:"lingua inglesa lingua estrangeira",
+constitucional:"direito constitucional cf", administrativo:"direito administrativo", informatica:"ti tecnologia da informacao",
+matematica:"matematica basica"};
 async function anki(){
   topo("anki");
   let decks;
@@ -440,7 +443,7 @@ async function anki(){
     const filtrados = todos.map(d => {
       const cs = (cache["anki-"+d.id] || []).filter(c =>
         (!conc || !(c.concursos || []).length || c.concursos.includes(conc)) &&
-        tokens.every(tok => semAcento([d.nome, c.assunto, c.frente, c.verso].join(" ")).includes(tok)));
+        tokens.every(tok => semAcento([d.nome, d.id, ALIASES[d.id] || "", c.assunto, c.frente, c.verso].join(" ")).includes(tok)));
       return {d, cs, f: fila(d, cs)};
     }).filter(x => x.cs.length || x.d.id === "meus");
     $("#anki-lista").innerHTML = filtrados.length ? filtrados.map((x,i) =>

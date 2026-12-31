@@ -21,7 +21,8 @@
    "stn",
    "tcu"
   ],
-  "secao": "concursos"
+  "secao": "concursos",
+  "capa_pronta": true
  },
  {
   "id": "juridica",
@@ -37,7 +38,8 @@
    "trf",
    "trt"
   ],
-  "secao": "concursos"
+  "secao": "concursos",
+  "capa_pronta": true
  },
  {
   "id": "bancarios",
@@ -78,7 +80,8 @@
    "ppf",
    "prf"
   ],
-  "secao": "concursos"
+  "secao": "concursos",
+  "capa_pronta": true
  },
  {
   "id": "militares",

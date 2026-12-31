@@ -448,11 +448,19 @@ async function anki(){
     }).filter(x => x.cs.length || x.d.id === "meus");
     $("#anki-lista").innerHTML = filtrados.length ? filtrados.map((x,i) =>
       `<section class="box"><h2>${esc(x.d.nome)}</h2><p><small>${x.f.length} cartões para agora</small></p>
-      <button class="pri" data-d="${i}">Revisar</button></section>`).join("")
+      <button class="pri" data-d="${i}">Revisar</button> <button data-ver="${i}">Ver todos os cartões</button>
+      <div id="todos-${i}"></div></section>`).join("")
       : "<p>Nada encontrado com esse filtro.</p>";
     $("#anki-lista").querySelectorAll("[data-d]").forEach(b => b.onclick = () => {
       const x = filtrados[+b.dataset.d];
       x.f.length ? carta(x.d, x.f) : aviso("Nada para revisar hoje aqui.");
+    });
+    $("#anki-lista").querySelectorAll("[data-ver]").forEach(b => b.onclick = () => {
+      const x = filtrados[+b.dataset.ver], alvo = $("#todos-" + b.dataset.ver);
+      if(alvo.innerHTML){ alvo.innerHTML = ""; b.textContent = "Ver todos os cartões"; return; }
+      b.textContent = "Esconder cartões";
+      alvo.innerHTML = x.cs.map(c => `<div class="box"><small>${esc(c.assunto || "")}</small>
+        <p><b>${esc(c.frente)}</b></p><p>${esc(c.verso)}</p></div>`).join("") || "<p>Nenhum cartão aqui ainda.</p>";
     });
   };
   $("#anki-concurso").onchange = render;

@@ -341,6 +341,7 @@ async function materiais(area){
         ? `<button class="alt" data-id="${esc(area.drive_id)}" data-t="${esc(area.nome)}"><span>${P.vistos[area.drive_id]?"✓":"▶"}</span>Abrir no Drive</button>`
         : "<p>Libere o acesso com seu código para abrir os materiais.</p>"}</section>`
     : area && !daArea(area).length ? `<section class="box"><p>Em breve.</p></section>` : "");
+  if(sb && pendente && !comErro) sincronizarDrive().then(l => { if(l?.sincronizado) materiais(area); });
   if(!area) capas(materiais, "materiais");
   const btnTransf = $("#transferir");
   if(btnTransf) btnTransf.onclick = async () => {
@@ -745,6 +746,16 @@ function telaBloqueada(area, nivelNecessario){
   $("#ativar").onclick = () => telaChave(true);
 }
 
+// pede a liberação no Drive na hora (sem esperar o webhook) e aguarda confirmar
+async function sincronizarDrive(){
+  try { await sb.functions.invoke("drive-acesso", {body:{}}); } catch(e){}
+  for(let i = 0; i < 15; i++){
+    const {data} = await sb.from("acessos").select("aprovado,sincronizado,erro,nivel");
+    const linha = (data || []).find(a => a.aprovado);
+    if(linha?.sincronizado || linha?.erro) return linha;
+    await new Promise(r => setTimeout(r, 2000));
+  }
+}
 const formatarCodigo = v => {
   const limpo = String(v || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 16);
   return [limpo.slice(0,4), limpo.slice(4,8), limpo.slice(8,12), limpo.slice(12,16)].filter(Boolean).join("-");
@@ -774,7 +785,11 @@ async function telaChave(upgrade){
     if(data === "ok" || data === "ja_tem_acesso"){
       const {data: acessos} = await sb.from("acessos").select("aprovado,nivel");
       nivelAcesso = Math.max(0, ...(acessos || []).filter(a => a.aprovado).map(a => a.nivel || 1));
-      aviso(data === "ok" ? "Acesso liberado: " + (NOMES_NIVEL[nivelAcesso] || "") + "!" : "Esse código não libera mais do que você já tem.");
+      if(data === "ok"){
+        btn.textContent = "Liberando seu acesso ao Drive…";
+        await sincronizarDrive();
+        aviso("Acesso liberado: " + (NOMES_NIVEL[nivelAcesso] || "") + "!");
+      } else aviso("Esse código não libera mais do que você já tem.");
       painel();
     }
     else if(data === "bloqueado"){ btn.disabled = false; aviso("Muitas tentativas erradas. Tente de novo em 1 hora."); }

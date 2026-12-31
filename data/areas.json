@@ -8,7 +8,8 @@
    "ibge",
    "inss"
   ],
-  "secao": "concursos"
+  "secao": "concursos",
+  "capa_pronta": true
  },
  {
   "id": "fiscal",

@@ -62,6 +62,7 @@ body.fonte-grande{font-size:18px}
 body.sem-animacao *,body.sem-animacao *::before,body.sem-animacao *::after{animation:none!important;transition:none!important}
 body.claro{color-scheme:light;--bg:#f4f6fb;--card:#ffffff;--up:#eef2fa;--ink:#101828;--soft:#5b6b82;--line:#d5deee;--pen:#1f6bff;--mark:#0b47d1;background:radial-gradient(900px 500px at 85% -10%,#cfe0ff 0,transparent 70%),var(--bg)}
 body.claro nav{background:#ffffffe8;box-shadow:0 8px 24px #1f6bff22}
+body.sem-acesso nav,body.sem-acesso header>button{display:none}
 body.claro .dots i{background:#00000018}
 body.claro section.box{box-shadow:0 10px 26px #1f6bff14}
 body.claro .bar{background:#1f6bff1f}
@@ -194,6 +195,7 @@ function confete(){
 }
 
 function configuracoes(){
+  if(sb && user && nivelAcesso === 0) return telaChave();
   topo("configuracoes");
   const claro = document.body.classList.contains("claro");
   main.innerHTML = `<section class="box"><h1>Configurações</h1>
@@ -308,6 +310,7 @@ const daArea = a => concursos.filter(c => a.concursos.includes(c.id));
 
 // ---------- materiais do Drive ----------
 async function materiais(area){
+  if(sb && user && nivelAcesso === 0) return telaChave();
   topo("materiais");
   let lista, acessos = [];
   try {
@@ -365,6 +368,8 @@ function numeros(){
 const seqAtual = () => P.ult >= dia(-1) ? P.seq : 0;
 
 async function painel(){
+  if(sb && user && nivelAcesso === 0) return telaChave();
+  document.body.classList.remove("sem-acesso");
   topo("painel");
   const {n, ok} = numeros(), nivel = Math.floor(P.xp/100)+1, hoje = P.ult === dia() ? P.hoje : 0;
   const medalhas = [["Primeiro passo","1 questão",n>=1],["Aquecido","50 questões",n>=50],["Maratonista","500 questões",n>=500],["Constância","7 dias seguidos",P.seq>=7],["Pontaria","80% em 20 ou mais",n>=20&&ok/n>=.8],["Nível 10","900 XP",nivel>=10]];
@@ -763,6 +768,7 @@ const formatarCodigo = v => {
 
 async function telaChave(upgrade){
   document.body.classList.remove("login");
+  document.body.classList.toggle("sem-acesso", !upgrade);
   topo("painel");
   main.innerHTML = `<section class="box" style="max-width:560px;margin:auto"><h1>${upgrade ? "Ativar código" : "Coloque sua chave de segurança"}</h1>
   <p>${upgrade

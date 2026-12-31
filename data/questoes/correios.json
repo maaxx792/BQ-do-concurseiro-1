@@ -6,16 +6,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Leia: 'A agência abriu mais cedo na segunda-feira para atender quem precisava enviar encomendas antes do feriado.' A finalidade da abertura antecipada foi: Observe a imagem de apoio.",
+  "enunciado": "Em um aviso interno, a chefia informou: 'Na segunda-feira, a agência abrirá uma hora mais cedo, exclusivamente para receber encomendas de clientes que precisam despachá-las antes do feriado prolongado.' Um atendente resumiu o aviso para a equipe. De acordo com o texto, a finalidade da abertura antecipada foi: Observe a imagem de apoio.",
   "alternativas": [
-   "contratar novos carteiros",
-   "atender envios antes do feriado",
-   "reduzir o preço das encomendas",
-   "fechar a agência no feriado",
-   "mudar o endereço da agência"
+   "contratar novos carteiros para reforçar a equipe durante o feriado",
+   "atender, antes do feriado, quem precisava enviar encomendas",
+   "reduzir o preço das encomendas postadas na segunda-feira",
+   "fechar a agência durante todo o feriado prolongado",
+   "transferir a agência para um endereço mais movimentado"
   ],
   "correta": 1,
-  "explicacao": "O texto indica o atendimento de envios antes do feriado.",
+  "explicacao": "O aviso liga a abertura antecipada ao recebimento de encomendas antes do feriado; não menciona contratação, preço, fechamento ou mudança de endereço.",
   "imagem": "imagens/ADM-q27601.png",
   "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
@@ -26,16 +26,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Leia: 'Embora chovesse, o carteiro concluiu a rota e entregou todas as correspondências.' A palavra 'embora' expressa ideia de:",
+  "enunciado": "Durante uma reunião de treinamento, foi lida a frase: 'Embora a chuva tenha sido intensa durante toda a manhã, o carteiro concluiu a rota e entregou todas as correspondências previstas.' Ao comentar a frase, o instrutor destacou a relação estabelecida pela palavra 'embora'. Essa palavra expressa ideia de:",
   "alternativas": [
-   "causa",
-   "concessão",
-   "comparação",
-   "finalidade",
-   "condição"
+   "causa, pois a chuva foi o motivo da conclusão da rota",
+   "concessão, pois apresenta um fato contrário ao resultado esperado",
+   "comparação, pois confronta a chuva com a entrega das cartas",
+   "finalidade, pois indica o objetivo de concluir a rota",
+   "condição, pois a entrega dependia de a chuva cessar"
   ],
   "correta": 1,
-  "explicacao": "Embora introduz fato contrário ao esperado: concessão.",
+  "explicacao": "'Embora' é conjunção concessiva: admite um obstáculo (chuva intensa) sem impedir o fato principal. Não indica causa, comparação, finalidade nem condição.",
   "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
@@ -45,16 +45,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Leia: 'O aviso foi afixado na porta, mas poucos moradores o leram.' Pode-se concluir que:",
+  "enunciado": "Em um condomínio, a administração afixou na porta da portaria um aviso sobre a coleta de encomendas, mas, no fim do dia, constatou que poucos moradores o haviam lido, e vários pacotes continuavam aguardando retirada. A partir dessas informações, pode-se concluir corretamente que:",
   "alternativas": [
-   "a leitura do aviso foi pequena",
-   "todos leram o aviso",
-   "a porta estava fechada",
-   "o aviso não foi afixado",
-   "os moradores escreveram o aviso"
+   "a leitura do aviso pelos moradores foi pequena",
+   "todos os moradores leram o aviso afixado na porta",
+   "a porta da portaria permaneceu fechada durante o dia",
+   "o aviso não chegou a ser afixado pela administração",
+   "os próprios moradores escreveram o aviso da portaria"
   ],
   "correta": 0,
-  "explicacao": "Poucos leram, logo a leitura foi pequena.",
+  "explicacao": "O texto afirma que poucos leram; logo, a leitura foi pequena. As demais alternativas negam ou extrapolam o que foi dito.",
   "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
@@ -103,16 +103,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Leia: 'A leitura diária amplia o vocabulário e facilita a escrita.' Segundo o texto, ler diariamente:",
+  "enunciado": "Em uma campanha de incentivo à leitura afixada na sala de espera, lia-se: 'A leitura diária, mesmo por poucos minutos, amplia o vocabulário e facilita a escrita de mensagens, cartas e documentos.' Um cliente perguntou o que o cartaz afirmava. Segundo o texto, ler diariamente:",
   "alternativas": [
-   "dispensa a escrita",
-   "prejudica a escrita",
-   "reduz o vocabulário",
-   "ajuda vocabulário e escrita",
-   "só serve para crianças"
+   "dispensa a prática da escrita no dia a dia",
+   "prejudica a escrita de mensagens e documentos",
+   "reduz o vocabulário de quem lê com frequência",
+   "ajuda a ampliar o vocabulário e facilita a escrita",
+   "só traz benefícios para crianças em idade escolar"
   ],
   "correta": 3,
-  "explicacao": "É o que afirma o enunciado.",
+  "explicacao": "O cartaz atribui dois efeitos à leitura diária: ampliar o vocabulário e facilitar a escrita, sem restringi-la a crianças.",
   "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
@@ -122,16 +122,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Leia: 'Se o endereço estiver incompleto, a entrega poderá atrasar.' A oração iniciada por 'se' expressa: Observe a imagem de apoio.",
+  "enunciado": "Um folheto de orientações aos clientes advertia: 'Se o endereço estiver incompleto, sem número ou sem CEP, a entrega poderá atrasar e o objeto poderá retornar ao remetente.' Ao analisar o folheto em um treinamento, a oração iniciada por 'se' foi classificada como expressão de: Observe a imagem de apoio.",
   "alternativas": [
-   "comparação",
-   "conclusão",
-   "tempo",
-   "certeza absoluta",
-   "condição"
+   "comparação entre o endereço e o prazo de entrega",
+   "conclusão tirada a partir de fatos já comprovados",
+   "tempo, indicando o momento exato da entrega",
+   "certeza absoluta de que haverá atraso na entrega",
+   "condição para que o atraso possa ocorrer"
   ],
   "correta": 4,
-  "explicacao": "Se introduz condição para o atraso.",
+  "explicacao": "'Se' introduz condição: o atraso só poderá ocorrer caso o endereço esteja incompleto. Note o 'poderá', que afasta a certeza absoluta.",
   "imagem": "imagens/ADM-q27607.png",
   "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
@@ -142,16 +142,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Leia: 'O bairro cresceu tanto que novas ruas foram abertas.' A expressão 'tanto que' indica:",
+  "enunciado": "Em uma reportagem sobre o crescimento de um bairro atendido por uma nova agência, lia-se: 'O bairro cresceu tanto nos últimos anos que novas ruas foram abertas e o número de entregas dobrou.' Na frase, a expressão 'tanto que' estabelece entre o crescimento e a abertura de ruas uma relação de:",
   "alternativas": [
-   "alternância",
-   "dúvida",
-   "finalidade",
-   "consequência",
-   "oposição"
+   "alternância, indicando escolha entre duas possibilidades",
+   "dúvida quanto ao crescimento real do bairro",
+   "finalidade, indicando o objetivo do crescimento",
+   "consequência, pois a abertura de ruas resultou do crescimento",
+   "oposição entre o crescimento e as novas ruas"
   ],
   "correta": 3,
-  "explicacao": "O crescimento teve como consequência novas ruas.",
+  "explicacao": "'Tanto... que' é estrutura consecutiva: o grau do crescimento gerou a consequência de novas ruas e mais entregas.",
   "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
@@ -200,16 +200,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um texto que apresenta fatos, personagens e enredo, com começo, meio e fim, é predominantemente:",
+  "enunciado": "Uma atendente organizava textos para um mural e separou um deles: contava a história de um carteiro, com personagens, conflito, desenrolar dos fatos e desfecho, em ordem temporal. Considerando essas características predominantes — fatos, personagens e enredo, com começo, meio e fim —, esse texto é predominantemente:",
   "alternativas": [
-   "narrativo",
-   "descritivo",
-   "injuntivo",
-   "expositivo científico",
-   "argumentativo"
+   "narrativo, pois relata fatos encadeados com personagens e enredo",
+   "descritivo, pois apenas detalha características de um lugar",
+   "injuntivo, pois orienta o leitor a executar uma tarefa",
+   "expositivo científico, pois apresenta uma teoria comprovada",
+   "argumentativo, pois defende uma tese com argumentos"
   ],
   "correta": 0,
-  "explicacao": "Enredo e personagens caracterizam narração.",
+  "explicacao": "Enredo, personagens e sucessão de fatos com desfecho são marcas da narração; não há instrução, tese nem mera descrição.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -219,16 +219,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Receitas e manuais de instrução, que orientam o leitor a agir, são textos:",
+  "enunciado": "Ao montar um kit de boas-vindas, um supervisor incluiu um manual de procedimentos e uma receita de bolo para a festa da equipe. Ambos os textos orientam o leitor, passo a passo, sobre como agir para alcançar um resultado. Receitas e manuais de instrução, por essa função predominante, são textos:",
   "alternativas": [
-   "injuntivos",
-   "dramáticos",
-   "líricos",
-   "narrativos",
-   "descritivos"
+   "injuntivos, pois orientam o leitor a realizar ações",
+   "dramáticos, pois foram feitos para encenação teatral",
+   "líricos, pois expressam sentimentos do eu poético",
+   "narrativos, pois contam uma história com enredo",
+   "descritivos, pois apenas caracterizam objetos e lugares"
   ],
   "correta": 0,
-  "explicacao": "Injunção orienta uma ação.",
+  "explicacao": "A injunção é a tipologia do orientar/fazer: verbos no imperativo e sequência de passos, como em receitas e manuais.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -238,16 +238,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um texto que defende um ponto de vista com argumentos é: Observe a imagem de apoio.",
+  "enunciado": "Para a página de uma associação de moradores, um morador escreveu um artigo defendendo a instalação de caixas coletoras no bairro, apresentando razões, dados de uso e resposta a objeções de vizinhos contrários. Um texto que defende um ponto de vista com argumentos, como esse, é predominantemente: Observe a imagem de apoio.",
   "alternativas": [
-   "narrativo",
-   "descritivo",
-   "dialogal",
-   "injuntivo",
-   "argumentativo"
+   "narrativo, por relatar fatos em sequência temporal",
+   "descritivo, por detalhar as características do bairro",
+   "dialogal, por reproduzir uma conversa entre vizinhos",
+   "injuntivo, por ensinar passo a passo uma tarefa",
+   "argumentativo, por defender uma tese com razões"
   ],
   "correta": 4,
-  "explicacao": "Defesa de tese com argumentos é argumentação.",
+  "explicacao": "Há tese (instalar caixas coletoras) sustentada por argumentos e contra-argumentos: tipologia argumentativa.",
   "imagem": "imagens/ADM-q27613.png",
   "termos": "Língua Portuguesa"
  },
@@ -296,16 +296,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O poema, com linguagem figurada e ritmo, pertence predominantemente ao gênero: Observe a imagem de apoio.",
+  "enunciado": "Em uma mostra cultural da agência, um poema foi exposto em um painel: versos curtos, ritmo marcado, imagens figuradas e expressão intensa de sentimentos do eu lírico diante da partida de um amigo. Considerando essas características, o poema pertence predominantemente ao gênero: Observe a imagem de apoio.",
   "alternativas": [
-   "dramático",
-   "jornalístico",
-   "lírico",
-   "épico narrativo",
-   "técnico"
+   "dramático, destinado à encenação por atores em palco",
+   "jornalístico, voltado a informar fatos do cotidiano",
+   "lírico, centrado na expressão de sentimentos e na linguagem figurada",
+   "épico narrativo, voltado a narrar feitos heroicos extensos",
+   "técnico, voltado a instruções de uso de equipamentos"
   ],
   "correta": 2,
-  "explicacao": "Expressão de sentimentos e ritmo: lírico.",
+  "explicacao": "Ritmo, linguagem figurada e subjetividade são marcas do gênero lírico, distinto do dramático e do épico.",
   "imagem": "imagens/ADM-q27616.png",
   "termos": "Língua Portuguesa"
  },
@@ -316,16 +316,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assinale a palavra grafada corretamente (atenção ao uso de x e ç):",
+  "enunciado": "Ao revisar um comunicado interno, uma funcionária encontrou a frase: 'Não haverá atendimento no sábado, com [palavra] dos serviços essenciais de entrega.' Ela precisava preencher a lacuna com a grafia correta, observando o uso de x e de ç. Assinale a palavra grafada corretamente para completar a frase:",
   "alternativas": [
-   "ecessão",
-   "exceçao",
-   "exceção",
-   "excessão",
-   "exeção"
+   "ecessão, com c no início e ss no meio da palavra",
+   "exceçao, com x e c, mas sem cedilha no final",
+   "exceção, com xc e ç, como manda a ortografia",
+   "excessão, com ss em lugar do c com cedilha",
+   "exeção, sem o c depois do x inicial"
   ],
   "correta": 2,
-  "explicacao": "Exceção escreve-se com xc e ç.",
+  "explicacao": "'Exceção' escreve-se com xc e ç. As demais trocam letras ou omitem a cedilha, fugindo da grafia oficial.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -335,16 +335,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assinale a palavra grafada corretamente (atenção à sílaba inicial):",
+  "enunciado": "Em um formulário de avaliação, lia-se: 'Atender bem o público é um [palavra] de quem trabalha com correspondências e encomendas todos os dias.' O revisor precisava escolher a forma correta, com atenção à sílaba inicial e ao acento. Assinale a palavra grafada corretamente:",
   "alternativas": [
-   "priviléjio",
-   "previléjio",
-   "privilégioo",
-   "previlégio",
-   "privilégio"
+   "priviléjio, com j no lugar do g da sílaba final",
+   "previléjio, com e na primeira sílaba e j no final",
+   "privilégioo, com vogal duplicada no fim da palavra",
+   "previlégio, com e na primeira sílaba da palavra",
+   "privilégio, com i na primeira sílaba e acento em 'lé'"
   ],
   "correta": 4,
-  "explicacao": "A forma correta é privilégio.",
+  "explicacao": "A forma correta é 'privilégio': pri-vi-lé-gi-o, com i inicial, g e acento na sílaba tônica 'lé'.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -393,16 +393,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assinale a palavra grafada corretamente (atenção ao uso de ss):",
+  "enunciado": "Antes de assinar um termo, um funcionário leu: 'Assumo o [palavra] de devolver o equipamento em perfeito estado ao fim do turno.' Para que o documento fosse aceito sem correções, era preciso grafar a palavra com atenção ao uso de ss. Assinale a palavra grafada corretamente:",
   "alternativas": [
-   "compromiço",
-   "compromissoo",
-   "conpromisso",
-   "compromisso",
-   "compromiso"
+   "compromiço, com ç em lugar do ss medial",
+   "compromissoo, com vogal duplicada no final",
+   "conpromisso, com n em lugar do m antes do p",
+   "compromisso, com ss e m antes do p",
+   "compromiso, com um único s no meio da palavra"
   ],
   "correta": 3,
-  "explicacao": "Compromisso tem ss.",
+  "explicacao": "'Compromisso' escreve-se com m antes de p e ss medial. As outras formas alteram essas letras.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -412,16 +412,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assinale a alternativa correta quanto à ortografia: Observe a imagem de apoio.",
+  "enunciado": "Em um relatório sobre atendimento sigiloso, o redator escreveu sobre a conduta de um colega que guardava informações dos clientes sem comentá-las com terceiros. Assinale a alternativa correta quanto à ortografia e ao sentido pretendido nessa situação: Observe a imagem de apoio.",
   "alternativas": [
-   "Ele agiu com discrição.",
-   "Ele agiu com discriçom.",
-   "Ele agiu com discriçao.",
-   "Ele agiu com descrição ao agir discretamente.",
-   "Ele agiu com discriçâo."
+   "Ele agiu com discrição, qualidade de quem é discreto.",
+   "Ele agiu com discriçom, forma com terminação incorreta.",
+   "Ele agiu com discriçao, sem cedilha e sem til.",
+   "Ele agiu com descrição ao agir discretamente, trocando o sentido.",
+   "Ele agiu com discriçâo, com acento circunflexo indevido."
   ],
   "correta": 0,
-  "explicacao": "Discrição é qualidade de quem é discreto.",
+  "explicacao": "'Discrição' (qualidade de discreto) é o termo do contexto; 'descrição' significa ato de descrever. As demais grafias são inexistentes.",
   "imagem": "imagens/ADM-q27622.png",
   "termos": "Língua Portuguesa"
  },
@@ -432,16 +432,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assinale a palavra grafada corretamente (atenção ao uso de x e g):",
+  "enunciado": "Um cartaz na sala de triagem avisava: 'A pontualidade é uma [palavra] permanente para quem opera a rota da manhã.' O revisor conferiu a grafia, com atenção ao uso de x e de g. Assinale a palavra que completa o aviso de forma grafada corretamente:",
   "alternativas": [
-   "exigência",
-   "ezigência",
-   "ezijência",
-   "exijência",
-   "exigênsia"
+   "exigência, com x e g, conforme a ortografia oficial",
+   "ezigência, com z em lugar do x inicial",
+   "ezijência, com z e j substituindo x e g",
+   "exijência, com j em lugar do g medial",
+   "exigênsia, com s em lugar do c com cedilha"
   ],
   "correta": 0,
-  "explicacao": "Exigência escreve-se com x e g.",
+  "explicacao": "'Exigência' escreve-se com x e g: e-xi-gên-ci-a. As alternativas trocam essas letras por z, j ou s.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -490,16 +490,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assinale a palavra acentuada corretamente, como deve constar no formulário:",
+  "enunciado": "Em um formulário de atendimento, o campo de saudação trazia a frase incompleta: 'Obrigado pela preferência; [palavra] será atendido em instantes.' O revisor precisava escolher a forma acentuada corretamente para o pronome de tratamento. Assinale a palavra acentuada corretamente:",
   "alternativas": [
-   "você",
-   "voce",
-   "vocé",
-   "vôce",
-   "vóce"
+   "você, oxítona terminada em e, com acento circunflexo",
+   "voce, sem acento, como se fosse palavra átona",
+   "vocé, com acento agudo na vogal final",
+   "vôce, com acento deslocado para a primeira sílaba",
+   "vóce, com acento agudo na primeira sílaba"
   ],
   "correta": 0,
-  "explicacao": "Você é oxítona terminada em e.",
+  "explicacao": "'Você' é oxítona terminada em e e recebe acento circunflexo no ê, por ser vogal fechada.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -509,16 +509,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assinale a alternativa em que todas as palavras são acentuadas corretamente:",
+  "enunciado": "Para um cartaz da copa dos funcionários, foram listadas palavras de itens do café da manhã que precisavam estar todas acentuadas corretamente, como oxítonas terminadas em a ou e. Assinale a alternativa em que todas as palavras são acentuadas corretamente:",
   "alternativas": [
-   "café, jacaré, sofá",
-   "café, jacaré, sofa",
-   "café, jácare, sófa",
-   "cafe, jacaré, sofá",
-   "café, jacare, sofá"
+   "café, jacaré, sofá — todas oxítonas acentuadas",
+   "café, jacaré, sofa — última sem acento",
+   "café, jácare, sófa — acentos deslocados",
+   "cafe, jacaré, sofá — primeira sem acento",
+   "café, jacare, sofá — segunda sem acento"
   ],
   "correta": 0,
-  "explicacao": "Oxítonas terminadas em a/e/o são acentuadas.",
+  "explicacao": "Oxítonas terminadas em a, e ou o são acentuadas: café, jacaré e sofá. Qualquer omissão ou deslocamento quebra a regra.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -528,16 +528,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "A palavra 'saúde' recebe acento porque apresenta: Observe a imagem de apoio.",
+  "enunciado": "Em um atestado apresentado à chefia, constava a palavra 'saúde', e um colega perguntou por que ela recebe acento, já que não é oxítona terminada em a, e ou o nem proparoxítona. A palavra 'saúde' recebe acento porque apresenta: Observe a imagem de apoio.",
   "alternativas": [
-   "proparoxítona",
-   "ditongo aberto",
-   "hiato com u tônico",
-   "oxítona terminada em e",
-   "monossílabo"
+   "sílaba tônica antepenúltima, como proparoxítona",
+   "ditongo aberto na última sílaba da palavra",
+   "hiato com u tônico, em sa-ú-de, acentuado",
+   "oxítona terminada em e, como 'você' e 'café'",
+   "monossílabo tônico terminado em vogal"
   ],
   "correta": 2,
-  "explicacao": "Sa-ú-de: u tônico em hiato é acentuado.",
+  "explicacao": "Em sa-ú-de, o u tônico forma hiato com a vogal anterior e, por regra, é acentuado. Não é oxítona nem proparoxítona.",
   "imagem": "imagens/ADM-q27628.png",
   "termos": "Língua Portuguesa"
  },
@@ -586,16 +586,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em 'O carteiro entregou a carta rapidamente', a palavra 'rapidamente' é: Observe a imagem de apoio.",
+  "enunciado": "Ao analisar a frase de um relatório de rota — 'O carteiro entregou a carta rapidamente, antes do meio-dia' —, um instrutor pediu a classificação da palavra 'rapidamente', que indica o modo como a entrega foi feita. Nessa frase, 'rapidamente' é: Observe a imagem de apoio.",
   "alternativas": [
-   "pronome",
-   "advérbio",
-   "substantivo",
-   "adjetivo",
-   "verbo"
+   "pronome, pois substitui um nome já mencionado",
+   "advérbio, pois modifica o verbo indicando modo",
+   "substantivo, pois nomeia um ser ou objeto",
+   "adjetivo, pois caracteriza um substantivo da frase",
+   "verbo, pois expressa a ação praticada pelo carteiro"
   ],
   "correta": 1,
-  "explicacao": "Rapidamente modifica o verbo: advérbio de modo.",
+  "explicacao": "'Rapidamente' modifica o verbo 'entregou', indicando modo: é advérbio de modo, não caracteriza substantivo.",
   "imagem": "imagens/ADM-q27631.png",
   "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
@@ -606,16 +606,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em 'Aquelas encomendas chegaram', 'aquelas' é:",
+  "enunciado": "Em um comunicado de triagem, lia-se: 'Aquelas encomendas, postadas na semana passada, chegaram hoje pela manhã e já estão separadas.' Um funcionário perguntou pela classificação de 'aquelas', que aponta para encomendas distantes de quem fala. Na frase, 'aquelas' é:",
   "alternativas": [
-   "pronome demonstrativo",
-   "artigo definido",
-   "preposição",
-   "advérbio",
-   "conjunção"
+   "pronome demonstrativo, pois indica posição em relação ao falante",
+   "artigo definido, pois apenas determina o substantivo",
+   "preposição, pois liga dois termos da oração",
+   "advérbio, pois modifica o verbo 'chegaram'",
+   "conjunção, pois liga duas orações do período"
   ],
   "correta": 0,
-  "explicacao": "Aquelas indica posição: demonstrativo.",
+  "explicacao": "'Aquelas' é pronome demonstrativo (determina 'encomendas' indicando distância), não mero artigo.",
   "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
@@ -625,16 +625,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em 'Ele comprou dois selos', 'dois' é numeral:",
+  "enunciado": "Em um pedido registrado no balcão, o cliente declarou: 'Ele comprou dois selos para as cartas e um envelope grande para a encomenda.' Ao revisar a frase em um treinamento de gramática, o instrutor pediu a classificação de 'dois', que indica a quantidade exata de selos comprados. Na frase, 'dois' é numeral:",
   "alternativas": [
-   "fracionário",
-   "multiplicativo",
-   "ordinal",
-   "coletivo",
-   "cardinal"
+   "fracionário, pois indica parte de um todo dividido",
+   "multiplicativo, pois indica multiplicação de quantidade",
+   "ordinal, pois indica posição em uma sequência",
+   "coletivo, pois nomeia um conjunto de elementos",
+   "cardinal, pois indica quantidade exata de selos"
   ],
   "correta": 4,
-  "explicacao": "Dois indica quantidade exata: cardinal.",
+  "explicacao": "Numeral cardinal indica quantidade exata (dois selos); ordinal indicaria posição (segundo), fracionário parte do todo.",
   "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
@@ -683,16 +683,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em 'Chegou, mas não entrou', 'mas' é:",
+  "enunciado": "Em um relatório de ocorrência, lia-se: 'O mensageiro chegou ao prédio, mas não entrou, pois a portaria já estava fechada.' Um leitor perguntou pela função de 'mas', que contrapõe a chegada ao fato de não ter entrado. Na frase, 'mas' é:",
   "alternativas": [
-   "interjeição",
-   "advérbio",
-   "pronome",
-   "preposição",
-   "conjunção adversativa"
+   "interjeição, pois expressa emoção do mensageiro",
+   "advérbio, pois modifica o verbo 'chegou'",
+   "pronome, pois substitui o nome do mensageiro",
+   "preposição, pois liga o verbo ao seu complemento",
+   "conjunção adversativa, pois expressa oposição entre ideias"
   ],
   "correta": 4,
-  "explicacao": "Mas expressa oposição.",
+  "explicacao": "'Mas' é conjunção adversativa: opõe 'chegou' a 'não entrou'. Não modifica verbo nem substitui nome.",
   "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
@@ -702,16 +702,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em 'Vou à agência amanhã', 'amanhã' é advérbio de: Observe a imagem de apoio.",
+  "enunciado": "Uma cliente informou ao atendente: 'Vou à agência amanhã, logo no início do expediente, para postar o documento.' Ao analisar a frase, um instrutor pediu a classificação de 'amanhã', que situa a ida à agência no dia seguinte. Nessa frase, 'amanhã' é advérbio de: Observe a imagem de apoio.",
   "alternativas": [
-   "lugar",
-   "intensidade",
-   "modo",
-   "negação",
-   "tempo"
+   "lugar, pois indica onde fica a agência citada",
+   "intensidade, pois reforça o sentido do verbo 'vou'",
+   "modo, pois indica como a cliente irá à agência",
+   "negação, pois nega a ida à agência no dia seguinte",
+   "tempo, pois indica quando ocorrerá a ida à agência"
   ],
   "correta": 4,
-  "explicacao": "Amanhã indica tempo.",
+  "explicacao": "'Amanhã' indica circunstância de tempo do verbo 'vou'; não expressa lugar, modo, intensidade ou negação.",
   "imagem": "imagens/ADM-q27637.png",
   "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
@@ -722,16 +722,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em 'Sua mochila é azul', 'sua' é pronome:",
+  "enunciado": "Em um aviso de objetos achados, lia-se: 'Sua mochila azul foi encontrada no balcão e aguarda retirada na gerência.' Um funcionário perguntou pela classificação de 'sua', que relaciona a mochila ao seu dono. Na frase, 'sua' é pronome:",
   "alternativas": [
-   "relativo",
-   "pessoal",
-   "possessivo",
-   "demonstrativo",
-   "indefinido"
+   "relativo, pois retoma um termo anterior da oração",
+   "pessoal, pois substitui diretamente a pessoa do discurso",
+   "possessivo, pois indica posse em relação ao dono",
+   "demonstrativo, pois indica posição no espaço",
+   "indefinido, pois refere-se a alguém de modo vago"
   ],
   "correta": 2,
-  "explicacao": "Sua indica posse.",
+  "explicacao": "'Sua' indica posse (mochila do interlocutor): pronome possessivo. Não retoma antecedente nem indica posição.",
   "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
@@ -780,16 +780,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Não ocorre crase na alternativa:",
+  "enunciado": "Uma revisora conferia frases de um manual de atendimento para verificar o uso da crase, lembrando que ela só ocorre com a fusão da preposição 'a' com artigo definido feminino ou com 'a' inicial de pronomes demonstrativos. Assinale a alternativa em que NÃO ocorre crase, por não haver essa fusão:",
   "alternativas": [
-   "Foi à feira.",
-   "Referiu-se à diretora.",
-   "Voltou à cidade.",
-   "Chegou às dez.",
-   "Entregou o pacote a Maria."
+   "Foi à feira comprar envelopes para a loja.",
+   "Referiu-se à diretora durante a reunião da manhã.",
+   "Voltou à cidade depois de concluir a rota.",
+   "Chegou às dez para assumir o turno da agência.",
+   "Entregou o pacote a Maria, sem usar artigo antes do nome."
   ],
   "correta": 4,
-  "explicacao": "Antes de nome próprio sem artigo, não há crase.",
+  "explicacao": "Antes de nome próprio de pessoa sem artigo ('a Maria'), há só preposição, sem crase. Nas demais, a + a(s) = à(s).",
   "termos": "Língua Portuguesa"
  },
  {
@@ -799,16 +799,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assinale a frase correta sobre o horário de atendimento:",
+  "enunciado": "Um cartaz na entrada da agência informava o horário de atendimento ao público nos dias úteis, e a gerência pediu que a frase fosse escrita com paralelismo correto entre os termos que indicam início e fim do expediente. Assinale a frase correta sobre o horário de atendimento:",
   "alternativas": [
-   "O atendimento é das 8h à 17h.",
-   "O atendimento é das 8h as 17h.",
-   "O atendimento é de 8h à 17h.",
-   "O atendimento é das 8h á 17h.",
-   "O atendimento é das 8h às 17h."
+   "O atendimento é das 8h à 17h, sem paralelismo no fim.",
+   "O atendimento é das 8h as 17h, sem acento indicador.",
+   "O atendimento é de 8h à 17h, misturando as construções.",
+   "O atendimento é das 8h á 17h, com acento agudo indevido.",
+   "O atendimento é das 8h às 17h, com paralelismo correto."
   ],
   "correta": 4,
-  "explicacao": "De... a + as = às, com paralelismo.",
+  "explicacao": "Com 'das' (de + as) no início, o paralelismo pede 'às' (a + as) no fim: das 8h às 17h.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -818,16 +818,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em 'À medida que avançava, a rota ficava mais longa', a expressão inicial indica: Observe a imagem de apoio.",
+  "enunciado": "Em um relato de rota, o carteiro escreveu: 'À medida que avançava pelas ruas do bairro, a rota ficava mais longa e as entregas se acumulavam.' Um leitor perguntou pelo sentido da expressão inicial, que relaciona o avanço ao alongamento da rota. Nessa frase, 'à medida que' indica: Observe a imagem de apoio.",
   "alternativas": [
-   "oposição",
-   "tempo passado",
-   "proporção",
-   "causa única",
-   "finalidade"
+   "oposição entre avançar e a rota ficar longa",
+   "tempo passado, indicando fato já encerrado",
+   "proporção, pois uma coisa cresce com a outra",
+   "causa única e exclusiva do alongamento da rota",
+   "finalidade, indicando o objetivo do avanço"
   ],
   "correta": 2,
-  "explicacao": "À medida que expressa proporcionalidade.",
+  "explicacao": "'À medida que' é locução proporcional: quanto mais avançava, mais longa ficava a rota.",
   "imagem": "imagens/ADM-q27643.png",
   "termos": "Língua Portuguesa"
  },
@@ -876,16 +876,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em 'A carta foi entregue ontem', 'ontem' exerce função de: Observe a imagem de apoio.",
+  "enunciado": "Em um registro de entrega, constava: 'A carta registrada foi entregue ontem, no fim da tarde, ao destinatário.' Ao analisar sintaticamente a frase, um instrutor pediu a função de 'ontem', que situa a entrega no dia anterior. Nessa frase, 'ontem' exerce função de: Observe a imagem de apoio.",
   "alternativas": [
-   "predicativo",
-   "objeto direto",
-   "sujeito",
-   "adjunto adverbial de tempo",
-   "vocativo"
+   "predicativo, pois atribui qualidade ao sujeito 'carta'",
+   "objeto direto, pois completa o sentido de 'entregue'",
+   "sujeito, pois pratica a ação expressa na frase",
+   "adjunto adverbial de tempo, pois indica quando ocorreu a entrega",
+   "vocativo, pois chama o interlocutor da frase"
   ],
   "correta": 3,
-  "explicacao": "Ontem indica circunstância de tempo.",
+  "explicacao": "'Ontem' é adjunto adverbial de tempo: circunstancia a entrega, sem ser sujeito, objeto ou vocativo.",
   "imagem": "imagens/ADM-q27646.png",
   "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
@@ -896,16 +896,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em 'Ele entregou o pacote ao cliente', 'ao cliente' é:",
+  "enunciado": "Em um comprovante, lia-se: 'Ele entregou o pacote ao cliente e colheu a assinatura no protocolo.' Um aluno de gramática perguntou pela função de 'ao cliente', considerando que o verbo entregar pede algo entregue e alguém que o recebe. Na frase, 'ao cliente' é:",
   "alternativas": [
-   "objeto direto",
-   "aposto",
-   "adjunto adnominal",
-   "sujeito",
-   "objeto indireto"
+   "objeto direto, pois é a coisa entregue pelo funcionário",
+   "aposto, pois explica um termo anterior da oração",
+   "adjunto adnominal, pois caracteriza o substantivo 'pacote'",
+   "sujeito, pois pratica a ação de entregar o pacote",
+   "objeto indireto, pois indica a quem o pacote foi entregue"
   ],
   "correta": 4,
-  "explicacao": "Entregar algo a alguém: objeto indireto.",
+  "explicacao": "Entregar é bitransitivo: 'o pacote' é objeto direto e 'ao cliente', com preposição, é objeto indireto.",
   "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
@@ -915,16 +915,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Na frase 'Maria, venha aqui', dita pelo supervisor, 'Maria' é:",
+  "enunciado": "Durante o expediente, o supervisor chamou a funcionária pelo nome: 'Maria, venha aqui, por favor, conferir esta encomenda.' Ao analisar a frase, um instrutor destacou que 'Maria' não é sujeito de 'venha', mas o termo usado para chamar a interlocutora. Na frase, 'Maria' é:",
   "alternativas": [
-   "aposto",
-   "predicativo",
-   "vocativo",
-   "objeto direto",
-   "sujeito"
+   "aposto, pois explica um termo anterior da oração",
+   "predicativo, pois atribui qualidade ao sujeito oculto",
+   "vocativo, pois é o interlocutor chamado pelo supervisor",
+   "objeto direto, pois completa o sentido do verbo 'venha'",
+   "sujeito, pois pratica a ação expressa pelo verbo"
   ],
   "correta": 2,
-  "explicacao": "Maria é o interlocutor chamado: vocativo.",
+  "explicacao": "Termo usado para chamar o interlocutor, isolado por vírgula, é vocativo; o sujeito de 'venha' está oculto (você).",
   "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
@@ -973,16 +973,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em 'Precisa-se de funcionários', a partícula 'se' indica:",
+  "enunciado": "Em um aviso de vagas afixado na agência, lia-se: 'Precisa-se de funcionários para o turno da tarde, com experiência em atendimento.' Um revisor perguntou pela função da partícula 'se', sabendo que 'precisar', nesse sentido, é verbo transitivo indireto. Na frase, o 'se' indica:",
   "alternativas": [
-   "ênfase",
-   "reflexividade",
-   "objeto direto",
-   "índice de indeterminação do sujeito",
-   "voz passiva analítica"
+   "ênfase, reforçando apenas o sentido do verbo",
+   "reflexividade, pois o sujeito age sobre si mesmo",
+   "objeto direto, completando o verbo 'precisa'",
+   "índice de indeterminação do sujeito da oração",
+   "voz passiva analítica, com verbo ser e particípio"
   ],
   "correta": 3,
-  "explicacao": "Com verbo transitivo indireto, se indetermina o sujeito.",
+  "explicacao": "Com verbo transitivo indireto, 'se' é índice de indeterminação do sujeito: não se sabe quem precisa. Não há passiva analítica.",
   "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
@@ -992,16 +992,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em 'Vendem-se selos na agência', o sujeito é: Observe a imagem de apoio.",
+  "enunciado": "Em uma placa sobre o balcão de uma agência, lia-se: 'Vendem-se selos na agência, em cartelas de dez unidades.' Um aluno perguntou qual é o sujeito da oração, observando que a frase equivale a 'selos são vendidos'. Nessa construção, o sujeito é: Observe a imagem de apoio.",
   "alternativas": [
-   "Vendem",
-   "agência",
-   "se",
-   "selos",
-   "na agência"
+   "'Vendem', forma verbal que inicia a oração da placa",
+   "'agência', lugar onde os selos são vendidos",
+   "'se', partícula que acompanha o verbo vender",
+   "'selos', pois são eles que são vendidos na agência",
+   "'na agência', expressão que indica o local da venda"
   ],
   "correta": 3,
-  "explicacao": "Selos são vendidos: sujeito paciente.",
+  "explicacao": "Na passiva sintética 'vendem-se selos', 'selos' é sujeito paciente (concorda com 'vendem'); 'na agência' é adjunto adverbial.",
   "imagem": "imagens/ADM-q27652.png",
   "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
@@ -1012,16 +1012,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assinale a frase sobre a carteira pontuada corretamente:",
+  "enunciado": "Uma frase de um relatório precisava ser pontuada: falava de Maria, a carteira nova da agência, que chegou cedo para o turno. A expressão 'a carteira nova' explica quem é Maria e deve ficar isolada. Assinale a frase pontuada corretamente, com o aposto entre vírgulas:",
   "alternativas": [
-   "Maria a carteira, nova chegou cedo.",
-   "Maria, a carteira nova chegou cedo.",
-   "Maria, a carteira nova, chegou cedo.",
-   "Maria, a carteira nova chegou, cedo.",
-   "Maria a carteira nova, chegou cedo."
+   "Maria a carteira, nova chegou cedo para o turno.",
+   "Maria, a carteira nova chegou cedo para o turno.",
+   "Maria, a carteira nova, chegou cedo para o turno.",
+   "Maria, a carteira nova chegou, cedo para o turno.",
+   "Maria a carteira nova, chegou cedo para o turno."
   ],
   "correta": 2,
-  "explicacao": "O aposto deve ficar entre vírgulas.",
+  "explicacao": "O aposto explicativo 'a carteira nova' fica entre vírgulas, sem separar sujeito e verbo fora dele: Maria, a carteira nova, chegou cedo.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -1070,16 +1070,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assinale a frase correta quanto à crase (conclusão):",
+  "enunciado": "Em um registro de entrega, a frase devia indicar que, no momento em que chegou, o carteiro bateu à porta do destinatário. A oração adverbial deslocada para o início do período precisa ser separada por vírgula. Assinale a frase pontuada corretamente:",
   "alternativas": [
-   "Quando, chegou o carteiro bateu à porta.",
-   "Quando chegou, o carteiro, bateu à porta.",
-   "Quando chegou o carteiro, bateu à porta.",
-   "Quando chegou o carteiro bateu, à porta.",
-   "Quando chegou, o carteiro bateu à porta."
+   "Quando, chegou o carteiro bateu à porta do destinatário.",
+   "Quando chegou, o carteiro, bateu à porta do destinatário.",
+   "Quando chegou o carteiro, bateu à porta do destinatário.",
+   "Quando chegou o carteiro bateu, à porta do destinatário.",
+   "Quando chegou, o carteiro bateu à porta do destinatário."
   ],
   "correta": 4,
-  "explicacao": "Vírgula após oração adverbial deslocada.",
+  "explicacao": "A vírgula separa a oração adverbial anteposta 'quando chegou' da principal, sem isolar o sujeito 'o carteiro'.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -1089,16 +1089,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Os dois-pontos são usados, entre outros casos, para:",
+  "enunciado": "Ao redigir um aviso, um funcionário escreveu: 'Traga os seguintes documentos: identidade, CPF e comprovante de residência.' Um colega perguntou por que foram usados dois-pontos antes da lista de documentos exigidos. Os dois-pontos são usados, entre outros casos, para:",
   "alternativas": [
-   "marcar acento",
-   "substituir o ponto final sempre",
-   "introduzir uma enumeração ou fala",
-   "separar sujeito e verbo",
-   "indicar plural"
+   "marcar o acento tônico das palavras da lista",
+   "substituir o ponto final em qualquer situação",
+   "introduzir uma enumeração, explicação ou fala",
+   "separar o sujeito do verbo na oração principal",
+   "indicar o plural dos substantivos enumerados"
   ],
   "correta": 2,
-  "explicacao": "Dois-pontos introduzem enumeração, fala ou explicação.",
+  "explicacao": "Dois-pontos introduzem enumeração, explicação ou fala de personagem, como na lista de documentos do aviso.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -1108,16 +1108,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assinale a frase com concordância correta: Observe a imagem de apoio.",
+  "enunciado": "Em uma conversa sobre tempo de serviço, um funcionário afirmou trabalhar na agência havia dois anos, e a frase foi registrada em ata. Um revisor conferiu a concordância do verbo 'fazer', que, indicando tempo decorrido, é impessoal. Assinale a frase com concordância correta: Observe a imagem de apoio.",
   "alternativas": [
-   "Fazem dois anos que ele trabalha aqui.",
-   "Fazem dois ano que ele trabalha aqui.",
-   "Faz dois anos que ele trabalha aqui.",
-   "Faz dois ano que ele trabalha aqui.",
-   "Fazem dois anos que eles trabalha aqui."
+   "Fazem dois anos que ele trabalha aqui na agência.",
+   "Fazem dois ano que ele trabalha aqui na agência.",
+   "Faz dois anos que ele trabalha aqui na agência.",
+   "Faz dois ano que ele trabalha aqui na agência.",
+   "Fazem dois anos que eles trabalha aqui na agência."
   ],
   "correta": 2,
-  "explicacao": "Fazer indicando tempo decorrido é impessoal: faz dois anos.",
+  "explicacao": "'Fazer' indicando tempo decorrido é impessoal e fica na 3ª pessoa do singular: faz dois anos.",
   "imagem": "imagens/ADM-q27658.png",
   "termos": "Língua Portuguesa"
  },
@@ -1166,16 +1166,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assinale a frase correta quanto à concordância (entrada de animais): Observe a imagem de apoio.",
+  "enunciado": "Uma placa na entrada de uma agência, sem artigo antes do substantivo, devia informar a proibição de animais no salão de atendimento, com a concordância adequada à construção escolhida. Assinale a frase correta quanto à concordância nessa placa: Observe a imagem de apoio.",
   "alternativas": [
-   "É proibida entrada de animais.",
-   "É proibidos entrada de animais.",
-   "É proibido entrada de animais.",
-   "É proibido a entrada de animais.",
-   "São proibido entrada de animais."
+   "É proibida entrada de animais, sem artigo definido.",
+   "É proibidos entrada de animais, no plural masculino.",
+   "É proibido entrada de animais, sem artigo definido.",
+   "É proibido a entrada de animais, com artigo definido.",
+   "São proibido entrada de animais, com verbo no plural."
   ],
   "correta": 2,
-  "explicacao": "Sem artigo, usa-se proibido invariável; com artigo, proibida.",
+  "explicacao": "Sem artigo, 'proibido' fica invariável: é proibido entrada. Com artigo ('a entrada'), o correto seria 'é proibida a entrada'.",
   "imagem": "imagens/ADM-q27661.png",
   "termos": "Língua Portuguesa"
  },
@@ -1186,16 +1186,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assinale a frase correta quanto à concordância (carteiro que faltou):",
+  "enunciado": "Em um relatório de frequência, registrou-se que, de toda a equipe da rota da manhã, apenas um carteiro havia faltado no dia anterior, e a frase foi revisada quanto à concordância com a expressão 'mais de um'. Assinale a frase correta quanto à concordância:",
   "alternativas": [
-   "Mais de um carteiro faltaram.",
-   "Mais de uns carteiro faltou.",
-   "Mais de um carteiros faltaram.",
-   "Mais de um carteiros faltou.",
-   "Mais de um carteiro faltou."
+   "Mais de um carteiro faltaram ao turno da manhã.",
+   "Mais de uns carteiro faltou ao turno da manhã.",
+   "Mais de um carteiros faltaram ao turno da manhã.",
+   "Mais de um carteiros faltou ao turno da manhã.",
+   "Mais de um carteiro faltou ao turno da manhã."
   ],
   "correta": 4,
-  "explicacao": "Com mais de um, verbo no singular.",
+  "explicacao": "Com 'mais de um' + substantivo no singular, o verbo fica no singular: mais de um carteiro faltou.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -1205,16 +1205,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assinale a frase com regência correta:",
+  "enunciado": "Depois do expediente, um funcionário contou aos colegas que tinha presenciado a exibição de um filme na véspera, e a frase foi usada em um exercício de regência verbal. Sabendo que 'assistir', no sentido de presenciar, é transitivo indireto, assinale a frase com regência correta:",
   "alternativas": [
-   "Ele assistiu pelo filme ontem.",
-   "Ele assistiu com o filme ontem.",
-   "Ele assistiu ao filme ontem.",
-   "Ele assistiu no filme ontem.",
-   "Ele assistiu o filme ontem."
+   "Ele assistiu pelo filme ontem, depois do expediente.",
+   "Ele assistiu com o filme ontem, depois do expediente.",
+   "Ele assistiu ao filme ontem, depois do expediente.",
+   "Ele assistiu no filme ontem, depois do expediente.",
+   "Ele assistiu o filme ontem, depois do expediente."
   ],
   "correta": 2,
-  "explicacao": "Assistir (presenciar) pede a: assistiu ao filme.",
+  "explicacao": "Assistir-presenciar pede a preposição 'a': assistiu ao filme. Sem preposição, 'assistir' significa prestar assistência.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -1263,16 +1263,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assinale a frase correta quanto à regência (obediência às normas):",
+  "enunciado": "Em um manual interno, lia-se que o funcionário deve cumprir as normas de segurança da agência, e a frase foi revisada quanto à regência do verbo 'obedecer', que é transitivo indireto. Assinale a frase correta quanto à regência, no sentido de obediência às normas:",
   "alternativas": [
-   "O funcionário obedeceu pelas normas.",
-   "O funcionário obedeceu as normas.",
-   "O funcionário obedeceu nas normas.",
-   "O funcionário obedeceu com as normas.",
-   "O funcionário obedeceu às normas."
+   "O funcionário obedeceu pelas normas de segurança.",
+   "O funcionário obedeceu as normas de segurança.",
+   "O funcionário obedeceu nas normas de segurança.",
+   "O funcionário obedeceu com as normas de segurança.",
+   "O funcionário obedeceu às normas de segurança."
   ],
   "correta": 4,
-  "explicacao": "Obedecer é transitivo indireto: às normas.",
+  "explicacao": "Obedecer pede a preposição 'a': obedeceu às normas (a + as). As demais preposições não regem esse verbo.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -1282,16 +1282,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "As palavras 'casa' e 'lar' são, em muitos contextos: Observe a imagem de apoio.",
+  "enunciado": "Em um texto sobre moradia, o autor usa ora a palavra 'casa', ora a palavra 'lar' para se referir ao lugar onde uma família vive e se reúne, sem mudar o sentido pretendido nas passagens. Considerando esse uso, as palavras 'casa' e 'lar' são, em muitos contextos: Observe a imagem de apoio.",
   "alternativas": [
-   "antônimas",
-   "homônimas perfeitas",
-   "sinônimas",
-   "polissêmicas entre si",
-   "parônimas"
+   "antônimas, pois expressam sentidos opostos entre si",
+   "homônimas perfeitas, pois têm mesma grafia e som",
+   "sinônimas, pois podem ter sentido semelhante no contexto",
+   "polissêmicas entre si, pois uma tem vários sentidos",
+   "parônimas, pois têm grafia parecida e sentidos distintos"
   ],
   "correta": 2,
-  "explicacao": "Podem ter sentido semelhante.",
+  "explicacao": "Casa e lar podem funcionar como sinônimos contextuais. Parônimas teriam grafia/som parecidos, o que não ocorre.",
   "imagem": "imagens/ADM-q27667.png",
   "termos": "Língua Portuguesa"
  },
@@ -1302,16 +1302,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "'Comprido' e 'cumprido' são palavras:",
+  "enunciado": "Ao preencher um formulário, um cliente hesitou entre escrever que o envelope era 'comprido' (longo) ou que o prazo estava 'cumprido' (realizado). As duas palavras têm grafia e pronúncia parecidas, mas sentidos bem diferentes. 'Comprido' e 'cumprido' são palavras:",
   "alternativas": [
-   "antônimas",
-   "parônimas",
-   "idênticas",
-   "homógrafas",
-   "sinônimas"
+   "antônimas, pois expressam ideias contrárias entre si",
+   "parônimas, pois são parecidas na forma, com sentidos distintos",
+   "idênticas, pois podem ser usadas uma pela outra",
+   "homógrafas, pois têm exatamente a mesma grafia",
+   "sinônimas, pois expressam o mesmo sentido no texto"
   ],
   "correta": 1,
-  "explicacao": "Grafia e som parecidos, sentidos diferentes: parônimas.",
+  "explicacao": "Parônimas são palavras semelhantes na grafia e no som, mas de sentidos diferentes, como comprido/cumprido.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -1360,16 +1360,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um carteiro organiza 48 cartas e 36 pacotes em grupos iguais, sem sobras, usando o maior número possível de itens por grupo. Quantos itens terá cada grupo?",
+  "enunciado": "Em uma agência, chegaram 70 cartas, das quais 22 foram separadas para outra rota, restando as demais para agrupamento; também havia 50 pacotes, dos quais 14 foram retirados. Um carteiro quer organizar as cartas e os pacotes restantes em grupos iguais, sem sobras, usando o maior número possível de itens por grupo. Quantos itens terá cada grupo?",
   "alternativas": [
-   "24",
-   "144",
-   "14",
-   "10",
-   "12"
+   "24 itens, o dobro do maior divisor comum",
+   "144 itens, resultado do mínimo múltiplo comum",
+   "14 itens, número de pacotes retirados da pilha",
+   "10 itens, divisor comum, mas não o maior deles",
+   "12 itens, maior divisor comum entre 48 e 36"
   ],
   "correta": 4,
-  "explicacao": "O maior divisor comum de 48 e 36 é 12.",
+  "explicacao": "Restam 70−22=48 cartas e 50−14=36 pacotes. O MDC(48,36)=12; 144 seria o MMC e 10 não divide 48.",
   "termos": ""
  },
  {
@@ -1379,16 +1379,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um carteiro organiza 60 cartas e 45 pacotes em grupos iguais, sem sobras, usando o maior número possível de itens por grupo. Quantos itens terá cada grupo?",
+  "enunciado": "Para uma ação de entrega em um bairro, foram separadas 85 cartas, mas 25 delas pertenciam a outro setor; dos 60 pacotes iniciais, 15 foram devolvidos ao remetente. Com o material restante, um carteiro montará grupos iguais, sem sobras, com o maior número possível de itens por grupo. Quantos itens terá cada grupo?",
   "alternativas": [
-   "30",
-   "15",
-   "17",
-   "180",
-   "13"
+   "30 itens, divisor de 60, mas não de 45",
+   "15 itens, maior divisor comum entre 60 e 45",
+   "17 itens, resultado de somar os dois restos",
+   "180 itens, resultado do mínimo múltiplo comum",
+   "13 itens, número que não divide nenhum dos restos"
   ],
   "correta": 1,
-  "explicacao": "O maior divisor comum de 60 e 45 é 15.",
+  "explicacao": "Restam 85−25=60 cartas e 60−15=45 pacotes. O MDC(60,45)=15; 180 é o MMC, não o tamanho do grupo.",
   "termos": ""
  },
  {
@@ -1398,16 +1398,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um carteiro organiza 72 cartas e 54 pacotes em grupos iguais, sem sobras, usando o maior número possível de itens por grupo. Quantos itens terá cada grupo? Observe a imagem de apoio.",
+  "enunciado": "Em um centro de distribuição, 90 cartas foram recebidas e 18 seguiram para outra unidade; dos 70 pacotes recebidos, 16 foram transferidos. Um carteiro organizará as cartas e os pacotes que ficaram em grupos iguais, sem sobras, usando o maior número possível de itens por grupo. Quantos itens terá cada grupo? Observe a imagem de apoio.",
   "alternativas": [
-   "216",
-   "18",
-   "36",
-   "16",
-   "20"
+   "216 itens, resultado do mínimo múltiplo comum",
+   "18 itens, maior divisor comum entre 72 e 54",
+   "36 itens, divisor de 72, mas não de 54",
+   "16 itens, número de pacotes transferidos",
+   "20 itens, número que não divide 54 nem 72"
   ],
   "correta": 1,
-  "explicacao": "O maior divisor comum de 72 e 54 é 18.",
+  "explicacao": "Restam 90−18=72 cartas e 70−16=54 pacotes. O MDC(72,54)=18; 216 seria o MMC dos dois números.",
   "imagem": "imagens/ADM-q27673.png",
   "termos": ""
  },
@@ -1456,16 +1456,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um carteiro organiza 120 cartas e 80 pacotes em grupos iguais, sem sobras, usando o maior número possível de itens por grupo. Quantos itens terá cada grupo? Observe a imagem de apoio.",
+  "enunciado": "Uma unidade recebeu 150 cartas e despachou 30 para outra cidade; também recebeu 100 pacotes e despachou 20. Com o que permaneceu na unidade, um carteiro formará grupos iguais, sem sobras, usando o maior número possível de itens por grupo. Quantos itens terá cada grupo? Observe a imagem de apoio.",
   "alternativas": [
-   "38",
-   "240",
-   "80",
-   "40",
-   "42"
+   "38 itens, resultado de subtrair os dois restos",
+   "240 itens, resultado do mínimo múltiplo comum",
+   "80 itens, total de pacotes restantes na unidade",
+   "40 itens, maior divisor comum entre 120 e 80",
+   "42 itens, número que não divide 120 nem 80"
   ],
   "correta": 3,
-  "explicacao": "O maior divisor comum de 120 e 80 é 40.",
+  "explicacao": "Restam 150−30=120 cartas e 100−20=80 pacotes. O MDC(120,80)=40; 240 é o MMC, não o grupo.",
   "imagem": "imagens/ADM-q27676.png",
   "termos": ""
  },
@@ -1476,16 +1476,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "De 240 encomendas de um lote, 3/4 foram entregues pela manhã. Quantas encomendas foram entregues pela manhã?",
+  "enunciado": "Um lote de encomendas chegou à agência com 300 volumes, mas 60 deles foram redirecionados para outra unidade logo na triagem. Do lote que permaneceu, 3/4 das encomendas foram entregues ainda pela manhã, e o restante ficou para a tarde. Quantas encomendas foram entregues pela manhã?",
   "alternativas": [
-   "60",
-   "200",
-   "190",
-   "180",
-   "170"
+   "60 encomendas, que correspondem a 1/4 do lote restante",
+   "200 encomendas, valor acima de 3/4 do lote restante",
+   "190 encomendas, resultado de um cálculo aproximado",
+   "180 encomendas, que correspondem a 3/4 de 240",
+   "170 encomendas, valor abaixo de 3/4 do lote restante"
   ],
   "correta": 3,
-  "explicacao": "3/4 de 240 = 180.",
+  "explicacao": "O lote restante é 300−60=240. Logo, 3/4 de 240 = 3×60 = 180; 60 seria apenas 1/4.",
   "termos": ""
  },
  {
@@ -1495,16 +1495,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "De 350 encomendas de um lote, 2/5 foram entregues pela manhã. Quantas encomendas foram entregues pela manhã?",
+  "enunciado": "Em um dia de grande movimento, uma agência recebeu 400 encomendas e transferiu 50 para uma unidade vizinha. Das encomendas que ficaram, 2/5 foram entregues pela manhã, antes do horário de almoço da equipe. Quantas encomendas foram entregues pela manhã?",
   "alternativas": [
-   "130",
-   "140",
-   "150",
-   "160",
-   "210"
+   "130 encomendas, valor abaixo de 2/5 do restante",
+   "140 encomendas, que correspondem a 2/5 de 350",
+   "150 encomendas, valor acima de 2/5 do restante",
+   "160 encomendas, que correspondem a 2/5 de 400",
+   "210 encomendas, que correspondem a 3/5 do restante"
   ],
   "correta": 1,
-  "explicacao": "2/5 de 350 = 140.",
+  "explicacao": "Ficaram 400−50=350 encomendas. Então 2/5 de 350 = 2×70 = 140; usar 400 sem descontar a transferência daria 160.",
   "termos": ""
  },
  {
@@ -1553,16 +1553,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "De 450 encomendas de um lote, 4/9 foram entregues pela manhã. Quantas encomendas foram entregues pela manhã?",
+  "enunciado": "Um centro de triagem processou 500 encomendas em um turno, das quais 50 foram separadas por endereço ilegível e não seguiram para entrega. Das encomendas restantes, 4/9 foram entregues pela manhã pela equipe da rota norte. Quantas encomendas foram entregues pela manhã?",
   "alternativas": [
-   "250",
-   "210",
-   "190",
-   "200",
-   "220"
+   "250 encomendas, metade das encomendas processadas",
+   "210 encomendas, valor acima de 4/9 do restante",
+   "190 encomendas, valor abaixo de 4/9 do restante",
+   "200 encomendas, que correspondem a 4/9 de 450",
+   "220 encomendas, resultado sem descontar as separadas"
   ],
   "correta": 3,
-  "explicacao": "4/9 de 450 = 200.",
+  "explicacao": "Restaram 500−50=450 encomendas. Logo, 4/9 de 450 = 4×50 = 200.",
   "termos": ""
  },
  {
@@ -1572,16 +1572,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "De 720 encomendas de um lote, 5/6 foram entregues pela manhã. Quantas encomendas foram entregues pela manhã? Observe a imagem de apoio.",
+  "enunciado": "Uma agência recebeu 800 encomendas para o fim de semana e destinou 80 delas a uma rota especial de sábado. Do lote principal que restou, 5/6 das encomendas foram entregues pela manhã, restando apenas uma pequena parte para a tarde. Quantas encomendas foram entregues pela manhã? Observe a imagem de apoio.",
   "alternativas": [
-   "600",
-   "120",
-   "590",
-   "620",
-   "610"
+   "600 encomendas, que correspondem a 5/6 de 720",
+   "120 encomendas, que correspondem a 1/6 do lote principal",
+   "590 encomendas, valor abaixo de 5/6 do lote principal",
+   "620 encomendas, valor acima de 5/6 do lote principal",
+   "610 encomendas, resultado de um cálculo aproximado"
   ],
   "correta": 0,
-  "explicacao": "5/6 de 720 = 600.",
+  "explicacao": "O lote principal é 800−80=720. Então 5/6 de 720 = 5×120 = 600; 120 é a parte que restou.",
   "imagem": "imagens/ADM-q27682.png",
   "termos": ""
  },
@@ -1592,16 +1592,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Se 3 carteiros entregam 50 encomendas em um dia, mantendo o mesmo ritmo, quantas encomendas 120 carteiros entregam em um dia?",
+  "enunciado": "Em uma operação especial de entregas, constatou-se que 3 carteiros, trabalhando no mesmo ritmo, entregam 50 encomendas em um dia. Para um mutirão em outro bairro, serão escalados 120 carteiros, mantendo exatamente o mesmo ritmo individual de trabalho. Quantas encomendas esses carteiros entregam em um dia?",
   "alternativas": [
-   "2050",
-   "2000",
-   "1950",
-   "2010",
-   "1990"
+   "2.050 encomendas, somando 50 ao total proporcional",
+   "2.000 encomendas, pois a equipe é 40 vezes maior",
+   "1.950 encomendas, subtraindo 50 do total proporcional",
+   "2.010 encomendas, resultado de um arredondamento indevido",
+   "1.990 encomendas, valor abaixo do total proporcional"
   ],
   "correta": 1,
-  "explicacao": "Proporção direta: 50×40 = 2000.",
+  "explicacao": "120 carteiros são 40 vezes os 3 iniciais (120÷3=40). Mantido o ritmo, entregam 50×40=2.000 encomendas.",
   "termos": "Razão, proporção e porcentagem"
  },
  {
@@ -1650,16 +1650,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Se 5 carteiros entregam 80 encomendas em um dia, mantendo o mesmo ritmo, quantas encomendas 300 carteiros entregam em um dia?",
+  "enunciado": "Um levantamento interno mostrou que 5 carteiros, em ritmo constante, entregam 80 encomendas em um dia de trabalho. Para atender a uma campanha de entregas, a empresa escalará 300 carteiros com o mesmo ritmo individual. Quantas encomendas serão entregues em um dia por essa equipe ampliada?",
   "alternativas": [
-   "4880",
-   "4720",
-   "4790",
-   "4800",
-   "4810"
+   "4.880 encomendas, somando 80 ao total proporcional",
+   "4.720 encomendas, subtraindo 80 do total proporcional",
+   "4.790 encomendas, valor abaixo do total proporcional",
+   "4.800 encomendas, pois a equipe é 60 vezes maior",
+   "4.810 encomendas, valor acima do total proporcional"
   ],
   "correta": 3,
-  "explicacao": "Proporção direta: 80×60 = 4800.",
+  "explicacao": "A equipe cresce 300÷5=60 vezes. Com o mesmo ritmo, são 80×60=4.800 encomendas por dia.",
   "termos": "Razão, proporção e porcentagem"
  },
  {
@@ -1669,16 +1669,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Se 6 carteiros entregam 110 encomendas em um dia, mantendo o mesmo ritmo, quantas encomendas 540 carteiros entregam em um dia?",
+  "enunciado": "Em uma cidade do interior, 6 carteiros entregam 110 encomendas em um dia, mantendo ritmo constante de trabalho. Durante uma operação de fim de ano, serão mobilizados 540 carteiros com o mesmo ritmo individual dos primeiros. Quantas encomendas essa equipe maior entregará em um dia?",
   "alternativas": [
-   "9900",
-   "9910",
-   "10010",
-   "9790",
-   "9890"
+   "9.900 encomendas, pois a equipe é 90 vezes maior",
+   "9.910 encomendas, valor acima do total proporcional",
+   "10.010 encomendas, somando 110 ao total proporcional",
+   "9.790 encomendas, subtraindo 110 do total proporcional",
+   "9.890 encomendas, valor abaixo do total proporcional"
   ],
   "correta": 0,
-  "explicacao": "Proporção direta: 110×90 = 9900.",
+  "explicacao": "540÷6=90, ou seja, a equipe é 90 vezes maior. Logo, 110×90=9.900 encomendas por dia.",
   "termos": "Razão, proporção e porcentagem"
  },
  {
@@ -1688,16 +1688,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Se 7 carteiros entregam 120 encomendas em um dia, mantendo o mesmo ritmo, quantas encomendas 588 carteiros entregam em um dia? Observe a imagem de apoio.",
+  "enunciado": "Um relatório de produtividade indica que 7 carteiros entregam 120 encomendas em um dia, trabalhando em ritmo constante. Para um mutirão regional, serão convocados 588 carteiros, todos com o mesmo ritmo individual registrado no relatório. Quantas encomendas serão entregues em um dia? Observe a imagem de apoio.",
   "alternativas": [
-   "10200",
-   "10080",
-   "10070",
-   "10090",
-   "9960"
+   "10.200 encomendas, somando 120 ao total proporcional",
+   "10.080 encomendas, pois a equipe é 84 vezes maior",
+   "10.070 encomendas, valor abaixo do total proporcional",
+   "10.090 encomendas, valor acima do total proporcional",
+   "9.960 encomendas, subtraindo 120 do total proporcional"
   ],
   "correta": 1,
-  "explicacao": "Proporção direta: 120×84 = 10080.",
+  "explicacao": "588÷7=84. Mantido o ritmo, a entrega diária é 120×84=10.080 encomendas.",
   "imagem": "imagens/ADM-q27688.png",
   "termos": "Razão, proporção e porcentagem"
  },
@@ -1746,16 +1746,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Uma agência atendeu 480 clientes em um dia; 25% deles enviaram encomendas. Quantos clientes enviaram encomendas? Observe a imagem de apoio.",
+  "enunciado": "Em um dia de atendimento, uma agência recebeu 500 clientes, mas 20 deles apenas pediram informações e não entraram na contagem de atendimentos concluídos. Dos clientes atendidos, 25% enviaram encomendas, e os demais fizeram outros serviços. Quantos clientes enviaram encomendas? Observe a imagem de apoio.",
   "alternativas": [
-   "240",
-   "125",
-   "115",
-   "360",
-   "120"
+   "240 clientes, metade dos atendimentos concluídos",
+   "125 clientes, 25% dos 500 que entraram na agência",
+   "115 clientes, valor abaixo de 25% dos atendidos",
+   "360 clientes, que correspondem a 75% dos atendidos",
+   "120 clientes, que correspondem a 25% de 480"
   ],
   "correta": 4,
-  "explicacao": "25% de 480 = 120.",
+  "explicacao": "Atendimentos concluídos: 500−20=480. Logo, 25% de 480 = 120; 360 seriam os outros 75%.",
   "imagem": "imagens/ADM-q27691.png",
   "termos": ""
  },
@@ -1766,16 +1766,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Uma agência atendeu 600 clientes em um dia; 12% deles enviaram encomendas. Quantos clientes enviaram encomendas?",
+  "enunciado": "Uma agência registrou 650 pessoas em um dia, das quais 50 foram atendidas em um guichê externo e não entraram na estatística principal. Dos clientes da estatística principal, 12% enviaram encomendas para outros estados. Quantos clientes enviaram encomendas?",
   "alternativas": [
-   "528",
-   "72",
-   "77",
-   "144",
-   "67"
+   "528 clientes, que correspondem a 88% dos atendidos",
+   "72 clientes, que correspondem a 12% de 600",
+   "77 clientes, valor acima de 12% dos atendidos",
+   "144 clientes, que correspondem a 24% dos atendidos",
+   "67 clientes, valor abaixo de 12% dos atendidos"
   ],
   "correta": 1,
-  "explicacao": "12% de 600 = 72.",
+  "explicacao": "A estatística principal tem 650−50=600 clientes. Então 12% de 600 = 72.",
   "termos": ""
  },
  {
@@ -1785,16 +1785,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Uma agência atendeu 750 clientes em um dia; 8% deles enviaram encomendas. Quantos clientes enviaram encomendas?",
+  "enunciado": "Durante uma campanha, 800 clientes passaram por uma agência, mas 50 deles participaram apenas de uma pesquisa e não foram atendidos nos guichês. Dos clientes efetivamente atendidos, 8% enviaram encomendas internacionais. Quantos clientes enviaram encomendas internacionais?",
   "alternativas": [
-   "65",
-   "690",
-   "120",
-   "55",
-   "60"
+   "65 clientes, valor acima de 8% dos atendidos",
+   "690 clientes, que correspondem a 92% dos atendidos",
+   "120 clientes, que correspondem a 16% dos atendidos",
+   "55 clientes, valor abaixo de 8% dos atendidos",
+   "60 clientes, que correspondem a 8% de 750"
   ],
   "correta": 4,
-  "explicacao": "8% de 750 = 60.",
+  "explicacao": "Atendidos nos guichês: 800−50=750. Logo, 8% de 750 = 60.",
   "termos": ""
  },
  {
@@ -1843,16 +1843,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um capital de R$ 1500,00 é aplicado a juros simples de 1,5% ao mês por 8 meses. Qual é o juro obtido?",
+  "enunciado": "Uma pessoa tinha R$ 2.000,00 guardados e usou R$ 500,00 para pagar uma dívida, aplicando o restante a juros simples de 1,5% ao mês, durante 8 meses, sem fazer retiradas. Ao fim desse período, qual é o juro obtido apenas com essa aplicação?",
   "alternativas": [
-   "R$ 180,00",
-   "R$ 230,00",
-   "R$ 360,00",
-   "R$ 1680,00",
-   "R$ 140,00"
+   "R$ 180,00, juro de R$ 1.500,00 a 1,5% por 8 meses",
+   "R$ 230,00, valor acima do juro calculado no período",
+   "R$ 360,00, juro que seria obtido em 16 meses",
+   "R$ 1.680,00, montante final, e não apenas o juro",
+   "R$ 140,00, valor abaixo do juro calculado no período"
   ],
   "correta": 0,
-  "explicacao": "J = 1500×1,5%×8 = R$ 180,00.",
+  "explicacao": "O capital aplicado é 2.000−500=1.500. J=1.500×0,015×8=R$ 180,00; R$ 1.680,00 seria o montante.",
   "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros"
  },
  {
@@ -1862,16 +1862,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um capital de R$ 2000,00 é aplicado a juros simples de 3% ao mês por 4 meses. Qual é o juro obtido? Observe a imagem de apoio.",
+  "enunciado": "Um pequeno comerciante separou R$ 2.500,00, pagou R$ 500,00 de um fornecedor e aplicou o restante a juros simples de 3% ao mês, por 4 meses, para formar uma reserva. Considerando somente o valor aplicado, qual é o juro obtido ao fim dos 4 meses? Observe a imagem de apoio.",
   "alternativas": [
-   "R$ 2240,00",
-   "R$ 290,00",
-   "R$ 240,00",
-   "R$ 200,00",
-   "R$ 480,00"
+   "R$ 2.240,00, montante final, e não apenas o juro",
+   "R$ 290,00, valor acima do juro calculado no período",
+   "R$ 240,00, juro de R$ 2.000,00 a 3% por 4 meses",
+   "R$ 200,00, valor abaixo do juro calculado no período",
+   "R$ 480,00, juro que seria obtido em 8 meses"
   ],
   "correta": 2,
-  "explicacao": "J = 2000×3%×4 = R$ 240,00.",
+  "explicacao": "O capital é 2.500−500=2.000. J=2.000×0,03×4=R$ 240,00; o montante seria R$ 2.240,00.",
   "imagem": "imagens/ADM-q27697.png",
   "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros"
  },
@@ -1882,16 +1882,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um capital de R$ 800,00 é aplicado a juros simples de 2,5% ao mês por 10 meses. Qual é o juro obtido?",
+  "enunciado": "Uma estudante juntou R$ 1.000,00, gastou R$ 200,00 com material escolar e aplicou o restante a juros simples de 2,5% ao mês, durante 10 meses, sem mexer no dinheiro. Ao final desse prazo, qual é o juro obtido com a aplicação do valor restante?",
   "alternativas": [
-   "R$ 1000,00",
-   "R$ 400,00",
-   "R$ 160,00",
-   "R$ 200,00",
-   "R$ 250,00"
+   "R$ 1.000,00, montante final, e não apenas o juro",
+   "R$ 400,00, juro que seria obtido em 20 meses",
+   "R$ 160,00, juro calculado sobre R$ 640,00 aplicados",
+   "R$ 200,00, juro de R$ 800,00 a 2,5% por 10 meses",
+   "R$ 250,00, juro calculado sobre os R$ 1.000,00 iniciais"
   ],
   "correta": 3,
-  "explicacao": "J = 800×2,5%×10 = R$ 200,00.",
+  "explicacao": "O capital aplicado é 1.000−200=800. J=800×0,025×10=R$ 200,00; sobre os R$ 1.000,00 iniciais seriam R$ 250,00.",
   "termos": "Juros compostos Juros compostos — juros Juros simples Juros simples — juros"
  },
  {
@@ -1940,16 +1940,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Quantos metros há em 3,5 km?",
+  "enunciado": "Um carteiro percorreu, pela manhã, um trecho de 2 km entre a agência e o primeiro bairro da rota e, em seguida, outro trecho de 1,5 km até o ponto de coleta. Para registrar a distância total percorrida nesses dois trechos em metros, ele precisa converter o total. Quantos metros há nesse percurso total?",
   "alternativas": [
-   "350",
-   "35000",
-   "3500",
-   "3050",
-   "35"
+   "350 metros, resultado de converter apenas 0,35 km",
+   "35.000 metros, resultado de multiplicar por 10.000",
+   "3.500 metros, pois o percurso total é de 3,5 km",
+   "3.050 metros, resultado de somar 3.000 com 50",
+   "35 metros, resultado de dividir o total por 100"
   ],
   "correta": 2,
-  "explicacao": "3,5×1000 = 3500 m.",
+  "explicacao": "O percurso é 2+1,5=3,5 km. Como 1 km=1.000 m, são 3,5×1.000=3.500 metros.",
   "termos": ""
  },
  {
@@ -1959,16 +1959,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Uma caixa pesa 2,4 kg. Quantos gramas ela pesa?",
+  "enunciado": "Uma caixa com livros pesava 3 kg na balança da agência. Depois que um dos livros, de 0,6 kg, foi retirado para postagem separada, o funcionário precisou registrar o novo peso da caixa em gramas. Quantos gramas a caixa passou a pesar após a retirada do livro?",
   "alternativas": [
-   "240",
-   "2400",
-   "2040",
-   "24000",
-   "24"
+   "240 gramas, resultado de dividir o peso por 10",
+   "2.400 gramas, pois a caixa passou a pesar 2,4 kg",
+   "2.040 gramas, resultado de uma conversão incorreta",
+   "24.000 gramas, resultado de multiplicar por 10.000",
+   "24 gramas, resultado de dividir o peso por 100"
   ],
   "correta": 1,
-  "explicacao": "2,4×1000 = 2400 g.",
+  "explicacao": "O novo peso é 3−0,6=2,4 kg. Como 1 kg=1.000 g, são 2,4×1.000=2.400 gramas.",
   "termos": ""
  },
  {
@@ -1978,16 +1978,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um trajeto de 1h45min corresponde a quantos minutos? Observe a imagem de apoio.",
+  "enunciado": "Um veículo de coleta saiu da agência com previsão de retornar em 2 horas, mas, por ter encontrado trânsito livre, chegou 15 minutos antes do previsto, completando o trajeto em 1h45min. Para o relatório, esse tempo precisa ser expresso somente em minutos. A quantos minutos corresponde esse trajeto? Observe a imagem de apoio.",
   "alternativas": [
-   "95",
-   "85",
-   "145",
-   "105",
-   "115"
+   "95 minutos, resultado de somar 50 com 45 minutos",
+   "85 minutos, resultado de subtrair 20 de 105 minutos",
+   "145 minutos, leitura direta dos algarismos 1 e 45",
+   "105 minutos, pois 1 hora tem 60 minutos, mais 45",
+   "115 minutos, resultado de somar 70 com 45 minutos"
   ],
   "correta": 3,
-  "explicacao": "60+45 = 105 min.",
+  "explicacao": "1h45min = 60+45 = 105 minutos. Ler '145' é o erro de quem junta os algarismos sem converter a hora.",
   "imagem": "imagens/ADM-q27703.png",
   "termos": ""
  },
@@ -2036,16 +2036,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Uma rota tem 12 km e já foram percorridos 7.500 m. Quantos metros faltam? Observe a imagem de apoio.",
+  "enunciado": "Uma rota de entrega tem, ao todo, 15 km, mas um trecho inicial de 3 km é feito por outro veículo, restando o restante para o carteiro. Desse trecho sob sua responsabilidade, ele já percorreu 7.500 metros. Quantos metros ainda faltam para ele concluir a parte da rota que lhe cabe? Observe a imagem de apoio.",
   "alternativas": [
-   "5500",
-   "19500",
-   "3500",
-   "4500",
-   "450"
+   "5.500 metros, resultado de considerar a rota inteira",
+   "19.500 metros, resultado de somar os trechos da rota",
+   "3.500 metros, resultado de uma subtração incorreta",
+   "4.500 metros, pois faltam 12.000 menos 7.500 metros",
+   "450 metros, resultado de dividir a distância por 10"
   ],
   "correta": 3,
-  "explicacao": "12000−7500 = 4500 m.",
+  "explicacao": "O trecho do carteiro é 15−3=12 km=12.000 m. Faltam 12.000−7.500=4.500 metros.",
   "imagem": "imagens/ADM-q27706.png",
   "termos": ""
  },
@@ -2056,16 +2056,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um envelope quadrado tem lado de 6 cm. Qual é a sua área, em cm²?",
+  "enunciado": "Para confeccionar um envelope quadrado, um funcionário tinha uma folha com 10 cm de lado e cortou uma faixa de 4 cm de largura, restando um quadrado para a montagem. Considerando o lado que restou após o corte, qual é a área desse envelope quadrado, em cm²?",
   "alternativas": [
-   "49",
-   "24",
-   "36",
-   "42",
-   "12"
+   "49 cm², área de um quadrado de 7 cm de lado",
+   "24 cm², resultado de multiplicar o lado por 4",
+   "36 cm², pois o lado restante mede 6 cm",
+   "42 cm², resultado de somar lado e perímetro",
+   "12 cm², resultado de multiplicar o lado por 2"
   ],
   "correta": 2,
-  "explicacao": "Área do quadrado: 6² = 36 cm².",
+  "explicacao": "O lado restante é 10−4=6 cm. A área do quadrado é 6²=36 cm²; 24 cm² seria o perímetro.",
   "termos": "Geometria básica"
  },
  {
@@ -2075,16 +2075,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um envelope quadrado tem lado de 8 cm. Qual é a sua área, em cm²?",
+  "enunciado": "Uma gráfica cortou folhas quadradas a partir de uma peça de 12 cm de lado, retirando uma margem de 4 cm para acabamento. O envelope quadrado resultante será usado para documentos pequenos. Qual é a área desse envelope, em cm², considerando o lado obtido após o corte da margem?",
   "alternativas": [
-   "72",
-   "16",
-   "64",
-   "81",
-   "32"
+   "72 cm², resultado de multiplicar 8 por 9",
+   "16 cm², área de um quadrado de 4 cm de lado",
+   "64 cm², pois o lado resultante mede 8 cm",
+   "81 cm², área de um quadrado de 9 cm de lado",
+   "32 cm², resultado de multiplicar o lado por 4"
   ],
   "correta": 2,
-  "explicacao": "Área do quadrado: 8² = 64 cm².",
+  "explicacao": "O lado resultante é 12−4=8 cm. A área é 8²=64 cm²; 32 cm² corresponderia ao perímetro.",
   "termos": "Geometria básica"
  },
  {
@@ -2133,16 +2133,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um envelope quadrado tem lado de 15 cm. Qual é a sua área, em cm²?",
+  "enunciado": "Para embalar um certificado, foi preparado um envelope quadrado a partir de uma folha de 20 cm de lado, da qual se retirou uma faixa de 5 cm. O envelope resultante, também quadrado, precisa ter sua área registrada na ficha de postagem. Qual é essa área, em cm²?",
   "alternativas": [
-   "60",
-   "30",
-   "240",
-   "256",
-   "225"
+   "60 cm², perímetro do envelope de 15 cm de lado",
+   "30 cm², resultado de multiplicar o lado por 2",
+   "240 cm², resultado de multiplicar 15 por 16",
+   "256 cm², área de um quadrado de 16 cm de lado",
+   "225 cm², pois o lado resultante mede 15 cm"
   ],
   "correta": 4,
-  "explicacao": "Área do quadrado: 15² = 225 cm².",
+  "explicacao": "O lado é 20−5=15 cm. A área do quadrado é 15²=225 cm²; 60 cm² seria o perímetro.",
   "termos": "Geometria básica"
  },
  {
@@ -2152,16 +2152,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um envelope quadrado tem lado de 20 cm. Qual é a sua área, em cm²? Observe a imagem de apoio.",
+  "enunciado": "Um envelope quadrado para fotografias foi cortado de uma folha de 25 cm de lado, após a retirada de uma margem de 5 cm destinada à dobra. Para conferir se a fotografia cabe sem folga excessiva, calculou-se a área do envelope resultante. Qual é essa área, em cm²? Observe a imagem de apoio.",
   "alternativas": [
-   "420",
-   "40",
-   "400",
-   "80",
-   "441"
+   "420 cm², resultado de somar área e perímetro",
+   "40 cm², resultado de multiplicar o lado por 2",
+   "400 cm², pois o lado resultante mede 20 cm",
+   "80 cm², perímetro do envelope de 20 cm de lado",
+   "441 cm², área de um quadrado de 21 cm de lado"
   ],
   "correta": 2,
-  "explicacao": "Área do quadrado: 20² = 400 cm².",
+  "explicacao": "O lado resultante é 25−5=20 cm. A área é 20²=400 cm²; 80 cm² é o perímetro.",
   "imagem": "imagens/ADM-q27712.png",
   "termos": "Geometria básica"
  },
@@ -2172,16 +2172,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em quatro dias, uma agência registrou 10, 20, 30 e 40 atendimentos. Qual foi a média diária de atendimentos?",
+  "enunciado": "Em quatro dias de uma mesma semana, uma agência registrou, já descontados os atendimentos cancelados, 10, 20, 30 e 40 atendimentos concluídos, respectivamente. A gerência quer comparar esse desempenho com o de outras unidades usando a média diária. Qual foi a média diária de atendimentos nesses quatro dias?",
   "alternativas": [
-   "27",
-   "30",
-   "100",
-   "23",
-   "25"
+   "27 atendimentos, média calculada sem um dos dias",
+   "30 atendimentos, valor do terceiro dia registrado",
+   "100 atendimentos, soma total dos quatro dias",
+   "23 atendimentos, média com divisor maior que 4",
+   "25 atendimentos, pois a soma 100 é dividida por 4"
   ],
   "correta": 4,
-  "explicacao": "Soma 100 ÷ 4 = 25.",
+  "explicacao": "A soma é 10+20+30+40=100. A média diária é 100÷4=25 atendimentos; 100 é o total, não a média.",
   "termos": ""
  },
  {
@@ -2230,16 +2230,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em quatro dias, uma agência registrou 8, 16, 24 e 32 atendimentos. Qual foi a média diária de atendimentos?",
+  "enunciado": "Durante uma semana reduzida de quatro dias, uma agência concluiu 8, 16, 24 e 32 atendimentos por dia, já excluídos os registros duplicados do sistema. Para o relatório semanal, a chefia pediu a média diária de atendimentos concluídos nesse período. Qual foi essa média diária?",
   "alternativas": [
-   "18",
-   "25",
-   "20",
-   "80",
-   "22"
+   "18 atendimentos, média com a soma calculada a menor",
+   "25 atendimentos, média com a soma calculada a maior",
+   "20 atendimentos, pois a soma 80 é dividida por 4",
+   "80 atendimentos, soma total dos quatro dias",
+   "22 atendimentos, valor próximo, mas não exato"
   ],
   "correta": 2,
-  "explicacao": "Soma 80 ÷ 4 = 20.",
+  "explicacao": "A soma é 8+16+24+32=80. A média é 80÷4=20 atendimentos por dia.",
   "termos": ""
  },
  {
@@ -2249,16 +2249,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em quatro dias, uma agência registrou 20, 30, 40 e 50 atendimentos. Qual foi a média diária de atendimentos?",
+  "enunciado": "Em quatro dias consecutivos, uma agência registrou 20, 30, 40 e 50 atendimentos concluídos, sem contar os atendimentos apenas iniciados. Um supervisor quer saber a média diária para dimensionar a equipe da semana seguinte. Qual foi a média diária de atendimentos concluídos nesses quatro dias?",
   "alternativas": [
-   "37",
-   "33",
-   "35",
-   "40",
-   "140"
+   "37 atendimentos, média com a soma calculada a maior",
+   "33 atendimentos, média com a soma calculada a menor",
+   "35 atendimentos, pois a soma 140 é dividida por 4",
+   "40 atendimentos, valor do terceiro dia registrado",
+   "140 atendimentos, soma total dos quatro dias"
   ],
   "correta": 2,
-  "explicacao": "Soma 140 ÷ 4 = 35.",
+  "explicacao": "A soma é 20+30+40+50=140. A média diária é 140÷4=35 atendimentos.",
   "termos": ""
  },
  {
@@ -2268,16 +2268,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em quatro dias, uma agência registrou 14, 21, 28 e 35 atendimentos. Qual foi a média diária de atendimentos? Observe a imagem de apoio.",
+  "enunciado": "Em quatro dias de funcionamento, uma agência concluiu 14, 20, 28 e 34 atendimentos, respectivamente, já descontadas as senhas canceladas. Para preencher o quadro de indicadores, a gerência precisa da média diária de atendimentos concluídos. Qual foi essa média diária? Observe a imagem de apoio.",
   "alternativas": [
-   "98",
-   "22",
-   "24",
-   "26",
-   "29"
+   "96 atendimentos, soma total dos quatro dias",
+   "22 atendimentos, média com a soma calculada a menor",
+   "24 atendimentos, pois a soma 96 é dividida por 4",
+   "26 atendimentos, média com a soma calculada a maior",
+   "29 atendimentos, valor próximo, mas não exato"
   ],
   "correta": 2,
-  "explicacao": "Soma 98 ÷ 4 = 24.",
+  "explicacao": "A soma é 14+20+28+34=96. A média diária é 96÷4=24 atendimentos.",
   "imagem": "imagens/ADM-q27718.png",
   "termos": ""
  },
@@ -2326,16 +2326,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Uma agência recebeu 315 pacotes pela manhã e 127 à tarde; 84 foram despachados. Quantos pacotes restaram? Observe a imagem de apoio.",
+  "enunciado": "No início do turno, o estoque da agência estava zerado. Pela manhã, foram recebidos 315 pacotes e, à tarde, outros 127 pacotes; antes do fechamento, 84 pacotes foram despachados para o centro de distribuição. Quantos pacotes restaram na agência ao fim do dia? Observe a imagem de apoio.",
   "alternativas": [
-   "348",
-   "378",
-   "368",
-   "272",
-   "358"
+   "348 pacotes, resultado de uma soma com erro de 10",
+   "378 pacotes, resultado de somar sem despachar todos",
+   "368 pacotes, resultado de uma soma com erro de 10",
+   "272 pacotes, resultado de subtrair a tarde da manhã",
+   "358 pacotes, pois 315 mais 127 menos 84 é igual a 358"
   ],
   "correta": 4,
-  "explicacao": "315+127−84 = 358.",
+  "explicacao": "Total recebido: 315+127=442. Restaram 442−84=358 pacotes.",
   "imagem": "imagens/ADM-q27721.png",
   "termos": ""
  },
@@ -2346,16 +2346,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Uma agência recebeu 420 pacotes pela manhã e 185 à tarde; 96 foram despachados. Quantos pacotes restaram?",
+  "enunciado": "Uma agência começou o dia sem pacotes em estoque. Recebeu 420 pacotes pela manhã e 185 à tarde, vindos de duas coletas diferentes; no fim do expediente, 96 pacotes foram despachados para outras cidades. Quantos pacotes restaram na agência após o despacho?",
   "alternativas": [
-   "519",
-   "331",
-   "499",
-   "529",
-   "509"
+   "519 pacotes, resultado de uma soma com erro de 10",
+   "331 pacotes, resultado de subtrair a tarde da manhã",
+   "499 pacotes, resultado de uma subtração com erro de 10",
+   "529 pacotes, resultado de uma soma com erro de 20",
+   "509 pacotes, pois 420 mais 185 menos 96 é igual a 509"
   ],
   "correta": 4,
-  "explicacao": "420+185−96 = 509.",
+  "explicacao": "Total recebido: 420+185=605. Restaram 605−96=509 pacotes.",
   "termos": ""
  },
  {
@@ -2365,16 +2365,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Uma agência recebeu 560 pacotes pela manhã e 238 à tarde; 122 foram despachados. Quantos pacotes restaram?",
+  "enunciado": "Com o estoque inicialmente zerado, uma agência recebeu 560 pacotes na coleta da manhã e 238 pacotes na coleta da tarde. Antes do fechamento, 122 pacotes foram despachados em um caminhão para o centro regional. Quantos pacotes restaram na agência depois desse despacho?",
   "alternativas": [
-   "666",
-   "676",
-   "696",
-   "444",
-   "686"
+   "666 pacotes, resultado de uma soma com erro de 10",
+   "676 pacotes, pois 560 mais 238 menos 122 é igual a 676",
+   "696 pacotes, resultado de uma soma com erro de 20",
+   "444 pacotes, resultado de subtrair a tarde da manhã",
+   "686 pacotes, resultado de uma soma com erro de 10"
   ],
   "correta": 1,
-  "explicacao": "560+238−122 = 676.",
+  "explicacao": "Total recebido: 560+238=798. Restaram 798−122=676 pacotes.",
   "termos": ""
  },
  {
@@ -2423,16 +2423,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um veículo percorre 90 km em 3 horas, com velocidade constante. Quantos quilômetros percorrerá em 7 horas?",
+  "enunciado": "Um veículo de entregas percorre 90 km em 3 horas, mantendo velocidade constante durante todo o trajeto entre duas cidades. Se ele continuar na mesma velocidade, sem paradas, por um período total de 7 horas de viagem, quantos quilômetros percorrerá nesse período?",
   "alternativas": [
-   "210",
-   "97",
-   "220",
-   "180",
-   "240"
+   "210 quilômetros, pois sua velocidade é de 30 km/h",
+   "97 quilômetros, resultado de somar 90 com 7",
+   "220 quilômetros, resultado de um cálculo aproximado",
+   "180 quilômetros, distância percorrida em 6 horas",
+   "240 quilômetros, distância percorrida em 8 horas"
   ],
   "correta": 0,
-  "explicacao": "Velocidade 30 km/h; em 7 h, 210 km.",
+  "explicacao": "A velocidade é 90÷3=30 km/h. Em 7 horas, percorre 30×7=210 km.",
   "termos": "Razão, proporção e porcentagem"
  },
  {
@@ -2442,16 +2442,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um veículo percorre 120 km em 4 horas, com velocidade constante. Quantos quilômetros percorrerá em 6 horas? Observe a imagem de apoio.",
+  "enunciado": "Um furgão de coleta percorre 120 km em 4 horas, com velocidade constante, em uma rota intermunicipal. Mantendo exatamente essa mesma velocidade, sem paradas, durante 6 horas de viagem, quantos quilômetros o furgão percorrerá? Observe a imagem de apoio.",
   "alternativas": [
-   "180",
-   "126",
-   "210",
-   "190",
-   "150"
+   "180 quilômetros, pois sua velocidade é de 30 km/h",
+   "126 quilômetros, resultado de somar 120 com 6",
+   "210 quilômetros, distância percorrida em 7 horas",
+   "190 quilômetros, resultado de um cálculo aproximado",
+   "150 quilômetros, distância percorrida em 5 horas"
   ],
   "correta": 0,
-  "explicacao": "Velocidade 30 km/h; em 6 h, 180 km.",
+  "explicacao": "A velocidade é 120÷4=30 km/h. Em 6 horas, são 30×6=180 km.",
   "imagem": "imagens/ADM-q27727.png",
   "termos": "Razão, proporção e porcentagem"
  },
@@ -2462,16 +2462,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um veículo percorre 150 km em 5 horas, com velocidade constante. Quantos quilômetros percorrerá em 8 horas?",
+  "enunciado": "Um caminhão de encomendas percorre 150 km em 5 horas, mantendo velocidade constante em uma rodovia. Se o motorista mantiver essa mesma velocidade, sem paradas, por 8 horas seguidas de viagem, quantos quilômetros o caminhão percorrerá nesse período?",
   "alternativas": [
-   "158",
-   "270",
-   "210",
-   "240",
-   "250"
+   "158 quilômetros, resultado de somar 150 com 8",
+   "270 quilômetros, distância percorrida em 9 horas",
+   "210 quilômetros, distância percorrida em 7 horas",
+   "240 quilômetros, pois sua velocidade é de 30 km/h",
+   "250 quilômetros, resultado de um cálculo aproximado"
   ],
   "correta": 3,
-  "explicacao": "Velocidade 30 km/h; em 8 h, 240 km.",
+  "explicacao": "A velocidade é 150÷5=30 km/h. Em 8 horas, percorre 30×8=240 km.",
   "termos": "Razão, proporção e porcentagem"
  },
  {
@@ -2520,16 +2520,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O que significa a sigla URL?",
+  "enunciado": "Ao digitar o endereço de um site de rastreamento na barra do navegador, um cliente ouviu o atendente dizer que aquele endereço completo é a URL da página. Para não confundir com outros termos de informática, o que significa, na prática, a sigla URL?",
   "alternativas": [
-   "Nome de um antivírus",
-   "Endereço de um recurso na internet",
-   "Senha de rede",
-   "Formato de imagem",
-   "Tipo de impressora"
+   "Nome de um antivírus instalado no computador",
+   "Endereço de um recurso na internet, como uma página",
+   "Senha de rede usada para conectar o Wi-Fi",
+   "Formato de imagem usado em fotografias digitais",
+   "Tipo de impressora usada para etiquetas"
   ],
   "correta": 1,
-  "explicacao": "URL é o endereço de páginas e recursos na web.",
+  "explicacao": "URL é o endereço que localiza um recurso na internet (página, arquivo etc.), digitado na barra do navegador.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
@@ -2539,16 +2539,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em um navegador, o atalho Ctrl+T geralmente serve para:",
+  "enunciado": "Durante o atendimento, uma funcionária precisava consultar o rastreamento de um objeto sem fechar a página do sistema interno que já estava aberta no navegador. Um colega sugeriu usar o atalho Ctrl+T. Em um navegador, esse atalho geralmente serve para:",
   "alternativas": [
-   "salvar a página",
-   "abrir uma nova guia",
-   "imprimir a página",
-   "fechar o navegador",
-   "apagar o histórico"
+   "salvar a página atual no computador do usuário",
+   "abrir uma nova guia, sem fechar a página atual",
+   "imprimir a página que está sendo exibida",
+   "fechar o navegador e todas as guias abertas",
+   "apagar o histórico de páginas visitadas"
   ],
   "correta": 1,
-  "explicacao": "Ctrl+T abre nova aba/guia.",
+  "explicacao": "Ctrl+T abre uma nova guia/aba no navegador, mantendo a página atual aberta.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
@@ -2558,16 +2558,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O protocolo HTTPS indica que a conexão é: Observe a imagem de apoio.",
+  "enunciado": "Ao acessar o site de rastreamento, um cliente notou um cadeado ao lado do endereço, que começava com HTTPS, e perguntou se aquilo tinha relação com a segurança dos dados digitados na página. O protocolo HTTPS indica que a conexão entre o navegador e o site é: Observe a imagem de apoio.",
   "alternativas": [
-   "sem senha",
-   "mais lenta sempre",
-   "apenas para e-mail",
-   "offline",
-   "criptografada"
+   "sem senha, dispensando qualquer autenticação do usuário",
+   "mais lenta sempre, em qualquer tipo de conexão",
+   "apenas para e-mail, não servindo para sites comuns",
+   "offline, funcionando sem acesso à internet",
+   "criptografada, protegendo os dados em trânsito"
   ],
   "correta": 4,
-  "explicacao": "HTTPS usa criptografia TLS.",
+  "explicacao": "O 'S' do HTTPS indica uso de criptografia (TLS) na comunicação, protegendo os dados entre navegador e site.",
   "imagem": "imagens/ADM-q27733.png",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
@@ -2616,16 +2616,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "A função 'histórico' do navegador permite: Observe a imagem de apoio.",
+  "enunciado": "Um atendente precisava reabrir, no navegador, a página de um fornecedor que havia consultado na véspera, mas não lembrava o endereço completo do site. Um colega indicou um recurso do próprio navegador para localizar páginas já acessadas. A função 'histórico' do navegador permite: Observe a imagem de apoio.",
   "alternativas": [
-   "ver páginas visitadas anteriormente",
-   "aumentar a memória RAM",
-   "criar uma planilha",
-   "trocar o sistema operacional",
-   "apagar arquivos do disco"
+   "ver páginas visitadas anteriormente naquele navegador",
+   "aumentar a memória RAM disponível no computador",
+   "criar uma planilha de controle de encomendas",
+   "trocar o sistema operacional instalado na máquina",
+   "apagar arquivos gravados no disco do computador"
   ],
   "correta": 0,
-  "explicacao": "Histórico lista páginas visitadas.",
+  "explicacao": "O histórico lista as páginas visitadas anteriormente, permitindo reabri-las; não altera hardware nem arquivos.",
   "imagem": "imagens/ADM-q27736.png",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
@@ -2636,16 +2636,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Download significa:",
+  "enunciado": "Um cliente recebeu um link para baixar o comprovante de postagem em PDF e salvou o arquivo na pasta de documentos do seu computador, para imprimi-lo depois. Essa operação de trazer um arquivo da internet para o próprio computador é chamada de download, que significa:",
   "alternativas": [
-   "formatar o disco",
-   "enviar arquivo para a nuvem",
-   "apagar um arquivo",
-   "imprimir um documento",
-   "baixar um arquivo para o computador"
+   "formatar o disco para apagar todos os arquivos",
+   "enviar um arquivo do computador para a nuvem",
+   "apagar um arquivo que já estava no computador",
+   "imprimir um documento diretamente do navegador",
+   "baixar um arquivo para o computador do usuário"
   ],
   "correta": 4,
-  "explicacao": "Download é baixar/receber arquivo.",
+  "explicacao": "Download é baixar/receber um arquivo de outro sistema para o próprio computador; o envio é o upload.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
@@ -2655,16 +2655,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Upload significa:",
+  "enunciado": "Para enviar a foto de um documento a um site de atendimento, uma cliente selecionou o arquivo no seu computador e o transmitiu para o servidor da empresa, aguardando a confirmação de recebimento. Essa operação de enviar um arquivo é chamada de upload, que significa:",
   "alternativas": [
-   "baixar um arquivo",
-   "abrir uma guia",
-   "desligar o computador",
+   "baixar um arquivo da internet para o computador",
+   "abrir uma nova guia no navegador utilizado",
+   "desligar o computador após o envio do arquivo",
    "enviar um arquivo do computador para outro sistema",
-   "limpar a lixeira"
+   "limpar a lixeira do sistema operacional"
   ],
   "correta": 3,
-  "explicacao": "Upload é enviar arquivo.",
+  "explicacao": "Upload é enviar arquivo do computador para outro sistema (site, nuvem); baixar é download.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
@@ -2713,16 +2713,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um anexo de e-mail é:",
+  "enunciado": "Ao responder a um e-mail de um cliente, um funcionário incluiu, junto com a mensagem, um arquivo em PDF contendo o comprovante de postagem, para que o cliente pudesse guardá-lo. Em correio eletrônico, um arquivo enviado dessa forma, junto com a mensagem, é chamado de anexo, que é:",
   "alternativas": [
-   "o assunto da mensagem",
-   "o endereço do destinatário",
-   "a assinatura do remetente",
-   "um vírus obrigatório",
-   "um arquivo enviado junto com a mensagem"
+   "o assunto escrito no campo superior da mensagem",
+   "o endereço de e-mail do destinatário da mensagem",
+   "a assinatura automática do remetente da mensagem",
+   "um vírus obrigatório em todas as mensagens enviadas",
+   "um arquivo enviado junto com a mensagem de e-mail"
   ],
   "correta": 4,
-  "explicacao": "Anexo é arquivo junto ao e-mail.",
+  "explicacao": "Anexo é o arquivo que acompanha a mensagem; assunto, endereço e assinatura são outros elementos do e-mail.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
@@ -2732,16 +2732,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Phishing é uma fraude que busca: Observe a imagem de apoio.",
+  "enunciado": "Um cliente recebeu um e-mail aparentemente enviado pelo banco, pedindo que clicasse em um link e informasse senha e dados do cartão em uma página idêntica à oficial. Esse tipo de fraude, que usa mensagens e sites falsos, é conhecido como phishing e busca: Observe a imagem de apoio.",
   "alternativas": [
-   "acelerar a internet",
-   "organizar a caixa de entrada",
-   "fazer backup automático",
-   "atualizar o antivírus",
+   "acelerar a conexão de internet do usuário enganado",
+   "organizar automaticamente a caixa de entrada do e-mail",
+   "fazer backup automático dos arquivos do computador",
+   "atualizar o antivírus instalado na máquina do usuário",
    "obter dados pessoais por mensagens ou sites falsos"
   ],
   "correta": 4,
-  "explicacao": "Phishing tenta roubar dados com engano.",
+  "explicacao": "Phishing é fraude de engenharia social: mensagens/sites falsos induzem a vítima a revelar senhas e dados.",
   "imagem": "imagens/ADM-q27742.png",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
@@ -2752,16 +2752,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Spam é:",
+  "enunciado": "Na caixa de entrada de um funcionário, acumulavam-se diariamente dezenas de mensagens publicitárias não solicitadas, enviadas em massa para milhares de endereços, que ele precisava apagar sem abrir. Esse tipo de mensagem eletrônica indesejada, geralmente enviada em massa, é conhecido como:",
   "alternativas": [
-   "arquivo de texto",
+   "arquivo de texto anexado a uma mensagem legítima",
    "mensagem eletrônica indesejada, geralmente em massa",
-   "atalho de teclado",
-   "programa antivírus",
-   "e-mail importante do chefe"
+   "atalho de teclado usado no editor de textos",
+   "programa antivírus instalado no computador",
+   "e-mail importante enviado pelo chefe imediato"
   ],
   "correta": 1,
-  "explicacao": "Spam é mensagem indesejada em massa.",
+  "explicacao": "Spam é a mensagem indesejada, em geral publicitária e em massa; não deve ser confundido com anexo ou antivírus.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
@@ -2810,16 +2810,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Uma senha forte deve conter:",
+  "enunciado": "Ao criar a senha de acesso ao sistema interno, um novo funcionário pensou em usar a própria data de nascimento, mas o setor de tecnologia recomendou uma senha difícil de adivinhar, combinando vários tipos de caracteres. Uma senha forte deve conter:",
   "alternativas": [
-   "sequências como 123456",
-   "a palavra senha",
+   "sequências simples e previsíveis, como 123456",
+   "a palavra 'senha', fácil de lembrar e digitar",
    "combinação longa de letras, números e símbolos",
-   "o próprio nome",
-   "apenas a data de nascimento"
+   "o próprio nome do usuário, sem outros caracteres",
+   "apenas a data de nascimento do usuário do sistema"
   ],
   "correta": 2,
-  "explicacao": "Senhas longas e variadas são mais fortes.",
+  "explicacao": "Senhas longas e variadas (letras maiúsculas/minúsculas, números e símbolos) resistem melhor a tentativas de adivinhação.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
@@ -2829,16 +2829,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "A autenticação em dois fatores aumenta a segurança porque:",
+  "enunciado": "Mesmo usando uma senha forte, um funcionário ativou, no e-mail corporativo, a autenticação em dois fatores, passando a confirmar cada acesso também por um código enviado ao celular. Esse recurso aumenta a segurança porque:",
   "alternativas": [
-   "impede o uso do computador",
-   "torna o e-mail público",
-   "elimina a senha",
-   "exige uma segunda verificação além da senha",
-   "dispensa o antivírus"
+   "impede totalmente o uso do computador pelo funcionário",
+   "torna o e-mail público para qualquer pessoa acessar",
+   "elimina a necessidade de usar senha no acesso",
+   "exige uma segunda verificação além da senha digitada",
+   "dispensa o uso de antivírus no computador corporativo"
   ],
   "correta": 3,
-  "explicacao": "Dois fatores exigem verificação adicional.",
+  "explicacao": "Dois fatores combinam algo que se sabe (senha) com algo que se tem (celular/código), dificultando invasões.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
  {
@@ -2848,16 +2848,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Backup é: Observe a imagem de apoio.",
+  "enunciado": "Para não perder os registros de postagem em caso de falha do computador, a agência mantém, em um servidor separado, cópias atualizadas dos arquivos importantes, que podem ser restauradas se necessário. Esse procedimento é conhecido como backup, que é: Observe a imagem de apoio.",
   "alternativas": [
-   "atalho para imprimir",
-   "cópia de segurança dos dados",
-   "tipo de vírus",
-   "atualização do navegador",
-   "exclusão definitiva de arquivos"
+   "atalho de teclado usado para imprimir documentos",
+   "cópia de segurança dos dados, para recuperação posterior",
+   "tipo de vírus que apaga arquivos do computador",
+   "atualização automática do navegador de internet",
+   "exclusão definitiva de arquivos antigos do disco"
   ],
   "correta": 1,
-  "explicacao": "Backup é cópia para recuperação.",
+  "explicacao": "Backup é a cópia de segurança feita para recuperar dados em caso de perda, falha ou ataque.",
   "imagem": "imagens/ADM-q27748.png",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Segurança da Informação Tecnologia de Dados e Informática"
  },
@@ -2906,16 +2906,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Hardware refere-se a: Observe a imagem de apoio.",
+  "enunciado": "Em um treinamento de informática básica, o instrutor mostrou o gabinete, o monitor, o teclado e os cabos de um computador, explicando que todos aqueles componentes físicos, que podem ser tocados, recebem um nome coletivo. Hardware refere-se a: Observe a imagem de apoio.",
   "alternativas": [
-   "parte física do computador",
-   "senhas de acesso",
-   "páginas da internet",
-   "arquivos de texto",
-   "programas instalados"
+   "parte física do computador, como monitor e teclado",
+   "senhas de acesso usadas pelos funcionários da agência",
+   "páginas da internet acessadas pelo navegador",
+   "arquivos de texto gravados no disco do computador",
+   "programas instalados para executar tarefas no sistema"
   ],
   "correta": 0,
-  "explicacao": "Hardware é a parte física.",
+  "explicacao": "Hardware é a parte física (peças e periféricos); programas são software.",
   "imagem": "imagens/ADM-q27751.png",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
@@ -2926,16 +2926,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Software refere-se a:",
+  "enunciado": "No mesmo treinamento, depois de mostrar as peças do computador, o instrutor abriu o editor de textos e o navegador, explicando que aqueles programas, que não podem ser tocados, também têm um nome coletivo próprio. Software refere-se a:",
   "alternativas": [
-   "fonte de alimentação",
-   "peças do computador",
-   "cabos e conectores",
-   "monitor e teclado",
-   "programas e aplicativos"
+   "fonte de alimentação que fornece energia ao gabinete",
+   "peças físicas que compõem o computador utilizado",
+   "cabos e conectores que ligam os periféricos",
+   "monitor e teclado usados pelo funcionário no balcão",
+   "programas e aplicativos executados no computador"
   ],
   "correta": 4,
-  "explicacao": "Software são os programas.",
+  "explicacao": "Software são os programas e aplicativos; peças, cabos e periféricos são hardware.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
  {
@@ -2945,16 +2945,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "A memória RAM é usada principalmente para:",
+  "enunciado": "Ao abrir vários programas ao mesmo tempo, um funcionário percebeu que o computador ficava lento, e o técnico explicou que a memória de trabalho estava cheia com os dados dos programas em uso naquele momento. A memória RAM é usada principalmente para:",
   "alternativas": [
-   "conectar à internet",
-   "resfriar o processador",
-   "guardar arquivos permanentemente",
-   "imprimir documentos",
-   "armazenar dados temporários em uso"
+   "conectar o computador à rede de internet da agência",
+   "resfriar o processador durante o uso intenso",
+   "guardar arquivos permanentemente, mesmo desligado",
+   "imprimir documentos nas impressoras do balcão",
+   "armazenar dados temporários dos programas em uso"
   ],
   "correta": 4,
-  "explicacao": "RAM é memória temporária de trabalho.",
+  "explicacao": "A RAM é memória temporária de trabalho: guarda dados em uso e é apagada ao desligar; arquivos permanentes ficam no disco/SSD.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
  {
@@ -3003,16 +3003,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "A extensão .xlsx está associada a:",
+  "enunciado": "Um funcionário recebeu, por e-mail, um arquivo chamado 'controle-de-entregas.xlsx' e precisava abri-lo para conferir os números da semana. Pela extensão do arquivo, ele identificou de que tipo de documento se tratava. A extensão .xlsx está associada a:",
   "alternativas": [
-   "imagem",
-   "arquivo de áudio",
-   "documento de texto",
-   "planilha do Excel",
-   "apresentação de slides"
+   "imagem fotográfica, como as geradas por câmeras",
+   "arquivo de áudio, como gravações de voz e músicas",
+   "documento de texto, como cartas e relatórios escritos",
+   "planilha do Excel, com linhas, colunas e cálculos",
+   "apresentação de slides, com telas para exposição"
   ],
   "correta": 3,
-  "explicacao": "XLSX é planilha do Excel.",
+  "explicacao": ".xlsx é o formato de planilha do Microsoft Excel; texto seria .docx e apresentação, .pptx.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
  {
@@ -3022,16 +3022,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "A extensão .docx está associada a: Observe a imagem de apoio.",
+  "enunciado": "Outro arquivo recebido pela equipe, chamado 'aviso-aos-clientes.docx', continha o texto de um comunicado que deveria ser impresso e afixado na agência. Pela extensão, os funcionários identificaram o tipo de documento antes de abri-lo. A extensão .docx está associada a: Observe a imagem de apoio.",
   "alternativas": [
-   "documento do Word",
-   "planilha",
-   "banco de dados",
-   "arquivo compactado",
-   "apresentação"
+   "documento do Word, voltado a textos e comunicados",
+   "planilha eletrônica, com células e fórmulas de cálculo",
+   "banco de dados, com tabelas de registros organizados",
+   "arquivo compactado, com vários arquivos agrupados",
+   "apresentação de slides, com telas para exposição"
   ],
   "correta": 0,
-  "explicacao": "DOCX é documento do Word.",
+  "explicacao": ".docx é o formato de documento de texto do Microsoft Word; planilha seria .xlsx.",
   "imagem": "imagens/ADM-q27757.png",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Sistema operacional Sistema operacional e software Tecnologia de Dados e Informática"
  },
@@ -3042,16 +3042,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "No Word, Ctrl+B geralmente aplica:",
+  "enunciado": "Ao formatar um aviso no Word, um funcionário selecionou o título e pressionou Ctrl+B para destacá-lo, deixando as letras mais grossas e escuras que as do restante do texto. No Word, o atalho Ctrl+B geralmente aplica ao texto selecionado a formatação de:",
   "alternativas": [
-   "quebra de página",
-   "alinhamento central",
-   "sublinhado",
-   "negrito",
-   "itálico"
+   "quebra de página, iniciando uma nova folha do documento",
+   "alinhamento central, posicionando o texto no meio",
+   "sublinhado, com uma linha abaixo das palavras",
+   "negrito, deixando as letras mais grossas e destacadas",
+   "itálico, inclinando as letras do texto selecionado"
   ],
   "correta": 3,
-  "explicacao": "Ctrl+B = negrito (bold).",
+  "explicacao": "Ctrl+B aplica negrito (bold, em inglês). Itálico é Ctrl+I e sublinhado, Ctrl+U.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
@@ -3100,16 +3100,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "No PowerPoint, cada página da apresentação é chamada de:",
+  "enunciado": "Uma funcionária preparava, no PowerPoint, a apresentação dos resultados do mês para a gerência, organizando o conteúdo em várias telas, cada uma com título, gráficos e tópicos resumidos. No PowerPoint, cada página dessa apresentação é chamada de:",
   "alternativas": [
-   "célula",
-   "slide",
-   "guia",
-   "parágrafo",
-   "planilha"
+   "célula, unidade básica de uma planilha eletrônica",
+   "slide, cada tela que compõe a apresentação",
+   "guia, aba aberta na janela do navegador",
+   "parágrafo, bloco de texto de um documento escrito",
+   "planilha, tabela de linhas e colunas com cálculos"
   ],
   "correta": 1,
-  "explicacao": "Páginas do PowerPoint são slides.",
+  "explicacao": "As páginas/telas do PowerPoint são os slides; célula e planilha pertencem ao Excel.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
@@ -3119,16 +3119,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O atalho Ctrl+C serve para:",
+  "enunciado": "Para repetir, em outro documento, um trecho de endereço que já estava digitado, um funcionário selecionou o texto e pressionou Ctrl+C, antes de ir ao documento de destino colá-lo. O atalho Ctrl+C, usado dessa forma em editores e no sistema, serve para:",
   "alternativas": [
-   "copiar",
-   "salvar",
-   "colar",
-   "recortar",
-   "desfazer"
+   "copiar o conteúdo selecionado para a área de transferência",
+   "salvar o documento atual no disco do computador",
+   "colar o conteúdo copiado no ponto de inserção",
+   "recortar o conteúdo selecionado, removendo-o do local",
+   "desfazer a última ação realizada no documento"
   ],
   "correta": 0,
-  "explicacao": "Ctrl+C copia a seleção.",
+  "explicacao": "Ctrl+C copia a seleção (mantendo o original); Ctrl+X recorta e Ctrl+V cola.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
@@ -3138,16 +3138,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O atalho Ctrl+V serve para: Observe a imagem de apoio.",
+  "enunciado": "Depois de copiar um trecho de texto de um documento, a funcionária posicionou o cursor no local desejado do novo documento e pressionou Ctrl+V para inserir ali o conteúdo copiado anteriormente. O atalho Ctrl+V serve para: Observe a imagem de apoio.",
   "alternativas": [
-   "colar",
-   "buscar",
-   "imprimir",
-   "copiar",
-   "recortar"
+   "colar o conteúdo copiado no ponto de inserção",
+   "buscar uma palavra dentro do documento aberto",
+   "imprimir o documento que está sendo editado",
+   "copiar o conteúdo selecionado para a transferência",
+   "recortar o conteúdo selecionado, removendo-o do local"
   ],
   "correta": 0,
-  "explicacao": "Ctrl+V cola o conteúdo copiado.",
+  "explicacao": "Ctrl+V cola o conteúdo da área de transferência; copiar é Ctrl+C e recortar é Ctrl+X.",
   "imagem": "imagens/ADM-q27763.png",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
@@ -3196,16 +3196,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Wi-Fi é uma tecnologia de: Observe a imagem de apoio.",
+  "enunciado": "Em uma agência, os computadores e celulares dos funcionários conectam-se à internet sem cabos, por meio de uma rede local sem fio instalada no prédio, cujo sinal alcança todos os guichês de atendimento. Essa tecnologia de conexão sem cabos, conhecida como Wi-Fi, é uma tecnologia de: Observe a imagem de apoio.",
   "alternativas": [
-   "armazenamento",
-   "antivírus",
-   "rede sem fio",
-   "impressão",
-   "edição de texto"
+   "armazenamento de arquivos em discos e servidores",
+   "antivírus, para proteção contra programas maliciosos",
+   "rede sem fio, para conexão de dispositivos sem cabos",
+   "impressão de documentos em impressoras compartilhadas",
+   "edição de texto em documentos e comunicados internos"
   ],
   "correta": 2,
-  "explicacao": "Wi-Fi conecta sem fio.",
+  "explicacao": "Wi-Fi é tecnologia de rede local sem fio; não é armazenamento, antivírus nem edição de texto.",
   "imagem": "imagens/ADM-q27766.png",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
@@ -3216,16 +3216,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um roteador serve para:",
+  "enunciado": "Em uma agência com vários computadores, celulares e uma impressora compartilhada, um equipamento recebe o sinal de internet e o distribui para todos esses dispositivos, permitindo que eles se comuniquem entre si e acessem a rede externa. Esse equipamento, chamado roteador, serve para:",
   "alternativas": [
-   "armazenar fotos apenas",
-   "proteger contra vírus sozinho",
-   "aumentar a memória RAM",
-   "editar documentos",
-   "distribuir a conexão de rede entre dispositivos"
+   "armazenar fotos e arquivos pessoais dos funcionários",
+   "proteger contra vírus sozinho, sem outros programas",
+   "aumentar a memória RAM dos computadores da rede",
+   "editar documentos de texto usados no atendimento",
+   "distribuir a conexão de rede entre os dispositivos"
   ],
   "correta": 4,
-  "explicacao": "Roteador distribui a rede.",
+  "explicacao": "O roteador distribui a conexão e encaminha dados entre os dispositivos da rede local e a internet.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
@@ -3235,16 +3235,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O mouse e o teclado são dispositivos de:",
+  "enunciado": "Ao montar uma estação de trabalho, um técnico separou os equipamentos conforme a função de cada um: monitor e impressora exibem informações, enquanto mouse e teclado enviam comandos e dados do usuário para o computador. Por essa função, o mouse e o teclado são dispositivos de:",
   "alternativas": [
-   "saída",
-   "energia",
-   "entrada",
-   "armazenamento",
-   "processamento"
+   "saída, pois apresentam informações ao usuário final",
+   "energia, pois fornecem eletricidade ao computador",
+   "entrada, pois enviam dados e comandos ao computador",
+   "armazenamento, pois guardam arquivos permanentemente",
+   "processamento, pois executam os cálculos do sistema"
   ],
   "correta": 2,
-  "explicacao": "Mouse e teclado enviam dados ao computador.",
+  "explicacao": "Mouse e teclado são dispositivos de entrada: captam ações do usuário e as enviam ao computador.",
   "termos": "Análise de Dados e TI aplicada à auditoria Informática e Cadastro Eleitoral Noções de Informática Noções de Informática e Geoinformação Tecnologia de Dados e Informática"
  },
  {
@@ -3293,16 +3293,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em um mapa, a rosa dos ventos serve para indicar:",
+  "enunciado": "Um carteiro que faria entregas em um bairro novo consultou um mapa impresso da região e, para se orientar, procurou o símbolo com setas apontando para as direções principais, geralmente desenhado em um canto da folha. Em um mapa, esse símbolo, a rosa dos ventos, serve para indicar:",
   "alternativas": [
-   "a altitude do terreno",
-   "a legenda de cores",
-   "a população",
-   "os pontos cardeais e a orientação",
-   "a escala numérica"
+   "a altitude do terreno em relação ao nível do mar",
+   "a legenda de cores usada para rios e estradas",
+   "a população residente em cada bairro do mapa",
+   "os pontos cardeais e a orientação no espaço",
+   "a escala numérica de redução do mapa impresso"
   ],
   "correta": 3,
-  "explicacao": "Rosa dos ventos orienta pelos pontos cardeais.",
+  "explicacao": "A rosa dos ventos indica os pontos cardeais (e colaterais), orientando a leitura do mapa.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
@@ -3312,16 +3312,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Os pontos cardeais são: Observe a imagem de apoio.",
+  "enunciado": "Antes de sair para uma rota desconhecida, um carteiro revisou as direções básicas de orientação que aparecem na rosa dos ventos de qualquer mapa, usadas para indicar para onde fica cada rua em relação às demais. Os pontos cardeais, essas direções principais, são: Observe a imagem de apoio.",
   "alternativas": [
-   "norte, sul, leste e oeste",
-   "norte, sul, nordeste e sudoeste apenas",
-   "meridianos e paralelos",
-   "latitude e longitude",
-   "trópicos e equador"
+   "norte, sul, leste e oeste, as quatro direções principais",
+   "norte, sul, nordeste e sudoeste apenas, sem leste e oeste",
+   "meridianos e paralelos, linhas imaginárias do globo",
+   "latitude e longitude, coordenadas de um ponto qualquer",
+   "trópicos e equador, linhas imaginárias de referência"
   ],
   "correta": 0,
-  "explicacao": "Cardeais: N, S, L (E) e O.",
+  "explicacao": "Pontos cardeais são norte, sul, leste e oeste; nordeste e sudoeste são pontos colaterais.",
   "imagem": "imagens/ADM-q27772.png",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
@@ -3332,16 +3332,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "A escala 1:100.000 significa que 1 cm no mapa corresponde a:",
+  "enunciado": "Um mapa rodoviário usado para planejar entregas entre cidades traz, no rodapé, a escala 1:100.000, indicando quantas vezes a realidade foi reduzida para caber no papel. Nessa escala, 1 cm medido no mapa corresponde, no terreno real, a uma distância de:",
   "alternativas": [
-   "100 km no terreno",
-   "1 m no terreno",
-   "10 km no terreno",
-   "1 km no terreno",
-   "100 m no terreno"
+   "100 km no terreno, distância cem vezes maior que a real",
+   "1 m no terreno, distância igual à medida no papel",
+   "10 km no terreno, resultado de converter errado as unidades",
+   "1 km no terreno, pois 100.000 cm equivalem a 1.000 m",
+   "100 m no terreno, resultado de dividir a escala por mil"
   ],
   "correta": 3,
-  "explicacao": "100.000 cm = 1.000 m = 1 km.",
+  "explicacao": "1 cm no mapa = 100.000 cm no terreno = 1.000 m = 1 km.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
@@ -3390,16 +3390,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Longitude é a distância angular de um ponto em relação:",
+  "enunciado": "Ao registrar a localização de uma agência em um sistema de mapas, um funcionário informou duas coordenadas: uma medida a partir da linha do Equador e outra medida a partir de um meridiano de referência que passa por Londres. A longitude, a segunda dessas coordenadas, é a distância angular de um ponto em relação:",
   "alternativas": [
-   "à linha do Equador",
-   "ao meridiano de Greenwich",
-   "ao trópico de Capricórnio",
-   "ao nível do mar",
-   "ao polo norte"
+   "à linha do Equador, que divide o planeta ao meio",
+   "ao meridiano de Greenwich, referência das longitudes",
+   "ao trópico de Capricórnio, que atravessa o Brasil",
+   "ao nível do mar, referência para medir altitudes",
+   "ao polo norte, extremidade do eixo terrestre"
   ],
   "correta": 1,
-  "explicacao": "Longitude mede-se a partir de Greenwich.",
+  "explicacao": "Longitude mede-se a partir do meridiano de Greenwich (0°), para leste ou oeste; latitude, a partir do Equador.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
@@ -3409,16 +3409,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O meridiano de Greenwich divide a Terra em hemisférios:",
+  "enunciado": "Em uma aula de geografia para novos funcionários, o instrutor mostrou um globo terrestre e traçou a linha imaginária que passa por Greenwich, em Londres, dividindo o planeta em duas metades, uma para cada lado dessa linha. O meridiano de Greenwich divide a Terra em hemisférios:",
   "alternativas": [
-   "ártico e antártico",
-   "continental e oceânico",
-   "tropical e temperado",
-   "oriental e ocidental",
-   "norte e sul"
+   "ártico e antártico, regiões próximas aos polos",
+   "continental e oceânico, conforme a superfície predominante",
+   "tropical e temperado, conforme a faixa de clima",
+   "oriental e ocidental, a leste e a oeste do meridiano",
+   "norte e sul, acima e abaixo da linha do Equador"
   ],
   "correta": 3,
-  "explicacao": "Greenwich separa leste e oeste.",
+  "explicacao": "Greenwich separa os hemisférios oriental (leste) e ocidental (oeste); norte/sul são separados pelo Equador.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
@@ -3428,16 +3428,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "A linha do Equador divide a Terra em hemisférios: Observe a imagem de apoio.",
+  "enunciado": "Na mesma aula, o instrutor traçou outra linha imaginária ao redor do globo, na altura da maior circunferência do planeta, passando pela foz do rio Amazonas, e mostrou as duas metades que ela separa. A linha do Equador divide a Terra em hemisférios: Observe a imagem de apoio.",
   "alternativas": [
-   "polar e tropical",
-   "oriental e ocidental",
-   "continental e insular",
-   "norte e sul",
-   "leste e oeste"
+   "polar e tropical, conforme a distância dos polos",
+   "oriental e ocidental, a leste e a oeste de Greenwich",
+   "continental e insular, conforme o tipo de superfície",
+   "norte e sul, acima e abaixo da linha do Equador",
+   "leste e oeste, direções indicadas na rosa dos ventos"
   ],
   "correta": 3,
-  "explicacao": "Equador separa norte e sul.",
+  "explicacao": "O Equador separa os hemisférios norte e sul; oriental/ocidental são separados por Greenwich.",
   "imagem": "imagens/ADM-q27778.png",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
@@ -3486,16 +3486,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Se o norte está para cima no mapa, o leste fica: Observe a imagem de apoio.",
+  "enunciado": "Um carteiro consultava o mapa de um bairro impresso com o norte apontando para a parte de cima da folha, como é o padrão mais comum. Ele precisava localizar uma rua situada no lado do nascer do sol em relação à agência. Se o norte está para cima no mapa, o leste fica: Observe a imagem de apoio.",
   "alternativas": [
-   "no centro",
-   "à direita",
-   "atrás do mapa",
-   "à esquerda",
-   "embaixo"
+   "no centro da folha, onde fica a agência do bairro",
+   "à direita de quem olha o mapa com o norte para cima",
+   "atrás do mapa, no verso da folha impressa",
+   "à esquerda de quem olha o mapa com o norte para cima",
+   "embaixo, na parte inferior da folha do mapa"
   ],
   "correta": 1,
-  "explicacao": "Com norte para cima, leste é à direita.",
+  "explicacao": "Com o norte para cima, o leste (nascer do sol) fica à direita e o oeste, à esquerda.",
   "imagem": "imagens/ADM-q27781.png",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
@@ -3506,16 +3506,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "A escala gráfica é representada por:",
+  "enunciado": "Em um mapa de entregas afixado na parede, além da escala numérica, havia no rodapé uma barrinha dividida em segmentos, cada um correspondendo a certa distância real, que permitia medir distâncias com uma régua. Essa representação, chamada escala gráfica, é representada por:",
   "alternativas": [
-   "uma fração apenas",
-   "um segmento de reta graduado",
-   "um símbolo de capital",
-   "uma rosa dos ventos",
-   "uma tabela de população"
+   "uma fração apenas, como 1:50.000, sem desenho algum",
+   "um segmento de reta graduado, dividido em partes iguais",
+   "um símbolo de capital, como uma estrela no mapa",
+   "uma rosa dos ventos, com setas para as direções",
+   "uma tabela de população das cidades da região"
   ],
   "correta": 1,
-  "explicacao": "Escala gráfica é a barra graduada.",
+  "explicacao": "A escala gráfica é a barra/segmento graduado; a fração 1:50.000 é a escala numérica.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
@@ -3525,16 +3525,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Coordenadas geográficas são formadas por:",
+  "enunciado": "Para que um sistema de navegação localize exatamente o endereço de uma entrega em qualquer lugar do planeta, ele utiliza um par de valores angulares medidos a partir do Equador e do meridiano de Greenwich. As coordenadas geográficas de um ponto são formadas por:",
   "alternativas": [
-   "latitude e longitude",
-   "escala e legenda",
-   "distância e tempo",
-   "norte e sul apenas",
-   "altitude e temperatura"
+   "latitude e longitude, medidas a partir das linhas de referência",
+   "escala e legenda, elementos de leitura de um mapa impresso",
+   "distância e tempo, grandezas do deslocamento até o local",
+   "norte e sul apenas, sem considerar leste e oeste",
+   "altitude e temperatura, características físicas do lugar"
   ],
   "correta": 0,
-  "explicacao": "Latitude + longitude localizam um ponto.",
+  "explicacao": "Latitude (a partir do Equador) e longitude (a partir de Greenwich) formam as coordenadas geográficas.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Cartografia básica Conhecimentos Gerais"
  },
  {
@@ -3583,16 +3583,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Qual é a capital do Brasil?",
+  "enunciado": "Um cliente postava uma encomenda para um órgão federal sediado na capital do país, cidade planejada inaugurada em 1960 no Planalto Central, para onde foi transferida a sede do governo brasileiro. Considerando essa descrição, qual é a capital do Brasil?",
   "alternativas": [
-   "Salvador",
-   "Rio de Janeiro",
-   "Belo Horizonte",
-   "Brasília",
-   "São Paulo"
+   "Salvador, primeira capital do Brasil colonial",
+   "Rio de Janeiro, capital até a inauguração da nova sede",
+   "Belo Horizonte, capital do estado de Minas Gerais",
+   "Brasília, capital federal desde a sua inauguração em 1960",
+   "São Paulo, maior cidade brasileira em população"
   ],
   "correta": 3,
-  "explicacao": "Brasília é a capital federal.",
+  "explicacao": "Brasília é a capital federal desde 1960; Rio de Janeiro foi a capital anterior e Salvador, a primeira.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
@@ -3602,16 +3602,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O maior estado brasileiro em área é: Observe a imagem de apoio.",
+  "enunciado": "Em um mapa do Brasil afixado na agência, um funcionário comparava o tamanho dos estados da Região Norte e percebeu que um deles, cortado pelo rio Amazonas e por vários de seus afluentes, ocupa uma área muito maior que a dos demais estados brasileiros. O maior estado brasileiro em área é: Observe a imagem de apoio.",
   "alternativas": [
-   "Amazonas",
-   "Pará",
-   "Mato Grosso",
-   "Minas Gerais",
-   "Bahia"
+   "Amazonas, maior estado brasileiro em extensão territorial",
+   "Pará, segundo maior estado da Região Norte do país",
+   "Mato Grosso, maior estado da Região Centro-Oeste",
+   "Minas Gerais, estado de grande área no Sudeste",
+   "Bahia, maior estado da Região Nordeste do Brasil"
   ],
   "correta": 0,
-  "explicacao": "Amazonas é o maior estado.",
+  "explicacao": "O Amazonas é o maior estado brasileiro em área, à frente do Pará.",
   "imagem": "imagens/ADM-q27787.png",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
@@ -3622,16 +3622,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O rio Amazonas deságua no:",
+  "enunciado": "Um pacote enviado de Manaus seguiu de barco pelo rio Amazonas, atravessando a floresta até a foz, onde as águas do rio se encontram com o oceano, na costa norte do Brasil. Ao final desse percurso, o rio Amazonas deságua no:",
   "alternativas": [
-   "mar do Caribe",
-   "rio da Prata",
-   "oceano Atlântico",
-   "lago Titicaca",
-   "oceano Pacífico"
+   "mar do Caribe, ao norte da América do Sul",
+   "rio da Prata, na fronteira com a Argentina e o Uruguai",
+   "oceano Atlântico, na costa norte do Brasil",
+   "lago Titicaca, situado na cordilheira dos Andes",
+   "oceano Pacífico, na costa oeste da América do Sul"
   ],
   "correta": 2,
-  "explicacao": "O Amazonas deságua no Atlântico.",
+  "explicacao": "O Amazonas deságua no oceano Atlântico, próximo à ilha de Marajó, no Pará.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
@@ -3680,16 +3680,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O bioma típico do sertão nordestino é:",
+  "enunciado": "Em uma reportagem sobre o sertão nordestino, foram mostradas paisagens de vegetação baixa e espinhosa, adaptada ao clima semiárido, com árvores que perdem as folhas na estação seca e cactos como o mandacaru. O bioma típico dessa região do sertão nordestino é:",
   "alternativas": [
-   "Cerrado apenas",
-   "Pampa",
-   "Caatinga",
-   "Pantanal",
-   "Mata Atlântica"
+   "Cerrado apenas, típico do Planalto Central brasileiro",
+   "Pampa, campos naturais do extremo sul do país",
+   "Caatinga, vegetação adaptada ao clima semiárido",
+   "Pantanal, planície alagável do Centro-Oeste brasileiro",
+   "Mata Atlântica, floresta úmida da faixa litorânea"
   ],
   "correta": 2,
-  "explicacao": "Caatinga é o bioma do semiárido.",
+  "explicacao": "A caatinga é o bioma do semiárido nordestino, com vegetação xerófila adaptada à seca.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
@@ -3699,16 +3699,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O Pantanal é conhecido por ser:",
+  "enunciado": "Uma encomenda destinada a uma fazenda no Mato Grosso do Sul atravessaria uma região conhecida pelas cheias sazonais, que inundam vastas áreas planas e atraem grande diversidade de aves e outros animais. O Pantanal, essa região, é conhecido por ser:",
   "alternativas": [
-   "um deserto",
-   "uma grande planície alagável",
-   "uma cadeia de montanhas",
-   "uma floresta de coníferas",
-   "um arquipélago"
+   "um deserto de areia, sem rios permanentes na região",
+   "uma grande planície alagável, inundada nas cheias",
+   "uma cadeia de montanhas de grande altitude",
+   "uma floresta de coníferas, típica de clima frio",
+   "um arquipélago de ilhas oceânicas do Atlântico"
   ],
   "correta": 1,
-  "explicacao": "Pantanal é planície inundável.",
+  "explicacao": "O Pantanal é a maior planície inundável do mundo, com cheias sazonais dos rios da bacia do Paraguai.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
@@ -3718,16 +3718,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "A capital do estado do Pará é: Observe a imagem de apoio.",
+  "enunciado": "Um cliente endereçava uma encomenda para a capital do estado do Pará, cidade portuária situada na foz do rio Guamá, conhecida pelo mercado do Ver-o-Peso e pela procissão do Círio de Nazaré. A capital do estado do Pará, descrita dessa forma, é: Observe a imagem de apoio.",
   "alternativas": [
-   "Palmas",
-   "Manaus",
-   "Belém",
-   "Macapá",
-   "Boa Vista"
+   "Palmas, capital do estado do Tocantins",
+   "Manaus, capital do estado do Amazonas",
+   "Belém, capital do estado do Pará",
+   "Macapá, capital do estado do Amapá",
+   "Boa Vista, capital do estado de Roraima"
   ],
   "correta": 2,
-  "explicacao": "Belém é a capital do Pará.",
+  "explicacao": "Belém é a capital do Pará; as demais são capitais de outros estados do Norte.",
   "imagem": "imagens/ADM-q27793.png",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
@@ -3776,16 +3776,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O trópico que atravessa o Brasil é o de: Observe a imagem de apoio.",
+  "enunciado": "Em um mapa-múndi, um estudante observou as linhas imaginárias dos trópicos, paralelas ao Equador, e notou que uma delas atravessa o território brasileiro, passando por estados como São Paulo e Mato Grosso do Sul, na porção sul do país. O trópico que atravessa o Brasil é o de: Observe a imagem de apoio.",
   "alternativas": [
-   "Antártico",
-   "Câncer",
-   "Ártico",
-   "Equador apenas como trópico",
-   "Capricórnio"
+   "Antártico, círculo polar próximo ao polo sul",
+   "Câncer, trópico situado no hemisfério norte",
+   "Ártico, círculo polar próximo ao polo norte",
+   "Equador apenas como trópico, linha central do globo",
+   "Capricórnio, trópico que corta o sul do Brasil"
   ],
   "correta": 4,
-  "explicacao": "O trópico de Capricórnio corta o Brasil.",
+  "explicacao": "O trópico de Capricórnio (23°27'S) atravessa o Brasil; o de Câncer fica no hemisfério norte.",
   "imagem": "imagens/ADM-q27796.png",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
@@ -3796,16 +3796,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "A maior cidade brasileira em população é:",
+  "enunciado": "Uma empresa de entregas concentrava suas operações na cidade brasileira com o maior número de habitantes, capital de estado do Sudeste e principal centro econômico do país, para onde seguia grande parte das encomendas. A maior cidade brasileira em população é:",
   "alternativas": [
-   "Brasília",
-   "Salvador",
-   "Fortaleza",
-   "Rio de Janeiro",
-   "São Paulo"
+   "Brasília, capital federal e sede do governo do país",
+   "Salvador, capital do estado da Bahia, no Nordeste",
+   "Fortaleza, capital do estado do Ceará, no Nordeste",
+   "Rio de Janeiro, segunda maior cidade do país em população",
+   "São Paulo, maior cidade brasileira em população"
   ],
   "correta": 4,
-  "explicacao": "São Paulo é a mais populosa.",
+  "explicacao": "São Paulo é a cidade mais populosa do Brasil, à frente do Rio de Janeiro.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
@@ -3815,16 +3815,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O estado brasileiro com maior litoral é:",
+  "enunciado": "Ao planejar rotas de entrega pelo litoral nordestino, um funcionário consultou dados geográficos e verificou qual estado brasileiro possui a maior extensão de costa marítima, com praias que vão da divisa com Sergipe até a divisa com o Espírito Santo. O estado brasileiro com maior litoral é:",
   "alternativas": [
-   "Rio de Janeiro",
-   "Bahia",
-   "Paraná",
-   "Santa Catarina",
-   "Sergipe"
+   "Rio de Janeiro, estado de litoral recortado no Sudeste",
+   "Bahia, estado com o maior litoral entre os estados",
+   "Paraná, estado de litoral curto na Região Sul",
+   "Santa Catarina, estado litorâneo da Região Sul",
+   "Sergipe, menor estado brasileiro em área territorial"
   ],
   "correta": 1,
-  "explicacao": "A Bahia tem o maior litoral estadual.",
+  "explicacao": "A Bahia possui a maior extensão litorânea entre os estados brasileiros, com cerca de 1.100 km de costa.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
@@ -3873,7 +3873,7 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "A região Sul do Brasil é formada por:",
+  "enunciado": "Uma transportadora parceira dos Correios organiza suas rotas por região do país. Para a rota do extremo meridional, ela deve agrupar apenas os estados que compõem oficialmente a região Sul do Brasil, sem incluir estados do Sudeste ou do Centro-Oeste. Essa região é formada por:",
   "alternativas": [
    "Santa Catarina, Bahia e Sergipe",
    "Rio Grande do Sul, Mato Grosso e Goiás",
@@ -3882,7 +3882,7 @@
    "Paraná, São Paulo e Minas Gerais"
   ],
   "correta": 3,
-  "explicacao": "Sul: PR, SC e RS.",
+  "explicacao": "Sul: PR, SC e RS. Bahia e Sergipe são do Nordeste; Mato Grosso e Goiás, do Centro-Oeste; Espírito Santo, Rio de Janeiro, São Paulo e Minas Gerais, do Sudeste.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
@@ -3892,7 +3892,7 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O Distrito Federal está localizado na região: Observe a imagem de apoio.",
+  "enunciado": "Observe a imagem de apoio. Um remetente endereça uma encomenda a um órgão público situado no Distrito Federal e, ao preencher o formulário, precisa indicar a região geográfica brasileira em que o DF se localiza, conforme a divisão oficial do IBGE. Essa região é a:",
   "alternativas": [
    "Sudeste",
    "Nordeste",
@@ -3901,7 +3901,7 @@
    "Sul"
   ],
   "correta": 2,
-  "explicacao": "DF fica no Centro-Oeste.",
+  "explicacao": "O DF fica no Centro-Oeste, cercado por Goiás. Sudeste atrai pela proximidade com Minas Gerais, mas a divisão oficial coloca o DF no Centro-Oeste.",
   "imagem": "imagens/ADM-q27802.png",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
@@ -3912,7 +3912,7 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "A Floresta Amazônica está localizada principalmente na região:",
+  "enunciado": "Um carteiro lê, em material de treinamento, que a maior floresta tropical do planeta ocupa grande parte do território brasileiro, sobretudo nos estados do Acre, Amazonas, Pará e Roraima. Considerando essa localização, a Floresta Amazônica está situada principalmente na região:",
   "alternativas": [
    "Sul",
    "Norte",
@@ -3921,7 +3921,7 @@
    "Nordeste litorâneo"
   ],
   "correta": 1,
-  "explicacao": "Amazônia concentra-se no Norte.",
+  "explicacao": "A Amazônia concentra-se no Norte. Há trechos em estados do Centro-Oeste e do Nordeste (Maranhão), mas dizer 'apenas' Centro-Oeste ou restringir ao litoral nordestino erra a localização principal.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais Geografia do Brasil e geral"
  },
  {
@@ -3970,7 +3970,7 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "CEP significa:",
+  "enunciado": "Ao preencher o endereço de um destinatário, o cliente pergunta ao atendente o que significa a sigla do código numérico que ele deve informar após o nome da cidade e a sigla do estado. O atendente responde corretamente que CEP significa:",
   "alternativas": [
    "Código Estadual de Postagem",
    "Centro de Entrega de Pacotes",
@@ -3979,7 +3979,7 @@
    "Cadastro Eletrônico de Pessoas"
   ],
   "correta": 3,
-  "explicacao": "CEP é Código de Endereçamento Postal.",
+  "explicacao": "CEP é Código de Endereçamento Postal. As demais expandem a sigla com termos plausíveis do universo postal, mas nenhum é o nome oficial.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
@@ -3989,7 +3989,7 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O CEP brasileiro é formado por quantos dígitos?",
+  "enunciado": "Um cliente anota o CEP de destino em um formulário com campos separados para cada algarismo e percebe que faltam casas para completar o código que ele copiou do comprovante. Isso ocorre porque o CEP brasileiro é formado por quantos dígitos?",
   "alternativas": [
    "7",
    "6",
@@ -3998,7 +3998,7 @@
    "5"
   ],
   "correta": 3,
-  "explicacao": "O CEP tem 8 dígitos.",
+  "explicacao": "O CEP tem 8 dígitos (formato 00000-000). Quem conta só a primeira parte chega a 5; quem inclui um dígito a mais, a 9.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
@@ -4008,16 +4008,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Em um endereço, a função do CEP é: Observe a imagem de apoio.",
+  "enunciado": "Observe a imagem de apoio. Dois pacotes para a mesma rua de uma grande cidade têm CEPs diferentes, pois cada trecho da via possui código próprio. Isso ilustra que, em um endereço postal completo, a função do CEP é:",
   "alternativas": [
    "facilitar a identificação e a triagem da correspondência",
    "informar o telefone do remetente",
-   "definir o peso do pacote",
+   "definir o peso máximo do pacote",
    "substituir o nome do destinatário",
    "indicar o preço da postagem"
   ],
   "correta": 0,
-  "explicacao": "CEP orienta triagem e distribuição.",
+  "explicacao": "O CEP orienta a triagem e a distribuição por localidade e trecho. Ele não traz telefone, peso, preço nem dispensa o nome do destinatário.",
   "imagem": "imagens/ADM-q27808.png",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
@@ -4066,16 +4066,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "A triagem postal consiste em: Observe a imagem de apoio.",
+  "enunciado": "Observe a imagem de apoio. Em um centro de distribuição, milhares de objetos chegam misturados e precisam ser encaminhados a cidades e bairros distintos antes de saírem para entrega. A etapa em que os objetos são separados conforme destino e rota chama-se triagem postal, que consiste em:",
   "alternativas": [
-   "pesar veículos",
-   "abrir todas as cartas",
-   "cobrar taxas do destinatário",
-   "imprimir selos",
+   "pesar os veículos de transporte",
+   "abrir todas as cartas para conferir o conteúdo",
+   "cobrar taxas do destinatário na agência",
+   "imprimir selos para as correspondências",
    "separar correspondências conforme destino e rota"
   ],
   "correta": 4,
-  "explicacao": "Triagem separa por destino.",
+  "explicacao": "Triagem é separar por destino e rota. Pesar veículos, cobrar taxas e imprimir selos são outras atividades; abrir cartas violaria o sigilo postal.",
   "imagem": "imagens/ADM-q27811.png",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
@@ -4086,16 +4086,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um endereço completo deve conter, entre outros dados:",
+  "enunciado": "Um cliente posta uma encomenda informando apenas o nome do destinatário e a cidade, sem rua nem número. O atendente explica que a entrega ficará comprometida e pede os dados que faltam. Um endereço completo deve conter, entre outros dados:",
   "alternativas": [
-   "apenas o nome do destinatário",
+   "apenas o nome do destinatário e um telefone",
    "logradouro, número, bairro, cidade, estado e CEP",
-   "nome e apelido",
-   "somente a cidade",
-   "apenas o CEP"
+   "nome e apelido pelos quais o destinatário é conhecido",
+   "somente a cidade e o estado de destino",
+   "apenas o CEP, que dispensa os demais dados"
   ],
   "correta": 1,
-  "explicacao": "Endereço completo facilita a entrega.",
+  "explicacao": "Endereço completo reúne logradouro, número, bairro, cidade, estado e CEP. Telefone e apelido ajudam, mas não substituem os dados de localização; só cidade ou só CEP não permitem chegar ao imóvel.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
@@ -4105,16 +4105,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Quando o endereço está incompleto, a entrega pode:",
+  "enunciado": "Uma loja virtual envia um pedido com o número do imóvel trocado e sem o complemento do apartamento. O carteiro não localiza o destinatário e o objeto retorna ao centro de distribuição. Esse caso ilustra que, quando o endereço está incompleto ou incorreto, a entrega pode:",
   "alternativas": [
-   "ficar gratuita",
-   "ser feita sem identificação",
+   "ficar gratuita para o destinatário",
+   "ser feita sem qualquer identificação",
    "atrasar ou ser devolvida ao remetente",
-   "ser sempre mais rápida",
+   "ser sempre mais rápida que o prazo previsto",
    "mudar de destinatário automaticamente"
   ],
   "correta": 2,
-  "explicacao": "Endereço incompleto prejudica a entrega.",
+  "explicacao": "Endereço incompleto atrasa a entrega e pode gerar devolução ao remetente. Não torna o serviço gratuito, não dispensa identificação e jamais autoriza entregar a outra pessoa.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
@@ -4163,16 +4163,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Aviso de recebimento (AR) é um serviço que:",
+  "enunciado": "Uma empresa envia um contrato importante pelo correio e precisa de prova documental de que o documento foi efetivamente entregue ao destinatário, com data e identificação de quem recebeu. Para isso, ela deve contratar o Aviso de Recebimento (AR), serviço que:",
   "alternativas": [
    "comprova a entrega ao destinatário",
-   "acelera o transporte aéreo",
-   "dispensa o endereço",
-   "substitui o selo",
-   "reduz o peso do pacote"
+   "acelera o transporte aéreo da remessa",
+   "dispensa o endereço completo no envelope",
+   "substitui o selo ou a etiqueta de postagem",
+   "reduz o peso considerado para o cálculo do frete"
   ],
   "correta": 0,
-  "explicacao": "AR comprova a entrega.",
+  "explicacao": "O AR comprova a entrega, com assinatura de quem recebeu. Ele não acelera o transporte, não dispensa endereço nem selo e não altera o peso da remessa.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
@@ -4182,16 +4182,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Correspondência registrada é aquela que: Observe a imagem de apoio.",
+  "enunciado": "Observe a imagem de apoio. Ao postar um documento, o cliente recebe um código alfanumérico e passa a acompanhar, pela internet, cada etapa do trajeto até a entrega. Esse acompanhamento só é possível porque a correspondência registrada é aquela que:",
   "alternativas": [
-   "é entregue sem endereço",
-   "não tem destinatário",
-   "é sempre gratuita",
+   "é entregue sem necessidade de endereço",
+   "não possui destinatário definido",
+   "é sempre gratuita para o remetente",
    "recebe um código para controle e rastreamento",
-   "não pode ser rastreada"
+   "não pode ser rastreada em nenhuma hipótese"
   ],
   "correta": 3,
-  "explicacao": "Registrada tem código de controle.",
+  "explicacao": "A registrada recebe código de controle que permite o rastreamento. Ela exige endereço e destinatário, não é gratuita e justamente pode ser acompanhada.",
   "imagem": "imagens/ADM-q27817.png",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
@@ -4202,16 +4202,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Na distribuição postal, a rota do carteiro é organizada para:",
+  "enunciado": "Antes de sair para a rua, o carteiro organiza os objetos na ordem das quadras e dos números dos imóveis que visitará, evitando idas e vindas pelo bairro. Esse planejamento mostra que, na distribuição postal, a rota do carteiro é organizada para:",
   "alternativas": [
-   "dispensar planejamento",
-   "evitar ruas com CEP",
-   "aumentar a distância percorrida",
-   "entregar apenas encomendas grandes",
+   "dispensar qualquer planejamento prévio",
+   "evitar ruas que possuam CEP",
+   "aumentar a distância total percorrida",
+   "entregar apenas as encomendas maiores",
    "otimizar o percurso de entregas"
   ],
   "correta": 4,
-  "explicacao": "Rota otimiza tempo e percurso.",
+  "explicacao": "A rota ordenada otimiza tempo e percurso. Ela é fruto de planejamento, inclui todas as ruas com CEP e abrange objetos de todos os tamanhos, não só os maiores.",
   "termos": "Atualidades de Energia Atualidades do Mercado Financeiro Atualidades e Conhecimentos Gerais Atualidades e Direitos Humanos Atualidades e conhecimentos da Amazônia Atualidades e conhecimentos do Nordeste Conhecimentos Gerais"
  },
  {
@@ -4260,16 +4260,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Segundo os princípios do Código de Conduta Ética e Integridade dos Correios, o empregado deve agir, no exercício de suas funções, com:",
+  "enunciado": "Durante a integração de novos empregados, a instrutora apresenta os princípios do Código de Conduta Ética e Integridade dos Correios e ressalta que eles valem também quando ninguém está fiscalizando. Segundo esses princípios, o empregado deve agir, no exercício de suas funções, com:",
   "alternativas": [
-   "sigilo apenas quando convier",
+   "sigilo apenas quando lhe convier",
    "honestidade, respeito e responsabilidade",
-   "vantagem pessoal sempre que possível",
-   "prioridade a interesses particulares",
-   "indiferença às normas internas"
+   "vantagem pessoal sempre que houver oportunidade",
+   "prioridade aos interesses particulares",
+   "indiferença às normas internas da empresa"
   ],
   "correta": 1,
-  "explicacao": "Integridade exige honestidade e responsabilidade.",
+  "explicacao": "Integridade exige honestidade, respeito e responsabilidade permanentes. Sigilo seletivo, vantagem pessoal, prioridade ao interesse particular e indiferença às normas são exatamente as condutas vedadas.",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
@@ -4279,16 +4279,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um cliente oferece dinheiro a um carteiro para que sua encomenda seja entregue antes das demais, fora da rota. A conduta adequada é:",
+  "enunciado": "Um cliente oferece dinheiro a um carteiro para que sua encomenda seja entregue antes das demais, fora da ordem da rota, alegando urgência pessoal. O carteiro sabe que atender ao pedido prejudicaria os outros destinatários. A conduta adequada é:",
   "alternativas": [
-   "entregar e dividir com colegas",
-   "aceitar e não registrar",
-   "recusar a oferta e seguir o procedimento normal",
-   "pedir um valor maior",
-   "aceitar, pois é uma gorjeta comum"
+   "entregar antes e dividir o valor com os colegas de rota",
+   "aceitar o dinheiro, mas não registrar o fato",
+   "recusar a oferta e seguir o procedimento normal de entrega",
+   "pedir um valor maior para compensar o desvio da rota",
+   "aceitar, pois se trata de uma gorjeta comum e inofensiva"
   ],
   "correta": 2,
-  "explicacao": "Recusar vantagem indevida é dever de integridade.",
+  "explicacao": "Recusar vantagem indevida e manter a ordem da rota é dever de integridade. Dividir com colegas ou não registrar não elimina a irregularidade, e chamar de 'gorjeta' não muda a natureza do favorecimento pago.",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
@@ -4298,16 +4298,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Ao perceber um erro em um registro que beneficiaria a si próprio, o empregado ético deve: Observe a imagem de apoio.",
+  "enunciado": "Observe a imagem de apoio. Ao conferir um relatório de entregas, um empregado percebe um erro de lançamento que, se mantido, lhe renderia um bônus indevido no fim do mês. Ninguém mais notou a falha. Diante disso, o empregado ético deve:",
   "alternativas": [
-   "aguardar alguém descobrir para negar",
-   "culpar um colega",
-   "alterar outros registros",
-   "silenciar e aproveitar o benefício",
+   "aguardar alguém descobrir para então negar responsabilidade",
+   "culpar um colega pelo lançamento equivocado",
+   "alterar outros registros para disfarçar a diferença",
+   "silenciar e aproveitar o benefício gerado pelo erro",
    "comunicar e corrigir o erro pelos canais adequados"
   ],
   "correta": 4,
-  "explicacao": "Transparência exige corrigir o erro.",
+  "explicacao": "Transparência exige comunicar e corrigir o erro, mesmo que isso elimine o bônus. Silenciar para lucrar, culpar colega ou adulterar registros agrava a conduta e pode caracterizar fraude.",
   "imagem": "imagens/ADM-q27823.png",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
@@ -4356,16 +4356,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Conflito de interesses ocorre quando: Observe a imagem de apoio.",
+  "enunciado": "Observe a imagem de apoio. Um empregado responsável por contratar fornecedores é sócio oculto de uma das empresas concorrentes e pode influenciar o resultado da escolha em benefício próprio. Essa situação ilustra o conflito de interesses, que ocorre quando:",
   "alternativas": [
    "interesses pessoais podem influenciar decisões no trabalho",
-   "a chefia muda uma escala",
-   "o cliente reclama do serviço",
-   "há divergência técnica fundamentada",
-   "dois colegas discordam sobre futebol"
+   "a chefia altera a escala de plantão da equipe",
+   "um cliente reclama formalmente do serviço prestado",
+   "há divergência técnica fundamentada entre colegas",
+   "dois empregados discordam sobre assuntos pessoais"
   ],
   "correta": 0,
-  "explicacao": "Conflito é interesse pessoal afetando a decisão.",
+  "explicacao": "Conflito de interesses é o interesse pessoal capaz de influenciar a decisão profissional. Mudança de escala, reclamação de cliente e divergências técnicas ou pessoais não configuram, por si, esse conflito.",
   "imagem": "imagens/ADM-q27826.png",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
@@ -4376,16 +4376,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Ao identificar um possível conflito de interesses em sua atuação, o empregado deve:",
+  "enunciado": "Uma empregada é designada para fiscalizar o contrato da empresa onde seu cônjuge trabalha como gerente. Antes de iniciar a fiscalização, ela reconhece que sua imparcialidade pode ser questionada. Ao identificar esse possível conflito de interesses, ela deve:",
   "alternativas": [
-   "pedir vantagem à parte interessada",
+   "pedir vantagem à empresa fiscalizada em troca de leniência",
    "comunicar à instância competente e abster-se quando necessário",
-   "transferir a culpa a um colega",
-   "ocultar para não gerar problema",
-   "decidir em favor próprio"
+   "transferir a culpa a um colega caso algo dê errado",
+   "ocultar a situação para não gerar problema para si",
+   "decidir em favor do cônjuge, mantendo discrição"
   ],
   "correta": 1,
-  "explicacao": "Comunicar e abster-se preserva a integridade.",
+  "explicacao": "Comunicar o conflito e abster-se quando necessário preserva a integridade da fiscalização. Ocultar, decidir em favor próprio ou pedir vantagem são violações; transferir culpa não resolve o conflito.",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
@@ -4395,16 +4395,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O sigilo sobre informações de clientes e da empresa deve ser:",
+  "enunciado": "Um empregado tem acesso, por sua função, a endereços, telefones e hábitos de compra de clientes, além de informações estratégicas da empresa. Um amigo lhe pede alguns desses dados 'só por curiosidade'. O sigilo sobre informações de clientes e da empresa deve ser:",
   "alternativas": [
-   "compartilhado com amigos",
-   "usado para vantagem pessoal",
-   "mantido só de informações antigas",
-   "quebrado em redes sociais",
+   "compartilhado com amigos de confiança",
+   "usado para obter vantagem pessoal",
+   "mantido apenas sobre informações recentes",
+   "quebrado livremente em redes sociais",
    "preservado, divulgando apenas quando autorizado ou exigido por lei"
   ],
   "correta": 4,
-  "explicacao": "Sigilo protege clientes e a empresa.",
+  "explicacao": "Sigilo protege clientes e empresa: só se divulga com autorização ou por exigência legal. Confiança pessoal, antiguidade do dado ou rede social não autorizam a quebra do sigilo.",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
@@ -4453,16 +4453,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "No ambiente de trabalho, o respeito à diversidade significa:",
+  "enunciado": "Em uma equipe com empregados de diferentes idades, religiões, origens e orientações, a chefia reforça que brincadeiras e comentários sobre características pessoais não serão tolerados. Nesse contexto, o respeito à diversidade significa:",
   "alternativas": [
    "tratar todos sem discriminação",
-   "fazer piadas sobre características pessoais",
-   "valorizar apenas a própria opinião",
-   "preferir colegas semelhantes a si",
-   "excluir quem pensa diferente"
+   "fazer piadas sobre características pessoais dos colegas",
+   "valorizar apenas a própria opinião nas decisões",
+   "preferir trabalhar somente com colegas semelhantes a si",
+   "excluir das atividades quem pensa diferente"
   ],
   "correta": 0,
-  "explicacao": "Respeito à diversidade é tratar sem discriminar.",
+  "explicacao": "Respeito à diversidade é tratar todos sem discriminar. Piadas sobre características pessoais, imposição da própria opinião e exclusão de quem difere são formas de desrespeito.",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
@@ -4472,16 +4472,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Assédio moral no trabalho caracteriza-se por: Observe a imagem de apoio.",
+  "enunciado": "Observe a imagem de apoio. Um supervisor, repetidamente, expõe um empregado a gritos, apelidos ofensivos e tarefas humilhantes diante dos colegas, com o objetivo de constrangê-lo. Essa conduta caracteriza assédio moral no trabalho, que se define por:",
   "alternativas": [
-   "feedback construtivo",
-   "divisão justa de tarefas",
+   "feedback construtivo sobre o desempenho",
+   "divisão justa e equilibrada das tarefas",
    "condutas repetidas que humilham ou constrangem o colega",
-   "cobrança respeitosa de prazos",
-   "elogio público"
+   "cobrança respeitosa dos prazos combinados",
+   "elogio público pelo trabalho realizado"
   ],
   "correta": 2,
-  "explicacao": "Assédio moral humilha de forma reiterada.",
+  "explicacao": "Assédio moral é a humilhação reiterada que constrange o trabalhador. Feedback construtivo, divisão justa de tarefas, cobrança respeitosa e elogio são condutas legítimas de gestão, não assédio.",
   "imagem": "imagens/ADM-q27832.png",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
@@ -4492,16 +4492,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Ao presenciar uma conduta antiética de um colega, o empregado deve:",
+  "enunciado": "Um empregado presencia um colega desviando encomendas para uso próprio e fica em dúvida entre proteger o colega e agir corretamente. Considerando os deveres de integridade, ao presenciar uma conduta antiética, o empregado deve:",
   "alternativas": [
-   "participar para não se isolar",
-   "divulgar nas redes sociais com nomes",
-   "chantagear o colega",
+   "participar do esquema para não ficar isolado na equipe",
+   "divulgar o fato nas redes sociais, com nomes e fotos",
+   "chantagear o colega em troca de parte das encomendas",
    "comunicar pelos canais internos adequados, como a ouvidoria ou a chefia",
-   "ignorar sempre"
+   "ignorar sempre, pois o problema não é de sua responsabilidade"
   ],
   "correta": 3,
-  "explicacao": "Denúncia pelos canais internos é o caminho.",
+  "explicacao": "A comunicação pelos canais internos, como ouvidoria ou chefia, é o caminho correto. Participar, chantagear ou expor em redes sociais são novas irregularidades; ignorar descumpre o dever de integridade.",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
@@ -4550,16 +4550,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um empregado divulga em rede social foto de correspondências com dados de clientes. Isso:",
+  "enunciado": "Para ilustrar sua rotina, um empregado divulga em rede social uma foto de correspondências sobre a mesa, na qual é possível ler nomes e endereços de clientes. Mesmo sem intenção de prejudicar ninguém, essa conduta:",
   "alternativas": [
-   "é permitido se a foto for bonita",
-   "só é problema com reclamação",
-   "dispensa autorização",
+   "é permitida, desde que a foto seja bem produzida",
+   "só é problema se algum cliente reclamar",
+   "dispensa autorização dos clientes fotografados",
    "viola o sigilo e a privacidade dos clientes",
-   "é recomendado para divulgar o trabalho"
+   "é recomendada para divulgar o trabalho da empresa"
   ],
   "correta": 3,
-  "explicacao": "Dados de clientes não devem ser expostos.",
+  "explicacao": "Expor dados de clientes viola sigilo e privacidade, independentemente de intenção ou de reclamação. Divulgação institucional deve usar canais e materiais autorizados, sem dados pessoais.",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
@@ -4569,16 +4569,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O tratamento igualitário aos clientes significa:",
+  "enunciado": "Na fila de uma agência, um cliente conhecido do atendente pede para ser atendido antes dos demais, embora não tenha direito a prioridade legal. O atendente mantém a ordem de chegada. Essa postura expressa o tratamento igualitário aos clientes, que significa:",
   "alternativas": [
    "atender sem privilégios indevidos, conforme as normas",
-   "recusar atendimento a quem reclama",
-   "atender primeiro quem é conhecido",
-   "cobrar valores diferentes sem critério",
-   "priorizar quem oferece presentes"
+   "recusar atendimento a quem reclama do serviço",
+   "atender primeiro quem é conhecido do empregado",
+   "cobrar valores diferentes sem critério definido",
+   "priorizar quem oferece presentes à equipe"
   ],
   "correta": 0,
-  "explicacao": "Igualdade de tratamento sem privilégios.",
+  "explicacao": "Igualdade de tratamento é atender sem privilégios indevidos, ressalvadas as prioridades previstas em lei. Conhecidos, presentes ou reclamações não alteram a ordem nem os valores cobrados.",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
@@ -4588,16 +4588,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Ao receber um presente de valor elevado de um fornecedor interessado em contrato, o empregado deve: Observe a imagem de apoio.",
+  "enunciado": "Observe a imagem de apoio. Um fornecedor interessado em renovar contrato com os Correios envia a um empregado um presente de valor elevado, muito acima de um brinde institucional comum. Para não comprometer sua imparcialidade, o empregado deve:",
   "alternativas": [
-   "pedir presentes também para a família",
-   "aceitar e manter segredo",
-   "aceitar se ninguém souber",
-   "trocar o presente por dinheiro",
+   "pedir presentes também para os familiares",
+   "aceitar e manter o fato em segredo",
+   "aceitar, desde que ninguém fique sabendo",
+   "trocar o presente por dinheiro discretamente",
    "recusar ou comunicar conforme as regras internas sobre brindes e presentes"
   ],
   "correta": 4,
-  "explicacao": "Presentes que geram conflito devem ser recusados/comunicados.",
+  "explicacao": "Presente de alto valor de interessado em contrato gera conflito de interesses: deve ser recusado ou comunicado conforme as regras internas. Segredo, troca por dinheiro ou pedido para a família agravam a irregularidade.",
   "imagem": "imagens/ADM-q27838.png",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
@@ -4646,16 +4646,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Fraude é caracterizada por: Observe a imagem de apoio.",
+  "enunciado": "Observe a imagem de apoio. Um empregado altera propositalmente registros de entrega para simular que metas foram cumpridas e, assim, receber um prêmio de desempenho. Essa conduta caracteriza fraude, que é definida por:",
   "alternativas": [
-   "erro involuntário de digitação",
+   "erro involuntário de digitação em um registro",
    "engano intencional para obter vantagem indevida",
-   "falta justificada",
-   "divergência de opinião",
-   "atraso por trânsito"
+   "falta ao trabalho devidamente justificada",
+   "divergência de opinião entre colegas de equipe",
+   "atraso causado pelo trânsito no trajeto"
   ],
   "correta": 1,
-  "explicacao": "Fraude envolve intenção de enganar.",
+  "explicacao": "Fraude envolve intenção de enganar para obter vantagem indevida. Erro involuntário, falta justificada, divergência de opinião e atraso por trânsito não têm o elemento intencional da fraude.",
   "imagem": "imagens/ADM-q27841.png",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
@@ -4666,16 +4666,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Corrupção, no contexto do código de integridade, envolve:",
+  "enunciado": "Um fiscal de contrato recebe de uma empresa a oferta de pagamento mensal em troca de aprovar medições de serviços não executados. No contexto do código de integridade, essa situação envolve corrupção, que consiste em:",
   "alternativas": [
-   "cumprir prazos",
-   "registrar ocorrências",
-   "atender bem o cliente",
-   "participar de treinamentos",
+   "cumprir rigorosamente os prazos do contrato",
+   "registrar ocorrências durante a fiscalização",
+   "atender bem aos clientes da empresa",
+   "participar de treinamentos de capacitação",
    "oferecer ou receber vantagem indevida em troca de favorecimento"
   ],
   "correta": 4,
-  "explicacao": "Corrupção é vantagem indevida por favorecimento.",
+  "explicacao": "Corrupção é oferecer ou receber vantagem indevida em troca de favorecimento — aqui, aprovar medições falsas. Cumprir prazos, registrar ocorrências, atender bem e capacitar-se são condutas devidas.",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
@@ -4685,16 +4685,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um empregado percebe que um pacote foi extraviado em sua rota. Deve:",
+  "enunciado": "Durante a rota, um empregado percebe que um pacote sob sua responsabilidade desapareceu do veículo, sem saber em que momento. Temendo punição, ele cogita não dizer nada e esperar uma eventual reclamação. A conduta correta, porém, é:",
   "alternativas": [
-   "aguardar a reclamação sem registrar",
-   "esconder o fato",
-   "culpar o cliente",
-   "substituir o conteúdo por conta própria",
+   "aguardar a reclamação do cliente sem registrar o fato",
+   "esconder o extravio da chefia e dos colegas",
+   "culpar o cliente pelo desaparecimento do pacote",
+   "substituir o conteúdo por conta própria, sem registro",
    "registrar e comunicar imediatamente conforme o procedimento"
   ],
   "correta": 4,
-  "explicacao": "Extravio deve ser registrado e comunicado.",
+  "explicacao": "Extravio deve ser registrado e comunicado de imediato, para apuração e ressarcimento. Esconder, culpar o cliente ou substituir o conteúdo sem registro são condutas irregulares que agravam o caso.",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
@@ -4743,16 +4743,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Ao lidar com dinheiro e valores da empresa, o empregado deve:",
+  "enunciado": "No fechamento do caixa da agência, uma empregada confere os valores recebidos em dinheiro, compara com os registros do sistema e documenta qualquer diferença encontrada antes de encerrar o turno. Essa rotina reflete que, ao lidar com dinheiro e valores da empresa, o empregado deve:",
   "alternativas": [
-   "misturar com dinheiro pessoal",
-   "dispensar recibos",
-   "guardar valores em casa",
+   "misturar os valores da empresa com o dinheiro pessoal",
+   "dispensar recibos quando o movimento é pequeno",
+   "guardar os valores em casa até o dia seguinte",
    "seguir rigorosamente os procedimentos de conferência e registro",
-   "emprestar valores a colegas"
+   "emprestar valores do caixa a colegas em dificuldade"
   ],
   "correta": 3,
-  "explicacao": "Valores exigem conferência e registro.",
+  "explicacao": "Valores da empresa exigem conferência e registro rigorosos, com separação do dinheiro pessoal. Dispensar recibos, guardar em casa ou emprestar do caixa violam os controles e a integridade.",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
@@ -4762,16 +4762,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um colega sugere adulterar um relatório para esconder atrasos. A atitude correta é: Observe a imagem de apoio.",
+  "enunciado": "Observe a imagem de apoio. Um colega sugere a outro que ambos adulterem um relatório de prazos para esconder atrasos da equipe, argumentando que 'ninguém vai conferir'. Diante da proposta, a atitude correta do empregado convidado é:",
   "alternativas": [
    "recusar e, se necessário, comunicar a irregularidade",
-   "adulterar apenas um pouco",
-   "assinar sem ler",
-   "pedir vantagem para aceitar",
-   "aceitar para proteger a equipe"
+   "adulterar apenas um pouco, para não chamar atenção",
+   "assinar o relatório sem ler o conteúdo",
+   "pedir vantagem em troca de aceitar a proposta",
+   "aceitar, para proteger a equipe de punições"
   ],
   "correta": 0,
-  "explicacao": "Adulterar relatório é fraude.",
+  "explicacao": "Adulterar relatório é fraude, ainda que 'um pouco' ou para proteger a equipe. Recusar e, se necessário, comunicar é a conduta íntegra; assinar sem ler também gera responsabilidade.",
   "imagem": "imagens/ADM-q27847.png",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
@@ -4782,16 +4782,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O cumprimento das leis e normas internas é:",
+  "enunciado": "Um empregado recém-admitido pergunta se as normas internas e as leis aplicáveis ao serviço precisam ser seguidas também em dias de grande movimento, quando cumprir cada etapa atrasa o atendimento. A resposta correta é que o cumprimento das leis e normas internas é:",
   "alternativas": [
-   "dever de todos os empregados",
-   "opcional para empregados antigos",
-   "dispensável quando há pressa",
-   "necessário apenas em fiscalizações",
-   "responsabilidade só da diretoria"
+   "dever de todos os empregados, em qualquer situação",
+   "opcional para empregados com muitos anos de casa",
+   "dispensável quando há pressa no atendimento",
+   "necessário apenas durante fiscalizações externas",
+   "responsabilidade exclusiva da diretoria da empresa"
   ],
   "correta": 0,
-  "explicacao": "Todos devem cumprir leis e normas.",
+  "explicacao": "Todos os empregados devem cumprir leis e normas, sem exceção por antiguidade, pressa ou fiscalização. A diretoria responde pela gestão, mas o dever de cumprimento é de cada empregado.",
   "termos": "Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
@@ -4840,16 +4840,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um cliente pede para o carteiro entregar uma encomenda em endereço diferente do registrado, sem qualquer formalização. O carteiro deve:",
+  "enunciado": "Um cliente pede ao carteiro que entregue sua encomenda em um endereço diferente do registrado na etiqueta, sem qualquer formalização, alegando que estará lá durante o dia. Para garantir a segurança da entrega, o carteiro deve:",
   "alternativas": [
-   "deixar com um vizinho desconhecido",
-   "levar a encomenda para casa",
+   "deixar a encomenda com um vizinho desconhecido",
+   "levar a encomenda para casa e entregar depois",
    "seguir o endereço e o procedimento oficiais, orientando o cliente",
-   "descartar a encomenda",
-   "entregar onde o cliente mandar"
+   "descartar a encomenda por divergência de endereço",
+   "entregar onde o cliente mandar, sem registro"
   ],
   "correta": 2,
-  "explicacao": "Entrega segue endereço e procedimento oficiais.",
+  "explicacao": "A entrega segue o endereço e o procedimento oficiais; alterações devem ser formalizadas pelos canais próprios. Deixar com desconhecido, levar para casa, descartar ou entregar sem registro expõem o objeto e o empregado.",
   "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
@@ -4859,16 +4859,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Ao encontrar uma carteira com documentos durante a rota, o empregado deve:",
+  "enunciado": "Durante a rota, um empregado encontra uma carteira com documentos e dinheiro caída na calçada, sem ninguém por perto. Para que o bem possa voltar ao dono com segurança e transparência, o empregado deve:",
   "alternativas": [
-   "entregar a qualquer pessoa sem registro",
-   "ficar com o dinheiro e devolver o resto",
-   "usar os documentos",
-   "jogar fora",
+   "entregar a carteira a qualquer pessoa que a reclame, sem registro",
+   "ficar com o dinheiro e devolver apenas os documentos",
+   "usar os documentos para localizar e abordar o dono por conta própria",
+   "jogar a carteira fora, para não se envolver no caso",
    "entregá-la conforme o procedimento interno, registrando o achado"
   ],
   "correta": 4,
-  "explicacao": "Achados devem ser registrados e entregues.",
+  "explicacao": "Achados devem ser registrados e entregues conforme o procedimento interno, garantindo a devolução ao dono. Ficar com o dinheiro, entregar sem registro ou descartar são condutas irregulares.",
   "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
@@ -4878,16 +4878,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um empregado é convidado a participar de licitação de empresa de um parente próximo que presta serviços aos Correios. Ele deve: Observe a imagem de apoio.",
+  "enunciado": "Observe a imagem de apoio. Um empregado é convidado a integrar a comissão de licitação que contratará serviços de uma empresa pertencente a um parente próximo. Mesmo acreditando que seria imparcial, ele reconhece a situação delicada. Nesse caso, ele deve:",
   "alternativas": [
    "declarar o conflito de interesses e afastar-se do processo",
-   "favorecer o parente discretamente",
-   "alterar o edital",
-   "pedir comissão ao parente",
-   "participar normalmente sem comunicar"
+   "favorecer o parente de forma discreta, sem deixar rastros",
+   "alterar o edital para beneficiar a empresa do parente",
+   "pedir comissão ao parente em troca de apoio",
+   "participar normalmente, sem comunicar o parentesco"
   ],
   "correta": 0,
-  "explicacao": "Parentesco em licitação gera conflito a declarar.",
+  "explicacao": "Parentesco com licitante gera conflito de interesses que deve ser declarado, com afastamento do processo. Favorecer, alterar edital, pedir comissão ou silenciar são violações graves de integridade.",
   "imagem": "imagens/ADM-q27853.png",
   "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
@@ -4936,16 +4936,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Ao perceber risco à segurança no local de trabalho, o empregado deve: Observe a imagem de apoio.",
+  "enunciado": "Observe a imagem de apoio. Ao entrar no depósito, um empregado nota um cabo elétrico desencapado próximo a uma poça de água, em área de circulação de colegas. Embora a manutenção não seja sua função, ele percebe o risco imediato. Diante disso, o empregado deve:",
   "alternativas": [
-   "ignorar se não for sua função",
+   "ignorar o problema, pois não é sua função consertar",
    "comunicar imediatamente e adotar as medidas previstas",
-   "aguardar o acidente para registrar",
-   "culpar os colegas",
-   "filmar e postar antes de avisar"
+   "aguardar um acidente para então registrar o fato",
+   "culpar os colegas que usam o depósito",
+   "filmar e postar nas redes sociais antes de avisar alguém"
   ],
   "correta": 1,
-  "explicacao": "Risco de segurança deve ser comunicado.",
+  "explicacao": "Risco à segurança deve ser comunicado de imediato, com adoção das medidas previstas, mesmo fora da função específica. Ignorar, esperar o acidente ou expor em rede social antes de avisar coloca pessoas em perigo.",
   "imagem": "imagens/ADM-q27856.png",
   "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
@@ -4956,16 +4956,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "O atendimento prioritário previsto em lei (idosos, gestantes etc.) deve ser:",
+  "enunciado": "Em uma agência com fila longa, uma gestante e um idoso aguardam atendimento, e alguns clientes reclamam da espera. O atendente chama os dois na ordem de prioridade, explicando o motivo aos demais. Essa conduta está correta porque o atendimento prioritário previsto em lei deve ser:",
   "alternativas": [
-   "concedido apenas a conhecidos",
-   "trocado por pagamento adicional",
+   "concedido apenas a clientes conhecidos da equipe",
+   "trocado por pagamento adicional de quem tem pressa",
    "respeitado conforme a legislação",
-   "aplicado só pela manhã",
-   "ignorado em dias de fila"
+   "aplicado somente no período da manhã",
+   "ignorado em dias de fila longa"
   ],
   "correta": 2,
-  "explicacao": "Prioridade legal deve ser respeitada.",
+  "explicacao": "A prioridade legal de idosos, gestantes e outros grupos previstos deve ser respeitada sempre, sem depender de conhecimento, pagamento, horário ou tamanho da fila.",
   "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {
@@ -4975,16 +4975,16 @@
   "concursos": [
    "correios"
   ],
-  "enunciado": "Um empregado utiliza o horário de trabalho para atividades particulares que prejudicam o serviço. Isso fere o dever de:",
+  "enunciado": "Um empregado passa boa parte do expediente resolvendo assuntos particulares no celular e em sites de compras, acumulando atrasos que sobrecarregam os colegas e prejudicam os clientes. Essa conduta fere, principalmente, o dever de:",
   "alternativas": [
    "dedicação e responsabilidade no trabalho",
-   "pontualidade apenas",
-   "respeito à diversidade",
-   "sigilo",
-   "transparência externa"
+   "pontualidade apenas na chegada ao serviço",
+   "respeito à diversidade no ambiente de trabalho",
+   "sigilo sobre informações de clientes",
+   "transparência na comunicação externa da empresa"
   ],
   "correta": 0,
-  "explicacao": "Horário de trabalho é para o serviço.",
+  "explicacao": "Usar o horário de trabalho para fins particulares, prejudicando o serviço, fere a dedicação e a responsabilidade. Não se trata de diversidade, sigilo ou transparência externa, nem apenas de pontualidade na chegada.",
   "termos": "Conduta em situações práticas Código de Conduta Ética e Integridade dos Correios Ética e Cidadania Ética e Integridade"
  },
  {

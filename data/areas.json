@@ -53,7 +53,8 @@
    "bnb",
    "caixa"
   ],
-  "secao": "concursos"
+  "secao": "concursos",
+  "capa_pronta": true
  },
  {
   "id": "bombeiros-samu",
@@ -136,7 +137,8 @@
    "petrobras",
    "transpetro"
   ],
-  "secao": "concursos"
+  "secao": "concursos",
+  "capa_pronta": true
  },
  {
   "id": "mat-matematica",

@@ -61,7 +61,8 @@
    "cbm",
    "samu"
   ],
-  "secao": "concursos"
+  "secao": "concursos",
+  "capa_pronta": true
  },
  {
   "id": "policiais",
@@ -98,7 +99,8 @@
    "ime",
    "ita"
   ],
-  "secao": "concursos"
+  "secao": "concursos",
+  "capa_pronta": true
  },
  {
   "id": "enem",

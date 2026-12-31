@@ -11,7 +11,7 @@
 h1,h2,h3,.num{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0 0 .5em;letter-spacing:-.02em}h1{font-size:clamp(1.8rem,5vw,2.6rem)}
 main,header{max-width:1040px;margin:auto;padding:18px}main{padding-bottom:100px}main.entra{animation:entra .4s ease both}@keyframes entra{from{opacity:0;transform:translateY(14px)}}
 header{display:flex;align-items:center;gap:10px}header b{margin-right:auto;font:800 1.2rem "Bricolage Grotesque",sans-serif}header b::before{content:"★";background:var(--pen);color:#fff;border-radius:9px;padding:3px 7px;margin-right:8px}
-button,input,select{font:inherit;color:inherit;background:var(--up);border:1px solid var(--line);border-radius:12px;padding:10px 16px}
+button,input,select,textarea{font:inherit;color:inherit;background:var(--up);border:1px solid var(--line);border-radius:12px;padding:10px 16px}
 button{cursor:pointer;transition:transform .15s,border-color .15s,filter .15s}button:hover:not(:disabled){transform:translateY(-2px);border-color:var(--pen)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
 button.pri{background:linear-gradient(135deg,#2f7bff,#0b47d1);border:0;color:#fff;font-weight:700}
 nav{position:fixed;z-index:5;left:10px;right:10px;bottom:10px;display:grid;grid-template-columns:repeat(4,1fr);background:#090c14ee;backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;padding:6px}
@@ -39,7 +39,7 @@ section.box{background:linear-gradient(180deg,var(--up),var(--card));border:1px 
 .carta{min-height:220px;display:grid;place-content:center;text-align:center;font-size:1.35rem;white-space:pre-wrap;background:var(--card);border-radius:16px;padding:20px;margin:12px 0;animation:vira .45s ease}@keyframes vira{from{transform:rotateY(90deg)}}
 .confete{position:fixed;width:9px;height:14px;pointer-events:none;z-index:20}
 img{max-width:100%}
-.fig{display:block;margin:14px auto;max-width:min(100%,560px);max-height:min(38vh,340px);width:auto;height:auto;object-fit:contain;background:#fff;border-radius:12px;padding:6px;cursor:zoom-in}hr{border:0;border-top:1px solid var(--line)}input{width:100%;margin-bottom:10px}
+.fig{display:block;margin:14px auto;max-width:min(100%,560px);max-height:min(38vh,340px);width:auto;height:auto;object-fit:contain;background:#fff;border-radius:12px;padding:6px;cursor:zoom-in}hr{border:0;border-top:1px solid var(--line)}input,textarea{width:100%;margin-bottom:10px}
 #msg{position:fixed;z-index:30;top:14px;left:16px;right:16px;max-width:460px;margin:auto;background:#fff;color:#000;font-weight:700;padding:12px 16px;border-radius:14px}#msg:empty{display:none}
 @media(min-width:900px){body{padding-left:230px}header{position:fixed;inset:0 auto 0 0;width:230px;flex-direction:column;align-items:stretch;background:#05070c;border-right:1px solid var(--line);padding:24px 14px}header b{margin:0 0 24px}nav{position:static;grid-template-columns:1fr;gap:6px;background:none;border:0;padding:0}nav button{flex-direction:row;gap:12px;font-size:1rem;padding:12px}header>button{margin-top:auto}main{padding:36px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -419,25 +419,72 @@ function lista(area){
 async function anki(){
   topo("anki");
   let decks;
-  try { decks = await json("anki.json"); for(const d of decks) cache["anki-"+d.id] ??= await json(d.arquivo); }
+  try { decks = await json("anki.json"); for(const d of decks){ d.id ??= d.arquivo.replace(/.*\/|\.json/g, ""); cache["anki-"+d.id] ??= await json(d.arquivo); } }
   catch(e){ return aviso(e.message); }
-  P.anki ??= {};
-  const fila = d => {
-    const est = P.anki[d.id] || {}, cs = cache["anki-"+d.id];
+  P.anki ??= {}; P.cartoesPessoais ??= [];
+  const todos = [...decks, {id:"meus", nome:"Meus cartões"}];
+  cache["anki-meus"] = P.cartoesPessoais;
+  const fila = (d, cs) => {
+    const est = P.anki[d.id] || {};
     return [...cs.filter(c => est[c.id] && est[c.id][1] <= dia()), ...cs.filter(c => !est[c.id]).slice(0,20)];
   };
-  main.innerHTML = "<h1>Anki</h1>" + decks.map((d,i) => `<section class="box"><h2>${esc(d.nome)}</h2><p><small>${fila(d).length} cartões para agora</small></p><button class="pri" data-d="${i}">Revisar</button></section>`).join("");
-  main.querySelectorAll("[data-d]").forEach(b => b.onclick = () => {
-    const d = decks[b.dataset.d], f = fila(d);
-    f.length ? carta(d, f) : aviso("Nada para revisar hoje neste baralho.");
-  });
+  main.innerHTML = `<h1>Anki</h1>
+  <section class="box"><div class="grid">
+    <select id="anki-concurso"><option value="">Todos os concursos</option>${concursos.map(c => `<option value="${c.id}">${esc(c.nome)}</option>`).join("")}</select>
+    <input id="anki-busca" type="search" placeholder="Pesquisar matéria, assunto ou conteúdo…" autocomplete="off">
+  </div><p><button class="pri" id="anki-criar">＋ Criar cartão</button></p></section>
+  <div id="anki-lista"></div>`;
+  const render = () => {
+    const conc = $("#anki-concurso").value;
+    const tokens = semAcento($("#anki-busca").value).split(/\s+/).filter(Boolean);
+    const filtrados = todos.map(d => {
+      const cs = (cache["anki-"+d.id] || []).filter(c =>
+        (!conc || !(c.concursos || []).length || c.concursos.includes(conc)) &&
+        tokens.every(tok => semAcento([d.nome, c.assunto, c.frente, c.verso].join(" ")).includes(tok)));
+      return {d, cs, f: fila(d, cs)};
+    }).filter(x => x.cs.length || x.d.id === "meus");
+    $("#anki-lista").innerHTML = filtrados.length ? filtrados.map((x,i) =>
+      `<section class="box"><h2>${esc(x.d.nome)}</h2><p><small>${x.f.length} cartões para agora</small></p>
+      <button class="pri" data-d="${i}">Revisar</button></section>`).join("")
+      : "<p>Nada encontrado com esse filtro.</p>";
+    $("#anki-lista").querySelectorAll("[data-d]").forEach(b => b.onclick = () => {
+      const x = filtrados[+b.dataset.d];
+      x.f.length ? carta(x.d, x.f) : aviso("Nada para revisar hoje aqui.");
+    });
+  };
+  $("#anki-concurso").onchange = render;
+  let espera; $("#anki-busca").oninput = () => { clearTimeout(espera); espera = setTimeout(render, 300); };
+  $("#anki-criar").onclick = () => criarCartao({}, anki);
+  render();
+}
+function criarCartao(pre, voltar){
+  topo("anki");
+  main.innerHTML = `<section class="box"><h1>Criar cartão</h1>
+  <p><label>Frente<br><textarea id="cc-frente" rows="3">${esc(pre.frente || "")}</textarea></label></p>
+  <p><label>Verso<br><textarea id="cc-verso" rows="3">${esc(pre.verso || "")}</textarea></label></p>
+  <p><label>Assunto<br><input id="cc-assunto" value="${esc(pre.assunto || "")}"></label></p>
+  <p><button class="pri" id="cc-salvar">Salvar cartão</button> <button id="cc-voltar">Voltar</button></p></section>`;
+  $("#cc-voltar").onclick = voltar;
+  $("#cc-salvar").onclick = () => {
+    const frente = $("#cc-frente").value.trim(), verso = $("#cc-verso").value.trim();
+    if(!frente || !verso) return aviso("Preencha frente e verso.");
+    P.cartoesPessoais ??= [];
+    P.cartoesPessoais.push({id:"meu-"+Date.now(), frente, verso,
+      assunto: $("#cc-assunto").value.trim() || "Meus cartões", concursos: pre.concursos || []});
+    salvar(); aviso("Cartão criado! Ele entra na sua revisão do Anki."); voltar();
+  };
 }
 function carta(d, f){
   if(!f.length){ aviso("Revisão concluída!"); return anki(); }
   const c = f[0], est = P.anki[d.id] ??= {}, i = est[c.id]?.[0] || 0;
   const notas = [["Errei",0],["Difícil",Math.max(1,Math.round(i*1.2))],["Bom",i ? Math.round(i*2.5) : 1],["Fácil",i ? Math.round(i*3.5) : 4]];
   topo("anki");
-  main.innerHTML = `<section class="box"><small>${esc(d.nome)}, faltam ${f.length}</small><div class="carta">${esc(c.frente)}</div><div id="verso"><button class="pri" id="ver">Mostrar resposta</button></div></section>`;
+  main.innerHTML = `<section class="box"><small>${esc(d.nome)}${c.assunto ? " · " + esc(c.assunto) : ""}${d.id === "meus" ? " · meu cartão" : ""}, faltam ${f.length}</small><div class="carta">${esc(c.frente)}</div><div id="verso"><button class="pri" id="ver">Mostrar resposta</button></div>
+  ${d.id === "meus" ? `<p><button id="apagar-cartao">Apagar este cartão</button></p>` : ""}</section>`;
+  if($("#apagar-cartao")) $("#apagar-cartao").onclick = () => {
+    P.cartoesPessoais = P.cartoesPessoais.filter(x => x.id !== c.id);
+    delete est[c.id]; salvar(); f.shift(); carta(d, f);
+  };
   $("#ver").onclick = () => {
     $("#verso").innerHTML = `<hr><div class="carta">${esc(c.verso)}</div><div class="grid">${notas.map(([t,n],k) => `<button data-n="${k}">${t}<br><small>${n ? n+" d" : "de novo"}</small></button>`).join("")}</div>`;
     main.querySelectorAll("[data-n]").forEach(b => b.onclick = () => {
@@ -508,8 +555,14 @@ function questao(c, fila, i){
     botoes[q.correta].classList.add("ok"); if(!acertou) b.classList.add("no"); else confete();
     resp[q.id] = acertou ? 1 : 0; P.xp += xp;
     marcarDia(); salvar();
-    $("#fim").innerHTML = `<h3>${acertou?"Certa resposta":"Resposta errada"}, +${xp} XP</h3><p>${fmt(q.explicacao)}</p><button class="pri" id="prox">${i+1<fila.length?"Próxima questão":"Terminar"}</button>`;
+    $("#fim").innerHTML = `<h3>${acertou?"Certa resposta":"Resposta errada"}, +${xp} XP</h3><p>${fmt(q.explicacao)}</p>
+    <button class="pri" id="prox">${i+1<fila.length?"Próxima questão":"Terminar"}</button>
+    ${acertou ? "" : `<button id="criar-cartao-erro">＋ Criar cartão disso</button>`}`;
     $("#prox").onclick = () => questao(c, fila, i+1);
+    if($("#criar-cartao-erro")) $("#criar-cartao-erro").onclick = () => criarCartao(
+      {frente: "Sobre " + (q.assunto || q.materia) + ", o que eu preciso lembrar?",
+       verso: q.explicacao, assunto: q.assunto || q.materia, concursos: [c.id]},
+      () => questao(c, fila, i));
   });
 }
 

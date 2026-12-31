@@ -1,0 +1,5102 @@
+[
+ {
+  "id": "anki-info-001",
+  "frente": "Quais são os três pilares clássicos da segurança da informação?",
+  "verso": "Confidencialidade, integridade e disponibilidade formam a tríade CID da segurança da informação.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-002",
+  "frente": "Confidencialidade significa proteger a informação contra [...]",
+  "verso": "A confidencialidade protege a informação contra acesso ou divulgação por pessoas não autorizadas.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-003",
+  "frente": "Integridade é a garantia de que o dado [...]",
+  "verso": "A integridade garante que o dado não foi alterado indevidamente desde sua origem.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-004",
+  "frente": "Disponibilidade é a garantia de que [...]",
+  "verso": "A disponibilidade garante que usuários autorizados acessem a informação quando precisarem dela.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-005",
+  "frente": "Autenticidade e não repúdio: qual a diferença?",
+  "verso": "A autenticidade confirma a origem da informação, enquanto o não repúdio impede que o autor negue tê-la enviado.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-006",
+  "frente": "O que é phishing?",
+  "verso": "Phishing é a fraude que usa mensagens ou páginas falsas para induzir a vítima a revelar senhas e dados.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-007",
+  "frente": "Spear phishing difere do phishing comum porque [...]",
+  "verso": "O spear phishing é direcionado a uma vítima ou grupo específico, com conteúdo personalizado para parecer legítimo.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-008",
+  "frente": "O que é pharming?",
+  "verso": "Pharming é o redirecionamento da vítima para um site falso mesmo quando ela digita o endereço correto.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-009",
+  "frente": "Ransomware é o malware que [...]",
+  "verso": "O ransomware sequestra dados por criptografia e exige pagamento para liberar o acesso a eles.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-010",
+  "frente": "Cavalo de Troia (trojan) se caracteriza por [...]",
+  "verso": "O trojan se disfarça de programa legítimo para, ao ser executado, abrir caminho a ações maliciosas.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-011",
+  "frente": "Worm se propaga como, em relação ao vírus?",
+  "verso": "O worm se propaga sozinho pela rede, sem precisar de arquivo hospedeiro nem de ação do usuário.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-012",
+  "frente": "Vírus de computador precisa de quê para se propagar?",
+  "verso": "O vírus precisa infectar um arquivo ou programa hospedeiro e ser executado para se propagar.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-013",
+  "frente": "Keylogger é um tipo de spyware que [...]",
+  "verso": "O keylogger registra as teclas digitadas pela vítima para capturar senhas e outras informações.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-014",
+  "frente": "O que faz um rootkit?",
+  "verso": "O rootkit oculta a presença de programas maliciosos no sistema para dificultar sua detecção e remoção.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-015",
+  "frente": "Backdoor é [...]",
+  "verso": "Backdoor é um acesso oculto que permite entrar no sistema contornando os mecanismos normais de autenticação.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-016",
+  "frente": "Botnet é usada, por exemplo, em ataques de [...]",
+  "verso": "A botnet, rede de máquinas infectadas controladas remotamente, é usada em ataques distribuídos de negação de serviço (DDoS).",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-017",
+  "frente": "Engenharia social explora principalmente [...]",
+  "verso": "A engenharia social explora a confiança e o comportamento das pessoas, e não apenas falhas técnicas.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-018",
+  "frente": "Autenticação de dois fatores (2FA) combina o quê?",
+  "verso": "A autenticação de dois fatores combina dois elementos distintos, como algo que o usuário sabe e algo que ele possui.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-019",
+  "frente": "Senha forte deve ser [...]",
+  "verso": "Uma senha forte é longa, única para cada serviço e combina letras, números e símbolos sem dados pessoais óbvios.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-020",
+  "frente": "Função hash serve para [...]",
+  "verso": "A função hash gera um resumo de tamanho fixo do dado, usado para verificar integridade e guardar senhas.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-021",
+  "frente": "Criptografia simétrica usa [...]",
+  "verso": "A criptografia simétrica usa a mesma chave secreta para cifrar e decifrar a mensagem.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-022",
+  "frente": "Criptografia assimétrica usa [...]",
+  "verso": "A criptografia assimétrica usa um par de chaves, pública para cifrar e privada para decifrar.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-023",
+  "frente": "Assinatura digital garante quais propriedades?",
+  "verso": "A assinatura digital garante autenticidade, integridade e não repúdio do documento assinado.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-024",
+  "frente": "Certificado digital associa o quê a quem?",
+  "verso": "O certificado digital associa uma chave pública à identidade de seu titular, com fé de uma autoridade certificadora.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-025",
+  "frente": "Firewall tem como função principal [...]",
+  "verso": "O firewall filtra o tráfego de rede conforme regras, bloqueando acessos não autorizados entre redes.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-026",
+  "frente": "Antivírus e firewall são a mesma coisa?",
+  "verso": "Não, pois o antivírus detecta e remove programas maliciosos, enquanto o firewall controla o tráfego de rede.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-027",
+  "frente": "VPN cria [...]",
+  "verso": "A VPN cria um túnel criptografado sobre uma rede pública, protegendo o tráfego como se fosse uma rede privada.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-028",
+  "frente": "Regra de backup 3-2-1 significa [...]",
+  "verso": "A regra 3-2-1 prevê três cópias dos dados, em dois tipos de mídia, com uma cópia fora do local principal.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-029",
+  "frente": "Dado pessoal sensível, na LGPD, inclui [...]",
+  "verso": "Dado pessoal sensível inclui, por exemplo, origem racial, convicção religiosa, opinião política e dados de saúde ou biométricos.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-030",
+  "frente": "Princípio do menor privilégio significa [...]",
+  "verso": "O princípio do menor privilégio concede a cada usuário apenas os acessos estritamente necessários às suas tarefas.",
+  "assunto": "Segurança da informação",
+  "concursos": [
+   "aft",
+   "agu",
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "ibge",
+   "inss",
+   "mpu",
+   "pf",
+   "prf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-031",
+  "frente": "Qual é a função central do sistema operacional?",
+  "verso": "O sistema operacional gerencia o hardware e oferece aos programas e usuários uma interface para usar o computador.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-032",
+  "frente": "Kernel é [...]",
+  "verso": "O kernel é o núcleo do sistema operacional, responsável por gerenciar processos, memória e dispositivos.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-033",
+  "frente": "Sistema multitarefa permite [...]",
+  "verso": "O sistema multitarefa permite executar vários programas aparentemente ao mesmo tempo, alternando o uso do processador.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-034",
+  "frente": "No Windows, Win+E abre [...]",
+  "verso": "No Windows, o atalho Win+E abre o Explorador de Arquivos.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-035",
+  "frente": "No Windows, Win+L faz o quê?",
+  "verso": "No Windows, o atalho Win+L bloqueia imediatamente a sessão do usuário.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-036",
+  "frente": "No Windows, Win+D faz o quê?",
+  "verso": "No Windows, o atalho Win+D mostra a área de trabalho, minimizando as janelas abertas.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-037",
+  "frente": "Ctrl+Shift+Esc no Windows abre [...]",
+  "verso": "O atalho Ctrl+Shift+Esc abre diretamente o Gerenciador de Tarefas do Windows.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-038",
+  "frente": "Alt+Tab serve para [...]",
+  "verso": "O atalho Alt+Tab alterna entre as janelas dos programas abertos.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-039",
+  "frente": "Extensão de arquivo indica [...]",
+  "verso": "A extensão, parte do nome após o ponto, indica o tipo do arquivo e o programa associado a ele.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-040",
+  "frente": "NTFS em relação ao FAT32 suporta [...]",
+  "verso": "O NTFS suporta arquivos maiores que 4 GB e permissões de segurança, ao contrário do FAT32.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-041",
+  "frente": "No Linux, o comando ls faz o quê?",
+  "verso": "No Linux, o comando ls lista os arquivos e pastas do diretório atual.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-042",
+  "frente": "No Linux, cd .. faz o quê?",
+  "verso": "No Linux, o comando cd seguido de dois pontos volta um nível, para o diretório pai do atual.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-043",
+  "frente": "No Linux, mkdir serve para [...]",
+  "verso": "No Linux, o comando mkdir cria um novo diretório.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-044",
+  "frente": "No Linux, rm -r apaga [...]",
+  "verso": "No Linux, o comando rm -r apaga um diretório e todo o seu conteúdo de forma recursiva.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-045",
+  "frente": "Permissão 755 no Linux significa [...]",
+  "verso": "A permissão 755 dá leitura, escrita e execução ao dono e leitura e execução aos demais usuários.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-046",
+  "frente": "Comando sudo no Linux serve para [...]",
+  "verso": "O sudo executa um comando com privilégios de administrador, mediante autenticação do usuário.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-047",
+  "frente": "Usuário root no Linux é [...]",
+  "verso": "O root é o usuário administrador do Linux, com acesso total ao sistema.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-048",
+  "frente": "Distribuição Linux é [...]",
+  "verso": "Uma distribuição Linux reúne o kernel com programas e ferramentas, como Ubuntu, Debian e Fedora.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-049",
+  "frente": "Software de código aberto permite [...]",
+  "verso": "O software de código aberto permite acessar, estudar, modificar e redistribuir seu código-fonte conforme a licença.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-050",
+  "frente": "Caminho absoluto começa por [...]",
+  "verso": "O caminho absoluto começa pela raiz do sistema de arquivos e indica a localização completa do arquivo.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-051",
+  "frente": "Processo difere de programa porque [...]",
+  "verso": "O programa é o arquivo de instruções guardado em disco, enquanto o processo é esse programa em execução na memória.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-052",
+  "frente": "Memória virtual usa [...]",
+  "verso": "A memória virtual usa parte do disco como extensão da memória RAM para executar programas maiores.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-053",
+  "frente": "Driver é o programa que [...]",
+  "verso": "O driver permite que o sistema operacional se comunique com um dispositivo de hardware específico.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-054",
+  "frente": "UEFI substituiu a BIOS trazendo, entre outros, [...]",
+  "verso": "A UEFI substituiu a BIOS trazendo inicialização mais rápida, interface gráfica e suporte a discos grandes.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-055",
+  "frente": "Arquivo enviado à Lixeira do Windows [...]",
+  "verso": "O arquivo enviado à Lixeira continua ocupando espaço em disco até a Lixeira ser esvaziada.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-056",
+  "frente": "Área de transferência guarda [...]",
+  "verso": "A área de transferência guarda temporariamente o conteúdo copiado ou recortado para ser colado em outro local.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-057",
+  "frente": "Desfragmentar é útil em HD, mas não recomendado em [...]",
+  "verso": "A desfragmentação é útil em discos rígidos magnéticos, mas não é recomendada em SSD, que não tem partes móveis.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-058",
+  "frente": "Sistema multiusuário permite [...]",
+  "verso": "O sistema multiusuário permite que vários usuários tenham contas, arquivos e permissões próprios no mesmo computador.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-059",
+  "frente": "Gerenciador de Tarefas permite, por exemplo, [...]",
+  "verso": "O Gerenciador de Tarefas permite encerrar um programa travado e ver o consumo de processador e memória.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-060",
+  "frente": "Atualizações do sistema operacional servem principalmente para [...]",
+  "verso": "As atualizações do sistema operacional corrigem falhas de segurança e de funcionamento, além de trazer melhorias.",
+  "assunto": "Sistemas operacionais",
+  "concursos": [
+   "aft",
+   "agu",
+   "basa",
+   "bb",
+   "bnb",
+   "cbc",
+   "cbm",
+   "cgu",
+   "correios",
+   "dpu",
+   "gcm",
+   "ibge",
+   "inss",
+   "mpu",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "samu",
+   "stf",
+   "stj",
+   "stn",
+   "tcu",
+   "tre",
+   "trf",
+   "trt"
+  ]
+ },
+ {
+  "id": "anki-info-061",
+  "frente": "SGBD é o software que [...]",
+  "verso": "O SGBD é o software que cria, organiza, consulta e controla o acesso a um banco de dados.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-062",
+  "frente": "Numa tabela relacional, linhas e colunas correspondem a [...]",
+  "verso": "Numa tabela relacional, cada linha é um registro e cada coluna é um atributo desse registro.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-063",
+  "frente": "Chave primária é o atributo que [...]",
+  "verso": "A chave primária identifica unicamente cada registro da tabela e não aceita valor nulo nem repetido.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-064",
+  "frente": "Chave estrangeira serve para [...]",
+  "verso": "A chave estrangeira referencia a chave primária de outra tabela, ligando os registros entre tabelas.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-065",
+  "frente": "Chave candidata é [...]",
+  "verso": "A chave candidata é qualquer atributo ou conjunto de atributos capaz de identificar unicamente um registro.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-066",
+  "frente": "Primeira forma normal (1FN) exige [...]",
+  "verso": "A primeira forma normal exige atributos atômicos, sem grupos repetidos nem listas dentro de uma célula.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-067",
+  "frente": "Segunda forma normal (2FN) elimina [...]",
+  "verso": "A segunda forma normal elimina dependências parciais de atributos em relação a parte da chave primária composta.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-068",
+  "frente": "Terceira forma normal (3FN) elimina [...]",
+  "verso": "A terceira forma normal elimina dependências transitivas, em que um atributo depende de outro que não é chave.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-069",
+  "frente": "Em SQL, SELECT com WHERE serve para [...]",
+  "verso": "Em SQL, o SELECT com WHERE recupera apenas os registros que atendem à condição indicada.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-070",
+  "frente": "INNER JOIN retorna [...]",
+  "verso": "O INNER JOIN retorna apenas os registros que têm correspondência nas duas tabelas combinadas.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-071",
+  "frente": "LEFT JOIN retorna [...]",
+  "verso": "O LEFT JOIN retorna todos os registros da tabela da esquerda, mesmo sem correspondência na da direita.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-072",
+  "frente": "GROUP BY é usado para [...]",
+  "verso": "O GROUP BY agrupa registros com o mesmo valor para aplicar funções de agregação a cada grupo.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-073",
+  "frente": "HAVING difere do WHERE porque [...]",
+  "verso": "O HAVING filtra grupos já formados pelo GROUP BY, enquanto o WHERE filtra registros antes do agrupamento.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-074",
+  "frente": "ORDER BY faz o quê numa consulta SQL?",
+  "verso": "O ORDER BY ordena o resultado da consulta, de forma crescente por padrão ou decrescente com DESC.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-075",
+  "frente": "INSERT, UPDATE e DELETE são comandos de [...]",
+  "verso": "INSERT, UPDATE e DELETE são comandos de manipulação de dados (DML), pois inserem, alteram e excluem registros.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-076",
+  "frente": "CREATE TABLE e DROP TABLE são comandos de [...]",
+  "verso": "CREATE TABLE e DROP TABLE são comandos de definição de dados (DDL), pois criam e removem estruturas do banco.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-077",
+  "frente": "Propriedades ACID de uma transação são [...]",
+  "verso": "As propriedades ACID são atomicidade, consistência, isolamento e durabilidade das transações.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-078",
+  "frente": "Atomicidade significa que a transação [...]",
+  "verso": "A atomicidade significa que a transação é executada por inteiro ou não é executada, sem ficar pela metade.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-079",
+  "frente": "Índice num banco de dados serve para [...]",
+  "verso": "O índice acelera as consultas de busca, ao custo de espaço extra e de escrita um pouco mais lenta.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-080",
+  "frente": "View (visão) é [...]",
+  "verso": "A view é uma consulta salva que se comporta como uma tabela virtual, sem guardar os dados fisicamente.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-081",
+  "frente": "Trigger (gatilho) é [...]",
+  "verso": "O trigger é um procedimento executado automaticamente pelo SGBD em resposta a um evento como inserção ou exclusão.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-082",
+  "frente": "Banco NoSQL é indicado, por exemplo, para [...]",
+  "verso": "O banco NoSQL é indicado para grandes volumes de dados pouco estruturados e alta escalabilidade horizontal.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-083",
+  "frente": "Integridade referencial garante que [...]",
+  "verso": "A integridade referencial garante que toda chave estrangeira aponte para um registro existente na tabela referenciada.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-084",
+  "frente": "Cardinalidade num relacionamento indica [...]",
+  "verso": "A cardinalidade indica quantos registros de uma entidade podem se relacionar com registros de outra.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-085",
+  "frente": "Modelo entidade-relacionamento representa [...]",
+  "verso": "O modelo entidade-relacionamento representa entidades, atributos e relacionamentos de forma conceitual, antes da implementação.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-086",
+  "frente": "COUNT, SUM e AVG calculam, respectivamente, [...]",
+  "verso": "COUNT conta registros, SUM soma valores e AVG calcula a média dos valores de uma coluna.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-087",
+  "frente": "DISTINCT numa consulta SQL serve para [...]",
+  "verso": "O DISTINCT elimina linhas duplicadas do resultado da consulta.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-088",
+  "frente": "No LIKE do SQL, o símbolo % representa [...]",
+  "verso": "No LIKE do SQL, o símbolo % representa qualquer sequência de caracteres, inclusive vazia.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-089",
+  "frente": "Valor NULL num campo significa [...]",
+  "verso": "O valor NULL indica ausência de valor conhecido, o que é diferente de zero ou de texto vazio.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-090",
+  "frente": "Redundância controlada difere de duplicação descontrolada porque [...]",
+  "verso": "A redundância controlada é planejada e mantida consistente, enquanto a duplicação descontrolada gera inconsistências entre cópias.",
+  "assunto": "Banco de dados",
+  "concursos": [
+   "aft",
+   "bacen",
+   "basa",
+   "bnb",
+   "cgu",
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-091",
+  "frente": "Computação em nuvem é o fornecimento de [...]",
+  "verso": "A computação em nuvem é o fornecimento de recursos de TI sob demanda pela internet, com pagamento pelo uso.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-092",
+  "frente": "No modelo SaaS, o usuário recebe [...]",
+  "verso": "No modelo SaaS, o usuário recebe o programa pronto para uso pela internet, como um webmail ou editor on-line.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-093",
+  "frente": "No modelo PaaS, o provedor oferece [...]",
+  "verso": "No modelo PaaS, o provedor oferece a plataforma de desenvolvimento e execução, e o cliente cuida apenas da aplicação e dos dados.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-094",
+  "frente": "No modelo IaaS, o cliente gerencia [...]",
+  "verso": "No modelo IaaS, o cliente gerencia sistema operacional, programas e dados sobre a infraestrutura virtual do provedor.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-095",
+  "frente": "Nuvem pública é aquela em que [...]",
+  "verso": "A nuvem pública é oferecida a qualquer cliente pela internet, com infraestrutura compartilhada do provedor.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-096",
+  "frente": "Nuvem privada é aquela em que [...]",
+  "verso": "A nuvem privada é dedicada a uma única organização, podendo ficar em suas instalações ou nas do provedor.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-097",
+  "frente": "Nuvem híbrida combina [...]",
+  "verso": "A nuvem híbrida combina nuvem pública e privada, permitindo mover dados e aplicações entre elas.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-098",
+  "frente": "Elasticidade na nuvem significa [...]",
+  "verso": "A elasticidade permite aumentar ou reduzir recursos automaticamente conforme a demanda, pagando só pelo uso.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-099",
+  "frente": "Escalabilidade horizontal consiste em [...]",
+  "verso": "A escalabilidade horizontal consiste em adicionar mais máquinas ou instâncias para atender ao aumento da demanda.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-100",
+  "frente": "Escalabilidade vertical consiste em [...]",
+  "verso": "A escalabilidade vertical consiste em aumentar os recursos de uma mesma máquina, como memória e processador.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-101",
+  "frente": "Autosserviço sob demanda é a característica de [...]",
+  "verso": "O autosserviço sob demanda permite ao cliente contratar e liberar recursos sozinho, sem intervenção do provedor.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-102",
+  "frente": "Serviço medido na nuvem significa [...]",
+  "verso": "O serviço medido significa que o uso dos recursos é monitorado e cobrado conforme o consumo efetivo.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-103",
+  "frente": "Pool de recursos (resource pooling) significa [...]",
+  "verso": "O pool de recursos significa que a infraestrutura do provedor atende vários clientes de forma compartilhada e dinâmica.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-104",
+  "frente": "Amplo acesso à rede é a característica de [...]",
+  "verso": "O amplo acesso à rede permite usar os serviços da nuvem por diversos dispositivos, como computador, celular e tablet.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-105",
+  "frente": "Multitenancy (multi-inquilino) significa [...]",
+  "verso": "Multitenancy significa que vários clientes compartilham a mesma infraestrutura e aplicação, com dados isolados entre si.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-106",
+  "frente": "Virtualização permite [...]",
+  "verso": "A virtualização permite executar várias máquinas virtuais isoladas sobre um mesmo servidor físico.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-107",
+  "frente": "Hypervisor é o software que [...]",
+  "verso": "O hypervisor é o software que cria e gerencia as máquinas virtuais sobre o hardware físico.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-108",
+  "frente": "Contêiner difere da máquina virtual porque [...]",
+  "verso": "O contêiner compartilha o kernel do sistema hospedeiro e é mais leve, enquanto a máquina virtual inclui um sistema operacional completo.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-109",
+  "frente": "Serverless (sem servidor) significa que [...]",
+  "verso": "Serverless significa que o cliente executa funções sem gerenciar servidores, pagando apenas pelo tempo de execução.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-110",
+  "frente": "Modelo de responsabilidade compartilhada na nuvem prevê [...]",
+  "verso": "O modelo de responsabilidade compartilhada prevê que o provedor protege a infraestrutura e o cliente protege seus dados e acessos.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-111",
+  "frente": "SLA num serviço de nuvem define [...]",
+  "verso": "O SLA define os níveis de serviço garantidos pelo provedor, como disponibilidade mínima e tempos de resposta.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-112",
+  "frente": "Região e zona de disponibilidade na nuvem são [...]",
+  "verso": "A região é uma área geográfica do provedor e cada zona de disponibilidade é um centro de dados isolado dentro dela.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-113",
+  "frente": "Armazenamento de objetos é indicado para [...]",
+  "verso": "O armazenamento de objetos é indicado para arquivos e grandes volumes de dados acessados pela internet, como fotos e backups.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-114",
+  "frente": "Sincronizar arquivos na nuvem não é o mesmo que backup porque [...]",
+  "verso": "A sincronização replica alterações e exclusões em todos os dispositivos, enquanto o backup guarda cópias anteriores recuperáveis.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-115",
+  "frente": "Vendor lock-in é o risco de [...]",
+  "verso": "Vendor lock-in é o risco de ficar preso a um provedor pela dificuldade técnica ou custo de migrar para outro.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-116",
+  "frente": "Na nuvem, troca-se investimento inicial (capex) por [...]",
+  "verso": "Na nuvem, troca-se o investimento inicial em equipamentos por despesa operacional conforme o uso (opex).",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-117",
+  "frente": "Edge computing processa os dados [...]",
+  "verso": "A computação de borda processa os dados perto de onde são gerados, reduzindo a latência até a nuvem central.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-118",
+  "frente": "CDN serve para [...]",
+  "verso": "A CDN distribui cópias do conteúdo em servidores espalhados para entregá-lo mais rápido ao usuário.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-119",
+  "frente": "Criptografia em repouso e em trânsito protege, respectivamente, [...]",
+  "verso": "A criptografia em repouso protege os dados armazenados e a em trânsito protege os dados durante a transmissão.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-120",
+  "frente": "Google Drive, OneDrive e Dropbox são exemplos de [...]",
+  "verso": "Google Drive, OneDrive e Dropbox são exemplos de armazenamento em nuvem no modelo SaaS.",
+  "assunto": "Computação em nuvem",
+  "concursos": [
+   "aft",
+   "basa",
+   "bnb",
+   "cgu",
+   "pf",
+   "prf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-121",
+  "frente": "LAN, MAN e WAN diferem principalmente por [...]",
+  "verso": "LAN, MAN e WAN diferem principalmente pela abrangência geográfica, local, metropolitana e ampla, respectivamente.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-122",
+  "frente": "PAN é a rede [...]",
+  "verso": "A PAN é a rede pessoal de curtíssimo alcance, como a ligação Bluetooth entre celular e fone de ouvido.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-123",
+  "frente": "Topologia em estrela tem como ponto central [...]",
+  "verso": "A topologia em estrela tem um equipamento central, como um switch, ao qual todos os nós se ligam.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-124",
+  "frente": "Topologia em malha se destaca por [...]",
+  "verso": "A topologia em malha se destaca pelos múltiplos caminhos entre nós, o que aumenta a tolerância a falhas.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-125",
+  "frente": "Camadas do modelo OSI, da base ao topo, são [...]",
+  "verso": "As camadas do modelo OSI são física, enlace, rede, transporte, sessão, apresentação e aplicação.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-126",
+  "frente": "Roteador atua em qual camada do modelo OSI?",
+  "verso": "O roteador atua na camada de rede, a terceira do modelo OSI, encaminhando pacotes entre redes diferentes.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-127",
+  "frente": "Switch atua principalmente em qual camada?",
+  "verso": "O switch atua principalmente na camada de enlace, encaminhando quadros pelo endereço MAC de destino.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-128",
+  "frente": "Hub difere do switch porque [...]",
+  "verso": "O hub retransmite o sinal para todas as portas, enquanto o switch envia o quadro apenas à porta do destinatário.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-129",
+  "frente": "TCP é um protocolo de transporte [...]",
+  "verso": "O TCP é um protocolo orientado a conexão, que garante entrega ordenada e sem erros dos dados.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-130",
+  "frente": "UDP é indicado para [...]",
+  "verso": "O UDP é indicado para aplicações que priorizam velocidade, como transmissões ao vivo e jogos on-line.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-131",
+  "frente": "Endereço IPv4 tem quantos bits?",
+  "verso": "O endereço IPv4 tem 32 bits, geralmente escritos como quatro números decimais separados por pontos.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-132",
+  "frente": "Endereço IPv6 tem quantos bits?",
+  "verso": "O endereço IPv6 tem 128 bits, escritos em hexadecimal e separados por dois-pontos.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-133",
+  "frente": "Máscara /24 numa rede IPv4 permite quantos hosts utilizáveis?",
+  "verso": "A máscara /24 permite 254 hosts utilizáveis, pois dois endereços são reservados para rede e broadcast.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-134",
+  "frente": "Gateway padrão é [...]",
+  "verso": "O gateway padrão é o endereço do roteador usado para enviar pacotes destinados a outras redes.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-135",
+  "frente": "DNS tem a função de [...]",
+  "verso": "O DNS traduz nomes de domínio, como um endereço de site, para os endereços IP correspondentes.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-136",
+  "frente": "DHCP tem a função de [...]",
+  "verso": "O DHCP distribui automaticamente endereços IP e outras configurações aos dispositivos que entram na rede.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-137",
+  "frente": "Endereço MAC identifica [...]",
+  "verso": "O endereço MAC identifica de forma única a placa de rede de um dispositivo na rede local.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-138",
+  "frente": "NAT permite [...]",
+  "verso": "O NAT permite que vários dispositivos de uma rede privada compartilhem um único endereço IP público.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-139",
+  "frente": "Porta padrão do HTTP e do HTTPS são, respectivamente, [...]",
+  "verso": "As portas padrão do HTTP e do HTTPS são 80 e 443, respectivamente.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-140",
+  "frente": "Portas padrão de SSH e FTP são, respectivamente, [...]",
+  "verso": "As portas padrão do SSH e do FTP são 22 e 21, respectivamente.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-141",
+  "frente": "Comando ping usa qual protocolo para testar conectividade?",
+  "verso": "O comando ping usa o protocolo ICMP para testar se um destino está alcançável na rede.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-142",
+  "frente": "Wi-Fi segue o padrão IEEE 802.11 de quê?",
+  "verso": "O Wi-Fi segue o padrão IEEE de redes locais sem fio.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-143",
+  "frente": "Fibra óptica transmite dados por [...]",
+  "verso": "A fibra óptica transmite dados por pulsos de luz, com alta velocidade e imunidade a interferência eletromagnética.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-144",
+  "frente": "Largura de banda e latência medem, respectivamente, [...]",
+  "verso": "A largura de banda mede a capacidade de transmissão e a latência mede o atraso para o dado ir e voltar.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-145",
+  "frente": "Protocolo de rede é [...]",
+  "verso": "Um protocolo de rede é o conjunto de regras que define como os dispositivos se comunicam e trocam dados.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-146",
+  "frente": "Modelo cliente-servidor é aquele em que [...]",
+  "verso": "No modelo cliente-servidor, os clientes solicitam serviços e o servidor centralizado os fornece.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-147",
+  "frente": "Rede ponto a ponto (P2P) é aquela em que [...]",
+  "verso": "Na rede ponto a ponto, cada computador pode atuar como cliente e como servidor ao mesmo tempo.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-148",
+  "frente": "Bluetooth é uma tecnologia de rede [...]",
+  "verso": "O Bluetooth é uma tecnologia de rede pessoal sem fio de curto alcance e baixo consumo de energia.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-149",
+  "frente": "Ethernet é a tecnologia típica de [...]",
+  "verso": "A Ethernet é a tecnologia típica de redes locais cabeadas, usando cabos de par trançado ou fibra.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-150",
+  "frente": "Broadcast numa rede é o envio de mensagem para [...]",
+  "verso": "Broadcast é o envio de uma mensagem para todos os dispositivos da rede local ao mesmo tempo.",
+  "assunto": "Redes de computadores",
+  "concursos": [
+   "aft",
+   "cgu",
+   "pf",
+   "rfb",
+   "stn",
+   "tcu"
+  ]
+ },
+ {
+  "id": "anki-info-151",
+  "frente": "Internet é [...]",
+  "verso": "A internet é a rede mundial que interliga redes de computadores por meio dos protocolos TCP/IP.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-152",
+  "frente": "Intranet é [...]",
+  "verso": "A intranet é uma rede privada de uma organização que usa tecnologias da internet apenas para seus membros.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-153",
+  "frente": "Extranet é [...]",
+  "verso": "A extranet é a parte da intranet aberta, com acesso controlado, a parceiros externos autorizados.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-154",
+  "frente": "World Wide Web difere da internet porque [...]",
+  "verso": "A web é o serviço de páginas ligadas por hiperlinks que roda sobre a internet, que é a infraestrutura de rede.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-155",
+  "frente": "URL é composta, basicamente, por [...]",
+  "verso": "A URL é composta pelo protocolo, pelo domínio e pelo caminho do recurso, como numa página da web.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-156",
+  "frente": "HTTPS difere do HTTP porque [...]",
+  "verso": "O HTTPS cifra a comunicação com TLS, protegendo os dados trocados entre navegador e site.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-157",
+  "frente": "O cadeado no navegador indica [...]",
+  "verso": "O cadeado no navegador indica que a conexão com o site está cifrada, e não que o site seja confiável.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-158",
+  "frente": "Cookie é [...]",
+  "verso": "Cookie é um pequeno arquivo que o site grava no navegador para lembrar preferências e sessões do usuário.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-159",
+  "frente": "Cache do navegador serve para [...]",
+  "verso": "O cache do navegador guarda cópias de páginas e imagens para carregá-las mais rápido nas visitas seguintes.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-160",
+  "frente": "Navegação anônima ou privativa não garante [...]",
+  "verso": "A navegação privativa não garante anonimato na internet, pois apenas evita guardar histórico e cookies no aparelho.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-161",
+  "frente": "SMTP é o protocolo usado para [...]",
+  "verso": "O SMTP é o protocolo usado para o envio de mensagens de correio eletrônico.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-162",
+  "frente": "POP3 e IMAP diferem porque [...]",
+  "verso": "O POP3 baixa as mensagens para o aparelho, enquanto o IMAP as mantém no servidor sincronizadas entre dispositivos.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-163",
+  "frente": "Campo Cco (cópia oculta) num e-mail serve para [...]",
+  "verso": "O campo Cco envia cópia da mensagem sem que os demais destinatários vejam esse endereço.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-164",
+  "frente": "Webmail é [...]",
+  "verso": "Webmail é o acesso ao correio eletrônico pelo navegador, sem instalar um programa cliente de e-mail.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-165",
+  "frente": "Spam é [...]",
+  "verso": "Spam é a mensagem eletrônica não solicitada, geralmente enviada em massa com fins publicitários ou fraudulentos.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-166",
+  "frente": "Num buscador, colocar termos entre aspas serve para [...]",
+  "verso": "Colocar termos entre aspas num buscador procura a expressão exata, na mesma ordem das palavras.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-167",
+  "frente": "Operador site: num buscador serve para [...]",
+  "verso": "O operador site: restringe a busca aos resultados de um domínio específico.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-168",
+  "frente": "Download e upload são, respectivamente, [...]",
+  "verso": "Download é receber dados da rede para o aparelho e upload é enviar dados do aparelho para a rede.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-169",
+  "frente": "Hiperlink é [...]",
+  "verso": "Hiperlink é a ligação clicável que leva de uma página ou trecho a outro recurso na web.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-170",
+  "frente": "HTML, CSS e JavaScript cuidam, respectivamente, de [...]",
+  "verso": "O HTML estrutura o conteúdo, o CSS define a apresentação e o JavaScript dá interatividade às páginas web.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-171",
+  "frente": "Domínio é [...]",
+  "verso": "Domínio é o nome que identifica um site na internet, traduzido pelo DNS para o endereço IP do servidor.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-172",
+  "frente": "Provedor de acesso (ISP) é a empresa que [...]",
+  "verso": "O provedor de acesso é a empresa que fornece a conexão do usuário à internet.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-173",
+  "frente": "Streaming é a transmissão em que [...]",
+  "verso": "No streaming, o áudio ou vídeo é reproduzido enquanto é recebido, sem precisar baixar o arquivo inteiro antes.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-174",
+  "frente": "VoIP permite [...]",
+  "verso": "O VoIP permite fazer chamadas de voz usando a rede de dados, como na internet, em vez da telefonia tradicional.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-175",
+  "frente": "FTP é o protocolo usado para [...]",
+  "verso": "O FTP é o protocolo usado para transferir arquivos entre computadores em rede.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-176",
+  "frente": "Histórico do navegador guarda [...]",
+  "verso": "O histórico do navegador guarda os endereços das páginas visitadas pelo usuário.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-177",
+  "frente": "Favoritos do navegador servem para [...]",
+  "verso": "Os favoritos servem para guardar endereços de páginas para acesso rápido posterior.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-178",
+  "frente": "Portal corporativo na intranet reúne [...]",
+  "verso": "O portal corporativo reúne, num só lugar da intranet, notícias, documentos e serviços internos da organização.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-179",
+  "frente": "Acesso remoto à intranet de casa costuma ser feito por [...]",
+  "verso": "O acesso remoto seguro à intranet costuma ser feito por VPN, que cria um túnel cifrado até a rede da organização.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-180",
+  "frente": "Banda larga é a conexão de internet [...]",
+  "verso": "Banda larga é a conexão de internet de alta velocidade e sempre ativa, em oposição à antiga conexão discada.",
+  "assunto": "Internet e intranet",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-181",
+  "frente": "No Word em português, Ctrl+N aplica [...]",
+  "verso": "No Word em português, Ctrl+N aplica negrito ao texto selecionado.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-182",
+  "frente": "No Word em português, Ctrl+I e Ctrl+S aplicam, respectivamente, [...]",
+  "verso": "No Word em português, Ctrl+I aplica itálico e Ctrl+S aplica sublinhado ao texto selecionado.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-183",
+  "frente": "Ctrl+Z e Ctrl+Y servem, respectivamente, para [...]",
+  "verso": "Ctrl+Z desfaz a última ação e Ctrl+Y refaz a ação desfeita.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-184",
+  "frente": "Ctrl+X, Ctrl+C e Ctrl+V servem, respectivamente, para [...]",
+  "verso": "Ctrl+X recorta, Ctrl+C copia e Ctrl+V cola o conteúdo selecionado.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-185",
+  "frente": "No Word em português, Ctrl+L abre [...]",
+  "verso": "No Word em português, Ctrl+L abre a caixa de localizar texto no documento.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-186",
+  "frente": "Ctrl+P abre [...]",
+  "verso": "Ctrl+P abre a janela de impressão do documento.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-187",
+  "frente": "Ctrl+Enter num editor de texto insere [...]",
+  "verso": "Ctrl+Enter insere uma quebra de página no ponto do cursor.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-188",
+  "frente": "Sumário automático num editor de texto é gerado a partir de [...]",
+  "verso": "O sumário automático é gerado a partir dos títulos formatados com os estilos de título do documento.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-189",
+  "frente": "Mala direta serve para [...]",
+  "verso": "A mala direta gera documentos personalizados em lote a partir de um modelo e de uma fonte de dados.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-190",
+  "frente": "Cabeçalho e rodapé de um documento aparecem [...]",
+  "verso": "O cabeçalho e o rodapé aparecem repetidos no topo e na base das páginas do documento.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-191",
+  "frente": "Controle de alterações num editor de texto registra [...]",
+  "verso": "O controle de alterações registra inserções e exclusões feitas no documento para revisão posterior.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-192",
+  "frente": "F7 no Word aciona [...]",
+  "verso": "A tecla F7 no Word aciona a verificação de ortografia e gramática.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-193",
+  "frente": "Numa planilha, toda fórmula começa com [...]",
+  "verso": "Numa planilha eletrônica, toda fórmula começa com o sinal de igual.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-194",
+  "frente": "Função SOMA no Excel em português faz o quê?",
+  "verso": "A função SOMA adiciona os valores das células ou intervalos indicados.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-195",
+  "frente": "Função MÉDIA calcula [...]",
+  "verso": "A função MÉDIA calcula a média aritmética dos valores indicados.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-196",
+  "frente": "Função SE numa planilha serve para [...]",
+  "verso": "A função SE retorna um valor se a condição for verdadeira e outro se for falsa.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-197",
+  "frente": "PROCV serve para [...]",
+  "verso": "O PROCV procura um valor na primeira coluna de uma tabela e retorna um dado da mesma linha.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-198",
+  "frente": "Referência absoluta $A$1 numa fórmula [...]",
+  "verso": "A referência absoluta $A$1 mantém linha e coluna fixas quando a fórmula é copiada para outras células.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-199",
+  "frente": "Referência relativa A1 numa fórmula [...]",
+  "verso": "A referência relativa A1 se ajusta conforme a nova posição quando a fórmula é copiada para outras células.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-200",
+  "frente": "Alça de preenchimento numa planilha serve para [...]",
+  "verso": "A alça de preenchimento copia o conteúdo ou a fórmula da célula para as células vizinhas ao arrastar.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-201",
+  "frente": "CONT.SE e SOMASE servem, respectivamente, para [...]",
+  "verso": "A primeira conta as células que atendem a um critério e a segunda soma apenas as que atendem ao critério.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-202",
+  "frente": "Operador & numa fórmula de planilha serve para [...]",
+  "verso": "O operador & concatena textos e valores de células numa fórmula de planilha.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-203",
+  "frente": "Filtro numa planilha serve para [...]",
+  "verso": "O filtro exibe apenas as linhas que atendem aos critérios escolhidos, ocultando as demais.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-204",
+  "frente": "Tabela dinâmica serve para [...]",
+  "verso": "A tabela dinâmica resume e cruza grandes volumes de dados por categorias, sem alterar a base original.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-205",
+  "frente": "Pasta de trabalho, planilha e célula são, respectivamente, [...]",
+  "verso": "A pasta de trabalho é o arquivo, a planilha é cada aba dele e a célula é o cruzamento de uma linha com uma coluna.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-206",
+  "frente": "No PowerPoint, slide mestre define [...]",
+  "verso": "O slide mestre define o layout, as fontes e os elementos comuns a todos os slides da apresentação.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-207",
+  "frente": "Transição difere de animação no PowerPoint porque [...]",
+  "verso": "A transição é o efeito entre um slide e outro, enquanto a animação é o efeito sobre objetos dentro do slide.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-208",
+  "frente": "F5 no PowerPoint inicia [...]",
+  "verso": "A tecla F5 no PowerPoint inicia a apresentação a partir do primeiro slide.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-209",
+  "frente": "Writer, Calc e Impress do LibreOffice correspondem, respectivamente, a [...]",
+  "verso": "Writer, Calc e Impress correspondem ao editor de texto, à planilha e ao programa de apresentações do LibreOffice.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-210",
+  "frente": "Extensões odt, ods e odp são, respectivamente, de [...]",
+  "verso": "As extensões odt, ods e odp são, respectivamente, de texto, planilha e apresentação no formato aberto ODF.",
+  "assunto": "Editores de texto, planilhas e apresentações",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-211",
+  "frente": "Os 5 Vs do big data são [...]",
+  "verso": "Os 5 Vs do big data são volume, velocidade, variedade, veracidade e valor.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-212",
+  "frente": "Dados estruturados são aqueles que [...]",
+  "verso": "Dados estruturados são organizados em tabelas com campos definidos, como os de um banco de dados relacional.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-213",
+  "frente": "Dados não estruturados incluem, por exemplo, [...]",
+  "verso": "Dados não estruturados incluem textos livres, imagens, áudios e vídeos sem formato fixo de campos.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-214",
+  "frente": "Data warehouse é [...]",
+  "verso": "O data warehouse é um repositório que reúne dados históricos e tratados de várias fontes para análise.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-215",
+  "frente": "Data lake difere do data warehouse porque [...]",
+  "verso": "O data lake guarda dados brutos em formato original, enquanto o data warehouse guarda dados já tratados e estruturados.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-216",
+  "frente": "ETL são as etapas de [...]",
+  "verso": "ETL são as etapas de extração, transformação e carga dos dados para um repositório de análise.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-217",
+  "frente": "Mineração de dados (data mining) busca [...]",
+  "verso": "A mineração de dados busca padrões e relações ocultas em grandes conjuntos de dados.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-218",
+  "frente": "Aprendizado supervisionado usa [...]",
+  "verso": "O aprendizado supervisionado treina o modelo com exemplos rotulados, com a resposta correta conhecida.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-219",
+  "frente": "Classificação e regressão diferem porque [...]",
+  "verso": "A classificação prevê uma categoria, enquanto a regressão prevê um valor numérico contínuo.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-220",
+  "frente": "Aprendizado não supervisionado é usado, por exemplo, para [...]",
+  "verso": "O aprendizado não supervisionado é usado para agrupar dados semelhantes sem rótulos prévios, na clusterização.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-221",
+  "frente": "Aprendizado por reforço aprende por [...]",
+  "verso": "O aprendizado por reforço aprende por tentativa e erro, recebendo recompensas ou penalidades pelas ações.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-222",
+  "frente": "Deep learning usa [...]",
+  "verso": "O deep learning usa redes neurais com muitas camadas para aprender padrões complexos dos dados.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-223",
+  "frente": "Processamento de linguagem natural (PLN) permite [...]",
+  "verso": "O processamento de linguagem natural permite ao computador interpretar e gerar textos em linguagem humana.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-224",
+  "frente": "Visão computacional permite [...]",
+  "verso": "A visão computacional permite ao computador interpretar imagens e vídeos, como reconhecer objetos e rostos.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-225",
+  "frente": "Overfitting ocorre quando o modelo [...]",
+  "verso": "O overfitting ocorre quando o modelo decora os dados de treino e passa a errar diante de dados novos.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-226",
+  "frente": "Conjunto de teste serve para [...]",
+  "verso": "O conjunto de teste serve para avaliar o desempenho do modelo em dados que ele não viu no treinamento.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-227",
+  "frente": "Viés algorítmico é [...]",
+  "verso": "Viés algorítmico é a tendência sistemática do modelo a produzir resultados injustos por dados ou desenho inadequados.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-228",
+  "frente": "IA generativa é aquela que [...]",
+  "verso": "A IA generativa cria conteúdo novo, como textos, imagens e códigos, a partir de padrões aprendidos.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-229",
+  "frente": "Modelo de linguagem (LLM) gera texto prevendo [...]",
+  "verso": "O modelo de linguagem gera texto prevendo, a cada passo, a próxima unidade de texto mais provável.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-230",
+  "frente": "Alucinação de uma IA generativa é [...]",
+  "verso": "Alucinação é a geração de informação falsa ou inventada com aparência de verdade por uma IA generativa.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-231",
+  "frente": "Prompt é [...]",
+  "verso": "Prompt é a instrução ou pergunta dada pelo usuário para orientar a resposta de uma IA generativa.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-232",
+  "frente": "Sistema especialista é o programa que [...]",
+  "verso": "O sistema especialista reproduz o conhecimento de um especialista humano por meio de regras para apoiar decisões.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-233",
+  "frente": "Business intelligence (BI) serve para [...]",
+  "verso": "O BI transforma dados da organização em relatórios e painéis que apoiam a tomada de decisão.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-234",
+  "frente": "KPI é [...]",
+  "verso": "KPI é um indicador-chave de desempenho usado para medir o alcance de um objetivo.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-235",
+  "frente": "Hadoop e Spark são usados para [...]",
+  "verso": "Hadoop e Spark são usados para processar grandes volumes de dados de forma distribuída entre vários computadores.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-236",
+  "frente": "Internet das coisas (IoT) conecta [...]",
+  "verso": "A internet das coisas conecta objetos físicos com sensores à rede para coletar e trocar dados.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-237",
+  "frente": "Matriz de confusão mostra [...]",
+  "verso": "A matriz de confusão compara as classes previstas pelo modelo com as classes reais, mostrando acertos e erros.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-238",
+  "frente": "Precisão e revocação (recall) medem, respectivamente, [...]",
+  "verso": "A precisão mede quantos dos casos apontados como positivos eram positivos e a revocação mede quantos positivos reais foram encontrados.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-239",
+  "frente": "Explicabilidade em IA é a capacidade de [...]",
+  "verso": "Explicabilidade é a capacidade de compreender e justificar como o modelo chegou a determinada decisão.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-240",
+  "frente": "Na LGPD, o titular pode pedir revisão de [...]",
+  "verso": "Na LGPD, o titular pode pedir a revisão de decisões tomadas unicamente com base em tratamento automatizado de dados pessoais.",
+  "assunto": "Big data e inteligência artificial",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-241",
+  "frente": "Algoritmo é [...]",
+  "verso": "Algoritmo é uma sequência finita e ordenada de passos para resolver um problema.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-242",
+  "frente": "Variável numa linguagem de programação é [...]",
+  "verso": "Variável é um espaço nomeado na memória que guarda um valor que pode mudar durante a execução.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-243",
+  "frente": "Constante difere de variável porque [...]",
+  "verso": "A constante guarda um valor que não pode ser alterado durante a execução do programa.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-244",
+  "frente": "Estrutura condicional if serve para [...]",
+  "verso": "A estrutura condicional if executa um bloco de comandos apenas se a condição testada for verdadeira.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-245",
+  "frente": "Laço for e laço while diferem principalmente porque [...]",
+  "verso": "O laço for repete um número conhecido de vezes e o while repete enquanto a condição for verdadeira.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-246",
+  "frente": "Vetor (array) é [...]",
+  "verso": "Vetor é uma estrutura que guarda vários valores do mesmo tipo sob um único nome, acessados por índice.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-247",
+  "frente": "Função difere de procedimento porque [...]",
+  "verso": "A função retorna um valor ao trecho que a chamou, enquanto o procedimento apenas executa suas instruções.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-248",
+  "frente": "Classe e objeto na orientação a objetos são, respectivamente, [...]",
+  "verso": "A classe é o modelo que define atributos e métodos e o objeto é uma instância concreta dessa classe.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-249",
+  "frente": "Encapsulamento na orientação a objetos significa [...]",
+  "verso": "Encapsulamento significa esconder os detalhes internos do objeto e expor apenas o necessário por métodos.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-250",
+  "frente": "Herança na orientação a objetos permite [...]",
+  "verso": "A herança permite que uma classe filha reaproveite atributos e métodos de uma classe pai.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-251",
+  "frente": "Polimorfismo na orientação a objetos permite [...]",
+  "verso": "O polimorfismo permite que objetos de classes diferentes respondam à mesma chamada de maneiras distintas.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-252",
+  "frente": "Compilador difere do interpretador porque [...]",
+  "verso": "O compilador traduz todo o código-fonte de uma vez antes da execução e o interpretador traduz e executa trecho a trecho.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-253",
+  "frente": "Código-fonte é [...]",
+  "verso": "Código-fonte é o texto do programa escrito pelo programador numa linguagem de programação.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-254",
+  "frente": "Linguagem de alto nível difere da de baixo nível porque [...]",
+  "verso": "A linguagem de alto nível é mais próxima da linguagem humana e a de baixo nível é mais próxima das instruções da máquina.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-255",
+  "frente": "Depuração (debug) é o processo de [...]",
+  "verso": "Depuração é o processo de localizar e corrigir erros no programa.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-256",
+  "frente": "IDE é o ambiente que reúne [...]",
+  "verso": "A IDE reúne editor de código, compilador ou interpretador e ferramentas de depuração num só programa.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-257",
+  "frente": "API é [...]",
+  "verso": "API é o conjunto de regras e interfaces que permite a um programa usar serviços de outro programa.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-258",
+  "frente": "REST é um estilo de API baseado em [...]",
+  "verso": "REST é um estilo de API baseado nos métodos do protocolo HTTP e em recursos identificados por endereços.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-259",
+  "frente": "JSON e XML são formatos usados para [...]",
+  "verso": "JSON e XML são formatos de texto usados para trocar dados estruturados entre sistemas.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-260",
+  "frente": "Interoperabilidade é a capacidade de [...]",
+  "verso": "Interoperabilidade é a capacidade de sistemas diferentes trocarem informações e usá-las de forma integrada.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-261",
+  "frente": "Interoperabilidade semântica diz respeito a [...]",
+  "verso": "A interoperabilidade semântica diz respeito ao significado comum dos dados trocados entre sistemas.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-262",
+  "frente": "Padrões abertos favorecem a interoperabilidade porque [...]",
+  "verso": "Padrões abertos favorecem a interoperabilidade por terem especificações públicas e livres de um fornecedor único.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-263",
+  "frente": "e-PING é [...]",
+  "verso": "A e-PING é a arquitetura de padrões de interoperabilidade adotada pelo governo eletrônico brasileiro.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-264",
+  "frente": "Web service é [...]",
+  "verso": "Web service é um serviço oferecido por um sistema para ser consumido por outros sistemas pela rede.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-265",
+  "frente": "Métodos GET e POST do HTTP servem, respectivamente, para [...]",
+  "verso": "O GET solicita um recurso ao servidor e o POST envia dados para serem processados por ele.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-266",
+  "frente": "Git é um sistema de [...]",
+  "verso": "O Git é um sistema de controle de versões que registra o histórico de alterações do código.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-267",
+  "frente": "Commit e branch no Git são, respectivamente, [...]",
+  "verso": "Commit é o registro de um conjunto de alterações e branch é uma linha de desenvolvimento paralela do projeto.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-268",
+  "frente": "Teste unitário verifica [...]",
+  "verso": "O teste unitário verifica isoladamente a menor parte do programa, como uma função ou método.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-269",
+  "frente": "Operadores lógicos AND, OR e NOT significam, respectivamente, [...]",
+  "verso": "AND exige condições verdadeiras ao mesmo tempo, OR exige ao menos uma verdadeira e NOT inverte o valor lógico.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-270",
+  "frente": "Pilha e fila diferem porque [...]",
+  "verso": "Na pilha o último elemento inserido é o primeiro a sair e na fila o primeiro inserido é o primeiro a sair.",
+  "assunto": "Programação e interoperabilidade",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-271",
+  "frente": "Dado difere de informação porque [...]",
+  "verso": "O dado é um registro bruto e a informação é o dado organizado e interpretado com significado para quem o usa.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-272",
+  "frente": "Na pirâmide DIKW, acima da informação vêm [...]",
+  "verso": "Na pirâmide DIKW, acima da informação vêm o conhecimento e a sabedoria.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-273",
+  "frente": "Componentes básicos de um sistema de informação são [...]",
+  "verso": "Os componentes básicos de um sistema de informação são pessoas, processos, dados, hardware e software.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-274",
+  "frente": "Entrada, processamento e saída são [...]",
+  "verso": "Entrada, processamento e saída são as funções básicas de um sistema, que recebe dados, os trata e gera resultados.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-275",
+  "frente": "Retroalimentação (feedback) num sistema serve para [...]",
+  "verso": "A retroalimentação devolve informações sobre a saída ao sistema para corrigir e ajustar seu funcionamento.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-276",
+  "frente": "Sistema de processamento de transações (SPT) registra [...]",
+  "verso": "O sistema de processamento de transações registra as operações rotineiras do nível operacional, como vendas e pagamentos.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-277",
+  "frente": "Sistema de informações gerenciais (SIG) fornece [...]",
+  "verso": "O sistema de informações gerenciais fornece relatórios resumidos para apoiar o nível tático da organização.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-278",
+  "frente": "Sistema de apoio à decisão (SAD) ajuda em decisões [...]",
+  "verso": "O sistema de apoio à decisão ajuda em decisões semiestruturadas, combinando dados e modelos de análise.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-279",
+  "frente": "ERP é o sistema que [...]",
+  "verso": "O ERP integra os processos e dados dos diversos setores da empresa num único sistema.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-280",
+  "frente": "CRM é o sistema voltado a [...]",
+  "verso": "O CRM é o sistema voltado ao relacionamento com o cliente, reunindo histórico de contatos, vendas e atendimento.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-281",
+  "frente": "SCM é o sistema voltado a [...]",
+  "verso": "O SCM é o sistema voltado à gestão da cadeia de suprimentos, do fornecedor à entrega ao cliente.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-282",
+  "frente": "Ciclo de vida de desenvolvimento de sistemas inclui [...]",
+  "verso": "O ciclo de vida de desenvolvimento inclui levantamento de requisitos, análise, projeto, implementação, testes e manutenção.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-283",
+  "frente": "Requisito funcional descreve [...]",
+  "verso": "O requisito funcional descreve o que o sistema deve fazer, como cadastrar um usuário.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-284",
+  "frente": "Requisito não funcional descreve [...]",
+  "verso": "O requisito não funcional descreve qualidades do sistema, como desempenho, segurança e usabilidade.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-285",
+  "frente": "Na teoria da informação de Shannon, a unidade básica é [...]",
+  "verso": "Na teoria da informação de Shannon, a unidade básica de informação é o bit.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-286",
+  "frente": "Entropia na teoria da informação mede [...]",
+  "verso": "A entropia mede a incerteza ou a quantidade média de informação de uma mensagem.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-287",
+  "frente": "Um byte é formado por [...]",
+  "verso": "Um byte é formado por oito bits.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-288",
+  "frente": "ASCII e Unicode diferem porque [...]",
+  "verso": "O ASCII codifica um conjunto limitado de caracteres e o Unicode abrange os caracteres de praticamente todos os idiomas.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-289",
+  "frente": "UTF-8 é [...]",
+  "verso": "O UTF-8 é a codificação mais usada do Unicode, com tamanho variável de um a quatro bytes por caractere.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-290",
+  "frente": "Num processo de comunicação, ruído é [...]",
+  "verso": "Ruído é qualquer interferência que perturba a transmissão e pode alterar a mensagem recebida.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-291",
+  "frente": "Redundância numa mensagem serve para [...]",
+  "verso": "A redundância acrescenta elementos repetidos à mensagem para permitir detectar e corrigir erros de transmissão.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-292",
+  "frente": "Qualidade da informação envolve, entre outros, [...]",
+  "verso": "A qualidade da informação envolve precisão, atualidade, relevância e confiabilidade para quem decide.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-293",
+  "frente": "Níveis operacional, tático e estratégico diferem por [...]",
+  "verso": "O nível operacional executa rotinas, o tático gerencia áreas e o estratégico define os rumos de longo prazo da organização.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-294",
+  "frente": "Decisão estruturada é aquela que [...]",
+  "verso": "A decisão estruturada é repetitiva e segue regras claras, podendo ser automatizada por um sistema.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-295",
+  "frente": "Conhecimento tácito difere do explícito porque [...]",
+  "verso": "O conhecimento tácito está na experiência das pessoas e o explícito está registrado em documentos e sistemas.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-296",
+  "frente": "Governança de TI busca [...]",
+  "verso": "A governança de TI busca alinhar a tecnologia aos objetivos da organização, com controle de riscos e de valor.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-297",
+  "frente": "COBIT e ITIL são, respectivamente, referenciais de [...]",
+  "verso": "O COBIT é um referencial de governança de TI e o ITIL é um referencial de gestão de serviços de TI.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-298",
+  "frente": "Peopleware é o termo usado para [...]",
+  "verso": "Peopleware é o termo usado para as pessoas envolvidas com o sistema, como usuários e equipe de TI.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-299",
+  "frente": "Sistema aberto difere do fechado porque [...]",
+  "verso": "O sistema aberto troca matéria, energia ou informação com o ambiente e o fechado não realiza essas trocas.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ },
+ {
+  "id": "anki-info-300",
+  "frente": "Homeostase num sistema é [...]",
+  "verso": "Homeostase é a capacidade do sistema de manter seu equilíbrio interno diante de mudanças do ambiente.",
+  "assunto": "Sistemas de informação e teoria da informação",
+  "concursos": [
+   "pf"
+  ]
+ }
+]

@@ -9,7 +9,20 @@ const chaveSecreta = (() => {
   try { return JSON.parse(bruta).default || bruta; } catch { return bruta; }
 })();
 const db = createClient(env("SUPABASE_URL"), chaveSecreta);
-const conta = JSON.parse(env("GOOGLE_SERVICE_ACCOUNT"));
+const conta = (() => {
+  const bruto = env("GOOGLE_SERVICE_ACCOUNT").trim();
+  try { return JSON.parse(bruto); } catch {}
+  try { return JSON.parse(atob(bruto)); } catch {}
+  const email = bruto.match(/"client_email"\s*:\s*"([^"]+)"/)?.[1];
+  const chave = bruto.match(/"private_key"\s*:\s*"((?:[^"\\]|\\.)*)"/)?.[1];
+  if (email && chave) return { client_email: email, private_key: JSON.parse(`"${chave}"`) };
+  console.error("GOOGLE_SERVICE_ACCOUNT invalido:", JSON.stringify({
+    tamanho: bruto.length, comecaComChave: bruto.startsWith("{"),
+    temClientEmail: bruto.includes("client_email"), temPrivateKey: bruto.includes("private_key"),
+    temBeginPrivateKey: bruto.includes("BEGIN PRIVATE KEY"),
+  }));
+  throw new Error("GOOGLE_SERVICE_ACCOUNT invalido");
+})();
 const google = new JWT({ email: conta.client_email, key: conta.private_key, scopes: ["https://www.googleapis.com/auth/drive"] });
 
 // Libera/revoga no Drive conforme a linha de acessos.

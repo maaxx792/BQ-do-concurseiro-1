@@ -6,16 +6,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Numa progressão aritmética de primeiro termo 3 e razão 4, o 12º termo vale: (contexto: Progressão aritmética, EFOMM).",
+  "enunciado": "Num plano de treinamento de uma guarnição, a carga do primeiro dia é 3 unidades e, a cada dia seguinte, ela varia sempre de 4 unidades em relação ao dia anterior, formando uma progressão aritmética. Um instrutor precisa prever a carga do 12º dia sem listar todos os termos, identificando quantos acréscimos de razão realmente ocorrem desde o início. Qual é esse valor?",
   "alternativas": [
-   "48",
-   "43",
-   "55",
    "51",
+   "43",
+   "48",
+   "25",
    "47"
   ],
   "correta": 4,
-  "explicacao": "a_12 = 3 + 11·(4) = 47.",
+  "explicacao": "Numa PA, a_n=a_1+(n-1)r; aqui há 11 saltos de razão, logo a_12=3+11·(4)=47. Usar 12 saltos ou apenas 10 desloca o termo; trocar o sinal da razão ou tomar uma média entre extremos não reproduz a recorrência diária.",
   "imagem": "imagens/MIL-q45601.png",
   "termos": ""
  },
@@ -26,16 +26,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Numa progressão aritmética de primeiro termo 5 e razão -2, o 15º termo vale:",
+  "enunciado": "Num plano de treinamento de uma guarnição, a carga do primeiro dia é 5 unidades e, a cada dia seguinte, ela varia sempre de -2 unidades em relação ao dia anterior, formando uma progressão aritmética. Um instrutor precisa prever a carga do 15º dia sem listar todos os termos, identificando quantos acréscimos de razão realmente ocorrem desde o início. Qual é esse valor?",
   "alternativas": [
-   "-22",
    "-25",
-   "-27",
    "-21",
+   "33",
+   "-9",
    "-23"
   ],
   "correta": 4,
-  "explicacao": "a_15 = 5 + 14·(-2) = -23.",
+  "explicacao": "Numa PA, a_n=a_1+(n-1)r; aqui há 14 saltos de razão, logo a_15=5+14·(-2)=-23. Usar 15 saltos ou apenas 13 desloca o termo; trocar o sinal da razão ou tomar uma média entre extremos não reproduz a recorrência diária.",
   "termos": ""
  },
  {
@@ -45,16 +45,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Numa progressão aritmética de primeiro termo -2 e razão 5, o 10º termo vale:",
+  "enunciado": "Num plano de treinamento de uma guarnição, a carga do primeiro dia é -2 unidades e, a cada dia seguinte, ela varia sempre de 5 unidades em relação ao dia anterior, formando uma progressão aritmética. Um instrutor precisa prever a carga do 10º dia sem listar todos os termos, identificando quantos acréscimos de razão realmente ocorrem desde o início. Qual é esse valor?",
   "alternativas": [
    "48",
    "38",
    "43",
    "44",
-   "53"
+   "45"
   ],
   "correta": 2,
-  "explicacao": "a_10 = -2 + 9·(5) = 43.",
+  "explicacao": "Numa PA, a_n=a_1+(n-1)r; aqui há 9 saltos de razão, logo a_10=-2+9·(5)=43. Usar 10 saltos ou apenas 8 desloca o termo; trocar o sinal da razão ou tomar uma média entre extremos não reproduz a recorrência diária.",
   "termos": ""
  },
  {
@@ -103,16 +103,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A soma dos 6 primeiros termos da PG de primeiro termo 2 e razão 2 é:",
+  "enunciado": "Um sistema de sinalização emite 2 pulsos no primeiro ciclo e, em cada ciclo posterior, multiplica a quantidade anterior por 2, caracterizando uma progressão geométrica. Para dimensionar a bateria, um técnico deve somar os pulsos dos 6 primeiros ciclos, e não apenas registrar o último ciclo. Qual é o total acumulado nesses 6 ciclos?",
   "alternativas": [
-   "190",
-   "116",
-   "136",
-   "124",
+   "62",
+   "254",
+   "64",
+   "128",
    "126"
   ],
   "correta": 4,
-  "explicacao": "S = 2·(2^6-1)/(2-1) = 126 (soma direta dos termos).",
+  "explicacao": "Os termos são 2, 4, 8, 16, 32, 64, cuja soma é 126; pela fórmula, S=2·(2^6-1)/(2-1)=126. Parar no penúltimo termo, incluir um ciclo a mais ou confundir soma com o último termo (64) gera os distratores.",
   "termos": ""
  },
  {
@@ -122,16 +122,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A soma dos 4 primeiros termos da PG de primeiro termo 3 e razão 3 é:",
+  "enunciado": "Um sistema de sinalização emite 3 pulsos no primeiro ciclo e, em cada ciclo posterior, multiplica a quantidade anterior por 3, caracterizando uma progressão geométrica. Para dimensionar a bateria, um técnico deve somar os pulsos dos 4 primeiros ciclos, e não apenas registrar o último ciclo. Qual é o total acumulado nesses 4 ciclos?",
   "alternativas": [
-   "110",
-   "201",
+   "39",
+   "363",
    "120",
-   "117",
-   "130"
+   "81",
+   "123"
   ],
   "correta": 2,
-  "explicacao": "S = 3·(3^4-1)/(3-1) = 120 (soma direta dos termos).",
+  "explicacao": "Os termos são 3, 9, 27, 81, cuja soma é 120; pela fórmula, S=3·(3^4-1)/(3-1)=120. Parar no penúltimo termo, incluir um ciclo a mais ou confundir soma com o último termo (81) gera os distratores.",
   "imagem": "imagens/MIL-q45607.png",
   "termos": ""
  },
@@ -142,16 +142,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A soma dos 5 primeiros termos da PG de primeiro termo 5 e razão 2 é:",
+  "enunciado": "Um sistema de sinalização emite 5 pulsos no primeiro ciclo e, em cada ciclo posterior, multiplica a quantidade anterior por 2, caracterizando uma progressão geométrica. Para dimensionar a bateria, um técnico deve somar os pulsos dos 5 primeiros ciclos, e não apenas registrar o último ciclo. Qual é o total acumulado nesses 5 ciclos?",
   "alternativas": [
    "155",
-   "150",
-   "235",
-   "145",
-   "165"
+   "75",
+   "315",
+   "80",
+   "157"
   ],
   "correta": 0,
-  "explicacao": "S = 5·(2^5-1)/(2-1) = 155 (soma direta dos termos).",
+  "explicacao": "Os termos são 5, 10, 20, 40, 80, cuja soma é 155; pela fórmula, S=5·(2^5-1)/(2-1)=155. Parar no penúltimo termo, incluir um ciclo a mais ou confundir soma com o último termo (80) gera os distratores.",
   "termos": ""
  },
  {
@@ -200,16 +200,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Se r e s são as raízes de x^2 - 7x + 12 = 0, então r^2 + s^2 vale:",
+  "enunciado": "Num modelo de trajetória, dois parâmetros reais r e s são as raízes da equação x^2 - 7x + 12 = 0, mas o relatório pede uma grandeza que depende dos quadrados dessas raízes. Sem resolver a equação termo a termo, use as relações entre coeficientes e raízes para obter r^2+s^2, atentando ao sinal do produto. Qual é o valor procurado?",
   "alternativas": [
-   "32",
    "49",
-   "1",
+   "73",
+   "28",
    "25",
-   "18"
+   "19"
   ],
   "correta": 3,
-  "explicacao": "r+s=7 e rs=12; r^2+s^2=(r+s)^2-2rs=25.",
+  "explicacao": "Por Girard, r+s=7 e rs=12. Então r^2+s^2=(r+s)^2-2rs=(7)^2-2·(12)=25. Esquecer o termo -2rs, somá-lo com sinal trocado ou operar só com soma/produto isolados produz valores diferentes.",
   "termos": ""
  },
  {
@@ -219,16 +219,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Se r e s são as raízes de x^2 + 3x - 10 = 0, então r^2 + s^2 vale:",
+  "enunciado": "Num modelo de trajetória, dois parâmetros reais r e s são as raízes da equação x^2 + 3x - 10 = 0, mas o relatório pede uma grandeza que depende dos quadrados dessas raízes. Sem resolver a equação termo a termo, use as relações entre coeficientes e raízes para obter r^2+s^2, atentando ao sinal do produto. Qual é o valor procurado?",
   "alternativas": [
    "29",
-   "49",
+   "34",
+   "25",
    "9",
-   "32",
-   "26"
+   "40"
   ],
   "correta": 0,
-  "explicacao": "r+s=-3 e rs=-10; r^2+s^2=(r+s)^2-2rs=29.",
+  "explicacao": "Por Girard, r+s=-3 e rs=-10. Então r^2+s^2=(r+s)^2-2rs=(-3)^2-2·(-10)=29. Esquecer o termo -2rs, somá-lo com sinal trocado ou operar só com soma/produto isolados produz valores diferentes.",
   "termos": ""
  },
  {
@@ -238,16 +238,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Se r e s são as raízes de x^2 - 5x + 6 = 0, então r^2 + s^2 vale:",
+  "enunciado": "Num modelo de trajetória, dois parâmetros reais r e s são as raízes da equação x^2 - 5x + 6 = 0, mas o relatório pede uma grandeza que depende dos quadrados dessas raízes. Sem resolver a equação termo a termo, use as relações entre coeficientes e raízes para obter r^2+s^2, atentando ao sinal do produto. Qual é o valor procurado?",
   "alternativas": [
-   "8",
-   "13",
    "25",
-   "18",
-   "1"
+   "13",
+   "37",
+   "16",
+   "11"
   ],
   "correta": 1,
-  "explicacao": "r+s=5 e rs=6; r^2+s^2=(r+s)^2-2rs=13.",
+  "explicacao": "Por Girard, r+s=5 e rs=6. Então r^2+s^2=(r+s)^2-2rs=(5)^2-2·(6)=13. Esquecer o termo -2rs, somá-lo com sinal trocado ou operar só com soma/produto isolados produz valores diferentes.",
   "imagem": "imagens/MIL-q45613.png",
   "termos": ""
  },
@@ -296,16 +296,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Sendo f(x) = 2x + 1 e g(x) = x^2 + 3, o valor de f(g(2)) é:",
+  "enunciado": "Um sensor faz duas conversões em sequência: primeiro aplica g(x) = x^2 + 3 à leitura inicial e, sobre o resultado, aplica f(x) = 2x + 1 para gerar o registro final. Se a leitura inicial é x = 2, determine o registro final respeitando a ordem da composição, isto é, calculando f(g(2)) e não a composição inversa.",
   "alternativas": [
-   "17",
-   "13",
-   "11",
+   "5",
+   "7",
+   "9",
    "15",
-   "19"
+   "11"
   ],
   "correta": 3,
-  "explicacao": "g(2)=7; f(7)=15.",
+  "explicacao": "Primeiro g(2)=2^2+3=7; depois f(7)=2·(7)+1=15. Aplicar f direto em 2, parar em g(2) ou trocar a ordem das funções quebra a cadeia de conversão.",
   "imagem": "imagens/MIL-q45616.png",
   "termos": ""
  },
@@ -316,16 +316,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Sendo f(x) = 3x - 1 e g(x) = x^2 + 2, o valor de f(g(1)) é:",
+  "enunciado": "Um sensor faz duas conversões em sequência: primeiro aplica g(x) = x^2 + 2 à leitura inicial e, sobre o resultado, aplica f(x) = 3x - 1 para gerar o registro final. Se a leitura inicial é x = 1, determine o registro final respeitando a ordem da composição, isto é, calculando f(g(1)) e não a composição inversa.",
   "alternativas": [
-   "10",
-   "11",
+   "2",
+   "3",
    "6",
    "8",
-   "5"
+   "10"
   ],
   "correta": 3,
-  "explicacao": "g(1)=3; f(3)=8.",
+  "explicacao": "Primeiro g(1)=1^2+2=3; depois f(3)=3·(3)-1=8. Aplicar f direto em 1, parar em g(1) ou trocar a ordem das funções quebra a cadeia de conversão.",
   "termos": ""
  },
  {
@@ -335,16 +335,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Sendo f(x) = -1x + 4 e g(x) = x^2 + 5, o valor de f(g(3)) é:",
+  "enunciado": "Um sensor faz duas conversões em sequência: primeiro aplica g(x) = x^2 + 5 à leitura inicial e, sobre o resultado, aplica f(x) = -x + 4 para gerar o registro final. Se a leitura inicial é x = 3, determine o registro final respeitando a ordem da composição, isto é, calculando f(g(3)) e não a composição inversa.",
   "alternativas": [
-   "-11",
+   "1",
+   "14",
+   "13",
    "-4",
-   "-9",
-   "-16",
    "-10"
   ],
   "correta": 4,
-  "explicacao": "g(3)=14; f(14)=-10.",
+  "explicacao": "Primeiro g(3)=3^2+5=14; depois f(14)=-1·(14)+4=-10. Aplicar f direto em 3, parar em g(3) ou trocar a ordem das funções quebra a cadeia de conversão.",
   "termos": ""
  },
  {
@@ -393,16 +393,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O conjunto solução, nos reais, da equação log_2(x + 3) = 5 é:",
+  "enunciado": "Numa escala logarítmica de intensidade, o nível medido satisfaz log_2(x + 3) = 5, com a condição de existência do logaritmando respeitada. Para recuperar a variável original, converta a igualdade para a forma exponencial e só então isole x, verificando se o valor obtido mantém o argumento positivo. Qual é o conjunto solução nos reais?",
   "alternativas": [
-   "{26}",
    "{32}",
+   "{35}",
    "{29}",
-   "{31}",
+   "{10}",
    "{27}"
   ],
   "correta": 2,
-  "explicacao": "x + 3 = 2^5 = 32, logo x=29.",
+  "explicacao": "log_2(x + 3)=5 equivale a x + 3=2^5=32, donde x=29, que satisfaz a condição de existência. Parar em 32, somar/subtrair o deslocamento no sentido errado ou multiplicar base por expoente são os erros dos distratores.",
   "termos": ""
  },
  {
@@ -412,16 +412,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O conjunto solução, nos reais, da equação log_3(x - 2) = 3 é:",
+  "enunciado": "Numa escala logarítmica de intensidade, o nível medido satisfaz log_3(x - 2) = 3, com a condição de existência do logaritmando respeitada. Para recuperar a variável original, converta a igualdade para a forma exponencial e só então isole x, verificando se o valor obtido mantém o argumento positivo. Qual é o conjunto solução nos reais?",
   "alternativas": [
    "{29}",
-   "{31}",
    "{27}",
-   "{32}",
-   "{26}"
+   "{25}",
+   "{9}",
+   "{33}"
   ],
   "correta": 0,
-  "explicacao": "x - 2 = 3^3 = 27, logo x=29.",
+  "explicacao": "log_3(x - 2)=3 equivale a x - 2=3^3=27, donde x=29, que satisfaz a condição de existência. Parar em 27, somar/subtrair o deslocamento no sentido errado ou multiplicar base por expoente são os erros dos distratores.",
   "imagem": "imagens/MIL-q45622.png",
   "termos": ""
  },
@@ -432,16 +432,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O conjunto solução, nos reais, da equação log_2(x + 1) = 7 é:",
+  "enunciado": "Numa escala logarítmica de intensidade, o nível medido satisfaz log_2(x + 1) = 7, com a condição de existência do logaritmando respeitada. Para recuperar a variável original, converta a igualdade para a forma exponencial e só então isole x, verificando se o valor obtido mantém o argumento positivo. Qual é o conjunto solução nos reais?",
   "alternativas": [
-   "{125}",
    "{128}",
-   "{127}",
    "{129}",
-   "{126}"
+   "{127}",
+   "{14}",
+   "{125}"
   ],
   "correta": 2,
-  "explicacao": "x + 1 = 2^7 = 128, logo x=127.",
+  "explicacao": "log_2(x + 1)=7 equivale a x + 1=2^7=128, donde x=127, que satisfaz a condição de existência. Parar em 128, somar/subtrair o deslocamento no sentido errado ou multiplicar base por expoente são os erros dos distratores.",
   "termos": ""
  },
  {
@@ -490,16 +490,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A solução de 2^x = 2^3 · 2^5 é x igual a:",
+  "enunciado": "Num processo de amplificação, um ganho total é escrito como 2^x e também como o produto de dois ganhos parciais, 2^3 · 2^5, de mesma base. Igualando as duas descrições do mesmo ganho e usando a propriedade do produto de potências, determine o expoente x que torna a igualdade verdadeira.",
   "alternativas": [
-   "9",
+   "15",
    "8",
-   "6",
-   "7",
-   "10"
+   "2",
+   "9",
+   "7"
   ],
   "correta": 1,
-  "explicacao": "2^x=2^8, logo x=8.",
+  "explicacao": "Produto de potências de mesma base soma os expoentes: 2^3·2^5=2^8; logo x=8. Multiplicar os expoentes, subtraí-los ou errar a soma por uma unidade gera os demais valores.",
   "termos": "Função Exponencial Função Logarítmica Função exponencial Logaritmos e função exponencial"
  },
  {
@@ -509,16 +509,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A solução de 3^x = 3^2 · 3^4 é x igual a:",
+  "enunciado": "Num processo de amplificação, um ganho total é escrito como 3^x e também como o produto de dois ganhos parciais, 3^2 · 3^4, de mesma base. Igualando as duas descrições do mesmo ganho e usando a propriedade do produto de potências, determine o expoente x que torna a igualdade verdadeira.",
   "alternativas": [
    "6",
    "8",
-   "4",
-   "5",
-   "7"
+   "2",
+   "7",
+   "5"
   ],
   "correta": 0,
-  "explicacao": "3^x=3^6, logo x=6.",
+  "explicacao": "Produto de potências de mesma base soma os expoentes: 3^2·3^4=3^6; logo x=6. Multiplicar os expoentes, subtraí-los ou errar a soma por uma unidade gera os demais valores.",
   "termos": "Função Exponencial Função Logarítmica Função exponencial Logaritmos e função exponencial"
  },
  {
@@ -528,16 +528,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A solução de 2^x = 2^6 · 2^2 é x igual a:",
+  "enunciado": "Num processo de amplificação, um ganho total é escrito como 2^x e também como o produto de dois ganhos parciais, 2^6 · 2^2, de mesma base. Igualando as duas descrições do mesmo ganho e usando a propriedade do produto de potências, determine o expoente x que torna a igualdade verdadeira.",
   "alternativas": [
-   "7",
-   "10",
+   "12",
+   "4",
    "8",
    "9",
-   "6"
+   "7"
   ],
   "correta": 2,
-  "explicacao": "2^x=2^8, logo x=8.",
+  "explicacao": "Produto de potências de mesma base soma os expoentes: 2^6·2^2=2^8; logo x=8. Multiplicar os expoentes, subtraí-los ou errar a soma por uma unidade gera os demais valores.",
   "imagem": "imagens/MIL-q45628.png",
   "termos": "Função Exponencial Função Logarítmica Função exponencial Logaritmos e função exponencial"
  },
@@ -586,7 +586,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Se x é um ângulo agudo e sen(x) = 3/5, então cos(x) vale:",
+  "enunciado": "Um cabo tensionado forma um ângulo agudo x com o convés. Medições do triângulo retângulo associado indicam sen(x) = 3/5, e o planejamento precisa da razão entre o cateto adjacente e a hipotenusa. Usando a relação fundamental da trigonometria e o fato de x ser agudo para escolher o sinal, determine cos(x).",
   "alternativas": [
    "-4/5",
    "3/5",
@@ -595,7 +595,7 @@
    "4/3"
   ],
   "correta": 2,
-  "explicacao": "cos^2(x)=1-(3/5)^2=(4/5)^2 e cos(x)>0.",
+  "explicacao": "cos^2(x)=1-sen^2(x)=1-(3/5)^2=(4/5)^2; como x é agudo, cos(x)>0, portanto cos(x)=4/5. O valor negativo ignora o quadrante, 3/5 repete o seno e as razões invertidas trocam cateto e hipotenusa.",
   "imagem": "imagens/MIL-q45631.png",
   "termos": ""
  },
@@ -606,16 +606,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Se x é um ângulo agudo e sen(x) = 5/13, então cos(x) vale:",
+  "enunciado": "Um cabo tensionado forma um ângulo agudo x com o convés. Medições do triângulo retângulo associado indicam sen(x) = 5/13, e o planejamento precisa da razão entre o cateto adjacente e a hipotenusa. Usando a relação fundamental da trigonometria e o fato de x ser agudo para escolher o sinal, determine cos(x).",
   "alternativas": [
+   "-12/13",
    "5/13",
    "13/12",
    "12/5",
-   "-12/13",
    "12/13"
   ],
   "correta": 4,
-  "explicacao": "cos^2(x)=1-(5/13)^2=(12/13)^2 e cos(x)>0.",
+  "explicacao": "cos^2(x)=1-sen^2(x)=1-(5/13)^2=(12/13)^2; como x é agudo, cos(x)>0, portanto cos(x)=12/13. O valor negativo ignora o quadrante, 5/13 repete o seno e as razões invertidas trocam cateto e hipotenusa.",
   "termos": ""
  },
  {
@@ -625,16 +625,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Se x é um ângulo agudo e sen(x) = 8/17, então cos(x) vale:",
+  "enunciado": "Um cabo tensionado forma um ângulo agudo x com o convés. Medições do triângulo retângulo associado indicam sen(x) = 8/17, e o planejamento precisa da razão entre o cateto adjacente e a hipotenusa. Usando a relação fundamental da trigonometria e o fato de x ser agudo para escolher o sinal, determine cos(x).",
   "alternativas": [
-   "15/8",
-   "17/15",
+   "-15/17",
    "8/17",
+   "17/15",
    "15/17",
-   "-15/17"
+   "15/8"
   ],
   "correta": 3,
-  "explicacao": "cos^2(x)=1-(8/17)^2=(15/17)^2 e cos(x)>0.",
+  "explicacao": "cos^2(x)=1-sen^2(x)=1-(8/17)^2=(15/17)^2; como x é agudo, cos(x)>0, portanto cos(x)=15/17. O valor negativo ignora o quadrante, 8/17 repete o seno e as razões invertidas trocam cateto e hipotenusa.",
   "termos": ""
  },
  {
@@ -683,16 +683,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O módulo do número complexo z = 3 + 4i é: (contexto: Números complexos, EFOMM).",
+  "enunciado": "Num plano de Argand-Gauss usado para representar uma impedância, o ponto correspondente é z = 3 + 4i. A intensidade associada é a distância desse ponto à origem, ou seja, o módulo de z, e não a soma das coordenadas. Calcule essa distância aplicando o teorema de Pitágoras às partes real e imaginária.",
   "alternativas": [
-   "6",
    "7",
-   "3",
+   "1",
+   "4",
    "5",
-   "4"
+   "6"
   ],
   "correta": 3,
-  "explicacao": "|z|=sqrt(3^2+4^2)=sqrt(25)=5.",
+  "explicacao": "|z|=sqrt(3^2+4^2)=sqrt(25)=5. Somar as componentes, subtraí-las ou tomar apenas a maior coordenada não mede a distância à origem; o valor acrescido de 2 também não satisfaz Pitágoras.",
   "termos": "Conjunto dos Números Complexos"
  },
  {
@@ -702,16 +702,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O módulo do número complexo z = 5 + 12i é: (contexto: Números complexos, EFOMM).",
+  "enunciado": "Num plano de Argand-Gauss usado para representar uma impedância, o ponto correspondente é z = 5 + 12i. A intensidade associada é a distância desse ponto à origem, ou seja, o módulo de z, e não a soma das coordenadas. Calcule essa distância aplicando o teorema de Pitágoras às partes real e imaginária.",
   "alternativas": [
-   "15",
-   "14",
-   "11",
+   "17",
+   "7",
    "12",
+   "14",
    "13"
   ],
   "correta": 4,
-  "explicacao": "|z|=sqrt(5^2+12^2)=sqrt(169)=13.",
+  "explicacao": "|z|=sqrt(5^2+12^2)=sqrt(169)=13. Somar as componentes, subtraí-las ou tomar apenas a maior coordenada não mede a distância à origem; o valor acrescido de 2 também não satisfaz Pitágoras.",
   "imagem": "imagens/MIL-q45637.png",
   "termos": "Conjunto dos Números Complexos"
  },
@@ -722,16 +722,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O módulo do número complexo z = 8 + 6i é:",
+  "enunciado": "Num plano de Argand-Gauss usado para representar uma impedância, o ponto correspondente é z = 8 + 6i. A intensidade associada é a distância desse ponto à origem, ou seja, o módulo de z, e não a soma das coordenadas. Calcule essa distância aplicando o teorema de Pitágoras às partes real e imaginária.",
   "alternativas": [
-   "9",
+   "14",
    "10",
-   "11",
-   "12",
-   "8"
+   "2",
+   "8",
+   "11"
   ],
   "correta": 1,
-  "explicacao": "|z|=sqrt(8^2+6^2)=sqrt(100)=10.",
+  "explicacao": "|z|=sqrt(8^2+6^2)=sqrt(100)=10. Somar as componentes, subtraí-las ou tomar apenas a maior coordenada não mede a distância à origem; o valor acrescido de 2 também não satisfaz Pitágoras.",
   "termos": "Conjunto dos Números Complexos"
  },
  {
@@ -780,16 +780,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O determinante da matriz [[2, 3], [1, 4]] vale:",
+  "enunciado": "Um sistema de duas equações de navegação é resumido pela matriz [[2, 3], [1, 4]], e o teste de independência das equações usa o determinante dessa matriz. Calcule-o lembrando que a diagonal secundária entra com sinal negativo, atenção especial quando algum coeficiente já é negativo. Qual é o determinante?",
   "alternativas": [
-   "-3",
-   "2",
+   "11",
+   "8",
    "5",
-   "13",
-   "8"
+   "3",
+   "2"
   ],
   "correta": 2,
-  "explicacao": "det = 2·4 - 3·1 = 5.",
+  "explicacao": "det=2·(4)-(3)·(1)=8-(3)=5. Somar os produtos das diagonais, omitir um deles ou errar o sinal do produto secundário produz os distratores.",
   "termos": "Matrizes e determinantes Matrizes, Determinantes e Sistemas Lineares Matrizes, determinantes e sistemas"
  },
  {
@@ -799,16 +799,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O determinante da matriz [[5, -1], [2, 3]] vale:",
+  "enunciado": "Um sistema de duas equações de navegação é resumido pela matriz [[5, -1], [2, 3]], e o teste de independência das equações usa o determinante dessa matriz. Calcule-o lembrando que a diagonal secundária entra com sinal negativo, atenção especial quando algum coeficiente já é negativo. Qual é o determinante?",
   "alternativas": [
-   "2",
-   "19",
+   "13",
    "15",
+   "-2",
    "17",
-   "32"
+   "14"
   ],
   "correta": 3,
-  "explicacao": "det = 5·3 - -1·2 = 17.",
+  "explicacao": "det=5·(3)-(-1)·(2)=15-(-2)=17. Somar os produtos das diagonais, omitir um deles ou errar o sinal do produto secundário produz os distratores.",
   "termos": "Matrizes e determinantes Matrizes, Determinantes e Sistemas Lineares Matrizes, determinantes e sistemas"
  },
  {
@@ -818,16 +818,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O determinante da matriz [[-2, 4], [3, 1]] vale:",
+  "enunciado": "Um sistema de duas equações de navegação é resumido pela matriz [[-2, 4], [3, 1]], e o teste de independência das equações usa o determinante dessa matriz. Calcule-o lembrando que a diagonal secundária entra com sinal negativo, atenção especial quando algum coeficiente já é negativo. Qual é o determinante?",
   "alternativas": [
    "-14",
-   "-16",
+   "10",
    "-2",
-   "-26",
-   "-12"
+   "12",
+   "-6"
   ],
   "correta": 0,
-  "explicacao": "det = -2·1 - 4·3 = -14.",
+  "explicacao": "det=-2·(1)-(4)·(3)=-2-(12)=-14. Somar os produtos das diagonais, omitir um deles ou errar o sinal do produto secundário produz os distratores.",
   "imagem": "imagens/MIL-q45643.png",
   "termos": "Matrizes e determinantes Matrizes, Determinantes e Sistemas Lineares Matrizes, determinantes e sistemas"
  },
@@ -876,16 +876,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "No sistema x + y = 7 e x - y = 3, o valor de x é:",
+  "enunciado": "Duas medições simultâneas de grandezas x e y fornecem x + y = 7 e x - y = 3. Um relatório precisa apenas do valor de x, mas ele deve ser obtido combinando as duas equações de modo a eliminar y, e não tomando uma das somas como resposta. Determine x e, se quiser conferir, recupere também y.",
   "alternativas": [
-   "4",
+   "2",
    "7",
-   "6",
+   "3",
    "5",
-   "3"
+   "9"
   ],
   "correta": 3,
-  "explicacao": "Somando as equações, 2x=10, logo x=5 (e y=2).",
+  "explicacao": "Somando as equações, 2x=7+(3)=10, logo x=5 (e y=2). Responder y, a soma 7 ou a diferença 3 confunde a incógnita pedida com dados intermediários.",
   "imagem": "imagens/MIL-q45646.png",
   "termos": ""
  },
@@ -896,16 +896,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "No sistema x + y = 2 e x - y = 4, o valor de x é:",
+  "enunciado": "Duas medições simultâneas de grandezas x e y fornecem x + y = 2 e x - y = 4. Um relatório precisa apenas do valor de x, mas ele deve ser obtido combinando as duas equações de modo a eliminar y, e não tomando uma das somas como resposta. Determine x e, se quiser conferir, recupere também y.",
   "alternativas": [
+   "-1",
    "2",
    "4",
-   "20",
    "3",
-   "13"
+   "7"
   ],
   "correta": 3,
-  "explicacao": "Somando as equações, 2x=6, logo x=3 (e y=-1).",
+  "explicacao": "Somando as equações, 2x=2+(4)=6, logo x=3 (e y=-1). Responder y, a soma 2 ou a diferença 4 confunde a incógnita pedida com dados intermediários.",
   "termos": ""
  },
  {
@@ -915,16 +915,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "No sistema x + y = 2 e x - y = -6, o valor de x é:",
+  "enunciado": "Duas medições simultâneas de grandezas x e y fornecem x + y = 2 e x - y = -6. Um relatório precisa apenas do valor de x, mas ele deve ser obtido combinando as duas equações de modo a eliminar y, e não tomando uma das somas como resposta. Determine x e, se quiser conferir, recupere também y.",
   "alternativas": [
-   "-1",
-   "-3",
+   "4",
+   "2",
    "-2",
    "-6",
-   "2"
+   "-4"
   ],
   "correta": 2,
-  "explicacao": "Somando as equações, 2x=-4, logo x=-2 (e y=4).",
+  "explicacao": "Somando as equações, 2x=2+(-6)=-4, logo x=-2 (e y=4). Responder y, a soma 2 ou a diferença -6 confunde a incógnita pedida com dados intermediários.",
   "termos": ""
  },
  {
@@ -973,16 +973,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O número de subconjuntos com 3 elementos de um conjunto com 8 elementos é:",
+  "enunciado": "Para montar uma equipe de inspeção, devem ser escolhidos 3 militares distintos entre 8 disponíveis, sem que a ordem de escolha crie equipes diferentes e sem repetição de pessoas. Conte quantas equipes distintas podem ser formadas, distinguindo combinação de arranjo e de subconjuntos com outro tamanho.",
   "alternativas": [
    "28",
-   "48",
-   "80",
+   "35",
+   "84",
    "56",
-   "84"
+   "63"
   ],
   "correta": 3,
-  "explicacao": "C(8,3) = 8!/(3!5!) = 56.",
+  "explicacao": "Como a ordem não importa, o total é C(8,3)=8!/(3!5!)=56. Contar subconjuntos de tamanho errado ou tratar a escolha como ordenada infla ou reduz a contagem.",
   "termos": "Análise combinatória Análise combinatória e probabilidade lógica Contagem e Análise Combinatória Sequências, probabilidade e análise combinatória"
  },
  {
@@ -992,16 +992,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O número de subconjuntos com 2 elementos de um conjunto com 10 elementos é:",
+  "enunciado": "Para montar uma equipe de inspeção, devem ser escolhidos 2 militares distintos entre 10 disponíveis, sem que a ordem de escolha crie equipes diferentes e sem repetição de pessoas. Conte quantas equipes distintas podem ser formadas, distinguindo combinação de arranjo e de subconjuntos com outro tamanho.",
   "alternativas": [
-   "35",
+   "10",
+   "36",
    "55",
-   "65",
-   "62",
+   "52",
    "45"
   ],
   "correta": 4,
-  "explicacao": "C(10,2) = 10!/(2!8!) = 45.",
+  "explicacao": "Como a ordem não importa, o total é C(10,2)=10!/(2!8!)=45. Contar subconjuntos de tamanho errado ou tratar a escolha como ordenada infla ou reduz a contagem.",
   "imagem": "imagens/MIL-q45652.png",
   "termos": "Análise combinatória Análise combinatória e probabilidade lógica Contagem e Análise Combinatória Sequências, probabilidade e análise combinatória"
  },
@@ -1012,16 +1012,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O número de subconjuntos com 4 elementos de um conjunto com 7 elementos é:",
+  "enunciado": "Para montar uma equipe de inspeção, devem ser escolhidos 4 militares distintos entre 7 disponíveis, sem que a ordem de escolha crie equipes diferentes e sem repetição de pessoas. Conte quantas equipes distintas podem ser formadas, distinguindo combinação de arranjo e de subconjuntos com outro tamanho.",
   "alternativas": [
-   "0",
+   "42",
    "35",
-   "63",
-   "28",
-   "70"
+   "15",
+   "45",
+   "140"
   ],
   "correta": 1,
-  "explicacao": "C(7,4) = 7!/(4!3!) = 35.",
+  "explicacao": "Como a ordem não importa, o total é C(7,4)=7!/(4!3!)=35. Contar subconjuntos de tamanho errado ou tratar a escolha como ordenada infla ou reduz a contagem.",
   "termos": "Análise combinatória Análise combinatória e probabilidade lógica Contagem e Análise Combinatória Sequências, probabilidade e análise combinatória"
  },
  {
@@ -1070,16 +1070,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Uma urna contém 3 bolas vermelhas e 5 azuis, todas iguais exceto pela cor. Retirando uma bola ao acaso, a probabilidade de ela ser vermelha é:",
+  "enunciado": "Num sorteio de inspeção, uma urna contém 3 bolas vermelhas e 5 azuis, idênticas exceto pela cor, e uma bola é retirada ao acaso. Antes de apostar num resultado, um aluno deve montar o espaço amostral completo e comparar os casos favoráveis à cor vermelha com todos os casos possíveis. Qual é a probabilidade de sair vermelha?",
   "alternativas": [
-   "5/3",
    "5/8",
+   "3/5",
    "1/2",
    "3/8",
-   "3/5"
+   "3/7"
   ],
   "correta": 3,
-  "explicacao": "Casos favoráveis 3 em 8 possíveis: 3/8.",
+  "explicacao": "Há 3 casos favoráveis em 8 possíveis, logo P=3/8=3/8. Usar as azuis no numerador, dividir vermelhas por azuis ou supor equiprobabilidade entre cores ignora a composição da urna.",
   "termos": "Probabilidade - cálculo Probabilidade básica"
  },
  {
@@ -1089,16 +1089,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Uma urna contém 4 bolas vermelhas e 6 azuis, todas iguais exceto pela cor. Retirando uma bola ao acaso, a probabilidade de ela ser vermelha é:",
+  "enunciado": "Num sorteio de inspeção, uma urna contém 4 bolas vermelhas e 6 azuis, idênticas exceto pela cor, e uma bola é retirada ao acaso. Antes de apostar num resultado, um aluno deve montar o espaço amostral completo e comparar os casos favoráveis à cor vermelha com todos os casos possíveis. Qual é a probabilidade de sair vermelha?",
   "alternativas": [
    "2/5",
+   "3/5",
    "2/3",
    "1/2",
-   "3/2",
-   "3/5"
+   "4/9"
   ],
   "correta": 0,
-  "explicacao": "Casos favoráveis 4 em 10 possíveis: 2/5.",
+  "explicacao": "Há 4 casos favoráveis em 10 possíveis, logo P=4/10=2/5. Usar as azuis no numerador, dividir vermelhas por azuis ou supor equiprobabilidade entre cores ignora a composição da urna.",
   "termos": "Probabilidade - cálculo Probabilidade básica"
  },
  {
@@ -1108,16 +1108,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Uma urna contém 2 bolas vermelhas e 8 azuis, todas iguais exceto pela cor. Retirando uma bola ao acaso, a probabilidade de ela ser vermelha é:",
+  "enunciado": "Num sorteio de inspeção, uma urna contém 2 bolas vermelhas e 8 azuis, idênticas exceto pela cor, e uma bola é retirada ao acaso. Antes de apostar num resultado, um aluno deve montar o espaço amostral completo e comparar os casos favoráveis à cor vermelha com todos os casos possíveis. Qual é a probabilidade de sair vermelha?",
   "alternativas": [
-   "3/10",
-   "1/5",
-   "4",
    "4/5",
-   "1/4"
+   "1/5",
+   "1/4",
+   "1/2",
+   "2/9"
   ],
   "correta": 1,
-  "explicacao": "Casos favoráveis 2 em 10 possíveis: 1/5.",
+  "explicacao": "Há 2 casos favoráveis em 10 possíveis, logo P=2/10=1/5. Usar as azuis no numerador, dividir vermelhas por azuis ou supor equiprobabilidade entre cores ignora a composição da urna.",
   "imagem": "imagens/MIL-q45658.png",
   "termos": "Probabilidade - cálculo Probabilidade básica"
  },
@@ -1166,16 +1166,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A área de um círculo de raio 3 cm é, em cm^2:",
+  "enunciado": "Uma área circular de manobra tem raio de 3 cm num desenho em escala. Para estimar o material de cobertura, é preciso calcular a área do círculo, e não o comprimento da circunferência nem uma medida linear. Determine essa área, em cm^2, mantendo pi indicado simbolicamente no resultado.",
   "alternativas": [
+   "6pi",
    "3pi",
-   "12pi",
    "9pi",
    "15pi",
-   "6pi"
+   "16pi"
   ],
   "correta": 2,
-  "explicacao": "A = pi·r^2 = pi·3^2 = 9pi.",
+  "explicacao": "A=pi·r^2=pi·3^2=9pi cm^2. 6pi é o comprimento da circunferência (2pi r), e os demais valores trocam raio, diâmetro ou o expoente na fórmula da área.",
   "imagem": "imagens/MIL-q45661.png",
   "termos": "Geometria Plana Geometria plana I Geometria plana II"
  },
@@ -1186,16 +1186,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A área de um círculo de raio 5 cm é, em cm^2:",
+  "enunciado": "Uma área circular de manobra tem raio de 5 cm num desenho em escala. Para estimar o material de cobertura, é preciso calcular a área do círculo, e não o comprimento da circunferência nem uma medida linear. Determine essa área, em cm^2, mantendo pi indicado simbolicamente no resultado.",
   "alternativas": [
-   "5pi",
    "10pi",
+   "5pi",
    "25pi",
-   "30pi",
-   "35pi"
+   "35pi",
+   "36pi"
   ],
   "correta": 2,
-  "explicacao": "A = pi·r^2 = pi·5^2 = 25pi.",
+  "explicacao": "A=pi·r^2=pi·5^2=25pi cm^2. 10pi é o comprimento da circunferência (2pi r), e os demais valores trocam raio, diâmetro ou o expoente na fórmula da área.",
   "termos": "Geometria Plana Geometria plana I Geometria plana II"
  },
  {
@@ -1205,16 +1205,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A área de um círculo de raio 6 cm é, em cm^2:",
+  "enunciado": "Uma área circular de manobra tem raio de 6 cm num desenho em escala. Para estimar o material de cobertura, é preciso calcular a área do círculo, e não o comprimento da circunferência nem uma medida linear. Determine essa área, em cm^2, mantendo pi indicado simbolicamente no resultado.",
   "alternativas": [
-   "6pi",
    "12pi",
+   "6pi",
    "36pi",
-   "42pi",
-   "48pi"
+   "48pi",
+   "49pi"
   ],
   "correta": 2,
-  "explicacao": "A = pi·r^2 = pi·6^2 = 36pi.",
+  "explicacao": "A=pi·r^2=pi·6^2=36pi cm^2. 12pi é o comprimento da circunferência (2pi r), e os demais valores trocam raio, diâmetro ou o expoente na fórmula da área.",
   "termos": "Geometria Plana Geometria plana I Geometria plana II"
  },
  {
@@ -1263,16 +1263,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A distância entre os pontos A(1, 2) e B(4, 6) é:",
+  "enunciado": "Num mapa cartesiano, dois pontos de referência são A(1, 2) e B(4, 6). A rota direta entre eles é o segmento AB, cuja medida deve ser obtida das diferenças de coordenadas por Pitágoras, e não somando deslocamentos horizontal e vertical como num percurso em grade. Qual é a distância AB, em unidades do mapa?",
   "alternativas": [
-   "6",
-   "3",
-   "5",
    "7",
-   "4"
+   "1",
+   "5",
+   "4",
+   "6"
   ],
   "correta": 2,
-  "explicacao": "d=sqrt(3^2+4^2)=sqrt(25)=5.",
+  "explicacao": "Δx=3 e Δy=4; d=sqrt(3^2+4^2)=sqrt(25)=5. Somar Δx+Δy mede caminho em grade, e usar só uma diferença ignora a outra dimensão.",
   "termos": "Geometria Analítica Plana Geometria analítica plana"
  },
  {
@@ -1282,16 +1282,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A distância entre os pontos A(1, 2) e B(7, 10) é:",
+  "enunciado": "Num mapa cartesiano, dois pontos de referência são A(1, 2) e B(7, 10). A rota direta entre eles é o segmento AB, cuja medida deve ser obtida das diferenças de coordenadas por Pitágoras, e não somando deslocamentos horizontal e vertical como num percurso em grade. Qual é a distância AB, em unidades do mapa?",
   "alternativas": [
-   "9",
+   "14",
+   "2",
    "8",
-   "12",
    "11",
    "10"
   ],
   "correta": 4,
-  "explicacao": "d=sqrt(6^2+8^2)=sqrt(100)=10.",
+  "explicacao": "Δx=6 e Δy=8; d=sqrt(6^2+8^2)=sqrt(100)=10. Somar Δx+Δy mede caminho em grade, e usar só uma diferença ignora a outra dimensão.",
   "imagem": "imagens/MIL-q45667.png",
   "termos": "Geometria Analítica Plana Geometria analítica plana"
  },
@@ -1302,16 +1302,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A distância entre os pontos A(1, 2) e B(6, 14) é:",
+  "enunciado": "Num mapa cartesiano, dois pontos de referência são A(1, 2) e B(6, 14). A rota direta entre eles é o segmento AB, cuja medida deve ser obtida das diferenças de coordenadas por Pitágoras, e não somando deslocamentos horizontal e vertical como num percurso em grade. Qual é a distância AB, em unidades do mapa?",
   "alternativas": [
-   "11",
+   "17",
    "13",
-   "15",
-   "14",
-   "12"
+   "7",
+   "12",
+   "14"
   ],
   "correta": 1,
-  "explicacao": "d=sqrt(5^2+12^2)=sqrt(169)=13.",
+  "explicacao": "Δx=5 e Δy=12; d=sqrt(5^2+12^2)=sqrt(169)=13. Somar Δx+Δy mede caminho em grade, e usar só uma diferença ignora a outra dimensão.",
   "termos": "Geometria Analítica Plana Geometria analítica plana"
  },
  {
@@ -1360,16 +1360,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O resto da divisão de P(x) = 1x^2 - 2x + 3 por (x - 2) é:",
+  "enunciado": "Numa divisão polinomial de controle, o polinômio P(x) = 1x^2 - 2x + 3 é dividido por (x - 2). Em vez de efetuar toda a divisão, aplique o teorema do resto, observando qual valor deve ser substituído em P e cuidando dos sinais dos coeficientes. Qual é o resto dessa divisão?",
   "alternativas": [
-   "4",
+   "11",
    "3",
+   "9",
    "7",
-   "2",
-   "-1"
+   "0"
   ],
   "correta": 1,
-  "explicacao": "Pelo teorema do resto, o resto é P(2)=3.",
+  "explicacao": "Pelo teorema do resto, o resto é P(2)=1·2^2-2·2+3=3. Substituir -2, tomar só o termo independente ou parar num cálculo parcial gera os distratores.",
   "termos": "Equações Polinomiais Polinômios e equações algébricas Polinômios e equações polinomiais"
  },
  {
@@ -1379,16 +1379,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O resto da divisão de P(x) = 2x^2 + 0x - 5 por (x - 3) é:",
+  "enunciado": "Numa divisão polinomial de controle, o polinômio P(x) = 2x^2 + 0x - 5 é dividido por (x - 3). Em vez de efetuar toda a divisão, aplique o teorema do resto, observando qual valor deve ser substituído em P e cuidando dos sinais dos coeficientes. Qual é o resto dessa divisão?",
   "alternativas": [
-   "14",
-   "13",
    "19",
-   "7",
-   "12"
+   "13",
+   "-5",
+   "17",
+   "6"
   ],
   "correta": 1,
-  "explicacao": "Pelo teorema do resto, o resto é P(3)=13.",
+  "explicacao": "Pelo teorema do resto, o resto é P(3)=2·3^2+0·3-5=13. Substituir -3, tomar só o termo independente ou parar num cálculo parcial gera os distratores.",
   "termos": "Equações Polinomiais Polinômios e equações algébricas Polinômios e equações polinomiais"
  },
  {
@@ -1398,16 +1398,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O resto da divisão de P(x) = -1x^2 + 4x + 1 por (x - 1) é:",
+  "enunciado": "Numa divisão polinomial de controle, o polinômio P(x) = -1x^2 + 4x + 1 é dividido por (x - 1). Em vez de efetuar toda a divisão, aplique o teorema do resto, observando qual valor deve ser substituído em P e cuidando dos sinais dos coeficientes. Qual é o resto dessa divisão?",
   "alternativas": [
-   "5",
-   "6",
-   "3",
+   "-4",
+   "1",
+   "7",
    "4",
-   "2"
+   "3"
   ],
   "correta": 3,
-  "explicacao": "Pelo teorema do resto, o resto é P(1)=4.",
+  "explicacao": "Pelo teorema do resto, o resto é P(1)=-1·1^2+4·1+1=4. Substituir -1, tomar só o termo independente ou parar num cálculo parcial gera os distratores.",
   "imagem": "imagens/MIL-q45673.png",
   "termos": "Equações Polinomiais Polinômios e equações algébricas Polinômios e equações polinomiais"
  },
@@ -1456,7 +1456,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A solução, nos reais, da inequação 2x > 6 é:",
+  "enunciado": "Um limite operacional é descrito pela inequação 2x > 6, em que x é uma grandeza real ajustável. Determine todos os valores admissíveis de x, prestando atenção ao sinal do coeficiente ao isolar a incógnita e ao fato de a desigualdade ser estrita, o que exclui o valor de fronteira. Qual é o conjunto solução?",
   "alternativas": [
    "x >= 3",
    "x < 3",
@@ -1465,7 +1465,7 @@
    "x > 3"
   ],
   "correta": 4,
-  "explicacao": "Dividindo por 2>0, mantém-se o sentido: x > 3.",
+  "explicacao": "Dividindo por 2>0, o sentido se mantém: x>3. Incluir a igualdade, inverter sem motivo ou errar a divisão produz os distratores.",
   "imagem": "imagens/MIL-q45676.png",
   "termos": ""
  },
@@ -1476,7 +1476,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A solução, nos reais, da inequação 3x > -9 é:",
+  "enunciado": "Um limite operacional é descrito pela inequação 3x > -9, em que x é uma grandeza real ajustável. Determine todos os valores admissíveis de x, prestando atenção ao sinal do coeficiente ao isolar a incógnita e ao fato de a desigualdade ser estrita, o que exclui o valor de fronteira. Qual é o conjunto solução?",
   "alternativas": [
    "x > -2",
    "x < -3",
@@ -1485,7 +1485,7 @@
    "x >= -3"
   ],
   "correta": 2,
-  "explicacao": "Dividindo por 3>0, mantém-se o sentido: x > -3.",
+  "explicacao": "Dividindo por 3>0, mantém-se o sentido: x>-3. Inverter a desigualdade ou incluir -3, que dá igualdade, está incorreto.",
   "termos": ""
  },
  {
@@ -1495,7 +1495,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A solução, nos reais, da inequação -2x > 8 é:",
+  "enunciado": "Um limite operacional é descrito pela inequação -2x > 8, em que x é uma grandeza real ajustável. Determine todos os valores admissíveis de x, prestando atenção ao sinal do coeficiente ao isolar a incógnita e ao fato de a desigualdade ser estrita, o que exclui o valor de fronteira. Qual é o conjunto solução?",
   "alternativas": [
    "x <= -4",
    "x < -3",
@@ -1504,7 +1504,7 @@
    "x > -5"
   ],
   "correta": 3,
-  "explicacao": "Dividindo por -2<0, inverte-se o sentido: x < -4.",
+  "explicacao": "Ao dividir por -2<0, o sentido inverte: x<-4. Manter o sinal de maior, incluir a igualdade ou errar o quociente gera os distratores.",
   "termos": ""
  },
  {
@@ -1553,16 +1553,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um produto de R$ 200,00 sofreu aumento de 15%. Seu novo preço, em reais, é:",
+  "enunciado": "Um equipamento custava R$ 200,00 e sofreu um reajuste de aumento de 15% sobre esse valor inicial. Para atualizar o orçamento, calcule primeiro o acréscimo em reais e depois some-o ao preço original, sem confundir a taxa percentual com um valor monetário fixo. Qual é o novo preço, em reais?",
   "alternativas": [
-   "260",
-   "200",
-   "220",
+   "170",
+   "215",
    "240",
+   "200",
    "230"
   ],
   "correta": 4,
-  "explicacao": "200·(1+15/100)=230.",
+  "explicacao": "O acréscimo é 15% de 200, ou seja, 30; o novo preço é 200+30=230 reais. Subtrair o aumento, somar 15 reais ou manter o preço antigo ignora a base do percentual.",
   "termos": ""
  },
  {
@@ -1572,16 +1572,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um produto de R$ 80,00 sofreu aumento de 25%. Seu novo preço, em reais, é:",
+  "enunciado": "Um equipamento custava R$ 80,00 e sofreu um reajuste de aumento de 25% sobre esse valor inicial. Para atualizar o orçamento, calcule primeiro o acréscimo em reais e depois some-o ao preço original, sem confundir a taxa percentual com um valor monetário fixo. Qual é o novo preço, em reais?",
   "alternativas": [
    "100",
-   "120",
-   "80",
+   "60",
+   "105",
    "110",
-   "90"
+   "80"
   ],
   "correta": 0,
-  "explicacao": "80·(1+25/100)=100.",
+  "explicacao": "O acréscimo é 25% de 80, ou seja, 20; o novo preço é 80+20=100 reais. Subtrair o aumento, somar 25 reais ou manter o preço antigo ignora a base do percentual.",
   "imagem": "imagens/MIL-q45682.png",
   "termos": ""
  },
@@ -1592,16 +1592,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um produto de R$ 150,00 sofreu aumento de 10%. Seu novo preço, em reais, é:",
+  "enunciado": "Um equipamento custava R$ 150,00 e sofreu um reajuste de aumento de 10% sobre esse valor inicial. Para atualizar o orçamento, calcule primeiro o acréscimo em reais e depois some-o ao preço original, sem confundir a taxa percentual com um valor monetário fixo. Qual é o novo preço, em reais?",
   "alternativas": [
-   "175",
-   "155",
+   "135",
+   "160",
    "165",
-   "150",
-   "180"
+   "175",
+   "150"
   ],
   "correta": 2,
-  "explicacao": "150·(1+10/100)=165.",
+  "explicacao": "O acréscimo é 10% de 150, ou seja, 15; o novo preço é 150+15=165 reais. Subtrair o aumento, somar 10 reais ou manter o preço antigo ignora a base do percentual.",
   "termos": ""
  },
  {
@@ -1650,16 +1650,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O limite de (x^2 - 1)/(x - 1) quando x tende a 1 é:",
+  "enunciado": "Ao estudar o comportamento de f(x) = (x^2 - 1)/(x - 1) perto de x = 1, nota-se uma indeterminação do tipo 0/0 na substituição direta. Fatore o numerador como diferença de quadrados, cancele o fator comum válido para x diferente de 1 e então avalie o limite. Qual é esse limite?",
   "alternativas": [
    "2",
-   "12",
-   "19",
+   "4",
+   "1",
    "3",
-   "1"
+   "0"
   ],
   "correta": 0,
-  "explicacao": "x^2-1=(x-1)(x+1); cancelando, resta x+1 -> 2.",
+  "explicacao": "x^2-1=(x-1)(x+1); para x≠1, f(x)=x+1, que tende a 2. Substituir sem fatorar, tomar o denominador isolado ou concluir zero ignora o cancelamento.",
   "termos": ""
  },
  {
@@ -1669,16 +1669,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O limite de (x^2 - 4)/(x - 2) quando x tende a 2 é:",
+  "enunciado": "Ao estudar o comportamento de f(x) = (x^2 - 4)/(x - 2) perto de x = 2, nota-se uma indeterminação do tipo 0/0 na substituição direta. Fatore o numerador como diferença de quadrados, cancele o fator comum válido para x diferente de 2 e então avalie o limite. Qual é esse limite?",
   "alternativas": [
-   "2",
+   "9",
    "4",
-   "3",
+   "2",
    "5",
-   "6"
+   "0"
   ],
   "correta": 1,
-  "explicacao": "x^2-4=(x-2)(x+2); cancelando, resta x+2 -> 4.",
+  "explicacao": "x^2-4=(x-2)(x+2); para x≠2, f(x)=x+2, que tende a 4. Substituir sem fatorar, tomar o denominador isolado ou concluir zero ignora o cancelamento.",
   "termos": ""
  },
  {
@@ -1688,16 +1688,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O limite de (x^2 - 9)/(x - 3) quando x tende a 3 é:",
+  "enunciado": "Ao estudar o comportamento de f(x) = (x^2 - 9)/(x - 3) perto de x = 3, nota-se uma indeterminação do tipo 0/0 na substituição direta. Fatore o numerador como diferença de quadrados, cancele o fator comum válido para x diferente de 3 e então avalie o limite. Qual é esse limite?",
   "alternativas": [
    "6",
-   "9",
-   "7",
+   "16",
    "3",
-   "5"
+   "7",
+   "0"
   ],
   "correta": 0,
-  "explicacao": "x^2-9=(x-3)(x+3); cancelando, resta x+3 -> 6.",
+  "explicacao": "x^2-9=(x-3)(x+3); para x≠3, f(x)=x+3, que tende a 6. Substituir sem fatorar, tomar o denominador isolado ou concluir zero ignora o cancelamento.",
   "imagem": "imagens/MIL-q45688.png",
   "termos": ""
  },
@@ -1746,16 +1746,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Se f(x) = 1x^3 + 0x, então f'(3) vale:",
+  "enunciado": "A posição modelada por f(x) = 1x^3 + 0x tem taxa instantânea dada pela derivada. Derive termo a termo, reduzindo o expoente do termo cúbico e tratando o termo linear corretamente, e avalie o resultado em x = 3. Qual é o valor de f'(3)?",
   "alternativas": [
    "33",
-   "28",
-   "21",
+   "9",
+   "29",
    "27",
-   "26"
+   "23"
   ],
   "correta": 3,
-  "explicacao": "f'(x)=3x^2 + 0; f'(3)=27.",
+  "explicacao": "f'(x)=3x^2+0; em x=3, f'(3)=3·(3)^2+0=27. Avaliar f em vez de f', esquecer o expoente ao derivar ou errar a substituição gera os distratores.",
   "imagem": "imagens/MIL-q45691.png",
   "termos": ""
  },
@@ -1766,16 +1766,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Se f(x) = 2x^3 - 1x, então f'(2) vale:",
+  "enunciado": "A posição modelada por f(x) = 2x^3 - 1x tem taxa instantânea dada pela derivada. Derive termo a termo, reduzindo o expoente do termo cúbico e tratando o termo linear corretamente, e avalie o resultado em x = 2. Qual é o valor de f'(2)?",
   "alternativas": [
-   "25",
+   "14",
    "23",
-   "21",
-   "19",
-   "27"
+   "11",
+   "25",
+   "19"
   ],
   "correta": 1,
-  "explicacao": "f'(x)=6x^2 - 1; f'(2)=23.",
+  "explicacao": "f'(x)=6x^2-1; em x=2, f'(2)=6·(2)^2-1=23. Avaliar f em vez de f', esquecer o expoente ao derivar ou errar a substituição gera os distratores.",
   "termos": ""
  },
  {
@@ -1785,16 +1785,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Se f(x) = 1x^3 + 5x, então f'(-1) vale:",
+  "enunciado": "A posição modelada por f(x) = 1x^3 + 5x tem taxa instantânea dada pela derivada. Derive termo a termo, reduzindo o expoente do termo cúbico e tratando o termo linear corretamente, e avalie o resultado em x = -1. Qual é o valor de f'(-1)?",
   "alternativas": [
-   "7",
-   "9",
-   "6",
+   "-6",
+   "2",
+   "10",
    "8",
-   "10"
+   "4"
   ],
   "correta": 3,
-  "explicacao": "f'(x)=3x^2 + 5; f'(-1)=8.",
+  "explicacao": "f'(x)=3x^2+5; em x=-1, f'(-1)=3·(-1)^2+5=8. Avaliar f em vez de f', esquecer o expoente ao derivar ou errar a substituição gera os distratores.",
   "termos": ""
  },
  {
@@ -1843,16 +1843,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O valor de integral de 0 a 2 de 1x^2 dx é:",
+  "enunciado": "Num cálculo de área acumulada sob a curva y = 1x^2, entre x = 0 e x = 2, deve-se usar o teorema fundamental do cálculo: encontre uma primitiva do integrando, avalie-a nos dois extremos e subtraia na ordem correta. Qual é o valor da integral de 0 a 2 de 1x^2 dx?",
   "alternativas": [
-   "4/3",
-   "5/3",
+   "2",
+   "8",
    "8/3",
    "11/3",
-   "14/3"
+   "5/3"
   ],
   "correta": 2,
-  "explicacao": "Primitiva 1x^3/3; de 0 a 2: 1·2^3/3=8/3.",
+  "explicacao": "Uma primitiva é 1x^3/3; avaliando de 0 a 2, obtém-se 1·2^3/3-0=8/3. Derivar em vez de integrar, omitir a divisão por 3 ou somar extremos produz os distratores.",
   "termos": ""
  },
  {
@@ -1862,16 +1862,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O valor de integral de 0 a 1 de 3x^2 dx é:",
+  "enunciado": "Num cálculo de área acumulada sob a curva y = 3x^2, entre x = 0 e x = 1, deve-se usar o teorema fundamental do cálculo: encontre uma primitiva do integrando, avalie-a nos dois extremos e subtraia na ordem correta. Qual é o valor da integral de 0 a 1 de 3x^2 dx?",
   "alternativas": [
-   "1/2",
+   "3/2",
    "1",
+   "3",
    "2",
-   "0",
-   "3"
+   "4"
   ],
   "correta": 1,
-  "explicacao": "Primitiva 3x^3/3; de 0 a 1: 3·1^3/3=1.",
+  "explicacao": "Uma primitiva é 3x^3/3; avaliando de 0 a 1, obtém-se 3·1^3/3-0=1. Derivar em vez de integrar, omitir a divisão por 3 ou somar extremos produz os distratores.",
   "imagem": "imagens/MIL-q45697.png",
   "termos": ""
  },
@@ -1882,16 +1882,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O valor de integral de 0 a 3 de 2x^2 dx é:",
+  "enunciado": "Num cálculo de área acumulada sob a curva y = 2x^2, entre x = 0 e x = 3, deve-se usar o teorema fundamental do cálculo: encontre uma primitiva do integrando, avalie-a nos dois extremos e subtraia na ordem correta. Qual é o valor da integral de 0 a 3 de 2x^2 dx?",
   "alternativas": [
    "9",
-   "17",
-   "20",
+   "54",
+   "19",
    "18",
-   "19"
+   "20"
   ],
   "correta": 3,
-  "explicacao": "Primitiva 2x^3/3; de 0 a 3: 2·3^3/3=18.",
+  "explicacao": "Uma primitiva é 2x^3/3; avaliando de 0 a 3, obtém-se 2·3^3/3-0=18. Derivar em vez de integrar, omitir a divisão por 3 ou somar extremos produz os distratores.",
   "termos": ""
  },
  {
@@ -1940,7 +1940,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Se f(x) = sen(x) + e^x, então f'(0) vale:",
+  "enunciado": "Um sinal composto é descrito por f(x) = sen(x) + e^x, somando uma oscilação a um crescimento exponencial. Para obter sua taxa instantânea na origem, derive cada parcela com sua regra própria e avalie em x = 0, lembrando os valores de cos(0) e de e^0. Qual é f'(0)?",
   "alternativas": [
    "3",
    "-1",
@@ -1949,7 +1949,7 @@
    "2"
   ],
   "correta": 4,
-  "explicacao": "f'(x)=cos(x)+e^x; f'(0)=1+1=2.",
+  "explicacao": "f'(x)=cos(x)+e^x, logo f'(0)=cos(0)+e^0=1+1=2. Derivar sen como -cos, esquecer uma parcela ou tomar e^0=0 gera os distratores.",
   "termos": ""
  },
  {
@@ -1959,7 +1959,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Se f(x) = cos(x), então f'(pi/2) vale:",
+  "enunciado": "Num movimento oscilatório simplificado, a posição é f(x) = cos(x). A velocidade instantânea correspondente é a derivada dessa função, com atenção ao sinal que surge ao derivar o cosseno. Avalie essa taxa em x = pi/2, usando o valor conhecido de sen(pi/2). Qual é f'(pi/2)?",
   "alternativas": [
    "-2",
    "1",
@@ -1968,7 +1968,7 @@
    "0"
   ],
   "correta": 3,
-  "explicacao": "f'(x)=-sen(x); f'(pi/2)=-1.",
+  "explicacao": "f'(x)=-sen(x); em pi/2, f'(pi/2)=-sen(pi/2)=-1. Esquecer o sinal negativo dá 1, e usar cos(pi/2)=0 confunde função com derivada.",
   "termos": ""
  },
  {
@@ -1978,7 +1978,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Se f(x) = ln(x), com x>0, então f'(2) vale:",
+  "enunciado": "Um modelo de crescimento logarítmico usa f(x) = ln(x), definido para x>0. Sua taxa instantânea em x = 2 deve ser obtida pela derivada do logaritmo natural, sem confundir função e derivada nem inverter a fração resultante. Qual é o valor de f'(2)?",
   "alternativas": [
    "-1/2",
    "1",
@@ -1987,7 +1987,7 @@
    "1/2"
   ],
   "correta": 4,
-  "explicacao": "f'(x)=1/x; f'(2)=1/2.",
+  "explicacao": "Para x>0, f'(x)=1/x; logo f'(2)=1/2. O sinal negativo, o quadrado no denominador ou o recíproco invertido correspondem a regras de outras funções.",
   "imagem": "imagens/MIL-q45703.png",
   "termos": ""
  },
@@ -2036,7 +2036,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O valor de integral de 1 a e de (1/x) dx é:",
+  "enunciado": "Num processo em que a taxa é 1/x, o acúmulo entre x = 1 e x = e é a integral definida correspondente. Use o logaritmo natural como primitiva, avalie nos extremos e lembre que ln(e)=1 e ln(1)=0, sem trocar a ordem da subtração. Qual é o valor da integral de 1 a e de (1/x) dx?",
   "alternativas": [
    "0",
    "2",
@@ -2045,7 +2045,7 @@
    "1"
   ],
   "correta": 4,
-  "explicacao": "Primitiva ln(x); ln(e)-ln(1)=1.",
+  "explicacao": "Uma primitiva de 1/x é ln(x); assim, ln(e)-ln(1)=1-0=1. Responder e ou 1/e confunde extremo com valor acumulado, e zero ignoraria o intervalo.",
   "imagem": "imagens/MIL-q45706.png",
   "termos": ""
  },
@@ -2056,7 +2056,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O limite de sen(x)/x quando x tende a 0 é:",
+  "enunciado": "Ao aproximar pequenos ângulos, estuda-se a razão sen(x)/x quando x se aproxima de 0, situação em que numerador e denominador tendem a zero. Esse é o limite fundamental trigonométrico, válido com x em radianos, e não deve ser resolvido por substituição direta. Qual é o valor desse limite?",
   "alternativas": [
    "não existe",
    "0",
@@ -2065,7 +2065,7 @@
    "1"
   ],
   "correta": 4,
-  "explicacao": "Limite fundamental trigonométrico: sen(x)/x -> 1.",
+  "explicacao": "O limite fundamental trigonométrico afirma que sen(x)/x tende a 1 quando x tende a 0 (x em radianos). A forma 0/0 não significa inexistência nem limite zero.",
   "termos": ""
  },
  {
@@ -2075,7 +2075,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O valor de integral de 0 a pi de sen(x) dx é:",
+  "enunciado": "A área acumulada sob y = sen(x), de x = 0 até x = pi, é calculada por integral definida. Encontre uma primitiva do seno, avalie-a em pi e em 0 e subtraia na ordem extremo superior menos inferior, cuidando dos sinais do cosseno nesses pontos. Qual é o valor da integral de 0 a pi de sen(x) dx?",
   "alternativas": [
    "-2",
    "pi",
@@ -2084,7 +2084,7 @@
    "2"
   ],
   "correta": 4,
-  "explicacao": "Primitiva -cos(x); -cos(pi)+cos(0)=1+1=2.",
+  "explicacao": "Uma primitiva é -cos(x); logo o valor é -cos(pi)-(-cos(0))=1+1=2. Trocar a ordem dos extremos dá -2, e usar cos como primitiva perde o sinal.",
   "termos": ""
  },
  {
@@ -2133,16 +2133,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um móvel em movimento uniforme com velocidade de 12 m/s percorre, em 5 s, uma distância, em metros, de:",
+  "enunciado": "Uma embarcação em trecho retilíneo mantém velocidade constante de 12 m/s durante 5 s, sem acelerar nem frear. Para estimar o avanço nesse intervalo, relacione distância, velocidade e tempo no movimento uniforme, conferindo se as unidades resultam em metros. Qual distância, em metros, ela percorre?",
   "alternativas": [
    "60",
-   "48",
+   "17",
+   "7",
    "72",
-   "55",
-   "65"
+   "55"
   ],
   "correta": 0,
-  "explicacao": "d=v·t=12·5=60 m.",
+  "explicacao": "No movimento uniforme, d=v·t=12·5=60 m. Somar ou subtrair velocidade e tempo mistura grandezas distintas, e somar um termo extra ao produto não tem base física.",
   "termos": ""
  },
  {
@@ -2152,16 +2152,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um móvel em movimento uniforme com velocidade de 20 m/s percorre, em 3 s, uma distância, em metros, de:",
+  "enunciado": "Uma embarcação em trecho retilíneo mantém velocidade constante de 20 m/s durante 3 s, sem acelerar nem frear. Para estimar o avanço nesse intervalo, relacione distância, velocidade e tempo no movimento uniforme, conferindo se as unidades resultam em metros. Qual distância, em metros, ela percorre?",
   "alternativas": [
-   "57",
-   "63",
+   "23",
+   "17",
    "60",
-   "40",
-   "80"
+   "80",
+   "57"
   ],
   "correta": 2,
-  "explicacao": "d=v·t=20·3=60 m.",
+  "explicacao": "No movimento uniforme, d=v·t=20·3=60 m. Somar ou subtrair velocidade e tempo mistura grandezas distintas, e somar um termo extra ao produto não tem base física.",
   "imagem": "imagens/MIL-q45712.png",
   "termos": ""
  },
@@ -2172,16 +2172,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um móvel em movimento uniforme com velocidade de 8 m/s percorre, em 7 s, uma distância, em metros, de:",
+  "enunciado": "Uma embarcação em trecho retilíneo mantém velocidade constante de 8 m/s durante 7 s, sem acelerar nem frear. Para estimar o avanço nesse intervalo, relacione distância, velocidade e tempo no movimento uniforme, conferindo se as unidades resultam em metros. Qual distância, em metros, ela percorre?",
   "alternativas": [
-   "63",
-   "48",
-   "49",
+   "15",
+   "1",
    "64",
+   "49",
    "56"
   ],
   "correta": 4,
-  "explicacao": "d=v·t=8·7=56 m.",
+  "explicacao": "No movimento uniforme, d=v·t=8·7=56 m. Somar ou subtrair velocidade e tempo mistura grandezas distintas, e somar um termo extra ao produto não tem base física.",
   "termos": ""
  },
  {
@@ -2230,16 +2230,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um móvel parte com velocidade 5 m/s e aceleração constante de 2 m/s^2. Após 4 s, sua velocidade, em m/s, é:",
+  "enunciado": "Um veículo parte com velocidade inicial de 5 m/s e mantém aceleração constante de 2 m/s^2 por 4 s, em trajetória retilínea. Determine a velocidade ao fim desse intervalo somando à inicial a variação produzida pela aceleração, com atenção ao sinal de a quando ele indica frenagem. Qual é a velocidade final, em m/s?",
   "alternativas": [
-   "11",
+   "7",
    "13",
-   "9",
+   "5",
    "15",
-   "17"
+   "3"
   ],
   "correta": 1,
-  "explicacao": "v=v0+a·t=5+2·4=13 m/s.",
+  "explicacao": "v=v0+a·t=5+(2)·4=13 m/s. Somar só a aceleração, ignorar a variação ou trocar seu sinal desconsidera o tempo de atuação ou o sentido da frenagem.",
   "termos": ""
  },
  {
@@ -2249,16 +2249,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um móvel parte com velocidade 0 m/s e aceleração constante de 3 m/s^2. Após 6 s, sua velocidade, em m/s, é:",
+  "enunciado": "Um veículo parte com velocidade inicial de 0 m/s e mantém aceleração constante de 3 m/s^2 por 6 s, em trajetória retilínea. Determine a velocidade ao fim desse intervalo somando à inicial a variação produzida pela aceleração, com atenção ao sinal de a quando ele indica frenagem. Qual é a velocidade final, em m/s?",
   "alternativas": [
-   "15",
-   "24",
-   "21",
-   "12",
+   "3",
+   "0",
+   "20",
+   "22",
    "18"
   ],
   "correta": 4,
-  "explicacao": "v=v0+a·t=0+3·6=18 m/s.",
+  "explicacao": "v=v0+a·t=0+(3)·6=18 m/s. Somar só a aceleração, ignorar a variação ou trocar seu sinal desconsidera o tempo de atuação ou o sentido da frenagem.",
   "termos": ""
  },
  {
@@ -2268,16 +2268,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um móvel parte com velocidade 10 m/s e aceleração constante de -2 m/s^2. Após 3 s, sua velocidade, em m/s, é:",
+  "enunciado": "Um veículo parte com velocidade inicial de 10 m/s e mantém aceleração constante de -2 m/s^2 por 3 s, em trajetória retilínea. Determine a velocidade ao fim desse intervalo somando à inicial a variação produzida pela aceleração, com atenção ao sinal de a quando ele indica frenagem. Qual é a velocidade final, em m/s?",
   "alternativas": [
+   "8",
+   "10",
    "6",
-   "7",
-   "1",
    "4",
-   "2"
+   "16"
   ],
   "correta": 3,
-  "explicacao": "v=v0+a·t=10+-2·3=4 m/s.",
+  "explicacao": "v=v0+a·t=10+(-2)·3=4 m/s. Somar só a aceleração, ignorar a variação ou trocar seu sinal desconsidera o tempo de atuação ou o sentido da frenagem.",
   "imagem": "imagens/MIL-q45718.png",
   "termos": ""
  },
@@ -2326,16 +2326,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Abandonado do repouso, um corpo em queda livre (g=10 m/s^2, sem resistência do ar) cai, em 2 s, uma altura, em metros, de:",
+  "enunciado": "Um objeto é abandonado do repouso de uma plataforma e cai em queda livre por 2 s, com g = 10 m/s^2 e resistência do ar desprezível. Calcule a altura percorrida nesse tempo usando a relação quadrática do movimento uniformemente acelerado, e não uma proporcionalidade linear com o tempo. Qual é essa altura, em metros?",
   "alternativas": [
    "20",
-   "15",
-   "25",
    "40",
-   "0"
+   "30",
+   "15",
+   "10"
   ],
   "correta": 0,
-  "explicacao": "h=g·t^2/2=5·2^2=20 m.",
+  "explicacao": "h=g·t^2/2=10·2^2/2=20 m. Usar h=g·t ou h=5t trata a queda como uniforme e ignora que a velocidade cresce durante a queda.",
   "imagem": "imagens/MIL-q45721.png",
   "termos": ""
  },
@@ -2346,16 +2346,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Abandonado do repouso, um corpo em queda livre (g=10 m/s^2, sem resistência do ar) cai, em 3 s, uma altura, em metros, de:",
+  "enunciado": "Um objeto é abandonado do repouso de uma plataforma e cai em queda livre por 3 s, com g = 10 m/s^2 e resistência do ar desprezível. Calcule a altura percorrida nesse tempo usando a relação quadrática do movimento uniformemente acelerado, e não uma proporcionalidade linear com o tempo. Qual é essa altura, em metros?",
   "alternativas": [
-   "40",
+   "90",
    "45",
-   "75",
-   "15",
-   "50"
+   "55",
+   "40",
+   "15"
   ],
   "correta": 1,
-  "explicacao": "h=g·t^2/2=5·3^2=45 m.",
+  "explicacao": "h=g·t^2/2=10·3^2/2=45 m. Usar h=g·t ou h=5t trata a queda como uniforme e ignora que a velocidade cresce durante a queda.",
   "termos": ""
  },
  {
@@ -2365,16 +2365,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Abandonado do repouso, um corpo em queda livre (g=10 m/s^2, sem resistência do ar) cai, em 4 s, uma altura, em metros, de:",
+  "enunciado": "Um objeto é abandonado do repouso de uma plataforma e cai em queda livre por 4 s, com g = 10 m/s^2 e resistência do ar desprezível. Calcule a altura percorrida nesse tempo usando a relação quadrática do movimento uniformemente acelerado, e não uma proporcionalidade linear com o tempo. Qual é essa altura, em metros?",
   "alternativas": [
-   "75",
-   "120",
+   "160",
+   "90",
    "80",
-   "85",
-   "40"
+   "75",
+   "20"
   ],
   "correta": 2,
-  "explicacao": "h=g·t^2/2=5·4^2=80 m.",
+  "explicacao": "h=g·t^2/2=10·4^2/2=80 m. Usar h=g·t ou h=5t trata a queda como uniforme e ignora que a velocidade cresce durante a queda.",
   "termos": ""
  },
  {
@@ -2423,16 +2423,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A força resultante necessária para imprimir aceleração de 3 m/s^2 a um corpo de 4 kg, em newtons, é:",
+  "enunciado": "Para acelerar um equipamento de massa 4 kg com aceleração constante de 3 m/s^2, um sistema de tração deve exercer uma força resultante compatível com a segunda lei de Newton. Determine essa força, distinguindo massa de peso e conferindo a unidade final. Qual é a força resultante, em newtons?",
   "alternativas": [
+   "7",
+   "40",
    "16",
-   "15",
-   "9",
    "12",
-   "8"
+   "9"
   ],
   "correta": 3,
-  "explicacao": "F=m·a=4·3=12 N.",
+  "explicacao": "Pela segunda lei, F=m·a=4·3=12 N. Somar massa e aceleração ou usar o peso (m·g) confunde a aceleração imposta com a gravidade.",
   "termos": ""
  },
  {
@@ -2442,16 +2442,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A força resultante necessária para imprimir aceleração de 2 m/s^2 a um corpo de 10 kg, em newtons, é:",
+  "enunciado": "Para acelerar um equipamento de massa 10 kg com aceleração constante de 2 m/s^2, um sistema de tração deve exercer uma força resultante compatível com a segunda lei de Newton. Determine essa força, distinguindo massa de peso e conferindo a unidade final. Qual é a força resultante, em newtons?",
   "alternativas": [
    "20",
-   "18",
-   "22",
-   "10",
-   "30"
+   "12",
+   "100",
+   "30",
+   "18"
   ],
   "correta": 0,
-  "explicacao": "F=m·a=10·2=20 N.",
+  "explicacao": "Pela segunda lei, F=m·a=10·2=20 N. Somar massa e aceleração ou usar o peso (m·g) confunde a aceleração imposta com a gravidade.",
   "imagem": "imagens/MIL-q45727.png",
   "termos": ""
  },
@@ -2462,16 +2462,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A força resultante necessária para imprimir aceleração de 6 m/s^2 a um corpo de 5 kg, em newtons, é:",
+  "enunciado": "Para acelerar um equipamento de massa 5 kg com aceleração constante de 6 m/s^2, um sistema de tração deve exercer uma força resultante compatível com a segunda lei de Newton. Determine essa força, distinguindo massa de peso e conferindo a unidade final. Qual é a força resultante, em newtons?",
   "alternativas": [
-   "36",
+   "11",
    "30",
-   "25",
+   "50",
    "35",
    "24"
   ],
   "correta": 1,
-  "explicacao": "F=m·a=5·6=30 N.",
+  "explicacao": "Pela segunda lei, F=m·a=5·6=30 N. Somar massa e aceleração ou usar o peso (m·g) confunde a aceleração imposta com a gravidade.",
   "termos": ""
  },
  {
@@ -2520,16 +2520,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A energia cinética de um corpo de 2 kg a 6 m/s, em joules, é:",
+  "enunciado": "Um corpo de massa 2 kg move-se a 6 m/s num trecho horizontal. Para avaliar o trabalho necessário para levá-lo do repouso a essa velocidade, calcule sua energia cinética, lembrando o fator 1/2 e que a velocidade entra ao quadrado. Qual é essa energia, em joules?",
   "alternativas": [
-   "26",
-   "24",
+   "12",
+   "72",
    "36",
-   "48",
+   "26",
    "46"
   ],
   "correta": 2,
-  "explicacao": "Ec=m·v^2/2=2·6^2/2=36 J.",
+  "explicacao": "Ec=m·v^2/2=2·6^2/2=36 J. Omitir o 1/2 dobra o resultado, e usar m·v calcula quantidade de movimento, não energia.",
   "termos": ""
  },
  {
@@ -2539,16 +2539,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A energia cinética de um corpo de 4 kg a 5 m/s, em joules, é:",
+  "enunciado": "Um corpo de massa 4 kg move-se a 5 m/s num trecho horizontal. Para avaliar o trabalho necessário para levá-lo do repouso a essa velocidade, calcule sua energia cinética, lembrando o fator 1/2 e que a velocidade entra ao quadrado. Qual é essa energia, em joules?",
   "alternativas": [
-   "30",
-   "70",
-   "60",
+   "20",
+   "100",
+   "40",
    "50",
-   "40"
+   "60"
   ],
   "correta": 3,
-  "explicacao": "Ec=m·v^2/2=4·5^2/2=50 J.",
+  "explicacao": "Ec=m·v^2/2=4·5^2/2=50 J. Omitir o 1/2 dobra o resultado, e usar m·v calcula quantidade de movimento, não energia.",
   "termos": ""
  },
  {
@@ -2558,16 +2558,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A energia cinética de um corpo de 10 kg a 4 m/s, em joules, é:",
+  "enunciado": "Um corpo de massa 10 kg move-se a 4 m/s num trecho horizontal. Para avaliar o trabalho necessário para levá-lo do repouso a essa velocidade, calcule sua energia cinética, lembrando o fator 1/2 e que a velocidade entra ao quadrado. Qual é essa energia, em joules?",
   "alternativas": [
-   "90",
-   "70",
    "40",
+   "160",
+   "70",
    "80",
-   "120"
+   "90"
   ],
   "correta": 3,
-  "explicacao": "Ec=m·v^2/2=10·4^2/2=80 J.",
+  "explicacao": "Ec=m·v^2/2=10·4^2/2=80 J. Omitir o 1/2 dobra o resultado, e usar m·v calcula quantidade de movimento, não energia.",
   "imagem": "imagens/MIL-q45733.png",
   "termos": ""
  },
@@ -2616,16 +2616,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um corpo cai de 5 m a partir do repouso (g=10 m/s^2, sem atrito). Ao atingir o solo, sua velocidade, em m/s, é:",
+  "enunciado": "Um corpo cai de 5 m a partir do repouso, com g = 10 m/s^2 e sem atrito, convertendo energia potencial gravitacional em energia cinética. Igualando as duas energias (a massa se cancela), determine a velocidade ao atingir o solo. Qual é essa velocidade, em m/s?",
   "alternativas": [
    "10",
+   "5",
    "15",
    "8",
-   "5",
    "12"
   ],
   "correta": 0,
-  "explicacao": "m·g·h=m·v^2/2 => v=sqrt(2·10·5)=10 m/s.",
+  "explicacao": "m·g·h=m·v^2/2 implica v=sqrt(2·g·h)=sqrt(2·10·5)=10 m/s. Responder a própria altura ou somar g ignora a relação quadrática entre energia e velocidade.",
   "imagem": "imagens/MIL-q45736.png",
   "termos": ""
  },
@@ -2636,16 +2636,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um corpo cai de 20 m a partir do repouso (g=10 m/s^2, sem atrito). Ao atingir o solo, sua velocidade, em m/s, é:",
+  "enunciado": "Um corpo cai de 20 m a partir do repouso, com g = 10 m/s^2 e sem atrito, convertendo energia potencial gravitacional em energia cinética. Igualando as duas energias (a massa se cancela), determine a velocidade ao atingir o solo. Qual é essa velocidade, em m/s?",
   "alternativas": [
-   "25",
    "15",
+   "25",
    "20",
    "18",
    "22"
   ],
   "correta": 2,
-  "explicacao": "m·g·h=m·v^2/2 => v=sqrt(2·10·20)=20 m/s.",
+  "explicacao": "m·g·h=m·v^2/2 implica v=sqrt(2·g·h)=sqrt(2·10·20)=20 m/s. Responder a própria altura ou somar g ignora a relação quadrática entre energia e velocidade.",
   "termos": ""
  },
  {
@@ -2655,16 +2655,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um corpo cai de 45 m a partir do repouso (g=10 m/s^2, sem atrito). Ao atingir o solo, sua velocidade, em m/s, é:",
+  "enunciado": "Um corpo cai de 45 m a partir do repouso, com g = 10 m/s^2 e sem atrito, convertendo energia potencial gravitacional em energia cinética. Igualando as duas energias (a massa se cancela), determine a velocidade ao atingir o solo. Qual é essa velocidade, em m/s?",
   "alternativas": [
    "30",
-   "32",
+   "45",
    "35",
-   "25",
-   "28"
+   "28",
+   "32"
   ],
   "correta": 0,
-  "explicacao": "m·g·h=m·v^2/2 => v=sqrt(2·10·45)=30 m/s.",
+  "explicacao": "m·g·h=m·v^2/2 implica v=sqrt(2·g·h)=sqrt(2·10·45)=30 m/s. Responder a própria altura ou somar g ignora a relação quadrática entre energia e velocidade.",
   "termos": ""
  },
  {
@@ -2713,16 +2713,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A quantidade de movimento de um corpo de 3 kg com velocidade de 8 m/s, em kg·m/s, é:",
+  "enunciado": "Numa colisão analisada em laboratório, um corpo de 3 kg desloca-se a 8 m/s antes do impacto. Para aplicar a conservação associada, calcule sua quantidade de movimento, grandeza vetorial cujo módulo é o produto de massa por velocidade. Qual é esse módulo, em kg·m/s?",
   "alternativas": [
-   "16",
+   "11",
    "27",
-   "21",
+   "16",
    "24",
-   "32"
+   "96"
   ],
   "correta": 3,
-  "explicacao": "Q=m·v=3·8=24 kg·m/s.",
+  "explicacao": "Q=m·v=3·8=24 kg·m/s. Somar massa e velocidade mistura unidades, e m·v^2/2 seria energia cinética, outra grandeza.",
   "termos": ""
  },
  {
@@ -2732,16 +2732,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A quantidade de movimento de um corpo de 5 kg com velocidade de 4 m/s, em kg·m/s, é:",
+  "enunciado": "Numa colisão analisada em laboratório, um corpo de 5 kg desloca-se a 4 m/s antes do impacto. Para aplicar a conservação associada, calcule sua quantidade de movimento, grandeza vetorial cujo módulo é o produto de massa por velocidade. Qual é esse módulo, em kg·m/s?",
   "alternativas": [
    "20",
+   "9",
    "25",
    "16",
-   "24",
-   "15"
+   "40"
   ],
   "correta": 0,
-  "explicacao": "Q=m·v=5·4=20 kg·m/s.",
+  "explicacao": "Q=m·v=5·4=20 kg·m/s. Somar massa e velocidade mistura unidades, e m·v^2/2 seria energia cinética, outra grandeza.",
   "imagem": "imagens/MIL-q45742.png",
   "termos": ""
  },
@@ -2752,16 +2752,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A quantidade de movimento de um corpo de 2 kg com velocidade de 15 m/s, em kg·m/s, é:",
+  "enunciado": "Numa colisão analisada em laboratório, um corpo de 2 kg desloca-se a 15 m/s antes do impacto. Para aplicar a conservação associada, calcule sua quantidade de movimento, grandeza vetorial cujo módulo é o produto de massa por velocidade. Qual é esse módulo, em kg·m/s?",
   "alternativas": [
-   "15",
+   "17",
    "30",
-   "28",
-   "45",
-   "32"
+   "32",
+   "15",
+   "225"
   ],
   "correta": 1,
-  "explicacao": "Q=m·v=2·15=30 kg·m/s.",
+  "explicacao": "Q=m·v=2·15=30 kg·m/s. Somar massa e velocidade mistura unidades, e m·v^2/2 seria energia cinética, outra grandeza.",
   "termos": ""
  },
  {
@@ -2810,16 +2810,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um corpo de 2 kg descreve trajetória circular de raio 3 m com velocidade 6 m/s. A força centrípeta, em newtons, vale:",
+  "enunciado": "Um corpo de 2 kg descreve trajetória circular de raio 3 m com velocidade escalar constante de 6 m/s, mantido na curva por uma resultante dirigida ao centro. Calcule essa força centrípeta, lembrando que a velocidade entra ao quadrado e o raio no denominador. Qual é seu valor, em newtons?",
   "alternativas": [
    "12",
-   "21",
-   "27",
+   "72",
+   "26",
    "24",
-   "36"
+   "32"
   ],
   "correta": 3,
-  "explicacao": "Fc=m·v^2/r=2·6^2/3=24 N.",
+  "explicacao": "Fc=m·v^2/r=2·6^2/3=24 N. Usar m·v ou introduzir um fator 1/2 confunde força centrípeta com quantidade de movimento ou energia.",
   "termos": ""
  },
  {
@@ -2829,16 +2829,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um corpo de 1 kg descreve trajetória circular de raio 5 m com velocidade 10 m/s. A força centrípeta, em newtons, vale:",
+  "enunciado": "Um corpo de 1 kg descreve trajetória circular de raio 5 m com velocidade escalar constante de 10 m/s, mantido na curva por uma resultante dirigida ao centro. Calcule essa força centrípeta, lembrando que a velocidade entra ao quadrado e o raio no denominador. Qual é seu valor, em newtons?",
   "alternativas": [
-   "15",
    "10",
-   "30",
-   "25",
+   "100",
+   "21",
+   "28",
    "20"
   ],
   "correta": 4,
-  "explicacao": "Fc=m·v^2/r=1·10^2/5=20 N.",
+  "explicacao": "Fc=m·v^2/r=1·10^2/5=20 N. Usar m·v ou introduzir um fator 1/2 confunde força centrípeta com quantidade de movimento ou energia.",
   "termos": ""
  },
  {
@@ -2848,16 +2848,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um corpo de 4 kg descreve trajetória circular de raio 2 m com velocidade 4 m/s. A força centrípeta, em newtons, vale:",
+  "enunciado": "Um corpo de 4 kg descreve trajetória circular de raio 2 m com velocidade escalar constante de 4 m/s, mantido na curva por uma resultante dirigida ao centro. Calcule essa força centrípeta, lembrando que a velocidade entra ao quadrado e o raio no denominador. Qual é seu valor, em newtons?",
   "alternativas": [
    "16",
-   "30",
-   "34",
-   "48",
+   "64",
+   "36",
+   "40",
    "32"
   ],
   "correta": 4,
-  "explicacao": "Fc=m·v^2/r=4·4^2/2=32 N.",
+  "explicacao": "Fc=m·v^2/r=4·4^2/2=32 N. Usar m·v ou introduzir um fator 1/2 confunde força centrípeta com quantidade de movimento ou energia.",
   "imagem": "imagens/MIL-q45748.png",
   "termos": ""
  },
@@ -2906,16 +2906,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O peso de um corpo de 60 kg num local onde g=10 m/s^2, em newtons, é:",
+  "enunciado": "Um tripulante/equipamento de massa 60 kg está num local onde g = 10 m/s^2. Para dimensionar um cabo de sustentação em repouso, é preciso o peso, isto é, a força gravitacional sobre essa massa, e não a massa expressa em quilogramas. Qual é o peso, em newtons?",
   "alternativas": [
    "600",
-   "660",
+   "60",
    "610",
-   "540",
-   "590"
+   "590",
+   "660"
   ],
   "correta": 0,
-  "explicacao": "P=m·g=60·10=600 N.",
+  "explicacao": "P=m·g=60·10=600 N. Responder 60 confunde massa (kg) com peso (N), e os demais valores erram o produto por g.",
   "imagem": "imagens/MIL-q45751.png",
   "termos": ""
  },
@@ -2926,16 +2926,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O peso de um corpo de 5 kg num local onde g=10 m/s^2, em newtons, é:",
+  "enunciado": "Um tripulante/equipamento de massa 5 kg está num local onde g = 10 m/s^2. Para dimensionar um cabo de sustentação em repouso, é preciso o peso, isto é, a força gravitacional sobre essa massa, e não a massa expressa em quilogramas. Qual é o peso, em newtons?",
   "alternativas": [
-   "45",
+   "5",
    "50",
    "60",
-   "55",
-   "40"
+   "40",
+   "55"
   ],
   "correta": 1,
-  "explicacao": "P=m·g=5·10=50 N.",
+  "explicacao": "P=m·g=5·10=50 N. Responder 5 confunde massa (kg) com peso (N), e os demais valores erram o produto por g.",
   "termos": ""
  },
  {
@@ -2945,16 +2945,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O peso de um corpo de 80 kg num local onde g=10 m/s^2, em newtons, é:",
+  "enunciado": "Um tripulante/equipamento de massa 80 kg está num local onde g = 10 m/s^2. Para dimensionar um cabo de sustentação em repouso, é preciso o peso, isto é, a força gravitacional sobre essa massa, e não a massa expressa em quilogramas. Qual é o peso, em newtons?",
   "alternativas": [
-   "720",
+   "80",
    "800",
    "810",
    "790",
    "880"
   ],
   "correta": 1,
-  "explicacao": "P=m·g=80·10=800 N.",
+  "explicacao": "P=m·g=80·10=800 N. Responder 80 confunde massa (kg) com peso (N), e os demais valores erram o produto por g.",
   "termos": ""
  },
  {
@@ -3003,16 +3003,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A pressão hidrostática a 5 m de profundidade num líquido de densidade 1000 kg/m^3 (g=10 m/s^2), em pascals, é:",
+  "enunciado": "Um sensor submerso está a 5 m de profundidade num líquido de densidade 1000 kg/m^3, com g = 10 m/s^2. Calcule a pressão hidrostática devida apenas à coluna de líquido sobre o sensor, sem somar a pressão atmosférica, pois ela não foi pedida. Qual é essa pressão, em pascals?",
   "alternativas": [
-   "49950",
-   "50050",
-   "50000",
+   "5000",
    "51000",
-   "49000"
+   "50000",
+   "49000",
+   "10000"
   ],
   "correta": 2,
-  "explicacao": "p=rho·g·h=1000·10·5=50000 Pa.",
+  "explicacao": "p=rho·g·h=1000·10·5=50000 Pa. Omitir g ou a profundidade reduz a pressão por um fator inteiro, e somar/subtrair 1000 não corresponde a nenhuma parcela do modelo.",
   "termos": ""
  },
  {
@@ -3022,16 +3022,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A pressão hidrostática a 2 m de profundidade num líquido de densidade 1000 kg/m^3 (g=10 m/s^2), em pascals, é:",
+  "enunciado": "Um sensor submerso está a 2 m de profundidade num líquido de densidade 1000 kg/m^3, com g = 10 m/s^2. Calcule a pressão hidrostática devida apenas à coluna de líquido sobre o sensor, sem somar a pressão atmosférica, pois ela não foi pedida. Qual é essa pressão, em pascals?",
   "alternativas": [
-   "20020",
+   "2000",
    "21000",
    "20000",
    "19000",
-   "19980"
+   "10000"
   ],
   "correta": 2,
-  "explicacao": "p=rho·g·h=1000·10·2=20000 Pa.",
+  "explicacao": "p=rho·g·h=1000·10·2=20000 Pa. Omitir g ou a profundidade reduz a pressão por um fator inteiro, e somar/subtrair 1000 não corresponde a nenhuma parcela do modelo.",
   "imagem": "imagens/MIL-q45757.png",
   "termos": ""
  },
@@ -3042,16 +3042,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A pressão hidrostática a 5 m de profundidade num líquido de densidade 800 kg/m^3 (g=10 m/s^2), em pascals, é:",
+  "enunciado": "Um sensor submerso está a 5 m de profundidade num líquido de densidade 800 kg/m^3, com g = 10 m/s^2. Calcule a pressão hidrostática devida apenas à coluna de líquido sobre o sensor, sem somar a pressão atmosférica, pois ela não foi pedida. Qual é essa pressão, em pascals?",
   "alternativas": [
-   "39950",
-   "39200",
-   "40800",
-   "40050",
+   "4000",
+   "41000",
+   "39000",
+   "8000",
    "40000"
   ],
   "correta": 4,
-  "explicacao": "p=rho·g·h=800·10·5=40000 Pa.",
+  "explicacao": "p=rho·g·h=800·10·5=40000 Pa. Omitir g ou a profundidade reduz a pressão por um fator inteiro, e somar/subtrair 1000 não corresponde a nenhuma parcela do modelo.",
   "termos": ""
  },
  {
@@ -3100,16 +3100,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Uma barra de 10 m, com coeficiente de dilatação linear 2·10^-5 /°C, é aquecida de 50 °C. Sua dilatação, em milímetros, é:",
+  "enunciado": "Uma barra metálica de 10 m, com coeficiente de dilatação linear 2·10^-5 /°C, é aquecida de 50 °C numa estrutura naval. Calcule o aumento de comprimento e converta o resultado de metros para milímetros antes de responder, etapa em que muitos erros de ordem de grandeza ocorrem. Qual é a dilatação, em milímetros?",
   "alternativas": [
-   "11",
-   "10",
    "20",
+   "10",
    "5",
-   "21/2"
+   "11",
+   "13"
   ],
   "correta": 1,
-  "explicacao": "deltaL=L0·alpha·deltaT=10·2·10^-5·50 m = 10 mm.",
+  "explicacao": "ΔL=L0·α·ΔT=10·2·10^-5·50 m = 10 mm após converter (1 m = 1000 mm). Dobrar, tomar metade ou errar a conversão de unidade gera os distratores.",
   "termos": ""
  },
  {
@@ -3119,16 +3119,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Uma barra de 5 m, com coeficiente de dilatação linear 1·10^-5 /°C, é aquecida de 100 °C. Sua dilatação, em milímetros, é:",
+  "enunciado": "Uma barra metálica de 5 m, com coeficiente de dilatação linear 1·10^-5 /°C, é aquecida de 100 °C numa estrutura naval. Calcule o aumento de comprimento e converta o resultado de metros para milímetros antes de responder, etapa em que muitos erros de ordem de grandeza ocorrem. Qual é a dilatação, em milímetros?",
   "alternativas": [
-   "11/2",
    "10",
+   "4",
    "6",
-   "5/2",
+   "8",
    "5"
   ],
   "correta": 4,
-  "explicacao": "deltaL=L0·alpha·deltaT=5·1·10^-5·100 m = 5 mm.",
+  "explicacao": "ΔL=L0·α·ΔT=5·1·10^-5·100 m = 5 mm após converter (1 m = 1000 mm). Dobrar, tomar metade ou errar a conversão de unidade gera os distratores.",
   "termos": ""
  },
  {
@@ -3138,16 +3138,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Uma barra de 20 m, com coeficiente de dilatação linear 3·10^-5 /°C, é aquecida de 10 °C. Sua dilatação, em milímetros, é:",
+  "enunciado": "Uma barra metálica de 20 m, com coeficiente de dilatação linear 3·10^-5 /°C, é aquecida de 10 °C numa estrutura naval. Calcule o aumento de comprimento e converta o resultado de metros para milímetros antes de responder, etapa em que muitos erros de ordem de grandeza ocorrem. Qual é a dilatação, em milímetros?",
   "alternativas": [
-   "13/2",
-   "3",
    "12",
+   "3",
    "7",
+   "9",
    "6"
   ],
   "correta": 4,
-  "explicacao": "deltaL=L0·alpha·deltaT=20·3·10^-5·10 m = 6 mm.",
+  "explicacao": "ΔL=L0·α·ΔT=20·3·10^-5·10 m = 6 mm após converter (1 m = 1000 mm). Dobrar, tomar metade ou errar a conversão de unidade gera os distratores.",
   "imagem": "imagens/MIL-q45763.png",
   "termos": ""
  },
@@ -3196,16 +3196,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O calor necessário para aquecer 200 g de uma substância de calor específico 1 cal/(g·°C) de 30 °C, em calorias, é:",
+  "enunciado": "Para aquecer 200 g de uma substância de calor específico 1 cal/(g·°C) elevando sua temperatura de 30 °C, sem mudança de fase, um aquecedor deve fornecer o calor sensível correspondente. Calcule esse calor multiplicando massa, calor específico e variação de temperatura. Qual é o valor, em calorias?",
   "alternativas": [
    "6300",
    "5700",
-   "6200",
+   "200",
    "6000",
-   "5800"
+   "6500"
   ],
   "correta": 3,
-  "explicacao": "Q=m·c·deltaT=200·1·30=6000 cal.",
+  "explicacao": "Q=m·c·ΔT=200·1·30=6000 cal. Omitir o calor específico ou errar o produto por centenas de calorias não satisfaz a equação do calor sensível.",
   "imagem": "imagens/MIL-q45766.png",
   "termos": ""
  },
@@ -3216,16 +3216,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O calor necessário para aquecer 500 g de uma substância de calor específico 1 cal/(g·°C) de 20 °C, em calorias, é:",
+  "enunciado": "Para aquecer 500 g de uma substância de calor específico 1 cal/(g·°C) elevando sua temperatura de 20 °C, sem mudança de fase, um aquecedor deve fornecer o calor sensível correspondente. Calcule esse calor multiplicando massa, calor específico e variação de temperatura. Qual é o valor, em calorias?",
   "alternativas": [
+   "10300",
+   "9700",
+   "500",
    "10500",
-   "9800",
-   "9500",
-   "10200",
    "10000"
   ],
   "correta": 4,
-  "explicacao": "Q=m·c·deltaT=500·1·20=10000 cal.",
+  "explicacao": "Q=m·c·ΔT=500·1·20=10000 cal. Omitir o calor específico ou errar o produto por centenas de calorias não satisfaz a equação do calor sensível.",
   "termos": ""
  },
  {
@@ -3235,16 +3235,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O calor necessário para aquecer 100 g de uma substância de calor específico 2 cal/(g·°C) de 15 °C, em calorias, é:",
+  "enunciado": "Para aquecer 100 g de uma substância de calor específico 2 cal/(g·°C) elevando sua temperatura de 15 °C, sem mudança de fase, um aquecedor deve fornecer o calor sensível correspondente. Calcule esse calor multiplicando massa, calor específico e variação de temperatura. Qual é o valor, em calorias?",
   "alternativas": [
-   "2900",
-   "3100",
-   "3150",
-   "2850",
+   "3300",
+   "2700",
+   "200",
+   "3500",
    "3000"
   ],
   "correta": 4,
-  "explicacao": "Q=m·c·deltaT=100·2·15=3000 cal.",
+  "explicacao": "Q=m·c·ΔT=100·2·15=3000 cal. Omitir o calor específico ou errar o produto por centenas de calorias não satisfaz a equação do calor sensível.",
   "termos": ""
  },
  {
@@ -3293,16 +3293,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um gás ideal ocupa 2 L a 300 K sob pressão constante. Aquecido até 600 K, seu volume, em litros, passa a:",
+  "enunciado": "Um gás ideal ocupa 2 L a 300 K sob pressão constante e é aquecido até 600 K, podendo expandir-se livremente contra essa pressão. Usando a proporcionalidade entre volume e temperatura absoluta (em kelvin, não em Celsius), determine o novo volume. Qual é ele, em litros?",
   "alternativas": [
-   "5",
-   "4",
    "3",
+   "4",
    "8",
-   "1"
+   "2",
+   "5"
   ],
   "correta": 1,
-  "explicacao": "V1/T1=V2/T2 => V2=2·600/300=4 L.",
+  "explicacao": "A pressão constante, V1/T1=V2/T2, logo V2=2·600/300=4 L. Manter o volume, dobrar o resultado ou somar incrementos sem a razão de temperaturas ignora a lei de Charles.",
   "termos": ""
  },
  {
@@ -3312,16 +3312,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um gás ideal ocupa 3 L a 200 K sob pressão constante. Aquecido até 400 K, seu volume, em litros, passa a:",
+  "enunciado": "Um gás ideal ocupa 3 L a 200 K sob pressão constante e é aquecido até 400 K, podendo expandir-se livremente contra essa pressão. Usando a proporcionalidade entre volume e temperatura absoluta (em kelvin, não em Celsius), determine o novo volume. Qual é ele, em litros?",
   "alternativas": [
-   "5",
+   "4",
    "6",
    "12",
-   "3/2",
+   "3",
    "7"
   ],
   "correta": 1,
-  "explicacao": "V1/T1=V2/T2 => V2=3·400/200=6 L.",
+  "explicacao": "A pressão constante, V1/T1=V2/T2, logo V2=3·400/200=6 L. Manter o volume, dobrar o resultado ou somar incrementos sem a razão de temperaturas ignora a lei de Charles.",
   "imagem": "imagens/MIL-q45772.png",
   "termos": ""
  },
@@ -3332,16 +3332,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um gás ideal ocupa 5 L a 250 K sob pressão constante. Aquecido até 500 K, seu volume, em litros, passa a:",
+  "enunciado": "Um gás ideal ocupa 5 L a 250 K sob pressão constante e é aquecido até 500 K, podendo expandir-se livremente contra essa pressão. Usando a proporcionalidade entre volume e temperatura absoluta (em kelvin, não em Celsius), determine o novo volume. Qual é ele, em litros?",
   "alternativas": [
-   "11",
+   "6",
    "20",
-   "5/2",
-   "9",
+   "5",
+   "11",
    "10"
   ],
   "correta": 4,
-  "explicacao": "V1/T1=V2/T2 => V2=5·500/250=10 L.",
+  "explicacao": "A pressão constante, V1/T1=V2/T2, logo V2=5·500/250=10 L. Manter o volume, dobrar o resultado ou somar incrementos sem a razão de temperaturas ignora a lei de Charles.",
   "termos": ""
  },
  {
@@ -3390,16 +3390,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Uma onda de comprimento de onda 2 m e frequência 50 Hz propaga-se com velocidade, em m/s, de:",
+  "enunciado": "Uma onda periódica tem comprimento de onda de 2 m e frequência de 50 Hz ao se propagar num meio homogêneo. Para prever o tempo de chegada de uma frente de onda, calcule sua velocidade de propagação relacionando comprimento de onda e frequência. Qual é essa velocidade, em m/s?",
   "alternativas": [
+   "52",
+   "50",
    "150",
    "80",
-   "50",
-   "120",
    "100"
   ],
   "correta": 4,
-  "explicacao": "v=lambda·f=2·50=100 m/s.",
+  "explicacao": "v=lambda·f=2·50=100 m/s. Somar as grandezas ou responder só a frequência mistura unidades e não fornece velocidade.",
   "termos": ""
  },
  {
@@ -3409,16 +3409,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Uma onda de comprimento de onda 3 m e frequência 100 Hz propaga-se com velocidade, em m/s, de:",
+  "enunciado": "Uma onda periódica tem comprimento de onda de 3 m e frequência de 100 Hz ao se propagar num meio homogêneo. Para prever o tempo de chegada de uma frente de onda, calcule sua velocidade de propagação relacionando comprimento de onda e frequência. Qual é essa velocidade, em m/s?",
   "alternativas": [
-   "200",
-   "330",
-   "270",
-   "400",
+   "103",
+   "100",
+   "350",
+   "280",
    "300"
   ],
   "correta": 4,
-  "explicacao": "v=lambda·f=3·100=300 m/s.",
+  "explicacao": "v=lambda·f=3·100=300 m/s. Somar as grandezas ou responder só a frequência mistura unidades e não fornece velocidade.",
   "termos": ""
  },
  {
@@ -3428,16 +3428,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Uma onda de comprimento de onda 5 m e frequência 20 Hz propaga-se com velocidade, em m/s, de:",
+  "enunciado": "Uma onda periódica tem comprimento de onda de 5 m e frequência de 20 Hz ao se propagar num meio homogêneo. Para prever o tempo de chegada de uma frente de onda, calcule sua velocidade de propagação relacionando comprimento de onda e frequência. Qual é essa velocidade, em m/s?",
   "alternativas": [
-   "50",
-   "80",
+   "25",
+   "20",
    "150",
-   "120",
+   "80",
    "100"
   ],
   "correta": 4,
-  "explicacao": "v=lambda·f=5·20=100 m/s.",
+  "explicacao": "v=lambda·f=5·20=100 m/s. Somar as grandezas ou responder só a frequência mistura unidades e não fornece velocidade.",
   "imagem": "imagens/MIL-q45778.png",
   "termos": ""
  },
@@ -3486,16 +3486,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Uma lente convergente de distância focal 10 cm forma imagem de um objeto a 30 cm da lente. A distância da imagem à lente, em cm, é:",
+  "enunciado": "Num laboratório de óptica, um técnico monta um anteparo para projetar a imagem de uma seta luminosa. A lente convergente empregada tem distância focal de 10 cm e a seta é colocada a 30 cm dela, sobre o eixo principal. Para que a imagem fique nítida no anteparo, a que distância da lente ele deve ser posicionado, em centímetros?",
   "alternativas": [
-   "20",
-   "10",
-   "30",
-   "15",
-   "31"
+   "20 cm, pois bastaria somar focal e objeto e dividir por dois",
+   "10 cm, exatamente sobre o foco imagem",
+   "30 cm, simétrica à posição do objeto",
+   "15 cm, entre o foco e o ponto antiprincipal",
+   "40 cm, somando distância focal e distância do objeto"
   ],
   "correta": 3,
-  "explicacao": "1/p'=1/10-1/30 => p'=15 cm.",
+  "explicacao": "Pela equação de Gauss, 1/p' = 1/f − 1/p = 1/10 − 1/30 = 2/30, logo p' = 15 cm. Quem marca 10 cm confunde imagem com foco; 30 cm seria o caso p = 2f; 20 e 40 cm resultam de médias/somas sem usar a relação inversa.",
   "imagem": "imagens/MIL-q45781.png",
   "termos": "Óptica geométrica"
  },
@@ -3506,16 +3506,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Uma lente convergente de distância focal 20 cm forma imagem de um objeto a 60 cm da lente. A distância da imagem à lente, em cm, é:",
+  "enunciado": "Durante a calibração de um projetor, uma lente convergente de distância focal igual a 20 cm recebe luz de um objeto situado a 60 cm de seu centro óptico. O técnico sabe que a imagem real se forma do lado oposto e quer prever o ajuste do anteparo antes de ligar o aparelho. Nessas condições, a distância imagem–lente, em centímetros, vale:",
   "alternativas": [
-   "35",
-   "60",
-   "30",
-   "20",
-   "25"
+   "35 cm, média aritmética entre 20 cm e 60 cm corrigida",
+   "60 cm, mesma distância do objeto à lente",
+   "30 cm, obtida pela equação dos pontos conjugados",
+   "20 cm, igual à distância focal da lente",
+   "25 cm, diferença entre objeto e focal dividida por algo"
   ],
   "correta": 2,
-  "explicacao": "1/p'=1/20-1/60 => p'=30 cm.",
+  "explicacao": "1/p' = 1/20 − 1/60 = 2/60, portanto p' = 30 cm. A média (35/40) e a igualdade com p ou f ignoram que a relação é entre inversos; 25 cm não satisfaz Gauss.",
   "termos": "Óptica geométrica"
  },
  {
@@ -3525,16 +3525,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Uma lente convergente de distância focal 15 cm forma imagem de um objeto a 30 cm da lente. A distância da imagem à lente, em cm, é:",
+  "enunciado": "Um estudante testa uma lupa de bancada tratada como lente convergente de focal 15 cm. Ele posiciona uma moeda a 30 cm da lente — isto é, no dobro da focal — e desloca uma tela até obter imagem real, invertida e do mesmo tamanho do objeto. A posição correta da tela, medida a partir da lente e em centímetros, é:",
   "alternativas": [
-   "46",
-   "30",
-   "15",
-   "35",
-   "25"
+   "46 cm, além do ponto antiprincipal imagem",
+   "30 cm, também no dobro da distância focal",
+   "15 cm, sobre o foco imagem",
+   "35 cm, um pouco além do antiprincipal",
+   "25 cm, entre o foco e o antiprincipal"
   ],
   "correta": 1,
-  "explicacao": "1/p'=1/15-1/30 => p'=30 cm.",
+  "explicacao": "Com p = 30 cm e f = 15 cm, 1/p' = 1/15 − 1/30 = 1/30, logo p' = 30 cm e a ampliação é −1. Colocar a tela no foco (15 cm) ou entre foco e antiprincipal corresponde a objeto mais afastado; 35 e 46 cm não fecham a equação.",
   "termos": "Óptica geométrica"
  },
  {
@@ -3583,16 +3583,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um resistor de 10 ohms é percorrido por corrente de 2 A. A tensão entre seus terminais, em volts, é:",
+  "enunciado": "Num circuito de treinamento, um resistor ôhmico de 10 Ω é ligado a uma fonte regulável. O amperímetro em série indica corrente estável de 2 A e o instrutor pede que, antes de conferir no voltímetro, o aluno preveja a queda de tensão nos terminais do resistor, desprezando a resistência dos fios. O valor previsto, em volts, é:",
   "alternativas": [
-   "22",
-   "30",
-   "20",
-   "18",
-   "10"
+   "22 V, somando resistência e corrente com um acréscimo",
+   "30 V, somando 10 e 2 e multiplicando por um fator",
+   "20 V, produto da resistência pela corrente",
+   "18 V, diferença entre o produto e a corrente",
+   "10 V, igual numericamente à resistência"
   ],
   "correta": 2,
-  "explicacao": "U=R·I=10·2=20 V.",
+  "explicacao": "Pela lei de Ohm, U = R·I = 10·2 = 20 V. Somar grandezas de unidades distintas (22, 30) ou repetir R (10) não tem sentido físico; 18 V seria subtrair a corrente do produto.",
   "termos": ""
  },
  {
@@ -3602,16 +3602,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um resistor de 5 ohms é percorrido por corrente de 4 A. A tensão entre seus terminais, em volts, é:",
+  "enunciado": "No painel de testes de uma embarcação, um resistor de 5 Ω, usado como carga de ensaio, é percorrido por corrente contínua de 4 A. O eletricista precisa registrar a tensão entre os terminais desse resistor para comparar com a leitura do multímetro e detectar mau contato. Desprezando perdas nos cabos, essa tensão, em volts, é:",
   "alternativas": [
-   "15",
-   "20",
-   "25",
-   "24",
-   "16"
+   "15 V, produto de 5 por 3 A",
+   "20 V, produto da resistência pela corrente medida",
+   "25 V, como se a corrente fosse de 5 A",
+   "24 V, somando resistência e corrente ao produto",
+   "16 V, quadrado da corrente"
   ],
   "correta": 1,
-  "explicacao": "U=R·I=5·4=20 V.",
+  "explicacao": "U = R·I = 5·4 = 20 V. Os demais valores trocam a corrente (3 A ou 5 A), somam parcelas indevidas ou usam I², que só aparece em P = R·I², não na tensão.",
   "imagem": "imagens/MIL-q45787.png",
   "termos": ""
  },
@@ -3622,16 +3622,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um resistor de 20 ohms é percorrido por corrente de 3 A. A tensão entre seus terminais, em volts, é:",
+  "enunciado": "Um aquecedor resistivo simplificado é modelado por um resistor de 20 Ω percorrido por 3 A em regime permanente. Antes de dimensionar o disjuntor do ramal, o projetista calcula a tensão aplicada ao elemento a partir apenas desses dois dados, supondo comportamento ôhmico. A tensão obtida, em volts, corresponde a:",
   "alternativas": [
-   "60",
-   "57",
-   "63",
-   "40",
-   "80"
+   "60 V, pelo produto entre resistência e corrente",
+   "57 V, descontando a corrente do produto",
+   "63 V, acrescentando a corrente ao produto",
+   "40 V, dobro da resistência",
+   "80 V, como se a corrente fosse de 4 A"
   ],
   "correta": 0,
-  "explicacao": "U=R·I=20·3=60 V.",
+  "explicacao": "U = R·I = 20·3 = 60 V. Descontar ou somar 3 ao produto mistura unidades; 40 V ignora a corrente e 80 V supõe 4 A, valor diferente do medido.",
   "termos": ""
  },
  {
@@ -3680,16 +3680,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um aparelho ligado a 110 V consome corrente de 2 A. Sua potência, em watts, é:",
+  "enunciado": "Uma bomba auxiliar ligada à rede de 110 V consome, em funcionamento normal, corrente de 2 A. O responsável pela manutenção quer estimar a potência elétrica absorvida para, depois, calcular o consumo em duas horas de uso contínuo. Na primeira etapa, a potência instantânea do aparelho, em watts, é:",
   "alternativas": [
-   "110",
-   "240",
-   "330",
-   "200",
-   "220"
+   "110 W, igual apenas à tensão da rede",
+   "240 W, com arredondamento indevido da corrente",
+   "330 W, como se a corrente fosse de 3 A",
+   "200 W, produto aproximado sem considerar os 10 V",
+   "220 W, produto da tensão pela corrente"
   ],
   "correta": 4,
-  "explicacao": "P=U·I=110·2=220 W.",
+  "explicacao": "P = U·I = 110·2 = 220 W (e, na etapa seguinte, 0,44 kWh em 2 h). Marcar 110 W confunde tensão com potência; 200 W despreza parte da tensão; 240 e 330 W alteram a corrente dada.",
   "termos": ""
  },
  {
@@ -3699,16 +3699,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um aparelho ligado a 220 V consome corrente de 5 A. Sua potência, em watts, é:",
+  "enunciado": "Num galpão, um equipamento alimentado em 220 V drena corrente de 5 A quando opera em carga plena. Para verificar se o circuito suporta outro aparelho idêntico, o técnico primeiro determina a potência elétrica de uma unidade, supondo fator de potência unitário. Essa potência, em watts, vale:",
   "alternativas": [
-   "1100",
-   "1050",
-   "1320",
-   "1150",
-   "880"
+   "1 100 W, produto da tensão pela corrente",
+   "1 050 W, desconto arbitrário sobre o produto",
+   "1 320 W, como se a corrente fosse de 6 A",
+   "1 150 W, acréscimo arbitrário ao produto",
+   "880 W, como se a corrente fosse de 4 A"
   ],
   "correta": 0,
-  "explicacao": "P=U·I=220·5=1100 W.",
+  "explicacao": "P = U·I = 220·5 = 1 100 W. Os distratores trocam a corrente para 4 A ou 6 A, ou somam/subtraem parcelas sem base; potência não é tensão nem corrente isoladas.",
   "termos": ""
  },
  {
@@ -3718,16 +3718,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Um aparelho ligado a 12 V consome corrente de 3 A. Sua potência, em watts, é:",
+  "enunciado": "Um rádio de bordo é alimentado por bateria de 12 V e, ao transmitir, consome corrente de 3 A. O operador quer saber a potência elétrica solicitada da bateria nesse instante para estimar a autonomia, admitindo tensão constante durante a transmissão. A potência calculada, em watts, é:",
   "alternativas": [
-   "6",
-   "24",
-   "66",
-   "48",
-   "36"
+   "6 W, metade do produto correto",
+   "24 W, como se a corrente fosse de 2 A",
+   "66 W, soma indevida de tensão e corrente ampliada",
+   "48 W, como se a corrente fosse de 4 A",
+   "36 W, produto da tensão pela corrente"
   ],
   "correta": 4,
-  "explicacao": "P=U·I=12·3=36 W.",
+  "explicacao": "P = U·I = 12·3 = 36 W. Metade do valor (6/24 W) ou corrente trocada (48 W) não correspondem aos dados; 66 W não resulta de nenhuma operação física válida aqui.",
   "imagem": "imagens/MIL-q45793.png",
   "termos": ""
  },
@@ -3776,16 +3776,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Uma carga de 2·10^-6 C num campo elétrico uniforme de 500 N/C sofre força, em newtons, de:",
+  "enunciado": "Uma partícula de carga 2·10^-6 C é colocada, em repouso, numa região de campo elétrico uniforme de intensidade 500 N/C, como mostra o esquema. Desprezando o peso da partícula, o módulo da força elétrica que passa a acelerá-la na direção do campo, expresso em newtons, é igual a:",
   "alternativas": [
-   "1100·10^-6",
-   "100·10^-6",
-   "1000·10^-6",
-   "10000·10^-6",
-   "1000·10^-3"
+   "1 100·10^-6 N, com acréscimo indevido ao produto",
+   "100·10^-6 N, dez vezes menor que o produto",
+   "1 000·10^-6 N, produto da carga pelo campo",
+   "10 000·10^-6 N, dez vezes maior que o produto",
+   "1 000·10^-3 N, erro de três ordens de grandeza"
   ],
   "correta": 2,
-  "explicacao": "F=q·E=2·10^-6·500=1000·10^-6 N.",
+  "explicacao": "F = q·E = 2·10^-6 · 500 = 1 000·10^-6 N = 10^-3 N. Os demais erram a potência de dez ao multiplicar 2 por 500 ou acrescentam parcela estranha ao produto.",
   "imagem": "imagens/MIL-q45796.png",
   "termos": ""
  },
@@ -3796,16 +3796,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Uma carga de 5·10^-6 C num campo elétrico uniforme de 200 N/C sofre força, em newtons, de:",
+  "enunciado": "Num experimento de eletrostática, uma esfera carregada com 5·10^-6 C fica suspensa numa região onde o campo elétrico uniforme vale 200 N/C. Para comparar com a força peso e decidir se a esfera sobe ou desce, calcula-se primeiro apenas o módulo da força elétrica sobre ela, em newtons. Esse módulo é:",
   "alternativas": [
-   "100·10^-6",
-   "1100·10^-6",
-   "10000·10^-6",
-   "1000·10^-6",
-   "1000·10^-3"
+   "100·10^-6 N, produto com um zero a menos",
+   "1 100·10^-6 N, soma indevida ao produto",
+   "10 000·10^-6 N, produto com um zero a mais",
+   "1 000·10^-6 N, produto da carga pelo campo",
+   "1 000·10^-3 N, mil vezes o valor correto"
   ],
   "correta": 3,
-  "explicacao": "F=q·E=5·10^-6·200=1000·10^-6 N.",
+  "explicacao": "F = q·E = 5·10^-6 · 200 = 1 000·10^-6 N. Errar a contagem de zeros gera 100, 10 000 ou 1 000·10^-3; somar 100 ao produto não tem justificativa.",
   "termos": ""
  },
  {
@@ -3815,16 +3815,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Uma carga de 4·10^-6 C num campo elétrico uniforme de 250 N/C sofre força, em newtons, de:",
+  "enunciado": "Uma carga puntiforme de 4·10^-6 C atravessa uma região de campo elétrico uniforme de 250 N/C, perpendicular às placas que o produzem. Admitindo que só a força elétrica atua sobre ela, o módulo dessa força — etapa inicial para depois obter a aceleração —, em newtons, corresponde a:",
   "alternativas": [
-   "1000·10^-3",
-   "1100·10^-6",
-   "100·10^-6",
-   "1000·10^-6",
-   "10000·10^-6"
+   "1 000·10^-3 N, mil vezes maior que o produto",
+   "1 100·10^-6 N, produto acrescido de parcela estranha",
+   "100·10^-6 N, dez vezes menor que o produto",
+   "1 000·10^-6 N, produto da carga pela intensidade do campo",
+   "10 000·10^-6 N, dez vezes maior que o produto"
   ],
   "correta": 3,
-  "explicacao": "F=q·E=4·10^-6·250=1000·10^-6 N.",
+  "explicacao": "F = q·E = 4·10^-6 · 250 = 1 000·10^-6 N = 10^-3 N. As outras alternativas deslocam a potência de dez ou alteram o produto 4·250 = 1 000.",
   "termos": ""
  },
  {
@@ -3873,16 +3873,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Leia: 'O navio partiu ao amanhecer, mas a tripulação só percebeu a calmaria horas depois, quando as velas já pendiam sem vento.' Segundo o texto, a calmaria foi percebida:",
+  "enunciado": "Leia o trecho: “O navio partiu ao amanhecer, mas a tripulação só percebeu a calmaria horas depois, quando as velas já pendiam sem vento e o mar parecia um espelho.” Considere a relação entre o marcador temporal e o conectivo adversativo. Segundo o texto, a percepção da calmaria ocorreu:",
   "alternativas": [
-   "horas após a partida",
-   "durante a noite anterior",
-   "ao chegar ao destino",
-   "no momento da partida",
-   "antes do amanhecer"
+   "horas após a partida, já com as velas sem vento",
+   "durante a noite anterior à partida do navio",
+   "apenas ao chegar ao destino da viagem",
+   "no exato momento em que o navio partiu",
+   "antes do amanhecer, ainda no porto"
   ],
   "correta": 0,
-  "explicacao": "O texto diz 'só percebeu a calmaria horas depois'.",
+  "explicacao": "O “só percebeu... horas depois” situa a percepção após a partida, reforçado pelas velas pendendo. As demais antecipam o fato (noite anterior, antes do amanhecer, na partida) ou o deslocam para a chegada, sem apoio no trecho.",
   "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
@@ -3892,16 +3892,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Leia: 'Embora estudasse pouco, Marta foi aprovada; já o irmão, que passava as noites nos livros, não obteve a nota mínima.' O texto sugere que:",
+  "enunciado": "Leia: “Embora estudasse pouco, Marta foi aprovada; já o irmão, que passava as noites nos livros, não obteve a nota mínima.” O contraste construído pela concessão e pelo “já” permite inferir, sem extrapolar o texto, que:",
   "alternativas": [
-   "Marta não fez a prova",
-   "Marta estudava mais que o irmão",
-   "ambos foram reprovados",
-   "o irmão foi aprovado com nota mínima",
+   "Marta sequer compareceu à prova aplicada",
+   "Marta dedicava mais horas ao estudo que o irmão",
+   "ambos os irmãos foram reprovados no exame",
+   "o irmão foi aprovado exatamente com a nota mínima",
    "o tempo de estudo, sozinho, não garantiu a aprovação do irmão"
   ],
   "correta": 4,
-  "explicacao": "Contraste entre pouco estudo/aprovação e muito estudo/reprovação.",
+  "explicacao": "Há oposição entre pouco estudo/aprovação e muito estudo/reprovação; logo, horas de estudo, isoladamente, não asseguraram o resultado do irmão. As demais invertem os fatos ou negam a aprovação de Marta.",
   "imagem": "imagens/MIL-q45802.png",
   "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
@@ -3912,16 +3912,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Leia: 'A biblioteca ampliará o horário justamente nos meses de prova, quando a procura dobra.' A ampliação ocorrerá:",
+  "enunciado": "Leia o aviso: “A biblioteca ampliará o horário justamente nos meses de prova, quando a procura por salas e livros dobra e as filas se formam já na abertura.” Ao relacionar a medida à causa apresentada, conclui-se que a ampliação do horário ocorrerá:",
   "alternativas": [
-   "apenas aos domingos",
-   "nos meses de prova",
-   "durante as férias",
-   "quando a procura cair",
-   "no início do ano"
+   "apenas aos domingos, dia de menor movimento",
+   "nos meses de prova, período de maior procura",
+   "durante as férias, para compensar a ociosidade",
+   "quando a procura cair abaixo do normal",
+   "no início do ano, antes das aulas começarem"
   ],
   "correta": 1,
-  "explicacao": "Está explícito: 'nos meses de prova'.",
+  "explicacao": "O aviso fixa o período (“nos meses de prova”) e a razão (procura dobrada). Domingos, férias, queda da procura e início do ano contradizem ou não aparecem no texto.",
   "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Portuguesa Reading comprehension"
  },
  {
@@ -3970,16 +3970,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'O candidato apresentou um argumento sólido', 'sólido' significa:",
+  "enunciado": "Num relatório, lê-se: “O candidato apresentou um argumento sólido, apoiado em dados verificáveis e sem contradições internas.” Considerando o contexto — e não o sentido físico da palavra —, o adjetivo “sólido” equivale a:",
   "alternativas": [
-   "líquido",
-   "frágil",
-   "antigo",
-   "consistente",
-   "curto"
+   "líquido, por oposição ao estado da matéria",
+   "frágil, fácil de ser refutado pelos examinadores",
+   "antigo, formulado há muito tempo",
+   "consistente, bem fundamentado e coerente",
+   "curto, de poucas palavras e rápida leitura"
   ],
   "correta": 3,
-  "explicacao": "Argumento sólido = consistente, bem fundamentado.",
+  "explicacao": "Aplicado a argumento, “sólido” é figurado: consistente. Frágil é o oposto; líquido remete ao sentido literal; antigo e curto tratam de tempo/extensão, não de fundamentação.",
   "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
@@ -3989,16 +3989,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "O antônimo de 'efêmero' é:",
+  "enunciado": "Em textos de divulgação científica, fenômenos “efêmeros” são aqueles que duram pouco, como certas partículas ou modas passageiras. Mantendo o mesmo registro e pensando na relação de oposição semântica, o antônimo adequado de “efêmero” é:",
   "alternativas": [
-   "fugaz",
-   "passageiro",
-   "breve",
-   "instável",
-   "duradouro"
+   "fugaz, que escapa rapidamente",
+   "passageiro, de curta duração",
+   "breve, que termina logo",
+   "instável, sujeito a mudanças",
+   "duradouro, que permanece por longo tempo"
   ],
   "correta": 4,
-  "explicacao": "Efêmero = passageiro; antônimo: duradouro.",
+  "explicacao": "Efêmero significa passageiro; fugaz, passageiro e breve são sinônimos, não antônimos. Instável é vizinho semântico, mas o oposto quanto à duração é duradouro.",
   "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
@@ -4008,7 +4008,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Em 'A notícia se espalhou rapidamente pela cidade', 'se espalhou' equivale a:",
+  "enunciado": "Leia: “A notícia se espalhou rapidamente pela cidade e, antes do meio-dia, já era comentada nas feiras e nos pontos de ônibus.” No contexto, a expressão “se espalhou”, referida à notícia, pode ser substituída, sem mudança de sentido, por:",
   "alternativas": [
    "se propagou",
    "se repetiu em segredo",
@@ -4017,7 +4017,7 @@
    "se apagou"
   ],
   "correta": 0,
-  "explicacao": "Espalhar-se = propagar-se.",
+  "explicacao": "Notícia que se espalha se propaga entre as pessoas. Esconder-se e apagar-se indicam o contrário; confirmar-se trata de veracidade; repetir-se em segredo nega a difusão pública descrita.",
   "imagem": "imagens/MIL-q45808.png",
   "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
@@ -4066,16 +4066,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'O mar estava calmo naquela manhã', a palavra 'calmo' é:",
+  "enunciado": "Considere a frase do diário de bordo: “O mar estava calmo naquela manhã, sem ondas que balançassem o casco.” Analisando a função da palavra destacada em relação ao substantivo que ela caracteriza, conclui-se que “calmo” é:",
   "alternativas": [
-   "substantivo",
-   "verbo",
-   "preposição",
-   "advérbio",
-   "adjetivo"
+   "substantivo, pois nomeia um estado do mar",
+   "verbo, pois indica a ação de acalmar-se",
+   "preposição, pois liga “mar” a “manhã”",
+   "advérbio, pois modifica o verbo “estava”",
+   "adjetivo, pois qualifica o substantivo “mar”"
   ],
   "correta": 4,
-  "explicacao": "Qualifica o substantivo 'mar'.",
+  "explicacao": "“Calmo” atribui qualidade a “mar”: adjetivo (predicativo do sujeito). Não nomeia, não expressa ação, não liga termos como preposição nem modifica o verbo como advérbio.",
   "imagem": "imagens/MIL-q45811.png",
   "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
@@ -4086,16 +4086,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'Ela chegou cedo ao quartel', a palavra 'cedo' é:",
+  "enunciado": "Na frase “Ela chegou cedo ao quartel, antes mesmo da formatura das seis”, a palavra “cedo” não caracteriza um substantivo, mas circunstancia a ação verbal. Por essa função sintático-semântica, “cedo” classifica-se como:",
   "alternativas": [
-   "artigo",
-   "pronome",
-   "adjetivo",
-   "conjunção",
-   "advérbio"
+   "artigo, por acompanhar um substantivo subentendido",
+   "pronome, por substituir o nome da pessoa",
+   "adjetivo, por qualificar quem chegou",
+   "conjunção, por ligar duas orações",
+   "advérbio, por indicar circunstância de tempo do verbo"
   ],
   "correta": 4,
-  "explicacao": "Modifica o verbo 'chegou', indicando tempo.",
+  "explicacao": "“Cedo” modifica “chegou”, indicando quando: advérbio de tempo. Adjetivo qualificaria um substantivo; as demais classes têm funções (determinar, substituir, ligar) ausentes aqui.",
   "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
@@ -4105,16 +4105,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'Nós estudaremos amanhã', a palavra 'nós' é:",
+  "enunciado": "Leia: “Nós estudaremos amanhã, no primeiro horário, o capítulo de navegação.” A palavra inicial retoma os falantes, funciona como sujeito e varia em pessoa e número conforme o verbo. Essa palavra, “nós”, é classificada como:",
   "alternativas": [
-   "preposição",
-   "advérbio",
-   "interjeição",
-   "substantivo",
-   "pronome pessoal"
+   "preposição, por introduzir o adjunto de tempo",
+   "advérbio, por circunstanciar o estudo",
+   "interjeição, por expressar emoção dos falantes",
+   "substantivo, por nomear o grupo de alunos",
+   "pronome pessoal, de primeira pessoa do plural"
   ],
   "correta": 4,
-  "explicacao": "Pronome pessoal do caso reto, 1ª pessoa do plural.",
+  "explicacao": "“Nós” é pronome pessoal do caso reto (1ª pessoa do plural), sujeito de “estudaremos”. Não liga termos, não circunstancia, não exprime emoção nem nomeia como substantivo.",
   "termos": "Língua Portuguesa Morfologia e classes de palavras"
  },
  {
@@ -4163,16 +4163,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'Os alunos entregaram as provas ao professor', o sujeito é:",
+  "enunciado": "Na frase “Os alunos entregaram as provas ao professor antes do sinal”, há três grupos nominais em torno do verbo. Perguntando “quem entregou?”, “o que foi entregue?” e “a quem?”, identifica-se corretamente que o sujeito da oração é:",
   "alternativas": [
-   "o professor",
-   "as provas",
-   "Os alunos",
-   "entregaram",
-   "ao professor"
+   "o professor, destinatário das provas",
+   "as provas, objeto entregue pelos alunos",
+   "Os alunos, agentes da ação de entregar",
+   "entregaram, núcleo verbal da oração",
+   "ao professor, termo introduzido por preposição"
   ],
   "correta": 2,
-  "explicacao": "Quem entregou: os alunos.",
+  "explicacao": "Quem entregou foram “os alunos”: sujeito. “As provas” é objeto direto e “ao professor”, objeto indireto; “entregaram” é o verbo, não um termo nominal.",
   "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
@@ -4182,16 +4182,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'O diretor elogiou o aluno dedicado', o objeto direto é:",
+  "enunciado": "Considere: “O diretor elogiou o aluno dedicado diante de toda a turma.” O verbo “elogiar” é transitivo direto e seu complemento não vem introduzido por preposição. Nessas condições, o objeto direto da oração é o termo:",
   "alternativas": [
    "o aluno dedicado",
    "O diretor",
    "elogiou",
-   "dedicado",
+   "dedicado, isoladamente",
    "o diretor elogiou"
   ],
   "correta": 0,
-  "explicacao": "Quem foi elogiado, sem preposição: o aluno dedicado.",
+  "explicacao": "Elogiou quem? “O aluno dedicado”, sem preposição: objeto direto (com núcleo “aluno” e adjunto “dedicado”). “O diretor” é sujeito e “elogiou”, o verbo.",
   "imagem": "imagens/MIL-q45817.png",
   "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
@@ -4202,16 +4202,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'Precisamos de ajuda imediata', o termo 'de ajuda imediata' é:",
+  "enunciado": "Na frase “Precisamos de ajuda imediata para concluir o relatório ainda hoje”, o verbo “precisar”, nesse sentido, exige complemento introduzido pela preposição “de”. Por isso, o termo “de ajuda imediata” exerce a função de:",
   "alternativas": [
-   "objeto direto",
-   "vocativo",
-   "objeto indireto",
-   "sujeito",
-   "adjunto adverbial"
+   "objeto direto, por completar o verbo sem preposição",
+   "vocativo, por chamar o interlocutor",
+   "objeto indireto, por vir regido pela preposição exigida",
+   "sujeito, por praticar a ação de precisar",
+   "adjunto adverbial, por indicar circunstância"
   ],
   "correta": 2,
-  "explicacao": "Verbo precisar exige preposição 'de': objeto indireto.",
+  "explicacao": "Complemento verbal preposicionado exigido pela regência é objeto indireto. Não é sujeito (quem precisa é “nós”, implícito), nem vocativo, nem circunstância adverbial; objeto direto dispensaria a preposição.",
   "termos": "Língua Portuguesa Sintaxe da oração e do período"
  },
  {
@@ -4260,7 +4260,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a frase com concordância verbal correta:",
+  "enunciado": "Num comunicado oficial, a frase precisa concordar o verbo e o predicativo com o sujeito posposto “novas medidas”, no plural. Assinale a redação que mantém essa concordância sem criar sujeito indeterminado:",
   "alternativas": [
    "Fazem-se necessário novas medidas.",
    "Fazem-se necessárias novas medidas.",
@@ -4269,7 +4269,7 @@
    "Faz-se necessárias novas medidas."
   ],
   "correta": 1,
-  "explicacao": "Sujeito 'novas medidas' (plural) concorda com 'fazem-se necessárias'.",
+  "explicacao": "Com “se” apassivador, o sujeito é “novas medidas” (plural): “fazem-se necessárias”. As demais misturam singular e plural no verbo ou no predicativo.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -4279,7 +4279,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a frase correta quanto ao verbo haver:",
+  "enunciado": "Ao redigir o relatório da seleção, o secretário hesitou entre “havia” e “haviam” para indicar existência de candidatos na sala. Considerando que o verbo “haver”, nesse sentido, é impessoal, a frase correta é:",
   "alternativas": [
    "Haviam muitos candidato na sala.",
    "Havia muitos candidatos na sala.",
@@ -4288,7 +4288,7 @@
    "Haviam muitos candidatos na sala."
   ],
   "correta": 1,
-  "explicacao": "Haver impessoal (=existir) fica na 3ª pessoa do singular.",
+  "explicacao": "Haver impessoal (= existir) fica na 3ª pessoa do singular: “havia muitos candidatos”. “Haviam” concorda indevidamente com o objeto e “candidato” no singular quebra a concordância nominal.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -4298,7 +4298,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a frase correta quanto ao sujeito coletivo:",
+  "enunciado": "Numa ata, registrou-se a presença dos estudantes usando o coletivo partitivo “a maioria dos alunos”. Mantendo a concordância com o núcleo singular “maioria” e o tempo passado indicado pelo contexto, a frase correta é:",
   "alternativas": [
    "A maioria dos alunos compareceram à aula.",
    "A maioria dos alunos compareceram às aula.",
@@ -4307,7 +4307,7 @@
    "A maioria dos alunos compareceu à aula."
   ],
   "correta": 4,
-  "explicacao": "Núcleo 'maioria' (singular) admite o verbo no singular.",
+  "explicacao": "O núcleo “maioria” (singular) admite verbo no singular: “compareceu”. As demais erram número do verbo, do substantivo (“aluno”, “aula/aulas”) ou o tempo verbal diante de “ontem”.",
   "imagem": "imagens/MIL-q45823.png",
   "termos": "Língua Portuguesa"
  },
@@ -4356,16 +4356,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a frase em que o uso da crase está correto:",
+  "enunciado": "A crase resulta da fusão da preposição “a” com o artigo definido feminino “a”. Aplicando esse critério — e lembrando que não há crase antes de pronome pessoal, palavra masculina ou artigo indefinido —, assinale a frase correta:",
   "alternativas": [
-   "Ele chegou à uma hora qualquer sem artigo definido.",
-   "Fomos à praia no domingo.",
-   "Vou à trabalho amanhã.",
-   "Fomos à pé até lá.",
-   "Entreguei o livro à ele."
+   "Ele chegou à uma hora qualquer, sem hora marcada.",
+   "Fomos à praia no domingo, logo pela manhã.",
+   "Vou à trabalho amanhã, bem cedo.",
+   "Fomos à pé até o cais, sem pressa.",
+   "Entreguei o livro à ele, na portaria."
   ],
   "correta": 1,
-  "explicacao": "Ir a + a praia (artigo) = à praia. Antes de pronome e de palavra masculina não há crase.",
+  "explicacao": "“Ir a” + “a praia” = “à praia”. Antes de “uma” (indefinido), “trabalho” e “pé” (masculinos) e “ele” (pronome) não ocorre crase.",
   "imagem": "imagens/MIL-q45826.png",
   "termos": "Língua Portuguesa"
  },
@@ -4376,16 +4376,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a frase correta quanto à crase:",
+  "enunciado": "O verbo “referir-se” rege a preposição “a”. Quando o complemento é um substantivo feminino determinado pelo artigo “a”, ocorre a fusão indicada pelo acento grave. Diante disso, a frase em que a crase está corretamente empregada é:",
   "alternativas": [
-   "Refiro-me à você.",
-   "Refiro-me à uma decisão qualquer.",
-   "Refiro-me à decisão tomada ontem.",
-   "Refiro-me à decidir ontem.",
-   "Refiro-me à decisões tomadas ontem."
+   "Refiro-me à você, e não ao seu colega.",
+   "Refiro-me à uma decisão qualquer, ainda vaga.",
+   "Refiro-me à decisão tomada ontem pela comissão.",
+   "Refiro-me à decidir ontem, sem consultar ninguém.",
+   "Refiro-me à decisões tomadas ontem pela comissão."
   ],
   "correta": 2,
-  "explicacao": "Referir-se a + a decisão = à decisão.",
+  "explicacao": "Referir-se a + a decisão = “à decisão”. Não há crase antes de pronome (“você”), artigo indefinido (“uma”), verbo (“decidir”) nem com plural sem artigo (“decisões”, que pediria “às”).",
   "termos": "Língua Portuguesa"
  },
  {
@@ -4395,16 +4395,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a frase com regência correta:",
+  "enunciado": "A regência verbal trata das preposições exigidas por cada verbo em determinado sentido. Sabendo que “assistir”, no sentido de presenciar, é transitivo indireto, assinale a frase construída de acordo com a norma culta:",
   "alternativas": [
-   "Chegamos no porto cedo.",
+   "Chegamos no porto cedo, antes do amanhecer.",
    "Assistimos o filme ontem, no sentido de presenciar.",
-   "Prefiro café do que chá.",
-   "Obedeço o regulamento.",
-   "Assistimos ao filme ontem."
+   "Prefiro café do que chá, pela manhã.",
+   "Obedeço o regulamento sem questionar.",
+   "Assistimos ao filme ontem, na sala de projeção."
   ],
   "correta": 4,
-  "explicacao": "Assistir (=presenciar) pede 'a': assistimos ao filme.",
+  "explicacao": "Assistir (= presenciar) pede “a”: “assistimos ao filme”. Chegar pede “a” (não “no”), preferir dispensa “do que”, e obedecer pede “a” (“ao regulamento”).",
   "termos": "Língua Portuguesa"
  },
  {
@@ -4453,7 +4453,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a frase pontuada corretamente (adjunto intercalado): (contexto: Pontuação, EFOMM).",
+  "enunciado": "Numa redação, o aluno quis intercalar a qualidade “cansados” entre o sujeito e o verbo, sem separar indevidamente sujeito e predicado. Assinale a pontuação que isola corretamente esse termo intercalado e mantém a frase gramatical:",
   "alternativas": [
    "Os alunos, cansados saíram mais cedo.",
    "Os alunos, cansados, saíram mais cedo.",
@@ -4462,7 +4462,7 @@
    "Os, alunos cansados saíram mais cedo."
   ],
   "correta": 1,
-  "explicacao": "Adjunto intercalado entre vírgulas; não se separa sujeito do verbo.",
+  "explicacao": "Termo intercalado vem entre vírgulas: “Os alunos, cansados, saíram...”. Uma só vírgula separa sujeito de verbo ou quebra a frase em pontos indevidos.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -4472,16 +4472,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a frase pontuada corretamente (enumeração): (contexto: Pontuação, EFOMM).",
+  "enunciado": "Ao listar as compras do rancho, o cozinheiro enumerou três itens ligados, no final, pela conjunção “e”. Na enumeração simples, os itens se separam por vírgula, sem vírgula antes do “e” final. A frase pontuada corretamente é:",
   "alternativas": [
-   "Comprei pão, leite, e, frutas.",
-   "Comprei, pão leite e frutas.",
-   "Comprei pão, leite e frutas.",
-   "Comprei pão leite, e frutas.",
-   "Comprei: pão leite e frutas."
+   "Comprei pão, leite, e, frutas para o rancho.",
+   "Comprei, pão leite e frutas para o rancho.",
+   "Comprei pão, leite e frutas para o rancho.",
+   "Comprei pão leite, e frutas para o rancho.",
+   "Comprei: pão leite e frutas para o rancho."
   ],
   "correta": 2,
-  "explicacao": "Itens de enumeração separados por vírgula, sem vírgula antes do 'e' final simples.",
+  "explicacao": "Enumeração: “pão, leite e frutas”. Vírgula após o verbo, antes do “e” final ou dois-pontos sem separar os itens quebram a regra da enumeração simples.",
   "imagem": "imagens/MIL-q45832.png",
   "termos": "Língua Portuguesa"
  },
@@ -4492,16 +4492,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a frase pontuada corretamente (oração subordinada anteposta): (contexto: Pontuação, EFOMM).",
+  "enunciado": "Quando uma oração subordinada adverbial vem anteposta à principal, ela é separada por vírgula, marcando o fim da condição e o início da consequência. Aplicando essa regra à frase sobre a chuva, a pontuação correta é:",
   "alternativas": [
-   "Se chover, ficaremos em casa.",
-   "Se chover, ficaremos, em casa.",
-   "Se chover ficaremos em, casa.",
-   "Se, chover ficaremos em casa.",
-   "Se chover ficaremos, em casa."
+   "Se chover, ficaremos em casa durante a tarde.",
+   "Se chover, ficaremos, em casa durante a tarde.",
+   "Se chover ficaremos em, casa durante a tarde.",
+   "Se, chover ficaremos em casa durante a tarde.",
+   "Se chover ficaremos, em casa durante a tarde."
   ],
   "correta": 0,
-  "explicacao": "Oração subordinada adverbial anteposta é separada por vírgula.",
+  "explicacao": "“Se chover” (condicional anteposta) pede vírgula ao final: “Se chover, ficaremos em casa”. As demais omitem essa vírgula ou a colocam separando verbo de complemento/sujeito.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -4550,7 +4550,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a palavra acentuada corretamente (hiato com u):",
+  "enunciado": "A palavra que designa o estado de bem-estar físico apresenta hiato: o “u” tônico forma sílaba própria, separada da vogal anterior, e por isso recebe acento. Assinale a grafia que registra corretamente esse hiato acentuado:",
   "alternativas": [
    "saudé",
    "sáude",
@@ -4559,7 +4559,7 @@
    "saúdee"
   ],
   "correta": 2,
-  "explicacao": "Hiato com 'u' tônico: saúde.",
+  "explicacao": "“Sa-ú-de”: hiato com “u” tônico acentuado — saúde. Acentuar outra vogal, omitir o acento ou duplicar a vogal final foge à ortografia.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -4569,7 +4569,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a palavra acentuada corretamente (ditongo aberto): (contexto: Acentuação, EFOMM).",
+  "enunciado": "Palavras oxítonas terminadas nos ditongos abertos “éi”, “éu” e “ói” são acentuadas, como ocorre com o substantivo que designa quem pratica um ato de bravura. Assinale a forma acentuada corretamente segundo essa regra:",
   "alternativas": [
    "heroi",
    "herói",
@@ -4578,7 +4578,7 @@
    "heróí"
   ],
   "correta": 1,
-  "explicacao": "Ditongo aberto 'ói' tônico: herói.",
+  "explicacao": "“Herói” é oxítona terminada em ditongo aberto “ói”, acentuado. Sem acento, com acento na sílaba errada ou com dois acentos, a grafia está incorreta.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -4588,7 +4588,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a palavra acentuada corretamente (paroxítona terminada em i):",
+  "enunciado": "Certas paroxítonas terminadas em “i” recebem acento gráfico, como o nome do veículo de transporte individual remunerado. Considerando a sílaba tônica dessa palavra, assinale a grafia acentuada corretamente:",
   "alternativas": [
    "taxi",
    "tàxi",
@@ -4597,7 +4597,7 @@
    "táxi"
   ],
   "correta": 4,
-  "explicacao": "Paroxítona terminada em 'i': táxi.",
+  "explicacao": "“Táxi” é paroxítona terminada em “i”: acento no “á”. Sem acento, com acento grave, no “í” final ou com dois acentos, está incorreto.",
   "imagem": "imagens/MIL-q45838.png",
   "termos": "Língua Portuguesa"
  },
@@ -4646,7 +4646,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a palavra grafada corretamente (uso do ç):",
+  "enunciado": "O substantivo que indica aquilo que foge à regra geral grafa-se com “x” seguido de “ç”, combinação que costuma gerar dúvida com “ss” e “s”. Assinale a alternativa que apresenta a grafia correta dessa palavra:",
   "alternativas": [
    "essecão",
    "excessão",
@@ -4655,7 +4655,7 @@
    "exceção"
   ],
   "correta": 4,
-  "explicacao": "Grafia correta: exceção.",
+  "explicacao": "A grafia correta é “exceção” (x + ç). As demais trocam letras (“ss”, “s”, ausência do x), produzindo formas inexistentes.",
   "imagem": "imagens/MIL-q45841.png",
   "termos": "Língua Portuguesa"
  },
@@ -4666,7 +4666,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a palavra grafada corretamente (uso do s):",
+  "enunciado": "O substantivo que nomeia o exame detalhado de um texto ou de uma amostra grafa-se com “s” na sílaba final, e não com “z”, embora a pronúncia possa sugerir o contrário. Assinale a grafia correta dessa palavra:",
   "alternativas": [
    "análisse",
    "análisze",
@@ -4675,7 +4675,7 @@
    "analize"
   ],
   "correta": 3,
-  "explicacao": "Grafia correta: análise, com 's'.",
+  "explicacao": "“Análise”, com “s” e acento na antepenúltima sílaba. “Z”, “ss”, “sz” ou a falta do acento produzem grafias incorretas.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -4685,7 +4685,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a palavra grafada corretamente (sílaba inicial):",
+  "enunciado": "O adjetivo que qualifica quem goza de vantagem especial começa com “pri-” e traz “gi” na terceira sílaba, combinação frequentemente trocada por “pre-” ou “je”. Assinale a alternativa com a grafia correta dessa palavra:",
   "alternativas": [
    "previlegiado",
    "privilejiado",
@@ -4694,7 +4694,7 @@
    "privelegiado"
   ],
   "correta": 3,
-  "explicacao": "Grafia correta: privilegiado.",
+  "explicacao": "Correto: “privilegiado” (pri-vi-le-gi-a-do). As demais trocam vogais iniciais, usam “j” indevido ou duplicam a vogal final.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -4743,16 +4743,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'Se eu tivesse tempo, viajaria', 'tivesse' está no:",
+  "enunciado": "Na frase “Se eu tivesse tempo, viajaria no fim do mês”, a primeira oração expressa uma hipótese contrária ao fato presente e se combina com o futuro do pretérito da principal. Nesse período hipotético, a forma verbal “tivesse” está no:",
   "alternativas": [
-   "imperativo",
-   "futuro do pretérito",
-   "pretérito imperfeito do subjuntivo",
-   "gerúndio",
-   "presente do indicativo"
+   "imperativo, por expressar uma ordem ao interlocutor",
+   "futuro do pretérito, como a forma “viajaria”",
+   "pretérito imperfeito do subjuntivo, da hipótese irreal",
+   "gerúndio, por indicar ação em andamento",
+   "presente do indicativo, por afirmar um fato atual"
   ],
   "correta": 2,
-  "explicacao": "Forma do imperfeito do subjuntivo de 'ter'.",
+  "explicacao": "“Se eu tivesse” é pretérito imperfeito do subjuntivo, típico da condição irreal combinada a “viajaria”. Não é ordem, nem gerúndio, nem afirmação no indicativo.",
   "termos": "Língua Portuguesa Verbos e tempos verbais"
  },
  {
@@ -4762,16 +4762,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'Ele estudará amanhã', 'estudará' está no:",
+  "enunciado": "Leia o aviso: “Ele estudará amanhã, no primeiro horário, todo o capítulo de navegação.” O advérbio “amanhã” e a desinência verbal situam a ação como certa e posterior ao momento da fala. Assim, “estudará” está no:",
   "alternativas": [
    "futuro do presente do indicativo",
-   "futuro do pretérito",
-   "presente do subjuntivo",
-   "pretérito perfeito",
-   "imperfeito do indicativo"
+   "futuro do pretérito, de ação condicionada",
+   "presente do subjuntivo, de hipótese ou desejo",
+   "pretérito perfeito, de ação concluída",
+   "pretérito imperfeito do indicativo, de ação habitual passada"
   ],
   "correta": 0,
-  "explicacao": "Ação futura certa: futuro do presente.",
+  "explicacao": "Ação futura tida como certa: futuro do presente (“estudará”). Futuro do pretérito seria “estudaria”; os demais tempos situam a ação no passado ou no campo da hipótese.",
   "imagem": "imagens/MIL-q45847.png",
   "termos": "Língua Portuguesa Verbos e tempos verbais"
  },
@@ -4782,16 +4782,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'Não faça barulho', 'faça' está no:",
+  "enunciado": "Numa placa da biblioteca, lê-se: “Não faça barulho durante o horário de estudo, enquanto os colegas fazem leitura silenciosa.” A forma verbal, precedida de negação e dirigida diretamente ao interlocutor, expressa proibição. Nesse uso, “faça” está no:",
   "alternativas": [
-   "infinitivo",
-   "particípio",
-   "presente do indicativo",
-   "imperativo negativo",
-   "pretérito perfeito"
+   "infinitivo, forma nominal do verbo fazer",
+   "particípio, forma usada nos tempos compostos",
+   "presente do indicativo, afirmação sobre o presente",
+   "imperativo negativo, de ordem/proibição ao interlocutor",
+   "pretérito perfeito, ação passada e concluída"
   ],
   "correta": 3,
-  "explicacao": "Ordem negativa: imperativo negativo.",
+  "explicacao": "“Não faça” é imperativo negativo (ordem/proibição). Infinitivo seria “fazer”, particípio “feito”; indicativo afirmaria um fato, sem dirigir ordem.",
   "termos": "Língua Portuguesa Verbos e tempos verbais"
  },
  {
@@ -4840,16 +4840,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'O aluno entregou o trabalho e ele foi elogiado', 'ele' refere-se a:",
+  "enunciado": "Leia: “O aluno entregou o trabalho e ele foi elogiado pelo professor diante da turma.” Para resolver a referência do pronome, é preciso ver quem pode receber elogio na cena descrita. Nesse contexto, “ele” refere-se a:",
   "alternativas": [
-   "o aluno",
-   "o elogio",
-   "o professor não citado",
-   "ninguém",
-   "o trabalho"
+   "o aluno, autor do trabalho entregue",
+   "o elogio, mencionado só depois",
+   "o professor, não citado na primeira oração",
+   "ninguém, por ser pronome sem referente",
+   "o trabalho, objeto entregue ao professor"
   ],
   "correta": 0,
-  "explicacao": "Quem foi elogiado é o aluno.",
+  "explicacao": "Quem foi elogiado é o aluno; “o trabalho” não recebe elogio como pessoa e o professor é quem elogia. A referência se resolve pelo sentido da cena.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -4859,16 +4859,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Assinale a frase com pronome oblíquo empregado corretamente:",
+  "enunciado": "Na norma culta escrita, o pronome oblíquo átono pode vir depois do verbo, ligado por hífen (ênclise), quando não há palavra atrativa antes dele e o destinatário fica claro. Assinale a frase em que esse emprego está correto:",
   "alternativas": [
-   "Entregaram eu o documento ontem.",
-   "Entregaram a mim-me o documento ontem.",
-   "Entregaram-me o documento ontem.",
-   "Entregaram-me-lo o documento ontem.",
+   "Entregaram eu o documento ontem, na secretaria.",
+   "Entregaram a mim-me o documento ontem, na secretaria.",
+   "Entregaram-me o documento ontem, na secretaria.",
+   "Entregaram-me-lo o documento ontem, na secretaria.",
    "Me entregaram o documento ontem, em início de frase formal."
   ],
   "correta": 2,
-  "explicacao": "Ênclise correta: entregaram-me.",
+  "explicacao": "Ênclise correta: “entregaram-me”. “Eu” é pronome reto, não oblíquo; as combinações inventadas não existem e iniciar frase formal com “me” fere a norma culta.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -4878,16 +4878,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'Este livro é meu', 'meu' é pronome:",
+  "enunciado": "Na frase “Este livro é meu, comprei-o na feira de usados”, a palavra destacada indica posse e concorda com o substantivo possuído, não com o possuidor. Por essa função, “meu” classifica-se como pronome:",
   "alternativas": [
-   "pessoal reto",
-   "demonstrativo",
-   "possessivo",
-   "relativo",
-   "indefinido"
+   "pessoal do caso reto, como “eu” e “tu”",
+   "demonstrativo, como “este” e “esse”",
+   "possessivo, por indicar a quem pertence o livro",
+   "relativo, por retomar um antecedente",
+   "indefinido, por referir-se vagamente a algo"
   ],
   "correta": 2,
-  "explicacao": "Indica posse: meu.",
+  "explicacao": "“Meu” indica posse: pronome possessivo. Demonstrativo é “este”; reto seria “eu”; relativo e indefinido têm funções de retomada e vagueza, ausentes aqui.",
   "imagem": "imagens/MIL-q45853.png",
   "termos": "Língua Portuguesa"
  },
@@ -4936,16 +4936,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'Ele tem um coração de pedra', há:",
+  "enunciado": "Numa crônica, o autor escreve: “Ele tem um coração de pedra: ouviu o pedido de ajuda e nem sequer levantou os olhos.” A expressão não deve ser lida literalmente, pois coração não é feito de pedra. O recurso empregado é a:",
   "alternativas": [
-   "metáfora",
-   "hipérbole",
-   "prosopopeia",
-   "eufemismo",
-   "ironia"
+   "metáfora, comparação implícita por semelhança",
+   "hipérbole, exagero quantitativo intencional",
+   "prosopopeia, atribuição de vida a seres inanimados",
+   "eufemismo, suavização de expressão desagradável",
+   "ironia, afirmação do contrário do que se pensa"
   ],
   "correta": 0,
-  "explicacao": "Comparação implícita: coração = pedra (insensível).",
+  "explicacao": "“Coração de pedra” compara implicitamente insensibilidade e dureza: metáfora. Não há exagero numérico, personificação, suavização nem inversão irônica.",
   "imagem": "imagens/MIL-q45856.png",
   "termos": "Língua Portuguesa"
  },
@@ -4956,16 +4956,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'Já lhe disse isso mil vezes', há:",
+  "enunciado": "Durante uma discussão, alguém retruca: “Já lhe disse isso mil vezes e você continua esquecendo!” O número não é literal; serve para intensificar a queixa pela repetição exagerada. A figura de linguagem presente nessa fala é a:",
   "alternativas": [
-   "eufemismo",
-   "hipérbole",
-   "metáfora",
-   "antítese",
-   "aliteração"
+   "eufemismo, por suavizar a reclamação",
+   "hipérbole, por exagerar intencionalmente a quantidade",
+   "metáfora, por comparar dois elementos distintos",
+   "antítese, por opor ideias contrárias",
+   "aliteração, por repetir sons consonantais"
   ],
   "correta": 1,
-  "explicacao": "Exagero intencional: mil vezes.",
+  "explicacao": "“Mil vezes” é exagero intencional: hipérbole. Não suaviza (eufemismo), não compara, não opõe ideias nem se apoia em repetição sonora.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -4975,16 +4975,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'O vento sussurrava entre as árvores', há:",
+  "enunciado": "Num poema, lê-se: “O vento sussurrava entre as árvores, como quem conta um segredo antigo.” Sussurrar é ação própria de seres humanos, aqui atribuída a um elemento da natureza. Essa atribuição caracteriza a figura chamada:",
   "alternativas": [
-   "ironia",
-   "metonímia",
-   "prosopopeia",
-   "paradoxo",
-   "hipérbole"
+   "ironia, por dizer o contrário do pretendido",
+   "metonímia, por substituir um termo por outro próximo",
+   "prosopopeia, por personificar o vento",
+   "paradoxo, por unir ideias contraditórias",
+   "hipérbole, por exagerar uma quantidade"
   ],
   "correta": 2,
-  "explicacao": "Atribui ação humana (sussurrar) ao vento.",
+  "explicacao": "Atribuir ação humana (sussurrar) ao vento é prosopopeia/personificação. Não há ironia, substituição metonímica, contradição paradoxal nem exagero quantitativo.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -5033,16 +5033,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "'Estudou muito; ____, não foi aprovado.' O conector que expressa contraste é:",
+  "enunciado": "Complete o período mantendo a relação lógica: “Estudou muito durante meses; ____, não foi aprovado no exame.” A segunda oração contraria a expectativa criada pela primeira, exigindo conector de oposição. O termo que expressa esse contraste é:",
   "alternativas": [
-   "assim",
-   "contudo",
-   "logo",
-   "por isso",
-   "portanto"
+   "assim, de conclusão",
+   "contudo, de contraste",
+   "logo, de conclusão",
+   "por isso, de consequência",
+   "portanto, de conclusão"
   ],
   "correta": 1,
-  "explicacao": "Contraste entre esforço e resultado: contudo.",
+  "explicacao": "Esforço sem aprovação pede contraste: “contudo”. Assim, logo, por isso e portanto concluiriam que o estudo causou a aprovação, invertendo a lógica.",
   "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
@@ -5052,16 +5052,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "'Choveu a noite toda; ____, as ruas amanheceram alagadas.' O conector de consequência é:",
+  "enunciado": "Complete: “Choveu a noite toda sobre a cidade; ____, as ruas amanheceram alagadas.” A segunda parte apresenta o efeito decorrente da chuva prolongada, e não uma oposição a ela. O conector adequado a essa relação de consequência é:",
   "alternativas": [
-   "embora",
-   "todavia",
-   "mas",
-   "portanto",
-   "contudo"
+   "embora, de concessão",
+   "todavia, de oposição",
+   "mas, de oposição",
+   "portanto, de consequência/conclusão",
+   "contudo, de contraste"
   ],
   "correta": 3,
-  "explicacao": "Consequência: portanto.",
+  "explicacao": "Chuva → ruas alagadas é causa e consequência: “portanto”. Embora concede, e todavia/mas/contudo opõem ideias, relação que não existe aqui.",
   "imagem": "imagens/MIL-q45862.png",
   "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
@@ -5072,16 +5072,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "'____ estivesse cansado, continuou trabalhando.' O conector de concessão é:",
+  "enunciado": "Complete o período: “____ estivesse cansado após o plantão, continuou trabalhando até concluir o relatório.” A primeira oração admite um obstáculo que, mesmo assim, não impede a ação principal. O conector que expressa essa concessão é:",
   "alternativas": [
-   "Porque",
-   "Portanto",
-   "Logo",
-   "Pois",
-   "Embora"
+   "Porque, de causa",
+   "Portanto, de conclusão",
+   "Logo, de conclusão",
+   "Pois, de explicação",
+   "Embora, de concessão"
   ],
   "correta": 4,
-  "explicacao": "Concessão: embora.",
+  "explicacao": "“Embora estivesse cansado” concede o obstáculo sem impedir a ação. Porque/pois explicariam a causa de continuar, e portanto/logo concluiriam o contrário do sentido.",
   "termos": "Coerência e coesão Coesão e coerência Coesão e coerência textual Língua Portuguesa"
  },
  {
@@ -5130,16 +5130,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A voz passiva de 'O professor corrigiu as provas' é:",
+  "enunciado": "Transforme para a voz passiva analítica a frase “O professor corrigiu as provas ontem”, mantendo o tempo verbal, convertendo o objeto direto em sujeito paciente e sem alterar quem praticou a ação. A transformação correta é:",
   "alternativas": [
-   "O professor foi corrigido pelas provas.",
-   "As provas são corrigir pelo professor.",
-   "As provas corrigiram o professor.",
-   "Corrigiu-se o professor as provas.",
-   "As provas foram corrigidas pelo professor."
+   "O professor foi corrigido pelas provas ontem.",
+   "As provas são corrigir pelo professor ontem.",
+   "As provas corrigiram o professor ontem.",
+   "Corrigiu-se o professor as provas ontem.",
+   "As provas foram corrigidas pelo professor ontem."
   ],
   "correta": 4,
-  "explicacao": "Objeto vira sujeito; verbo ser + particípio.",
+  "explicacao": "Objeto “as provas” vira sujeito; verbo ser no mesmo tempo + particípio: “foram corrigidas pelo professor”. As demais invertem agente/paciente ou quebram a forma verbal.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -5149,16 +5149,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "A voz passiva de 'A equipe construiu a ponte' é:",
+  "enunciado": "A frase ativa “A equipe construiu a ponte em dois anos” deve passar à voz passiva analítica, com a ponte como sujeito paciente e a equipe como agente da passiva. Assinale a transformação que mantém tempo e sentido:",
   "alternativas": [
-   "A equipe foi construída pela ponte.",
-   "A ponte foi construída pela equipe.",
-   "A ponte construiu a equipe.",
-   "A ponte é construir pela equipe.",
-   "Construiu-se a equipe a ponte."
+   "A equipe foi construída pela ponte em dois anos.",
+   "A ponte foi construída pela equipe em dois anos.",
+   "A ponte construiu a equipe em dois anos.",
+   "A ponte é construir pela equipe em dois anos.",
+   "Construiu-se a equipe a ponte em dois anos."
   ],
   "correta": 1,
-  "explicacao": "A ponte (objeto) torna-se sujeito paciente.",
+  "explicacao": "“A ponte foi construída pela equipe”: paciente como sujeito, ser + particípio e agente com “por”. Inverter os papéis ou deformar o verbo altera o sentido.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -5168,16 +5168,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'O livro foi lido por todos', a voz é:",
+  "enunciado": "Na frase “O livro foi lido por todos os alunos da turma”, o sujeito sofre a ação e o verbo é formado por “ser” mais particípio, com agente expresso. Quanto à voz verbal, essa construção classifica-se como:",
   "alternativas": [
-   "ativa",
-   "passiva analítica",
-   "impessoal",
-   "reflexiva",
-   "passiva sintética"
+   "ativa, pois o sujeito pratica a ação",
+   "passiva analítica, com ser + particípio",
+   "impessoal, por não ter sujeito determinado",
+   "reflexiva, pois sujeito e objeto coincidem",
+   "passiva sintética, com pronome “se” apassivador"
   ],
   "correta": 1,
-  "explicacao": "Ser + particípio: passiva analítica.",
+  "explicacao": "“Foi lido por todos” é passiva analítica. Passiva sintética usaria “se” (“leu-se o livro”); o sujeito é paciente, não agente nem reflexivo, e está determinado.",
   "imagem": "imagens/MIL-q45868.png",
   "termos": "Língua Portuguesa"
  },
@@ -5226,16 +5226,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Em 'Saí cedo porque tinha prova', a oração 'porque tinha prova' é subordinada adverbial:",
+  "enunciado": "Em “Saí cedo de casa porque tinha prova na primeira aula”, a segunda oração explica o motivo da saída antecipada e se subordina à principal. Essa oração, “porque tinha prova”, é subordinada adverbial:",
   "alternativas": [
-   "final",
-   "causal",
-   "condicional",
-   "temporal",
-   "concessiva"
+   "final, por indicar o objetivo da saída",
+   "causal, por indicar o motivo da saída",
+   "condicional, por impor uma condição",
+   "temporal, por situar o momento da saída",
+   "concessiva, por admitir um obstáculo"
   ],
   "correta": 1,
-  "explicacao": "Indica a causa de sair cedo.",
+  "explicacao": "“Porque tinha prova” dá a causa de sair cedo: adverbial causal. Final indicaria objetivo (“para que”), condicional hipótese, temporal tempo e concessiva obstáculo admitido.",
   "imagem": "imagens/MIL-q45871.png",
   "termos": "Língua Portuguesa"
  },
@@ -5246,16 +5246,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Em 'Se estudar, será aprovado', a oração 'Se estudar' é subordinada adverbial:",
+  "enunciado": "No período “Se estudar com regularidade, será aprovado no exame”, a primeira oração não afirma um fato: ela estabelece a hipótese da qual depende a aprovação. Por isso, “Se estudar com regularidade” é subordinada adverbial:",
   "alternativas": [
-   "causal",
-   "conformativa",
-   "temporal",
-   "comparativa",
-   "condicional"
+   "causal, por explicar o motivo da aprovação",
+   "conformativa, por indicar conformidade",
+   "temporal, por marcar o momento do estudo",
+   "comparativa, por comparar dois termos",
+   "condicional, por estabelecer a condição da aprovação"
   ],
   "correta": 4,
-  "explicacao": "Indica condição.",
+  "explicacao": "“Se” introduz condição para a aprovação: adverbial condicional. Não explica causa consumada, não conforma, não situa tempo nem compara.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -5265,16 +5265,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Em 'Estude para que aprenda', a oração 'para que aprenda' é subordinada adverbial:",
+  "enunciado": "Em “Estude com método para que aprenda de verdade, e não apenas decore”, a segunda oração aponta o objetivo perseguido pela ação de estudar. Essa oração, “para que aprenda de verdade”, é subordinada adverbial:",
   "alternativas": [
-   "consecutiva",
-   "causal",
-   "condicional",
-   "final",
-   "temporal"
+   "consecutiva, por indicar consequência do estudo",
+   "causal, por indicar o motivo de estudar",
+   "condicional, por impor hipótese ao estudo",
+   "final, por indicar a finalidade do estudo",
+   "temporal, por situar o estudo no tempo"
   ],
   "correta": 3,
-  "explicacao": "Indica finalidade.",
+  "explicacao": "“Para que” introduz finalidade/objetivo: adverbial final. Consequência seria “de modo que”; causa, condição e tempo são relações distintas da pretendida.",
   "termos": "Língua Portuguesa"
  },
  {
@@ -5323,16 +5323,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'A manga da camisa rasgou', 'manga' refere-se a:",
+  "enunciado": "Palavras polissêmicas mudam de sentido conforme o contexto. Na frase “A manga da camisa rasgou quando ele levantou o braço para alcançar um objeto na prateleira alta”, o termo “manga”, combinado a “camisa” e “braço”, refere-se a:",
   "alternativas": [
-   "ferramenta",
+   "ferramenta usada em oficinas mecânicas",
    "parte da roupa que cobre o braço",
-   "fruta tropical",
-   "peça de motor",
-   "tipo de peixe"
+   "fruta tropical de polpa amarela",
+   "peça interna de um motor",
+   "tipo de peixe de água salgada"
   ],
   "correta": 1,
-  "explicacao": "Contexto de camisa indica a parte da roupa.",
+  "explicacao": "No contexto de camisa, “manga” é a parte da roupa que cobre o braço. Fruta é outro sentido da palavra; ferramenta, peça de motor e peixe não se encaixam na cena.",
   "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
@@ -5342,16 +5342,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'O banco aprovou o empréstimo', 'banco' refere-se a:",
+  "enunciado": "Na frase “O banco aprovou o empréstimo depois de analisar a renda do cliente”, o contexto financeiro — empréstimo, renda, cliente — seleciona um dos sentidos possíveis de “banco”. Nesse uso, a palavra refere-se a:",
   "alternativas": [
-   "instituição financeira",
-   "assento comprido",
-   "mesa de trabalho",
-   "grupo de peixes",
-   "conjunto de areia no rio"
+   "instituição financeira que concede crédito",
+   "assento comprido para várias pessoas",
+   "mesa de trabalho de uma oficina",
+   "grupo de peixes que nadam juntos",
+   "conjunto de areia acumulado no rio"
   ],
   "correta": 0,
-  "explicacao": "Empréstimo indica instituição financeira.",
+  "explicacao": "Empréstimo e análise de renda indicam instituição financeira. Assento, mesa, cardume e banco de areia são outros sentidos, incompatíveis com o contexto.",
   "imagem": "imagens/MIL-q45877.png",
   "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
@@ -5362,16 +5362,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Na frase 'Ele quebrou a cabeça do prego', o sentido é:",
+  "enunciado": "Compare: em “quebrou a cabeça pensando no problema”, há sentido figurado; já em “Ele quebrou a cabeça do prego ao martelar a tábua”, fala-se de uma parte física do objeto. Nesse segundo uso, o sentido da expressão é:",
   "alternativas": [
-   "irônico",
-   "figurado de esforço mental",
-   "eufemístico",
-   "metafórico de coração",
-   "literal"
+   "irônico, por afirmar o contrário do fato",
+   "figurado de esforço mental intenso",
+   "eufemístico, por suavizar uma ideia dura",
+   "metafórico, por comparar cabeça e coração",
+   "literal, por referir-se à parte física do prego"
   ],
   "correta": 4,
-  "explicacao": "Cabeça do prego é parte física: sentido literal.",
+  "explicacao": "“Cabeça do prego” é a extremidade física do objeto: sentido literal. Não há esforço mental figurado, ironia, suavização nem metáfora.",
   "termos": "Língua Portuguesa Semântica e estilística Semântica, estilística e gêneros"
  },
  {
@@ -5420,16 +5420,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Read: 'The ferry leaves at six, but passengers must arrive thirty minutes earlier to board.' Passengers should arrive at:",
+  "enunciado": "Read the notice at the terminal: “The ferry leaves at six, but passengers must arrive thirty minutes earlier to board, and the gate closes five minutes before departure.” A passenger who follows the instruction about arrival, not the gate closing, should be at the terminal at:",
   "alternativas": [
-   "6:30",
-   "5:30",
-   "6:00",
-   "5:00",
-   "7:00"
+   "6:30, thirty minutes after departure",
+   "5:30, thirty minutes before the six o'clock departure",
+   "6:00, exactly when the ferry leaves",
+   "5:00, one hour before departure",
+   "7:00, one hour after departure"
   ],
   "correta": 1,
-  "explicacao": "Six minus thirty minutes is 5:30.",
+  "explicacao": "Six minus thirty minutes is 5:30. Arriving at 6:00 ignores the instruction; 6:30 and 7:00 are after departure, and 5:00 subtracts an hour instead of half an hour.",
   "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
@@ -5439,16 +5439,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Read: 'Although the exam was difficult, most candidates finished it before the deadline.' Most candidates:",
+  "enunciado": "Read: “Although the exam was difficult and time was short, most candidates finished it before the deadline; only a few asked for extra minutes.” The contrast introduced by “although” shows that, despite the difficulty, most candidates:",
   "alternativas": [
-   "did not take the exam",
-   "failed to finish",
-   "asked for more time",
+   "did not take the exam at all",
+   "failed to finish the exam",
+   "asked for more time to finish",
    "finished the exam in time",
-   "found it easy and left early"
+   "found it easy and left very early"
   ],
   "correta": 3,
-  "explicacao": "They finished before the deadline.",
+  "explicacao": "The text says most finished before the deadline. Only a few asked for extra time, and the exam is described as difficult, not easy; nobody is said to have missed it.",
   "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
  {
@@ -5458,16 +5458,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Read: 'The library will close earlier on Fridays during the winter.' In winter, on Fridays, the library:",
+  "enunciado": "Read the sign posted at the entrance: “The library will close earlier on Fridays during the winter, while opening hours on other days remain unchanged throughout the season.” According to the sign, in winter, on Fridays, the library:",
   "alternativas": [
-   "closes only in summer",
+   "closes earlier only in summer",
    "closes earlier than usual",
-   "opens earlier",
+   "opens earlier than usual",
    "stays open all night",
-   "does not open"
+   "does not open at all"
   ],
   "correta": 1,
-  "explicacao": "Explicit in the text.",
+  "explicacao": "The sign states an earlier closing on winter Fridays. It does not mention earlier opening, all-night service or closing for the day; summer is not mentioned.",
   "imagem": "imagens/MIL-q45883.png",
   "termos": "Compreensão de texto Compreensão de textos Compreensão e interpretação de texto Interpretação de texto Interpretação de textos Interpretação e compreensão de textos Leitura e análise de textos Leitura e interpretação Leitura e interpretação de textos Leitura, interpretação e análise de textos Língua Estrangeira (Inglês) Língua Inglesa Reading comprehension"
  },
@@ -5516,16 +5516,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "The word 'rapid' is closest in meaning to:",
+  "enunciado": "Read the sentence from the report: “After the signal, the crew gave a rapid response and reached the boat in a few minutes, before the situation became worse.” In this context, the adjective “rapid” is closest in meaning to:",
   "alternativas": [
-   "late",
-   "slow",
-   "quiet",
-   "weak",
-   "fast"
+   "late, after the expected time",
+   "slow, taking a long time",
+   "quiet, making little noise",
+   "weak, without much strength",
+   "fast, done in a short time"
   ],
   "correta": 4,
-  "explicacao": "Rapid = fast.",
+  "explicacao": "Rapid means fast/quick, as the few minutes confirm. Late and slow are opposites; quiet and weak describe noise and strength, not speed.",
   "imagem": "imagens/MIL-q45886.png",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
@@ -5536,16 +5536,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "The word 'ancient' is closest in meaning to:",
+  "enunciado": "Read: “The ancient walls of the fortress were built centuries ago, long before the modern port existed, and have witnessed generations of sailors.” In this sentence, the word “ancient”, opposed to “modern”, is closest in meaning to:",
   "alternativas": [
-   "modern",
-   "recent",
-   "brand new",
-   "young",
-   "very old"
+   "modern, of the present time",
+   "recent, made not long ago",
+   "brand new, never used before",
+   "young, in an early stage of life",
+   "very old, from a long time ago"
   ],
   "correta": 4,
-  "explicacao": "Ancient = very old.",
+  "explicacao": "Ancient means very old, reinforced by “centuries ago”. Modern, recent and brand new are opposites; young applies to living beings, not to walls of centuries.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
@@ -5555,16 +5555,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "The word 'purchase' is closest in meaning to:",
+  "enunciado": "Read the announcement at the station: “Tickets may be purchased at the office or online; no purchase is possible on board, not even with cash.” In this context, the verb “purchase” is closest in meaning to:",
   "alternativas": [
-   "sell",
-   "borrow",
-   "return",
-   "steal",
-   "buy"
+   "sell, give something for money",
+   "borrow, take and return later",
+   "return, give something back",
+   "steal, take without permission",
+   "buy, get something by paying"
   ],
   "correta": 4,
-  "explicacao": "Purchase = buy.",
+  "explicacao": "To purchase is to buy. Sell is the opposite side of the transaction; borrow and return involve giving back, and steal involves no payment or permission.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa Vocabulary Vocabulário em contexto"
  },
  {
@@ -5613,16 +5613,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct sentence (past simple):",
+  "enunciado": "A student is writing a short diary about yesterday's routine, despite the heavy rain that morning, and needs the past simple form of the verb “go”, which is irregular. Choose the sentence that reports the action correctly in the past:",
   "alternativas": [
-   "She gone to school yesterday.",
-   "She go to school yesterday.",
-   "She going to school yesterday.",
-   "She goes to school yesterday.",
-   "She went to school yesterday."
+   "She gone to school yesterday morning.",
+   "She go to school yesterday morning.",
+   "She going to school yesterday morning.",
+   "She goes to school yesterday morning.",
+   "She went to school yesterday morning."
   ],
   "correta": 4,
-  "explicacao": "Past simple of go is went.",
+  "explicacao": "The past simple of go is went. Gone needs an auxiliary (has gone), go/goes are present forms, and going alone does not form the past simple.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -5632,7 +5632,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'They ____ the match last night.'",
+  "enunciado": "Complete the report of last night's game: “They ____ the match last night, scoring the decisive goal in the final minute.” The time marker “last night” requires the past simple of “win”. Choose the correct form:",
   "alternativas": [
    "win",
    "won",
@@ -5641,7 +5641,7 @@
    "wins"
   ],
   "correta": 1,
-  "explicacao": "Past simple of win is won.",
+  "explicacao": "The irregular past simple of win is won. Win/wins are present, winning is the -ing form, and winned is a non-existent regularized form.",
   "imagem": "imagens/MIL-q45892.png",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
@@ -5652,7 +5652,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'He ____ his keys two days ago.'",
+  "enunciado": "Complete the sentence about a past event: “He ____ his keys two days ago and had to call a locksmith to open the door.” The expression “two days ago” requires the past simple of “lose”. Choose the correct form:",
   "alternativas": [
    "losing",
    "loses",
@@ -5661,7 +5661,7 @@
    "lost"
   ],
   "correta": 4,
-  "explicacao": "Past simple of lose is lost.",
+  "explicacao": "The past simple of lose is lost. Lose/loses are present, losing is the -ing form, and losted wrongly adds -ed to an already irregular form.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -5710,7 +5710,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'I ____ never been to London.'",
+  "enunciado": "Complete the sentence about life experience up to now: “I ____ never been to London, although I have visited other European capitals.” The structure “never been” requires the present perfect auxiliary for “I”. Choose the correct form:",
   "alternativas": [
    "do",
    "has",
@@ -5719,7 +5719,7 @@
    "was yesterday"
   ],
   "correta": 2,
-  "explicacao": "I have never been...",
+  "explicacao": "Present perfect: I have never been. Has goes with he/she/it, do/am do not form this tense, and was yesterday clashes with the experience-up-to-now meaning.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -5729,7 +5729,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'She ____ just finished her homework.'",
+  "enunciado": "Complete: “She ____ just finished her homework, so she can go out with her friends now.” The adverb “just” and the present result call for the present perfect with the auxiliary that agrees with “she”. Choose the correct form:",
   "alternativas": [
    "is finish",
    "was finish",
@@ -5738,7 +5738,7 @@
    "did finishes"
   ],
   "correta": 2,
-  "explicacao": "She has just finished...",
+  "explicacao": "She has just finished: has + past participle. Have disagrees with she, and is/was/did cannot combine with the base form finish here.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -5748,7 +5748,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct sentence (present perfect with since):",
+  "enunciado": "A family moved in 2015 and still lives in the same house. To express this duration from a starting point until now, English uses the present perfect with “since” plus the year. Choose the correct sentence:",
   "alternativas": [
    "They have lived here since 2015.",
    "They lives here since 2015.",
@@ -5757,7 +5757,7 @@
    "They have lived here for 2015."
   ],
   "correta": 0,
-  "explicacao": "Since + starting point; have lived.",
+  "explicacao": "Have lived + since 2015 (starting point) is correct. Lives/has disagree, have live lacks the participle, and for needs a duration (for ten years), not a year.",
   "imagem": "imagens/MIL-q45898.png",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
@@ -5806,7 +5806,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'Watch out! You ____ drop the glass.'",
+  "enunciado": "Complete the warning: “Watch out! You ____ drop the glass — it is already slipping from your hand.” The prediction is based on evidence visible at the moment of speaking, which calls for “going to”. Choose the correct form:",
   "alternativas": [
    "will to",
    "go to drops",
@@ -5815,7 +5815,7 @@
    "are go"
   ],
   "correta": 3,
-  "explicacao": "Prediction based on present evidence: going to.",
+  "explicacao": "Present evidence of an imminent event takes be going to: you are going to drop. Will to, go to drops and are go are malformed; drops is present simple.",
   "imagem": "imagens/MIL-q45901.png",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
@@ -5826,7 +5826,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'I promise I ____ help you tomorrow.'",
+  "enunciado": "Complete the promise: “I promise I ____ help you tomorrow, as soon as I finish my shift.” A promise made at the moment of speaking is typically expressed with “will” plus the base form. Choose the correct form:",
   "alternativas": [
    "helped",
    "will",
@@ -5835,7 +5835,7 @@
    "helps"
   ],
   "correta": 1,
-  "explicacao": "Promise: will + base form.",
+  "explicacao": "Promise: I will help you. Helped is past, helps is present simple, and am help / will to are not valid verb forms.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -5845,7 +5845,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct sentence (future arrangement):",
+  "enunciado": "Two friends have already arranged to meet their teacher tonight at seven; the plan is fixed and in their diaries. English expresses such a future arrangement with the present continuous. Choose the correct sentence:",
   "alternativas": [
    "We will meets them at seven tonight.",
    "We are meet them at seven tonight.",
@@ -5854,7 +5854,7 @@
    "We meeting them at seven tonight."
   ],
   "correta": 3,
-  "explicacao": "Present continuous for arranged future.",
+  "explicacao": "A fixed arrangement takes present continuous: we are meeting them tonight. The others lack the auxiliary, misuse will, or use the wrong verb form.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -5903,7 +5903,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'If it rains, we ____ at home.'",
+  "enunciado": "Complete the weather plan: “If it rains tomorrow afternoon, we ____ at home and watch a film instead of going to the beach.” This is a real future possibility, the first conditional. Choose the correct form:",
   "alternativas": [
    "would have stay",
    "will stay",
@@ -5912,7 +5912,7 @@
    "would stayed"
   ],
   "correta": 1,
-  "explicacao": "First conditional: if + present, will + base.",
+  "explicacao": "First conditional: if + present simple, will + base form — we will stay. Would forms belong to unreal conditions, and stays yesterday/staying are malformed here.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -5922,7 +5922,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'If I were rich, I ____ travel the world.'",
+  "enunciado": "Complete the imaginary situation: “If I were rich, I ____ travel the world and visit every continent.” The condition is unreal in the present, the second conditional, which pairs “were” with “would”. Choose the correct form:",
   "alternativas": [
    "will to",
    "would have travels",
@@ -5931,7 +5931,7 @@
    "am"
   ],
   "correta": 3,
-  "explicacao": "Second conditional: would + base.",
+  "explicacao": "Second conditional: if I were rich, I would travel. Will to and would have travels are malformed, did travel tomorrow mixes tenses, and am does not fit.",
   "imagem": "imagens/MIL-q45907.png",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
@@ -5942,7 +5942,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'If you heat ice, it ____.'",
+  "enunciado": "Complete the scientific statement: “If you heat ice, it ____ and eventually becomes water.” This expresses a general truth that is always valid, the zero conditional, with present simple in both parts. Choose the correct form:",
   "alternativas": [
    "melting",
    "melts",
@@ -5951,7 +5951,7 @@
    "would melt yesterday"
   ],
   "correta": 1,
-  "explicacao": "Zero conditional: general truth, present simple.",
+  "explicacao": "Zero conditional for general truths: if you heat ice, it melts. Melting lacks an auxiliary, and the will/would/yesterday/tomorrow options break the general-truth pattern.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6000,7 +6000,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the passive form of 'They built the bridge in 1990.'",
+  "enunciado": "Rewrite in the passive voice, keeping the past time: “They built the bridge in 1990, connecting the two sides of the river.” The object “the bridge” becomes the subject, with “was” plus the past participle. Choose the correct passive form:",
   "alternativas": [
    "The bridge built in 1990 by them is.",
    "The bridge was built in 1990.",
@@ -6009,7 +6009,7 @@
    "The bridge is build in 1990."
   ],
   "correta": 1,
-  "explicacao": "Was + past participle built.",
+  "explicacao": "Past passive: was + built. Was build/is build use the base form instead of the participle, has build is malformed, and the first option scrambles the word order.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6019,7 +6019,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'English ____ in many countries.'",
+  "enunciado": "Complete the general statement: “English ____ in many countries, from Canada to Australia, as an official or widely used language.” English receives the action, so the passive form is required. Choose the correct form:",
   "alternativas": [
    "is speak",
    "speaks",
@@ -6028,7 +6028,7 @@
    "spoke by"
   ],
   "correta": 3,
-  "explicacao": "Passive: is spoken.",
+  "explicacao": "Passive present: is spoken (be + past participle). Is speak uses the base form, speaks makes English the agent, and the remaining options are malformed.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6038,7 +6038,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the passive form of 'Someone stole my bike.'",
+  "enunciado": "Rewrite in the passive voice: “Someone stole my bike last night while it was locked outside the station.” The bike becomes the subject and the past passive uses “was” plus the participle of “steal”. Choose the correct form:",
   "alternativas": [
    "My bike is stole yesterday.",
    "My bike was steal.",
@@ -6047,7 +6047,7 @@
    "My bike has steal."
   ],
   "correta": 3,
-  "explicacao": "Was stolen.",
+  "explicacao": "Was stolen is the past passive (steal–stole–stolen). Is stole/has steal mix forms, was steal lacks the participle, and my bike stole makes the bike the thief.",
   "imagem": "imagens/MIL-q45913.png",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
@@ -6096,7 +6096,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'You ____ wear a seat belt. It is the law.'",
+  "enunciado": "Complete the safety instruction: “You ____ wear a seat belt whenever the car is moving. It is the law, and fines are applied to those who ignore it.” The modal of obligation, followed by the base form, is:",
   "alternativas": [
    "must",
    "must wearing",
@@ -6105,7 +6105,7 @@
    "must to"
   ],
   "correta": 0,
-  "explicacao": "Obligation: must + base.",
+  "explicacao": "Obligation: must + base form (must wear). Modals take no -s, no -ed and no to before the main verb, and must wearing is malformed.",
   "imagem": "imagens/MIL-q45916.png",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
@@ -6116,7 +6116,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: '____ I open the window, please?'",
+  "enunciado": "Complete the polite request in a formal meeting: “____ I open the window, please? The room is getting rather warm, and everyone seems uncomfortable.” The modal traditionally used to ask for permission in this register is:",
   "alternativas": [
    "Shall to",
    "Must to",
@@ -6125,7 +6125,7 @@
    "Am"
   ],
   "correta": 3,
-  "explicacao": "Permission request: May I...?",
+  "explicacao": "May I open...? is the formal permission request. Shall to, must to and do must are malformed, and am cannot introduce this request.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6135,7 +6135,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'He ____ swim very well when he was five.'",
+  "enunciado": "Complete the memory: “He ____ swim very well when he was five, crossing the whole pool without help, to the surprise of his instructors.” The ability belongs to the past, so the past form of “can” is required. Choose the correct form:",
   "alternativas": [
    "cans",
    "could swimming",
@@ -6144,7 +6144,7 @@
    "could"
   ],
   "correta": 4,
-  "explicacao": "Past ability: could.",
+  "explicacao": "Past ability: could swim. Cans is not a modal form, could takes the base form (not swimming/to), and can yesterday mixes present modal with past time.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6193,7 +6193,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct preposition: 'The ship arrived ____ the port at dawn.'",
+  "enunciado": "Complete the log entry: “The ship arrived ____ the port at dawn, after a calm night at sea.” The verb “arrive” is followed by a specific preposition before a place such as a port or station. Choose the correct preposition:",
   "alternativas": [
    "by of",
    "in to",
@@ -6202,7 +6202,7 @@
    "at"
   ],
   "correta": 4,
-  "explicacao": "Arrive at a place.",
+  "explicacao": "Arrive at a specific place (the port, the station). The other options are invented combinations that English does not use after arrive.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6212,7 +6212,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct preposition: 'She is interested ____ music.'",
+  "enunciado": "Complete the sentence about a hobby: “She is interested ____ music, especially jazz, and plays the piano every weekend.” The adjective “interested” is followed by a fixed preposition. Choose the correct one:",
   "alternativas": [
    "in",
    "with of",
@@ -6221,7 +6221,7 @@
    "on"
   ],
   "correta": 0,
-  "explicacao": "Interested in.",
+  "explicacao": "Interested in is the fixed combination. At, on and the invented with of / for to do not collocate with interested.",
   "imagem": "imagens/MIL-q45922.png",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
@@ -6232,7 +6232,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct preposition: 'He has lived here ____ 2010.'",
+  "enunciado": "Complete: “He has lived here ____ 2010, when he moved to this city for work.” The present perfect with a starting point in time requires a specific preposition before the year. Choose the correct preposition:",
   "alternativas": [
    "since",
    "for",
@@ -6241,7 +6241,7 @@
    "until of"
   ],
   "correta": 0,
-  "explicacao": "Since + starting point.",
+  "explicacao": "Since + starting point (since 2010). For needs a duration (for fifteen years); by and the invented forms do not express the starting point here.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6290,7 +6290,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'This exercise is ____ than the last one.'",
+  "enunciado": "Complete the comparison: “This exercise is ____ than the last one, so most students finished it quickly.” The adjective “easy” forms its comparative with -er, changing the final -y. Choose the correct form:",
   "alternativas": [
    "more easy",
    "easier",
@@ -6299,7 +6299,7 @@
    "most easy than"
   ],
   "correta": 1,
-  "explicacao": "Easier than.",
+  "explicacao": "Easier than is the comparative of easy (y → ier). More easy is not used for this short adjective, easiest/most easy are superlatives, and easyer misspells the change.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6309,7 +6309,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'He is the ____ student in the class.'",
+  "enunciado": "Complete the praise: “He is the ____ student in the class, always getting the highest marks in every subject.” The irregular adjective “good” has a special superlative form after “the”. Choose the correct form:",
   "alternativas": [
    "goodest",
    "better",
@@ -6318,7 +6318,7 @@
    "more best"
   ],
   "correta": 2,
-  "explicacao": "Superlative of good is best.",
+  "explicacao": "The superlative of good is best. Better is the comparative, and goodest/most good/more best are non-existent forms.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6328,7 +6328,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'Today is ____ than yesterday.'",
+  "enunciado": "Complete the weather comparison: “Today is ____ than yesterday, so we decided to go to the beach instead of staying indoors.” The short adjective “hot” doubles its final consonant before -er. Choose the correct form:",
   "alternativas": [
    "hotter",
    "hoter",
@@ -6337,7 +6337,7 @@
    "most hot than"
   ],
   "correta": 0,
-  "explicacao": "Hotter than.",
+  "explicacao": "Hotter than, with doubled t. Hoter misspells it, more hot is not the standard comparative here, and hottest/most hot are superlatives, incompatible with than.",
   "imagem": "imagens/MIL-q45928.png",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
@@ -6386,16 +6386,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct pronoun: 'The man ____ called you is my uncle.'",
+  "enunciado": "Complete the identification: “The man ____ called you this morning is my uncle, the one who lives abroad.” The relative pronoun refers to a person and works as subject of “called”. Choose the correct pronoun:",
   "alternativas": [
    "who",
    "what",
-   "which for people only here",
-   "whom is subject",
-   "whose is subject"
+   "which",
+   "whom",
+   "whose"
   ],
   "correta": 0,
-  "explicacao": "Who for people as subject.",
+  "explicacao": "Who refers to people as subject of the relative clause. Which is for things, whom is object form, whose shows possession, and what cannot be used this way.",
   "imagem": "imagens/MIL-q45931.png",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
@@ -6406,16 +6406,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct pronoun: 'The book ____ I bought is new.'",
+  "enunciado": "Complete: “The book ____ I bought yesterday is new, and I have already read the first chapter; I intend to finish it at the weekend.” The relative pronoun refers to a thing and works as object of “bought”. Choose the correct pronoun:",
   "alternativas": [
    "where",
-   "who for things",
+   "who",
    "whose",
-   "whom subject",
+   "whom",
    "that"
   ],
   "correta": 4,
-  "explicacao": "That for things as object.",
+  "explicacao": "That refers to things as object: the book that I bought. Who/whom are for people, whose shows possession, and where indicates place.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6425,16 +6425,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct pronoun: 'This is the house ____ I was born.'",
+  "enunciado": "Complete the sentence about origins: “This is the house ____ I was born and where I spent my childhood.” The relative word refers to a place and introduces the clause without a preposition. Choose the correct word:",
   "alternativas": [
-   "which person",
+   "which",
    "who",
    "whose",
    "where",
    "whom"
   ],
   "correta": 3,
-  "explicacao": "Where for place.",
+  "explicacao": "Where refers to place: the house where I was born. Who/whom are for people, whose shows possession, and which alone would need a preposition (in which).",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6483,16 +6483,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the reported form: He said, 'I am tired.' He said that he ____ tired.",
+  "enunciado": "Report the statement made after a long walk: He said, “I am tired after the long journey.” In reported speech with a past reporting verb, the present “am” shifts back, and “I” becomes “he”. He said that he ____ tired.",
   "alternativas": [
-   "were I",
+   "were",
    "is yesterday",
    "be",
    "am",
    "was"
   ],
   "correta": 4,
-  "explicacao": "Backshift: am -> was.",
+  "explicacao": "Backshift: am → was, so he said he was tired. Am keeps the direct form, were disagrees with he, and be/is yesterday are malformed here.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6502,7 +6502,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the reported form: She said, 'I will call you.' She said she ____ call me.",
+  "enunciado": "Report the promise: She said, “I will call you as soon as I arrive, without fail, tonight.” In reported speech, “will” shifts to its past form and “you” becomes “me”. She said she ____ call me as soon as she arrived.",
   "alternativas": [
    "would",
    "would to",
@@ -6511,7 +6511,7 @@
    "will yesterday"
   ],
   "correta": 0,
-  "explicacao": "Will -> would in reported speech.",
+  "explicacao": "Will → would in reported speech: she said she would call me. Would to is malformed, call/calls lack the modal, and will yesterday mixes forms.",
   "imagem": "imagens/MIL-q45937.png",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
@@ -6522,7 +6522,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the reported form: 'Where do you live?' he asked. He asked where I ____.",
+  "enunciado": "Report the question asked during the interview: “Where do you live?” he asked, wanting also to know how long the candidate had lived there. In reported questions the word order becomes statement order and the verb shifts back. He asked where I ____.",
   "alternativas": [
    "to live",
    "live yesterday",
@@ -6531,7 +6531,7 @@
    "living"
   ],
   "correta": 3,
-  "explicacao": "Backshift: live -> lived.",
+  "explicacao": "Reported question: he asked where I lived (backshift, statement order). Lives disagrees, living/to live are non-finite, and live yesterday is malformed.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6580,7 +6580,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct meaning: 'Please turn off the lights.' Turn off means:",
+  "enunciado": "Read the instruction posted in the dormitory: “Please turn off the lights when you leave the room, to save energy, before closing the door and going to the parade ground.” In this context, the phrasal verb “turn off” means:",
   "alternativas": [
    "switch on",
    "increase",
@@ -6589,7 +6589,7 @@
    "switch off"
   ],
   "correta": 4,
-  "explicacao": "Turn off = switch off.",
+  "explicacao": "Turn off = switch off, stopping a device/light. Switch on is the opposite; increase, repair and paint are unrelated actions.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6599,16 +6599,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'I am looking ____ my keys. I cannot find them.'",
+  "enunciado": "Complete the explanation: “I am looking ____ my keys. I cannot find them anywhere, and I am already late.” The phrasal verb meaning “search for” is formed with a specific particle. Choose the correct particle:",
   "alternativas": [
    "for",
-   "up to",
-   "after of",
-   "into of",
-   "at of"
+   "up",
+   "after",
+   "into",
+   "at"
   ],
   "correta": 0,
-  "explicacao": "Look for = search.",
+  "explicacao": "Look for means search for. Look up (consult), look after (take care of), look into (investigate) and look at (direct the eyes) have different meanings.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6618,16 +6618,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct meaning: 'The plane took off at noon.' Took off means:",
+  "enunciado": "Read the announcement: “The plane took off at noon, right on schedule, despite the morning fog, and soon disappeared into the low clouds.” In this context, the phrasal verb “took off” means the plane:",
   "alternativas": [
-   "arrived",
-   "was repaired",
+   "arrived at its destination",
+   "was repaired on the runway",
    "left the ground",
-   "stopped",
-   "landed"
+   "stopped before the runway",
+   "landed safely"
   ],
   "correta": 2,
-  "explicacao": "Take off = leave the ground.",
+  "explicacao": "Take off means leave the ground at departure. Arrive and land describe the end of the flight; repair and stop do not match the schedule context.",
   "imagem": "imagens/MIL-q45943.png",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
@@ -6676,16 +6676,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'There is not ____ water in the bottle.'",
+  "enunciado": "Complete the complaint: “There is not ____ water in the bottle to fill even one glass.” “Water” is uncountable, and the sentence is negative, which guides the choice of quantifier. Choose the correct form:",
   "alternativas": [
    "much",
-   "several of",
+   "several",
    "many",
-   "a few of",
+   "a few",
    "few"
   ],
   "correta": 0,
-  "explicacao": "Much with uncountable water in negative.",
+  "explicacao": "Much is used with uncountable nouns, especially in negatives: not much water. Many/several/a few/few require countable plural nouns.",
   "imagem": "imagens/MIL-q45946.png",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
@@ -6696,7 +6696,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'How ____ students are there?'",
+  "enunciado": "Complete the question at the school office: “How ____ students are there in the new class this year?” “Students” is a countable plural noun, which determines the quantifier after “how”. Choose the correct form:",
   "alternativas": [
    "many",
    "little",
@@ -6705,7 +6705,7 @@
    "amount"
   ],
   "correta": 0,
-  "explicacao": "Many with countable students.",
+  "explicacao": "How many + countable plural (students). Much/little/a little go with uncountable nouns, and amount alone does not form this question.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6715,7 +6715,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct form: 'I have ____ friends in this city, only two.'",
+  "enunciado": "Complete the statement: “I have ____ friends in this city, only two, because I moved here recently.” The quantifier must suit a countable noun and convey the negative idea of “only two”. Choose the correct form:",
   "alternativas": [
    "amount of",
    "a little",
@@ -6724,7 +6724,7 @@
    "much"
   ],
   "correta": 2,
-  "explicacao": "Few with countable friends, negative sense.",
+  "explicacao": "Few + countable plural conveys “only a small number”, matching “only two”. Little/a little/much are for uncountables, and amount of does not fit.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6773,16 +6773,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct article: 'She is ____ honest person.'",
+  "enunciado": "Complete the description: “She is ____ honest person, always telling the truth even when it is difficult.” Although “honest” begins with the letter h, the sound is a vowel sound, which decides the article. Choose the correct article:",
   "alternativas": [
    "a",
-   "the one only",
-   "a the",
+   "the",
+   "one",
    "an",
-   "no article needed here"
+   "no article"
   ],
   "correta": 3,
-  "explicacao": "An before vowel sound in honest.",
+  "explicacao": "An honest person, because honest starts with a vowel sound (the h is silent). A would precede a consonant sound; the/one/no article do not fit this first mention of a profession/quality.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6792,16 +6792,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct article: '____ sun rises in the east.'",
+  "enunciado": "Complete the general truth: “____ sun rises in the east and sets in the west, every single day.” The noun refers to something unique in our world, which requires a specific article. Choose the correct article:",
   "alternativas": [
-   "One of",
+   "One",
    "A",
    "An",
    "The",
    "No article"
   ],
   "correta": 3,
-  "explicacao": "Unique noun: the sun.",
+  "explicacao": "The sun, because it is unique. A/an would suggest one among many, one alone does not work as article here, and omitting the article is ungrammatical.",
   "imagem": "imagens/MIL-q45952.png",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
@@ -6812,7 +6812,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct sentence (article with musical instrument):",
+  "enunciado": "Choose the sentence that correctly uses the article with a musical instrument, as in the pattern taught for playing instruments in general — for instance, accompanying the school choir — without referring to a specific piano in the room:",
   "alternativas": [
    "He plays an piano very well.",
    "He play the piano very well yesterday now.",
@@ -6821,7 +6821,7 @@
    "He plays piano the very well."
   ],
   "correta": 2,
-  "explicacao": "Play the piano.",
+  "explicacao": "Play the piano is the standard pattern for instruments. An piano is wrong, the verb must agree (plays), and the remaining word orders are scrambled.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6870,7 +6870,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct connector: 'He studied hard; ____, he passed the exam.'",
+  "enunciado": "Complete the result: “He studied hard for months; ____, he passed the exam with an excellent grade.” The second part presents the consequence of the effort described in the first. Choose the correct connector:",
   "alternativas": [
    "but",
    "although",
@@ -6879,7 +6879,7 @@
    "despite"
   ],
   "correta": 2,
-  "explicacao": "Result: therefore.",
+  "explicacao": "Therefore introduces the result/consequence. But/however/although/despite express contrast or concession, which would invert the logic of effort and success.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6889,16 +6889,16 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct connector: '____ it was raining, we went out.'",
+  "enunciado": "Complete the sentence: “____ it was raining heavily, we went out for our morning run as planned.” The first clause admits an obstacle that does not prevent the action in the second. Choose the correct connector:",
   "alternativas": [
-   "Unless of",
+   "Unless",
    "So that",
-   "Because of rain only",
+   "Because",
    "Therefore",
    "Although"
   ],
   "correta": 4,
-  "explicacao": "Concession: Although.",
+  "explicacao": "Although introduces concession: despite the rain, we went out. Because/therefore/so that express cause, result or purpose; unless introduces a negative condition.",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },
  {
@@ -6908,7 +6908,7 @@
   "concursos": [
    "efomm"
   ],
-  "enunciado": "Choose the correct connector: 'She was tired ____ she had worked all day.'",
+  "enunciado": "Complete the explanation: “She was tired ____ she had worked all day without a break and needed to rest before the next shift.” The second clause gives the reason for the tiredness stated in the first. Choose the correct connector:",
   "alternativas": [
    "but",
    "however",
@@ -6917,7 +6917,7 @@
    "because"
   ],
   "correta": 4,
-  "explicacao": "Reason: because.",
+  "explicacao": "Because introduces the reason: tired because she had worked all day. But/however/although contrast, and therefore would present a result, inverting the logic.",
   "imagem": "imagens/MIL-q45958.png",
   "termos": "Língua Estrangeira (Inglês) Língua Inglesa"
  },

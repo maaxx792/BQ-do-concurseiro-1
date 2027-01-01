@@ -148,7 +148,7 @@ body.sem-acesso button.pri{width:100%;padding:16px;border-radius:16px;font-size:
 /* ---------- Desktop ---------- */
 @media(min-width:900px){
   body{padding-left:244px}
-  header{position:fixed;inset:0 auto 0 0;width:244px;flex-direction:column;align-items:stretch;background:linear-gradient(180deg,#0a1120,#04060d);border-right:1px solid var(--line);padding:28px 16px;margin:0;backdrop-filter:none}
+  header{position:fixed;inset:0 auto 0 0;width:252px;flex-direction:column;align-items:stretch;background:linear-gradient(180deg,#0a1120,#04060d);border-right:1px solid var(--line);padding:30px 22px;margin:0;backdrop-filter:none}
   header b{margin:0 0 30px}
   nav{position:static;grid-template-columns:1fr;gap:6px;background:none;border:0;padding:0;box-shadow:none;backdrop-filter:none}
   nav button{flex-direction:row;justify-content:flex-start;gap:13px;font-size:1rem;padding:13px 14px;border-radius:15px}
@@ -404,7 +404,8 @@ let areas = [];
 function capas(abrirArea, aba){
   const visiveis = areas.map((a,i) => [a,i]).filter(([a]) => !a.abas || a.abas.includes(aba));
   const cartao = ([a,i]) => `<div class="capa-wrap"><button class="capa${a.capa_pronta ? " pronta" : a.secao && a.secao !== "concursos" ? " texto" : ""}" data-area="${i}"${a.cor ? ` style="background:repeating-linear-gradient(135deg,#ffffff0a 0 14px,transparent 14px 28px),linear-gradient(160deg,${a.cor},#0a0502)"` : ""}><img src="${esc(BASE + a.capa)}" alt="" onerror="this.remove()"><b>${esc(a.nome)}</b></button><div class="nome-capa">${esc(a.nome)}</div></div>`;
-  const emLista = localStorage.visao === "lista";
+  const chaveVisao = aba === "lista" ? "visaoQuestoes" : "visao";
+  const emLista = localStorage[chaveVisao] === "lista";
   const classe = emLista ? "capas lista" : "capas";
   main.insertAdjacentHTML("beforeend", `<p><button id="alternar-visao">${emLista ? "▦ Ver em grade" : "☰ Ver em lista"}</button></p>`);
   const ordemConcurso = a => a.id === "militares" ? 0 : a.id === "policiais" ? 1 : a.id === "enem" ? 3 : 2;
@@ -419,9 +420,9 @@ function capas(abrirArea, aba){
     main.insertAdjacentHTML("beforeend", `<div class="${classe}">${visiveis.map(cartao).join("")}</div>`);
   }
   $("#alternar-visao").onclick = () => {
-    localStorage.visao = localStorage.visao === "lista" ? "grade" : "lista";
-    document.querySelectorAll(".capas").forEach(el => el.classList.toggle("lista", localStorage.visao === "lista"));
-    $("#alternar-visao").textContent = localStorage.visao === "lista" ? "▦ Ver em grade" : "☰ Ver em lista";
+    localStorage[chaveVisao] = localStorage[chaveVisao] === "lista" ? "grade" : "lista";
+    document.querySelectorAll(".capas").forEach(el => el.classList.toggle("lista", localStorage[chaveVisao] === "lista"));
+    $("#alternar-visao").textContent = localStorage[chaveVisao] === "lista" ? "▦ Ver em grade" : "☰ Ver em lista";
   };
   main.querySelectorAll("[data-area]").forEach(b => b.onclick = () => abrirArea(areas[b.dataset.area]));
 }
@@ -688,12 +689,20 @@ async function abrir(c){
     <button class="pri" data-m="${esc(nome)}" data-r="0">Resolver novas</button>
     <button data-m="${esc(nome)}" data-r="1">Revisar erros</button></section>`;
   };
-  main.innerHTML = `<h1>${esc(c.nome)}</h1>` + divisao("Geral (todas as matérias)", () => true)
+  const especificas = {esa: [["Sargento Músico", ["Teoria Musical"]], ["Sargento de Saúde", ["Técnico em Enfermagem"]]]}[c.id] || [];
+  const matsEspecificas = especificas.flatMap(([, ms]) => ms);
+  main.innerHTML = `<h1>${esc(c.nome)}</h1>`
+    + divisao(especificas.length ? "Geral (prova básica)" : "Geral (todas as matérias)", q => !matsEspecificas.includes(q.materia))
+    + especificas.map(([nome, ms]) => divisao(nome, q => ms.includes(q.materia))).join("")
     + materias.map(m => divisao(m, q => q.materia === m)).join("");
   main.querySelectorAll("[data-m]").forEach(b => b.onclick = () => {
     const revisar = b.dataset.r === "1", m = b.dataset.m;
+    const esp = {esa: [["Sargento Músico", ["Teoria Musical"]], ["Sargento de Saúde", ["Técnico em Enfermagem"]]]}[c.id] || [];
+    const doNivel = esp.find(([nome]) => nome === m);
     const fila = embaralhar(qs.filter(q =>
-      (m.startsWith("Geral") || q.materia === m) && (revisar ? resp[q.id] === 0 : !(q.id in resp))));
+      (m.startsWith("Geral") ? !esp.flatMap(([, ms]) => ms).includes(q.materia)
+        : doNivel ? doNivel[1].includes(q.materia) : q.materia === m)
+      && (revisar ? resp[q.id] === 0 : !(q.id in resp))));
     if(!fila.length) return aviso(revisar ? "Nenhum erro para revisar aqui." : "Você já respondeu todas daqui.");
     questao(c, fila, 0);
   });

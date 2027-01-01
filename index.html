@@ -103,14 +103,16 @@ img{max-width:100%}
 .capas:not(.lista) .capa b{display:none}
 .capas.lista .nome-capa{display:none}
 .capas.lista .capa-wrap{display:block}
-.capa{position:relative;aspect-ratio:3/4;padding:0;overflow:hidden;border-radius:24px;border:1px solid #ffffff26;background:repeating-linear-gradient(135deg,#ffffff0a 0 14px,transparent 14px 28px),linear-gradient(160deg,#1f6bff,#02040a);box-shadow:0 20px 46px #000a;transition:transform .25s,box-shadow .25s}
-.capa:hover{transform:translateY(-5px);box-shadow:0 28px 58px #1f6bff55}
+.capa{position:relative;aspect-ratio:3/4;padding:0;overflow:hidden;border-radius:24px;border:none;background:#0a0f1e;box-shadow:0 20px 46px #000a;transition:transform .25s,box-shadow .25s}
+.capa:hover{transform:translateY(-5px);box-shadow:0 28px 58px #000c}
 .capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.25,1)}
 .capa:hover img{transform:scale(1.08)}
 .capa b{position:absolute;inset:auto 0 0;padding:56px 16px 16px;background:linear-gradient(transparent,#000e);text-align:left;font:800 1.25rem/1.15 "Bricolage Grotesque",sans-serif;color:#fff}
 .capa b small{display:block;font:500 .8rem Figtree,sans-serif;color:#c8d0ea;margin-top:4px}
 .capas.lista .capa{aspect-ratio:auto;height:80px;width:100%}
 .capas:not(.lista) .capa.pronta b{display:none}
+.capas:not(.lista) .capa.texto b{display:grid;place-items:center;inset:0;padding:18px;background:none;text-align:center;font-size:1.45rem;text-shadow:0 2px 18px #000a}
+.capa-wrap:has(.capa.texto) .nome-capa{display:none}
 .capas.lista .capa.pronta img{object-position:center 30%}
 /* ---------- Anki ---------- */
 .anki-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
@@ -401,7 +403,7 @@ function login(){
 let areas = [];
 function capas(abrirArea, aba){
   const visiveis = areas.map((a,i) => [a,i]).filter(([a]) => !a.abas || a.abas.includes(aba));
-  const cartao = ([a,i]) => `<div class="capa-wrap"><button class="capa${a.capa_pronta ? " pronta" : ""}" data-area="${i}"${a.cor ? ` style="background:repeating-linear-gradient(135deg,#ffffff0a 0 14px,transparent 14px 28px),linear-gradient(160deg,${a.cor},#0a0502)"` : ""}><img src="${esc(BASE + a.capa)}" alt="" onerror="this.remove()"><b>${esc(a.nome)}</b></button><div class="nome-capa">${esc(a.nome)}</div></div>`;
+  const cartao = ([a,i]) => `<div class="capa-wrap"><button class="capa${a.capa_pronta ? " pronta" : a.secao && a.secao !== "concursos" ? " texto" : ""}" data-area="${i}"${a.cor ? ` style="background:repeating-linear-gradient(135deg,#ffffff0a 0 14px,transparent 14px 28px),linear-gradient(160deg,${a.cor},#0a0502)"` : ""}><img src="${esc(BASE + a.capa)}" alt="" onerror="this.remove()"><b>${esc(a.nome)}</b></button><div class="nome-capa">${esc(a.nome)}</div></div>`;
   const emLista = localStorage.visao === "lista";
   const classe = emLista ? "capas lista" : "capas";
   main.insertAdjacentHTML("beforeend", `<p><button id="alternar-visao">${emLista ? "▦ Ver em grade" : "☰ Ver em lista"}</button></p>`);

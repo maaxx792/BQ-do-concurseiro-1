@@ -61,7 +61,6 @@
     "nome": "Bombeiros e SAMU",
     "capa": "capas/bombeiros-samu.jpg",
     "concursos": [
-      "cbc",
       "cbm",
       "samu"
     ],
@@ -132,7 +131,6 @@
     "nome": "Petróleo e Energia",
     "capa": "capas/petroleo-energia.jpg",
     "concursos": [
-      "eletrobras",
       "petrobras",
       "transpetro"
     ],

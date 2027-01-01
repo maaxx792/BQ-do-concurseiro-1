@@ -175,12 +175,13 @@ addEventListener("visibilitychange", () => document.hidden && gravar());
 
 // ---------- telas ----------
 const ico = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
-const ABAS = [["painel","Início","M3 11l9-8 9 8M5 10v10h14V10"],["lista","Questões","M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"],["materiais","Materiais","M3 6a2 2 0 012-2h4l2 3h8a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2z"],["anki","Anki","M8 4h11a1 1 0 011 1v11M4 8h12v12H4z"]];
+const ABAS = [["painel","Início","M3 11l9-8 9 8M5 10v10h14V10"],["materiais","Materiais","M3 6a2 2 0 012-2h4l2 3h8a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2z"],["anki","Anki","M8 4h11a1 1 0 011 1v11M4 8h12v12H4z"],["lista","Questões","M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"]];
 function topo(aba){
   $("header").innerHTML = `<b>QG do Concurseiro</b><button id="voltar-site" ${pilhaTelas.length > 1 ? "" : "hidden"}>← Voltar</button><nav>${ABAS.map(([id,nome,d]) => `<button data-a="${id}">${ico(d)}${nome}</button>`).join("")}</nav><button data-a="configuracoes">⚙ Configurações</button>`;
   $(`[data-a="${aba}"]`)?.setAttribute("aria-current","page");
   $("header").querySelectorAll("nav button, button[data-a]").forEach(x => x.onclick = () => {
     if(sb && user && nivelAcesso === 0) return telaChave();
+    if(x.dataset.a !== "configuracoes"){ pilhaTelas = []; ultimaTela = ""; }
     ({painel, lista:() => lista(), materiais:() => materiais(), anki, configuracoes})[x.dataset.a]?.();
   });
   const bv = $("#voltar-site"); if(bv) bv.onclick = () => history.back();
@@ -372,7 +373,7 @@ async function painel(){
   const {n, ok} = numeros(), nivel = Math.floor(P.xp/100)+1, hoje = P.ult === dia() ? P.hoje : 0;
   const medalhas = [["Primeiro passo","1 questão",n>=1],["Aquecido","50 questões",n>=50],["Maratonista","500 questões",n>=500],["Constância","7 dias seguidos",P.seq>=7],["Pontaria","80% em 20 ou mais",n>=20&&ok/n>=.8],["Nível 10","900 XP",nivel>=10]];
   const card = (v,l,c) => `<div class="tile" style="--c:${c}"><p class="num">${v}</p><small>${l}</small></div>`;
-  const patente = ["Recruta","Soldado","Cabo","Sargento","Subtenente","Tenente","Capitão","Major","Coronel","General"][Math.min(9, Math.floor((nivel-1)/3))];
+  const patente = ["Iniciante","Estudante","Dedicado","Focado","Determinado","Avançado","Expert","Mestre","Elite","Lenda"][Math.min(9, Math.floor((nivel-1)/3))];
   const semana = [6,5,4,3,2,1,0].map(d => [new Date(Date.now()-d*864e5).toLocaleDateString("pt-BR",{weekday:"short"}).replace(".",""), P.hist?.[dia(-d)] || 0]);
   const max = Math.max(P.meta, ...semana.map(x => x[1]));
   main.innerHTML = `<section class="box hero"><div class="anel" style="--p:${P.xp%100}"><div><p class="num">${nivel}</p><small>nível</small></div></div>

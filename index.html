@@ -113,6 +113,8 @@ img{max-width:100%}
 .capas:not(.lista) .capa.pronta b{display:none}
 .capas:not(.lista) .capa.texto b{display:grid;place-items:center;inset:0;padding:18px;background:none;text-align:center;font-size:1.45rem;text-shadow:0 2px 18px #000a}
 .capa-wrap:has(.capa.texto) .nome-capa{display:none}
+.capa.concurso b{display:grid;place-items:center;inset:0;padding:18px;background:none;text-align:center;font-size:1.5rem;text-shadow:0 2px 18px #000a}
+.nome-capa small{color:var(--mut);font-weight:500}
 .capas.lista .capa.pronta img{object-position:center 30%}
 /* ---------- Anki ---------- */
 .anki-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
@@ -404,10 +406,10 @@ let areas = [];
 function capas(abrirArea, aba){
   const visiveis = areas.map((a,i) => [a,i]).filter(([a]) => !a.abas || a.abas.includes(aba));
   const cartao = ([a,i]) => `<div class="capa-wrap"><button class="capa${a.capa_pronta ? " pronta" : a.secao && a.secao !== "concursos" ? " texto" : ""}" data-area="${i}"${a.cor ? ` style="background:repeating-linear-gradient(135deg,#ffffff0a 0 14px,transparent 14px 28px),linear-gradient(160deg,${a.cor},#0a0502)"` : ""}><img src="${esc(BASE + a.capa)}" alt="" onerror="this.remove()"><b>${esc(a.nome)}</b></button><div class="nome-capa">${esc(a.nome)}</div></div>`;
-  const chaveVisao = aba === "lista" ? "visaoQuestoes" : "visao";
-  const emLista = localStorage[chaveVisao] === "lista";
+  const chaveVisao = "visao";
+  const emLista = aba !== "lista" && localStorage.visao === "lista";
   const classe = emLista ? "capas lista" : "capas";
-  main.insertAdjacentHTML("beforeend", `<p><button id="alternar-visao">${emLista ? "▦ Ver em grade" : "☰ Ver em lista"}</button></p>`);
+  if(aba !== "lista") main.insertAdjacentHTML("beforeend", `<p><button id="alternar-visao">${emLista ? "▦ Ver em grade" : "☰ Ver em lista"}</button></p>`);
   const ordemConcurso = a => a.id === "militares" ? 0 : a.id === "policiais" ? 1 : a.id === "enem" ? 3 : 2;
   visiveis.sort((x,y) => ordemConcurso(x[0]) - ordemConcurso(y[0]));
   if(aba === "materiais"){
@@ -419,7 +421,7 @@ function capas(abrirArea, aba){
   } else {
     main.insertAdjacentHTML("beforeend", `<div class="${classe}">${visiveis.map(cartao).join("")}</div>`);
   }
-  $("#alternar-visao").onclick = () => {
+  const btnVisao = $("#alternar-visao"); if(btnVisao) btnVisao.onclick = () => {
     localStorage[chaveVisao] = localStorage[chaveVisao] === "lista" ? "grade" : "lista";
     document.querySelectorAll(".capas").forEach(el => el.classList.toggle("lista", localStorage[chaveVisao] === "lista"));
     $("#alternar-visao").textContent = localStorage[chaveVisao] === "lista" ? "▦ Ver em grade" : "☰ Ver em lista";
@@ -564,7 +566,9 @@ function lista(area){
     return capas(lista, "lista");
   }
   const cs = daArea(area);
-  main.innerHTML = `<h1>${esc(area.nome)}</h1>` + cs.map((c,i) => `<section class="box"><h2>${esc(c.nome)}</h2><p><small>Banca: ${esc(c.banca)}${P.atual===c.id?". Último estudado":""}</small></p><button class="pri" data-i="${i}">Resolver questões</button></section>`).join("");
+  const cores = ["#2563eb","#059669","#d97706","#dc2626","#7c3aed","#0891b2","#db2777","#65a30d","#ea580c","#4f46e5"];
+  main.innerHTML = `<h1>${esc(area.nome)}</h1><div class="capas">` + cs.map((c,i) =>
+    `<div class="capa-wrap"><button class="capa concurso" data-i="${i}" style="background:repeating-linear-gradient(135deg,#ffffff0a 0 14px,transparent 14px 28px),linear-gradient(160deg,${cores[i % cores.length]},#02040a)"><img src="${esc(BASE + "capas/" + c.id + ".jpg")}" alt="" onload="this.nextElementSibling.style.display='none'" onerror="this.remove()"><b>${esc(c.nome)}</b></button><div class="nome-capa">${esc(c.nome)}<br><small>Banca: ${esc(c.banca)}${P.atual===c.id?" · Último estudado":""}</small></div></div>`).join("") + `</div>`;
   main.querySelectorAll("[data-i]").forEach(b => b.onclick = () => abrir(cs[b.dataset.i]));
 }
 

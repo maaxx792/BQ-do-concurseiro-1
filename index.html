@@ -115,6 +115,9 @@ img{max-width:100%}
 .capa-wrap:has(.capa.texto) .nome-capa{display:none}
 .capa.concurso b{display:grid;place-items:center;inset:0;padding:18px;background:none;text-align:center;font-size:1.5rem;text-shadow:0 2px 18px #000a}
 .nome-capa small{color:var(--mut);font-weight:500}
+.titulo-busca{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:6px}
+.titulo-busca h1{margin:0}
+.titulo-busca input{flex:0 1 320px;margin-left:auto}
 .capas.lista .capa.pronta img{object-position:center 30%}
 /* ---------- Anki ---------- */
 .anki-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
@@ -559,9 +562,9 @@ function lista(area){
   if(sb && user && nivelAcesso < 3) return telaBloqueada("Questões", 3);
   topo("lista");
   if(!area){
-    main.innerHTML = `<h1>Questões</h1>
-    <section class="box"><input id="busca" type="search" placeholder="Pesquisar por área, matéria, assunto ou conteúdo…" autocomplete="off">
-    <div id="busca-resultado"></div></section><h2>Escolha a área</h2>`;
+    main.innerHTML = `<div class="titulo-busca"><h1>Questões</h1>
+    <input id="busca" type="search" placeholder="Pesquisar…" autocomplete="off"></div>
+    <div id="busca-resultado"></div><h2>Escolha a área</h2>`;
     let espera; $("#busca").oninput = e => { clearTimeout(espera); espera = setTimeout(() => buscar(e.target.value), 350); };
     return capas(lista, "lista");
   }

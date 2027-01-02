@@ -567,7 +567,7 @@ async function painel(){
   <p style="margin:6px 0">Simulados <b>${Math.min(garantirSemana().simulados, P.metaSemanaSim ?? 1)}/${P.metaSemanaSim ?? 1}</b></p>
   <div class="bar"><i style="width:${Math.min(100, garantirSemana().simulados/(P.metaSemanaSim ?? 1)*100)}%"></i></div></div>
   </section>
-  <section class="box"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><h2 style="margin:0">Conquistas</h2><button class="pri" id="abrir-conquistas">🏆 Ver conquistas</button></div><p>${desbloqueadas} de ${medalhas.length} desbloqueadas</p>
+  <section class="box"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><h2 style="margin:0">Conquistas</h2><button class="pri" id="abrir-conquistas" style="padding:8px 14px;font-size:.9rem">🏆 Ver conquistas</button></div><p style="margin:14px 0 18px">${desbloqueadas} de ${medalhas.length} desbloqueadas</p>
   ${recentes.length ? `<div class="grid">${recentes.map(([icone,t,d],i) => `<div class="medal on" style="--cor:${["#f59e0b55","#22c55e55","#3b82f655"][i]}"><span class="icone">${icone}</span><b>${t}</b><br><small>${d}</small><br><small>✓ ${P.conquistas[t].split("-").reverse().join("/")}</small></div>`).join("")}</div>` : ""}
   </section>` : `<section class="box"><h2>Seu Anki</h2><p>Revise os cartões do dia e mantenha a sequência. Seus materiais estão na aba Materiais.</p><p><button class="pri" id="rev-anki2">Revisar agora</button></p></section>`}`;
   if($("#cont")) $("#cont").onclick = () => { const c = concursos.find(x => x.id === P.atual); c ? abrir(c) : lista(); };

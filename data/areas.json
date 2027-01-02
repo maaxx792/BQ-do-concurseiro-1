@@ -128,7 +128,7 @@
   },
   {
     "id": "petroleo-energia",
-    "nome": "Petróleo e Energia",
+    "nome": "Petróleo",
     "capa": "capas/petroleo-energia.jpg",
     "concursos": [
       "petrobras",

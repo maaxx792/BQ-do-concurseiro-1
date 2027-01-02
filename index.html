@@ -246,7 +246,7 @@ const fmt = texto => {
   return s;
 };
 
-const novo = () => ({v:1, xp:0, seq:0, ult:"", hoje:0, meta:10, atual:"", resp:{}, anki:{}});
+const novo = () => ({v:1, xp:0, seq:0, ult:"", hoje:0, meta:10, atual:"", resp:{}, anki:{}, revisao:{}, metaSemanaQ:200, metaSemanaSim:1});
 const dia = (d = 0) => new Date(Date.now() + d*864e5).toLocaleDateString("sv");
 let user = null, P = novo(), concursos = [], cache = {}, timer, sujo = false;
 let nivelAcesso = 0; // 0 sem chave, 1 Materiais, 2 +Anki, 3 +Questões
@@ -323,6 +323,10 @@ function configuracoes(){
   <p>Meta diária de questões: <b id="meta-valor">${P.meta}</b></p>
   <input type="range" id="meta-barra" min="10" max="80" step="1" value="${Math.min(80, Math.max(10, P.meta))}" style="width:100%">
   <p>${[10,20,30,50,80].map(n => `<button data-meta="${n}" class="${P.meta === n ? "pri" : ""}">${n}</button>`).join(" ")}</p>
+  <p>Meta semanal de questões: <b>${P.metaSemanaQ ?? 200}</b></p>
+  <p>${[50,100,200,300,500].map(n => `<button data-meta-semana="${n}" class="${(P.metaSemanaQ ?? 200) === n ? "pri" : ""}">${n}</button>`).join(" ")}</p>
+  <p>Meta semanal de simulados: <b>${P.metaSemanaSim ?? 1}</b></p>
+  <p>${[1,2,3].map(n => `<button data-meta-sim="${n}" class="${(P.metaSemanaSim ?? 1) === n ? "pri" : ""}">${n}</button>`).join(" ")}</p>
   <p><button id="fonte">${document.body.classList.contains("fonte-grande") ? "Fonte normal" : "Fonte maior"}</button>
   <button id="anim">${document.body.classList.contains("sem-animacao") ? "Ativar animações" : "Reduzir animações"}</button></p>
   <h2>Meus dados</h2>
@@ -350,6 +354,8 @@ function configuracoes(){
     configuracoes();
   };
   main.querySelectorAll("[data-meta]").forEach(b => b.onclick = () => { P.meta = +b.dataset.meta; salvar(); configuracoes(); });
+  main.querySelectorAll("[data-meta-semana]").forEach(b => b.onclick = () => { P.metaSemanaQ = +b.dataset.metaSemana; salvar(); configuracoes(); });
+  main.querySelectorAll("[data-meta-sim]").forEach(b => b.onclick = () => { P.metaSemanaSim = +b.dataset.metaSim; salvar(); configuracoes(); });
   const barra = $("#meta-barra");
   barra.oninput = () => { $("#meta-valor").textContent = barra.value; };
   barra.onchange = () => { P.meta = +barra.value; salvar(); configuracoes(); };
@@ -496,12 +502,25 @@ async function painel(){
   ${nivelAcesso >= 3 ? `<button class="pri" id="cont">Continuar estudando</button> <button id="sim">Fazer simulado</button>` : ""} <button class="${nivelAcesso >= 3 ? "" : "pri"}" id="rev-anki">Revisar no Anki</button> <button id="ir-materiais">Abrir materiais</button></div></section>
   <section class="grid" style="margin-bottom:18px">${card(seqAtual(),"dias seguidos","#98a2b8")}${card(P.xp,"XP total","#1f6bff")}${nivelAcesso >= 3 ? card((n?Math.round(ok/n*100):0)+"%","de acerto","#5c9dff") : card(NOMES_NIVEL[nivelAcesso] || "","seu acesso","#5c9dff")}</section>
   ${nivelAcesso >= 3 ? `<section class="box"><h2>Sua semana</h2><div class="semana">${semana.map(([d,v]) => `<div>${v}<i style="height:${v/max*75}%"></i>${d}</div>`).join("")}</div></section>
+  <section class="box"><h2>Hoje</h2>
+  <p>🛡️ Escudos de sequência: <b>${escudosRestantes()}</b> de 2 este mês <small>(protegem sua sequência se faltar um dia)</small></p>
+  ${nivelAcesso >= 3 ? `<p><button class="pri" id="questao-dia" ${P.questaoDia === dia() ? "disabled" : ""}>${P.questaoDia === dia() ? "✓ Questão do dia feita" : "⭐ Questão do dia"}</button>
+  <button id="revisao-erros">🔁 Revisão de erros (${Object.values(P.revisao || {}).flatMap(o => Object.values(o)).filter(([,v]) => v <= dia()).length} para hoje)</button></p>` : ""}
+  </section>
+  <section class="box"><h2>Meta da semana</h2>
+  <p>Questões: <b>${Math.min(garantirSemana().questoes, P.metaSemanaQ ?? 200)} de ${P.metaSemanaQ ?? 200}</b></p>
+  <div class="bar"><i style="width:${Math.min(100, garantirSemana().questoes/(P.metaSemanaQ ?? 200)*100)}%"></i></div>
+  <p>Simulados: <b>${Math.min(garantirSemana().simulados, P.metaSemanaSim ?? 1)} de ${P.metaSemanaSim ?? 1}</b></p>
+  <div class="bar"><i style="width:${Math.min(100, garantirSemana().simulados/(P.metaSemanaSim ?? 1)*100)}%"></i></div>
+  </section>
   <section class="box"><h2>Conquistas</h2><div class="grid">${medalhas.map(([t,d,on]) => `<div class="medal ${on?"on":""}"><b>${t}</b><br><small>${d}</small></div>`).join("")}</div></section>` : `<section class="box"><h2>Seu Anki</h2><p>Revise os cartões do dia e mantenha a sequência. Seus materiais estão na aba Materiais.</p><p><button class="pri" id="rev-anki2">Revisar agora</button></p></section>`}`;
   if($("#cont")) $("#cont").onclick = () => { const c = concursos.find(x => x.id === P.atual); c ? abrir(c) : lista(); };
   $("#rev-anki").onclick = anki;
   if($("#rev-anki2")) $("#rev-anki2").onclick = anki;
   if($("#ir-materiais")) $("#ir-materiais").onclick = () => materiais();
   if($("#sim")) $("#sim").onclick = simulado;
+  if($("#questao-dia")) $("#questao-dia").onclick = questaoDoDia;
+  if($("#revisao-erros")) $("#revisao-erros").onclick = revisaoErros;
 }
 
 let indiceBusca = null;
@@ -661,8 +680,30 @@ function carta(d, f){
     });
   };
 }
+const inicioSemana = () => { const d = new Date(); d.setDate(d.getDate() - ((d.getDay()+6)%7)); return d.toISOString().slice(0,10); };
+function garantirSemana(){
+  P.metaSemanaQ ??= 200; P.metaSemanaSim ??= 1;
+  if(!P.semana || P.semana.inicio !== inicioSemana()) P.semana = {inicio: inicioSemana(), questoes: 0, simulados: 0};
+  return P.semana;
+}
+function escudosRestantes(){
+  const mes = dia().slice(0,7);
+  if(!P.escudos || P.escudos.mes !== mes) P.escudos = {mes, restantes: 2};
+  return P.escudos.restantes;
+}
 function marcarDia(){
-  if(P.ult !== dia()){ P.seq = P.ult === dia(-1) ? P.seq+1 : 1; P.hoje = 0; P.ult = dia(); }
+  if(P.ult !== dia()){
+    if(P.ult === dia(-1)) P.seq++;
+    else if(P.ult && P.seq > 0 && escudosRestantes() > 0){
+      const faltaram = Math.round((new Date(dia()) - new Date(P.ult)) / 864e5) - 1;
+      if(faltaram >= 1 && faltaram <= P.escudos.restantes){
+        P.escudos.restantes -= faltaram; P.seq++;
+        aviso("🛡️ Escudo usado: sua sequência de " + P.seq + " dias foi mantida. Restam " + P.escudos.restantes + " este mês.");
+      } else P.seq = 1;
+    } else P.seq = 1;
+    P.hoje = 0; P.ult = dia();
+  }
+  garantirSemana().questoes++;
   P.hoje++;
   P.hist ??= {}; P.hist[dia()] = P.hoje; delete P.hist[dia(-8)];
   Object.keys(P.hist).filter(k => k < dia(-7)).forEach(k => delete P.hist[k]);
@@ -722,11 +763,18 @@ function questao(c, fila, i){
   ligarLapis();
   const botoes = main.querySelectorAll(".alt");
   botoes.forEach(b => b.onclick = () => {
-    const k = +b.dataset.k, acertou = k === q.correta, resp = P.resp[c.id];
+    const k = +b.dataset.k, acertou = k === q.correta, cAtual = q._c || c, resp = P.resp[cAtual.id] ??= {};
     const antes = resp[q.id], xp = antes === undefined ? (acertou?10:2) : (acertou && antes===0 ? 5 : 0);
     botoes.forEach(x => x.disabled = true);
     botoes[q.correta].classList.add("ok"); if(!acertou) b.classList.add("no"); else confete();
     resp[q.id] = acertou ? 1 : 0; P.xp += xp;
+    P.revisao ??= {}; const rev = P.revisao[cAtual.id] ??= {};
+    if(!acertou) rev[q.id] = [0, dia(1)];
+    else if(rev[q.id]){
+      const etapa = rev[q.id][0] + 1, intervalos = [1,3,7,15,30];
+      if(etapa >= intervalos.length) delete rev[q.id]; else rev[q.id] = [etapa, dia(intervalos[etapa])];
+    }
+    if(P.questaoDiaPendente === dia() && q._dia) P.questaoDia = dia();
     marcarDia(); salvar();
     $("#fim").innerHTML = `<h3>${acertou?"Certa resposta":"Resposta errada"}, +${xp} XP</h3><p>${fmt(q.explicacao)}</p>
     <button class="pri" id="prox">${i+1<fila.length?"Próxima questão":"Terminar"}</button>
@@ -739,6 +787,34 @@ function questao(c, fila, i){
   });
 }
 
+
+async function questaoDoDia(){
+  const c = concursos.find(x => x.id === P.atual) || concursos[0];
+  let qs; try { qs = await questoes(c); } catch(e){ return aviso(e.message); }
+  const dificeis = qs.filter(q => q.enunciado.length > 350);
+  const base = dificeis.length ? dificeis : qs;
+  let h = 0; for(const ch of dia() + c.id) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  const q = {...base[h % base.length], _c: c, _dia: true};
+  P.questaoDiaPendente = dia(); salvar();
+  aviso("Questão do dia de " + c.nome);
+  questao(c, [q], 0);
+}
+
+async function revisaoErros(){
+  P.revisao ??= {};
+  const fila = [];
+  for(const [cid, itens] of Object.entries(P.revisao)){
+    const vencidas = Object.entries(itens).filter(([,v]) => v[1] <= dia()).map(([id]) => id);
+    if(!vencidas.length) continue;
+    const c = concursos.find(x => x.id === cid); if(!c) continue;
+    try { const qs = await questoes(c);
+      for(const q of qs) if(vencidas.includes(q.id)) fila.push({...q, _c: c});
+    } catch(e){ return aviso(e.message); }
+  }
+  if(!fila.length) return aviso("Nenhum erro vencido para revisar hoje. Errou uma questão, ela volta aqui em 1, 3, 7, 15 e 30 dias.");
+  aviso(fila.length + " questões para revisar");
+  questao(fila[0]._c, embaralhar(fila), 0);
+}
 
 // ---------- simulado no formato do concurso ----------
 const SIMULADOS = {
@@ -775,6 +851,7 @@ function simulado(){
   $("#sim-c").onchange = info; info();
   $("#sim-ir").onclick = async () => {
     const c = concursos.find(x => x.id === $("#sim-c").value), cfg = SIMULADOS[c.id];
+    P.atual = c.id; salvar();
     let qs; try { qs = await questoes(c); } catch(e){ return aviso(e.message); }
     const fila = Object.entries(cfg.materias).flatMap(([m,n]) =>
       embaralhar(qs.filter(q => q.materia === m)).slice(0, n));
@@ -825,7 +902,7 @@ function resultado(c, fila, respostas){
     const m = porMateria[q.materia] ??= [0,0]; m[0] += acertou ? 1 : 0; m[1]++;
     if(respostas[q.id] !== undefined) resp[q.id] = acertou ? 1 : 0;
   }
-  P.xp += acertos * 5; marcarDia(); salvar();
+  P.xp += acertos * 5; garantirSemana().simulados++; marcarDia(); salvar();
   main.innerHTML = `<section class="box"><h1>Resultado: ${acertos} de ${fila.length}</h1>
   <p>${Math.round(acertos/fila.length*100)}% de acerto, +${acertos*5} XP.</p>
   ${Object.entries(porMateria).map(([m,[a,t]]) => `<p>${esc(m)} <small>${Math.round(a/t*100)}% de acerto</small></p><div class="bar"><i style="width:${a/t*100}%"></i></div>`).join("")}

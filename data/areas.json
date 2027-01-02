@@ -328,5 +328,16 @@
     "abas": [
       "materiais"
     ]
+  },
+  {
+    "id": "bancas",
+    "nome": "Bancas",
+    "capa": "capas/bancas.jpg",
+    "concursos": [],
+    "abas": [
+      "materiais"
+    ],
+    "secao": "concursos",
+    "cor": "#475569"
   }
 ]

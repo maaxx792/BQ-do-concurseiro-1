@@ -413,7 +413,7 @@ function capas(abrirArea, aba){
   const emLista = aba !== "lista" && localStorage.visao === "lista";
   const classe = emLista ? "capas lista" : "capas";
   if(aba !== "lista") main.insertAdjacentHTML("beforeend", `<p><button id="alternar-visao">${emLista ? "▦ Ver em grade" : "☰ Ver em lista"}</button></p>`);
-  const ordemConcurso = a => a.id === "militares" ? 0 : a.id === "policiais" ? 1 : a.id === "enem" ? 3 : 2;
+  const ordemConcurso = a => a.id === "militares" ? 0 : a.id === "policiais" ? 1 : a.id === "enem" ? 3 : a.id === "bancas" ? 4 : 2;
   visiveis.sort((x,y) => ordemConcurso(x[0]) - ordemConcurso(y[0]));
   if(aba === "materiais"){
     const secoes = [["concursos","Concursos"],["materias","Matérias"],["videoaulas","Videoaulas"],["livros","Livros"],["colecoes","Coleções e Bizus"]];

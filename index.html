@@ -496,21 +496,12 @@ async function painel(){
   ${nivelAcesso >= 3 ? `<button class="pri" id="cont">Continuar estudando</button> <button id="sim">Fazer simulado</button>` : ""} <button class="${nivelAcesso >= 3 ? "" : "pri"}" id="rev-anki">Revisar no Anki</button> <button id="ir-materiais">Abrir materiais</button></div></section>
   <section class="grid" style="margin-bottom:18px">${card(seqAtual(),"dias seguidos","#98a2b8")}${card(P.xp,"XP total","#1f6bff")}${nivelAcesso >= 3 ? card((n?Math.round(ok/n*100):0)+"%","de acerto","#5c9dff") : card(NOMES_NIVEL[nivelAcesso] || "","seu acesso","#5c9dff")}</section>
   ${nivelAcesso >= 3 ? `<section class="box"><h2>Sua semana</h2><div class="semana">${semana.map(([d,v]) => `<div>${v}<i style="height:${v/max*75}%"></i>${d}</div>`).join("")}</div></section>
-  <section class="box"><h2>Desempenho por matéria</h2><div id="mat">Calculando…</div></section>
   <section class="box"><h2>Conquistas</h2><div class="grid">${medalhas.map(([t,d,on]) => `<div class="medal ${on?"on":""}"><b>${t}</b><br><small>${d}</small></div>`).join("")}</div></section>` : `<section class="box"><h2>Seu Anki</h2><p>Revise os cartões do dia e mantenha a sequência. Seus materiais estão na aba Materiais.</p><p><button class="pri" id="rev-anki2">Revisar agora</button></p></section>`}`;
   if($("#cont")) $("#cont").onclick = () => { const c = concursos.find(x => x.id === P.atual); c ? abrir(c) : lista(); };
   $("#rev-anki").onclick = anki;
   if($("#rev-anki2")) $("#rev-anki2").onclick = anki;
   if($("#ir-materiais")) $("#ir-materiais").onclick = () => materiais();
   if($("#sim")) $("#sim").onclick = simulado;
-  const mat = {};
-  for(const c of concursos.filter(c => P.resp[c.id])){
-    try { for(const q of await questoes(c)){
-      const r = P.resp[c.id][q.id]; if(r === undefined) continue;
-      const m = mat[q.materia] ??= [0,0]; m[0] += r; m[1]++;
-    }} catch(e){ aviso(e.message); }
-  }
-  if($("#mat")) $("#mat").innerHTML = Object.entries(mat).map(([m,[a,t]]) => `<p>${esc(m)} <small>${Math.round(a/t*100)}% de acerto</small></p><div class="bar"><i style="width:${a/t*100}%"></i></div>`).join("") || "Escolha um concurso e responda a primeira questão.";
 }
 
 let indiceBusca = null;

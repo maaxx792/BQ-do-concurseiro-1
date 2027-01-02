@@ -536,6 +536,13 @@ async function painel(){
     ["👑","Nível 25","Chegar ao nível 25",nivel,25],
   ];
   const desbloqueadas = medalhas.filter(([,,,,meta],i) => medalhas[i][3] >= meta).length;
+  P.conquistas ??= {};
+  let novaConquista = false;
+  for(const [icone,t,,atual,meta] of medalhas)
+    if(atual >= meta && !P.conquistas[t]){ P.conquistas[t] = dia(); novaConquista = true; }
+  if(novaConquista) salvar();
+  const recentes = medalhas.filter(([,t,,atual,meta]) => atual >= meta && P.conquistas[t])
+    .sort((a,b) => P.conquistas[b[1]].localeCompare(P.conquistas[a[1]])).slice(0,3);
   const card = (v,l,c) => `<div class="tile" style="--c:${c}"><p class="num">${v}</p><small>${l}</small></div>`;
   const patente = ["Iniciante","Estudante","Dedicado","Focado","Determinado","Avançado","Expert","Mestre","Elite","Lenda"][Math.min(9, Math.floor((nivel-1)/3))];
   const semana = [6,5,4,3,2,1,0].map(d => [new Date(Date.now()-d*864e5).toLocaleDateString("pt-BR",{weekday:"short"}).replace(".",""), P.hist?.[dia(-d)] || 0]);
@@ -556,7 +563,9 @@ async function painel(){
   <p>Simulados: <b>${Math.min(garantirSemana().simulados, P.metaSemanaSim ?? 1)} de ${P.metaSemanaSim ?? 1}</b></p>
   <div class="bar"><i style="width:${Math.min(100, garantirSemana().simulados/(P.metaSemanaSim ?? 1)*100)}%"></i></div>
   </section>
-  <section class="box"><h2>Conquistas</h2><p>${desbloqueadas} de ${medalhas.length} desbloqueadas</p><p><button class="pri" id="abrir-conquistas">🏆 Ver conquistas</button></p></section>` : `<section class="box"><h2>Seu Anki</h2><p>Revise os cartões do dia e mantenha a sequência. Seus materiais estão na aba Materiais.</p><p><button class="pri" id="rev-anki2">Revisar agora</button></p></section>`}`;
+  <section class="box"><h2>Conquistas</h2><p>${desbloqueadas} de ${medalhas.length} desbloqueadas</p>
+  ${recentes.length ? `<div class="grid">${recentes.map(([icone,t,d],i) => `<div class="medal on" style="--cor:${["#f59e0b55","#22c55e55","#3b82f655"][i]}"><span class="icone">${icone}</span><b>${t}</b><br><small>${d}</small><br><small>✓ ${P.conquistas[t].split("-").reverse().join("/")}</small></div>`).join("")}</div>` : ""}
+  <p><button class="pri" id="abrir-conquistas">🏆 Ver conquistas</button></p></section>` : `<section class="box"><h2>Seu Anki</h2><p>Revise os cartões do dia e mantenha a sequência. Seus materiais estão na aba Materiais.</p><p><button class="pri" id="rev-anki2">Revisar agora</button></p></section>`}`;
   if($("#cont")) $("#cont").onclick = () => { const c = concursos.find(x => x.id === P.atual); c ? abrir(c) : lista(); };
   $("#rev-anki").onclick = anki;
   if($("#rev-anki2")) $("#rev-anki2").onclick = anki;

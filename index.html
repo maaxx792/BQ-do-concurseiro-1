@@ -548,18 +548,18 @@ async function painel(){
   main.innerHTML = `<section class="box hero"><div class="anel" style="--p:${P.xp%100}"><div><p class="num">${nivel}</p><small>nível</small></div></div>
   <div><h1>${patente}</h1><p>${P.xp} XP. Faltam ${100-P.xp%100} para o nível ${nivel+1}.</p><small>Meta de hoje: ${Math.min(hoje,P.meta)} de ${P.meta}</small><div class="bar"><i style="width:${Math.min(100,hoje/P.meta*100)}%"></i></div>
   ${nivelAcesso >= 3 ? `<button class="pri" id="cont">Continuar estudando</button> <button id="sim">Fazer simulado</button>` : ""} <button class="${nivelAcesso >= 3 ? "" : "pri"}" id="rev-anki">Revisar no Anki</button> <button id="ir-materiais">Abrir materiais</button></div></section>
-  <section class="grid" style="margin-bottom:18px">${card(seqAtual(),"dias seguidos","#98a2b8")}${card(P.xp,"XP total","#1f6bff")}${nivelAcesso >= 3 ? card((n?Math.round(ok/n*100):0)+"%","de acerto","#5c9dff") : card(NOMES_NIVEL[nivelAcesso] || "","seu acesso","#5c9dff")}</section>
+  <section class="grid" style="margin-bottom:18px"><div class="tile" style="--c:#f59e0b"><p class="num">🔥 ${seqAtual()}</p><small>dias seguidos · 🛡️ ${escudosRestantes()} de 2 escudos</small></div>${card(P.xp,"XP total","#1f6bff")}${nivelAcesso >= 3 ? card((n?Math.round(ok/n*100):0)+"%","de acerto","#5c9dff") : card(NOMES_NIVEL[nivelAcesso] || "","seu acesso","#5c9dff")}</section>
   ${nivelAcesso >= 3 ? `<section class="box"><h2>Sua semana</h2><div class="semana">${semana.map(([d,v]) => `<div>${v}<i style="height:${v/max*75}%"></i>${d}</div>`).join("")}</div></section>
-  <section class="box"><h2>Hoje</h2>
-  <p>🛡️ Escudos de sequência: <b>${escudosRestantes()}</b> de 2 este mês <small>(protegem sua sequência se faltar um dia)</small></p>
-  ${nivelAcesso >= 3 ? `<p><button class="pri" id="questao-dia" ${P.questaoDia === dia() ? "disabled" : ""}>${P.questaoDia === dia() ? "✓ Questão do dia feita" : "⭐ Questão do dia"}</button>
-  <button id="revisao-erros">🔁 Revisão de erros (${Object.values(P.revisao || {}).flatMap(o => Object.values(o)).filter(([,v]) => v <= dia()).length} para hoje)</button></p>` : ""}
-  </section>
-  <section class="box"><h2>Meta da semana</h2>
-  <p>Questões: <b>${Math.min(garantirSemana().questoes, P.metaSemanaQ ?? 200)} de ${P.metaSemanaQ ?? 200}</b></p>
+  <section class="grid" style="margin-bottom:18px">
+  <div class="tile" style="--c:#f59e0b"><p class="num">🌅</p><small>Questão do dia${P.atual ? " · " + esc(concursos.find(x => x.id === P.atual)?.nome || "") : ""}</small>
+  <p><button class="pri" id="questao-dia" ${P.questaoDia === dia() ? "disabled" : ""}>${P.questaoDia === dia() ? "✓ Feita hoje" : "Responder"}</button></p></div>
+  <div class="tile" style="--c:#14b8a6"><p class="num">🔁 ${Object.values(P.revisao || {}).flatMap(o => Object.values(o)).filter(([,v]) => v <= dia()).length}</p><small>erros para revisar hoje</small>
+  <p><button id="revisao-erros">Revisar</button></p></div>
+  <div class="tile" style="--c:#3b82f6"><small>Meta da semana</small>
+  <p style="margin:6px 0">Questões <b>${Math.min(garantirSemana().questoes, P.metaSemanaQ ?? 200)}/${P.metaSemanaQ ?? 200}</b></p>
   <div class="bar"><i style="width:${Math.min(100, garantirSemana().questoes/(P.metaSemanaQ ?? 200)*100)}%"></i></div>
-  <p>Simulados: <b>${Math.min(garantirSemana().simulados, P.metaSemanaSim ?? 1)} de ${P.metaSemanaSim ?? 1}</b></p>
-  <div class="bar"><i style="width:${Math.min(100, garantirSemana().simulados/(P.metaSemanaSim ?? 1)*100)}%"></i></div>
+  <p style="margin:6px 0">Simulados <b>${Math.min(garantirSemana().simulados, P.metaSemanaSim ?? 1)}/${P.metaSemanaSim ?? 1}</b></p>
+  <div class="bar"><i style="width:${Math.min(100, garantirSemana().simulados/(P.metaSemanaSim ?? 1)*100)}%"></i></div></div>
   </section>
   <section class="box"><h2>Conquistas</h2><p>${desbloqueadas} de ${medalhas.length} desbloqueadas</p>
   ${recentes.length ? `<div class="grid">${recentes.map(([icone,t,d],i) => `<div class="medal on" style="--cor:${["#f59e0b55","#22c55e55","#3b82f655"][i]}"><span class="icone">${icone}</span><b>${t}</b><br><small>${d}</small><br><small>✓ ${P.conquistas[t].split("-").reverse().join("/")}</small></div>`).join("")}</div>` : ""}

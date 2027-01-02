@@ -421,7 +421,9 @@ function capas(abrirArea, aba){
   const chaveVisao = "visao";
   const emLista = aba !== "lista" && localStorage.visao === "lista";
   const classe = emLista ? "capas lista" : "capas";
-  if(aba !== "lista") main.insertAdjacentHTML("beforeend", `<p><button id="alternar-visao">${emLista ? "▦ Ver em grade" : "☰ Ver em lista"}</button></p>`);
+  if(aba !== "lista"){ const slot = $("#visao-slot");
+    if(slot) slot.innerHTML = `<button id="alternar-visao">${emLista ? "▦ Ver em grade" : "☰ Ver em lista"}</button>`;
+    else main.insertAdjacentHTML("beforeend", `<p><button id="alternar-visao">${emLista ? "▦ Ver em grade" : "☰ Ver em lista"}</button></p>`); }
   const ordemConcurso = a => a.id === "militares" ? 0 : a.id === "policiais" ? 1 : a.id === "enem" ? 3 : a.id === "bancas" ? 4 : 2;
   visiveis.sort((x,y) => ordemConcurso(x[0]) - ordemConcurso(y[0]));
   if(aba === "materiais"){
@@ -461,7 +463,7 @@ async function materiais(area){
     topoHtml = `<section class="box"><h2>${comErro ? "Problema na liberação" : "Liberando seu acesso"}</h2>
       <p>${comErro ? "Houve um problema ao liberar no Drive. Avise o administrador que vendeu seu acesso." : "Código aceito, liberando no Drive. Atualize a página em instantes."}</p></section>`;
   }
-  main.innerHTML = `<h1>${area ? esc(area.nome) : "Materiais"}</h1>` + topoHtml + (area ? daArea(area) : []).map(c => {
+  main.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><h1 style="margin:0">${area ? esc(area.nome) : "Materiais"}</h1><span id="visao-slot"></span></div>` + topoHtml + (area ? daArea(area) : []).map(c => {
     const itens = lista.filter(m => m.concurso === c.id);
     const feitos = itens.filter(m => P.vistos[m.drive_id]).length;
     const corpo = liberado
@@ -565,9 +567,9 @@ async function painel(){
   <p style="margin:6px 0">Simulados <b>${Math.min(garantirSemana().simulados, P.metaSemanaSim ?? 1)}/${P.metaSemanaSim ?? 1}</b></p>
   <div class="bar"><i style="width:${Math.min(100, garantirSemana().simulados/(P.metaSemanaSim ?? 1)*100)}%"></i></div></div>
   </section>
-  <section class="box"><h2>Conquistas</h2><p>${desbloqueadas} de ${medalhas.length} desbloqueadas</p>
+  <section class="box"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><h2 style="margin:0">Conquistas</h2><button class="pri" id="abrir-conquistas">🏆 Ver conquistas</button></div><p>${desbloqueadas} de ${medalhas.length} desbloqueadas</p>
   ${recentes.length ? `<div class="grid">${recentes.map(([icone,t,d],i) => `<div class="medal on" style="--cor:${["#f59e0b55","#22c55e55","#3b82f655"][i]}"><span class="icone">${icone}</span><b>${t}</b><br><small>${d}</small><br><small>✓ ${P.conquistas[t].split("-").reverse().join("/")}</small></div>`).join("")}</div>` : ""}
-  <p><button class="pri" id="abrir-conquistas">🏆 Ver conquistas</button></p></section>` : `<section class="box"><h2>Seu Anki</h2><p>Revise os cartões do dia e mantenha a sequência. Seus materiais estão na aba Materiais.</p><p><button class="pri" id="rev-anki2">Revisar agora</button></p></section>`}`;
+  </section>` : `<section class="box"><h2>Seu Anki</h2><p>Revise os cartões do dia e mantenha a sequência. Seus materiais estão na aba Materiais.</p><p><button class="pri" id="rev-anki2">Revisar agora</button></p></section>`}`;
   if($("#cont")) $("#cont").onclick = () => { const c = concursos.find(x => x.id === P.atual); c ? abrir(c) : lista(); };
   $("#rev-anki").onclick = anki;
   if($("#rev-anki2")) $("#rev-anki2").onclick = anki;

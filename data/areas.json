@@ -1,343 +1,340 @@
 [
-  {
-    "id": "administrativa",
-    "nome": "Administrativo",
-    "capa": "capas/administrativa.jpg",
-    "concursos": [
-      "correios",
-      "ibge",
-      "inss"
-    ],
-    "secao": "concursos",
-    "capa_pronta": true
-  },
-  {
-    "id": "fiscal",
-    "nome": "Área Fiscal",
-    "capa": "capas/fiscal.jpg",
-    "concursos": [
-      "aft",
-      "cgu",
-      "rfb",
-      "stn",
-      "tcu"
-    ],
-    "secao": "concursos",
-    "capa_pronta": true
-  },
-  {
-    "id": "juridica",
-    "nome": "Área Jurídica",
-    "capa": "capas/juridica.jpg",
-    "concursos": [
-      "agu",
-      "dpu",
-      "mpu",
-      "stf",
-      "stj",
-      "tre",
-      "trf",
-      "trt"
-    ],
-    "secao": "concursos",
-    "capa_pronta": true
-  },
-  {
-    "id": "bancarios",
-    "nome": "Bancários",
-    "capa": "capas/bancarios.jpg",
-    "concursos": [
-      "bacen",
-      "basa",
-      "bb",
-      "bnb",
-      "caixa"
-    ],
-    "secao": "concursos",
-    "capa_pronta": true
-  },
-  {
-    "id": "bombeiros-samu",
-    "nome": "Bombeiros e SAMU",
-    "capa": "capas/bombeiros-samu.jpg",
-    "concursos": [
-      "cbm",
-      "samu"
-    ],
-    "secao": "concursos",
-    "capa_pronta": true
-  },
-  {
-    "id": "policiais",
-    "nome": "Carreiras Policiais",
-    "capa": "capas/policiais.jpg",
-    "concursos": [
-      "gcm",
-      "pc",
-      "pci",
-      "pf",
-      "pm",
-      "pp",
-      "ppf",
-      "prf"
-    ],
-    "secao": "concursos",
-    "capa_pronta": true
-  },
-  {
-    "id": "militares",
-    "nome": "Concursos Militares",
-    "capa": "capas/militares.jpg",
-    "concursos": [
-      "afa",
-      "cfn",
-      "cn",
-      "eam",
-      "eear",
-      "efomm",
-      "en",
-      "epcar",
-      "esa",
-      "espcex",
-      "ime",
-      "ita"
-    ],
-    "secao": "concursos",
-    "capa_pronta": true
-  },
-  {
-    "id": "enem",
-    "nome": "ENEM",
-    "capa": "capas/enem.jpg",
-    "concursos": [
-      "enem"
-    ],
-    "secao": "concursos",
-    "capa_pronta": true
-  },
-  {
-    "id": "livros",
-    "nome": "Livros",
-    "capa": "capas/livros.jpg",
-    "cor": "#b45309",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ],
-    "secao": "livros"
-  },
-  {
-    "id": "petroleo-energia",
-    "nome": "Petróleo",
-    "capa": "capas/petroleo-energia.jpg",
-    "concursos": [
-      "petrobras",
-      "transpetro"
-    ],
-    "secao": "concursos",
-    "capa_pronta": true
-  },
-  {
-    "id": "mat-matematica",
-    "nome": "Matemática",
-    "capa": "capas/mat-matematica.jpg",
-    "cor": "#2563eb",
-    "secao": "materias",
-    "drive_id": "1c4JrcxhW2-kYukwUCAdEaiBjVvRdIFA0",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "mat-portugues",
-    "nome": "Português",
-    "capa": "capas/mat-portugues.jpg",
-    "cor": "#059669",
-    "secao": "materias",
-    "drive_id": "1omyKyIZ7RWO5SlnIWqxrtKYUqvEIRvoj",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "mat-ingles",
-    "nome": "Inglês",
-    "capa": "capas/mat-ingles.jpg",
-    "cor": "#d97706",
-    "secao": "materias",
-    "drive_id": "1P0FHTQpxghSA8LxyGyevSc_OvSkKrjom",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "mat-historia",
-    "nome": "História",
-    "capa": "capas/mat-historia.jpg",
-    "cor": "#b45309",
-    "secao": "materias",
-    "drive_id": "1LOSqO9OdPAO-rNtDI7ZIB3QKGbBJYz5g",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "mat-fisica",
-    "nome": "Física",
-    "capa": "capas/mat-fisica.jpg",
-    "cor": "#0891b2",
-    "secao": "materias",
-    "drive_id": "1TvKbkEO7xmiqmggcZ7GS6y0uDwxtigv3",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "mat-informatica",
-    "nome": "Informática",
-    "capa": "capas/mat-informatica.jpg",
-    "cor": "#4f46e5",
-    "secao": "materias",
-    "drive_id": "1GEg_VDa2ruHuWdcRQqNEvxjCoMpJxXqK",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "mat-raciocinio-logico",
-    "nome": "Raciocínio Lógico",
-    "capa": "capas/mat-raciocinio-logico.jpg",
-    "cor": "#9333ea",
-    "secao": "materias",
-    "drive_id": "1tK5WfcIxmD9EpUVBwTEAsF46JXIUtcBj",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "mat-redacao",
-    "nome": "Redação",
-    "capa": "capas/mat-redacao.jpg",
-    "cor": "#db2777",
-    "secao": "materias",
-    "drive_id": "1Y3eVSh4CEMPnpgvvgmVzI4xM4t7DBVCW",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "video-matematica",
-    "nome": "Matemática",
-    "capa": "capas/video-matematica.jpg",
-    "cor": "#dc2626",
-    "secao": "videoaulas",
-    "drive_id": "1uS1HW4noLMZa_YMz9QqwmsV7vj81FglK",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "video-portugues",
-    "nome": "Português",
-    "capa": "capas/video-portugues.jpg",
-    "cor": "#ea580c",
-    "secao": "videoaulas",
-    "drive_id": "1tPiP9A5o4ebwuc1yeqOElF45LsBWyQTH",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "video-ingles",
-    "nome": "Inglês",
-    "capa": "capas/video-ingles.jpg",
-    "cor": "#ca8a04",
-    "secao": "videoaulas",
-    "drive_id": "19w1RY0fduiB_RtqD9j-62ovU8QYRg6XT",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "video-historia",
-    "nome": "História",
-    "capa": "capas/video-historia.jpg",
-    "cor": "#65a30d",
-    "secao": "videoaulas",
-    "drive_id": "1SuuKjah-t7b7GUx3VeXWyY2GgiBTGOIL",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "video-fisica",
-    "nome": "Física",
-    "capa": "capas/video-fisica.jpg",
-    "cor": "#0284c7",
-    "secao": "videoaulas",
-    "drive_id": "1PpUyJuy80RHIhXgjLG0LY0ICnDfP7PG9",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "video-quimica",
-    "nome": "Química",
-    "capa": "capas/video-quimica.jpg",
-    "cor": "#0d9488",
-    "secao": "videoaulas",
-    "drive_id": "1s25yDYEKa8Qigf14dyEy0lbDPpU87siU",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "video-espanhol",
-    "nome": "Espanhol",
-    "capa": "capas/video-espanhol.jpg",
-    "cor": "#c026d3",
-    "secao": "videoaulas",
-    "drive_id": "12BYj6Eq_pe4TI4JkPYvWMS9kRM2BAFYX",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "colecoes-bizus",
-    "nome": "Coleções e Bizus",
-    "capa": "capas/colecoes-bizus.jpg",
-    "cor": "#7c3aed",
-    "secao": "colecoes",
-    "drive_id": "132ivFGGsW-ZPmqHXNfCwCQs1pgq4mPK9",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ]
-  },
-  {
-    "id": "bancas",
-    "nome": "Bancas",
-    "capa": "capas/bancas.jpg",
-    "concursos": [],
-    "abas": [
-      "materiais"
-    ],
-    "secao": "concursos",
-    "cor": "#475569"
-  }
+ {
+  "id": "administrativa",
+  "nome": "Administrativo",
+  "capa": "capas/administrativa.jpg",
+  "concursos": [
+   "correios",
+   "ibge",
+   "inss"
+  ],
+  "secao": "concursos",
+  "capa_pronta": true
+ },
+ {
+  "id": "fiscal",
+  "nome": "Área Fiscal",
+  "capa": "capas/fiscal.jpg",
+  "concursos": [
+   "aft",
+   "cgu",
+   "rfb",
+   "stn",
+   "tcu"
+  ],
+  "secao": "concursos",
+  "capa_pronta": true
+ },
+ {
+  "id": "juridica",
+  "nome": "Área Jurídica",
+  "capa": "capas/juridica.jpg",
+  "concursos": [
+   "agu",
+   "dpu",
+   "mpu",
+   "stf",
+   "stj",
+   "tre",
+   "trf",
+   "trt"
+  ],
+  "secao": "concursos",
+  "capa_pronta": true
+ },
+ {
+  "id": "bancarios",
+  "nome": "Bancários",
+  "capa": "capas/bancarios.jpg",
+  "concursos": [
+   "bacen",
+   "basa",
+   "bb",
+   "bnb",
+   "caixa"
+  ],
+  "secao": "concursos",
+  "capa_pronta": true
+ },
+ {
+  "id": "bombeiros-samu",
+  "nome": "Bombeiros e SAMU",
+  "capa": "capas/bombeiros-samu.jpg",
+  "concursos": [
+   "cbm",
+   "samu"
+  ],
+  "secao": "concursos",
+  "capa_pronta": true
+ },
+ {
+  "id": "policiais",
+  "nome": "Carreiras Policiais",
+  "capa": "capas/policiais.jpg",
+  "concursos": [
+   "gcm",
+   "pc",
+   "pci",
+   "pf",
+   "pm",
+   "pp",
+   "ppf",
+   "prf"
+  ],
+  "secao": "concursos",
+  "capa_pronta": true
+ },
+ {
+  "id": "militares",
+  "nome": "Concursos Militares",
+  "capa": "capas/militares.jpg",
+  "concursos": [
+   "afa",
+   "cfn",
+   "cn",
+   "eam",
+   "eear",
+   "efomm",
+   "en",
+   "epcar",
+   "esa",
+   "espcex",
+   "ime",
+   "ita"
+  ],
+  "secao": "concursos",
+  "capa_pronta": true
+ },
+ {
+  "id": "enem",
+  "nome": "ENEM",
+  "capa": "capas/enem.jpg",
+  "concursos": [
+   "enem"
+  ],
+  "secao": "concursos",
+  "capa_pronta": true
+ },
+ {
+  "id": "livros",
+  "nome": "Livros",
+  "capa": "capas/livros.jpg",
+  "cor": "#b45309",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ],
+  "secao": "livros"
+ },
+ {
+  "id": "petroleo-energia",
+  "nome": "Petróleo",
+  "capa": "capas/petroleo-energia.jpg",
+  "concursos": [
+   "petrobras",
+   "transpetro"
+  ],
+  "secao": "concursos",
+  "capa_pronta": true
+ },
+ {
+  "id": "mat-matematica",
+  "nome": "Matemática",
+  "capa": "capas/mat-matematica.jpg",
+  "cor": "#2563eb",
+  "secao": "materias",
+  "drive_id": "1c4JrcxhW2-kYukwUCAdEaiBjVvRdIFA0",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "mat-portugues",
+  "nome": "Português",
+  "capa": "capas/mat-portugues.jpg",
+  "cor": "#059669",
+  "secao": "materias",
+  "drive_id": "1omyKyIZ7RWO5SlnIWqxrtKYUqvEIRvoj",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "mat-ingles",
+  "nome": "Inglês",
+  "capa": "capas/mat-ingles.jpg",
+  "cor": "#d97706",
+  "secao": "materias",
+  "drive_id": "1P0FHTQpxghSA8LxyGyevSc_OvSkKrjom",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "mat-historia",
+  "nome": "História",
+  "capa": "capas/mat-historia.jpg",
+  "cor": "#b45309",
+  "secao": "materias",
+  "drive_id": "1LOSqO9OdPAO-rNtDI7ZIB3QKGbBJYz5g",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "mat-fisica",
+  "nome": "Física",
+  "capa": "capas/mat-fisica.jpg",
+  "cor": "#0891b2",
+  "secao": "materias",
+  "drive_id": "1TvKbkEO7xmiqmggcZ7GS6y0uDwxtigv3",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "mat-informatica",
+  "nome": "Informática",
+  "capa": "capas/mat-informatica.jpg",
+  "cor": "#4f46e5",
+  "secao": "materias",
+  "drive_id": "1GEg_VDa2ruHuWdcRQqNEvxjCoMpJxXqK",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "mat-raciocinio-logico",
+  "nome": "Raciocínio Lógico",
+  "capa": "capas/mat-raciocinio-logico.jpg",
+  "cor": "#9333ea",
+  "secao": "materias",
+  "drive_id": "1tK5WfcIxmD9EpUVBwTEAsF46JXIUtcBj",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "mat-redacao",
+  "nome": "Redação",
+  "capa": "capas/mat-redacao.jpg",
+  "cor": "#db2777",
+  "secao": "materias",
+  "drive_id": "1Y3eVSh4CEMPnpgvvgmVzI4xM4t7DBVCW",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "video-matematica",
+  "nome": "Matemática",
+  "capa": "capas/video-matematica.jpg",
+  "cor": "#dc2626",
+  "secao": "videoaulas",
+  "drive_id": "1uS1HW4noLMZa_YMz9QqwmsV7vj81FglK",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "video-portugues",
+  "nome": "Português",
+  "capa": "capas/video-portugues.jpg",
+  "cor": "#ea580c",
+  "secao": "videoaulas",
+  "drive_id": "1tPiP9A5o4ebwuc1yeqOElF45LsBWyQTH",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "video-ingles",
+  "nome": "Inglês",
+  "capa": "capas/video-ingles.jpg",
+  "cor": "#ca8a04",
+  "secao": "videoaulas",
+  "drive_id": "19w1RY0fduiB_RtqD9j-62ovU8QYRg6XT",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "video-historia",
+  "nome": "História",
+  "capa": "capas/video-historia.jpg",
+  "cor": "#65a30d",
+  "secao": "videoaulas",
+  "drive_id": "1SuuKjah-t7b7GUx3VeXWyY2GgiBTGOIL",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "video-fisica",
+  "nome": "Física",
+  "capa": "capas/video-fisica.jpg",
+  "cor": "#0284c7",
+  "secao": "videoaulas",
+  "drive_id": "1PpUyJuy80RHIhXgjLG0LY0ICnDfP7PG9",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "video-quimica",
+  "nome": "Química",
+  "capa": "capas/video-quimica.jpg",
+  "cor": "#0d9488",
+  "secao": "videoaulas",
+  "drive_id": "1s25yDYEKa8Qigf14dyEy0lbDPpU87siU",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "video-espanhol",
+  "nome": "Espanhol",
+  "capa": "capas/video-espanhol.jpg",
+  "cor": "#c026d3",
+  "secao": "videoaulas",
+  "drive_id": "12BYj6Eq_pe4TI4JkPYvWMS9kRM2BAFYX",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "colecoes-bizus",
+  "nome": "Coleções e Bizus",
+  "capa": "capas/colecoes-bizus.jpg",
+  "cor": "#7c3aed",
+  "secao": "colecoes",
+  "drive_id": "132ivFGGsW-ZPmqHXNfCwCQs1pgq4mPK9",
+  "concursos": [],
+  "abas": [
+   "materiais"
+  ]
+ },
+ {
+  "id": "bancas",
+  "nome": "Bancas",
+  "capa": "capas/bancas.jpg",
+  "concursos": [],
+  "secao": "concursos",
+  "cor": "#475569"
+ }
 ]

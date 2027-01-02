@@ -647,8 +647,8 @@ function lista(area){
   }
   const cs = daArea(area);
   const cores = ["#2563eb","#059669","#d97706","#dc2626","#7c3aed","#0891b2","#db2777","#65a30d","#ea580c","#4f46e5"];
-  main.innerHTML = `<h1>${esc(area.nome)}</h1><div class="capas">` + cs.map((c,i) =>
-    `<div class="capa-wrap"><button class="capa concurso" data-i="${i}" style="background:repeating-linear-gradient(135deg,#ffffff0a 0 14px,transparent 14px 28px),linear-gradient(160deg,${cores[i % cores.length]},#02040a)"><img src="${esc(BASE + "capas/" + c.id + ".jpg")}" alt="" onload="this.nextElementSibling.style.display='none'" onerror="this.remove()"><b>${esc(c.nome)}</b></button><div class="nome-capa">${esc(c.nome)}<br><small>Banca: ${esc(c.banca)}${P.atual===c.id?" · Último estudado":""}</small></div></div>`).join("") + `</div>`;
+  main.innerHTML = `<h1>${esc(area.nome)}</h1>` + (cs.length ? `<div class="capas">` + cs.map((c,i) =>
+    `<div class="capa-wrap"><button class="capa concurso" data-i="${i}" style="background:repeating-linear-gradient(135deg,#ffffff0a 0 14px,transparent 14px 28px),linear-gradient(160deg,${cores[i % cores.length]},#02040a)"><img src="${esc(BASE + "capas/" + c.id + ".jpg")}" alt="" onload="this.nextElementSibling.style.display='none'" onerror="this.remove()"><b>${esc(c.nome)}</b></button><div class="nome-capa">${esc(c.nome)}<br><small>Banca: ${esc(c.banca)}${P.atual===c.id?" · Último estudado":""}</small></div></div>`).join("") + `</div>` : `<section class="box"><p>Em breve.</p></section>`);
   main.querySelectorAll("[data-i]").forEach(b => b.onclick = () => abrir(cs[b.dataset.i]));
 }
 

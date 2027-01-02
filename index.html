@@ -533,7 +533,7 @@ async function painel(){
   <p>Simulados: <b>${Math.min(garantirSemana().simulados, P.metaSemanaSim ?? 1)} de ${P.metaSemanaSim ?? 1}</b></p>
   <div class="bar"><i style="width:${Math.min(100, garantirSemana().simulados/(P.metaSemanaSim ?? 1)*100)}%"></i></div>
   </section>
-  <section class="box"><h2>Conquistas <small>${desbloqueadas} de ${medalhas.length}</small></h2><div class="grid">${medalhas.map(([icone,t,d,atual,meta]) => { const on = atual >= meta; return `<div class="medal ${on?"on":""}"><b>${icone} ${t}</b><br><small>${d}</small><div class="bar"><i style="width:${Math.min(100,atual/meta*100)}%"></i></div><small>${on ? "✓ Desbloqueada" : Math.min(atual,meta) + " de " + meta}</small></div>`; }).join("")}</div></section>` : `<section class="box"><h2>Seu Anki</h2><p>Revise os cartões do dia e mantenha a sequência. Seus materiais estão na aba Materiais.</p><p><button class="pri" id="rev-anki2">Revisar agora</button></p></section>`}`;
+  <section class="box"><h2>Conquistas <small>${desbloqueadas} de ${medalhas.length}</small></h2><div class="grid">${medalhas.map(([icone,t,d,atual,meta]) => { const on = atual >= meta; return `<div class="medal ${on?"on":""}"><b>${icone} ${t}</b><br><small>${d}</small><small>${on ? "✓ Desbloqueada" : Math.min(atual,meta) + " de " + meta}</small></div>`; }).join("")}</div></section>` : `<section class="box"><h2>Seu Anki</h2><p>Revise os cartões do dia e mantenha a sequência. Seus materiais estão na aba Materiais.</p><p><button class="pri" id="rev-anki2">Revisar agora</button></p></section>`}`;
   if($("#cont")) $("#cont").onclick = () => { const c = concursos.find(x => x.id === P.atual); c ? abrir(c) : lista(); };
   $("#rev-anki").onclick = anki;
   if($("#rev-anki2")) $("#rev-anki2").onclick = anki;

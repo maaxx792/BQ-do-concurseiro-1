@@ -317,41 +317,39 @@ function configuracoes(){
   if(sb && user && nivelAcesso === 0) return telaChave();
   topo("configuracoes");
   const claro = document.body.classList.contains("claro");
-  main.innerHTML = `<section class="box"><h1>Configurações</h1>
-  <h2>Preferências</h2>
-  <p>Tema do site. O escuro é o padrão.</p>
-  <p><button class="${claro ? "" : "pri"}" id="tema-escuro">🌙 Escuro</button>
-  <button class="${claro ? "pri" : ""}" id="tema-claro">☀️ Claro</button></p>
-
-  <h2>Estudo</h2>
+  const linha = (rotulo, controle) => `<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid #ffffff14"><span>${rotulo}</span><span>${controle}</span></div>`;
+  main.innerHTML = `<h1>Configurações</h1>
+  <section class="box"><h2>👤 Conta</h2>
+  ${linha("E-mail", `<small>${user?.email ? esc(user.email) : "Modo demonstração"}</small>`)}
+  ${sb ? linha("Nível de acesso", `<b>${esc(NOMES_NIVEL[nivelAcesso] || "sem chave ativada")}</b>`) : ""}
+  ${sb ? linha("Ativar um código novo", `<button class="pri" id="ativar-codigo">Ativar código</button>`) : ""}
+  ${sb ? linha("Trocar de conta Google<small style=\"display:block\">Gere um código e cole ele logado na conta nova; o acesso sai desta e vai pra nova.</small>", `<button id="transferir">Gerar código</button>`) + `<p id="codtransf"></p>` : ""}
+  ${sb ? linha("Encerrar sessão", `<button id="sair">Sair da conta</button>`) : ""}
+  </section>
+  <section class="box"><h2>🎯 Metas de estudo</h2>
   <p>Meta diária de questões: <b id="meta-valor">${P.meta}</b></p>
   <input type="range" id="meta-barra" min="10" max="80" step="1" value="${Math.min(80, Math.max(10, P.meta))}" style="width:100%">
   <p>${[10,20,30,50,80].map(n => `<button data-meta="${n}" class="${P.meta === n ? "pri" : ""}">${n}</button>`).join(" ")}</p>
-  <p>Meta semanal de questões: <b>${P.metaSemanaQ ?? 200}</b></p>
-  <p>${[50,100,200,300,500].map(n => `<button data-meta-semana="${n}" class="${(P.metaSemanaQ ?? 200) === n ? "pri" : ""}">${n}</button>`).join(" ")}</p>
-  <p>Meta semanal de simulados: <b>${P.metaSemanaSim ?? 1}</b></p>
-  <p>${[1,2,3].map(n => `<button data-meta-sim="${n}" class="${(P.metaSemanaSim ?? 1) === n ? "pri" : ""}">${n}</button>`).join(" ")}</p>
-  <p><button id="fonte">${document.body.classList.contains("fonte-grande") ? "Fonte normal" : "Fonte maior"}</button>
-  <button id="anim">${document.body.classList.contains("sem-animacao") ? "Ativar animações" : "Reduzir animações"}</button></p>
-  <h2>Meus dados</h2>
-  <p><button id="exportar">Exportar meu progresso</button>
-  <button id="zerar" style="border-color:var(--no);color:var(--no)">Zerar progresso</button></p>
-  <h2>Conta</h2>
-  <p><small>${user?.email ? "Logado como " + esc(user.email) : "Modo demonstração"}</small></p>
-  ${sb ? `<p><small>Nível de acesso: <b>${esc(NOMES_NIVEL[nivelAcesso] || "sem chave ativada")}</b></small></p>
-  <p><button class="pri" id="ativar-codigo">Ativar código</button></p>
-  <h3>Alterar conta Google</h3>
-  <p><small>Vai trocar de conta? Gere um código de transferência e cole ele logado na conta nova. Ao resgatar, o acesso sai desta conta e vai para a nova.</small></p>
-  <p><button id="transferir">Gerar código de transferência</button></p><p id="codtransf"></p>` : ""}
-  ${sb ? '<p><button id="sair">Sair da conta</button></p>' : ""}
-  <h2>Sobre</h2>
-  <p><a href="termos.html" target="_blank" rel="noopener">Termos de serviço</a></p>
-  <p><a href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></p>
-  <p><a href="mailto:enzochacc08436@gmail.com">Suporte por e-mail</a></p>
-  ${sb ? `<h2>Excluir conta</h2>
+  ${linha("Meta semanal de questões", [50,100,200,300,500].map(n => `<button data-meta-semana="${n}" class="${(P.metaSemanaQ ?? 200) === n ? "pri" : ""}">${n}</button>`).join(" "))}
+  ${linha("Meta semanal de simulados", [1,2,3].map(n => `<button data-meta-sim="${n}" class="${(P.metaSemanaSim ?? 1) === n ? "pri" : ""}">${n}</button>`).join(" "))}
+  </section>
+  <section class="box"><h2>🎨 Aparência</h2>
+  ${linha("Tema", `<button class="${claro ? "" : "pri"}" id="tema-escuro">🌙 Escuro</button> <button class="${claro ? "pri" : ""}" id="tema-claro">☀️ Claro</button>`)}
+  ${linha("Tamanho da fonte", `<button id="fonte">${document.body.classList.contains("fonte-grande") ? "Fonte normal" : "Fonte maior"}</button>`)}
+  ${linha("Animações", `<button id="anim">${document.body.classList.contains("sem-animacao") ? "Ativar animações" : "Reduzir animações"}</button>`)}
+  </section>
+  <section class="box"><h2>💾 Meus dados</h2>
+  ${linha("Baixar uma cópia do progresso", `<button id="exportar">Exportar</button>`)}
+  ${linha("Apagar respostas, XP e sequência", `<button id="zerar" style="border-color:var(--no);color:var(--no)">Zerar progresso</button>`)}
+  </section>
+  <section class="box"><h2>ℹ️ Sobre</h2>
+  ${linha("Termos de serviço", `<a href="termos.html" target="_blank" rel="noopener">Abrir</a>`)}
+  ${linha("Política de privacidade", `<a href="privacidade.html" target="_blank" rel="noopener">Abrir</a>`)}
+  ${linha("Suporte", `<a href="mailto:enzochacc08436@gmail.com">E-mail</a>`)}
+  </section>
+  ${sb ? `<section class="box" style="border-color:var(--no)"><h2>⚠️ Excluir conta</h2>
   <p><small>Apaga sua conta, seu progresso e seu acesso aos materiais. O código de acesso usado não volta. Essa ação não tem volta.</small></p>
-  <button id="excluir" style="border-color:var(--no);color:var(--no)">Excluir minha conta</button>` : ""}
-  </section>`;
+  <button id="excluir" style="border-color:var(--no);color:var(--no)">Excluir minha conta</button></section>` : ""}`;
   const tema = claroNovo => {
     document.body.classList.toggle("claro", claroNovo);
     localStorage.setItem("tema", claroNovo ? "claro" : "escuro");

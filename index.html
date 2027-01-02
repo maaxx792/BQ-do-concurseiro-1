@@ -551,9 +551,12 @@ async function painel(){
   <section class="grid" style="margin-bottom:18px"><div class="tile" style="--c:#f59e0b"><p class="num">🔥 ${seqAtual()}</p><small>dias seguidos · 🛡️ ${escudosRestantes()} de 2 escudos</small></div>${card(P.xp,"XP total","#1f6bff")}${nivelAcesso >= 3 ? card((n?Math.round(ok/n*100):0)+"%","de acerto","#5c9dff") : card(NOMES_NIVEL[nivelAcesso] || "","seu acesso","#5c9dff")}</section>
   ${nivelAcesso >= 3 ? `<section class="box"><h2>Sua semana</h2><div class="semana">${semana.map(([d,v]) => `<div>${v}<i style="height:${v/max*75}%"></i>${d}</div>`).join("")}</div></section>
   <section class="grid" style="margin-bottom:18px">
-  <div class="tile" style="--c:#f59e0b"><p class="num">🌅</p><small>Questão do dia${P.atual ? " · " + esc(concursos.find(x => x.id === P.atual)?.nome || "") : ""}</small>
-  <p><button class="pri" id="questao-dia" ${P.questaoDia === dia() ? "disabled" : ""}>${P.questaoDia === dia() ? "✓ Feita hoje" : "Responder"}</button></p></div>
-  <div class="tile" style="--c:#14b8a6"><p class="num">🔁 ${Object.values(P.revisao || {}).flatMap(o => Object.values(o)).filter(([,v]) => v <= dia()).length}</p><small>erros para revisar hoje</small>
+  <div class="tile" style="--c:#f59e0b;background:radial-gradient(circle at 85% -20%,#f59e0b45,transparent 60%),linear-gradient(160deg,#ffffff10,transparent)">
+  <small style="letter-spacing:.12em;text-transform:uppercase">Questão do dia</small>
+  <p class="num" style="font-size:1.5rem;margin:6px 0">${P.atual ? esc(concursos.find(x => x.id === P.atual)?.nome || "") : "Escolha um concurso"}</p>
+  <small>Uma questão difícil, nova todo dia</small>
+  <p><button class="pri" id="questao-dia" style="width:100%" ${P.questaoDia === dia() ? "disabled" : ""}>${P.questaoDia === dia() ? "✓ Feita hoje" : "Responder agora"}</button></p></div>
+  <div class="tile" style="--c:#14b8a6"><p class="num"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14b8a6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg> ${Object.values(P.revisao || {}).flatMap(o => Object.values(o)).filter(([,v]) => v <= dia()).length}</p><small>erros para revisar hoje</small>
   <p><button id="revisao-erros">Revisar</button></p></div>
   <div class="tile" style="--c:#3b82f6"><small>Meta da semana</small>
   <p style="margin:6px 0">Questões <b>${Math.min(garantirSemana().questoes, P.metaSemanaQ ?? 200)}/${P.metaSemanaQ ?? 200}</b></p>

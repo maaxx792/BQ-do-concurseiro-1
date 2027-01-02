@@ -74,7 +74,11 @@ section.box{position:relative;background:linear-gradient(165deg,#ffffff10,#fffff
 .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--pen),#8fd0ff);box-shadow:0 0 14px #2f7bff66;animation:enche .9s cubic-bezier(.2,.8,.25,1) both;transform-origin:left}
 @keyframes enche{from{transform:scaleX(0)}}
 .medal{border:1px dashed #ffffff2b;border-radius:20px;padding:20px 14px;text-align:center;filter:grayscale(1);opacity:.42;transition:transform .18s,opacity .18s;background:linear-gradient(170deg,#ffffff08,transparent)}
-.medal::before{content:"★";display:block;font-size:2.3rem;color:var(--gold);text-shadow:0 6px 22px #ffc85766;margin-bottom:6px}
+.medal .icone{display:block;font-size:2.3rem;margin-bottom:6px}
+.medal.on{border-color:var(--cor,#ffc85766);background:radial-gradient(circle at 50% -10%,var(--cor,#ffc85730),transparent 72%),linear-gradient(170deg,#ffffff0d,transparent)}
+.popup-fundo{position:fixed;inset:0;background:#000a;backdrop-filter:blur(4px);z-index:60;display:flex;align-items:center;justify-content:center;padding:16px}
+.popup{background:var(--card,#121a30);border:1px solid #ffffff22;border-radius:24px;max-width:760px;width:100%;max-height:86vh;overflow:auto;padding:22px}
+.popup .grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
 .medal.on{filter:none;opacity:1;border:1px solid #ffc85766;background:radial-gradient(circle at 50% -10%,#ffc85730,transparent 72%),linear-gradient(170deg,#ffffff0d,transparent);box-shadow:0 16px 38px #0008}
 .medal.on:hover{transform:translateY(-3px) rotate(-.5deg)}
 /* ---------- Questões ---------- */
@@ -508,13 +512,13 @@ async function painel(){
     ["🗓️","Duas semanas","14 dias seguidos",P.seq,14],
     ["🏅","Um mês firme","30 dias seguidos",P.seq,30],
     ["💎","Dois meses","60 dias seguidos",P.seq,60],
-    ["🌟","Cem dias","100 dias seguidos",P.seq,100],
+    ["🏔️","Cem dias","100 dias seguidos",P.seq,100],
     ["🏹","Boa mira","70% de acerto em 20+ questões",pct,70],
     ["🎯","Pontaria","80% de acerto em 20+ questões",pct,80],
     ["🔭","Precisão","90% de acerto em 20+ questões",pct,90],
-    ["⭐","Questão do dia","Fazer 1 questão do dia",ct.questaoDia||0,1],
-    ["🌞","Semana de ouro","Fazer 7 questões do dia",ct.questaoDia||0,7],
-    ["☀️","Mês de ouro","Fazer 30 questões do dia",ct.questaoDia||0,30],
+    ["🌅","Questão do dia","Fazer 1 questão do dia",ct.questaoDia||0,1],
+    ["🌤️","Semana de ouro","Fazer 7 questões do dia",ct.questaoDia||0,7],
+    ["🌈","Mês de ouro","Fazer 30 questões do dia",ct.questaoDia||0,30],
     ["🔁","Revisor","Acertar 10 revisões de erros",ct.revisoes||0,10],
     ["♻️","Sem erro velho","Acertar 50 revisões de erros",ct.revisoes||0,50],
     ["🧠","Memória de elefante","Acertar 100 revisões de erros",ct.revisoes||0,100],
@@ -529,7 +533,7 @@ async function painel(){
     ["🗂️","Bibliotecário","Abrir 50 materiais",vistos,50],
     ["⬆️","Nível 5","Chegar ao nível 5",nivel,5],
     ["🚀","Nível 10","Chegar ao nível 10",nivel,10],
-    ["🌟","Nível 25","Chegar ao nível 25",nivel,25],
+    ["👑","Nível 25","Chegar ao nível 25",nivel,25],
   ];
   const desbloqueadas = medalhas.filter(([,,,,meta],i) => medalhas[i][3] >= meta).length;
   const card = (v,l,c) => `<div class="tile" style="--c:${c}"><p class="num">${v}</p><small>${l}</small></div>`;
@@ -552,12 +556,23 @@ async function painel(){
   <p>Simulados: <b>${Math.min(garantirSemana().simulados, P.metaSemanaSim ?? 1)} de ${P.metaSemanaSim ?? 1}</b></p>
   <div class="bar"><i style="width:${Math.min(100, garantirSemana().simulados/(P.metaSemanaSim ?? 1)*100)}%"></i></div>
   </section>
-  <section class="box"><h2>Conquistas <small>${desbloqueadas} de ${medalhas.length}</small></h2><div class="grid">${medalhas.map(([icone,t,d,atual,meta]) => { const on = atual >= meta; return `<div class="medal ${on?"on":""}"><b>${icone} ${t}</b><br><small>${d}</small><small>${on ? "✓ Desbloqueada" : Math.min(atual,meta) + " de " + meta}</small></div>`; }).join("")}</div></section>` : `<section class="box"><h2>Seu Anki</h2><p>Revise os cartões do dia e mantenha a sequência. Seus materiais estão na aba Materiais.</p><p><button class="pri" id="rev-anki2">Revisar agora</button></p></section>`}`;
+  <section class="box"><h2>Conquistas</h2><p>${desbloqueadas} de ${medalhas.length} desbloqueadas</p><p><button class="pri" id="abrir-conquistas">🏆 Ver conquistas</button></p></section>` : `<section class="box"><h2>Seu Anki</h2><p>Revise os cartões do dia e mantenha a sequência. Seus materiais estão na aba Materiais.</p><p><button class="pri" id="rev-anki2">Revisar agora</button></p></section>`}`;
   if($("#cont")) $("#cont").onclick = () => { const c = concursos.find(x => x.id === P.atual); c ? abrir(c) : lista(); };
   $("#rev-anki").onclick = anki;
   if($("#rev-anki2")) $("#rev-anki2").onclick = anki;
   if($("#ir-materiais")) $("#ir-materiais").onclick = () => materiais();
   if($("#sim")) $("#sim").onclick = simulado;
+  if($("#abrir-conquistas")) $("#abrir-conquistas").onclick = () => {
+    const cores = ["#f59e0b55","#22c55e55","#3b82f655","#a855f755","#ec489955","#14b8a655","#f43f5e55","#eab30855"];
+    const fundo = document.createElement("div"); fundo.className = "popup-fundo";
+    fundo.innerHTML = `<div class="popup"><h2>🏆 Conquistas <small>${desbloqueadas} de ${medalhas.length}</small></h2>
+    <div class="grid">${medalhas.map(([icone,t,d,atual,meta],i) => { const on = atual >= meta;
+      return `<div class="medal ${on?"on":""}" style="--cor:${cores[i % cores.length]}"><span class="icone">${icone}</span><b>${t}</b><br><small>${d}</small><br><small>${on ? "✓ Desbloqueada" : Math.min(atual,meta) + " de " + meta}</small></div>`; }).join("")}</div>
+    <p><button class="pri" id="fechar-conquistas">Fechar</button></p></div>`;
+    document.body.appendChild(fundo);
+    fundo.onclick = e => { if(e.target === fundo) fundo.remove(); };
+    fundo.querySelector("#fechar-conquistas").onclick = () => fundo.remove();
+  };
   if($("#questao-dia")) $("#questao-dia").onclick = questaoDoDia;
   if($("#revisao-erros")) $("#revisao-erros").onclick = revisaoErros;
 }

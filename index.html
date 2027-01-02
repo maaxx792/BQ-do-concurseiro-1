@@ -77,7 +77,7 @@ section.box{position:relative;background:linear-gradient(165deg,#ffffff10,#fffff
 .medal .icone{display:block;font-size:2.3rem;margin-bottom:6px}
 .medal.on{border-color:var(--cor,#ffc85766);background:radial-gradient(circle at 50% -10%,var(--cor,#ffc85730),transparent 72%),linear-gradient(170deg,#ffffff0d,transparent)}
 .popup-fundo{position:fixed;inset:0;background:#000a;backdrop-filter:blur(4px);z-index:60;display:flex;align-items:center;justify-content:center;padding:16px}
-.popup{background:var(--card,#121a30);border:1px solid #ffffff22;border-radius:24px;max-width:760px;width:100%;max-height:86vh;overflow:auto;padding:22px}
+.popup{position:relative;background:var(--card,#121a30);border:1px solid #ffffff22;border-radius:24px;max-width:760px;width:100%;max-height:86vh;overflow:auto;padding:22px}
 .popup .grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
 .medal.on{filter:none;opacity:1;border:1px solid #ffc85766;background:radial-gradient(circle at 50% -10%,#ffc85730,transparent 72%),linear-gradient(170deg,#ffffff0d,transparent);box-shadow:0 16px 38px #0008}
 .medal.on:hover{transform:translateY(-3px) rotate(-.5deg)}
@@ -574,10 +574,10 @@ async function painel(){
   if($("#abrir-conquistas")) $("#abrir-conquistas").onclick = () => {
     const cores = ["#f59e0b55","#22c55e55","#3b82f655","#a855f755","#ec489955","#14b8a655","#f43f5e55","#eab30855"];
     const fundo = document.createElement("div"); fundo.className = "popup-fundo";
-    fundo.innerHTML = `<div class="popup"><h2>🏆 Conquistas <small>${desbloqueadas} de ${medalhas.length}</small></h2>
+    fundo.innerHTML = `<div class="popup"><button id="fechar-conquistas" aria-label="Fechar" style="position:sticky;top:0;float:right;border-radius:50%;width:38px;height:38px;padding:0;font-size:1.1rem;line-height:1">✕</button><h2>🏆 Conquistas <small>${desbloqueadas} de ${medalhas.length}</small></h2>
     <div class="grid">${medalhas.map(([icone,t,d,atual,meta],i) => { const on = atual >= meta;
       return `<div class="medal ${on?"on":""}" style="--cor:${cores[i % cores.length]}"><span class="icone">${icone}</span><b>${t}</b><br><small>${d}</small><br><small>${on ? "✓ Desbloqueada" : Math.min(atual,meta) + " de " + meta}</small></div>`; }).join("")}</div>
-    <p><button class="pri" id="fechar-conquistas">Fechar</button></p></div>`;
+    </div>`;
     document.body.appendChild(fundo);
     fundo.onclick = e => { if(e.target === fundo) fundo.remove(); };
     fundo.querySelector("#fechar-conquistas").onclick = () => fundo.remove();

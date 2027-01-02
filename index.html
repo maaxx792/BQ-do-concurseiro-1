@@ -492,7 +492,27 @@ async function painel(){
   if(sb && nivelAcesso === 1) return materiais();
   topo("painel");
   const {n, ok} = numeros(), nivel = Math.floor(P.xp/100)+1, hoje = P.ult === dia() ? P.hoje : 0;
-  const medalhas = [["Primeiro passo","1 questão",n>=1],["Aquecido","50 questões",n>=50],["Maratonista","500 questões",n>=500],["Constância","7 dias seguidos",P.seq>=7],["Pontaria","80% em 20 ou mais",n>=20&&ok/n>=.8],["Nível 10","900 XP",nivel>=10]];
+  const ct = P.contadores || {}, vistos = Object.keys(P.vistos || {}).length;
+  const medalhas = [
+    ["🎯","Primeiro passo","Responder 1 questão",n,1],
+    ["🔥","Aquecido","Responder 50 questões",n,50],
+    ["🏃","Maratonista","Responder 500 questões",n,500],
+    ["🚀","Imparável","Responder 2.000 questões",n,2000],
+    ["👑","Lenda das questões","Responder 5.000 questões",n,5000],
+    ["📅","Constância","7 dias seguidos",P.seq,7],
+    ["🗓️","Um mês firme","30 dias seguidos",P.seq,30],
+    ["💎","Cem dias","100 dias seguidos",P.seq,100],
+    ["🏹","Pontaria","80% de acerto em 20+ questões",n>=20?Math.round(ok/n*100):0,80],
+    ["⭐","Questão do dia","Fazer 7 questões do dia",ct.questaoDia||0,7],
+    ["🔁","Revisor","Acertar 50 revisões de erros",ct.revisoes||0,50],
+    ["📝","Simulado feito","Terminar 1 simulado",ct.simulados||0,1],
+    ["🏆","Veterano de prova","Terminar 10 simulados",ct.simulados||0,10],
+    ["🃏","Memória afiada","Revisar 100 cartões no Anki",ct.anki||0,100],
+    ["📚","Explorador","Abrir 20 materiais",vistos,20],
+    ["⬆️","Nível 10","Chegar ao nível 10",nivel,10],
+    ["🌟","Nível 25","Chegar ao nível 25",nivel,25],
+  ];
+  const desbloqueadas = medalhas.filter(([,,,,meta],i) => medalhas[i][3] >= meta).length;
   const card = (v,l,c) => `<div class="tile" style="--c:${c}"><p class="num">${v}</p><small>${l}</small></div>`;
   const patente = ["Iniciante","Estudante","Dedicado","Focado","Determinado","Avançado","Expert","Mestre","Elite","Lenda"][Math.min(9, Math.floor((nivel-1)/3))];
   const semana = [6,5,4,3,2,1,0].map(d => [new Date(Date.now()-d*864e5).toLocaleDateString("pt-BR",{weekday:"short"}).replace(".",""), P.hist?.[dia(-d)] || 0]);
@@ -513,7 +533,7 @@ async function painel(){
   <p>Simulados: <b>${Math.min(garantirSemana().simulados, P.metaSemanaSim ?? 1)} de ${P.metaSemanaSim ?? 1}</b></p>
   <div class="bar"><i style="width:${Math.min(100, garantirSemana().simulados/(P.metaSemanaSim ?? 1)*100)}%"></i></div>
   </section>
-  <section class="box"><h2>Conquistas</h2><div class="grid">${medalhas.map(([t,d,on]) => `<div class="medal ${on?"on":""}"><b>${t}</b><br><small>${d}</small></div>`).join("")}</div></section>` : `<section class="box"><h2>Seu Anki</h2><p>Revise os cartões do dia e mantenha a sequência. Seus materiais estão na aba Materiais.</p><p><button class="pri" id="rev-anki2">Revisar agora</button></p></section>`}`;
+  <section class="box"><h2>Conquistas <small>${desbloqueadas} de ${medalhas.length}</small></h2><div class="grid">${medalhas.map(([icone,t,d,atual,meta]) => { const on = atual >= meta; return `<div class="medal ${on?"on":""}"><b>${icone} ${t}</b><br><small>${d}</small><div class="bar"><i style="width:${Math.min(100,atual/meta*100)}%"></i></div><small>${on ? "✓ Desbloqueada" : Math.min(atual,meta) + " de " + meta}</small></div>`; }).join("")}</div></section>` : `<section class="box"><h2>Seu Anki</h2><p>Revise os cartões do dia e mantenha a sequência. Seus materiais estão na aba Materiais.</p><p><button class="pri" id="rev-anki2">Revisar agora</button></p></section>`}`;
   if($("#cont")) $("#cont").onclick = () => { const c = concursos.find(x => x.id === P.atual); c ? abrir(c) : lista(); };
   $("#rev-anki").onclick = anki;
   if($("#rev-anki2")) $("#rev-anki2").onclick = anki;
@@ -675,7 +695,7 @@ function carta(d, f){
       const n = notas[b.dataset.n][1];
       est[c.id] = [n, dia(n)];
       f.shift();
-      if(n){ P.xp += 2; marcarDia(); } else f.push(c);
+      if(n){ P.xp += 2; (P.contadores ??= {}).anki = (P.contadores.anki||0)+1; marcarDia(); } else f.push(c);
       salvar(); carta(d, f);
     });
   };
@@ -770,11 +790,11 @@ function questao(c, fila, i){
     resp[q.id] = acertou ? 1 : 0; P.xp += xp;
     P.revisao ??= {}; const rev = P.revisao[cAtual.id] ??= {};
     if(!acertou) rev[q.id] = [0, dia(1)];
-    else if(rev[q.id]){
+    else if(rev[q.id]){ (P.contadores ??= {}).revisoes = (P.contadores.revisoes||0)+1;
       const etapa = rev[q.id][0] + 1, intervalos = [1,3,7,15,30];
       if(etapa >= intervalos.length) delete rev[q.id]; else rev[q.id] = [etapa, dia(intervalos[etapa])];
     }
-    if(P.questaoDiaPendente === dia() && q._dia) P.questaoDia = dia();
+    if(P.questaoDiaPendente === dia() && q._dia && P.questaoDia !== dia()){ P.questaoDia = dia(); (P.contadores ??= {}).questaoDia = (P.contadores.questaoDia||0)+1; }
     marcarDia(); salvar();
     $("#fim").innerHTML = `<h3>${acertou?"Certa resposta":"Resposta errada"}, +${xp} XP</h3><p>${fmt(q.explicacao)}</p>
     <button class="pri" id="prox">${i+1<fila.length?"Próxima questão":"Terminar"}</button>
@@ -902,7 +922,7 @@ function resultado(c, fila, respostas){
     const m = porMateria[q.materia] ??= [0,0]; m[0] += acertou ? 1 : 0; m[1]++;
     if(respostas[q.id] !== undefined) resp[q.id] = acertou ? 1 : 0;
   }
-  P.xp += acertos * 5; garantirSemana().simulados++; marcarDia(); salvar();
+  P.xp += acertos * 5; garantirSemana().simulados++; (P.contadores ??= {}).simulados = (P.contadores.simulados||0)+1; marcarDia(); salvar();
   main.innerHTML = `<section class="box"><h1>Resultado: ${acertos} de ${fila.length}</h1>
   <p>${Math.round(acertos/fila.length*100)}% de acerto, +${acertos*5} XP.</p>
   ${Object.entries(porMateria).map(([m,[a,t]]) => `<p>${esc(m)} <small>${Math.round(a/t*100)}% de acerto</small></p><div class="bar"><i style="width:${a/t*100}%"></i></div>`).join("")}
